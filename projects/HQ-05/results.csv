@@ -1,0 +1,4 @@
+phase,eligible,complete,complete_pct,mean_min,change_min,meets_both
+baseline,120,96,80.0,13.0,0,False
+prompt,120,114,95.0,16.5,3.5,False
+revised,120,114,95.0,14.0,1.0,True

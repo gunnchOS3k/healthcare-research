@@ -1,0 +1,7 @@
+unit,weekly_overtime,staff,exit_pct,equal_mix_exit_pct,response_pct,exhaustion_respondent_pct,low_pct,high_pct
+North,0-4,100,10.0,,75.0,37.3333,28.0,53.0
+South,0-4,400,4.0,,87.5,23.4286,20.5,33.0
+Pooled,0-4,500,5.2,7.0,85.0,25.8824,22.0,37.0
+North,5+,400,9.0,,70.0,48.2143,33.75,63.75
+South,5+,100,3.0,,70.0,37.1429,26.0,56.0
+Pooled,5+,500,7.8,6.0,70.0,46.0,32.2,62.2

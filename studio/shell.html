@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Healthcare Research · Portfolio studio</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><path fill="#006e64" d="M12 1H24V12H35V24H24V35H12V24H1V12H12Z"/><path d="M5 18H12L15 13L20 23L23 18H31" stroke="#fff" stroke-width="2" stroke-linejoin="round" fill="none"/></svg> Healthcare Research</div>
+<nav aria-label="Portfolio"><button data-page="start" aria-current="page">Start here</button><button data-page="projects">Projects</button><button data-page="papers">Manuscripts</button><button data-page="book">My notebook <span id="savedCount">0</span></button></nav>
+</div></header>
+<noscript>Enable JavaScript to explore the cases. The same material is available in the README and CSV files.</noscript>
+<main class="wrap">
+<section id="start">
+<div class="intro">
+<div class="eyebrow">01 &nbsp; / &nbsp; Hospital operations &nbsp; · &nbsp; HA-01</div>
+<div class="introline"><h1>Where would you add capacity?</h1><span>500 simulated days per scenario</span></div>
+<p>A fictional hospital has two intake stations and six observation bays. You can add one staffed resource. Compare the queues, then change the case mix and defend your choice.</p>
+</div>
+<div class="experiment">
+<div class="inputs">
+<h2>Set the scenario</h2>
+<fieldset><legend>Arrival rate</legend><div class="switch"><label><input type="radio" name="demand" value="usual" checked><span>Usual</span></label><label><input type="radio" name="demand" value="surge"><span>+25% surge</span></label></div></fieldset>
+<fieldset><legend>Time in an observation bay</legend><div class="switch"><label><input type="radio" name="mix" value="1" checked><span>30–90 min</span></label><label><input type="radio" name="mix" value="0.5"><span>15–45 min</span></label></div></fieldset>
+<p>These ranges represent different groups of visits. You cannot change the length of anyone’s care.</p>
+</div>
+<div class="graph">
+<div class="chart-top"><h2>Time spent waiting</h2><span>Minutes per visit · daily mean</span></div>
+<div id="plot"></div>
+<div class="insight" aria-live="polite" id="takeaway"></div>
+</div></div>
+<div class="actions"><button class="primary" data-open="HA-01">Open the case guide &nbsp; →</button><button class="outline" id="writeFlow">Write my recommendation</button><button class="text" data-open="A02">Read the A02 draft ↗</button></div>
+<div class="section-title"><div><div class="eyebrow">Starter collection</div><h2>Six decisions to practice</h2></div><button class="text" data-page="projects">Browse all 120 projects →</button></div>
+<div id="starters"></div>
+</section>
+<section id="catalog" hidden>
+<div class="eyebrow" id="category"></div><h1 id="heading"></h1><p class="lede" id="hint"></p>
+<div class="tools"><input id="search" type="search" aria-label="Search by ID, topic or question" placeholder="Search by ID, topic or question"><select id="group" aria-label="Program or series"></select><select id="status" aria-label="Development stage"></select></div>
+<p id="matches" role="status"></p><div id="results"></div>
+</section>
+<section id="book" hidden>
+<div class="eyebrow">Personal workspace</div><h1>My notebook</h1>
+<p class="lede">Save ideas, record what you tested and describe your own contributions. Notes stay in this browser profile and can be visible to others who use it. Export a backup before moving files or switching browsers. Keep personal, patient and employer information out.</p>
+<div class="actions"><button class="primary" id="backup">Export notebook</button><button class="outline" id="restore">Import backup</button><button class="outline" id="shortlist">Download titles only</button><input type="file" accept=".json" hidden id="upload"><button class="text" data-page="projects">Find an idea →</button></div>
+<p role="status" id="notice"></p><div id="mine"></div>
+<h3>From practice to a portfolio</h3>
+<p class="muted">To share your interests without sharing notes or learning stages, download titles only. The list includes IDs and titles of all saved items.</p>
+<details><summary>Plan your first month and prepare for a fellowship</summary><div id="career"></div></details>
+<details><summary>Write your own one-page decision brief</summary><div id="template"></div></details>
+</section>
+<footer><strong>gunnchOS3k</strong><span>Independent teaching materials · AI-assisted · Unreviewed · No clinical use</span></footer>
+</main>
+<dialog id="item" aria-labelledby="itemName"><div class="top"><span class="eyebrow" id="code"></span><button id="close" aria-label="Close details">Close &nbsp; ×</button></div><div class="inside">
+<h2 id="itemName"></h2><p id="question"></p><div id="details"></div>
+<div id="journal">
+<h3>My contribution</h3><p>Keep the reference work separate from your analysis. Record a decision you can explain, an assumption you changed, and a link or file name for your evidence.</p>
+<label>Learning stage<select id="level"></select></label>
+<label>Notes<textarea rows="5" id="note" maxlength="12000" placeholder="What did I try? What happened? Where is the evidence?"></textarea></label>
+<div class="actions"><button class="primary" id="save">Save to notebook</button><button class="text" id="remove">Remove entry</button></div><p id="feedback" role="status"></p>
+</div><div id="related"></div></div></dialog>
+<dialog id="calc" aria-label="Finance case"><div class="top"><strong>HF-01 · Investment lab</strong><button id="back">Back to case ×</button></div><iframe sandbox="allow-scripts" title="Bed board investment calculator"></iframe></dialog>
+<script>const DATA=/*DATA*/;</script>
+<script>/*APP*/</script>
+</body>
+</html>

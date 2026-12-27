@@ -1,0 +1,13 @@
+week,phase,eligible,complete,total_minutes
+1,baseline,30,23,390
+2,baseline,35,28,455
+3,baseline,25,21,350
+4,baseline,30,24,365
+5,prompt,34,32,578
+6,prompt,30,29,480
+7,prompt,26,25,442
+8,prompt,30,28,480
+9,revised,31,29,434
+10,revised,30,29,420
+11,revised,33,32,462
+12,revised,26,24,364

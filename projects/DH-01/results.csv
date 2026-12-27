@@ -1,0 +1,5 @@
+mode,threshold_pct,width_min,accepted,held,held_minutes,reviews,mean_lag_min,max_lag_min,max_hold_detection_min
+live,95.0,1,8,4,4|7|8|12,12,0,0,0
+batch,95.0,4,8,4,4|7|8|12,3,1.5,3,1
+live,90.0,1,10,2,4|7,12,0,0,0
+batch,90.0,4,10,2,4|7,3,1.5,3,1

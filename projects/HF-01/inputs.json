@@ -1,0 +1,26 @@
+{
+  "annual_coordination_tasks": 18000,
+  "minutes_released_per_task": 6,
+  "overtime_cost_per_hour": 50,
+  "annual_overtime_hours": 1000,
+  "discount_rate": 0.05,
+  "options": {
+    "subscribe": {"capital": 5000, "annual_fee": 30000, "training": 4000},
+    "purchase": {"capital": 88000, "annual_fee": 8000, "training": 4000}
+  },
+  "base": {
+    "adoption_y1": 0.50,
+    "adoption_y2_to_y5": 0.80,
+    "conversion": 0.55,
+    "capital_limit": 70000,
+    "annual_operating_limit": 35000
+  },
+  "overrides": {
+    "slow_adoption": {"adoption_y1": 0.25, "adoption_y2_to_y5": 0.65},
+    "low_conversion": {"conversion": 0.35},
+    "high_conversion": {"conversion": 0.75},
+    "no_cash_savings": {"conversion": 0},
+    "capital_relief": {"capital_limit": 90000},
+    "operating_freeze": {"annual_operating_limit": 30000}
+  }
+}

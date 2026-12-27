@@ -1,0 +1,9 @@
+demand,policy,comparator,days,difference_min,mcse_min,lower_min,upper_min,better_days,tied_days,worse_days
+usual,intake,current,500,-2.926709,0.081892,-3.087217,-2.766202,495,0,5
+usual,bay,current,500,-14.734235,0.435558,-15.587929,-13.880540,496,4,0
+usual,both,current,500,-19.221204,0.485818,-20.173408,-18.269000,500,0,0
+usual,bay,intake,500,-11.807525,0.420274,-12.631263,-10.983788,458,0,42
+surge,intake,current,500,-3.567305,0.100228,-3.763751,-3.370859,489,2,9
+surge,bay,current,500,-27.342403,0.471261,-28.266074,-26.418732,500,0,0
+surge,both,current,500,-33.346124,0.510849,-34.347387,-32.344861,500,0,0
+surge,bay,intake,500,-23.775098,0.464325,-24.685175,-22.865021,498,0,2

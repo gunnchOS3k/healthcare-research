@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Bed board investment lab · HF-01</title>
+<style>
+:root { --ink:#122f47; --muted:#516675; --sea:#006e67; --line:#d4e0dc; --amber:#8c481e; }
+* { box-sizing:border-box }
+body { margin:0; background:#f7f9f6; color:var(--ink); font:16px/1.5 system-ui,sans-serif; font-variant-numeric:tabular-nums }
+main { max-width:1150px; margin:auto; padding:2rem clamp(1.1rem,4vw,3.5rem) }
+header { display:flex; justify-content:space-between; gap:.5rem; flex-wrap:wrap; border-bottom:1px solid var(--line); padding-bottom:1rem }
+header, .eyebrow { color:var(--sea); font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase }
+h1,h2 { font:normal clamp(2rem,4vw,3.25rem)/1.12 Georgia,serif; letter-spacing:-.03em; margin:1.8rem 0 .65rem }
+h2 { font-size:1.75rem; margin:.45rem 0 }
+p { margin:.3rem 0; color:var(--muted) }
+.intro { max-width:77ch }
+.lab { margin:2rem 0 1rem; display:grid; grid-template-columns:minmax(275px,1fr) minmax(0,1.95fr); background:white; border:1px solid var(--line); border-radius:12px; overflow:hidden }
+form,article { padding:clamp(1rem,2.5vw,1.8rem) }
+form { border-right:1px solid var(--line) }
+.controls { display:flex; justify-content:space-between; align-items:baseline }
+button,select { color:var(--ink); background:#fff; font:inherit; padding:.55rem; border-radius:5px; border:1px solid #9bb2ad; cursor:pointer }
+button { padding:.4rem .8rem; color:var(--sea); font-weight:600; font-size:.85rem }
+button:hover { background:#f0f8f6 }
+:focus-visible { outline:3px solid #bd6b17; outline-offset:3px }
+label { display:flex; gap:.5rem; justify-content:space-between; font-weight:600; font-size:.9rem; margin-top:1.45rem }
+output { color:var(--sea) }
+input,select { width:100%; margin:.5rem 0 0; accent-color:var(--sea); cursor:pointer; font-size:.9rem }
+small { display:block; font-size:.8rem; color:var(--muted) }
+#verdict { background:#e5f3ee; border-left:3px solid var(--sea); padding:1.2rem 1.3rem; margin-bottom:1.1rem }
+#verdict p { color:#23544e; font-size:.95rem }
+table { width:100%; border-collapse:collapse; text-align:right; font-size:.875rem }
+th,td { padding:.8rem .3rem; border-bottom:1px solid var(--line) }
+thead th { color:var(--muted); font-size:.78rem; font-weight:600 }
+tr>:first-child { text-align:left }
+tr.win { background:#f0f8f5; color:var(--sea); font-weight:700 }
+.short { color:var(--amber) }
+#note { margin-top:1.2rem; font-size:.9rem }
+aside,details { font-size:.95rem; padding:.8rem .2rem }
+summary { cursor:pointer; font-weight:600; color:var(--sea) }
+details p { margin-top:.7rem; max-width:85ch }
+@media(max-width:930px) {
+ .lab { grid-template-columns:1fr }
+ form { border-right:none; border-bottom:1px solid var(--line); display:grid; grid-template-columns:1fr 1fr; gap:0 1.4rem }
+ .controls { grid-column:1/-1 }
+}
+@media(max-width:620px) {
+ main { padding-top:1.2rem }
+ form { display:block }
+ .lab { margin-top:1.25rem }
+ thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+ tbody,tr,th,td { display:block; width:100%; border:0 }
+ tr { border-bottom:1px solid var(--line); padding:.5rem }
+ th,td { padding:.12rem 0 }
+ td:before { content:attr(data-label); float:left; color:var(--muted); font-weight:400 }
+}
+</style>
+</head>
+<body>
+<main>
+<header><span>HF-01 &nbsp; / &nbsp; Healthcare finance</span><span>Fictional hospital &nbsp; · &nbsp; USD</span></header>
+<h1>Would a digital bed board pay for itself?</h1>
+<p class="intro">A team spends hours checking which beds are available. A digital board could free up some of that time. How much would have to come off the overtime bill to make the investment worthwhile?</p>
+<noscript>Enable JavaScript to run this offline exercise.</noscript>
+<section class="lab" aria-label="Investment comparison">
+<form id="controls">
+<div class="controls"><span class="eyebrow">Assumptions</span><button type="button" id="restore">Reset</button></div>
+<div><label for="conversion">Time converted to savings <output for="conversion" id="fraction"></output></label>
+<input id="conversion" type="range" min="0" max="100" step="1" value="55">
+<small>Share of time freed that could replace paid overtime, up to 1,000 hours a year.</small></div>
+<div><label for="capital">Capital limit <output id="cap" for="capital"></output></label>
+<input id="capital" type="range" min="0" max="110000" step="1000" value="70000">
+<small>One-time equipment allowance.</small></div>
+<div><label for="operating">Operating limit <output id="annual" for="operating"></output></label>
+<input id="operating" type="range" min="0" max="50000" step="1000" value="35000">
+<small>Annual spending before savings.</small></div>
+<div><label for="adoption">Adoption in year 1 and years 2–5</label>
+<select id="adoption"><option value="base">Expected · 50% then 80%</option><option value="slow">Slower · 25% then 65%</option></select></div>
+</form>
+<article>
+<div id="verdict" role="status"><span class="eyebrow">Best affordable option</span>
+<h2 id="winner"></h2><p id="explanation"></p></div>
+<table aria-label="Incremental costs and net present values relative to current manual coordination">
+<thead><tr><th>Plan</th><th>Up front</th><th>Peak annual</th><th>5-year NPV</th><th>Budget</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p id="note"></p>
+</article>
+</section>
+<aside><strong>Try a boardroom challenge.</strong> Increase the capital allowance to $90,000. Then lower conversion to 35%. Explain each change in the preferred plan.</aside>
+<details>
+<summary>Check the assumptions and decision rule</summary>
+<p>Both digital options save six minutes per adopted task across 18,000 eligible tasks per year. Only avoided overtime has a cash value of $50 per hour. The rest of the time could be used elsewhere. This exercise assumes no change in care, staffing requirements or revenue.</p>
+<p>A subscription costs $5,000 in equipment plus $30,000 annually. Purchase costs $88,000 up front plus $8,000 annually. Both incur $4,000 in first-year training. The manual baseline has zero incremental costs and savings.</p>
+<p>Five-year net present value (NPV) equals the sum of annual net cash flows discounted at 5% back to today, less up-front costs. Exclude options that exceed either gross budget. Pick the largest remaining NPV to the cent, breaking ties in table order. Displayed dollars are rounded. Break-even considers value alone.</p>
+<p>All inputs are invented for practice. This calculator runs locally and saves nothing.</p>
+</details>
+</main>
+<script id="stock" type="application/json">
+{
+  "annual_coordination_tasks": 18000,
+  "minutes_released_per_task": 6,
+  "overtime_cost_per_hour": 50,
+  "annual_overtime_hours": 1000,
+  "discount_rate": 0.05,
+  "options": {
+    "subscribe": {"capital": 5000, "annual_fee": 30000, "training": 4000},
+    "purchase": {"capital": 88000, "annual_fee": 8000, "training": 4000}
+  },
+  "base": {
+    "adoption_y1": 0.50,
+    "adoption_y2_to_y5": 0.80,
+    "conversion": 0.55,
+    "capital_limit": 70000,
+    "annual_operating_limit": 35000
+  },
+  "overrides": {
+    "slow_adoption": {"adoption_y1": 0.25, "adoption_y2_to_y5": 0.65},
+    "low_conversion": {"conversion": 0.35},
+    "high_conversion": {"conversion": 0.75},
+    "no_cash_savings": {"conversion": 0},
+    "capital_relief": {"capital_limit": 90000},
+    "operating_freeze": {"annual_operating_limit": 30000}
+  }
+}
+</script>
+<script>
+const stock = JSON.parse(document.getElementById("stock").textContent);
+const names = {manual:"Manual", subscribe:"Subscribe", purchase:"Purchase"};
+
+function compare(scenario) {
+  const plans = Object.keys(names).map(key => {
+    const cost = stock.options[key] || {capital:0, annual_fee:0, training:0};
+    const peak = cost.annual_fee + cost.training;
+    const short = [];
+    if (cost.capital > scenario.capital_limit) short.push("Capital");
+    if (peak > scenario.annual_operating_limit) short.push("Operating");
+    function net(conversion) {
+      let value = -cost.capital;
+      for (let y=1; y<=5; y++) {
+        const uptake = y===1 ? scenario.adoption_y1 : scenario.adoption_y2_to_y5;
+        const hours = key==="manual" ? 0 : stock.annual_coordination_tasks * stock.minutes_released_per_task * uptake / 60;
+        const savings = Math.min(hours*conversion, stock.annual_overtime_hours) * stock.overtime_cost_per_hour;
+        value += (savings - (y===1 ? peak : cost.annual_fee)) / (1+stock.discount_rate)**y;
+      }
+      return value;
+    }
+    let lo=0, hi=1;
+    for (let i=0; i<50; i++) {
+      const mid = (lo+hi)/2;
+      if (net(mid)>=0) hi=mid; else lo=mid;
+    }
+    return {key, capital:cost.capital, peak, short, npv:Math.round(net(scenario.conversion)*100)/100,
+            threshold:net(1)<0 ? null : hi};
+  });
+  const winner = plans.reduce((a,b)=>!b.short.length && b.npv>a.npv ? b : a);
+  return {plans,winner};
+}
+
+const el = id => document.getElementById(id);
+const usd = n => n.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});
+function update() {
+  const scenario={...stock.base, ...(el("adoption").value==="slow" ? stock.overrides.slow_adoption : {}),
+    conversion: +el("conversion").value/100, capital_limit:+el("capital").value, annual_operating_limit:+el("operating").value};
+  el("fraction").textContent=el("conversion").value+"%";
+  el("cap").textContent=usd(scenario.capital_limit);
+  el("annual").textContent=usd(scenario.annual_operating_limit);
+  for (const [input,label] of [["conversion","fraction"],["capital","cap"],["operating","annual"]]) {
+    el(input).setAttribute("aria-valuetext",el(label).textContent);
+  }
+  const {plans,winner}=compare(scenario);
+  el("winner").textContent={manual:"Keep the manual process", subscribe:"Subscribe to the board", purchase:"Purchase the board"}[winner.key];
+  el("explanation").textContent=winner.key==="manual" ?
+    "Neither investment fits both budgets and delivers a positive net present value." :
+    "The modeled five-year net present value is "+usd(winner.npv)+" above manual coordination.";
+  el("rows").replaceChildren();
+  const labels=["Plan","Up front","Peak annual","5-year NPV","Budget"];
+  for (const p of plans) {
+    const row=el("rows").insertRow();
+    if (p===winner) row.className="win";
+    const values=[names[p.key],usd(p.capital),usd(p.peak),usd(p.npv),p.short.length===2 ? "Over both" : p.short.length ? "Over "+p.short[0].toLowerCase() : "Fits"];
+    values.forEach((v,i)=>{
+      const cell=document.createElement(i===0?"th":"td");
+      if (!i) cell.scope="row";
+      if (i===4 && p.short.length) cell.className="short";
+      cell.dataset.label=labels[i];
+      cell.textContent=v;
+      row.append(cell);
+    });
+  }
+  const where=plans[1].threshold;
+  el("note").textContent=where===null ? "A subscription cannot break even under these assumptions." :
+    "At this adoption rate, the subscription breaks even when "+(100*where).toFixed(1)+"% of released hours reduce paid overtime. The two spending limits still apply.";
+}
+el("controls").addEventListener("input",update);
+el("restore").addEventListener("click",()=>{el("controls").reset();update()});
+update();
+</script>
+</body>
+</html>
