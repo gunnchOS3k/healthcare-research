@@ -12,7 +12,7 @@ from zipfile import ZipFile
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
 import build
-from kits import package
+from kits import package, study_set
 
 
 class StudyKits(unittest.TestCase):
@@ -22,11 +22,12 @@ class StudyKits(unittest.TestCase):
     def test_catalog_alignment(self):
         projects=build.records("registry/projects.csv")
         papers={r["id"]:r for r in build.records("registry/manuscripts.csv")}
-        self.assertEqual([r["id"] for r in sorted(projects,key=lambda r:r["priority"])
+        self.assertEqual([r["id"] for r in sorted(projects,key=lambda r:int(r["priority"] or 999))
                           if r["technical_status"]=="reference"],[c["project"] for c in self.cases])
-        self.assertEqual(len({c["draft"] for c in self.cases}),6)
+        self.assertEqual(len({c["draft"] for c in self.cases}),12)
         for c in self.cases:
             paper=papers[c["series_entry"]]
+            self.assertEqual(paper["proposed_authors"], "Jordan A. McGee and Edmund Gunn, Jr.")
             self.assertIn(c["project"],paper["project_ids"].split("|"))
             self.assertEqual(paper["manuscript_status"],"candidate" if c["draft"]=="QI01" else "working draft")
             for name in c["charts"].split("|"):
@@ -53,6 +54,21 @@ class StudyKits(unittest.TestCase):
                             if not link.startswith("https://"):
                                 self.assertIn(prefix+link.split("#")[0],names,file)
 
+    def test_practice_sets_contain_only_prompts_inputs_and_blank_records(self):
+        for i in (0,6):
+            cases=self.cases[i:i+6]
+            prefix=f"Healthcare-{i+1:02d}-{i+6:02d}/"
+            expected={prefix+"START.txt",prefix+"My-attempt.md"}
+            with ZipFile(BytesIO(base64.b64decode(study_set(cases,i)))) as z:
+                for c in cases:
+                    for name in ["challenge.md","START.txt",*c["inputs"].split("|")]:
+                        path=prefix+c["project"]+"/"+name
+                        expected.add(path)
+                        if name!="START.txt":
+                            self.assertEqual(z.read(path),(ROOT/"projects"/c["project"]/name).read_bytes())
+                self.assertIsNone(z.testzip())
+                self.assertEqual(set(z.namelist()),expected)
+
     def test_formulas_survive_markdown(self):
         for case in self.cases:
             path=Path("projects")/case["project"]/"learn.md"
@@ -70,9 +86,14 @@ class StudyKits(unittest.TestCase):
             self.assertEqual({node.get(w+"name") for node in main.iter(w+"bookmarkStart")},
                              {case["draft"] for case in self.cases})
             text="".join(n.text or "" for n in main.iter(w+"t"))
-            self.assertEqual(text.count("Abstract")>=6,True)
+            self.assertGreaterEqual(text.count("Abstract"),12)
+            byline="Jordan A. McGee and Edmund Gunn, Jr."
+            self.assertEqual(text.count(byline),13)
+            metadata=ET.fromstring(source.read("docProps/core.xml"))
+            self.assertEqual(metadata.findtext("{http://purl.org/dc/elements/1.1/}creator"),byline)
             self.assertGreaterEqual(len(list(main.iter(w+"tbl"))),12)
             self.assertNotIn("](",text)
             for case in self.cases:
                 path=Path("projects")/case["project"]/(case["draft"]+".md")
+                self.assertEqual(build.read(path).count("**Proposed authors** "+byline),1,path)
                 self.assertIn(build.read(path).splitlines()[0][2:].replace(" · ",", "),text)

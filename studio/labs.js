@@ -93,7 +93,135 @@ const labs={
      ["What percentage of Lake County households have no vehicle available?","Divide 14,036 by 195,130 and multiply by 100.",7.1932,.01],
      ["How many households without vehicles are estimated in the three Indiana counties combined?","Add the three county counts and exclude Chicago.",18435,0],
      ["What is the combined no-vehicle percentage across those counties?","Divide the combined count by 307,402 and multiply by 100.",5.997,.01]]
- }
+ },
+ "AI-01":{
+   short:"Forecasting",heading:"Which prediction misses the most demand?",
+   prompt:"Compare next-day forecasts on the same synthetic calendar. A small mean error can coexist with a large fraction of missed arrivals.",
+   inputs:[["Service area",["all","low","high","Meadow","Harbor","Central","Market"]],["28-day window",["all","1","2","3","4"]],["Error measure",["absolute error","underforecast days","share of arrivals missed"]]],
+   render(t,[group,block,metric]){
+     const rows=(block==="all"?t.summary:t.windows).filter(x=>x.group===group&&(block==="all"||x.window===block))
+     const field={"absolute error":"mae","underforecast days":"under_pct","share of arrivals missed":"shortfall_pct"}[metric]
+     const label={"absolute error":"Mean absolute error · arrivals per area-day","underforecast days":"Percent of area-days with a forecast below demand","share of arrivals missed":"Total positive shortfall divided by all arrivals"}[metric]
+     const best=rows.reduce((a,b)=>+a[field]<=+b[field]?a:b)
+     const lows=rows.filter(r=>+r[field]===+best[field])
+     const names={lag7:"Prior week",mean7:"7-day mean",weekday4:"4 weekdays",neighbors3:"3 matches"}
+     return bars(label,rows.map(r=>names[r.model]),rows.map(r=>r[field]),field==="mae"?"":"%",2,true)+
+       finding("Lowest across "+best.days+" area-days · "+lows.map(r=>names[r.model]).join(" and ")+".",
+         "This selection includes "+Number(best.actual).toLocaleString("en-US")+" arrivals. Compare low and high volume using the same window. Group differences alone do not establish inequity.")
+   },
+   checks:[
+     ["For Meadow on March 10, what is the mean of the previous seven days?","Use 7, 4, 6, 3, 5, 0 and 0. Include both zero days.",25/7,.01],
+     ["What is the first Meadow absolute error when using the prior Monday?","Compare 7 predicted with 4 actual.",3,0],
+     ["What percentage of low-volume arrivals were missed by the three-match model in aggregate?","Divide 275 total positive shortfall by 1,433 arrivals, then multiply by 100.",19.190509,.01]]
+ },
+ "HW-02":{
+   short:"Staffing",heading:"When should the extra shifts overlap?",
+   prompt:"Each fictional roster costs $1,040 before overtime. Compare the roles separately. The wait counts only work deferred to a later hour.",
+   inputs:[["Department",["West","East"]],["Demand",["base","late wave"]],["Roster",["middle","late","early","split","RN focus","PCT focus"]]],
+   render(t,[dept,wave,roster]){
+     const chosen=r=>r.department===dept&&r.scenario===wave&&r.roster===roster
+     const rows=t.summary.filter(chosen),both=rows.find(r=>r.role==="both")
+     const shade=["RN","PCT"].map(role=>{
+       const cells=t.coverage.filter(r=>chosen(r)&&r.role===role).map(r=>{
+         const gap=+r.mean_gap_hours
+         const color=gap>=.5?"#934012":gap>0?"#ffe6c7":"#e3f3ef"
+         return '<span style="display:inline-block;padding:2px 3px;background:'+color+';color:'+(gap>=.5?"white":"#122f38")+'">'+fixed(gap,2)+'</span>'
+       })
+       return [role,...cells]
+     })
+     return grid(["Role","Gap h/day","Wait min","Overtime $"],rows.map(r=>[r.role,fixed(r.gap_hours),fixed(r.mean_wait_min),fixed(r.overtime_usd)]))+
+       '<p class="muted">Average hours of new work beyond available slots by hour. Dark cells indicate a gap of at least 0.50 hour. Scroll for later hours.</p>'+
+       grid(["Role",...Array.from({length:12},(_,i)=>String(i+1))],shade)+
+       finding(fixed(both.done_pct)+"% of tasks finish by close. Total daily cost averages $"+fixed(both.total_usd)+".",
+         "Compare middle and late overlap. Spare time in one role cannot clear the other queue. These invented task limits cannot establish safe staffing.")
+   },
+   checks:[
+     ["What is the daily scheduled payroll in USD for the middle roster?","16 RN hours at $40 and 20 technician hours at $20.",1040,0],
+     ["How many RN tasks wait at the end of West day 1, hour 6, under early coverage and base demand?","Start with 3 pending, add 9 arrivals and serve 4.",8,0],
+     ["How many overtime hours are required to clear 13 RN tasks with four slots per hour?","Count whole paid hours, including a partial last block.",4,0]]
+ },
+ "SC-01":{
+   short:"Supply chain",heading:"When does a second supplier help?",
+   prompt:"Compare synthetic 60-day inventory policies. A split order costs more. The fill target applies to pooled units across 100 runs. A shortage day has any unmet demand.",
+   inputs:[["Delay shocks",["independent","shared"]],["Purchase cap",[12000,11000,13000]," USD"],["Minimum fill",[98,95,99],"%"]],
+   render(t,[shock,budget,target]){
+     const group=t.policies.filter(r=>r.shock===shock&&r.budget_usd===budget)
+     const eligible=group.filter(r=>+r.fill_pct>=+target)
+     const winner=(a,b)=>{
+       const r=[...eligible].sort((x,y)=>x[a]-y[a]||x[b]-y[b]||x.mean_committed_usd-y.mean_committed_usd||x.point-y.point||x.source.localeCompare(y.source))[0]
+       return r.source+" at "+r.point
+     }
+     return grid(["Reorder at","Source","Fill","Shortage days","Holding cost","Meets target"],group.map(r=>[r.point,r.source,fixed(r.fill_pct)+"%",fixed(r.mean_shortage_days),"$"+fixed(r.mean_holding_usd),+r.fill_pct>=+target?"Yes":"No"]))+
+       finding(eligible.length?"Fewest mean shortage days among eligible policies: "+winner("mean_shortage_days","mean_holding_usd")+".":"No policy on this grid meets the fill target.",
+       eligible.length?"Lowest mean holding cost: "+winner("mean_holding_usd","mean_shortage_days")+". A small difference in means can reflect simulation noise.":"A higher funding cap or a different policy needs testing before making a recommendation.")
+   },
+   checks:[
+     ["What is the cost in dollars of a 40-unit split order?","Price 20 units at $10 and 20 at $11.",420,0],
+     ["How many whole split orders can a $12,000 budget fund?","Divide by $420, then round down.",28,0],
+     ["At $12,000 and reorder point 110, how many more mean shortage days does split sourcing have than single sourcing under shared shocks?","Subtract 0.76 from 1.36.",.60,.01]]
+ },
+ "HI-05":{
+   short:"Motion exchange",heading:"Can a receiving system tell zero from missing?",
+   prompt:"Inspect a synthetic minute in a FHIR R4 message. Compare different writer and reader pairs, then test a change to the whole collection.",
+   inputs:[["Minute",[7,1,2,3,4,5,6,8,9,10,11,12]],["Writer → reader",["AB","BA","AA","BB"]],
+           ["Collection test",["plausible speed edit","absent to zero","zero to absent","wrong UCUM code","reverse components","wrong agent","inclusive end too late","drop missing minute","duplicate entry","plausible count edit"]]],
+   render(t,[minute,path,trial]){
+     const row=t.roundtrip.find(r=>r.path===path&&r.minute===minute)
+     const stress=t.mutations.find(r=>r.path===path&&r.trial===trial)
+     const shown=row.state==="missing"?"unknown · no quantity":row.speed_dps+" deg/s"
+     const status={match:"Meaning preserved",mismatch:"Source reconciliation needed",reject:"Collection rejected"}
+     const reason={match:"Packet components travel in a different order. Both readers use the codes to recover their meaning.",
+      mismatch:"The change to minute 2 passes local field checks. Comparing reconstructed fields against the original exposes the edit.",
+      reject:"This change breaks a rule of the local teaching agreement. The receiver stops before releasing any of the 12 observations."}
+     return grid(["Original minute","Field or value"],[["Period start",row.start],["Inclusive end",row.end],
+       ["Packets",row.received+" / "+row.expected],["Result",shown],["Result field",row.state==="missing"?"dataAbsentReason":"valueQuantity"],
+       ["Device",row.device]])+finding("Separate collection test · "+status[stress.outcome],reason[stress.outcome])
+   },
+   checks:[
+     ["How many of the twelve minutes have a numeric result, including measured zeros?","Only minute 7 lacks a value.",11,0],
+     ["What percentage of the 60 packets arrive in minute 4?","Use 40 received packets and express the fraction as a percentage.",66.667,.01],
+     ["Across the four writer and reader pairings, how many trials pass the field checks but differ from the original?","Two plausible edits per pairing pass local checks. They need comparison with source values.",8,0]]
+ },
+ "CP-02":{
+   short:"Community benefit",heading:"Who gains when two partners overlap?",
+   prompt:"Compare fictional outreach sites using public household counts. Each tract counts once. The county floor is the lowest final share of households without a vehicle within modeled reach.",
+   inputs:[["Service window",["day","evening"]],["Travel limit",[30,20,45]," min"],["Funding cap",[90000,60000,120000]," USD"]],
+   render(t,[window,cut,budget]){
+     const eligible=t.plans.filter(r=>r.window===window&&r.cutoff_min===cut&&+r.cost_usd<=+budget)
+     const goals=[["No vehicle","added_no_vehicle"],["All households","added_households"],["Per $10,000","per_10k"],["County floor","floor_pct"]]
+     const wins=goals.map(([label,key])=>[label,[...eligible].sort((x,y)=>y[key]-x[key]||y.added_no_vehicle-x.added_no_vehicle||x.cost_usd-y.cost_usd||x.plan.localeCompare(y.plan))[0]])
+     const best=wins[0][1], fair=wins[3][1]
+     return grid(["Maximize","Sites","Cost","Added, all","Added, no vehicle","No vehicle / $10k","Floor"],wins.map(([name,r])=>[name,r.plan,"$"+(+r.cost_usd).toLocaleString("en-US"),r.added_households,r.added_no_vehicle,r.per_10k?fixed(r.per_10k,1):"—",fixed(r.floor_pct,1)+"%"]))+
+       finding("The existing partners cover "+(+best.base_no_vehicle).toLocaleString("en-US")+" of 18,435 households without a vehicle under these assumptions.",
+         "Prioritizing the county floor gives up "+(best.added_no_vehicle-fair.added_no_vehicle).toLocaleString("en-US")+" additional no-vehicle households versus maximizing their total. This exercise measures potential reach only.")
+   },
+   checks:[
+     ["At 30 minutes during the day, how many new no-vehicle households do B and C cover together?","B adds 3,055 and C adds 1,707. Remove 98 repeated households.",4664,0],
+     ["How many new no-vehicle households does B reach per $10,000 at the daytime 30-minute cutoff?","Divide 3,055 by four funding units.",763.75,.01],
+     ["With $90,000 and 30 daytime minutes, how many new no-vehicle households are forgone by choosing A+E over A+C?","Subtract 4,991 from 5,608.",617,0]]
+ },
+ "EX-01":{
+   short:"Hospital simulation",heading:"Does a free bay have a worker to reset it?",
+   prompt:"Both models pay for the same shifts. The split model starts every reset immediately. The linked model queues resets for the workers on duty. Compare each plan on the same 40 simulated days.",
+   inputs:[["Demand",["usual","surge"]],["Time per reset",[15,10,20]," min"],["Payroll limit",[3600,3500,3400,3200]," USD"]],
+   render(t,[demand,minutes,cap]){
+     const rows=t.summary.filter(r=>r.demand===demand&&r.reset_min===minutes)
+     const rank=model=>rows.filter(r=>r.model===model&&+r.payroll_usd<=+cap).sort((a,b)=>a.wait_min-b.wait_min||a.payroll_usd-b.payroll_usd)[0]
+     const split=rank("split"),linked=rank("linked")
+     const replay=rows.find(r=>r.model==="linked"&&r.plan===split.plan)
+     const names={base:"Current team",bay:"Extra bay",intake:"Extra intake",reset:"Extra reset worker"}
+     const options=rows.filter(r=>r.model==="linked")
+     return grid(["Plan","Payroll","Split wait","Linked wait","Linked overrun","In budget"],options.map(r=>[
+       names[r.plan],"$"+r.payroll_usd,fixed(rows.find(x=>x.plan===r.plan&&x.model==="split").wait_min)+" min",fixed(r.wait_min)+" min",fixed(r.overrun_min)+" min",+r.payroll_usd<=+cap?"Yes":"No"]))+
+       finding("Split choice · "+names[split.plan]+". Linked choice · "+names[linked.plan]+".",
+         (split.plan===linked.plan?"Both models choose the same plan. ":"On the same roster rules, the linked choice saves "+fixed(replay.wait_min-linked.wait_min)+" min per visit. ")+
+         "The split choice exceeds its available reset workers on "+split.conflict_days+" of 40 days. Overrun measures time after minute 600 until every bay is ready. Extra hours are unpriced.")
+   },
+   checks:[
+     ["In the four-visit exercise, at which minute is the second bay ready with one worker?","Its reset starts at 16 and takes five minutes.",21,0],
+     ["What is tracked spending in USD for 28 visits with one extra bay?","Pay $3,600 in shifts plus $8 for each visit.",3824,0],
+     ["At usual demand, 15 minutes and $3,600, how many minutes per visit does the linked choice save in a linked replay?","Compare the extra bay with a second reset worker under the same worker constraint.",20.202811,.01]]
+ },
 }
 function fixed(v,n=2){return (+v).toFixed(n)}
 function finding(head,body){return '<div class="insight"><strong>'+head+'</strong><small>'+body+'</small></div>'}
@@ -101,9 +229,9 @@ function grid(headers,rows){
   const tr=(row,c)=>"<tr>"+row.map(x=>"<"+c+">"+x+"</"+c+">").join("")+"</tr>"
   return '<div class="scroll"><table>'+tr(headers,"th")+rows.map(r=>tr(r,"td")).join("")+"</table></div>"
 }
-function bars(title,labels,vals,unit,digits=2){
+function bars(title,labels,vals,unit,digits=2,highlightLow=false){
   const max=Math.max(...vals,1)
-  return '<strong>'+title+'</strong>'+vals.map((v,i)=>'<div class="bar"><span>'+labels[i]+'</span><div class="track"><div style="width:'+100*v/max+'%"></div></div><strong>'+fixed(v,digits)+unit+'</strong></div>').join("")
+  return '<strong>'+title+'</strong>'+vals.map((v,i)=>'<div class="bar"><span>'+labels[i]+'</span><div class="track"><div style="'+(highlightLow?"background:"+(+v===Math.min(...vals)?"#00796e":"#92a7ae")+";":"")+'width:'+100*v/max+'%"></div></div><strong>'+fixed(v,digits)+unit+'</strong></div>').join("")
 }
 function mapTracts(t,cut,wait){
   const pts=t.routes

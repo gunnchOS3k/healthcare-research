@@ -1,0 +1,708 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example.org/fhir/Provenance/lab-12",
+      "resource": {
+        "resourceType": "Provenance",
+        "id": "lab-12",
+        "recorded": "2026-01-01T18:07:10-06:00",
+        "target": [
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-012"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-011"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-010"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-009"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-008"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-007"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-006"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-005"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-004"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-003"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-002"
+          },
+          {
+            "reference": "https://example.org/fhir/Observation/lab-12-001"
+          }
+        ],
+        "agent": [
+          {
+            "who": {
+              "reference": "https://example.org/fhir/Device/sim-imu-01"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Device/sim-imu-01",
+      "resource": {
+        "resourceType": "Device",
+        "id": "sim-imu-01",
+        "status": "active",
+        "type": {
+          "text": "Simulated motion logger"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-012",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-012",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 55
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T18:06:00-06:00",
+          "end": "2026-01-01T18:06:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 14.0,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-011",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-011",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 59
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T18:05:00-06:00",
+          "end": "2026-01-01T18:05:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 16.4,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-010",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-010",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T18:04:00-06:00",
+          "end": "2026-01-01T18:04:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 0.0,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-009",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-009",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T18:03:00-06:00",
+          "end": "2026-01-01T18:03:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 5.0,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-008",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-008",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 55
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T18:02:00-06:00",
+          "end": "2026-01-01T18:02:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 10.6,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-007",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-007",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 0
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T18:01:00-06:00",
+          "end": "2026-01-01T18:01:59-06:00"
+        },
+        "dataAbsentReason": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+              "code": "unknown"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-006",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-006",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T18:00:00-06:00",
+          "end": "2026-01-01T18:00:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 7.5,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-005",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-005",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T17:59:00-06:00",
+          "end": "2026-01-01T17:59:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 9.0,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-004",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-004",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 40
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T17:58:00-06:00",
+          "end": "2026-01-01T17:58:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 11.7,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-003",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-003",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 57
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T17:57:00-06:00",
+          "end": "2026-01-01T17:57:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 18.0,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-002",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-002",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 59
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T17:56:00-06:00",
+          "end": "2026-01-01T17:56:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 14.2,
+          "unit": "deg/s"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Observation/lab-12-001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "lab-12-001",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "mean-absolute-gyro-x",
+              "system": "https://example.org/fhir/CodeSystem/lab-motion"
+            }
+          ]
+        },
+        "device": {
+          "reference": "https://example.org/fhir/Device/sim-imu-01"
+        },
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "received-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "code": "expected-packets",
+                  "system": "https://example.org/fhir/CodeSystem/lab-motion"
+                }
+              ]
+            },
+            "valueInteger": 60
+          }
+        ],
+        "effectivePeriod": {
+          "start": "2026-01-01T17:55:00-06:00",
+          "end": "2026-01-01T17:55:59-06:00"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "deg/s",
+          "value": 0.0,
+          "unit": "deg/s"
+        }
+      }
+    }
+  ]
+}

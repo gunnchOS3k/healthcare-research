@@ -15,14 +15,12 @@ from docx.shared import Inches, Pt, RGBColor
 ROOT=Path(__file__).resolve().parents[1]
 REMOTE="https://github.com/gunnchOS3k/healthcare-research/blob/main/projects/"
 FONT="Times New Roman"
+BYLINE="Jordan A. McGee and Edmund Gunn, Jr."
 SUBJECTS=["Patient flow and capacity","Capital and operating budgets","Overtime and staff exits",
-          "Quality improvement","Wearable data review","Transportation and household vehicles"]
-QUESTIONS=["When does the preferred investment in capacity change?",
-           "Which technology investment fits both spending limits?",
-           "How does changing the comparison population change the result?",
-           "Can a documentation target survive an accuracy audit?",
-           "How much delay does a less frequent review introduce?",
-           "What can a travel model show when the destinations are fictional?"]
+          "Quality improvement","Wearable data review","Transportation and household vehicles",
+          "Demand forecasting across service areas","Shift coverage and overtime",
+          "Inventory and supplier delays","Wearable data exchange",
+          "Community investment and overlapping service areas","Bay turnaround and payroll"]
 
 
 def element(tag, **attrs):
@@ -34,10 +32,10 @@ def element(tag, **attrs):
 
 def setup():
     d=Document()
-    d.core_properties.author=""
-    d.core_properties.last_modified_by=""
+    d.core_properties.author=BYLINE
+    d.core_properties.last_modified_by=BYLINE
     d.core_properties.title="Healthcare administration and informatics research drafts"
-    d.core_properties.comments="AI-assisted working manuscripts. Authorship unassigned."
+    d.core_properties.comments="AI-assisted working manuscripts. Bylines proposed. Independent review pending."
     sec=d.sections[0]
     sec.page_width=Inches(8.5)
     sec.page_height=Inches(11)
@@ -135,7 +133,7 @@ def table(d,lines,key):
             p=c.paragraphs[0]
             p.paragraph_format.space_after=Pt(0)
             p.paragraph_format.line_spacing=1
-            p.paragraph_format.keep_with_next=(i==0 or (len(rows)<=5 and i<len(rows)-1))
+            p.paragraph_format.keep_with_next=(i==0 or ((len(rows)<=5 or key=="SC-01") and i<len(rows)-1))
             if nums[j]:p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
             run=p.add_run(row[j].replace("**","").replace("`",""))
             run.font.size=Pt(10 if n>=5 else 11)
@@ -179,18 +177,21 @@ def export(path):
     with (ROOT/"registry"/"cases.csv").open(encoding="utf8") as f:cases=list(csv.DictReader(f))
     d=setup()
     d.add_paragraph("Healthcare administration and informatics",style="Title")
-    d.add_paragraph("Six working manuscripts for independent study").runs[0].bold=True
-    d.add_paragraph("Each paper starts with a decision and shows how the answer changes when an assumption changes. Select a title below to jump to its draft. Use the project ID to locate the original inputs, code, executive memo and learning exercises in the accompanying portfolio.")
-    for c,topic,q in zip(cases,SUBJECTS,QUESTIONS):
+    d.add_paragraph("Twelve working manuscripts for independent study").runs[0].bold=True
+    rich(d.add_paragraph(),"**Proposed authors** "+BYLINE,"")
+    d.add_paragraph("Select a title to jump to its draft. Each project folder contains the inputs, a walkthrough, an independent assignment, code and a decision memo.")
+    assert len(cases)==len(SUBJECTS)
+    for i,(c,topic) in enumerate(zip(cases,SUBJECTS)):
+        if i in (0,6):
+            d.add_heading("First six    /    Foundations" if i==0 else "Next six    /    Applied decisions",level=2)
         p=d.add_paragraph()
-        p.paragraph_format.keep_with_next=True
-        p.paragraph_format.space_before=Pt(6)
-        p.add_run(c["project"]+"   ").bold=True
+        p.paragraph_format.space_before=Pt(2)
+        p.add_run(c["project"]+"    ").bold=True
         link(p,topic,anchor=c["draft"])
-        d.add_paragraph(q)
+        p.add_run("    /    "+c["draft"])
     d.add_heading("Scope and credit",level=2)
-    d.add_paragraph("Five studies use fictional data. PH-01 combines public survey estimates with hypothetical travel scenarios. QI01 is a focused quality study under the G20 proposal. No independent reviewer experiment has taken place.")
-    d.add_paragraph("These AI-assisted drafts have no assigned human authors or institutional affiliations. They have not been peer reviewed or submitted. Record any original analysis, corrections and contributions separately. Internal links require access to the private repository.")
+    d.add_paragraph("Ten studies use fictional data. PH-01 and CP-02 combine public survey estimates with hypothetical travel or outreach scenarios. QI01 is a focused case under the G20 proposal. The wider reproduction study remains open.")
+    d.add_paragraph("These AI-assisted educational drafts await contribution verification, independent review and approval by both proposed authors. No submission or institutional endorsement is claimed. Project links require access to the private repository.")
     for i,c in enumerate(cases,1):paper(d,c,i)
     if path.exists():raise FileExistsError("Choose a new output name to preserve your edits.")
     d.save(path)

@@ -1,0 +1,8 @@
+{
+  "device_id": "sim-imu-01",
+  "session_id": "lab-12",
+  "start_utc": "2026-01-01T23:55:00Z",
+  "recorded_utc": "2026-01-02T00:07:10Z",
+  "minutes": 12,
+  "packets_per_minute": 60
+}

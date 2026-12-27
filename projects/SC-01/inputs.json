@@ -1,0 +1,18 @@
+{
+  "days": 60,
+  "runs": 100,
+  "seed": 34001,
+  "initial_units": 100,
+  "demand_low": 12,
+  "demand_high": 28,
+  "lot": 40,
+  "normal_days": 2,
+  "extra_days": 4,
+  "delay_probability": 0.25,
+  "supplier_a_usd": 10,
+  "supplier_b_usd": 11,
+  "holding_cents_per_unit_day": 4,
+  "points": [30, 50, 70, 90, 110],
+  "budgets_usd": [11000, 12000, 13000],
+  "minimum_fill_pct": [95, 98, 99]
+}

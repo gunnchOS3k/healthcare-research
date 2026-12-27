@@ -1,6 +1,6 @@
 # Research catalog
 
-Browse [120 projects in 24 programs](projects.csv), [50 possible papers in seven series](manuscripts.csv) and [proposed designs for each paper](study_designs.csv). [Six study packages](cases.csv) connect each reference project to a working draft, raw inputs and interactive results. QI01 is a component of the proposed G20 paper. It does not add a 51st candidate. The catalog retains broad working titles while individual drafts narrow their claims to the available evidence.
+Browse [120 projects in 24 programs](projects.csv), [50 possible papers in seven series](manuscripts.csv) and [proposed designs for each paper](study_designs.csv). [Twelve study packages](cases.csv) connect each reference project to a working draft, raw inputs and interactive results. QI01 is a component of the proposed G20 paper. It does not add a 51st candidate. The catalog retains broad working titles while individual drafts narrow their claims to the available evidence.
 
 Filter projects by `priority` for a starting sequence or by `flagship` to explore one area.
 
@@ -14,6 +14,12 @@ Filter projects by `priority` for a starting sequence or by `flagship` to explor
 | 4 | [HQ-05](../projects/HQ-05/) | QI01 under G20 | Which checklist meets both the completion and time targets? |
 | 5 | [DH-01](../projects/DH-01/) | F01 | How many reviews does batching save, and how long must reviewers wait? |
 | 6 | [PH-01](../projects/PH-01/) | D02 | Where are households less likely to have a vehicle, and what can that tell us about access? |
+| 7 | [AI-01](../projects/AI-01/) | B05 | Which forecast misses demand in small service areas? |
+| 8 | [HW-02](../projects/HW-02/) | G03 | When should shifts overlap at the same scheduled pay? |
+| 9 | [SC-01](../projects/SC-01/) | G01 | Which reorder rule holds up when both suppliers run late? |
+| 10 | [HI-05](../projects/HI-05/) | B02 | Can a receiver distinguish missing data from a measured zero? |
+| 11 | [CP-02](../projects/CP-02/) | G09 | Which partnership adds the most reach after removing overlap? |
+| 12 | [EX-01](../projects/EX-01/) | A01 | Does the capacity choice change when bays share a turnaround crew? |
 
 DH-01 can branch into **WR-01** to characterize the motion signal and **HI-05** to study information exchange. These are separate projects. The reference study can run with supplied synthetic observations.
 
@@ -27,7 +33,7 @@ The tables use UTF-8 CSVs. Import identifiers as text to preserve leading zeros.
 - **Study designs.** Join `study_designs.csv` to `manuscripts.csv` by `id`. Each row proposes a comparison (`design`), required inputs (`data_needed`) and one risk to interpretation (`main_threat`). Verify permissions, data availability and feasibility before proceeding. Some designs extend beyond current evidence. D02 uses modeled routes to fictional hubs. An empirical extension needs verified transit schedules and actual service locations.
 - **Possible mergers.** `overlap_ids` lists related paper IDs separated by pipes. Links run in both directions. A blank field leaves overlap open for review. Compare the question, evidence and audience before treating two papers as separate contributions. A04 and G14, for example, may fit one study if the second adds only a cost calculation to the first.
 - **Progress.** Project `technical_status` distinguishes a plan (`planned`), a limited exercise (`pilot`) and a worked model (`reference`). Manuscript `manuscript_status` distinguishes a proposed topic (`candidate`), a study plan (`protocol`) and an early text (`working draft`).
-- **Accountability.** Track `review_status` and `release_status` independently. Entries start `unreviewed` and `private`. Paper `authorship_status` starts `unassigned`. Change each only with separately documented evidence. Personal learning records stay outside these tables.
+- **Accountability.** Track `review_status` and `release_status` independently. Entries start `unreviewed` and `private`. The `proposed_authors` column records the requested byline in order. The `authorship_status` field distinguishes an unassigned proposal from a proposed byline. For G20 it applies only to QI01. Confirm contributions and obtain author approval before marking authorship final. Personal learning records stay outside these tables.
 
 | Flagship filter | Proposed home | Program prefixes |
 | --- | --- | --- |

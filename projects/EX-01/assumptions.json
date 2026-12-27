@@ -1,0 +1,11 @@
+{
+  "roles": {
+    "intake": {"count": 2, "shift_usd": 300},
+    "bay": {"count": 6, "shift_usd": 400},
+    "reset": {"count": 1, "shift_usd": 200}
+  },
+  "payroll_cap_usd": 3600,
+  "kit_usd": 8,
+  "planned_end_min": 600,
+  "reset_minutes": [10, 15, 20]
+}

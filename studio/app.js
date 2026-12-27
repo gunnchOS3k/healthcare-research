@@ -8,7 +8,8 @@ const prompts = [
   "Check whether the apparent relationship between overtime and exits survives a unit-by-unit comparison.",
   "Decide which checklist improves completeness without adding too much work.",
   "Choose how often to review an incomplete stream of synthetic motion data.",
-  "Read public Census estimates and identify what they cannot tell you about reaching care."
+  "Read public Census estimates and identify what they cannot tell you about reaching care.",
+  ...DATA.manifest.slice(6).map(c=>labs[c.project].prompt)
 ]
 const stages = ["Interested","1 · Explored","2 · Explained","3 · Reproduced","4 · Rebuilt with guidance","5 · Rebuilt independently","6 · Extended","7 · Designed and defended"]
 const titles = {README:"Project setup and data dictionary",memo:"Executive decision memo",learn:"Step-by-step learning guide",challenge:"Independent rebuild assignment",answers:"Worked answers and troubleshooting",practice:"Additional practice",protocol:"Original protocol","A05-protocol":"Original protocol"}
@@ -18,7 +19,16 @@ for (const c of DATA.manifest) {
   protocols[c.series_entry]=[c.project,c.draft]
   const b=document.createElement("button")
   b.dataset.open=c.project;b.textContent=labs[c.project].short
-  $("jump").append(b)
+  $(+index.get(c.project).priority<=6?"basics":"advanced").append(b)
+}
+for (const [i,id] of ["basics","advanced"].entries()){
+  const button=document.createElement("button")
+  button.className="practice"
+  button.textContent="Practice ZIP ↓"
+  button.title="All six assignments and inputs without solutions"
+  button.setAttribute("aria-label","Download practice files for the "+(i?"next":"first")+" six labs without solutions")
+  button.onclick=()=>download(i?"Healthcare-07-12.zip":"Healthcare-01-06.zip",Uint8Array.from(atob(DATA.practice[i]),c=>c.charCodeAt(0)),"application/zip")
+  $(id).append(button)
 }
 const storageKey="healthcareResearch.entries.v1"
 let entries={}, persisted=true, page="start", selected=null, dirty=false
@@ -77,7 +87,7 @@ function filter(){
   const query=$("search").value.trim().toLowerCase()
   const list=DATA[page].filter(p=>(!$("group").value||groupOf(p)===$("group").value)&&
     (!$("status").value||statusOf(p)===$("status").value)&&
-    [p.id,p.title,p.description,p.question,p.project_ids,p.artifact,p.flagship,groupOf(p)].join(" ").toLowerCase().includes(query))
+    [p.id,p.title,p.description,p.question,p.project_ids,p.artifact,p.flagship,groupOf(p),p.proposed_authors].join(" ").toLowerCase().includes(query))
   $("results").replaceChildren(...list.map(p=>row(p,p.question)))
   $("matches").textContent=list.length+" of "+DATA[page].length+(list.length?" shown":" shown. Clear the search or change filters.")
 }
@@ -96,7 +106,7 @@ function show(next){
     const projects=next==="projects"
     $("heading").textContent=projects?"Project library":"Manuscript ideas"
     $("category").textContent=projects?"120 projects · 24 programs":"50 proposals · 7 series"
-    $("hint").textContent=projects?"Choose a decision you would enjoy explaining. Six labs include simulations, learning guides and independent assignments. The other 114 projects are plans.":"Five entries have working drafts. G20 includes a focused quality case draft, QI01. All are unreviewed, with no authors assigned."
+    $("hint").textContent=projects?"Choose a decision you would enjoy explaining. Twelve labs include interactive experiments, learning guides and independent assignments. The other 108 projects are plans.":"Eleven entries have working drafts. G20 also includes the QI01 case study. All twelve drafts are unreviewed. Proposed authors are Jordan A. McGee and Edmund Gunn, Jr."
     $("search").value=""
     for(const [id,func,title] of [["group",groupOf,projects?"All programs":"All series"],["status",statusOf,"All stages"]]){
       $(id).replaceChildren(new Option(title,""),...[...new Set(DATA[next].map(func))].map(v=>new Option(v,v)))
@@ -145,7 +155,7 @@ function openCase(id,write=false){
   const project=!!p.program
   const d=DATA.designs.find(r=>r.id===id)
   const fields=project?(p.priority?[]:[["Proposed output",p.artifact],["Program",p.program]]):
-    [["Proposed design",d.design],["Evidence needed",d.data_needed],["Main limitation",d.main_threat],["Check for overlap",d.overlap_ids.replaceAll("|",", ")]]
+    [[id==="G20"?"Proposed authors for QI01":"Proposed authors",p.proposed_authors],["Proposed design",d.design],["Evidence needed",d.data_needed],["Main limitation",d.main_threat],["Check for overlap",d.overlap_ids.replaceAll("|",", ")]]
   for(const [label,val] of fields){
     if(!val)continue
     const line=document.createElement("p"),strong=document.createElement("strong")

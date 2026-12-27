@@ -18,13 +18,15 @@ If you prefer population health, start with PH-01 and compare count-based versus
 | Direction | First pairing | Show the reviewer | Question to rehearse |
 | --- | --- | --- | --- |
 | Administration or fellowship | HA-01 + HF-01 | One-page recommendation, cost threshold and an alternative | What would you cut if the budget changed? |
-| Quality or operations | HQ-05 + HA-04 | Process map and measures over time | Could faster processing hide a new problem? |
-| Analytics or research | HW-01 + HI-03 | Reproducible comparison and a missing-data sensitivity check | Why did the apparent relationship reverse? |
+| Quality or operations | HQ-05 + HW-02 | Process map and measures over time | Could faster processing hide a new problem? |
+| Analytics or research | HW-01 + AI-01 | Reproducible comparison and a missing-data sensitivity check | Why did the apparent relationship reverse? |
 | Informatics or digital implementation | DH-01 + HI-05 | Data dictionary, review rule and exception-handling diagram | What should happen when a reading is absent? |
-| Community health or policy | PH-01 + CP-01 | Public-data brief and uncertainty note | Whose circumstances disappear in a county average? |
-| Strategy or consulting | HF-01 + HS-02 | Alternatives, assumptions, stakeholder map and decision criteria | Which assumption changes the recommendation first? |
+| Community health or policy | PH-01 + CP-02 | Public-data brief and uncertainty note | Whose circumstances disappear in a county average? |
+| Strategy or consulting | HF-01 + SC-01 | Alternatives, assumptions, stakeholder map and decision criteria | Which assumption changes the recommendation first? |
 
-Some second projects are proposals. Choose a narrow part to build. For a placement, ask a supervisor about a permitted process-improvement assignment with a defined decision owner and feedback date. Keep organizational materials in approved systems. Seek permission before describing any placement work externally.
+For a capstone, pair HA-01 with EX-01. Explain why a financially balanced plan could assign one worker two simultaneous tasks. Show one timestamp and a corrected decision.
+
+Choose a narrow part to build. For a placement, ask a supervisor about a permitted process-improvement assignment with a defined decision owner and feedback date. Keep organizational materials in approved systems. Seek permission before describing any placement work externally.
 
 ## One fellowship example
 

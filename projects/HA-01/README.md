@@ -11,7 +11,7 @@
 
 New to simulations? Start with the [rebuild guide](learn.md), [blank challenge](challenge.md) and [answer key](answers.md). Work on a copy of [the starter](starter.py) with [the arrival file](results/visits.csv) next to it.
 
-All inputs are invented. This AI-assisted reference exercise contains no patient, employee or hospital records. The work is unvalidated and has no assigned human authorship. Keep any personal analysis and evidence of independent work separate.
+All inputs are invented. This AI-assisted reference exercise contains no patient, employee or hospital records. The work is unvalidated and the proposed byline still requires review. Keep any personal analysis and evidence of independent work separate.
 
 ## First comparison
 

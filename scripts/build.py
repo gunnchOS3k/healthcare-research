@@ -3,7 +3,7 @@ from pathlib import Path
 import csv
 import json
 import re
-from kits import package
+from kits import package, study_set
 from html import escape
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -85,7 +85,8 @@ def build():
         cases[key]={name:article(base/(name+".md"),files) for name in docs if (ROOT/base/(name+".md")).is_file()}
         packs[key]=[package(case),package(case,True)]
         charts[key]={name:records(base/"results"/(name+".csv")) for name in case["charts"].split("|")}
-    data = dict(manifest=manifest, packs=packs, charts=charts, downloads=files, sources=records("registry/sources.csv"),
+    practice = [study_set(manifest[i:i+6], i) for i in range(0, len(manifest), 6)]
+    data = dict(manifest=manifest, practice=practice, packs=packs, charts=charts, downloads=files, sources=records("registry/sources.csv"),
                 projects=projects, papers=records("registry/manuscripts.csv"),
                 learn=article(Path("LEARN.md"), files), career=article(Path("docs/career.md"), files),
                 template=article(Path("docs/case-template.md"), files),

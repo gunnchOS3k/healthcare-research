@@ -1,0 +1,7 @@
+demand,reset_min,split_pick,linked_pick,saved_min,paired_se,lower_days,higher_days
+usual,10,bay,bay,0.000000,0.000000,0,0
+usual,15,bay,reset,20.202811,2.369451,38,2
+usual,20,bay,reset,69.239705,5.088372,40,0
+surge,10,bay,bay,0.000000,0.000000,0,0
+surge,15,bay,reset,35.590889,2.751586,40,0
+surge,20,bay,reset,106.514124,5.603336,40,0

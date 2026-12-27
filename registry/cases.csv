@@ -5,3 +5,9 @@ HW-01,A04,A04,Unit standardization and nonresponse bounds,cohorts.csv,exit_grid
 HQ-05,G20,QI01,Checklist audit companion study for G20,weeks.csv|audit.csv,phases
 DH-01,F01,F01,Review workload and detection lag,windows.csv,summary
 PH-01,D02,D02,Vehicle availability and hypothetical travel,households.csv|sizes.csv|tracts.csv,areas|routes|hubs|scenarios
+AI-01,B05,B05,Rolling next-day forecasts across four fictional service areas,demand.csv,summary|windows
+HW-02,G03,G03,Fixed-payroll shift coverage and queue spillover,arrivals.csv|rosters.csv,summary|coverage
+SC-01,G01,G01,Reorder and sourcing decisions under delay shocks,inputs.json,policies
+HI-05,B02,B02,Synthetic FHIR R4 motion exchange and error checks,windows.csv|session.json,roundtrip|mutations
+CP-02,G09,G09,Community investment under overlapping catchments,tracts.csv|partners.csv,plans
+EX-01,A01,A01,Shared resource simulation with a visit and payroll audit,arrivals.csv|assumptions.json,summary|decisions

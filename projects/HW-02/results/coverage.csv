@@ -1,0 +1,577 @@
+department,scenario,roster,role,hour,staff,slots,mean_new,mean_gap_hours,mean_waiting
+West,base,early,RN,1,2,8,3.285714,0.000000,0.000000
+West,base,early,RN,2,2,8,3.714286,0.000000,0.000000
+West,base,early,RN,3,2,8,5.285714,0.000000,0.000000
+West,base,early,RN,4,2,8,6.071429,0.000000,0.000000
+West,base,early,RN,5,1,4,7.428571,0.857143,3.428571
+West,base,early,RN,6,1,4,8.500000,1.125000,7.928571
+West,base,early,RN,7,1,4,8.357143,1.089286,12.285714
+West,base,early,RN,8,1,4,6.214286,0.553571,14.500000
+West,base,early,RN,9,1,4,4.000000,0.071429,14.500000
+West,base,early,RN,10,1,4,4.214286,0.089286,14.714286
+West,base,early,RN,11,1,4,3.071429,0.000000,13.785714
+West,base,early,RN,12,1,4,1.928571,0.000000,11.714286
+West,base,early,PCT,1,2,8,4.357143,0.000000,0.000000
+West,base,early,PCT,2,2,8,3.857143,0.000000,0.000000
+West,base,early,PCT,3,2,8,3.571429,0.000000,0.000000
+West,base,early,PCT,4,2,8,4.642857,0.000000,0.000000
+West,base,early,PCT,5,2,8,5.214286,0.000000,0.000000
+West,base,early,PCT,6,2,8,6.071429,0.000000,0.000000
+West,base,early,PCT,7,2,8,5.142857,0.000000,0.000000
+West,base,early,PCT,8,2,8,4.928571,0.000000,0.000000
+West,base,early,PCT,9,1,4,5.071429,0.267857,1.071429
+West,base,early,PCT,10,1,4,4.285714,0.107143,1.428571
+West,base,early,PCT,11,1,4,3.928571,0.089286,1.428571
+West,base,early,PCT,12,1,4,3.357143,0.000000,1.000000
+West,base,middle,RN,1,1,4,3.285714,0.000000,0.000000
+West,base,middle,RN,2,1,4,3.714286,0.071429,0.285714
+West,base,middle,RN,3,1,4,5.285714,0.321429,1.571429
+West,base,middle,RN,4,1,4,6.071429,0.517857,3.642857
+West,base,middle,RN,5,2,8,7.428571,0.000000,3.071429
+West,base,middle,RN,6,2,8,8.500000,0.142857,3.571429
+West,base,middle,RN,7,2,8,8.357143,0.142857,3.928571
+West,base,middle,RN,8,2,8,6.214286,0.000000,2.357143
+West,base,middle,RN,9,1,4,4.000000,0.071429,2.500000
+West,base,middle,RN,10,1,4,4.214286,0.089286,2.714286
+West,base,middle,RN,11,1,4,3.071429,0.000000,2.000000
+West,base,middle,RN,12,1,4,1.928571,0.000000,1.071429
+West,base,middle,PCT,1,1,4,4.357143,0.107143,0.428571
+West,base,middle,PCT,2,1,4,3.857143,0.053571,0.428571
+West,base,middle,PCT,3,2,8,3.571429,0.000000,0.000000
+West,base,middle,PCT,4,2,8,4.642857,0.000000,0.000000
+West,base,middle,PCT,5,2,8,5.214286,0.000000,0.000000
+West,base,middle,PCT,6,2,8,6.071429,0.000000,0.000000
+West,base,middle,PCT,7,2,8,5.142857,0.000000,0.000000
+West,base,middle,PCT,8,2,8,4.928571,0.000000,0.000000
+West,base,middle,PCT,9,2,8,5.071429,0.000000,0.000000
+West,base,middle,PCT,10,2,8,4.285714,0.000000,0.000000
+West,base,middle,PCT,11,1,4,3.928571,0.089286,0.357143
+West,base,middle,PCT,12,1,4,3.357143,0.000000,0.214286
+West,base,late,RN,1,1,4,3.285714,0.000000,0.000000
+West,base,late,RN,2,1,4,3.714286,0.071429,0.285714
+West,base,late,RN,3,1,4,5.285714,0.321429,1.571429
+West,base,late,RN,4,1,4,6.071429,0.517857,3.642857
+West,base,late,RN,5,1,4,7.428571,0.857143,7.071429
+West,base,late,RN,6,1,4,8.500000,1.125000,11.571429
+West,base,late,RN,7,1,4,8.357143,1.089286,15.928571
+West,base,late,RN,8,1,4,6.214286,0.553571,18.142857
+West,base,late,RN,9,2,8,4.000000,0.000000,14.142857
+West,base,late,RN,10,2,8,4.214286,0.000000,10.357143
+West,base,late,RN,11,2,8,3.071429,0.000000,5.428571
+West,base,late,RN,12,2,8,1.928571,0.000000,1.071429
+West,base,late,PCT,1,1,4,4.357143,0.107143,0.428571
+West,base,late,PCT,2,1,4,3.857143,0.053571,0.428571
+West,base,late,PCT,3,1,4,3.571429,0.035714,0.428571
+West,base,late,PCT,4,1,4,4.642857,0.160714,1.071429
+West,base,late,PCT,5,2,8,5.214286,0.000000,0.071429
+West,base,late,PCT,6,2,8,6.071429,0.000000,0.000000
+West,base,late,PCT,7,2,8,5.142857,0.000000,0.000000
+West,base,late,PCT,8,2,8,4.928571,0.000000,0.000000
+West,base,late,PCT,9,2,8,5.071429,0.000000,0.000000
+West,base,late,PCT,10,2,8,4.285714,0.000000,0.000000
+West,base,late,PCT,11,2,8,3.928571,0.000000,0.000000
+West,base,late,PCT,12,2,8,3.357143,0.000000,0.000000
+West,base,split,RN,1,1,4,3.285714,0.000000,0.000000
+West,base,split,RN,2,1,4,3.714286,0.071429,0.285714
+West,base,split,RN,3,1,4,5.285714,0.321429,1.571429
+West,base,split,RN,4,1,4,6.071429,0.517857,3.642857
+West,base,split,RN,5,1,4,7.428571,0.857143,7.071429
+West,base,split,RN,6,1,4,8.500000,1.125000,11.571429
+West,base,split,RN,7,2,8,8.357143,0.142857,11.928571
+West,base,split,RN,8,2,8,6.214286,0.000000,10.142857
+West,base,split,RN,9,2,8,4.000000,0.000000,6.142857
+West,base,split,RN,10,2,8,4.214286,0.000000,2.642857
+West,base,split,RN,11,1,4,3.071429,0.000000,1.928571
+West,base,split,RN,12,1,4,1.928571,0.000000,1.071429
+West,base,split,PCT,1,2,8,4.357143,0.000000,0.000000
+West,base,split,PCT,2,2,8,3.857143,0.000000,0.000000
+West,base,split,PCT,3,2,8,3.571429,0.000000,0.000000
+West,base,split,PCT,4,2,8,4.642857,0.000000,0.000000
+West,base,split,PCT,5,1,4,5.214286,0.303571,1.214286
+West,base,split,PCT,6,1,4,6.071429,0.517857,3.285714
+West,base,split,PCT,7,1,4,5.142857,0.285714,4.428571
+West,base,split,PCT,8,1,4,4.928571,0.232143,5.357143
+West,base,split,PCT,9,2,8,5.071429,0.000000,2.642857
+West,base,split,PCT,10,2,8,4.285714,0.000000,0.571429
+West,base,split,PCT,11,2,8,3.928571,0.000000,0.000000
+West,base,split,PCT,12,2,8,3.357143,0.000000,0.000000
+West,base,RN focus,RN,1,1,4,3.285714,0.000000,0.000000
+West,base,RN focus,RN,2,1,4,3.714286,0.071429,0.285714
+West,base,RN focus,RN,3,2,8,5.285714,0.000000,0.000000
+West,base,RN focus,RN,4,2,8,6.071429,0.000000,0.000000
+West,base,RN focus,RN,5,2,8,7.428571,0.000000,0.000000
+West,base,RN focus,RN,6,2,8,8.500000,0.142857,0.571429
+West,base,RN focus,RN,7,2,8,8.357143,0.142857,1.000000
+West,base,RN focus,RN,8,2,8,6.214286,0.000000,0.285714
+West,base,RN focus,RN,9,2,8,4.000000,0.000000,0.000000
+West,base,RN focus,RN,10,2,8,4.214286,0.000000,0.000000
+West,base,RN focus,RN,11,1,4,3.071429,0.000000,0.000000
+West,base,RN focus,RN,12,1,4,1.928571,0.000000,0.000000
+West,base,RN focus,PCT,1,1,4,4.357143,0.107143,0.428571
+West,base,RN focus,PCT,2,1,4,3.857143,0.053571,0.428571
+West,base,RN focus,PCT,3,1,4,3.571429,0.035714,0.428571
+West,base,RN focus,PCT,4,1,4,4.642857,0.160714,1.071429
+West,base,RN focus,PCT,5,1,4,5.214286,0.303571,2.285714
+West,base,RN focus,PCT,6,1,4,6.071429,0.517857,4.357143
+West,base,RN focus,PCT,7,1,4,5.142857,0.285714,5.500000
+West,base,RN focus,PCT,8,1,4,4.928571,0.232143,6.428571
+West,base,RN focus,PCT,9,1,4,5.071429,0.267857,7.500000
+West,base,RN focus,PCT,10,1,4,4.285714,0.107143,7.785714
+West,base,RN focus,PCT,11,1,4,3.928571,0.089286,7.714286
+West,base,RN focus,PCT,12,1,4,3.357143,0.000000,7.071429
+West,base,PCT focus,RN,1,1,4,3.285714,0.000000,0.000000
+West,base,PCT focus,RN,2,1,4,3.714286,0.071429,0.285714
+West,base,PCT focus,RN,3,1,4,5.285714,0.321429,1.571429
+West,base,PCT focus,RN,4,1,4,6.071429,0.517857,3.642857
+West,base,PCT focus,RN,5,1,4,7.428571,0.857143,7.071429
+West,base,PCT focus,RN,6,1,4,8.500000,1.125000,11.571429
+West,base,PCT focus,RN,7,1,4,8.357143,1.089286,15.928571
+West,base,PCT focus,RN,8,1,4,6.214286,0.553571,18.142857
+West,base,PCT focus,RN,9,1,4,4.000000,0.071429,18.142857
+West,base,PCT focus,RN,10,1,4,4.214286,0.089286,18.357143
+West,base,PCT focus,RN,11,1,4,3.071429,0.000000,17.428571
+West,base,PCT focus,RN,12,1,4,1.928571,0.000000,15.357143
+West,base,PCT focus,PCT,1,2,8,4.357143,0.000000,0.000000
+West,base,PCT focus,PCT,2,2,8,3.857143,0.000000,0.000000
+West,base,PCT focus,PCT,3,2,8,3.571429,0.000000,0.000000
+West,base,PCT focus,PCT,4,2,8,4.642857,0.000000,0.000000
+West,base,PCT focus,PCT,5,3,12,5.214286,0.000000,0.000000
+West,base,PCT focus,PCT,6,3,12,6.071429,0.000000,0.000000
+West,base,PCT focus,PCT,7,3,12,5.142857,0.000000,0.000000
+West,base,PCT focus,PCT,8,3,12,4.928571,0.000000,0.000000
+West,base,PCT focus,PCT,9,2,8,5.071429,0.000000,0.000000
+West,base,PCT focus,PCT,10,2,8,4.285714,0.000000,0.000000
+West,base,PCT focus,PCT,11,2,8,3.928571,0.000000,0.000000
+West,base,PCT focus,PCT,12,2,8,3.357143,0.000000,0.000000
+West,late wave,early,RN,1,2,8,3.285714,0.000000,0.000000
+West,late wave,early,RN,2,2,8,3.714286,0.000000,0.000000
+West,late wave,early,RN,3,2,8,5.285714,0.000000,0.000000
+West,late wave,early,RN,4,2,8,6.071429,0.000000,0.000000
+West,late wave,early,RN,5,1,4,7.428571,0.857143,3.428571
+West,late wave,early,RN,6,1,4,8.500000,1.125000,7.928571
+West,late wave,early,RN,7,1,4,8.357143,1.089286,12.285714
+West,late wave,early,RN,8,1,4,6.214286,0.553571,14.500000
+West,late wave,early,RN,9,1,4,4.000000,0.071429,14.500000
+West,late wave,early,RN,10,1,4,4.214286,0.089286,14.714286
+West,late wave,early,RN,11,1,4,5.071429,0.267857,15.785714
+West,late wave,early,RN,12,1,4,3.928571,0.071429,15.714286
+West,late wave,early,PCT,1,2,8,4.357143,0.000000,0.000000
+West,late wave,early,PCT,2,2,8,3.857143,0.000000,0.000000
+West,late wave,early,PCT,3,2,8,3.571429,0.000000,0.000000
+West,late wave,early,PCT,4,2,8,4.642857,0.000000,0.000000
+West,late wave,early,PCT,5,2,8,5.214286,0.000000,0.000000
+West,late wave,early,PCT,6,2,8,6.071429,0.000000,0.000000
+West,late wave,early,PCT,7,2,8,5.142857,0.000000,0.000000
+West,late wave,early,PCT,8,2,8,4.928571,0.000000,0.000000
+West,late wave,early,PCT,9,1,4,5.071429,0.267857,1.071429
+West,late wave,early,PCT,10,1,4,4.285714,0.107143,1.428571
+West,late wave,early,PCT,11,1,4,5.928571,0.482143,3.357143
+West,late wave,early,PCT,12,1,4,5.357143,0.339286,4.714286
+West,late wave,middle,RN,1,1,4,3.285714,0.000000,0.000000
+West,late wave,middle,RN,2,1,4,3.714286,0.071429,0.285714
+West,late wave,middle,RN,3,1,4,5.285714,0.321429,1.571429
+West,late wave,middle,RN,4,1,4,6.071429,0.517857,3.642857
+West,late wave,middle,RN,5,2,8,7.428571,0.000000,3.071429
+West,late wave,middle,RN,6,2,8,8.500000,0.142857,3.571429
+West,late wave,middle,RN,7,2,8,8.357143,0.142857,3.928571
+West,late wave,middle,RN,8,2,8,6.214286,0.000000,2.357143
+West,late wave,middle,RN,9,1,4,4.000000,0.071429,2.500000
+West,late wave,middle,RN,10,1,4,4.214286,0.089286,2.714286
+West,late wave,middle,RN,11,1,4,5.071429,0.267857,3.785714
+West,late wave,middle,RN,12,1,4,3.928571,0.071429,3.714286
+West,late wave,middle,PCT,1,1,4,4.357143,0.107143,0.428571
+West,late wave,middle,PCT,2,1,4,3.857143,0.053571,0.428571
+West,late wave,middle,PCT,3,2,8,3.571429,0.000000,0.000000
+West,late wave,middle,PCT,4,2,8,4.642857,0.000000,0.000000
+West,late wave,middle,PCT,5,2,8,5.214286,0.000000,0.000000
+West,late wave,middle,PCT,6,2,8,6.071429,0.000000,0.000000
+West,late wave,middle,PCT,7,2,8,5.142857,0.000000,0.000000
+West,late wave,middle,PCT,8,2,8,4.928571,0.000000,0.000000
+West,late wave,middle,PCT,9,2,8,5.071429,0.000000,0.000000
+West,late wave,middle,PCT,10,2,8,4.285714,0.000000,0.000000
+West,late wave,middle,PCT,11,1,4,5.928571,0.482143,1.928571
+West,late wave,middle,PCT,12,1,4,5.357143,0.339286,3.285714
+West,late wave,late,RN,1,1,4,3.285714,0.000000,0.000000
+West,late wave,late,RN,2,1,4,3.714286,0.071429,0.285714
+West,late wave,late,RN,3,1,4,5.285714,0.321429,1.571429
+West,late wave,late,RN,4,1,4,6.071429,0.517857,3.642857
+West,late wave,late,RN,5,1,4,7.428571,0.857143,7.071429
+West,late wave,late,RN,6,1,4,8.500000,1.125000,11.571429
+West,late wave,late,RN,7,1,4,8.357143,1.089286,15.928571
+West,late wave,late,RN,8,1,4,6.214286,0.553571,18.142857
+West,late wave,late,RN,9,2,8,4.000000,0.000000,14.142857
+West,late wave,late,RN,10,2,8,4.214286,0.000000,10.357143
+West,late wave,late,RN,11,2,8,5.071429,0.000000,7.428571
+West,late wave,late,RN,12,2,8,3.928571,0.000000,3.571429
+West,late wave,late,PCT,1,1,4,4.357143,0.107143,0.428571
+West,late wave,late,PCT,2,1,4,3.857143,0.053571,0.428571
+West,late wave,late,PCT,3,1,4,3.571429,0.035714,0.428571
+West,late wave,late,PCT,4,1,4,4.642857,0.160714,1.071429
+West,late wave,late,PCT,5,2,8,5.214286,0.000000,0.071429
+West,late wave,late,PCT,6,2,8,6.071429,0.000000,0.000000
+West,late wave,late,PCT,7,2,8,5.142857,0.000000,0.000000
+West,late wave,late,PCT,8,2,8,4.928571,0.000000,0.000000
+West,late wave,late,PCT,9,2,8,5.071429,0.000000,0.000000
+West,late wave,late,PCT,10,2,8,4.285714,0.000000,0.000000
+West,late wave,late,PCT,11,2,8,5.928571,0.000000,0.000000
+West,late wave,late,PCT,12,2,8,5.357143,0.000000,0.000000
+West,late wave,split,RN,1,1,4,3.285714,0.000000,0.000000
+West,late wave,split,RN,2,1,4,3.714286,0.071429,0.285714
+West,late wave,split,RN,3,1,4,5.285714,0.321429,1.571429
+West,late wave,split,RN,4,1,4,6.071429,0.517857,3.642857
+West,late wave,split,RN,5,1,4,7.428571,0.857143,7.071429
+West,late wave,split,RN,6,1,4,8.500000,1.125000,11.571429
+West,late wave,split,RN,7,2,8,8.357143,0.142857,11.928571
+West,late wave,split,RN,8,2,8,6.214286,0.000000,10.142857
+West,late wave,split,RN,9,2,8,4.000000,0.000000,6.142857
+West,late wave,split,RN,10,2,8,4.214286,0.000000,2.642857
+West,late wave,split,RN,11,1,4,5.071429,0.267857,3.714286
+West,late wave,split,RN,12,1,4,3.928571,0.071429,3.642857
+West,late wave,split,PCT,1,2,8,4.357143,0.000000,0.000000
+West,late wave,split,PCT,2,2,8,3.857143,0.000000,0.000000
+West,late wave,split,PCT,3,2,8,3.571429,0.000000,0.000000
+West,late wave,split,PCT,4,2,8,4.642857,0.000000,0.000000
+West,late wave,split,PCT,5,1,4,5.214286,0.303571,1.214286
+West,late wave,split,PCT,6,1,4,6.071429,0.517857,3.285714
+West,late wave,split,PCT,7,1,4,5.142857,0.285714,4.428571
+West,late wave,split,PCT,8,1,4,4.928571,0.232143,5.357143
+West,late wave,split,PCT,9,2,8,5.071429,0.000000,2.642857
+West,late wave,split,PCT,10,2,8,4.285714,0.000000,0.571429
+West,late wave,split,PCT,11,2,8,5.928571,0.000000,0.071429
+West,late wave,split,PCT,12,2,8,5.357143,0.000000,0.000000
+West,late wave,RN focus,RN,1,1,4,3.285714,0.000000,0.000000
+West,late wave,RN focus,RN,2,1,4,3.714286,0.071429,0.285714
+West,late wave,RN focus,RN,3,2,8,5.285714,0.000000,0.000000
+West,late wave,RN focus,RN,4,2,8,6.071429,0.000000,0.000000
+West,late wave,RN focus,RN,5,2,8,7.428571,0.000000,0.000000
+West,late wave,RN focus,RN,6,2,8,8.500000,0.142857,0.571429
+West,late wave,RN focus,RN,7,2,8,8.357143,0.142857,1.000000
+West,late wave,RN focus,RN,8,2,8,6.214286,0.000000,0.285714
+West,late wave,RN focus,RN,9,2,8,4.000000,0.000000,0.000000
+West,late wave,RN focus,RN,10,2,8,4.214286,0.000000,0.000000
+West,late wave,RN focus,RN,11,1,4,5.071429,0.267857,1.071429
+West,late wave,RN focus,RN,12,1,4,3.928571,0.071429,1.071429
+West,late wave,RN focus,PCT,1,1,4,4.357143,0.107143,0.428571
+West,late wave,RN focus,PCT,2,1,4,3.857143,0.053571,0.428571
+West,late wave,RN focus,PCT,3,1,4,3.571429,0.035714,0.428571
+West,late wave,RN focus,PCT,4,1,4,4.642857,0.160714,1.071429
+West,late wave,RN focus,PCT,5,1,4,5.214286,0.303571,2.285714
+West,late wave,RN focus,PCT,6,1,4,6.071429,0.517857,4.357143
+West,late wave,RN focus,PCT,7,1,4,5.142857,0.285714,5.500000
+West,late wave,RN focus,PCT,8,1,4,4.928571,0.232143,6.428571
+West,late wave,RN focus,PCT,9,1,4,5.071429,0.267857,7.500000
+West,late wave,RN focus,PCT,10,1,4,4.285714,0.107143,7.785714
+West,late wave,RN focus,PCT,11,1,4,5.928571,0.482143,9.714286
+West,late wave,RN focus,PCT,12,1,4,5.357143,0.339286,11.071429
+West,late wave,PCT focus,RN,1,1,4,3.285714,0.000000,0.000000
+West,late wave,PCT focus,RN,2,1,4,3.714286,0.071429,0.285714
+West,late wave,PCT focus,RN,3,1,4,5.285714,0.321429,1.571429
+West,late wave,PCT focus,RN,4,1,4,6.071429,0.517857,3.642857
+West,late wave,PCT focus,RN,5,1,4,7.428571,0.857143,7.071429
+West,late wave,PCT focus,RN,6,1,4,8.500000,1.125000,11.571429
+West,late wave,PCT focus,RN,7,1,4,8.357143,1.089286,15.928571
+West,late wave,PCT focus,RN,8,1,4,6.214286,0.553571,18.142857
+West,late wave,PCT focus,RN,9,1,4,4.000000,0.071429,18.142857
+West,late wave,PCT focus,RN,10,1,4,4.214286,0.089286,18.357143
+West,late wave,PCT focus,RN,11,1,4,5.071429,0.267857,19.428571
+West,late wave,PCT focus,RN,12,1,4,3.928571,0.071429,19.357143
+West,late wave,PCT focus,PCT,1,2,8,4.357143,0.000000,0.000000
+West,late wave,PCT focus,PCT,2,2,8,3.857143,0.000000,0.000000
+West,late wave,PCT focus,PCT,3,2,8,3.571429,0.000000,0.000000
+West,late wave,PCT focus,PCT,4,2,8,4.642857,0.000000,0.000000
+West,late wave,PCT focus,PCT,5,3,12,5.214286,0.000000,0.000000
+West,late wave,PCT focus,PCT,6,3,12,6.071429,0.000000,0.000000
+West,late wave,PCT focus,PCT,7,3,12,5.142857,0.000000,0.000000
+West,late wave,PCT focus,PCT,8,3,12,4.928571,0.000000,0.000000
+West,late wave,PCT focus,PCT,9,2,8,5.071429,0.000000,0.000000
+West,late wave,PCT focus,PCT,10,2,8,4.285714,0.000000,0.000000
+West,late wave,PCT focus,PCT,11,2,8,5.928571,0.000000,0.000000
+West,late wave,PCT focus,PCT,12,2,8,5.357143,0.000000,0.000000
+East,base,early,RN,1,2,8,3.000000,0.000000,0.000000
+East,base,early,RN,2,2,8,2.071429,0.000000,0.000000
+East,base,early,RN,3,2,8,4.071429,0.000000,0.000000
+East,base,early,RN,4,2,8,3.285714,0.000000,0.000000
+East,base,early,RN,5,1,4,2.642857,0.000000,0.000000
+East,base,early,RN,6,1,4,2.928571,0.000000,0.000000
+East,base,early,RN,7,1,4,4.000000,0.089286,0.357143
+East,base,early,RN,8,1,4,5.214286,0.303571,1.571429
+East,base,early,RN,9,1,4,5.928571,0.482143,3.500000
+East,base,early,RN,10,1,4,6.142857,0.535714,5.642857
+East,base,early,RN,11,1,4,5.142857,0.285714,6.785714
+East,base,early,RN,12,1,4,3.857143,0.071429,6.642857
+East,base,early,PCT,1,2,8,2.071429,0.000000,0.000000
+East,base,early,PCT,2,2,8,3.071429,0.000000,0.000000
+East,base,early,PCT,3,2,8,2.714286,0.000000,0.000000
+East,base,early,PCT,4,2,8,4.142857,0.000000,0.000000
+East,base,early,PCT,5,2,8,5.000000,0.000000,0.000000
+East,base,early,PCT,6,2,8,6.214286,0.000000,0.000000
+East,base,early,PCT,7,2,8,6.142857,0.000000,0.000000
+East,base,early,PCT,8,2,8,7.357143,0.000000,0.000000
+East,base,early,PCT,9,1,4,9.071429,1.267857,5.071429
+East,base,early,PCT,10,1,4,7.500000,0.875000,8.571429
+East,base,early,PCT,11,1,4,7.428571,0.857143,12.000000
+East,base,early,PCT,12,1,4,6.500000,0.625000,14.500000
+East,base,middle,RN,1,1,4,3.000000,0.000000,0.000000
+East,base,middle,RN,2,1,4,2.071429,0.000000,0.000000
+East,base,middle,RN,3,1,4,4.071429,0.107143,0.428571
+East,base,middle,RN,4,1,4,3.285714,0.000000,0.142857
+East,base,middle,RN,5,2,8,2.642857,0.000000,0.000000
+East,base,middle,RN,6,2,8,2.928571,0.000000,0.000000
+East,base,middle,RN,7,2,8,4.000000,0.000000,0.000000
+East,base,middle,RN,8,2,8,5.214286,0.000000,0.000000
+East,base,middle,RN,9,1,4,5.928571,0.482143,1.928571
+East,base,middle,RN,10,1,4,6.142857,0.535714,4.071429
+East,base,middle,RN,11,1,4,5.142857,0.285714,5.214286
+East,base,middle,RN,12,1,4,3.857143,0.071429,5.071429
+East,base,middle,PCT,1,1,4,2.071429,0.000000,0.000000
+East,base,middle,PCT,2,1,4,3.071429,0.000000,0.000000
+East,base,middle,PCT,3,2,8,2.714286,0.000000,0.000000
+East,base,middle,PCT,4,2,8,4.142857,0.000000,0.000000
+East,base,middle,PCT,5,2,8,5.000000,0.000000,0.000000
+East,base,middle,PCT,6,2,8,6.214286,0.000000,0.000000
+East,base,middle,PCT,7,2,8,6.142857,0.000000,0.000000
+East,base,middle,PCT,8,2,8,7.357143,0.000000,0.000000
+East,base,middle,PCT,9,2,8,9.071429,0.267857,1.071429
+East,base,middle,PCT,10,2,8,7.500000,0.017857,0.642857
+East,base,middle,PCT,11,1,4,7.428571,0.857143,4.071429
+East,base,middle,PCT,12,1,4,6.500000,0.625000,6.571429
+East,base,late,RN,1,1,4,3.000000,0.000000,0.000000
+East,base,late,RN,2,1,4,2.071429,0.000000,0.000000
+East,base,late,RN,3,1,4,4.071429,0.107143,0.428571
+East,base,late,RN,4,1,4,3.285714,0.000000,0.142857
+East,base,late,RN,5,1,4,2.642857,0.000000,0.071429
+East,base,late,RN,6,1,4,2.928571,0.000000,0.000000
+East,base,late,RN,7,1,4,4.000000,0.089286,0.357143
+East,base,late,RN,8,1,4,5.214286,0.303571,1.571429
+East,base,late,RN,9,2,8,5.928571,0.000000,0.214286
+East,base,late,RN,10,2,8,6.142857,0.000000,0.071429
+East,base,late,RN,11,2,8,5.142857,0.000000,0.000000
+East,base,late,RN,12,2,8,3.857143,0.000000,0.000000
+East,base,late,PCT,1,1,4,2.071429,0.000000,0.000000
+East,base,late,PCT,2,1,4,3.071429,0.000000,0.000000
+East,base,late,PCT,3,1,4,2.714286,0.000000,0.000000
+East,base,late,PCT,4,1,4,4.142857,0.107143,0.428571
+East,base,late,PCT,5,2,8,5.000000,0.000000,0.000000
+East,base,late,PCT,6,2,8,6.214286,0.000000,0.000000
+East,base,late,PCT,7,2,8,6.142857,0.000000,0.000000
+East,base,late,PCT,8,2,8,7.357143,0.000000,0.000000
+East,base,late,PCT,9,2,8,9.071429,0.267857,1.071429
+East,base,late,PCT,10,2,8,7.500000,0.017857,0.642857
+East,base,late,PCT,11,2,8,7.428571,0.000000,0.357143
+East,base,late,PCT,12,2,8,6.500000,0.000000,0.000000
+East,base,split,RN,1,1,4,3.000000,0.000000,0.000000
+East,base,split,RN,2,1,4,2.071429,0.000000,0.000000
+East,base,split,RN,3,1,4,4.071429,0.107143,0.428571
+East,base,split,RN,4,1,4,3.285714,0.000000,0.142857
+East,base,split,RN,5,1,4,2.642857,0.000000,0.071429
+East,base,split,RN,6,1,4,2.928571,0.000000,0.000000
+East,base,split,RN,7,2,8,4.000000,0.000000,0.000000
+East,base,split,RN,8,2,8,5.214286,0.000000,0.000000
+East,base,split,RN,9,2,8,5.928571,0.000000,0.000000
+East,base,split,RN,10,2,8,6.142857,0.000000,0.000000
+East,base,split,RN,11,1,4,5.142857,0.285714,1.142857
+East,base,split,RN,12,1,4,3.857143,0.071429,1.071429
+East,base,split,PCT,1,2,8,2.071429,0.000000,0.000000
+East,base,split,PCT,2,2,8,3.071429,0.000000,0.000000
+East,base,split,PCT,3,2,8,2.714286,0.000000,0.000000
+East,base,split,PCT,4,2,8,4.142857,0.000000,0.000000
+East,base,split,PCT,5,1,4,5.000000,0.250000,1.000000
+East,base,split,PCT,6,1,4,6.214286,0.553571,3.214286
+East,base,split,PCT,7,1,4,6.142857,0.535714,5.357143
+East,base,split,PCT,8,1,4,7.357143,0.839286,8.714286
+East,base,split,PCT,9,2,8,9.071429,0.267857,9.785714
+East,base,split,PCT,10,2,8,7.500000,0.017857,9.285714
+East,base,split,PCT,11,2,8,7.428571,0.000000,8.714286
+East,base,split,PCT,12,2,8,6.500000,0.000000,7.214286
+East,base,RN focus,RN,1,1,4,3.000000,0.000000,0.000000
+East,base,RN focus,RN,2,1,4,2.071429,0.000000,0.000000
+East,base,RN focus,RN,3,2,8,4.071429,0.000000,0.000000
+East,base,RN focus,RN,4,2,8,3.285714,0.000000,0.000000
+East,base,RN focus,RN,5,2,8,2.642857,0.000000,0.000000
+East,base,RN focus,RN,6,2,8,2.928571,0.000000,0.000000
+East,base,RN focus,RN,7,2,8,4.000000,0.000000,0.000000
+East,base,RN focus,RN,8,2,8,5.214286,0.000000,0.000000
+East,base,RN focus,RN,9,2,8,5.928571,0.000000,0.000000
+East,base,RN focus,RN,10,2,8,6.142857,0.000000,0.000000
+East,base,RN focus,RN,11,1,4,5.142857,0.285714,1.142857
+East,base,RN focus,RN,12,1,4,3.857143,0.071429,1.071429
+East,base,RN focus,PCT,1,1,4,2.071429,0.000000,0.000000
+East,base,RN focus,PCT,2,1,4,3.071429,0.000000,0.000000
+East,base,RN focus,PCT,3,1,4,2.714286,0.000000,0.000000
+East,base,RN focus,PCT,4,1,4,4.142857,0.107143,0.428571
+East,base,RN focus,PCT,5,1,4,5.000000,0.250000,1.428571
+East,base,RN focus,PCT,6,1,4,6.214286,0.553571,3.642857
+East,base,RN focus,PCT,7,1,4,6.142857,0.535714,5.785714
+East,base,RN focus,PCT,8,1,4,7.357143,0.839286,9.142857
+East,base,RN focus,PCT,9,1,4,9.071429,1.267857,14.214286
+East,base,RN focus,PCT,10,1,4,7.500000,0.875000,17.714286
+East,base,RN focus,PCT,11,1,4,7.428571,0.857143,21.142857
+East,base,RN focus,PCT,12,1,4,6.500000,0.625000,23.642857
+East,base,PCT focus,RN,1,1,4,3.000000,0.000000,0.000000
+East,base,PCT focus,RN,2,1,4,2.071429,0.000000,0.000000
+East,base,PCT focus,RN,3,1,4,4.071429,0.107143,0.428571
+East,base,PCT focus,RN,4,1,4,3.285714,0.000000,0.142857
+East,base,PCT focus,RN,5,1,4,2.642857,0.000000,0.071429
+East,base,PCT focus,RN,6,1,4,2.928571,0.000000,0.000000
+East,base,PCT focus,RN,7,1,4,4.000000,0.089286,0.357143
+East,base,PCT focus,RN,8,1,4,5.214286,0.303571,1.571429
+East,base,PCT focus,RN,9,1,4,5.928571,0.482143,3.500000
+East,base,PCT focus,RN,10,1,4,6.142857,0.535714,5.642857
+East,base,PCT focus,RN,11,1,4,5.142857,0.285714,6.785714
+East,base,PCT focus,RN,12,1,4,3.857143,0.071429,6.642857
+East,base,PCT focus,PCT,1,2,8,2.071429,0.000000,0.000000
+East,base,PCT focus,PCT,2,2,8,3.071429,0.000000,0.000000
+East,base,PCT focus,PCT,3,2,8,2.714286,0.000000,0.000000
+East,base,PCT focus,PCT,4,2,8,4.142857,0.000000,0.000000
+East,base,PCT focus,PCT,5,3,12,5.000000,0.000000,0.000000
+East,base,PCT focus,PCT,6,3,12,6.214286,0.000000,0.000000
+East,base,PCT focus,PCT,7,3,12,6.142857,0.000000,0.000000
+East,base,PCT focus,PCT,8,3,12,7.357143,0.000000,0.000000
+East,base,PCT focus,PCT,9,2,8,9.071429,0.267857,1.071429
+East,base,PCT focus,PCT,10,2,8,7.500000,0.017857,0.642857
+East,base,PCT focus,PCT,11,2,8,7.428571,0.000000,0.357143
+East,base,PCT focus,PCT,12,2,8,6.500000,0.000000,0.000000
+East,late wave,early,RN,1,2,8,3.000000,0.000000,0.000000
+East,late wave,early,RN,2,2,8,2.071429,0.000000,0.000000
+East,late wave,early,RN,3,2,8,4.071429,0.000000,0.000000
+East,late wave,early,RN,4,2,8,3.285714,0.000000,0.000000
+East,late wave,early,RN,5,1,4,2.642857,0.000000,0.000000
+East,late wave,early,RN,6,1,4,2.928571,0.000000,0.000000
+East,late wave,early,RN,7,1,4,4.000000,0.089286,0.357143
+East,late wave,early,RN,8,1,4,5.214286,0.303571,1.571429
+East,late wave,early,RN,9,1,4,5.928571,0.482143,3.500000
+East,late wave,early,RN,10,1,4,6.142857,0.535714,5.642857
+East,late wave,early,RN,11,1,4,7.142857,0.785714,8.785714
+East,late wave,early,RN,12,1,4,5.857143,0.464286,10.642857
+East,late wave,early,PCT,1,2,8,2.071429,0.000000,0.000000
+East,late wave,early,PCT,2,2,8,3.071429,0.000000,0.000000
+East,late wave,early,PCT,3,2,8,2.714286,0.000000,0.000000
+East,late wave,early,PCT,4,2,8,4.142857,0.000000,0.000000
+East,late wave,early,PCT,5,2,8,5.000000,0.000000,0.000000
+East,late wave,early,PCT,6,2,8,6.214286,0.000000,0.000000
+East,late wave,early,PCT,7,2,8,6.142857,0.000000,0.000000
+East,late wave,early,PCT,8,2,8,7.357143,0.000000,0.000000
+East,late wave,early,PCT,9,1,4,9.071429,1.267857,5.071429
+East,late wave,early,PCT,10,1,4,7.500000,0.875000,8.571429
+East,late wave,early,PCT,11,1,4,9.428571,1.357143,14.000000
+East,late wave,early,PCT,12,1,4,8.500000,1.125000,18.500000
+East,late wave,middle,RN,1,1,4,3.000000,0.000000,0.000000
+East,late wave,middle,RN,2,1,4,2.071429,0.000000,0.000000
+East,late wave,middle,RN,3,1,4,4.071429,0.107143,0.428571
+East,late wave,middle,RN,4,1,4,3.285714,0.000000,0.142857
+East,late wave,middle,RN,5,2,8,2.642857,0.000000,0.000000
+East,late wave,middle,RN,6,2,8,2.928571,0.000000,0.000000
+East,late wave,middle,RN,7,2,8,4.000000,0.000000,0.000000
+East,late wave,middle,RN,8,2,8,5.214286,0.000000,0.000000
+East,late wave,middle,RN,9,1,4,5.928571,0.482143,1.928571
+East,late wave,middle,RN,10,1,4,6.142857,0.535714,4.071429
+East,late wave,middle,RN,11,1,4,7.142857,0.785714,7.214286
+East,late wave,middle,RN,12,1,4,5.857143,0.464286,9.071429
+East,late wave,middle,PCT,1,1,4,2.071429,0.000000,0.000000
+East,late wave,middle,PCT,2,1,4,3.071429,0.000000,0.000000
+East,late wave,middle,PCT,3,2,8,2.714286,0.000000,0.000000
+East,late wave,middle,PCT,4,2,8,4.142857,0.000000,0.000000
+East,late wave,middle,PCT,5,2,8,5.000000,0.000000,0.000000
+East,late wave,middle,PCT,6,2,8,6.214286,0.000000,0.000000
+East,late wave,middle,PCT,7,2,8,6.142857,0.000000,0.000000
+East,late wave,middle,PCT,8,2,8,7.357143,0.000000,0.000000
+East,late wave,middle,PCT,9,2,8,9.071429,0.267857,1.071429
+East,late wave,middle,PCT,10,2,8,7.500000,0.017857,0.642857
+East,late wave,middle,PCT,11,1,4,9.428571,1.357143,6.071429
+East,late wave,middle,PCT,12,1,4,8.500000,1.125000,10.571429
+East,late wave,late,RN,1,1,4,3.000000,0.000000,0.000000
+East,late wave,late,RN,2,1,4,2.071429,0.000000,0.000000
+East,late wave,late,RN,3,1,4,4.071429,0.107143,0.428571
+East,late wave,late,RN,4,1,4,3.285714,0.000000,0.142857
+East,late wave,late,RN,5,1,4,2.642857,0.000000,0.071429
+East,late wave,late,RN,6,1,4,2.928571,0.000000,0.000000
+East,late wave,late,RN,7,1,4,4.000000,0.089286,0.357143
+East,late wave,late,RN,8,1,4,5.214286,0.303571,1.571429
+East,late wave,late,RN,9,2,8,5.928571,0.000000,0.214286
+East,late wave,late,RN,10,2,8,6.142857,0.000000,0.071429
+East,late wave,late,RN,11,2,8,7.142857,0.000000,0.000000
+East,late wave,late,RN,12,2,8,5.857143,0.000000,0.000000
+East,late wave,late,PCT,1,1,4,2.071429,0.000000,0.000000
+East,late wave,late,PCT,2,1,4,3.071429,0.000000,0.000000
+East,late wave,late,PCT,3,1,4,2.714286,0.000000,0.000000
+East,late wave,late,PCT,4,1,4,4.142857,0.107143,0.428571
+East,late wave,late,PCT,5,2,8,5.000000,0.000000,0.000000
+East,late wave,late,PCT,6,2,8,6.214286,0.000000,0.000000
+East,late wave,late,PCT,7,2,8,6.142857,0.000000,0.000000
+East,late wave,late,PCT,8,2,8,7.357143,0.000000,0.000000
+East,late wave,late,PCT,9,2,8,9.071429,0.267857,1.071429
+East,late wave,late,PCT,10,2,8,7.500000,0.017857,0.642857
+East,late wave,late,PCT,11,2,8,9.428571,0.357143,2.071429
+East,late wave,late,PCT,12,2,8,8.500000,0.142857,2.571429
+East,late wave,split,RN,1,1,4,3.000000,0.000000,0.000000
+East,late wave,split,RN,2,1,4,2.071429,0.000000,0.000000
+East,late wave,split,RN,3,1,4,4.071429,0.107143,0.428571
+East,late wave,split,RN,4,1,4,3.285714,0.000000,0.142857
+East,late wave,split,RN,5,1,4,2.642857,0.000000,0.071429
+East,late wave,split,RN,6,1,4,2.928571,0.000000,0.000000
+East,late wave,split,RN,7,2,8,4.000000,0.000000,0.000000
+East,late wave,split,RN,8,2,8,5.214286,0.000000,0.000000
+East,late wave,split,RN,9,2,8,5.928571,0.000000,0.000000
+East,late wave,split,RN,10,2,8,6.142857,0.000000,0.000000
+East,late wave,split,RN,11,1,4,7.142857,0.785714,3.142857
+East,late wave,split,RN,12,1,4,5.857143,0.464286,5.000000
+East,late wave,split,PCT,1,2,8,2.071429,0.000000,0.000000
+East,late wave,split,PCT,2,2,8,3.071429,0.000000,0.000000
+East,late wave,split,PCT,3,2,8,2.714286,0.000000,0.000000
+East,late wave,split,PCT,4,2,8,4.142857,0.000000,0.000000
+East,late wave,split,PCT,5,1,4,5.000000,0.250000,1.000000
+East,late wave,split,PCT,6,1,4,6.214286,0.553571,3.214286
+East,late wave,split,PCT,7,1,4,6.142857,0.535714,5.357143
+East,late wave,split,PCT,8,1,4,7.357143,0.839286,8.714286
+East,late wave,split,PCT,9,2,8,9.071429,0.267857,9.785714
+East,late wave,split,PCT,10,2,8,7.500000,0.017857,9.285714
+East,late wave,split,PCT,11,2,8,9.428571,0.357143,10.714286
+East,late wave,split,PCT,12,2,8,8.500000,0.142857,11.214286
+East,late wave,RN focus,RN,1,1,4,3.000000,0.000000,0.000000
+East,late wave,RN focus,RN,2,1,4,2.071429,0.000000,0.000000
+East,late wave,RN focus,RN,3,2,8,4.071429,0.000000,0.000000
+East,late wave,RN focus,RN,4,2,8,3.285714,0.000000,0.000000
+East,late wave,RN focus,RN,5,2,8,2.642857,0.000000,0.000000
+East,late wave,RN focus,RN,6,2,8,2.928571,0.000000,0.000000
+East,late wave,RN focus,RN,7,2,8,4.000000,0.000000,0.000000
+East,late wave,RN focus,RN,8,2,8,5.214286,0.000000,0.000000
+East,late wave,RN focus,RN,9,2,8,5.928571,0.000000,0.000000
+East,late wave,RN focus,RN,10,2,8,6.142857,0.000000,0.000000
+East,late wave,RN focus,RN,11,1,4,7.142857,0.785714,3.142857
+East,late wave,RN focus,RN,12,1,4,5.857143,0.464286,5.000000
+East,late wave,RN focus,PCT,1,1,4,2.071429,0.000000,0.000000
+East,late wave,RN focus,PCT,2,1,4,3.071429,0.000000,0.000000
+East,late wave,RN focus,PCT,3,1,4,2.714286,0.000000,0.000000
+East,late wave,RN focus,PCT,4,1,4,4.142857,0.107143,0.428571
+East,late wave,RN focus,PCT,5,1,4,5.000000,0.250000,1.428571
+East,late wave,RN focus,PCT,6,1,4,6.214286,0.553571,3.642857
+East,late wave,RN focus,PCT,7,1,4,6.142857,0.535714,5.785714
+East,late wave,RN focus,PCT,8,1,4,7.357143,0.839286,9.142857
+East,late wave,RN focus,PCT,9,1,4,9.071429,1.267857,14.214286
+East,late wave,RN focus,PCT,10,1,4,7.500000,0.875000,17.714286
+East,late wave,RN focus,PCT,11,1,4,9.428571,1.357143,23.142857
+East,late wave,RN focus,PCT,12,1,4,8.500000,1.125000,27.642857
+East,late wave,PCT focus,RN,1,1,4,3.000000,0.000000,0.000000
+East,late wave,PCT focus,RN,2,1,4,2.071429,0.000000,0.000000
+East,late wave,PCT focus,RN,3,1,4,4.071429,0.107143,0.428571
+East,late wave,PCT focus,RN,4,1,4,3.285714,0.000000,0.142857
+East,late wave,PCT focus,RN,5,1,4,2.642857,0.000000,0.071429
+East,late wave,PCT focus,RN,6,1,4,2.928571,0.000000,0.000000
+East,late wave,PCT focus,RN,7,1,4,4.000000,0.089286,0.357143
+East,late wave,PCT focus,RN,8,1,4,5.214286,0.303571,1.571429
+East,late wave,PCT focus,RN,9,1,4,5.928571,0.482143,3.500000
+East,late wave,PCT focus,RN,10,1,4,6.142857,0.535714,5.642857
+East,late wave,PCT focus,RN,11,1,4,7.142857,0.785714,8.785714
+East,late wave,PCT focus,RN,12,1,4,5.857143,0.464286,10.642857
+East,late wave,PCT focus,PCT,1,2,8,2.071429,0.000000,0.000000
+East,late wave,PCT focus,PCT,2,2,8,3.071429,0.000000,0.000000
+East,late wave,PCT focus,PCT,3,2,8,2.714286,0.000000,0.000000
+East,late wave,PCT focus,PCT,4,2,8,4.142857,0.000000,0.000000
+East,late wave,PCT focus,PCT,5,3,12,5.000000,0.000000,0.000000
+East,late wave,PCT focus,PCT,6,3,12,6.214286,0.000000,0.000000
+East,late wave,PCT focus,PCT,7,3,12,6.142857,0.000000,0.000000
+East,late wave,PCT focus,PCT,8,3,12,7.357143,0.000000,0.000000
+East,late wave,PCT focus,PCT,9,2,8,9.071429,0.267857,1.071429
+East,late wave,PCT focus,PCT,10,2,8,7.500000,0.017857,0.642857
+East,late wave,PCT focus,PCT,11,2,8,9.428571,0.357143,2.071429
+East,late wave,PCT focus,PCT,12,2,8,8.500000,0.142857,2.571429

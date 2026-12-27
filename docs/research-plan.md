@@ -7,7 +7,7 @@
 1. Complete the [learner pathway](../LEARN.md) for one decision at a time. Keep the first independent attempt, including mistakes, and identify where assistance was needed.
 2. Record a new question and predictions before extending a model. Use HA-01 to examine whether average waits and long waits favor the same policy. Use HF-01 to compare a threshold with the first positive point on the spending grid.
 3. Ask a reviewer to reconstruct one table from inputs alone. Compare calculations, software versions and interpretation. A separate, human-led investigation is required for the wider G20 comparison.
-4. Design the first connected hospital experiment under EX-01 only after resolving the data definitions below. Treat the six teaching studies as separate models until then.
+4. Check the first linked experiment under EX-01 against HA-01. Before adding a shift policy from HW-02 or cost inputs from HF-01, reconcile operating hours, role definitions and the basis for payment.
 
 ## Connections and dependencies
 
@@ -21,9 +21,9 @@ These are proposed paths, not prerequisites for browsing. The [catalog](../regis
 | DH-01 review trace + WR-01 sensor model + HI-05 exchange design | F01, B01, B02, B03 | Assess missingness, interpretation and implementation | Version units and missing values. Validate any future mapping independently. |
 | PH-01 public counts + verified sites and transit schedules | D02, CP-01, G09 | Compare service access and possible investments | Match geography, service type, period, routing assumptions and survey uncertainty |
 
-The four proposed environments are the **Healthcare Executive Command Center**, **Health Informatics Research Laboratory**, **Edge I/O Biomedical Research Laboratory** and **Population Health and Global Healthcare Observatory**. Current cases share the catalog, offline reader, evidence registry and checks. They have separate units of observation. The present tools do not simulate one connected hospital.
+The four proposed environments are the **Healthcare Executive Command Center**, **Health Informatics Research Laboratory**, **Edge I/O Biomedical Research Laboratory** and **Population Health and Global Healthcare Observatory**. Current cases share the catalog, offline reader, evidence registry and checks. They have separate units of observation. EX-01 reuses the HA-01 requests and adds its own turnaround and budget rules. The complete portfolio does not represent a single hospital.
 
-## Acceptance record for the first six
+## Evidence for the twelve worked cases
 
 | Project | Current evidence | Next unresolved question |
 | --- | --- | --- |
@@ -33,6 +33,12 @@ The four proposed environments are the **Healthcare Executive Command Center**, 
 | [HQ-05](../projects/HQ-05/) | Four synthetic phases, 16 weeks, content audit, robustness tests and QI01 draft | Would a third cycle replicate the result and preserve accuracy? |
 | [DH-01](../projects/DH-01/) | Twelve-minute example and 5,400 hour-long schedules with F01 draft | How would competing duties, late packets and clock drift affect a single reviewer? |
 | [PH-01](../projects/PH-01/) | Four areas, 206 tracts, modeled travel and D02 draft | Which services are actually reachable across time of day and travel modes? |
+| [AI-01](../projects/AI-01/) | Four service areas, forward-only comparisons and B05 | How stable are these results with new demand patterns or a different error measure? |
+| [HW-02](../projects/HW-02/) | Matched schedules, queues, overtime and G03 | What changes with relief breaks, varied service times and a limit on overtime? |
+| [SC-01](../projects/SC-01/) | Reorder policies, paired delay scenarios and G01 | Do small differences persist with independent random streams and other order sizes? |
+| [HI-05](../projects/HI-05/) | Two local writers, two readers, altered messages and B02 | Can an independent implementation reproduce the exchange under an agreed profile? |
+| [CP-02](../projects/CP-02/) | 206 tracts, eight hypothetical partners, funding comparisons and G09 | Would actual opening hours, verified sites and local priorities change the choice? |
+| [EX-01](../projects/EX-01/) | Matched visit streams, 1,920 day-level audits and A01 | Which choice survives on fresh days after overtime is costed? |
 
 ### Review checklist
 
@@ -46,7 +52,7 @@ Use the project ID in each review. Record the evidence path, revision, reviewer,
 | G12–G13 · Personal work | A human independently reproduces and explains the work. Contributors agree on intellectual contributions, disclosures and accountability. |
 | G14–G15 · External release | Independent scientific review, audience and venue assessment, data permissions, author approval, explicit release decision for the specific version |
 
-All six cases still need literature and novelty review, external evaluation and human reproduction. No final-stage approval is recorded. For each candidate, search by question and method, record databases, exact queries, dates and exclusions, inspect full texts and corrections, then document competing findings and why this analysis adds value. Preserve negative results. Consolidate redundant topics and retain the original IDs as cross-references.
+All twelve cases still need literature and novelty review, external evaluation and human reproduction. No final-stage approval is recorded. For each candidate, search by question and method, record databases, exact queries, dates and exclusions, inspect full texts and corrections, then document competing findings and why this analysis adds value. Preserve negative results. Consolidate redundant topics and retain the original IDs as cross-references.
 
 The [source registry](../registry/sources.csv) distinguishes abstract-level reading from other verification and records limitations. It is a starting bibliography. Before use in a paper, verify each record, publication status, permissions and relevance against the original source. Follow the selected venue's AI disclosure and authorship rules. Do not infer a role, affiliation, clinical capability or approval.
 

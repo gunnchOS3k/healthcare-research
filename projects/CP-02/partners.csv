@@ -1,0 +1,9 @@
+id,role,lat,lon,day,evening,cost_usd
+H1,existing,41.52,-87.41,1,1,0
+H2,existing,41.52,-87.10,1,0,0
+H3,existing,41.63,-86.79,1,1,0
+A,option,41.61,-87.50,1,1,55000
+B,option,41.59,-87.37,1,0,40000
+C,option,41.54,-87.26,1,1,35000
+D,option,41.60,-87.10,1,1,35000
+E,option,41.70,-86.87,1,1,30000

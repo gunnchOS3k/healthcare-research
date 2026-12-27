@@ -1,0 +1,77 @@
+path,trial,expected,outcome
+AA,reverse entries,match,match
+AA,reverse components,match,match
+AA,drop missing minute,reject,reject
+AA,duplicate entry,reject,reject
+AA,zero to absent,reject,reject
+AA,absent to zero,reject,reject
+AA,both value and reason,reject,reject
+AA,wrong UCUM code,reject,reject
+AA,wrong UCUM system,reject,reject
+AA,missing offset,reject,reject
+AA,inclusive end too late,reject,reject
+AA,wrong device,reject,reject
+AA,orphan target,reject,reject
+AA,wrong agent,reject,reject
+AA,late provenance,reject,reject
+AA,duplicate component,reject,reject
+AA,overcount,reject,reject
+AA,plausible speed edit,mismatch,mismatch
+AA,plausible count edit,mismatch,mismatch
+AB,reverse entries,match,match
+AB,reverse components,match,match
+AB,drop missing minute,reject,reject
+AB,duplicate entry,reject,reject
+AB,zero to absent,reject,reject
+AB,absent to zero,reject,reject
+AB,both value and reason,reject,reject
+AB,wrong UCUM code,reject,reject
+AB,wrong UCUM system,reject,reject
+AB,missing offset,reject,reject
+AB,inclusive end too late,reject,reject
+AB,wrong device,reject,reject
+AB,orphan target,reject,reject
+AB,wrong agent,reject,reject
+AB,late provenance,reject,reject
+AB,duplicate component,reject,reject
+AB,overcount,reject,reject
+AB,plausible speed edit,mismatch,mismatch
+AB,plausible count edit,mismatch,mismatch
+BA,reverse entries,match,match
+BA,reverse components,match,match
+BA,drop missing minute,reject,reject
+BA,duplicate entry,reject,reject
+BA,zero to absent,reject,reject
+BA,absent to zero,reject,reject
+BA,both value and reason,reject,reject
+BA,wrong UCUM code,reject,reject
+BA,wrong UCUM system,reject,reject
+BA,missing offset,reject,reject
+BA,inclusive end too late,reject,reject
+BA,wrong device,reject,reject
+BA,orphan target,reject,reject
+BA,wrong agent,reject,reject
+BA,late provenance,reject,reject
+BA,duplicate component,reject,reject
+BA,overcount,reject,reject
+BA,plausible speed edit,mismatch,mismatch
+BA,plausible count edit,mismatch,mismatch
+BB,reverse entries,match,match
+BB,reverse components,match,match
+BB,drop missing minute,reject,reject
+BB,duplicate entry,reject,reject
+BB,zero to absent,reject,reject
+BB,absent to zero,reject,reject
+BB,both value and reason,reject,reject
+BB,wrong UCUM code,reject,reject
+BB,wrong UCUM system,reject,reject
+BB,missing offset,reject,reject
+BB,inclusive end too late,reject,reject
+BB,wrong device,reject,reject
+BB,orphan target,reject,reject
+BB,wrong agent,reject,reject
+BB,late provenance,reject,reject
+BB,duplicate component,reject,reject
+BB,overcount,reject,reject
+BB,plausible speed edit,mismatch,mismatch
+BB,plausible count edit,mismatch,mismatch
