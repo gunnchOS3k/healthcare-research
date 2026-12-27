@@ -20,7 +20,9 @@ SUBJECTS=["Patient flow and capacity","Capital and operating budgets","Overtime 
           "Quality improvement","Wearable data review","Transportation and household vehicles",
           "Demand forecasting across service areas","Shift coverage and overtime",
           "Inventory and supplier delays","Wearable data exchange",
-          "Community investment and overlapping service areas","Bay turnaround and payroll"]
+          "Community investment and overlapping service areas","Bay turnaround and payroll",
+          "Orientation and signal loss","Checking wearable messages","Broadband and device access",
+          "Operating room schedules","Payment timing and risk sharing","Grant budgets and start dates"]
 
 
 def element(tag, **attrs):
@@ -133,7 +135,7 @@ def table(d,lines,key):
             p=c.paragraphs[0]
             p.paragraph_format.space_after=Pt(0)
             p.paragraph_format.line_spacing=1
-            p.paragraph_format.keep_with_next=(i==0 or ((len(rows)<=5 or key=="SC-01") and i<len(rows)-1))
+            p.paragraph_format.keep_with_next=(i==0 or ((len(rows)<=5 or key in ("SC-01","RA-02")) and i<len(rows)-1))
             if nums[j]:p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
             run=p.add_run(row[j].replace("**","").replace("`",""))
             run.font.size=Pt(10 if n>=5 else 11)
@@ -165,6 +167,9 @@ def paper(d,case,num):
         else:
             p=d.add_paragraph(style="List Bullet" if s.startswith("- ") else "Normal")
             rich(p,s[2:] if s.startswith("- ") else s,key)
+            if key=="OR-01":
+                p.paragraph_format.space_after=Pt(3)
+                p.paragraph_format.line_spacing=1.01
             if re.match(r'^\d+\. ',s):
                 p.paragraph_format.keep_together=True
                 p.paragraph_format.left_indent=Inches(.17)
@@ -177,20 +182,22 @@ def export(path):
     with (ROOT/"registry"/"cases.csv").open(encoding="utf8") as f:cases=list(csv.DictReader(f))
     d=setup()
     d.add_paragraph("Healthcare administration and informatics",style="Title")
-    d.add_paragraph("Twelve working manuscripts for independent study").runs[0].bold=True
+    d.add_paragraph("Eighteen working manuscripts for independent study").runs[0].bold=True
     rich(d.add_paragraph(),"**Proposed authors** "+BYLINE,"")
-    d.add_paragraph("Select a title to jump to its draft. Each project folder contains the inputs, a walkthrough, an independent assignment, code and a decision memo.")
+    d.add_paragraph("Select a title to read the draft. Each project folder includes code, data, a lesson, an independent assignment and a memo.")
     assert len(cases)==len(SUBJECTS)
     for i,(c,topic) in enumerate(zip(cases,SUBJECTS)):
-        if i in (0,6):
-            d.add_heading("First six    /    Foundations" if i==0 else "Next six    /    Applied decisions",level=2)
+        if i%6==0:
+            d.add_heading(["01–06    /    Foundations","07–12    /    Applied decisions",
+                           "13–18    /    Measurement and planning"][i//6],level=2)
         p=d.add_paragraph()
-        p.paragraph_format.space_before=Pt(2)
+        p.paragraph_format.space_before=Pt(0)
+        p.paragraph_format.space_after=Pt(3)
         p.add_run(c["project"]+"    ").bold=True
         link(p,topic,anchor=c["draft"])
         p.add_run("    /    "+c["draft"])
     d.add_heading("Scope and credit",level=2)
-    d.add_paragraph("Ten studies use fictional data. PH-01 and CP-02 combine public survey estimates with hypothetical travel or outreach scenarios. QI01 is a focused case under the G20 proposal. The wider reproduction study remains open.")
+    d.add_paragraph("Fifteen studies use fictional data. PH-01, CP-02 and PH-02 use public survey estimates. Travel and outreach scenarios are hypothetical. QI01 is a focused case under the G20 proposal. The wider reproduction study remains open.")
     d.add_paragraph("These AI-assisted educational drafts await contribution verification, independent review and approval by both proposed authors. No submission or institutional endorsement is claimed. Project links require access to the private repository.")
     for i,c in enumerate(cases,1):paper(d,c,i)
     if path.exists():raise FileExistsError("Choose a new output name to preserve your edits.")

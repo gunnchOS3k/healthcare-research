@@ -222,6 +222,200 @@ const labs={
      ["What is tracked spending in USD for 28 visits with one extra bay?","Pay $3,600 in shifts plus $8 for each visit.",3824,0],
      ["At usual demand, 15 minutes and $3,600, how many minutes per visit does the linked choice save in a linked replay?","Compare the extra bay with a second reset worker under the same worker constraint.",20.202811,.01]]
  },
+ "WR-01":{
+   short:"Motion features",heading:"Does a stable midpoint hide a lost peak?",
+   prompt:"Compare four features with the original intact signal. A burst removes 40 consecutive samples. Scattered loss removes the same number across the trace. Remount changes axes halfway through.",
+   inputs:[["Motion",["pulse","cycle","mixed"]],["Channel",["gyro","accel"]],["Axes",["quarter","native","tilt","remount"]],["Signal",["burst","scattered","intact"]]],
+   render(t,[motion,channel,frame,loss]){
+     const rows=t.stability.filter(x=>x.motion===motion&&x.channel===channel&&x.frame===frame&&x.loss===loss)
+     const labels=["X RMS","Vector RMS","Peak","Step RMS"]
+     const f=["x_rms","vector_rms","peak","step_rms"].map(k=>rows.find(x=>x.feature===k))
+     return motionTrace(t,motion,channel,loss)+bars("Worst absolute change from intact native values",labels,f.map(r=>r.worst_pct),"%",2,true)+
+       grid(["Change (%)","Median","90th percentile","Maximum"],f.map((r,i)=>[labels[i],fixed(r.median_pct),fixed(r.p90_pct),fixed(r.worst_pct)]))+
+       finding(loss==="intact"?"One intact trace per setting.":"Twenty matched masks each retain 160 of 200 samples.",
+       (frame==="remount"?"A change of frame can alter adjacent differences even when every magnitude is unchanged. ":"A fixed rotation preserves vector lengths and distances. ")+(loss==="burst"?"A burst can hide the brief movement.":"Step RMS uses consecutive original sample numbers only."))
+   },
+   checks:[
+     ["What is the length of a vector (3, 4, 0)?","Square each component, add and take the square root.",5,0],
+     ["How many samples remain after 20% loss in four seconds at 50 Hz?","Multiply 200 by 0.80.",160,0],
+     ["For pulse gyroscope data with a quarter turn and burst loss, what is the largest peak change in percent?","Use the maximum across the twenty loss masks, not the median.",94.89994,.01]]
+ },
+ "HI-03":{
+   short:"Message quality",heading:"Can ten messages conceal a missing reading?",
+   prompt:"Compare three admission rules over 48 synthetic minutes. The row-count rule counts every message. Strict rejects repeats and narrows time and unit tolerances. Reconcile groups by device and sequence.",
+   inputs:[["Faults",["clock+gap+copy+unit","clean","clock","gap","copy","unit","clock+gap","clock+copy","clock+unit","gap+copy","gap+unit","copy+unit","clock+gap+copy","clock+gap+unit","clock+copy+unit","gap+copy+unit"]],["Minimum samples",[8,9,10]],["Inspect rule",["reconcile","rows","strict"]]],
+   render(t,[scenario,minimum,rule]){
+     const q=t.quality.filter(r=>r.scenario===scenario&&r.minimum===minimum)
+     const r=q.find(x=>x.rule===rule)
+     const d=t.detection.find(x=>x.scenario===scenario&&x.rule===rule&&x.fault==="any")
+     return bars("Minutes released out of 48",["Usable by truth","Rows","Strict","Reconcile"],[r.usable,...["rows","strict","reconcile"].map(k=>q.find(x=>x.rule===k).released)],"",0)+
+      grid(["Rule","False releases","False holds"],q.map(x=>[x.rule,x.false_release,x.false_hold]))+
+      finding("Alarm audit for "+rule+" · "+d.tp+" detected, "+d.fn+" missed and "+d.fp+" false alarms.",
+      "Alarms flag any defect. Release depends on the sample count. "+(rule==="reconcile"?"A switch between two allowed unit labels can evade the local checks.":rule==="strict"?"A legitimate radian label or allowed timing variation may trigger an alarm.":"An extra copy can hide a missing slot."))
+   },
+   checks:[
+     ["For device A, minute 1 with all faults, how many messages arrive?","Begin with ten. Remove one slot and add one copy.",10,0],
+     ["What percentage of the 48 clean minutes produces a strict-rule alarm?","Six valid radian minutes plus four allowed timing shifts, divided by 48.",20.8333,.01],
+     ["At eight required samples with all faults, how many minutes does reconciliation release incorrectly?","It releases 21 minutes including all 18 truly usable ones.",3,0]]
+ },
+ "PH-02":{
+   short:"Digital access",heading:"Do the same tracts lead on both gaps?",
+   prompt:"Compare 2020–2024 Census household estimates. Joint ranking uses the smaller of two ratios to regional gap rates. Lower and upper views shift each local percentage by its approximate 90% margin, keeping regional rates fixed.",
+   inputs:[["Rank by",["joint","broadband","device"]],["Tract estimates",["point","lower","upper"]],["Shortlist",[10,5,20]," tracts"]],
+   render(t,[rule,view,size]){
+     const key=view+"_"+rule+"_rank", k=+size
+     const s=t.sensitivity.find(r=>r.rule===rule&&r.view===view&&+r.size===k)
+     const rows=[...t.atlas].sort((a,b)=>a[key]-b[key])
+     const lead=rows.slice(0,k)
+     const format=n=>(+n).toLocaleString("en-US")
+     const area=p=>p.county+" "+p.tract.replace("Census Tract ","")
+     const X=lon=>14+(+lon+87.54)*83*3.33
+     const Y=lat=>28+(41.77-lat)*111*3.33
+     const point=(p,z)=>{
+       const cx=z?313+(+p.lon+87.54)*83*7.1:X(p.lon)
+       const cy=z?40+(41.70-p.lat)*111*7.1:Y(p.lat)
+       const pick=+p[key]<=k
+       const color=pick?"#00685b":"#93a9b4"
+       const radius=(pick?3.2:2.2)*(z?1.35:1)
+       const title=area(p)+" · rank "+p[key]+" · "+format(p.households)+" households · "+fixed(p[view+"_broadband"])+"% without broadband subscription · "+fixed(p[view+"_device"])+"% without device"
+       return '<circle cx="'+fixed(cx)+'" cy="'+fixed(cy)+'" r="'+fixed(radius)+'" fill="'+color+'" stroke="white" stroke-width=".65"><title>'+title+'</title></circle>'
+     }
+     const layer=rows.slice().reverse()
+     const zoom=layer.filter(p=>+p.lon>=-87.54&&+p.lon<=-87.27&&+p.lat>=41.50&&+p.lat<=41.70)
+     const chart='<svg class="map" viewBox="0 0 490 242" role="img" aria-label="Northwest Indiana Census tract points. The top '+k+' regional tracts by this rule are dark green. A magnified view shows northern Lake County. North is up.">'+
+       '<g fill="#244451" font-family="sans-serif" font-weight="600" font-size="12"><text x="12" y="17">Northwest Indiana</text><text x="309" y="17">Northern Lake County</text></g>'+
+       '<rect x="304" y="30" width="176" height="178" rx="4" fill="#fff" stroke="#94aaa8"/>'+
+       layer.map(p=>point(p,false)).join("")+
+       '<rect x="'+X(-87.54)+'" y="'+Y(41.70)+'" width="'+(.27*83*3.33)+'" height="'+(.20*111*3.33)+'" fill="none" stroke="#b8632e" stroke-width="1.2" stroke-dasharray="3 2"/>'+
+       zoom.map(p=>point(p,true)).join("")+
+       '<g fill="#244451" font-family="sans-serif" font-size="11"><text x="14" y="233">N ↑</text><path d="M54 227v4h33.3v-4" stroke="#244451" fill="none"/><text x="94" y="234">10 km</text><text x="313" y="233">Inset</text><path d="M353 227v4h35.5v-4" stroke="#244451" fill="none"/><text x="395" y="234">5 km</text></g></svg>'
+     const above=rows.filter(p=>+p[view+"_joint"]>1).length
+     return chart+'<small>Green points mark the shortlist. Gray points show other populated tracts. The dashed box is enlarged on the right. Points may overlap.</small>'+
+       finding(s.joint_point+" of "+size+" also appear in the joint point-estimate list.",
+         "Lake "+s.Lake+" · Porter "+s.Porter+" · LaPorte "+s.LaPorte+". These tracts contain "+format(s.households)+" households in all. Across the region "+above+" of 201 tracts exceed both benchmarks in this view.")+
+       grid(["Rank","County and tract","Households","No broadband","No device","Joint ratio"],lead.map(p=>[p[key],area(p),format(p.households),fixed(p[view+"_broadband"],1)+"%",fixed(p[view+"_device"],1)+"%",fixed(p[view+"_joint"])]))+
+       '<small>Broadband refers to subscriptions of any type. A ratio above 1 means both local gap rates exceed their regional references. Household overlap and actual care use are unknown. Endpoint views are sensitivity checks.</small>'
+   },
+   checks:[
+     ["In Lake tract 101, how many households lack a broadband subscription?","Subtract 1,554 subscribing households from 1,813 total households.",259,0],
+     ["What percentage of households in the region have no computing device?","Use 16,438 divided by 307,402 times 100.",5.347395,.01],
+     ["How many joint top-ten tracts change when moving from the point estimates to the lower endpoints?","The two lists share six of the ten tracts. Count positions requiring a replacement.",4,0]]
+ },
+ "OR-01":{
+   short:"Room schedules",heading:"What happens after the procedure ends?",
+   prompt:"Replay identical lists with different recovery capacity. A cancellation carries an invented weight in overtime minutes. Lower scores mean a smaller combined burden.",
+   inputs:[["Recovery beds",[1,2,3]],["Recovery pairing",["linked","rotated"]],["Weight per cancellation",[60,15,120]," min"]],
+   render(t,[beds,pair,weight]){
+     const rows=t.frontier.filter(x=>x.beds===beds&&x.pairing===pair)
+     const field="score"+weight
+     const best=rows.reduce((a,b)=>+a[field]<=+b[field]?a:b)
+     const note=pair==="linked"?"Longer procedures tend to have longer recoveries.":"Each slot uses the next recovery time on its list, wrapping to the first."
+     return bars("Weighted minutes per scheduled case",rows.map(r=>r.buffer+" min gap"),rows.map(r=>+r[field]),"",2,true)+
+       finding("The "+best.buffer+"-minute buffer has the lowest score on this grid.",best.cancelled+" of "+best.scheduled+" cases were cancelled and overtime totaled "+best.overtime+" minutes. "+note)+
+       grid(["Buffer (min)","Cancelled (%)","Overtime per case (min)","Blocked per case (min)"],rows.map(x=>[x.buffer,fixed(x.cancel_pct),fixed(x.ot_per_case),fixed(x.block_per_case)]))
+   },
+   checks:[
+     ["How many minutes is the room blocked after case two on day one with linked times, one bed and zero buffer?","The procedure ends at minute 182 and the bed is free at minute 282.",100,0],
+     ["What percent of cases are cancelled with two beds, linked times and a 10-minute buffer?","Divide 95 by 1,023 and multiply by 100.",9.286413,.01],
+     ["What is the score per scheduled case with the same settings and a weight of 60 minutes?","Add 222 minutes to 95 times 60. Divide by 1,023.",5.788856,.01]]
+ },
+ "VC-01":{
+   short:"Payment timing",heading:"When does an earned dollar arrive?",
+   prompt:"Compare the same 1,200 visits. Choose terms for the linked payment. The per-visit baseline always pays one month later. All dollars and rules are fictional.",
+   inputs:[["Linked payment lag",[3,1,0]," mo"],["Risk share",[50,0,100],"%"],["Outside spend vs. base",[100,80,120],"%"]],
+   render(t,[lag,share,scale]){
+     const match=r=>r.plan==="linked"&&r.lag===lag&&r.share_pct===share&&r.outside_pct===scale
+     const a=t.summary.find(r=>r.plan==="visit"),b=t.summary.find(match)
+     const money=n=>(+n<0?"−":"")+"$"+Math.abs(+n).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})
+     const end=t.cash.find(r=>match(r)&&+r.month===13+(+lag))
+     const line=(name,r)=>{
+       const v=+r.margin_pct
+       return '<div class="bar"><span>'+name+'</span><div class="track" style="position:relative;background:linear-gradient(to right,#e5ecee 49.6%,#334e56 49.6%,#334e56 50.4%,#e5ecee 50.4%)"><div style="position:absolute;left:'+(50+Math.min(0,v)*2.5)+'%;width:'+Math.abs(v)*2.5+'%;background:'+(v<0?"#a84226":"#00796e")+'"></div></div><strong>'+fixed(v)+'%</strong></div>'
+     }
+     return cashTrace(t,match,b)+"<strong>Annual operating margin · zero at center</strong>"+line("Per visit",a)+line("Linked",b)+
+       finding("Linked margin is "+money(b.margin)+". Month 12 cash is "+money(b.close12)+".","The signed settlement of "+money(end.adj_paid)+" changes cash in month "+end.month+". "+(+b.low_cash<0?"A negative balance marks a modeled funding gap.":"All linked month-end balances stay nonnegative."))+
+       grid(["Dollars","Per visit","Linked"],[["Annual margin","margin"],["Lowest closing cash","low_cash"],["Cash at month 12","close12"],["Pending at month 12","pending12"],["Cash at month 16","close16"]].map(([label,k])=>[label,money(a[k]),money(b[k])]))
+   },
+   checks:[
+     ["How many dollars of ordinary linked revenue are earned in month one?","Multiply 980 members by 14 dollars and by 0.96.",13171.20,.01],
+     ["What is the signed settlement in dollars with 50% sharing and 120% outside spend?","Subtract 1.20 times 114,000 from 120,000 and take half.",-8400,.01],
+     ["With a three-month lag, 50% sharing and 100% outside spend, what is the month 12 closing balance in dollars?","Start with 30,000, add 10,131.20 of margin and subtract 44,025.60 pending.",-3894.40,.01]]
+ },
+ "RA-02":{
+   short:"Grant budgets",heading:"Which proposals can start on time?",
+   prompt:"Choose a quarterly budget and a monthly limit on coordinator hours. Compare three screens for eight fictional grants. Each favors distinct priorities, then higher award value. A missed start means one grant must drop out even after rescheduling.",
+   inputs:[["Internal budget",[130000,75000,100000,160000]," USD"],["Hours per month",[84,68,100]],["Files",["timely","delayed"]]],
+   render(t,[budget,cap,files]){
+     const match=r=>r.budget_usd===budget&&r.monthly_hours===cap
+     const rows=t.decisions.filter(r=>match(r)&&r.files===files)
+     const calendar=rows.find(r=>r.policy==="calendar")
+     const fmt=v=>"$"+Number(v).toLocaleString("en-US")
+     const stress=t.stress.filter(r=>match(r)&&r.policy==="calendar")
+     const names={budget:"Budget only",pooled:"Quarterly hours",calendar:"Monthly calendar"}
+     return grid(["Screen","Choice","Cost","Award","Missed","Kept","Kept award"],rows.map(r=>[names[r.policy],r.plan,fmt(r.internal_usd),fmt(r.award_usd),r.missed,r.retained,fmt(r.retained_usd)]))+
+       bars("Coordinator hours for the calendar choice",["Month 1","Month 2","Month 3"],[calendar.m1,calendar.m2,calendar.m3]," h",0)+
+       finding("Start months · "+calendar.schedule+". This covers "+calendar.priorities+" of 5 priorities.",
+         (files==="delayed"?"B, C and E have one-month file delays. ":"Files arrive as planned. ")+
+         "If the original timely choice "+stress[0].plan+" stays fixed, "+stress.filter(r=>+r.missed===0).length+" of 8 delay patterns allow every grant to start. These patterns have no assigned probabilities.")
+   },
+   checks:[
+     ["How many coordinator hours do A, B, C and G require altogether?","Add 54, 52, 56 and 26.",188,0],
+     ["At 84 hours a month, how many hours short is that group by the end of month two?","All four grants have deadlines by month two. Subtract two months of capacity from 188.",20,0],
+     ["At $130,000 and 84 hours, how many delay patterns prevent the timely calendar choice from starting in full?","Both B and C must be late. E can arrive either way.",2,0]]
+ },
+}
+// One point per original sample or month. The axis labels and the accompanying
+// text are generated from the same records as the plotted lines.
+function timeline(label,curves,ticks,limits,unit,highlights=""){
+  const [lo,hi]=limits
+  const X=t=>51+483*t
+  const Y=v=>127-111*(v-lo)/(hi-lo)
+  const money=v=>(v<0?"−":"")+"$"+Math.abs(v/1000)+"k"
+  const value=v=>v===0?"0":unit==="USD"?money(v):fixed(v,1)
+  const tick=(x,y,t,anchor)=>'<text x="'+fixed(x)+'" y="'+fixed(y)+'" fill="#3d5663" font-size="12" text-anchor="'+anchor+'">'+t+'</text>'
+  const levels=lo<0?[lo,0,hi]:[0,hi/2,hi]
+  const guides=levels.map(v=>'<path d="M51 '+fixed(Y(v))+'H534" stroke="'+(v===0?'#627a81':'#dce4e2')+'"/>'+tick(45,Y(v)+4,value(v),"end")).join("")
+  const lines=curves.map(([points,color,dashed])=>{
+    let gap=true,path=""
+    for(const [x,v] of points){
+      if(v===null){gap=true;continue}
+      path+=(gap?"M":"L")+fixed(X(x))+" "+fixed(Y(v))+" "
+      gap=false
+    }
+    const dots=points.filter(p=>p[1]!==null).map(([x,v])=>'<circle cx="'+fixed(X(x))+'" cy="'+fixed(Y(v))+'" r="'+(points.length>100?1.25:2.9)+'" fill="'+color+'"/>').join("")
+    return '<path fill="none" stroke="'+color+'" stroke-width="2.1" '+(dashed?'stroke-dasharray="5 4"':'')+' d="'+path+'"/>'+dots
+  }).join("")
+  return '<svg viewBox="0 0 552 157" class="map" role="img" aria-label="'+label+'">'+highlights+guides+lines+
+    ticks.map(([x,t])=>tick(X(x),146,t,"middle")).join("")+'</svg>'
+}
+function motionTrace(t,motion,channel,loss){
+  const gyro=channel==="gyro",unit=gyro?"°/s":"m/s²"
+  const trace=t.traces.filter(r=>r.motion===motion).map(r=>[+r.ms/4000,gyro?Math.hypot(+r.wx,+r.wy,+r.wz):Math.hypot(+r.ax,+r.ay,+r.az)])
+  const peak=points=>Math.max(...points.map(p=>p[1]))
+  // All rotations in this exercise preserve pointwise magnitudes.
+  const versions=t.masks.filter(r=>r.loss===loss).map(r=>{
+    const missing=new Set(r.missing?r.missing.split(" ").map(Number):[])
+    const kept=trace.map(([x,v],i)=>[x,missing.has(i)?null:v])
+    return {kept,missing,seed:r.seed,top:peak(kept)}
+  })
+  const worst=versions.reduce((a,b)=>a.top<=b.top?a:b)
+  const shade=[...worst.missing].map(i=>'<rect x="'+fixed(51+483*i/200-1.2)+'" y="11" width="2.5" height="116" fill="#f4ddc9"/>').join("")
+  const label="Peak magnitude · original "+fixed(peak(trace))+" "+unit+" · retained "+fixed(worst.top)+" "+unit
+  return '<strong>'+label+'</strong>'+timeline(label,[[trace,"#b36130",true],[worst.kept,"#006c61",false]],
+    [0,1,2,3,4].map(n=>[n/4,n+" s"]),[0,peak(trace)],unit,shade)+
+    '<small>'+(loss==="intact"?"All 200 samples are present.":"Mask "+worst.seed+" has the lowest retained peak. Shading marks missing samples. Green shows retained readings over the original trace.")+
+    " The vector length is independent of axis orientation.</small>"
+}
+function cashTrace(t,match,linked){
+  const curves=[t.cash.filter(r=>r.plan==="visit"),t.cash.filter(match)].map(rows=>rows.map(r=>[(+r.month-1)/15,+r.closing]))
+  const values=curves.flat().map(p=>p[1])
+  const lo=Math.min(0,Math.floor(Math.min(...values)/10000)*10000)
+  const hi=Math.ceil(Math.max(...values)/10000)*10000
+  const label="Month-end cash balances in USD. The linked plan reaches its lowest balance in month "+linked.low_month+"."
+  return '<strong>Month-end cash · USD</strong>'+timeline(label,[[curves[0],"#a95127",true],[curves[1],"#006c61",false]],
+    [1,4,8,12,16].map(m=>[(m-1)/15,String(m)]),[lo,hi],"USD",
+    '<rect x="421.3" y="11" width="113" height="116" fill="#e5eeed"/>')+
+    '<small>Solid green shows linked payments. The dashed line shows payment per visit. Shading marks months 13–16, when earlier bills can still settle.</small>'
 }
 function fixed(v,n=2){return (+v).toFixed(n)}
 function finding(head,body){return '<div class="insight"><strong>'+head+'</strong><small>'+body+'</small></div>'}
@@ -308,7 +502,7 @@ function caseRoom(id,requested){
   play.innerHTML="<summary>Experiment with the inputs</summary>"
   play.append(simulateCard(id));play.open=!requested
   area.append(play,resources)
-  for(const key of ["learn","challenge","check","answers",item.draft,"memo","README","practice","protocol","A05-protocol"]){
+  for(const key of ["learn","challenge","check","answers",item.draft,"memo","README","limits","practice","protocol","A05-protocol"]){
     if(key==="check")area.append(checks(id))
     else if(DATA.guides[id][key])addGuide(id,key,key===requested)
   }

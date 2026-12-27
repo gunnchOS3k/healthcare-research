@@ -1,5 +1,6 @@
 """Check interfaces where an advanced case reuses an earlier input."""
 from pathlib import Path
+import csv
 import runpy
 from tempfile import TemporaryDirectory
 import unittest
@@ -11,6 +12,13 @@ class Connections(unittest.TestCase):
     def test_motion_and_tract_copies(self):
         for a,b,name in [("HI-05","DH-01","windows.csv"),("CP-02","PH-01","tracts.csv")]:
             self.assertEqual((BASE/a/name).read_bytes(),(BASE/b/name).read_bytes())
+
+    def test_digital_access_census_footprint(self):
+        def observations(k, table):
+            with (BASE/k/"tracts.csv").open(encoding="utf8") as source:
+                return [(r["GEO_ID"],r["lat"],r["lon"],r[table+"_E001"])
+                        for r in csv.DictReader(source)]
+        self.assertEqual(observations("PH-01","B08201"),observations("PH-02","B28001"))
 
     def test_original_arrival_streams(self):
         generate = runpy.run_path(str(BASE / "EX-01" / "generate.py"))["generate"]

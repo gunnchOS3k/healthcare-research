@@ -1,0 +1,2305 @@
+scenario,rule,device,minute,delivered,truth,alarms,valid,credited
+clean,rows,A,1,10,,,10,10
+clean,rows,A,2,10,,,10,10
+clean,rows,A,3,10,,,10,10
+clean,rows,A,4,10,,,10,10
+clean,rows,A,5,10,,,10,10
+clean,rows,A,6,10,,,10,10
+clean,rows,A,7,10,,,10,10
+clean,rows,A,8,10,,,10,10
+clean,rows,A,9,10,,,10,10
+clean,rows,A,10,10,,,10,10
+clean,rows,A,11,10,,,10,10
+clean,rows,A,12,10,,,10,10
+clean,rows,B,1,10,,,10,10
+clean,rows,B,2,10,,,10,10
+clean,rows,B,3,10,,,10,10
+clean,rows,B,4,10,,,10,10
+clean,rows,B,5,10,,,10,10
+clean,rows,B,6,10,,,10,10
+clean,rows,B,7,10,,,10,10
+clean,rows,B,8,10,,,10,10
+clean,rows,B,9,10,,,10,10
+clean,rows,B,10,10,,,10,10
+clean,rows,B,11,10,,,10,10
+clean,rows,B,12,10,,,10,10
+clean,rows,C,1,10,,,10,10
+clean,rows,C,2,10,,,10,10
+clean,rows,C,3,10,,,10,10
+clean,rows,C,4,10,,,10,10
+clean,rows,C,5,10,,,10,10
+clean,rows,C,6,10,,,10,10
+clean,rows,C,7,10,,,10,10
+clean,rows,C,8,10,,,10,10
+clean,rows,C,9,10,,,10,10
+clean,rows,C,10,10,,,10,10
+clean,rows,C,11,10,,,10,10
+clean,rows,C,12,10,,,10,10
+clean,rows,D,1,10,,,10,10
+clean,rows,D,2,10,,,10,10
+clean,rows,D,3,10,,,10,10
+clean,rows,D,4,10,,,10,10
+clean,rows,D,5,10,,,10,10
+clean,rows,D,6,10,,,10,10
+clean,rows,D,7,10,,,10,10
+clean,rows,D,8,10,,,10,10
+clean,rows,D,9,10,,,10,10
+clean,rows,D,10,10,,,10,10
+clean,rows,D,11,10,,,10,10
+clean,rows,D,12,10,,,10,10
+clean,strict,A,1,10,,,10,10
+clean,strict,A,2,10,,,10,10
+clean,strict,A,3,10,,,10,10
+clean,strict,A,4,10,,,10,10
+clean,strict,A,5,10,,,10,10
+clean,strict,A,6,10,,,10,10
+clean,strict,A,7,10,,,10,10
+clean,strict,A,8,10,,,10,10
+clean,strict,A,9,10,,,10,10
+clean,strict,A,10,10,,,10,10
+clean,strict,A,11,10,,,10,10
+clean,strict,A,12,10,,,10,10
+clean,strict,B,1,10,,,10,10
+clean,strict,B,2,10,,unit,10,0
+clean,strict,B,3,10,,,10,10
+clean,strict,B,4,10,,unit,10,0
+clean,strict,B,5,10,,,10,10
+clean,strict,B,6,10,,unit,10,0
+clean,strict,B,7,10,,,10,10
+clean,strict,B,8,10,,unit,10,0
+clean,strict,B,9,10,,,10,10
+clean,strict,B,10,10,,unit,10,0
+clean,strict,B,11,10,,,10,10
+clean,strict,B,12,10,,unit,10,0
+clean,strict,C,1,10,,,10,10
+clean,strict,C,2,10,,,10,10
+clean,strict,C,3,10,,clock,10,0
+clean,strict,C,4,10,,,10,10
+clean,strict,C,5,10,,,10,10
+clean,strict,C,6,10,,clock,10,0
+clean,strict,C,7,10,,,10,10
+clean,strict,C,8,10,,,10,10
+clean,strict,C,9,10,,clock,10,0
+clean,strict,C,10,10,,,10,10
+clean,strict,C,11,10,,,10,10
+clean,strict,C,12,10,,clock,10,0
+clean,strict,D,1,10,,,10,10
+clean,strict,D,2,10,,,10,10
+clean,strict,D,3,10,,,10,10
+clean,strict,D,4,10,,,10,10
+clean,strict,D,5,10,,,10,10
+clean,strict,D,6,10,,,10,10
+clean,strict,D,7,10,,,10,10
+clean,strict,D,8,10,,,10,10
+clean,strict,D,9,10,,,10,10
+clean,strict,D,10,10,,,10,10
+clean,strict,D,11,10,,,10,10
+clean,strict,D,12,10,,,10,10
+clean,reconcile,A,1,10,,,10,10
+clean,reconcile,A,2,10,,,10,10
+clean,reconcile,A,3,10,,,10,10
+clean,reconcile,A,4,10,,,10,10
+clean,reconcile,A,5,10,,,10,10
+clean,reconcile,A,6,10,,,10,10
+clean,reconcile,A,7,10,,,10,10
+clean,reconcile,A,8,10,,,10,10
+clean,reconcile,A,9,10,,,10,10
+clean,reconcile,A,10,10,,,10,10
+clean,reconcile,A,11,10,,,10,10
+clean,reconcile,A,12,10,,,10,10
+clean,reconcile,B,1,10,,,10,10
+clean,reconcile,B,2,10,,,10,10
+clean,reconcile,B,3,10,,,10,10
+clean,reconcile,B,4,10,,,10,10
+clean,reconcile,B,5,10,,,10,10
+clean,reconcile,B,6,10,,,10,10
+clean,reconcile,B,7,10,,,10,10
+clean,reconcile,B,8,10,,,10,10
+clean,reconcile,B,9,10,,,10,10
+clean,reconcile,B,10,10,,,10,10
+clean,reconcile,B,11,10,,,10,10
+clean,reconcile,B,12,10,,,10,10
+clean,reconcile,C,1,10,,,10,10
+clean,reconcile,C,2,10,,,10,10
+clean,reconcile,C,3,10,,,10,10
+clean,reconcile,C,4,10,,,10,10
+clean,reconcile,C,5,10,,,10,10
+clean,reconcile,C,6,10,,,10,10
+clean,reconcile,C,7,10,,,10,10
+clean,reconcile,C,8,10,,,10,10
+clean,reconcile,C,9,10,,,10,10
+clean,reconcile,C,10,10,,,10,10
+clean,reconcile,C,11,10,,,10,10
+clean,reconcile,C,12,10,,,10,10
+clean,reconcile,D,1,10,,,10,10
+clean,reconcile,D,2,10,,,10,10
+clean,reconcile,D,3,10,,,10,10
+clean,reconcile,D,4,10,,,10,10
+clean,reconcile,D,5,10,,,10,10
+clean,reconcile,D,6,10,,,10,10
+clean,reconcile,D,7,10,,,10,10
+clean,reconcile,D,8,10,,,10,10
+clean,reconcile,D,9,10,,,10,10
+clean,reconcile,D,10,10,,,10,10
+clean,reconcile,D,11,10,,,10,10
+clean,reconcile,D,12,10,,,10,10
+unit,rows,A,1,10,unit,,9,10
+unit,rows,A,2,10,,,10,10
+unit,rows,A,3,10,unit,,9,10
+unit,rows,A,4,10,,,10,10
+unit,rows,A,5,10,,,10,10
+unit,rows,A,6,10,unit,,9,10
+unit,rows,A,7,10,,,10,10
+unit,rows,A,8,10,unit,,9,10
+unit,rows,A,9,10,,,10,10
+unit,rows,A,10,10,,,10,10
+unit,rows,A,11,10,unit,,9,10
+unit,rows,A,12,10,,,10,10
+unit,rows,B,1,10,,,10,10
+unit,rows,B,2,10,unit,,9,10
+unit,rows,B,3,10,,,10,10
+unit,rows,B,4,10,,,10,10
+unit,rows,B,5,10,unit,,9,10
+unit,rows,B,6,10,,,10,10
+unit,rows,B,7,10,unit,,9,10
+unit,rows,B,8,10,,,10,10
+unit,rows,B,9,10,,,10,10
+unit,rows,B,10,10,unit,,9,10
+unit,rows,B,11,10,,,10,10
+unit,rows,B,12,10,unit,,9,10
+unit,rows,C,1,10,unit,,9,10
+unit,rows,C,2,10,,,10,10
+unit,rows,C,3,10,,,10,10
+unit,rows,C,4,10,unit,,9,10
+unit,rows,C,5,10,,,10,10
+unit,rows,C,6,10,unit,,9,10
+unit,rows,C,7,10,,,10,10
+unit,rows,C,8,10,,,10,10
+unit,rows,C,9,10,unit,,9,10
+unit,rows,C,10,10,,,10,10
+unit,rows,C,11,10,unit,,9,10
+unit,rows,C,12,10,,,10,10
+unit,rows,D,1,10,,,10,10
+unit,rows,D,2,10,,,10,10
+unit,rows,D,3,10,unit,,9,10
+unit,rows,D,4,10,,,10,10
+unit,rows,D,5,10,unit,,9,10
+unit,rows,D,6,10,,,10,10
+unit,rows,D,7,10,,,10,10
+unit,rows,D,8,10,unit,,9,10
+unit,rows,D,9,10,,,10,10
+unit,rows,D,10,10,unit,,9,10
+unit,rows,D,11,10,,,10,10
+unit,rows,D,12,10,,,10,10
+unit,strict,A,1,10,unit,unit,9,9
+unit,strict,A,2,10,,,10,10
+unit,strict,A,3,10,unit,unit,9,9
+unit,strict,A,4,10,,,10,10
+unit,strict,A,5,10,,,10,10
+unit,strict,A,6,10,unit,unit,9,9
+unit,strict,A,7,10,,,10,10
+unit,strict,A,8,10,unit,unit,9,9
+unit,strict,A,9,10,,,10,10
+unit,strict,A,10,10,,,10,10
+unit,strict,A,11,10,unit,unit,9,9
+unit,strict,A,12,10,,,10,10
+unit,strict,B,1,10,,,10,10
+unit,strict,B,2,10,unit,unit,9,1
+unit,strict,B,3,10,,,10,10
+unit,strict,B,4,10,,unit,10,0
+unit,strict,B,5,10,unit,unit,9,9
+unit,strict,B,6,10,,unit,10,0
+unit,strict,B,7,10,unit,unit,9,9
+unit,strict,B,8,10,,unit,10,0
+unit,strict,B,9,10,,,10,10
+unit,strict,B,10,10,unit,unit,9,0
+unit,strict,B,11,10,,,10,10
+unit,strict,B,12,10,unit,unit,9,1
+unit,strict,C,1,10,unit,unit,9,9
+unit,strict,C,2,10,,,10,10
+unit,strict,C,3,10,,clock,10,0
+unit,strict,C,4,10,unit,unit,9,9
+unit,strict,C,5,10,,,10,10
+unit,strict,C,6,10,unit,clock unit,9,0
+unit,strict,C,7,10,,,10,10
+unit,strict,C,8,10,,,10,10
+unit,strict,C,9,10,unit,clock unit,9,0
+unit,strict,C,10,10,,,10,10
+unit,strict,C,11,10,unit,unit,9,9
+unit,strict,C,12,10,,clock,10,0
+unit,strict,D,1,10,,,10,10
+unit,strict,D,2,10,,,10,10
+unit,strict,D,3,10,unit,unit,9,9
+unit,strict,D,4,10,,,10,10
+unit,strict,D,5,10,unit,unit,9,9
+unit,strict,D,6,10,,,10,10
+unit,strict,D,7,10,,,10,10
+unit,strict,D,8,10,unit,unit,9,9
+unit,strict,D,9,10,,,10,10
+unit,strict,D,10,10,unit,unit,9,9
+unit,strict,D,11,10,,,10,10
+unit,strict,D,12,10,,,10,10
+unit,reconcile,A,1,10,unit,unit,9,9
+unit,reconcile,A,2,10,,,10,10
+unit,reconcile,A,3,10,unit,,9,10
+unit,reconcile,A,4,10,,,10,10
+unit,reconcile,A,5,10,,,10,10
+unit,reconcile,A,6,10,unit,unit,9,9
+unit,reconcile,A,7,10,,,10,10
+unit,reconcile,A,8,10,unit,,9,10
+unit,reconcile,A,9,10,,,10,10
+unit,reconcile,A,10,10,,,10,10
+unit,reconcile,A,11,10,unit,unit,9,9
+unit,reconcile,A,12,10,,,10,10
+unit,reconcile,B,1,10,,,10,10
+unit,reconcile,B,2,10,unit,,9,10
+unit,reconcile,B,3,10,,,10,10
+unit,reconcile,B,4,10,,,10,10
+unit,reconcile,B,5,10,unit,unit,9,9
+unit,reconcile,B,6,10,,,10,10
+unit,reconcile,B,7,10,unit,,9,10
+unit,reconcile,B,8,10,,,10,10
+unit,reconcile,B,9,10,,,10,10
+unit,reconcile,B,10,10,unit,unit,9,9
+unit,reconcile,B,11,10,,,10,10
+unit,reconcile,B,12,10,unit,,9,10
+unit,reconcile,C,1,10,unit,,9,10
+unit,reconcile,C,2,10,,,10,10
+unit,reconcile,C,3,10,,,10,10
+unit,reconcile,C,4,10,unit,unit,9,9
+unit,reconcile,C,5,10,,,10,10
+unit,reconcile,C,6,10,unit,,9,10
+unit,reconcile,C,7,10,,,10,10
+unit,reconcile,C,8,10,,,10,10
+unit,reconcile,C,9,10,unit,unit,9,9
+unit,reconcile,C,10,10,,,10,10
+unit,reconcile,C,11,10,unit,,9,10
+unit,reconcile,C,12,10,,,10,10
+unit,reconcile,D,1,10,,,10,10
+unit,reconcile,D,2,10,,,10,10
+unit,reconcile,D,3,10,unit,unit,9,9
+unit,reconcile,D,4,10,,,10,10
+unit,reconcile,D,5,10,unit,,9,10
+unit,reconcile,D,6,10,,,10,10
+unit,reconcile,D,7,10,,,10,10
+unit,reconcile,D,8,10,unit,unit,9,9
+unit,reconcile,D,9,10,,,10,10
+unit,reconcile,D,10,10,unit,,9,10
+unit,reconcile,D,11,10,,,10,10
+unit,reconcile,D,12,10,,,10,10
+copy,rows,A,1,11,copy,length,10,11
+copy,rows,A,2,11,copy,length,9,11
+copy,rows,A,3,10,,,10,10
+copy,rows,A,4,10,,,10,10
+copy,rows,A,5,11,copy,length,10,11
+copy,rows,A,6,11,copy,length,9,11
+copy,rows,A,7,10,,,10,10
+copy,rows,A,8,10,,,10,10
+copy,rows,A,9,11,copy,length,10,11
+copy,rows,A,10,11,copy,length,9,11
+copy,rows,A,11,10,,,10,10
+copy,rows,A,12,10,,,10,10
+copy,rows,B,1,10,,,10,10
+copy,rows,B,2,10,,,10,10
+copy,rows,B,3,11,copy,length,10,11
+copy,rows,B,4,11,copy,length,9,11
+copy,rows,B,5,10,,,10,10
+copy,rows,B,6,10,,,10,10
+copy,rows,B,7,11,copy,length,10,11
+copy,rows,B,8,11,copy,length,9,11
+copy,rows,B,9,10,,,10,10
+copy,rows,B,10,10,,,10,10
+copy,rows,B,11,11,copy,length,10,11
+copy,rows,B,12,11,copy,length,9,11
+copy,rows,C,1,11,copy,length,10,11
+copy,rows,C,2,11,copy,length,9,11
+copy,rows,C,3,10,,,10,10
+copy,rows,C,4,10,,,10,10
+copy,rows,C,5,11,copy,length,10,11
+copy,rows,C,6,11,copy,length,9,11
+copy,rows,C,7,10,,,10,10
+copy,rows,C,8,10,,,10,10
+copy,rows,C,9,11,copy,length,10,11
+copy,rows,C,10,11,copy,length,9,11
+copy,rows,C,11,10,,,10,10
+copy,rows,C,12,10,,,10,10
+copy,rows,D,1,10,,,10,10
+copy,rows,D,2,10,,,10,10
+copy,rows,D,3,11,copy,length,10,11
+copy,rows,D,4,11,copy,length,9,11
+copy,rows,D,5,10,,,10,10
+copy,rows,D,6,10,,,10,10
+copy,rows,D,7,11,copy,length,10,11
+copy,rows,D,8,11,copy,length,9,11
+copy,rows,D,9,10,,,10,10
+copy,rows,D,10,10,,,10,10
+copy,rows,D,11,11,copy,length,10,11
+copy,rows,D,12,11,copy,length,9,11
+copy,strict,A,1,11,copy,copy,10,9
+copy,strict,A,2,11,copy,copy,9,9
+copy,strict,A,3,10,,,10,10
+copy,strict,A,4,10,,,10,10
+copy,strict,A,5,11,copy,copy,10,9
+copy,strict,A,6,11,copy,copy,9,9
+copy,strict,A,7,10,,,10,10
+copy,strict,A,8,10,,,10,10
+copy,strict,A,9,11,copy,copy,10,9
+copy,strict,A,10,11,copy,copy,9,9
+copy,strict,A,11,10,,,10,10
+copy,strict,A,12,10,,,10,10
+copy,strict,B,1,10,,,10,10
+copy,strict,B,2,10,,unit,10,0
+copy,strict,B,3,11,copy,copy,10,9
+copy,strict,B,4,11,copy,copy unit,9,0
+copy,strict,B,5,10,,,10,10
+copy,strict,B,6,10,,unit,10,0
+copy,strict,B,7,11,copy,copy,10,9
+copy,strict,B,8,11,copy,copy unit,9,0
+copy,strict,B,9,10,,,10,10
+copy,strict,B,10,10,,unit,10,0
+copy,strict,B,11,11,copy,copy,10,9
+copy,strict,B,12,11,copy,copy unit,9,0
+copy,strict,C,1,11,copy,copy,10,9
+copy,strict,C,2,11,copy,copy,9,9
+copy,strict,C,3,10,,clock,10,0
+copy,strict,C,4,10,,,10,10
+copy,strict,C,5,11,copy,copy,10,9
+copy,strict,C,6,11,copy,clock copy,9,0
+copy,strict,C,7,10,,,10,10
+copy,strict,C,8,10,,,10,10
+copy,strict,C,9,11,copy,clock copy,10,0
+copy,strict,C,10,11,copy,copy,9,9
+copy,strict,C,11,10,,,10,10
+copy,strict,C,12,10,,clock,10,0
+copy,strict,D,1,10,,,10,10
+copy,strict,D,2,10,,,10,10
+copy,strict,D,3,11,copy,copy,10,9
+copy,strict,D,4,11,copy,copy,9,9
+copy,strict,D,5,10,,,10,10
+copy,strict,D,6,10,,,10,10
+copy,strict,D,7,11,copy,copy,10,9
+copy,strict,D,8,11,copy,copy,9,9
+copy,strict,D,9,10,,,10,10
+copy,strict,D,10,10,,,10,10
+copy,strict,D,11,11,copy,copy,10,9
+copy,strict,D,12,11,copy,copy,9,9
+copy,reconcile,A,1,11,copy,copy,10,10
+copy,reconcile,A,2,11,copy,copy,9,9
+copy,reconcile,A,3,10,,,10,10
+copy,reconcile,A,4,10,,,10,10
+copy,reconcile,A,5,11,copy,copy,10,10
+copy,reconcile,A,6,11,copy,copy,9,9
+copy,reconcile,A,7,10,,,10,10
+copy,reconcile,A,8,10,,,10,10
+copy,reconcile,A,9,11,copy,copy,10,10
+copy,reconcile,A,10,11,copy,copy,9,9
+copy,reconcile,A,11,10,,,10,10
+copy,reconcile,A,12,10,,,10,10
+copy,reconcile,B,1,10,,,10,10
+copy,reconcile,B,2,10,,,10,10
+copy,reconcile,B,3,11,copy,copy,10,10
+copy,reconcile,B,4,11,copy,copy,9,9
+copy,reconcile,B,5,10,,,10,10
+copy,reconcile,B,6,10,,,10,10
+copy,reconcile,B,7,11,copy,copy,10,10
+copy,reconcile,B,8,11,copy,copy,9,9
+copy,reconcile,B,9,10,,,10,10
+copy,reconcile,B,10,10,,,10,10
+copy,reconcile,B,11,11,copy,copy,10,10
+copy,reconcile,B,12,11,copy,copy,9,9
+copy,reconcile,C,1,11,copy,copy,10,10
+copy,reconcile,C,2,11,copy,copy,9,9
+copy,reconcile,C,3,10,,,10,10
+copy,reconcile,C,4,10,,,10,10
+copy,reconcile,C,5,11,copy,copy,10,10
+copy,reconcile,C,6,11,copy,copy,9,9
+copy,reconcile,C,7,10,,,10,10
+copy,reconcile,C,8,10,,,10,10
+copy,reconcile,C,9,11,copy,copy,10,10
+copy,reconcile,C,10,11,copy,copy,9,9
+copy,reconcile,C,11,10,,,10,10
+copy,reconcile,C,12,10,,,10,10
+copy,reconcile,D,1,10,,,10,10
+copy,reconcile,D,2,10,,,10,10
+copy,reconcile,D,3,11,copy,copy,10,10
+copy,reconcile,D,4,11,copy,copy,9,9
+copy,reconcile,D,5,10,,,10,10
+copy,reconcile,D,6,10,,,10,10
+copy,reconcile,D,7,11,copy,copy,10,10
+copy,reconcile,D,8,11,copy,copy,9,9
+copy,reconcile,D,9,10,,,10,10
+copy,reconcile,D,10,10,,,10,10
+copy,reconcile,D,11,11,copy,copy,10,10
+copy,reconcile,D,12,11,copy,copy,9,9
+copy+unit,rows,A,1,11,copy unit,length,9,11
+copy+unit,rows,A,2,11,copy,length,9,11
+copy+unit,rows,A,3,10,unit,,9,10
+copy+unit,rows,A,4,10,,,10,10
+copy+unit,rows,A,5,11,copy,length,10,11
+copy+unit,rows,A,6,11,copy unit,length,8,11
+copy+unit,rows,A,7,10,,,10,10
+copy+unit,rows,A,8,10,unit,,9,10
+copy+unit,rows,A,9,11,copy,length,10,11
+copy+unit,rows,A,10,11,copy,length,9,11
+copy+unit,rows,A,11,10,unit,,9,10
+copy+unit,rows,A,12,10,,,10,10
+copy+unit,rows,B,1,10,,,10,10
+copy+unit,rows,B,2,10,unit,,9,10
+copy+unit,rows,B,3,11,copy,length,10,11
+copy+unit,rows,B,4,11,copy,length,9,11
+copy+unit,rows,B,5,10,unit,,9,10
+copy+unit,rows,B,6,10,,,10,10
+copy+unit,rows,B,7,11,copy unit,length,9,11
+copy+unit,rows,B,8,11,copy,length,9,11
+copy+unit,rows,B,9,10,,,10,10
+copy+unit,rows,B,10,10,unit,,9,10
+copy+unit,rows,B,11,11,copy,length,10,11
+copy+unit,rows,B,12,11,copy unit,length,8,11
+copy+unit,rows,C,1,11,copy unit,length,9,11
+copy+unit,rows,C,2,11,copy,length,9,11
+copy+unit,rows,C,3,10,,,10,10
+copy+unit,rows,C,4,10,unit,,9,10
+copy+unit,rows,C,5,11,copy,length,10,11
+copy+unit,rows,C,6,11,copy unit,length,8,11
+copy+unit,rows,C,7,10,,,10,10
+copy+unit,rows,C,8,10,,,10,10
+copy+unit,rows,C,9,11,copy unit,length,9,11
+copy+unit,rows,C,10,11,copy,length,9,11
+copy+unit,rows,C,11,10,unit,,9,10
+copy+unit,rows,C,12,10,,,10,10
+copy+unit,rows,D,1,10,,,10,10
+copy+unit,rows,D,2,10,,,10,10
+copy+unit,rows,D,3,11,copy unit,length,9,11
+copy+unit,rows,D,4,11,copy,length,9,11
+copy+unit,rows,D,5,10,unit,,9,10
+copy+unit,rows,D,6,10,,,10,10
+copy+unit,rows,D,7,11,copy,length,10,11
+copy+unit,rows,D,8,11,copy unit,length,8,11
+copy+unit,rows,D,9,10,,,10,10
+copy+unit,rows,D,10,10,unit,,9,10
+copy+unit,rows,D,11,11,copy,length,10,11
+copy+unit,rows,D,12,11,copy,length,9,11
+copy+unit,strict,A,1,11,copy unit,copy unit,9,8
+copy+unit,strict,A,2,11,copy,copy,9,9
+copy+unit,strict,A,3,10,unit,unit,9,9
+copy+unit,strict,A,4,10,,,10,10
+copy+unit,strict,A,5,11,copy,copy,10,9
+copy+unit,strict,A,6,11,copy unit,copy unit,8,8
+copy+unit,strict,A,7,10,,,10,10
+copy+unit,strict,A,8,10,unit,unit,9,9
+copy+unit,strict,A,9,11,copy,copy,10,9
+copy+unit,strict,A,10,11,copy,copy,9,9
+copy+unit,strict,A,11,10,unit,unit,9,9
+copy+unit,strict,A,12,10,,,10,10
+copy+unit,strict,B,1,10,,,10,10
+copy+unit,strict,B,2,10,unit,unit,9,1
+copy+unit,strict,B,3,11,copy,copy,10,9
+copy+unit,strict,B,4,11,copy,copy unit,9,0
+copy+unit,strict,B,5,10,unit,unit,9,9
+copy+unit,strict,B,6,10,,unit,10,0
+copy+unit,strict,B,7,11,copy unit,copy unit,9,8
+copy+unit,strict,B,8,11,copy,copy unit,9,0
+copy+unit,strict,B,9,10,,,10,10
+copy+unit,strict,B,10,10,unit,unit,9,0
+copy+unit,strict,B,11,11,copy,copy,10,9
+copy+unit,strict,B,12,11,copy unit,copy unit,8,1
+copy+unit,strict,C,1,11,copy unit,copy unit,9,8
+copy+unit,strict,C,2,11,copy,copy,9,9
+copy+unit,strict,C,3,10,,clock,10,0
+copy+unit,strict,C,4,10,unit,unit,9,9
+copy+unit,strict,C,5,11,copy,copy,10,9
+copy+unit,strict,C,6,11,copy unit,clock copy unit,8,0
+copy+unit,strict,C,7,10,,,10,10
+copy+unit,strict,C,8,10,,,10,10
+copy+unit,strict,C,9,11,copy unit,clock copy unit,9,0
+copy+unit,strict,C,10,11,copy,copy,9,9
+copy+unit,strict,C,11,10,unit,unit,9,9
+copy+unit,strict,C,12,10,,clock,10,0
+copy+unit,strict,D,1,10,,,10,10
+copy+unit,strict,D,2,10,,,10,10
+copy+unit,strict,D,3,11,copy unit,copy unit,9,8
+copy+unit,strict,D,4,11,copy,copy,9,9
+copy+unit,strict,D,5,10,unit,unit,9,9
+copy+unit,strict,D,6,10,,,10,10
+copy+unit,strict,D,7,11,copy,copy,10,9
+copy+unit,strict,D,8,11,copy unit,copy unit,8,8
+copy+unit,strict,D,9,10,,,10,10
+copy+unit,strict,D,10,10,unit,unit,9,9
+copy+unit,strict,D,11,11,copy,copy,10,9
+copy+unit,strict,D,12,11,copy,copy,9,9
+copy+unit,reconcile,A,1,11,copy unit,copy unit,9,9
+copy+unit,reconcile,A,2,11,copy,copy,9,9
+copy+unit,reconcile,A,3,10,unit,,9,10
+copy+unit,reconcile,A,4,10,,,10,10
+copy+unit,reconcile,A,5,11,copy,copy,10,10
+copy+unit,reconcile,A,6,11,copy unit,copy unit,8,8
+copy+unit,reconcile,A,7,10,,,10,10
+copy+unit,reconcile,A,8,10,unit,,9,10
+copy+unit,reconcile,A,9,11,copy,copy,10,10
+copy+unit,reconcile,A,10,11,copy,copy,9,9
+copy+unit,reconcile,A,11,10,unit,unit,9,9
+copy+unit,reconcile,A,12,10,,,10,10
+copy+unit,reconcile,B,1,10,,,10,10
+copy+unit,reconcile,B,2,10,unit,,9,10
+copy+unit,reconcile,B,3,11,copy,copy,10,10
+copy+unit,reconcile,B,4,11,copy,copy,9,9
+copy+unit,reconcile,B,5,10,unit,unit,9,9
+copy+unit,reconcile,B,6,10,,,10,10
+copy+unit,reconcile,B,7,11,copy unit,copy,9,10
+copy+unit,reconcile,B,8,11,copy,copy,9,9
+copy+unit,reconcile,B,9,10,,,10,10
+copy+unit,reconcile,B,10,10,unit,unit,9,9
+copy+unit,reconcile,B,11,11,copy,copy,10,10
+copy+unit,reconcile,B,12,11,copy unit,copy,8,9
+copy+unit,reconcile,C,1,11,copy unit,copy,9,10
+copy+unit,reconcile,C,2,11,copy,copy,9,9
+copy+unit,reconcile,C,3,10,,,10,10
+copy+unit,reconcile,C,4,10,unit,unit,9,9
+copy+unit,reconcile,C,5,11,copy,copy,10,10
+copy+unit,reconcile,C,6,11,copy unit,copy,8,9
+copy+unit,reconcile,C,7,10,,,10,10
+copy+unit,reconcile,C,8,10,,,10,10
+copy+unit,reconcile,C,9,11,copy unit,copy unit,9,9
+copy+unit,reconcile,C,10,11,copy,copy,9,9
+copy+unit,reconcile,C,11,10,unit,,9,10
+copy+unit,reconcile,C,12,10,,,10,10
+copy+unit,reconcile,D,1,10,,,10,10
+copy+unit,reconcile,D,2,10,,,10,10
+copy+unit,reconcile,D,3,11,copy unit,copy unit,9,9
+copy+unit,reconcile,D,4,11,copy,copy,9,9
+copy+unit,reconcile,D,5,10,unit,,9,10
+copy+unit,reconcile,D,6,10,,,10,10
+copy+unit,reconcile,D,7,11,copy,copy,10,10
+copy+unit,reconcile,D,8,11,copy unit,copy unit,8,8
+copy+unit,reconcile,D,9,10,,,10,10
+copy+unit,reconcile,D,10,10,unit,,9,10
+copy+unit,reconcile,D,11,11,copy,copy,10,10
+copy+unit,reconcile,D,12,11,copy,copy,9,9
+gap,rows,A,1,9,gap,length,9,9
+gap,rows,A,2,8,gap,length,8,8
+gap,rows,A,3,7,gap,length,7,7
+gap,rows,A,4,10,,,10,10
+gap,rows,A,5,0,gap,length,0,0
+gap,rows,A,6,10,,,10,10
+gap,rows,A,7,9,gap,length,9,9
+gap,rows,A,8,8,gap,length,8,8
+gap,rows,A,9,7,gap,length,7,7
+gap,rows,A,10,10,,,10,10
+gap,rows,A,11,0,gap,length,0,0
+gap,rows,A,12,10,,,10,10
+gap,rows,B,1,8,gap,length,8,8
+gap,rows,B,2,7,gap,length,7,7
+gap,rows,B,3,10,,,10,10
+gap,rows,B,4,0,gap,length,0,0
+gap,rows,B,5,10,,,10,10
+gap,rows,B,6,9,gap,length,9,9
+gap,rows,B,7,8,gap,length,8,8
+gap,rows,B,8,7,gap,length,7,7
+gap,rows,B,9,10,,,10,10
+gap,rows,B,10,0,gap,length,0,0
+gap,rows,B,11,10,,,10,10
+gap,rows,B,12,9,gap,length,9,9
+gap,rows,C,1,7,gap,length,7,7
+gap,rows,C,2,10,,,10,10
+gap,rows,C,3,0,gap,length,0,0
+gap,rows,C,4,10,,,10,10
+gap,rows,C,5,9,gap,length,9,9
+gap,rows,C,6,8,gap,length,8,8
+gap,rows,C,7,7,gap,length,7,7
+gap,rows,C,8,10,,,10,10
+gap,rows,C,9,0,gap,length,0,0
+gap,rows,C,10,10,,,10,10
+gap,rows,C,11,9,gap,length,9,9
+gap,rows,C,12,8,gap,length,8,8
+gap,rows,D,1,10,,,10,10
+gap,rows,D,2,0,gap,length,0,0
+gap,rows,D,3,10,,,10,10
+gap,rows,D,4,9,gap,length,9,9
+gap,rows,D,5,8,gap,length,8,8
+gap,rows,D,6,7,gap,length,7,7
+gap,rows,D,7,10,,,10,10
+gap,rows,D,8,0,gap,length,0,0
+gap,rows,D,9,10,,,10,10
+gap,rows,D,10,9,gap,length,9,9
+gap,rows,D,11,8,gap,length,8,8
+gap,rows,D,12,7,gap,length,7,7
+gap,strict,A,1,9,gap,gap,9,9
+gap,strict,A,2,8,gap,gap,8,8
+gap,strict,A,3,7,gap,gap,7,7
+gap,strict,A,4,10,,,10,10
+gap,strict,A,5,0,gap,gap,0,0
+gap,strict,A,6,10,,,10,10
+gap,strict,A,7,9,gap,gap,9,9
+gap,strict,A,8,8,gap,gap,8,8
+gap,strict,A,9,7,gap,gap,7,7
+gap,strict,A,10,10,,,10,10
+gap,strict,A,11,0,gap,gap,0,0
+gap,strict,A,12,10,,,10,10
+gap,strict,B,1,8,gap,gap,8,8
+gap,strict,B,2,7,gap,gap unit,7,0
+gap,strict,B,3,10,,,10,10
+gap,strict,B,4,0,gap,gap,0,0
+gap,strict,B,5,10,,,10,10
+gap,strict,B,6,9,gap,gap unit,9,0
+gap,strict,B,7,8,gap,gap,8,8
+gap,strict,B,8,7,gap,gap unit,7,0
+gap,strict,B,9,10,,,10,10
+gap,strict,B,10,0,gap,gap,0,0
+gap,strict,B,11,10,,,10,10
+gap,strict,B,12,9,gap,gap unit,9,0
+gap,strict,C,1,7,gap,gap,7,7
+gap,strict,C,2,10,,,10,10
+gap,strict,C,3,0,gap,gap,0,0
+gap,strict,C,4,10,,,10,10
+gap,strict,C,5,9,gap,gap,9,9
+gap,strict,C,6,8,gap,clock gap,8,0
+gap,strict,C,7,7,gap,gap,7,7
+gap,strict,C,8,10,,,10,10
+gap,strict,C,9,0,gap,gap,0,0
+gap,strict,C,10,10,,,10,10
+gap,strict,C,11,9,gap,gap,9,9
+gap,strict,C,12,8,gap,clock gap,8,0
+gap,strict,D,1,10,,,10,10
+gap,strict,D,2,0,gap,gap,0,0
+gap,strict,D,3,10,,,10,10
+gap,strict,D,4,9,gap,gap,9,9
+gap,strict,D,5,8,gap,gap,8,8
+gap,strict,D,6,7,gap,gap,7,7
+gap,strict,D,7,10,,,10,10
+gap,strict,D,8,0,gap,gap,0,0
+gap,strict,D,9,10,,,10,10
+gap,strict,D,10,9,gap,gap,9,9
+gap,strict,D,11,8,gap,gap,8,8
+gap,strict,D,12,7,gap,gap,7,7
+gap,reconcile,A,1,9,gap,gap,9,9
+gap,reconcile,A,2,8,gap,gap,8,8
+gap,reconcile,A,3,7,gap,gap,7,7
+gap,reconcile,A,4,10,,,10,10
+gap,reconcile,A,5,0,gap,gap,0,0
+gap,reconcile,A,6,10,,,10,10
+gap,reconcile,A,7,9,gap,gap,9,9
+gap,reconcile,A,8,8,gap,gap,8,8
+gap,reconcile,A,9,7,gap,gap,7,7
+gap,reconcile,A,10,10,,,10,10
+gap,reconcile,A,11,0,gap,gap,0,0
+gap,reconcile,A,12,10,,,10,10
+gap,reconcile,B,1,8,gap,gap,8,8
+gap,reconcile,B,2,7,gap,gap,7,7
+gap,reconcile,B,3,10,,,10,10
+gap,reconcile,B,4,0,gap,gap,0,0
+gap,reconcile,B,5,10,,,10,10
+gap,reconcile,B,6,9,gap,gap,9,9
+gap,reconcile,B,7,8,gap,gap,8,8
+gap,reconcile,B,8,7,gap,gap,7,7
+gap,reconcile,B,9,10,,,10,10
+gap,reconcile,B,10,0,gap,gap,0,0
+gap,reconcile,B,11,10,,,10,10
+gap,reconcile,B,12,9,gap,gap,9,9
+gap,reconcile,C,1,7,gap,gap,7,7
+gap,reconcile,C,2,10,,,10,10
+gap,reconcile,C,3,0,gap,gap,0,0
+gap,reconcile,C,4,10,,,10,10
+gap,reconcile,C,5,9,gap,gap,9,9
+gap,reconcile,C,6,8,gap,gap,8,8
+gap,reconcile,C,7,7,gap,gap,7,7
+gap,reconcile,C,8,10,,,10,10
+gap,reconcile,C,9,0,gap,gap,0,0
+gap,reconcile,C,10,10,,,10,10
+gap,reconcile,C,11,9,gap,gap,9,9
+gap,reconcile,C,12,8,gap,gap,8,8
+gap,reconcile,D,1,10,,,10,10
+gap,reconcile,D,2,0,gap,gap,0,0
+gap,reconcile,D,3,10,,,10,10
+gap,reconcile,D,4,9,gap,gap,9,9
+gap,reconcile,D,5,8,gap,gap,8,8
+gap,reconcile,D,6,7,gap,gap,7,7
+gap,reconcile,D,7,10,,,10,10
+gap,reconcile,D,8,0,gap,gap,0,0
+gap,reconcile,D,9,10,,,10,10
+gap,reconcile,D,10,9,gap,gap,9,9
+gap,reconcile,D,11,8,gap,gap,8,8
+gap,reconcile,D,12,7,gap,gap,7,7
+gap+unit,rows,A,1,9,gap unit,length,8,9
+gap+unit,rows,A,2,8,gap,length,8,8
+gap+unit,rows,A,3,7,gap unit,length,6,7
+gap+unit,rows,A,4,10,,,10,10
+gap+unit,rows,A,5,0,gap,length,0,0
+gap+unit,rows,A,6,10,unit,,9,10
+gap+unit,rows,A,7,9,gap,length,9,9
+gap+unit,rows,A,8,8,gap unit,length,7,8
+gap+unit,rows,A,9,7,gap,length,7,7
+gap+unit,rows,A,10,10,,,10,10
+gap+unit,rows,A,11,0,gap,length,0,0
+gap+unit,rows,A,12,10,,,10,10
+gap+unit,rows,B,1,8,gap,length,8,8
+gap+unit,rows,B,2,7,gap unit,length,6,7
+gap+unit,rows,B,3,10,,,10,10
+gap+unit,rows,B,4,0,gap,length,0,0
+gap+unit,rows,B,5,10,unit,,9,10
+gap+unit,rows,B,6,9,gap,length,9,9
+gap+unit,rows,B,7,8,gap unit,length,7,8
+gap+unit,rows,B,8,7,gap,length,7,7
+gap+unit,rows,B,9,10,,,10,10
+gap+unit,rows,B,10,0,gap,length,0,0
+gap+unit,rows,B,11,10,,,10,10
+gap+unit,rows,B,12,9,gap unit,length,8,9
+gap+unit,rows,C,1,7,gap unit,length,6,7
+gap+unit,rows,C,2,10,,,10,10
+gap+unit,rows,C,3,0,gap,length,0,0
+gap+unit,rows,C,4,10,unit,,9,10
+gap+unit,rows,C,5,9,gap,length,9,9
+gap+unit,rows,C,6,8,gap unit,length,7,8
+gap+unit,rows,C,7,7,gap,length,7,7
+gap+unit,rows,C,8,10,,,10,10
+gap+unit,rows,C,9,0,gap,length,0,0
+gap+unit,rows,C,10,10,,,10,10
+gap+unit,rows,C,11,9,gap unit,length,8,9
+gap+unit,rows,C,12,8,gap,length,8,8
+gap+unit,rows,D,1,10,,,10,10
+gap+unit,rows,D,2,0,gap,length,0,0
+gap+unit,rows,D,3,10,unit,,9,10
+gap+unit,rows,D,4,9,gap,length,9,9
+gap+unit,rows,D,5,8,gap unit,length,7,8
+gap+unit,rows,D,6,7,gap,length,7,7
+gap+unit,rows,D,7,10,,,10,10
+gap+unit,rows,D,8,0,gap,length,0,0
+gap+unit,rows,D,9,10,,,10,10
+gap+unit,rows,D,10,9,gap unit,length,8,9
+gap+unit,rows,D,11,8,gap,length,8,8
+gap+unit,rows,D,12,7,gap,length,7,7
+gap+unit,strict,A,1,9,gap unit,gap unit,8,8
+gap+unit,strict,A,2,8,gap,gap,8,8
+gap+unit,strict,A,3,7,gap unit,gap unit,6,6
+gap+unit,strict,A,4,10,,,10,10
+gap+unit,strict,A,5,0,gap,gap,0,0
+gap+unit,strict,A,6,10,unit,unit,9,9
+gap+unit,strict,A,7,9,gap,gap,9,9
+gap+unit,strict,A,8,8,gap unit,gap unit,7,7
+gap+unit,strict,A,9,7,gap,gap,7,7
+gap+unit,strict,A,10,10,,,10,10
+gap+unit,strict,A,11,0,gap,gap,0,0
+gap+unit,strict,A,12,10,,,10,10
+gap+unit,strict,B,1,8,gap,gap,8,8
+gap+unit,strict,B,2,7,gap unit,gap unit,6,1
+gap+unit,strict,B,3,10,,,10,10
+gap+unit,strict,B,4,0,gap,gap,0,0
+gap+unit,strict,B,5,10,unit,unit,9,9
+gap+unit,strict,B,6,9,gap,gap unit,9,0
+gap+unit,strict,B,7,8,gap unit,gap unit,7,7
+gap+unit,strict,B,8,7,gap,gap unit,7,0
+gap+unit,strict,B,9,10,,,10,10
+gap+unit,strict,B,10,0,gap,gap,0,0
+gap+unit,strict,B,11,10,,,10,10
+gap+unit,strict,B,12,9,gap unit,gap unit,8,1
+gap+unit,strict,C,1,7,gap unit,gap unit,6,6
+gap+unit,strict,C,2,10,,,10,10
+gap+unit,strict,C,3,0,gap,gap,0,0
+gap+unit,strict,C,4,10,unit,unit,9,9
+gap+unit,strict,C,5,9,gap,gap,9,9
+gap+unit,strict,C,6,8,gap unit,clock gap unit,7,0
+gap+unit,strict,C,7,7,gap,gap,7,7
+gap+unit,strict,C,8,10,,,10,10
+gap+unit,strict,C,9,0,gap,gap,0,0
+gap+unit,strict,C,10,10,,,10,10
+gap+unit,strict,C,11,9,gap unit,gap unit,8,8
+gap+unit,strict,C,12,8,gap,clock gap,8,0
+gap+unit,strict,D,1,10,,,10,10
+gap+unit,strict,D,2,0,gap,gap,0,0
+gap+unit,strict,D,3,10,unit,unit,9,9
+gap+unit,strict,D,4,9,gap,gap,9,9
+gap+unit,strict,D,5,8,gap unit,gap unit,7,7
+gap+unit,strict,D,6,7,gap,gap,7,7
+gap+unit,strict,D,7,10,,,10,10
+gap+unit,strict,D,8,0,gap,gap,0,0
+gap+unit,strict,D,9,10,,,10,10
+gap+unit,strict,D,10,9,gap unit,gap unit,8,8
+gap+unit,strict,D,11,8,gap,gap,8,8
+gap+unit,strict,D,12,7,gap,gap,7,7
+gap+unit,reconcile,A,1,9,gap unit,gap unit,8,8
+gap+unit,reconcile,A,2,8,gap,gap,8,8
+gap+unit,reconcile,A,3,7,gap unit,gap,6,7
+gap+unit,reconcile,A,4,10,,,10,10
+gap+unit,reconcile,A,5,0,gap,gap,0,0
+gap+unit,reconcile,A,6,10,unit,unit,9,9
+gap+unit,reconcile,A,7,9,gap,gap,9,9
+gap+unit,reconcile,A,8,8,gap unit,gap,7,8
+gap+unit,reconcile,A,9,7,gap,gap,7,7
+gap+unit,reconcile,A,10,10,,,10,10
+gap+unit,reconcile,A,11,0,gap,gap,0,0
+gap+unit,reconcile,A,12,10,,,10,10
+gap+unit,reconcile,B,1,8,gap,gap,8,8
+gap+unit,reconcile,B,2,7,gap unit,gap,6,7
+gap+unit,reconcile,B,3,10,,,10,10
+gap+unit,reconcile,B,4,0,gap,gap,0,0
+gap+unit,reconcile,B,5,10,unit,unit,9,9
+gap+unit,reconcile,B,6,9,gap,gap,9,9
+gap+unit,reconcile,B,7,8,gap unit,gap,7,8
+gap+unit,reconcile,B,8,7,gap,gap,7,7
+gap+unit,reconcile,B,9,10,,,10,10
+gap+unit,reconcile,B,10,0,gap,gap,0,0
+gap+unit,reconcile,B,11,10,,,10,10
+gap+unit,reconcile,B,12,9,gap unit,gap,8,9
+gap+unit,reconcile,C,1,7,gap unit,gap,6,7
+gap+unit,reconcile,C,2,10,,,10,10
+gap+unit,reconcile,C,3,0,gap,gap,0,0
+gap+unit,reconcile,C,4,10,unit,unit,9,9
+gap+unit,reconcile,C,5,9,gap,gap,9,9
+gap+unit,reconcile,C,6,8,gap unit,gap,7,8
+gap+unit,reconcile,C,7,7,gap,gap,7,7
+gap+unit,reconcile,C,8,10,,,10,10
+gap+unit,reconcile,C,9,0,gap,gap,0,0
+gap+unit,reconcile,C,10,10,,,10,10
+gap+unit,reconcile,C,11,9,gap unit,gap,8,9
+gap+unit,reconcile,C,12,8,gap,gap,8,8
+gap+unit,reconcile,D,1,10,,,10,10
+gap+unit,reconcile,D,2,0,gap,gap,0,0
+gap+unit,reconcile,D,3,10,unit,unit,9,9
+gap+unit,reconcile,D,4,9,gap,gap,9,9
+gap+unit,reconcile,D,5,8,gap unit,gap,7,8
+gap+unit,reconcile,D,6,7,gap,gap,7,7
+gap+unit,reconcile,D,7,10,,,10,10
+gap+unit,reconcile,D,8,0,gap,gap,0,0
+gap+unit,reconcile,D,9,10,,,10,10
+gap+unit,reconcile,D,10,9,gap unit,gap,8,9
+gap+unit,reconcile,D,11,8,gap,gap,8,8
+gap+unit,reconcile,D,12,7,gap,gap,7,7
+gap+copy,rows,A,1,10,copy gap,,9,10
+gap+copy,rows,A,2,9,copy gap,length,7,9
+gap+copy,rows,A,3,7,gap,length,7,7
+gap+copy,rows,A,4,10,,,10,10
+gap+copy,rows,A,5,0,gap,length,0,0
+gap+copy,rows,A,6,11,copy,length,9,11
+gap+copy,rows,A,7,9,gap,length,9,9
+gap+copy,rows,A,8,8,gap,length,8,8
+gap+copy,rows,A,9,8,copy gap,length,7,8
+gap+copy,rows,A,10,11,copy,length,9,11
+gap+copy,rows,A,11,0,gap,length,0,0
+gap+copy,rows,A,12,10,,,10,10
+gap+copy,rows,B,1,8,gap,length,8,8
+gap+copy,rows,B,2,7,gap,length,7,7
+gap+copy,rows,B,3,11,copy,length,10,11
+gap+copy,rows,B,4,0,gap,length,0,0
+gap+copy,rows,B,5,10,,,10,10
+gap+copy,rows,B,6,9,gap,length,9,9
+gap+copy,rows,B,7,9,copy gap,length,8,9
+gap+copy,rows,B,8,8,copy gap,length,6,8
+gap+copy,rows,B,9,10,,,10,10
+gap+copy,rows,B,10,0,gap,length,0,0
+gap+copy,rows,B,11,11,copy,length,10,11
+gap+copy,rows,B,12,10,copy gap,,8,10
+gap+copy,rows,C,1,8,copy gap,length,7,8
+gap+copy,rows,C,2,11,copy,length,9,11
+gap+copy,rows,C,3,0,gap,length,0,0
+gap+copy,rows,C,4,10,,,10,10
+gap+copy,rows,C,5,10,copy gap,,9,10
+gap+copy,rows,C,6,9,copy gap,length,7,9
+gap+copy,rows,C,7,7,gap,length,7,7
+gap+copy,rows,C,8,10,,,10,10
+gap+copy,rows,C,9,0,gap,length,0,0
+gap+copy,rows,C,10,11,copy,length,9,11
+gap+copy,rows,C,11,9,gap,length,9,9
+gap+copy,rows,C,12,8,gap,length,8,8
+gap+copy,rows,D,1,10,,,10,10
+gap+copy,rows,D,2,0,gap,length,0,0
+gap+copy,rows,D,3,11,copy,length,10,11
+gap+copy,rows,D,4,10,copy gap,,8,10
+gap+copy,rows,D,5,8,gap,length,8,8
+gap+copy,rows,D,6,7,gap,length,7,7
+gap+copy,rows,D,7,11,copy,length,10,11
+gap+copy,rows,D,8,0,gap,length,0,0
+gap+copy,rows,D,9,10,,,10,10
+gap+copy,rows,D,10,9,gap,length,9,9
+gap+copy,rows,D,11,9,copy gap,length,8,9
+gap+copy,rows,D,12,8,copy gap,length,6,8
+gap+copy,strict,A,1,10,copy gap,copy gap,9,8
+gap+copy,strict,A,2,9,copy gap,copy gap,7,7
+gap+copy,strict,A,3,7,gap,gap,7,7
+gap+copy,strict,A,4,10,,,10,10
+gap+copy,strict,A,5,0,gap,gap,0,0
+gap+copy,strict,A,6,11,copy,copy,9,9
+gap+copy,strict,A,7,9,gap,gap,9,9
+gap+copy,strict,A,8,8,gap,gap,8,8
+gap+copy,strict,A,9,8,copy gap,copy gap,7,6
+gap+copy,strict,A,10,11,copy,copy,9,9
+gap+copy,strict,A,11,0,gap,gap,0,0
+gap+copy,strict,A,12,10,,,10,10
+gap+copy,strict,B,1,8,gap,gap,8,8
+gap+copy,strict,B,2,7,gap,gap unit,7,0
+gap+copy,strict,B,3,11,copy,copy,10,9
+gap+copy,strict,B,4,0,gap,gap,0,0
+gap+copy,strict,B,5,10,,,10,10
+gap+copy,strict,B,6,9,gap,gap unit,9,0
+gap+copy,strict,B,7,9,copy gap,copy gap,8,7
+gap+copy,strict,B,8,8,copy gap,copy gap unit,6,0
+gap+copy,strict,B,9,10,,,10,10
+gap+copy,strict,B,10,0,gap,gap,0,0
+gap+copy,strict,B,11,11,copy,copy,10,9
+gap+copy,strict,B,12,10,copy gap,copy gap unit,8,0
+gap+copy,strict,C,1,8,copy gap,copy gap,7,6
+gap+copy,strict,C,2,11,copy,copy,9,9
+gap+copy,strict,C,3,0,gap,gap,0,0
+gap+copy,strict,C,4,10,,,10,10
+gap+copy,strict,C,5,10,copy gap,copy gap,9,8
+gap+copy,strict,C,6,9,copy gap,clock copy gap,7,0
+gap+copy,strict,C,7,7,gap,gap,7,7
+gap+copy,strict,C,8,10,,,10,10
+gap+copy,strict,C,9,0,gap,gap,0,0
+gap+copy,strict,C,10,11,copy,copy,9,9
+gap+copy,strict,C,11,9,gap,gap,9,9
+gap+copy,strict,C,12,8,gap,clock gap,8,0
+gap+copy,strict,D,1,10,,,10,10
+gap+copy,strict,D,2,0,gap,gap,0,0
+gap+copy,strict,D,3,11,copy,copy,10,9
+gap+copy,strict,D,4,10,copy gap,copy gap,8,8
+gap+copy,strict,D,5,8,gap,gap,8,8
+gap+copy,strict,D,6,7,gap,gap,7,7
+gap+copy,strict,D,7,11,copy,copy,10,9
+gap+copy,strict,D,8,0,gap,gap,0,0
+gap+copy,strict,D,9,10,,,10,10
+gap+copy,strict,D,10,9,gap,gap,9,9
+gap+copy,strict,D,11,9,copy gap,copy gap,8,7
+gap+copy,strict,D,12,8,copy gap,copy gap,6,6
+gap+copy,reconcile,A,1,10,copy gap,copy gap,9,9
+gap+copy,reconcile,A,2,9,copy gap,copy gap,7,7
+gap+copy,reconcile,A,3,7,gap,gap,7,7
+gap+copy,reconcile,A,4,10,,,10,10
+gap+copy,reconcile,A,5,0,gap,gap,0,0
+gap+copy,reconcile,A,6,11,copy,copy,9,9
+gap+copy,reconcile,A,7,9,gap,gap,9,9
+gap+copy,reconcile,A,8,8,gap,gap,8,8
+gap+copy,reconcile,A,9,8,copy gap,copy gap,7,7
+gap+copy,reconcile,A,10,11,copy,copy,9,9
+gap+copy,reconcile,A,11,0,gap,gap,0,0
+gap+copy,reconcile,A,12,10,,,10,10
+gap+copy,reconcile,B,1,8,gap,gap,8,8
+gap+copy,reconcile,B,2,7,gap,gap,7,7
+gap+copy,reconcile,B,3,11,copy,copy,10,10
+gap+copy,reconcile,B,4,0,gap,gap,0,0
+gap+copy,reconcile,B,5,10,,,10,10
+gap+copy,reconcile,B,6,9,gap,gap,9,9
+gap+copy,reconcile,B,7,9,copy gap,copy gap,8,8
+gap+copy,reconcile,B,8,8,copy gap,copy gap,6,6
+gap+copy,reconcile,B,9,10,,,10,10
+gap+copy,reconcile,B,10,0,gap,gap,0,0
+gap+copy,reconcile,B,11,11,copy,copy,10,10
+gap+copy,reconcile,B,12,10,copy gap,copy gap,8,8
+gap+copy,reconcile,C,1,8,copy gap,copy gap,7,7
+gap+copy,reconcile,C,2,11,copy,copy,9,9
+gap+copy,reconcile,C,3,0,gap,gap,0,0
+gap+copy,reconcile,C,4,10,,,10,10
+gap+copy,reconcile,C,5,10,copy gap,copy gap,9,9
+gap+copy,reconcile,C,6,9,copy gap,copy gap,7,7
+gap+copy,reconcile,C,7,7,gap,gap,7,7
+gap+copy,reconcile,C,8,10,,,10,10
+gap+copy,reconcile,C,9,0,gap,gap,0,0
+gap+copy,reconcile,C,10,11,copy,copy,9,9
+gap+copy,reconcile,C,11,9,gap,gap,9,9
+gap+copy,reconcile,C,12,8,gap,gap,8,8
+gap+copy,reconcile,D,1,10,,,10,10
+gap+copy,reconcile,D,2,0,gap,gap,0,0
+gap+copy,reconcile,D,3,11,copy,copy,10,10
+gap+copy,reconcile,D,4,10,copy gap,copy gap,8,8
+gap+copy,reconcile,D,5,8,gap,gap,8,8
+gap+copy,reconcile,D,6,7,gap,gap,7,7
+gap+copy,reconcile,D,7,11,copy,copy,10,10
+gap+copy,reconcile,D,8,0,gap,gap,0,0
+gap+copy,reconcile,D,9,10,,,10,10
+gap+copy,reconcile,D,10,9,gap,gap,9,9
+gap+copy,reconcile,D,11,9,copy gap,copy gap,8,8
+gap+copy,reconcile,D,12,8,copy gap,copy gap,6,6
+gap+copy+unit,rows,A,1,10,copy gap unit,,8,10
+gap+copy+unit,rows,A,2,9,copy gap,length,7,9
+gap+copy+unit,rows,A,3,7,gap unit,length,6,7
+gap+copy+unit,rows,A,4,10,,,10,10
+gap+copy+unit,rows,A,5,0,gap,length,0,0
+gap+copy+unit,rows,A,6,11,copy unit,length,8,11
+gap+copy+unit,rows,A,7,9,gap,length,9,9
+gap+copy+unit,rows,A,8,8,gap unit,length,7,8
+gap+copy+unit,rows,A,9,8,copy gap,length,7,8
+gap+copy+unit,rows,A,10,11,copy,length,9,11
+gap+copy+unit,rows,A,11,0,gap,length,0,0
+gap+copy+unit,rows,A,12,10,,,10,10
+gap+copy+unit,rows,B,1,8,gap,length,8,8
+gap+copy+unit,rows,B,2,7,gap unit,length,6,7
+gap+copy+unit,rows,B,3,11,copy,length,10,11
+gap+copy+unit,rows,B,4,0,gap,length,0,0
+gap+copy+unit,rows,B,5,10,unit,,9,10
+gap+copy+unit,rows,B,6,9,gap,length,9,9
+gap+copy+unit,rows,B,7,9,copy gap unit,length,7,9
+gap+copy+unit,rows,B,8,8,copy gap,length,6,8
+gap+copy+unit,rows,B,9,10,,,10,10
+gap+copy+unit,rows,B,10,0,gap,length,0,0
+gap+copy+unit,rows,B,11,11,copy,length,10,11
+gap+copy+unit,rows,B,12,10,copy gap unit,,7,10
+gap+copy+unit,rows,C,1,8,copy gap unit,length,6,8
+gap+copy+unit,rows,C,2,11,copy,length,9,11
+gap+copy+unit,rows,C,3,0,gap,length,0,0
+gap+copy+unit,rows,C,4,10,unit,,9,10
+gap+copy+unit,rows,C,5,10,copy gap,,9,10
+gap+copy+unit,rows,C,6,9,copy gap unit,length,6,9
+gap+copy+unit,rows,C,7,7,gap,length,7,7
+gap+copy+unit,rows,C,8,10,,,10,10
+gap+copy+unit,rows,C,9,0,gap,length,0,0
+gap+copy+unit,rows,C,10,11,copy,length,9,11
+gap+copy+unit,rows,C,11,9,gap unit,length,8,9
+gap+copy+unit,rows,C,12,8,gap,length,8,8
+gap+copy+unit,rows,D,1,10,,,10,10
+gap+copy+unit,rows,D,2,0,gap,length,0,0
+gap+copy+unit,rows,D,3,11,copy unit,length,9,11
+gap+copy+unit,rows,D,4,10,copy gap,,8,10
+gap+copy+unit,rows,D,5,8,gap unit,length,7,8
+gap+copy+unit,rows,D,6,7,gap,length,7,7
+gap+copy+unit,rows,D,7,11,copy,length,10,11
+gap+copy+unit,rows,D,8,0,gap,length,0,0
+gap+copy+unit,rows,D,9,10,,,10,10
+gap+copy+unit,rows,D,10,9,gap unit,length,8,9
+gap+copy+unit,rows,D,11,9,copy gap,length,8,9
+gap+copy+unit,rows,D,12,8,copy gap,length,6,8
+gap+copy+unit,strict,A,1,10,copy gap unit,copy gap unit,8,7
+gap+copy+unit,strict,A,2,9,copy gap,copy gap,7,7
+gap+copy+unit,strict,A,3,7,gap unit,gap unit,6,6
+gap+copy+unit,strict,A,4,10,,,10,10
+gap+copy+unit,strict,A,5,0,gap,gap,0,0
+gap+copy+unit,strict,A,6,11,copy unit,copy unit,8,8
+gap+copy+unit,strict,A,7,9,gap,gap,9,9
+gap+copy+unit,strict,A,8,8,gap unit,gap unit,7,7
+gap+copy+unit,strict,A,9,8,copy gap,copy gap,7,6
+gap+copy+unit,strict,A,10,11,copy,copy,9,9
+gap+copy+unit,strict,A,11,0,gap,gap,0,0
+gap+copy+unit,strict,A,12,10,,,10,10
+gap+copy+unit,strict,B,1,8,gap,gap,8,8
+gap+copy+unit,strict,B,2,7,gap unit,gap unit,6,1
+gap+copy+unit,strict,B,3,11,copy,copy,10,9
+gap+copy+unit,strict,B,4,0,gap,gap,0,0
+gap+copy+unit,strict,B,5,10,unit,unit,9,9
+gap+copy+unit,strict,B,6,9,gap,gap unit,9,0
+gap+copy+unit,strict,B,7,9,copy gap unit,copy gap unit,7,6
+gap+copy+unit,strict,B,8,8,copy gap,copy gap unit,6,0
+gap+copy+unit,strict,B,9,10,,,10,10
+gap+copy+unit,strict,B,10,0,gap,gap,0,0
+gap+copy+unit,strict,B,11,11,copy,copy,10,9
+gap+copy+unit,strict,B,12,10,copy gap unit,copy gap unit,7,1
+gap+copy+unit,strict,C,1,8,copy gap unit,copy gap unit,6,5
+gap+copy+unit,strict,C,2,11,copy,copy,9,9
+gap+copy+unit,strict,C,3,0,gap,gap,0,0
+gap+copy+unit,strict,C,4,10,unit,unit,9,9
+gap+copy+unit,strict,C,5,10,copy gap,copy gap,9,8
+gap+copy+unit,strict,C,6,9,copy gap unit,clock copy gap unit,6,0
+gap+copy+unit,strict,C,7,7,gap,gap,7,7
+gap+copy+unit,strict,C,8,10,,,10,10
+gap+copy+unit,strict,C,9,0,gap,gap,0,0
+gap+copy+unit,strict,C,10,11,copy,copy,9,9
+gap+copy+unit,strict,C,11,9,gap unit,gap unit,8,8
+gap+copy+unit,strict,C,12,8,gap,clock gap,8,0
+gap+copy+unit,strict,D,1,10,,,10,10
+gap+copy+unit,strict,D,2,0,gap,gap,0,0
+gap+copy+unit,strict,D,3,11,copy unit,copy unit,9,8
+gap+copy+unit,strict,D,4,10,copy gap,copy gap,8,8
+gap+copy+unit,strict,D,5,8,gap unit,gap unit,7,7
+gap+copy+unit,strict,D,6,7,gap,gap,7,7
+gap+copy+unit,strict,D,7,11,copy,copy,10,9
+gap+copy+unit,strict,D,8,0,gap,gap,0,0
+gap+copy+unit,strict,D,9,10,,,10,10
+gap+copy+unit,strict,D,10,9,gap unit,gap unit,8,8
+gap+copy+unit,strict,D,11,9,copy gap,copy gap,8,7
+gap+copy+unit,strict,D,12,8,copy gap,copy gap,6,6
+gap+copy+unit,reconcile,A,1,10,copy gap unit,copy gap unit,8,8
+gap+copy+unit,reconcile,A,2,9,copy gap,copy gap,7,7
+gap+copy+unit,reconcile,A,3,7,gap unit,gap,6,7
+gap+copy+unit,reconcile,A,4,10,,,10,10
+gap+copy+unit,reconcile,A,5,0,gap,gap,0,0
+gap+copy+unit,reconcile,A,6,11,copy unit,copy unit,8,8
+gap+copy+unit,reconcile,A,7,9,gap,gap,9,9
+gap+copy+unit,reconcile,A,8,8,gap unit,gap,7,8
+gap+copy+unit,reconcile,A,9,8,copy gap,copy gap,7,7
+gap+copy+unit,reconcile,A,10,11,copy,copy,9,9
+gap+copy+unit,reconcile,A,11,0,gap,gap,0,0
+gap+copy+unit,reconcile,A,12,10,,,10,10
+gap+copy+unit,reconcile,B,1,8,gap,gap,8,8
+gap+copy+unit,reconcile,B,2,7,gap unit,gap,6,7
+gap+copy+unit,reconcile,B,3,11,copy,copy,10,10
+gap+copy+unit,reconcile,B,4,0,gap,gap,0,0
+gap+copy+unit,reconcile,B,5,10,unit,unit,9,9
+gap+copy+unit,reconcile,B,6,9,gap,gap,9,9
+gap+copy+unit,reconcile,B,7,9,copy gap unit,copy gap,7,8
+gap+copy+unit,reconcile,B,8,8,copy gap,copy gap,6,6
+gap+copy+unit,reconcile,B,9,10,,,10,10
+gap+copy+unit,reconcile,B,10,0,gap,gap,0,0
+gap+copy+unit,reconcile,B,11,11,copy,copy,10,10
+gap+copy+unit,reconcile,B,12,10,copy gap unit,copy gap,7,8
+gap+copy+unit,reconcile,C,1,8,copy gap unit,copy gap,6,7
+gap+copy+unit,reconcile,C,2,11,copy,copy,9,9
+gap+copy+unit,reconcile,C,3,0,gap,gap,0,0
+gap+copy+unit,reconcile,C,4,10,unit,unit,9,9
+gap+copy+unit,reconcile,C,5,10,copy gap,copy gap,9,9
+gap+copy+unit,reconcile,C,6,9,copy gap unit,copy gap,6,7
+gap+copy+unit,reconcile,C,7,7,gap,gap,7,7
+gap+copy+unit,reconcile,C,8,10,,,10,10
+gap+copy+unit,reconcile,C,9,0,gap,gap,0,0
+gap+copy+unit,reconcile,C,10,11,copy,copy,9,9
+gap+copy+unit,reconcile,C,11,9,gap unit,gap,8,9
+gap+copy+unit,reconcile,C,12,8,gap,gap,8,8
+gap+copy+unit,reconcile,D,1,10,,,10,10
+gap+copy+unit,reconcile,D,2,0,gap,gap,0,0
+gap+copy+unit,reconcile,D,3,11,copy unit,copy unit,9,9
+gap+copy+unit,reconcile,D,4,10,copy gap,copy gap,8,8
+gap+copy+unit,reconcile,D,5,8,gap unit,gap,7,8
+gap+copy+unit,reconcile,D,6,7,gap,gap,7,7
+gap+copy+unit,reconcile,D,7,11,copy,copy,10,10
+gap+copy+unit,reconcile,D,8,0,gap,gap,0,0
+gap+copy+unit,reconcile,D,9,10,,,10,10
+gap+copy+unit,reconcile,D,10,9,gap unit,gap,8,9
+gap+copy+unit,reconcile,D,11,9,copy gap,copy gap,8,8
+gap+copy+unit,reconcile,D,12,8,copy gap,copy gap,6,6
+clock,rows,A,1,10,,,10,10
+clock,rows,A,2,10,,,10,10
+clock,rows,A,3,10,,,10,10
+clock,rows,A,4,10,,,10,10
+clock,rows,A,5,10,clock,,2,10
+clock,rows,A,6,10,clock,,0,10
+clock,rows,A,7,10,clock,,0,10
+clock,rows,A,8,10,clock,,0,10
+clock,rows,A,9,10,clock,,0,10
+clock,rows,A,10,10,clock,,0,10
+clock,rows,A,11,10,clock,,0,10
+clock,rows,A,12,10,clock,,0,10
+clock,rows,B,1,10,,,10,10
+clock,rows,B,2,10,,,10,10
+clock,rows,B,3,10,,,10,10
+clock,rows,B,4,10,,,10,10
+clock,rows,B,5,10,,,10,10
+clock,rows,B,6,10,,,10,10
+clock,rows,B,7,10,,,10,10
+clock,rows,B,8,10,,,10,10
+clock,rows,B,9,10,,,10,10
+clock,rows,B,10,10,,,10,10
+clock,rows,B,11,10,,,10,10
+clock,rows,B,12,10,,,10,10
+clock,rows,C,1,10,,,10,10
+clock,rows,C,2,10,,,10,10
+clock,rows,C,3,10,clock,,9,10
+clock,rows,C,4,10,,,10,10
+clock,rows,C,5,10,,,10,10
+clock,rows,C,6,10,clock,,0,10
+clock,rows,C,7,10,clock,,4,10
+clock,rows,C,8,10,clock,,0,10
+clock,rows,C,9,10,clock,,0,10
+clock,rows,C,10,10,clock,,0,10
+clock,rows,C,11,10,clock,,0,10
+clock,rows,C,12,10,clock,,0,10
+clock,rows,D,1,10,,,10,10
+clock,rows,D,2,10,,,10,10
+clock,rows,D,3,10,,,10,10
+clock,rows,D,4,10,,,10,10
+clock,rows,D,5,10,,,10,10
+clock,rows,D,6,10,,,10,10
+clock,rows,D,7,10,,,10,10
+clock,rows,D,8,10,,,10,10
+clock,rows,D,9,10,,,10,10
+clock,rows,D,10,10,,,10,10
+clock,rows,D,11,10,,,10,10
+clock,rows,D,12,10,,,10,10
+clock,strict,A,1,10,,clock,10,9
+clock,strict,A,2,10,,clock,10,0
+clock,strict,A,3,10,,clock,10,0
+clock,strict,A,4,10,,clock,10,0
+clock,strict,A,5,10,clock,clock,2,0
+clock,strict,A,6,10,clock,clock,0,0
+clock,strict,A,7,10,clock,clock,0,0
+clock,strict,A,8,10,clock,clock,0,0
+clock,strict,A,9,10,clock,clock,0,0
+clock,strict,A,10,10,clock,clock,0,0
+clock,strict,A,11,10,clock,clock,0,0
+clock,strict,A,12,10,clock,clock,0,0
+clock,strict,B,1,10,,,10,10
+clock,strict,B,2,10,,clock unit,10,0
+clock,strict,B,3,10,,clock,10,4
+clock,strict,B,4,10,,clock unit,10,0
+clock,strict,B,5,10,,clock,10,0
+clock,strict,B,6,10,,clock unit,10,0
+clock,strict,B,7,10,,clock,10,0
+clock,strict,B,8,10,,clock unit,10,0
+clock,strict,B,9,10,,clock,10,0
+clock,strict,B,10,10,,clock unit,10,0
+clock,strict,B,11,10,,clock,10,0
+clock,strict,B,12,10,,clock unit,10,0
+clock,strict,C,1,10,,,10,10
+clock,strict,C,2,10,,clock,10,5
+clock,strict,C,3,10,clock,clock,9,0
+clock,strict,C,4,10,,clock,10,0
+clock,strict,C,5,10,,clock,10,0
+clock,strict,C,6,10,clock,clock,0,0
+clock,strict,C,7,10,clock,clock,4,0
+clock,strict,C,8,10,clock,clock,0,0
+clock,strict,C,9,10,clock,clock,0,0
+clock,strict,C,10,10,clock,clock,0,0
+clock,strict,C,11,10,clock,clock,0,0
+clock,strict,C,12,10,clock,clock,0,0
+clock,strict,D,1,10,,,10,10
+clock,strict,D,2,10,,,10,10
+clock,strict,D,3,10,,,10,10
+clock,strict,D,4,10,,,10,10
+clock,strict,D,5,10,,,10,10
+clock,strict,D,6,10,,,10,10
+clock,strict,D,7,10,,,10,10
+clock,strict,D,8,10,,,10,10
+clock,strict,D,9,10,,,10,10
+clock,strict,D,10,10,,,10,10
+clock,strict,D,11,10,,,10,10
+clock,strict,D,12,10,,,10,10
+clock,reconcile,A,1,10,,,10,10
+clock,reconcile,A,2,10,,,10,10
+clock,reconcile,A,3,10,,,10,10
+clock,reconcile,A,4,10,,,10,10
+clock,reconcile,A,5,10,clock,clock,2,2
+clock,reconcile,A,6,10,clock,clock,0,0
+clock,reconcile,A,7,10,clock,clock,0,0
+clock,reconcile,A,8,10,clock,clock,0,0
+clock,reconcile,A,9,10,clock,clock,0,0
+clock,reconcile,A,10,10,clock,clock,0,0
+clock,reconcile,A,11,10,clock,clock,0,0
+clock,reconcile,A,12,10,clock,clock,0,0
+clock,reconcile,B,1,10,,,10,10
+clock,reconcile,B,2,10,,,10,10
+clock,reconcile,B,3,10,,,10,10
+clock,reconcile,B,4,10,,,10,10
+clock,reconcile,B,5,10,,,10,10
+clock,reconcile,B,6,10,,,10,10
+clock,reconcile,B,7,10,,,10,10
+clock,reconcile,B,8,10,,,10,10
+clock,reconcile,B,9,10,,,10,10
+clock,reconcile,B,10,10,,,10,10
+clock,reconcile,B,11,10,,,10,10
+clock,reconcile,B,12,10,,,10,10
+clock,reconcile,C,1,10,,,10,10
+clock,reconcile,C,2,10,,,10,10
+clock,reconcile,C,3,10,clock,clock,9,9
+clock,reconcile,C,4,10,,,10,10
+clock,reconcile,C,5,10,,,10,10
+clock,reconcile,C,6,10,clock,clock,0,0
+clock,reconcile,C,7,10,clock,clock,4,4
+clock,reconcile,C,8,10,clock,clock,0,0
+clock,reconcile,C,9,10,clock,clock,0,0
+clock,reconcile,C,10,10,clock,clock,0,0
+clock,reconcile,C,11,10,clock,clock,0,0
+clock,reconcile,C,12,10,clock,clock,0,0
+clock,reconcile,D,1,10,,,10,10
+clock,reconcile,D,2,10,,,10,10
+clock,reconcile,D,3,10,,,10,10
+clock,reconcile,D,4,10,,,10,10
+clock,reconcile,D,5,10,,,10,10
+clock,reconcile,D,6,10,,,10,10
+clock,reconcile,D,7,10,,,10,10
+clock,reconcile,D,8,10,,,10,10
+clock,reconcile,D,9,10,,,10,10
+clock,reconcile,D,10,10,,,10,10
+clock,reconcile,D,11,10,,,10,10
+clock,reconcile,D,12,10,,,10,10
+clock+unit,rows,A,1,10,unit,,9,10
+clock+unit,rows,A,2,10,,,10,10
+clock+unit,rows,A,3,10,unit,,9,10
+clock+unit,rows,A,4,10,,,10,10
+clock+unit,rows,A,5,10,clock,,2,10
+clock+unit,rows,A,6,10,clock unit,,0,10
+clock+unit,rows,A,7,10,clock,,0,10
+clock+unit,rows,A,8,10,clock unit,,0,10
+clock+unit,rows,A,9,10,clock,,0,10
+clock+unit,rows,A,10,10,clock,,0,10
+clock+unit,rows,A,11,10,clock unit,,0,10
+clock+unit,rows,A,12,10,clock,,0,10
+clock+unit,rows,B,1,10,,,10,10
+clock+unit,rows,B,2,10,unit,,9,10
+clock+unit,rows,B,3,10,,,10,10
+clock+unit,rows,B,4,10,,,10,10
+clock+unit,rows,B,5,10,unit,,9,10
+clock+unit,rows,B,6,10,,,10,10
+clock+unit,rows,B,7,10,unit,,9,10
+clock+unit,rows,B,8,10,,,10,10
+clock+unit,rows,B,9,10,,,10,10
+clock+unit,rows,B,10,10,unit,,9,10
+clock+unit,rows,B,11,10,,,10,10
+clock+unit,rows,B,12,10,unit,,9,10
+clock+unit,rows,C,1,10,unit,,9,10
+clock+unit,rows,C,2,10,,,10,10
+clock+unit,rows,C,3,10,clock,,9,10
+clock+unit,rows,C,4,10,unit,,9,10
+clock+unit,rows,C,5,10,,,10,10
+clock+unit,rows,C,6,10,clock unit,,0,10
+clock+unit,rows,C,7,10,clock,,4,10
+clock+unit,rows,C,8,10,clock,,0,10
+clock+unit,rows,C,9,10,clock unit,,0,10
+clock+unit,rows,C,10,10,clock,,0,10
+clock+unit,rows,C,11,10,clock unit,,0,10
+clock+unit,rows,C,12,10,clock,,0,10
+clock+unit,rows,D,1,10,,,10,10
+clock+unit,rows,D,2,10,,,10,10
+clock+unit,rows,D,3,10,unit,,9,10
+clock+unit,rows,D,4,10,,,10,10
+clock+unit,rows,D,5,10,unit,,9,10
+clock+unit,rows,D,6,10,,,10,10
+clock+unit,rows,D,7,10,,,10,10
+clock+unit,rows,D,8,10,unit,,9,10
+clock+unit,rows,D,9,10,,,10,10
+clock+unit,rows,D,10,10,unit,,9,10
+clock+unit,rows,D,11,10,,,10,10
+clock+unit,rows,D,12,10,,,10,10
+clock+unit,strict,A,1,10,unit,clock unit,9,8
+clock+unit,strict,A,2,10,,clock,10,0
+clock+unit,strict,A,3,10,unit,clock unit,9,0
+clock+unit,strict,A,4,10,,clock,10,0
+clock+unit,strict,A,5,10,clock,clock,2,0
+clock+unit,strict,A,6,10,clock unit,clock unit,0,0
+clock+unit,strict,A,7,10,clock,clock,0,0
+clock+unit,strict,A,8,10,clock unit,clock unit,0,0
+clock+unit,strict,A,9,10,clock,clock,0,0
+clock+unit,strict,A,10,10,clock,clock,0,0
+clock+unit,strict,A,11,10,clock unit,clock unit,0,0
+clock+unit,strict,A,12,10,clock,clock,0,0
+clock+unit,strict,B,1,10,,,10,10
+clock+unit,strict,B,2,10,unit,clock unit,9,1
+clock+unit,strict,B,3,10,,clock,10,4
+clock+unit,strict,B,4,10,,clock unit,10,0
+clock+unit,strict,B,5,10,unit,clock unit,9,0
+clock+unit,strict,B,6,10,,clock unit,10,0
+clock+unit,strict,B,7,10,unit,clock unit,9,0
+clock+unit,strict,B,8,10,,clock unit,10,0
+clock+unit,strict,B,9,10,,clock,10,0
+clock+unit,strict,B,10,10,unit,clock unit,9,0
+clock+unit,strict,B,11,10,,clock,10,0
+clock+unit,strict,B,12,10,unit,clock unit,9,0
+clock+unit,strict,C,1,10,unit,unit,9,9
+clock+unit,strict,C,2,10,,clock,10,5
+clock+unit,strict,C,3,10,clock,clock,9,0
+clock+unit,strict,C,4,10,unit,clock unit,9,0
+clock+unit,strict,C,5,10,,clock,10,0
+clock+unit,strict,C,6,10,clock unit,clock unit,0,0
+clock+unit,strict,C,7,10,clock,clock,4,0
+clock+unit,strict,C,8,10,clock,clock,0,0
+clock+unit,strict,C,9,10,clock unit,clock unit,0,0
+clock+unit,strict,C,10,10,clock,clock,0,0
+clock+unit,strict,C,11,10,clock unit,clock unit,0,0
+clock+unit,strict,C,12,10,clock,clock,0,0
+clock+unit,strict,D,1,10,,,10,10
+clock+unit,strict,D,2,10,,,10,10
+clock+unit,strict,D,3,10,unit,unit,9,9
+clock+unit,strict,D,4,10,,,10,10
+clock+unit,strict,D,5,10,unit,unit,9,9
+clock+unit,strict,D,6,10,,,10,10
+clock+unit,strict,D,7,10,,,10,10
+clock+unit,strict,D,8,10,unit,unit,9,9
+clock+unit,strict,D,9,10,,,10,10
+clock+unit,strict,D,10,10,unit,unit,9,9
+clock+unit,strict,D,11,10,,,10,10
+clock+unit,strict,D,12,10,,,10,10
+clock+unit,reconcile,A,1,10,unit,unit,9,9
+clock+unit,reconcile,A,2,10,,,10,10
+clock+unit,reconcile,A,3,10,unit,,9,10
+clock+unit,reconcile,A,4,10,,,10,10
+clock+unit,reconcile,A,5,10,clock,clock,2,2
+clock+unit,reconcile,A,6,10,clock unit,clock unit,0,0
+clock+unit,reconcile,A,7,10,clock,clock,0,0
+clock+unit,reconcile,A,8,10,clock unit,clock,0,0
+clock+unit,reconcile,A,9,10,clock,clock,0,0
+clock+unit,reconcile,A,10,10,clock,clock,0,0
+clock+unit,reconcile,A,11,10,clock unit,clock unit,0,0
+clock+unit,reconcile,A,12,10,clock,clock,0,0
+clock+unit,reconcile,B,1,10,,,10,10
+clock+unit,reconcile,B,2,10,unit,,9,10
+clock+unit,reconcile,B,3,10,,,10,10
+clock+unit,reconcile,B,4,10,,,10,10
+clock+unit,reconcile,B,5,10,unit,unit,9,9
+clock+unit,reconcile,B,6,10,,,10,10
+clock+unit,reconcile,B,7,10,unit,,9,10
+clock+unit,reconcile,B,8,10,,,10,10
+clock+unit,reconcile,B,9,10,,,10,10
+clock+unit,reconcile,B,10,10,unit,unit,9,9
+clock+unit,reconcile,B,11,10,,,10,10
+clock+unit,reconcile,B,12,10,unit,,9,10
+clock+unit,reconcile,C,1,10,unit,,9,10
+clock+unit,reconcile,C,2,10,,,10,10
+clock+unit,reconcile,C,3,10,clock,clock,9,9
+clock+unit,reconcile,C,4,10,unit,unit,9,9
+clock+unit,reconcile,C,5,10,,,10,10
+clock+unit,reconcile,C,6,10,clock unit,clock,0,0
+clock+unit,reconcile,C,7,10,clock,clock,4,4
+clock+unit,reconcile,C,8,10,clock,clock,0,0
+clock+unit,reconcile,C,9,10,clock unit,clock unit,0,0
+clock+unit,reconcile,C,10,10,clock,clock,0,0
+clock+unit,reconcile,C,11,10,clock unit,clock,0,0
+clock+unit,reconcile,C,12,10,clock,clock,0,0
+clock+unit,reconcile,D,1,10,,,10,10
+clock+unit,reconcile,D,2,10,,,10,10
+clock+unit,reconcile,D,3,10,unit,unit,9,9
+clock+unit,reconcile,D,4,10,,,10,10
+clock+unit,reconcile,D,5,10,unit,,9,10
+clock+unit,reconcile,D,6,10,,,10,10
+clock+unit,reconcile,D,7,10,,,10,10
+clock+unit,reconcile,D,8,10,unit,unit,9,9
+clock+unit,reconcile,D,9,10,,,10,10
+clock+unit,reconcile,D,10,10,unit,,9,10
+clock+unit,reconcile,D,11,10,,,10,10
+clock+unit,reconcile,D,12,10,,,10,10
+clock+copy,rows,A,1,11,copy,length,10,11
+clock+copy,rows,A,2,11,copy,length,9,11
+clock+copy,rows,A,3,10,,,10,10
+clock+copy,rows,A,4,10,,,10,10
+clock+copy,rows,A,5,11,clock copy,length,2,11
+clock+copy,rows,A,6,11,clock copy,length,0,11
+clock+copy,rows,A,7,10,clock,,0,10
+clock+copy,rows,A,8,10,clock,,0,10
+clock+copy,rows,A,9,11,clock copy,length,0,11
+clock+copy,rows,A,10,11,clock copy,length,0,11
+clock+copy,rows,A,11,10,clock,,0,10
+clock+copy,rows,A,12,10,clock,,0,10
+clock+copy,rows,B,1,10,,,10,10
+clock+copy,rows,B,2,10,,,10,10
+clock+copy,rows,B,3,11,copy,length,10,11
+clock+copy,rows,B,4,11,copy,length,9,11
+clock+copy,rows,B,5,10,,,10,10
+clock+copy,rows,B,6,10,,,10,10
+clock+copy,rows,B,7,11,copy,length,10,11
+clock+copy,rows,B,8,11,copy,length,9,11
+clock+copy,rows,B,9,10,,,10,10
+clock+copy,rows,B,10,10,,,10,10
+clock+copy,rows,B,11,11,copy,length,10,11
+clock+copy,rows,B,12,11,copy,length,9,11
+clock+copy,rows,C,1,11,copy,length,10,11
+clock+copy,rows,C,2,11,copy,length,9,11
+clock+copy,rows,C,3,10,clock,,9,10
+clock+copy,rows,C,4,10,,,10,10
+clock+copy,rows,C,5,11,copy,length,10,11
+clock+copy,rows,C,6,11,clock copy,length,0,11
+clock+copy,rows,C,7,10,clock,,4,10
+clock+copy,rows,C,8,10,clock,,0,10
+clock+copy,rows,C,9,11,clock copy,length,0,11
+clock+copy,rows,C,10,11,clock copy,length,0,11
+clock+copy,rows,C,11,10,clock,,0,10
+clock+copy,rows,C,12,10,clock,,0,10
+clock+copy,rows,D,1,10,,,10,10
+clock+copy,rows,D,2,10,,,10,10
+clock+copy,rows,D,3,11,copy,length,10,11
+clock+copy,rows,D,4,11,copy,length,9,11
+clock+copy,rows,D,5,10,,,10,10
+clock+copy,rows,D,6,10,,,10,10
+clock+copy,rows,D,7,11,copy,length,10,11
+clock+copy,rows,D,8,11,copy,length,9,11
+clock+copy,rows,D,9,10,,,10,10
+clock+copy,rows,D,10,10,,,10,10
+clock+copy,rows,D,11,11,copy,length,10,11
+clock+copy,rows,D,12,11,copy,length,9,11
+clock+copy,strict,A,1,11,copy,clock copy,10,8
+clock+copy,strict,A,2,11,copy,clock copy,9,0
+clock+copy,strict,A,3,10,,clock,10,0
+clock+copy,strict,A,4,10,,clock,10,0
+clock+copy,strict,A,5,11,clock copy,clock copy,2,0
+clock+copy,strict,A,6,11,clock copy,clock copy,0,0
+clock+copy,strict,A,7,10,clock,clock,0,0
+clock+copy,strict,A,8,10,clock,clock,0,0
+clock+copy,strict,A,9,11,clock copy,clock copy,0,0
+clock+copy,strict,A,10,11,clock copy,clock copy,0,0
+clock+copy,strict,A,11,10,clock,clock,0,0
+clock+copy,strict,A,12,10,clock,clock,0,0
+clock+copy,strict,B,1,10,,,10,10
+clock+copy,strict,B,2,10,,clock unit,10,0
+clock+copy,strict,B,3,11,copy,clock copy,10,4
+clock+copy,strict,B,4,11,copy,clock copy unit,9,0
+clock+copy,strict,B,5,10,,clock,10,0
+clock+copy,strict,B,6,10,,clock unit,10,0
+clock+copy,strict,B,7,11,copy,clock copy,10,0
+clock+copy,strict,B,8,11,copy,clock copy unit,9,0
+clock+copy,strict,B,9,10,,clock,10,0
+clock+copy,strict,B,10,10,,clock unit,10,0
+clock+copy,strict,B,11,11,copy,clock copy,10,0
+clock+copy,strict,B,12,11,copy,clock copy unit,9,0
+clock+copy,strict,C,1,11,copy,copy,10,9
+clock+copy,strict,C,2,11,copy,clock copy,9,5
+clock+copy,strict,C,3,10,clock,clock,9,0
+clock+copy,strict,C,4,10,,clock,10,0
+clock+copy,strict,C,5,11,copy,clock copy,10,0
+clock+copy,strict,C,6,11,clock copy,clock copy,0,0
+clock+copy,strict,C,7,10,clock,clock,4,0
+clock+copy,strict,C,8,10,clock,clock,0,0
+clock+copy,strict,C,9,11,clock copy,clock copy,0,0
+clock+copy,strict,C,10,11,clock copy,clock copy,0,0
+clock+copy,strict,C,11,10,clock,clock,0,0
+clock+copy,strict,C,12,10,clock,clock,0,0
+clock+copy,strict,D,1,10,,,10,10
+clock+copy,strict,D,2,10,,,10,10
+clock+copy,strict,D,3,11,copy,copy,10,9
+clock+copy,strict,D,4,11,copy,copy,9,9
+clock+copy,strict,D,5,10,,,10,10
+clock+copy,strict,D,6,10,,,10,10
+clock+copy,strict,D,7,11,copy,copy,10,9
+clock+copy,strict,D,8,11,copy,copy,9,9
+clock+copy,strict,D,9,10,,,10,10
+clock+copy,strict,D,10,10,,,10,10
+clock+copy,strict,D,11,11,copy,copy,10,9
+clock+copy,strict,D,12,11,copy,copy,9,9
+clock+copy,reconcile,A,1,11,copy,copy,10,10
+clock+copy,reconcile,A,2,11,copy,copy,9,9
+clock+copy,reconcile,A,3,10,,,10,10
+clock+copy,reconcile,A,4,10,,,10,10
+clock+copy,reconcile,A,5,11,clock copy,clock copy,2,2
+clock+copy,reconcile,A,6,11,clock copy,clock copy,0,0
+clock+copy,reconcile,A,7,10,clock,clock,0,0
+clock+copy,reconcile,A,8,10,clock,clock,0,0
+clock+copy,reconcile,A,9,11,clock copy,clock copy,0,0
+clock+copy,reconcile,A,10,11,clock copy,clock copy,0,0
+clock+copy,reconcile,A,11,10,clock,clock,0,0
+clock+copy,reconcile,A,12,10,clock,clock,0,0
+clock+copy,reconcile,B,1,10,,,10,10
+clock+copy,reconcile,B,2,10,,,10,10
+clock+copy,reconcile,B,3,11,copy,copy,10,10
+clock+copy,reconcile,B,4,11,copy,copy,9,9
+clock+copy,reconcile,B,5,10,,,10,10
+clock+copy,reconcile,B,6,10,,,10,10
+clock+copy,reconcile,B,7,11,copy,copy,10,10
+clock+copy,reconcile,B,8,11,copy,copy,9,9
+clock+copy,reconcile,B,9,10,,,10,10
+clock+copy,reconcile,B,10,10,,,10,10
+clock+copy,reconcile,B,11,11,copy,copy,10,10
+clock+copy,reconcile,B,12,11,copy,copy,9,9
+clock+copy,reconcile,C,1,11,copy,copy,10,10
+clock+copy,reconcile,C,2,11,copy,copy,9,9
+clock+copy,reconcile,C,3,10,clock,clock,9,9
+clock+copy,reconcile,C,4,10,,,10,10
+clock+copy,reconcile,C,5,11,copy,copy,10,10
+clock+copy,reconcile,C,6,11,clock copy,clock copy,0,0
+clock+copy,reconcile,C,7,10,clock,clock,4,4
+clock+copy,reconcile,C,8,10,clock,clock,0,0
+clock+copy,reconcile,C,9,11,clock copy,clock copy,0,0
+clock+copy,reconcile,C,10,11,clock copy,clock copy,0,0
+clock+copy,reconcile,C,11,10,clock,clock,0,0
+clock+copy,reconcile,C,12,10,clock,clock,0,0
+clock+copy,reconcile,D,1,10,,,10,10
+clock+copy,reconcile,D,2,10,,,10,10
+clock+copy,reconcile,D,3,11,copy,copy,10,10
+clock+copy,reconcile,D,4,11,copy,copy,9,9
+clock+copy,reconcile,D,5,10,,,10,10
+clock+copy,reconcile,D,6,10,,,10,10
+clock+copy,reconcile,D,7,11,copy,copy,10,10
+clock+copy,reconcile,D,8,11,copy,copy,9,9
+clock+copy,reconcile,D,9,10,,,10,10
+clock+copy,reconcile,D,10,10,,,10,10
+clock+copy,reconcile,D,11,11,copy,copy,10,10
+clock+copy,reconcile,D,12,11,copy,copy,9,9
+clock+copy+unit,rows,A,1,11,copy unit,length,9,11
+clock+copy+unit,rows,A,2,11,copy,length,9,11
+clock+copy+unit,rows,A,3,10,unit,,9,10
+clock+copy+unit,rows,A,4,10,,,10,10
+clock+copy+unit,rows,A,5,11,clock copy,length,2,11
+clock+copy+unit,rows,A,6,11,clock copy unit,length,0,11
+clock+copy+unit,rows,A,7,10,clock,,0,10
+clock+copy+unit,rows,A,8,10,clock unit,,0,10
+clock+copy+unit,rows,A,9,11,clock copy,length,0,11
+clock+copy+unit,rows,A,10,11,clock copy,length,0,11
+clock+copy+unit,rows,A,11,10,clock unit,,0,10
+clock+copy+unit,rows,A,12,10,clock,,0,10
+clock+copy+unit,rows,B,1,10,,,10,10
+clock+copy+unit,rows,B,2,10,unit,,9,10
+clock+copy+unit,rows,B,3,11,copy,length,10,11
+clock+copy+unit,rows,B,4,11,copy,length,9,11
+clock+copy+unit,rows,B,5,10,unit,,9,10
+clock+copy+unit,rows,B,6,10,,,10,10
+clock+copy+unit,rows,B,7,11,copy unit,length,9,11
+clock+copy+unit,rows,B,8,11,copy,length,9,11
+clock+copy+unit,rows,B,9,10,,,10,10
+clock+copy+unit,rows,B,10,10,unit,,9,10
+clock+copy+unit,rows,B,11,11,copy,length,10,11
+clock+copy+unit,rows,B,12,11,copy unit,length,8,11
+clock+copy+unit,rows,C,1,11,copy unit,length,9,11
+clock+copy+unit,rows,C,2,11,copy,length,9,11
+clock+copy+unit,rows,C,3,10,clock,,9,10
+clock+copy+unit,rows,C,4,10,unit,,9,10
+clock+copy+unit,rows,C,5,11,copy,length,10,11
+clock+copy+unit,rows,C,6,11,clock copy unit,length,0,11
+clock+copy+unit,rows,C,7,10,clock,,4,10
+clock+copy+unit,rows,C,8,10,clock,,0,10
+clock+copy+unit,rows,C,9,11,clock copy unit,length,0,11
+clock+copy+unit,rows,C,10,11,clock copy,length,0,11
+clock+copy+unit,rows,C,11,10,clock unit,,0,10
+clock+copy+unit,rows,C,12,10,clock,,0,10
+clock+copy+unit,rows,D,1,10,,,10,10
+clock+copy+unit,rows,D,2,10,,,10,10
+clock+copy+unit,rows,D,3,11,copy unit,length,9,11
+clock+copy+unit,rows,D,4,11,copy,length,9,11
+clock+copy+unit,rows,D,5,10,unit,,9,10
+clock+copy+unit,rows,D,6,10,,,10,10
+clock+copy+unit,rows,D,7,11,copy,length,10,11
+clock+copy+unit,rows,D,8,11,copy unit,length,8,11
+clock+copy+unit,rows,D,9,10,,,10,10
+clock+copy+unit,rows,D,10,10,unit,,9,10
+clock+copy+unit,rows,D,11,11,copy,length,10,11
+clock+copy+unit,rows,D,12,11,copy,length,9,11
+clock+copy+unit,strict,A,1,11,copy unit,clock copy unit,9,7
+clock+copy+unit,strict,A,2,11,copy,clock copy,9,0
+clock+copy+unit,strict,A,3,10,unit,clock unit,9,0
+clock+copy+unit,strict,A,4,10,,clock,10,0
+clock+copy+unit,strict,A,5,11,clock copy,clock copy,2,0
+clock+copy+unit,strict,A,6,11,clock copy unit,clock copy unit,0,0
+clock+copy+unit,strict,A,7,10,clock,clock,0,0
+clock+copy+unit,strict,A,8,10,clock unit,clock unit,0,0
+clock+copy+unit,strict,A,9,11,clock copy,clock copy,0,0
+clock+copy+unit,strict,A,10,11,clock copy,clock copy,0,0
+clock+copy+unit,strict,A,11,10,clock unit,clock unit,0,0
+clock+copy+unit,strict,A,12,10,clock,clock,0,0
+clock+copy+unit,strict,B,1,10,,,10,10
+clock+copy+unit,strict,B,2,10,unit,clock unit,9,1
+clock+copy+unit,strict,B,3,11,copy,clock copy,10,4
+clock+copy+unit,strict,B,4,11,copy,clock copy unit,9,0
+clock+copy+unit,strict,B,5,10,unit,clock unit,9,0
+clock+copy+unit,strict,B,6,10,,clock unit,10,0
+clock+copy+unit,strict,B,7,11,copy unit,clock copy unit,9,0
+clock+copy+unit,strict,B,8,11,copy,clock copy unit,9,0
+clock+copy+unit,strict,B,9,10,,clock,10,0
+clock+copy+unit,strict,B,10,10,unit,clock unit,9,0
+clock+copy+unit,strict,B,11,11,copy,clock copy,10,0
+clock+copy+unit,strict,B,12,11,copy unit,clock copy unit,8,0
+clock+copy+unit,strict,C,1,11,copy unit,copy unit,9,8
+clock+copy+unit,strict,C,2,11,copy,clock copy,9,5
+clock+copy+unit,strict,C,3,10,clock,clock,9,0
+clock+copy+unit,strict,C,4,10,unit,clock unit,9,0
+clock+copy+unit,strict,C,5,11,copy,clock copy,10,0
+clock+copy+unit,strict,C,6,11,clock copy unit,clock copy unit,0,0
+clock+copy+unit,strict,C,7,10,clock,clock,4,0
+clock+copy+unit,strict,C,8,10,clock,clock,0,0
+clock+copy+unit,strict,C,9,11,clock copy unit,clock copy unit,0,0
+clock+copy+unit,strict,C,10,11,clock copy,clock copy,0,0
+clock+copy+unit,strict,C,11,10,clock unit,clock unit,0,0
+clock+copy+unit,strict,C,12,10,clock,clock,0,0
+clock+copy+unit,strict,D,1,10,,,10,10
+clock+copy+unit,strict,D,2,10,,,10,10
+clock+copy+unit,strict,D,3,11,copy unit,copy unit,9,8
+clock+copy+unit,strict,D,4,11,copy,copy,9,9
+clock+copy+unit,strict,D,5,10,unit,unit,9,9
+clock+copy+unit,strict,D,6,10,,,10,10
+clock+copy+unit,strict,D,7,11,copy,copy,10,9
+clock+copy+unit,strict,D,8,11,copy unit,copy unit,8,8
+clock+copy+unit,strict,D,9,10,,,10,10
+clock+copy+unit,strict,D,10,10,unit,unit,9,9
+clock+copy+unit,strict,D,11,11,copy,copy,10,9
+clock+copy+unit,strict,D,12,11,copy,copy,9,9
+clock+copy+unit,reconcile,A,1,11,copy unit,copy unit,9,9
+clock+copy+unit,reconcile,A,2,11,copy,copy,9,9
+clock+copy+unit,reconcile,A,3,10,unit,,9,10
+clock+copy+unit,reconcile,A,4,10,,,10,10
+clock+copy+unit,reconcile,A,5,11,clock copy,clock copy,2,2
+clock+copy+unit,reconcile,A,6,11,clock copy unit,clock copy unit,0,0
+clock+copy+unit,reconcile,A,7,10,clock,clock,0,0
+clock+copy+unit,reconcile,A,8,10,clock unit,clock,0,0
+clock+copy+unit,reconcile,A,9,11,clock copy,clock copy,0,0
+clock+copy+unit,reconcile,A,10,11,clock copy,clock copy,0,0
+clock+copy+unit,reconcile,A,11,10,clock unit,clock unit,0,0
+clock+copy+unit,reconcile,A,12,10,clock,clock,0,0
+clock+copy+unit,reconcile,B,1,10,,,10,10
+clock+copy+unit,reconcile,B,2,10,unit,,9,10
+clock+copy+unit,reconcile,B,3,11,copy,copy,10,10
+clock+copy+unit,reconcile,B,4,11,copy,copy,9,9
+clock+copy+unit,reconcile,B,5,10,unit,unit,9,9
+clock+copy+unit,reconcile,B,6,10,,,10,10
+clock+copy+unit,reconcile,B,7,11,copy unit,copy,9,10
+clock+copy+unit,reconcile,B,8,11,copy,copy,9,9
+clock+copy+unit,reconcile,B,9,10,,,10,10
+clock+copy+unit,reconcile,B,10,10,unit,unit,9,9
+clock+copy+unit,reconcile,B,11,11,copy,copy,10,10
+clock+copy+unit,reconcile,B,12,11,copy unit,copy,8,9
+clock+copy+unit,reconcile,C,1,11,copy unit,copy,9,10
+clock+copy+unit,reconcile,C,2,11,copy,copy,9,9
+clock+copy+unit,reconcile,C,3,10,clock,clock,9,9
+clock+copy+unit,reconcile,C,4,10,unit,unit,9,9
+clock+copy+unit,reconcile,C,5,11,copy,copy,10,10
+clock+copy+unit,reconcile,C,6,11,clock copy unit,clock copy,0,0
+clock+copy+unit,reconcile,C,7,10,clock,clock,4,4
+clock+copy+unit,reconcile,C,8,10,clock,clock,0,0
+clock+copy+unit,reconcile,C,9,11,clock copy unit,clock copy unit,0,0
+clock+copy+unit,reconcile,C,10,11,clock copy,clock copy,0,0
+clock+copy+unit,reconcile,C,11,10,clock unit,clock,0,0
+clock+copy+unit,reconcile,C,12,10,clock,clock,0,0
+clock+copy+unit,reconcile,D,1,10,,,10,10
+clock+copy+unit,reconcile,D,2,10,,,10,10
+clock+copy+unit,reconcile,D,3,11,copy unit,copy unit,9,9
+clock+copy+unit,reconcile,D,4,11,copy,copy,9,9
+clock+copy+unit,reconcile,D,5,10,unit,,9,10
+clock+copy+unit,reconcile,D,6,10,,,10,10
+clock+copy+unit,reconcile,D,7,11,copy,copy,10,10
+clock+copy+unit,reconcile,D,8,11,copy unit,copy unit,8,8
+clock+copy+unit,reconcile,D,9,10,,,10,10
+clock+copy+unit,reconcile,D,10,10,unit,,9,10
+clock+copy+unit,reconcile,D,11,11,copy,copy,10,10
+clock+copy+unit,reconcile,D,12,11,copy,copy,9,9
+clock+gap,rows,A,1,9,gap,length,9,9
+clock+gap,rows,A,2,8,gap,length,8,8
+clock+gap,rows,A,3,7,gap,length,7,7
+clock+gap,rows,A,4,10,,,10,10
+clock+gap,rows,A,5,0,gap,length,0,0
+clock+gap,rows,A,6,10,clock,,0,10
+clock+gap,rows,A,7,9,clock gap,length,0,9
+clock+gap,rows,A,8,8,clock gap,length,0,8
+clock+gap,rows,A,9,7,clock gap,length,0,7
+clock+gap,rows,A,10,10,clock,,0,10
+clock+gap,rows,A,11,0,gap,length,0,0
+clock+gap,rows,A,12,10,clock,,0,10
+clock+gap,rows,B,1,8,gap,length,8,8
+clock+gap,rows,B,2,7,gap,length,7,7
+clock+gap,rows,B,3,10,,,10,10
+clock+gap,rows,B,4,0,gap,length,0,0
+clock+gap,rows,B,5,10,,,10,10
+clock+gap,rows,B,6,9,gap,length,9,9
+clock+gap,rows,B,7,8,gap,length,8,8
+clock+gap,rows,B,8,7,gap,length,7,7
+clock+gap,rows,B,9,10,,,10,10
+clock+gap,rows,B,10,0,gap,length,0,0
+clock+gap,rows,B,11,10,,,10,10
+clock+gap,rows,B,12,9,gap,length,9,9
+clock+gap,rows,C,1,7,gap,length,7,7
+clock+gap,rows,C,2,10,,,10,10
+clock+gap,rows,C,3,0,gap,length,0,0
+clock+gap,rows,C,4,10,,,10,10
+clock+gap,rows,C,5,9,gap,length,9,9
+clock+gap,rows,C,6,8,clock gap,length,0,8
+clock+gap,rows,C,7,7,clock gap,length,1,7
+clock+gap,rows,C,8,10,clock,,0,10
+clock+gap,rows,C,9,0,gap,length,0,0
+clock+gap,rows,C,10,10,clock,,0,10
+clock+gap,rows,C,11,9,clock gap,length,0,9
+clock+gap,rows,C,12,8,clock gap,length,0,8
+clock+gap,rows,D,1,10,,,10,10
+clock+gap,rows,D,2,0,gap,length,0,0
+clock+gap,rows,D,3,10,,,10,10
+clock+gap,rows,D,4,9,gap,length,9,9
+clock+gap,rows,D,5,8,gap,length,8,8
+clock+gap,rows,D,6,7,gap,length,7,7
+clock+gap,rows,D,7,10,,,10,10
+clock+gap,rows,D,8,0,gap,length,0,0
+clock+gap,rows,D,9,10,,,10,10
+clock+gap,rows,D,10,9,gap,length,9,9
+clock+gap,rows,D,11,8,gap,length,8,8
+clock+gap,rows,D,12,7,gap,length,7,7
+clock+gap,strict,A,1,9,gap,clock gap,9,8
+clock+gap,strict,A,2,8,gap,clock gap,8,0
+clock+gap,strict,A,3,7,gap,clock gap,7,0
+clock+gap,strict,A,4,10,,clock,10,0
+clock+gap,strict,A,5,0,gap,gap,0,0
+clock+gap,strict,A,6,10,clock,clock,0,0
+clock+gap,strict,A,7,9,clock gap,clock gap,0,0
+clock+gap,strict,A,8,8,clock gap,clock gap,0,0
+clock+gap,strict,A,9,7,clock gap,clock gap,0,0
+clock+gap,strict,A,10,10,clock,clock,0,0
+clock+gap,strict,A,11,0,gap,gap,0,0
+clock+gap,strict,A,12,10,clock,clock,0,0
+clock+gap,strict,B,1,8,gap,gap,8,8
+clock+gap,strict,B,2,7,gap,clock gap unit,7,0
+clock+gap,strict,B,3,10,,clock,10,4
+clock+gap,strict,B,4,0,gap,gap,0,0
+clock+gap,strict,B,5,10,,clock,10,0
+clock+gap,strict,B,6,9,gap,clock gap unit,9,0
+clock+gap,strict,B,7,8,gap,clock gap,8,0
+clock+gap,strict,B,8,7,gap,clock gap unit,7,0
+clock+gap,strict,B,9,10,,clock,10,0
+clock+gap,strict,B,10,0,gap,gap,0,0
+clock+gap,strict,B,11,10,,clock,10,0
+clock+gap,strict,B,12,9,gap,clock gap unit,9,0
+clock+gap,strict,C,1,7,gap,gap,7,7
+clock+gap,strict,C,2,10,,clock,10,5
+clock+gap,strict,C,3,0,gap,gap,0,0
+clock+gap,strict,C,4,10,,clock,10,0
+clock+gap,strict,C,5,9,gap,clock gap,9,0
+clock+gap,strict,C,6,8,clock gap,clock gap,0,0
+clock+gap,strict,C,7,7,clock gap,clock gap,1,0
+clock+gap,strict,C,8,10,clock,clock,0,0
+clock+gap,strict,C,9,0,gap,gap,0,0
+clock+gap,strict,C,10,10,clock,clock,0,0
+clock+gap,strict,C,11,9,clock gap,clock gap,0,0
+clock+gap,strict,C,12,8,clock gap,clock gap,0,0
+clock+gap,strict,D,1,10,,,10,10
+clock+gap,strict,D,2,0,gap,gap,0,0
+clock+gap,strict,D,3,10,,,10,10
+clock+gap,strict,D,4,9,gap,gap,9,9
+clock+gap,strict,D,5,8,gap,gap,8,8
+clock+gap,strict,D,6,7,gap,gap,7,7
+clock+gap,strict,D,7,10,,,10,10
+clock+gap,strict,D,8,0,gap,gap,0,0
+clock+gap,strict,D,9,10,,,10,10
+clock+gap,strict,D,10,9,gap,gap,9,9
+clock+gap,strict,D,11,8,gap,gap,8,8
+clock+gap,strict,D,12,7,gap,gap,7,7
+clock+gap,reconcile,A,1,9,gap,gap,9,9
+clock+gap,reconcile,A,2,8,gap,gap,8,8
+clock+gap,reconcile,A,3,7,gap,gap,7,7
+clock+gap,reconcile,A,4,10,,,10,10
+clock+gap,reconcile,A,5,0,gap,gap,0,0
+clock+gap,reconcile,A,6,10,clock,clock,0,0
+clock+gap,reconcile,A,7,9,clock gap,clock gap,0,0
+clock+gap,reconcile,A,8,8,clock gap,clock gap,0,0
+clock+gap,reconcile,A,9,7,clock gap,clock gap,0,0
+clock+gap,reconcile,A,10,10,clock,clock,0,0
+clock+gap,reconcile,A,11,0,gap,gap,0,0
+clock+gap,reconcile,A,12,10,clock,clock,0,0
+clock+gap,reconcile,B,1,8,gap,gap,8,8
+clock+gap,reconcile,B,2,7,gap,gap,7,7
+clock+gap,reconcile,B,3,10,,,10,10
+clock+gap,reconcile,B,4,0,gap,gap,0,0
+clock+gap,reconcile,B,5,10,,,10,10
+clock+gap,reconcile,B,6,9,gap,gap,9,9
+clock+gap,reconcile,B,7,8,gap,gap,8,8
+clock+gap,reconcile,B,8,7,gap,gap,7,7
+clock+gap,reconcile,B,9,10,,,10,10
+clock+gap,reconcile,B,10,0,gap,gap,0,0
+clock+gap,reconcile,B,11,10,,,10,10
+clock+gap,reconcile,B,12,9,gap,gap,9,9
+clock+gap,reconcile,C,1,7,gap,gap,7,7
+clock+gap,reconcile,C,2,10,,,10,10
+clock+gap,reconcile,C,3,0,gap,gap,0,0
+clock+gap,reconcile,C,4,10,,,10,10
+clock+gap,reconcile,C,5,9,gap,gap,9,9
+clock+gap,reconcile,C,6,8,clock gap,clock gap,0,0
+clock+gap,reconcile,C,7,7,clock gap,clock gap,1,1
+clock+gap,reconcile,C,8,10,clock,clock,0,0
+clock+gap,reconcile,C,9,0,gap,gap,0,0
+clock+gap,reconcile,C,10,10,clock,clock,0,0
+clock+gap,reconcile,C,11,9,clock gap,clock gap,0,0
+clock+gap,reconcile,C,12,8,clock gap,clock gap,0,0
+clock+gap,reconcile,D,1,10,,,10,10
+clock+gap,reconcile,D,2,0,gap,gap,0,0
+clock+gap,reconcile,D,3,10,,,10,10
+clock+gap,reconcile,D,4,9,gap,gap,9,9
+clock+gap,reconcile,D,5,8,gap,gap,8,8
+clock+gap,reconcile,D,6,7,gap,gap,7,7
+clock+gap,reconcile,D,7,10,,,10,10
+clock+gap,reconcile,D,8,0,gap,gap,0,0
+clock+gap,reconcile,D,9,10,,,10,10
+clock+gap,reconcile,D,10,9,gap,gap,9,9
+clock+gap,reconcile,D,11,8,gap,gap,8,8
+clock+gap,reconcile,D,12,7,gap,gap,7,7
+clock+gap+unit,rows,A,1,9,gap unit,length,8,9
+clock+gap+unit,rows,A,2,8,gap,length,8,8
+clock+gap+unit,rows,A,3,7,gap unit,length,6,7
+clock+gap+unit,rows,A,4,10,,,10,10
+clock+gap+unit,rows,A,5,0,gap,length,0,0
+clock+gap+unit,rows,A,6,10,clock unit,,0,10
+clock+gap+unit,rows,A,7,9,clock gap,length,0,9
+clock+gap+unit,rows,A,8,8,clock gap unit,length,0,8
+clock+gap+unit,rows,A,9,7,clock gap,length,0,7
+clock+gap+unit,rows,A,10,10,clock,,0,10
+clock+gap+unit,rows,A,11,0,gap,length,0,0
+clock+gap+unit,rows,A,12,10,clock,,0,10
+clock+gap+unit,rows,B,1,8,gap,length,8,8
+clock+gap+unit,rows,B,2,7,gap unit,length,6,7
+clock+gap+unit,rows,B,3,10,,,10,10
+clock+gap+unit,rows,B,4,0,gap,length,0,0
+clock+gap+unit,rows,B,5,10,unit,,9,10
+clock+gap+unit,rows,B,6,9,gap,length,9,9
+clock+gap+unit,rows,B,7,8,gap unit,length,7,8
+clock+gap+unit,rows,B,8,7,gap,length,7,7
+clock+gap+unit,rows,B,9,10,,,10,10
+clock+gap+unit,rows,B,10,0,gap,length,0,0
+clock+gap+unit,rows,B,11,10,,,10,10
+clock+gap+unit,rows,B,12,9,gap unit,length,8,9
+clock+gap+unit,rows,C,1,7,gap unit,length,6,7
+clock+gap+unit,rows,C,2,10,,,10,10
+clock+gap+unit,rows,C,3,0,gap,length,0,0
+clock+gap+unit,rows,C,4,10,unit,,9,10
+clock+gap+unit,rows,C,5,9,gap,length,9,9
+clock+gap+unit,rows,C,6,8,clock gap unit,length,0,8
+clock+gap+unit,rows,C,7,7,clock gap,length,1,7
+clock+gap+unit,rows,C,8,10,clock,,0,10
+clock+gap+unit,rows,C,9,0,gap,length,0,0
+clock+gap+unit,rows,C,10,10,clock,,0,10
+clock+gap+unit,rows,C,11,9,clock gap unit,length,0,9
+clock+gap+unit,rows,C,12,8,clock gap,length,0,8
+clock+gap+unit,rows,D,1,10,,,10,10
+clock+gap+unit,rows,D,2,0,gap,length,0,0
+clock+gap+unit,rows,D,3,10,unit,,9,10
+clock+gap+unit,rows,D,4,9,gap,length,9,9
+clock+gap+unit,rows,D,5,8,gap unit,length,7,8
+clock+gap+unit,rows,D,6,7,gap,length,7,7
+clock+gap+unit,rows,D,7,10,,,10,10
+clock+gap+unit,rows,D,8,0,gap,length,0,0
+clock+gap+unit,rows,D,9,10,,,10,10
+clock+gap+unit,rows,D,10,9,gap unit,length,8,9
+clock+gap+unit,rows,D,11,8,gap,length,8,8
+clock+gap+unit,rows,D,12,7,gap,length,7,7
+clock+gap+unit,strict,A,1,9,gap unit,clock gap unit,8,7
+clock+gap+unit,strict,A,2,8,gap,clock gap,8,0
+clock+gap+unit,strict,A,3,7,gap unit,clock gap unit,6,0
+clock+gap+unit,strict,A,4,10,,clock,10,0
+clock+gap+unit,strict,A,5,0,gap,gap,0,0
+clock+gap+unit,strict,A,6,10,clock unit,clock unit,0,0
+clock+gap+unit,strict,A,7,9,clock gap,clock gap,0,0
+clock+gap+unit,strict,A,8,8,clock gap unit,clock gap unit,0,0
+clock+gap+unit,strict,A,9,7,clock gap,clock gap,0,0
+clock+gap+unit,strict,A,10,10,clock,clock,0,0
+clock+gap+unit,strict,A,11,0,gap,gap,0,0
+clock+gap+unit,strict,A,12,10,clock,clock,0,0
+clock+gap+unit,strict,B,1,8,gap,gap,8,8
+clock+gap+unit,strict,B,2,7,gap unit,clock gap unit,6,1
+clock+gap+unit,strict,B,3,10,,clock,10,4
+clock+gap+unit,strict,B,4,0,gap,gap,0,0
+clock+gap+unit,strict,B,5,10,unit,clock unit,9,0
+clock+gap+unit,strict,B,6,9,gap,clock gap unit,9,0
+clock+gap+unit,strict,B,7,8,gap unit,clock gap unit,7,0
+clock+gap+unit,strict,B,8,7,gap,clock gap unit,7,0
+clock+gap+unit,strict,B,9,10,,clock,10,0
+clock+gap+unit,strict,B,10,0,gap,gap,0,0
+clock+gap+unit,strict,B,11,10,,clock,10,0
+clock+gap+unit,strict,B,12,9,gap unit,clock gap unit,8,0
+clock+gap+unit,strict,C,1,7,gap unit,gap unit,6,6
+clock+gap+unit,strict,C,2,10,,clock,10,5
+clock+gap+unit,strict,C,3,0,gap,gap,0,0
+clock+gap+unit,strict,C,4,10,unit,clock unit,9,0
+clock+gap+unit,strict,C,5,9,gap,clock gap,9,0
+clock+gap+unit,strict,C,6,8,clock gap unit,clock gap unit,0,0
+clock+gap+unit,strict,C,7,7,clock gap,clock gap,1,0
+clock+gap+unit,strict,C,8,10,clock,clock,0,0
+clock+gap+unit,strict,C,9,0,gap,gap,0,0
+clock+gap+unit,strict,C,10,10,clock,clock,0,0
+clock+gap+unit,strict,C,11,9,clock gap unit,clock gap unit,0,0
+clock+gap+unit,strict,C,12,8,clock gap,clock gap,0,0
+clock+gap+unit,strict,D,1,10,,,10,10
+clock+gap+unit,strict,D,2,0,gap,gap,0,0
+clock+gap+unit,strict,D,3,10,unit,unit,9,9
+clock+gap+unit,strict,D,4,9,gap,gap,9,9
+clock+gap+unit,strict,D,5,8,gap unit,gap unit,7,7
+clock+gap+unit,strict,D,6,7,gap,gap,7,7
+clock+gap+unit,strict,D,7,10,,,10,10
+clock+gap+unit,strict,D,8,0,gap,gap,0,0
+clock+gap+unit,strict,D,9,10,,,10,10
+clock+gap+unit,strict,D,10,9,gap unit,gap unit,8,8
+clock+gap+unit,strict,D,11,8,gap,gap,8,8
+clock+gap+unit,strict,D,12,7,gap,gap,7,7
+clock+gap+unit,reconcile,A,1,9,gap unit,gap unit,8,8
+clock+gap+unit,reconcile,A,2,8,gap,gap,8,8
+clock+gap+unit,reconcile,A,3,7,gap unit,gap,6,7
+clock+gap+unit,reconcile,A,4,10,,,10,10
+clock+gap+unit,reconcile,A,5,0,gap,gap,0,0
+clock+gap+unit,reconcile,A,6,10,clock unit,clock unit,0,0
+clock+gap+unit,reconcile,A,7,9,clock gap,clock gap,0,0
+clock+gap+unit,reconcile,A,8,8,clock gap unit,clock gap,0,0
+clock+gap+unit,reconcile,A,9,7,clock gap,clock gap,0,0
+clock+gap+unit,reconcile,A,10,10,clock,clock,0,0
+clock+gap+unit,reconcile,A,11,0,gap,gap,0,0
+clock+gap+unit,reconcile,A,12,10,clock,clock,0,0
+clock+gap+unit,reconcile,B,1,8,gap,gap,8,8
+clock+gap+unit,reconcile,B,2,7,gap unit,gap,6,7
+clock+gap+unit,reconcile,B,3,10,,,10,10
+clock+gap+unit,reconcile,B,4,0,gap,gap,0,0
+clock+gap+unit,reconcile,B,5,10,unit,unit,9,9
+clock+gap+unit,reconcile,B,6,9,gap,gap,9,9
+clock+gap+unit,reconcile,B,7,8,gap unit,gap,7,8
+clock+gap+unit,reconcile,B,8,7,gap,gap,7,7
+clock+gap+unit,reconcile,B,9,10,,,10,10
+clock+gap+unit,reconcile,B,10,0,gap,gap,0,0
+clock+gap+unit,reconcile,B,11,10,,,10,10
+clock+gap+unit,reconcile,B,12,9,gap unit,gap,8,9
+clock+gap+unit,reconcile,C,1,7,gap unit,gap,6,7
+clock+gap+unit,reconcile,C,2,10,,,10,10
+clock+gap+unit,reconcile,C,3,0,gap,gap,0,0
+clock+gap+unit,reconcile,C,4,10,unit,unit,9,9
+clock+gap+unit,reconcile,C,5,9,gap,gap,9,9
+clock+gap+unit,reconcile,C,6,8,clock gap unit,clock gap,0,0
+clock+gap+unit,reconcile,C,7,7,clock gap,clock gap,1,1
+clock+gap+unit,reconcile,C,8,10,clock,clock,0,0
+clock+gap+unit,reconcile,C,9,0,gap,gap,0,0
+clock+gap+unit,reconcile,C,10,10,clock,clock,0,0
+clock+gap+unit,reconcile,C,11,9,clock gap unit,clock gap,0,0
+clock+gap+unit,reconcile,C,12,8,clock gap,clock gap,0,0
+clock+gap+unit,reconcile,D,1,10,,,10,10
+clock+gap+unit,reconcile,D,2,0,gap,gap,0,0
+clock+gap+unit,reconcile,D,3,10,unit,unit,9,9
+clock+gap+unit,reconcile,D,4,9,gap,gap,9,9
+clock+gap+unit,reconcile,D,5,8,gap unit,gap,7,8
+clock+gap+unit,reconcile,D,6,7,gap,gap,7,7
+clock+gap+unit,reconcile,D,7,10,,,10,10
+clock+gap+unit,reconcile,D,8,0,gap,gap,0,0
+clock+gap+unit,reconcile,D,9,10,,,10,10
+clock+gap+unit,reconcile,D,10,9,gap unit,gap,8,9
+clock+gap+unit,reconcile,D,11,8,gap,gap,8,8
+clock+gap+unit,reconcile,D,12,7,gap,gap,7,7
+clock+gap+copy,rows,A,1,10,copy gap,,9,10
+clock+gap+copy,rows,A,2,9,copy gap,length,7,9
+clock+gap+copy,rows,A,3,7,gap,length,7,7
+clock+gap+copy,rows,A,4,10,,,10,10
+clock+gap+copy,rows,A,5,0,gap,length,0,0
+clock+gap+copy,rows,A,6,11,clock copy,length,0,11
+clock+gap+copy,rows,A,7,9,clock gap,length,0,9
+clock+gap+copy,rows,A,8,8,clock gap,length,0,8
+clock+gap+copy,rows,A,9,8,clock copy gap,length,0,8
+clock+gap+copy,rows,A,10,11,clock copy,length,0,11
+clock+gap+copy,rows,A,11,0,gap,length,0,0
+clock+gap+copy,rows,A,12,10,clock,,0,10
+clock+gap+copy,rows,B,1,8,gap,length,8,8
+clock+gap+copy,rows,B,2,7,gap,length,7,7
+clock+gap+copy,rows,B,3,11,copy,length,10,11
+clock+gap+copy,rows,B,4,0,gap,length,0,0
+clock+gap+copy,rows,B,5,10,,,10,10
+clock+gap+copy,rows,B,6,9,gap,length,9,9
+clock+gap+copy,rows,B,7,9,copy gap,length,8,9
+clock+gap+copy,rows,B,8,8,copy gap,length,6,8
+clock+gap+copy,rows,B,9,10,,,10,10
+clock+gap+copy,rows,B,10,0,gap,length,0,0
+clock+gap+copy,rows,B,11,11,copy,length,10,11
+clock+gap+copy,rows,B,12,10,copy gap,,8,10
+clock+gap+copy,rows,C,1,8,copy gap,length,7,8
+clock+gap+copy,rows,C,2,11,copy,length,9,11
+clock+gap+copy,rows,C,3,0,gap,length,0,0
+clock+gap+copy,rows,C,4,10,,,10,10
+clock+gap+copy,rows,C,5,10,copy gap,,9,10
+clock+gap+copy,rows,C,6,9,clock copy gap,length,0,9
+clock+gap+copy,rows,C,7,7,clock gap,length,1,7
+clock+gap+copy,rows,C,8,10,clock,,0,10
+clock+gap+copy,rows,C,9,0,gap,length,0,0
+clock+gap+copy,rows,C,10,11,clock copy,length,0,11
+clock+gap+copy,rows,C,11,9,clock gap,length,0,9
+clock+gap+copy,rows,C,12,8,clock gap,length,0,8
+clock+gap+copy,rows,D,1,10,,,10,10
+clock+gap+copy,rows,D,2,0,gap,length,0,0
+clock+gap+copy,rows,D,3,11,copy,length,10,11
+clock+gap+copy,rows,D,4,10,copy gap,,8,10
+clock+gap+copy,rows,D,5,8,gap,length,8,8
+clock+gap+copy,rows,D,6,7,gap,length,7,7
+clock+gap+copy,rows,D,7,11,copy,length,10,11
+clock+gap+copy,rows,D,8,0,gap,length,0,0
+clock+gap+copy,rows,D,9,10,,,10,10
+clock+gap+copy,rows,D,10,9,gap,length,9,9
+clock+gap+copy,rows,D,11,9,copy gap,length,8,9
+clock+gap+copy,rows,D,12,8,copy gap,length,6,8
+clock+gap+copy,strict,A,1,10,copy gap,clock copy gap,9,7
+clock+gap+copy,strict,A,2,9,copy gap,clock copy gap,7,0
+clock+gap+copy,strict,A,3,7,gap,clock gap,7,0
+clock+gap+copy,strict,A,4,10,,clock,10,0
+clock+gap+copy,strict,A,5,0,gap,gap,0,0
+clock+gap+copy,strict,A,6,11,clock copy,clock copy,0,0
+clock+gap+copy,strict,A,7,9,clock gap,clock gap,0,0
+clock+gap+copy,strict,A,8,8,clock gap,clock gap,0,0
+clock+gap+copy,strict,A,9,8,clock copy gap,clock copy gap,0,0
+clock+gap+copy,strict,A,10,11,clock copy,clock copy,0,0
+clock+gap+copy,strict,A,11,0,gap,gap,0,0
+clock+gap+copy,strict,A,12,10,clock,clock,0,0
+clock+gap+copy,strict,B,1,8,gap,gap,8,8
+clock+gap+copy,strict,B,2,7,gap,clock gap unit,7,0
+clock+gap+copy,strict,B,3,11,copy,clock copy,10,4
+clock+gap+copy,strict,B,4,0,gap,gap,0,0
+clock+gap+copy,strict,B,5,10,,clock,10,0
+clock+gap+copy,strict,B,6,9,gap,clock gap unit,9,0
+clock+gap+copy,strict,B,7,9,copy gap,clock copy gap,8,0
+clock+gap+copy,strict,B,8,8,copy gap,clock copy gap unit,6,0
+clock+gap+copy,strict,B,9,10,,clock,10,0
+clock+gap+copy,strict,B,10,0,gap,gap,0,0
+clock+gap+copy,strict,B,11,11,copy,clock copy,10,0
+clock+gap+copy,strict,B,12,10,copy gap,clock copy gap unit,8,0
+clock+gap+copy,strict,C,1,8,copy gap,copy gap,7,6
+clock+gap+copy,strict,C,2,11,copy,clock copy,9,5
+clock+gap+copy,strict,C,3,0,gap,gap,0,0
+clock+gap+copy,strict,C,4,10,,clock,10,0
+clock+gap+copy,strict,C,5,10,copy gap,clock copy gap,9,0
+clock+gap+copy,strict,C,6,9,clock copy gap,clock copy gap,0,0
+clock+gap+copy,strict,C,7,7,clock gap,clock gap,1,0
+clock+gap+copy,strict,C,8,10,clock,clock,0,0
+clock+gap+copy,strict,C,9,0,gap,gap,0,0
+clock+gap+copy,strict,C,10,11,clock copy,clock copy,0,0
+clock+gap+copy,strict,C,11,9,clock gap,clock gap,0,0
+clock+gap+copy,strict,C,12,8,clock gap,clock gap,0,0
+clock+gap+copy,strict,D,1,10,,,10,10
+clock+gap+copy,strict,D,2,0,gap,gap,0,0
+clock+gap+copy,strict,D,3,11,copy,copy,10,9
+clock+gap+copy,strict,D,4,10,copy gap,copy gap,8,8
+clock+gap+copy,strict,D,5,8,gap,gap,8,8
+clock+gap+copy,strict,D,6,7,gap,gap,7,7
+clock+gap+copy,strict,D,7,11,copy,copy,10,9
+clock+gap+copy,strict,D,8,0,gap,gap,0,0
+clock+gap+copy,strict,D,9,10,,,10,10
+clock+gap+copy,strict,D,10,9,gap,gap,9,9
+clock+gap+copy,strict,D,11,9,copy gap,copy gap,8,7
+clock+gap+copy,strict,D,12,8,copy gap,copy gap,6,6
+clock+gap+copy,reconcile,A,1,10,copy gap,copy gap,9,9
+clock+gap+copy,reconcile,A,2,9,copy gap,copy gap,7,7
+clock+gap+copy,reconcile,A,3,7,gap,gap,7,7
+clock+gap+copy,reconcile,A,4,10,,,10,10
+clock+gap+copy,reconcile,A,5,0,gap,gap,0,0
+clock+gap+copy,reconcile,A,6,11,clock copy,clock copy,0,0
+clock+gap+copy,reconcile,A,7,9,clock gap,clock gap,0,0
+clock+gap+copy,reconcile,A,8,8,clock gap,clock gap,0,0
+clock+gap+copy,reconcile,A,9,8,clock copy gap,clock copy gap,0,0
+clock+gap+copy,reconcile,A,10,11,clock copy,clock copy,0,0
+clock+gap+copy,reconcile,A,11,0,gap,gap,0,0
+clock+gap+copy,reconcile,A,12,10,clock,clock,0,0
+clock+gap+copy,reconcile,B,1,8,gap,gap,8,8
+clock+gap+copy,reconcile,B,2,7,gap,gap,7,7
+clock+gap+copy,reconcile,B,3,11,copy,copy,10,10
+clock+gap+copy,reconcile,B,4,0,gap,gap,0,0
+clock+gap+copy,reconcile,B,5,10,,,10,10
+clock+gap+copy,reconcile,B,6,9,gap,gap,9,9
+clock+gap+copy,reconcile,B,7,9,copy gap,copy gap,8,8
+clock+gap+copy,reconcile,B,8,8,copy gap,copy gap,6,6
+clock+gap+copy,reconcile,B,9,10,,,10,10
+clock+gap+copy,reconcile,B,10,0,gap,gap,0,0
+clock+gap+copy,reconcile,B,11,11,copy,copy,10,10
+clock+gap+copy,reconcile,B,12,10,copy gap,copy gap,8,8
+clock+gap+copy,reconcile,C,1,8,copy gap,copy gap,7,7
+clock+gap+copy,reconcile,C,2,11,copy,copy,9,9
+clock+gap+copy,reconcile,C,3,0,gap,gap,0,0
+clock+gap+copy,reconcile,C,4,10,,,10,10
+clock+gap+copy,reconcile,C,5,10,copy gap,copy gap,9,9
+clock+gap+copy,reconcile,C,6,9,clock copy gap,clock copy gap,0,0
+clock+gap+copy,reconcile,C,7,7,clock gap,clock gap,1,1
+clock+gap+copy,reconcile,C,8,10,clock,clock,0,0
+clock+gap+copy,reconcile,C,9,0,gap,gap,0,0
+clock+gap+copy,reconcile,C,10,11,clock copy,clock copy,0,0
+clock+gap+copy,reconcile,C,11,9,clock gap,clock gap,0,0
+clock+gap+copy,reconcile,C,12,8,clock gap,clock gap,0,0
+clock+gap+copy,reconcile,D,1,10,,,10,10
+clock+gap+copy,reconcile,D,2,0,gap,gap,0,0
+clock+gap+copy,reconcile,D,3,11,copy,copy,10,10
+clock+gap+copy,reconcile,D,4,10,copy gap,copy gap,8,8
+clock+gap+copy,reconcile,D,5,8,gap,gap,8,8
+clock+gap+copy,reconcile,D,6,7,gap,gap,7,7
+clock+gap+copy,reconcile,D,7,11,copy,copy,10,10
+clock+gap+copy,reconcile,D,8,0,gap,gap,0,0
+clock+gap+copy,reconcile,D,9,10,,,10,10
+clock+gap+copy,reconcile,D,10,9,gap,gap,9,9
+clock+gap+copy,reconcile,D,11,9,copy gap,copy gap,8,8
+clock+gap+copy,reconcile,D,12,8,copy gap,copy gap,6,6
+clock+gap+copy+unit,rows,A,1,10,copy gap unit,,8,10
+clock+gap+copy+unit,rows,A,2,9,copy gap,length,7,9
+clock+gap+copy+unit,rows,A,3,7,gap unit,length,6,7
+clock+gap+copy+unit,rows,A,4,10,,,10,10
+clock+gap+copy+unit,rows,A,5,0,gap,length,0,0
+clock+gap+copy+unit,rows,A,6,11,clock copy unit,length,0,11
+clock+gap+copy+unit,rows,A,7,9,clock gap,length,0,9
+clock+gap+copy+unit,rows,A,8,8,clock gap unit,length,0,8
+clock+gap+copy+unit,rows,A,9,8,clock copy gap,length,0,8
+clock+gap+copy+unit,rows,A,10,11,clock copy,length,0,11
+clock+gap+copy+unit,rows,A,11,0,gap,length,0,0
+clock+gap+copy+unit,rows,A,12,10,clock,,0,10
+clock+gap+copy+unit,rows,B,1,8,gap,length,8,8
+clock+gap+copy+unit,rows,B,2,7,gap unit,length,6,7
+clock+gap+copy+unit,rows,B,3,11,copy,length,10,11
+clock+gap+copy+unit,rows,B,4,0,gap,length,0,0
+clock+gap+copy+unit,rows,B,5,10,unit,,9,10
+clock+gap+copy+unit,rows,B,6,9,gap,length,9,9
+clock+gap+copy+unit,rows,B,7,9,copy gap unit,length,7,9
+clock+gap+copy+unit,rows,B,8,8,copy gap,length,6,8
+clock+gap+copy+unit,rows,B,9,10,,,10,10
+clock+gap+copy+unit,rows,B,10,0,gap,length,0,0
+clock+gap+copy+unit,rows,B,11,11,copy,length,10,11
+clock+gap+copy+unit,rows,B,12,10,copy gap unit,,7,10
+clock+gap+copy+unit,rows,C,1,8,copy gap unit,length,6,8
+clock+gap+copy+unit,rows,C,2,11,copy,length,9,11
+clock+gap+copy+unit,rows,C,3,0,gap,length,0,0
+clock+gap+copy+unit,rows,C,4,10,unit,,9,10
+clock+gap+copy+unit,rows,C,5,10,copy gap,,9,10
+clock+gap+copy+unit,rows,C,6,9,clock copy gap unit,length,0,9
+clock+gap+copy+unit,rows,C,7,7,clock gap,length,1,7
+clock+gap+copy+unit,rows,C,8,10,clock,,0,10
+clock+gap+copy+unit,rows,C,9,0,gap,length,0,0
+clock+gap+copy+unit,rows,C,10,11,clock copy,length,0,11
+clock+gap+copy+unit,rows,C,11,9,clock gap unit,length,0,9
+clock+gap+copy+unit,rows,C,12,8,clock gap,length,0,8
+clock+gap+copy+unit,rows,D,1,10,,,10,10
+clock+gap+copy+unit,rows,D,2,0,gap,length,0,0
+clock+gap+copy+unit,rows,D,3,11,copy unit,length,9,11
+clock+gap+copy+unit,rows,D,4,10,copy gap,,8,10
+clock+gap+copy+unit,rows,D,5,8,gap unit,length,7,8
+clock+gap+copy+unit,rows,D,6,7,gap,length,7,7
+clock+gap+copy+unit,rows,D,7,11,copy,length,10,11
+clock+gap+copy+unit,rows,D,8,0,gap,length,0,0
+clock+gap+copy+unit,rows,D,9,10,,,10,10
+clock+gap+copy+unit,rows,D,10,9,gap unit,length,8,9
+clock+gap+copy+unit,rows,D,11,9,copy gap,length,8,9
+clock+gap+copy+unit,rows,D,12,8,copy gap,length,6,8
+clock+gap+copy+unit,strict,A,1,10,copy gap unit,clock copy gap unit,8,6
+clock+gap+copy+unit,strict,A,2,9,copy gap,clock copy gap,7,0
+clock+gap+copy+unit,strict,A,3,7,gap unit,clock gap unit,6,0
+clock+gap+copy+unit,strict,A,4,10,,clock,10,0
+clock+gap+copy+unit,strict,A,5,0,gap,gap,0,0
+clock+gap+copy+unit,strict,A,6,11,clock copy unit,clock copy unit,0,0
+clock+gap+copy+unit,strict,A,7,9,clock gap,clock gap,0,0
+clock+gap+copy+unit,strict,A,8,8,clock gap unit,clock gap unit,0,0
+clock+gap+copy+unit,strict,A,9,8,clock copy gap,clock copy gap,0,0
+clock+gap+copy+unit,strict,A,10,11,clock copy,clock copy,0,0
+clock+gap+copy+unit,strict,A,11,0,gap,gap,0,0
+clock+gap+copy+unit,strict,A,12,10,clock,clock,0,0
+clock+gap+copy+unit,strict,B,1,8,gap,gap,8,8
+clock+gap+copy+unit,strict,B,2,7,gap unit,clock gap unit,6,1
+clock+gap+copy+unit,strict,B,3,11,copy,clock copy,10,4
+clock+gap+copy+unit,strict,B,4,0,gap,gap,0,0
+clock+gap+copy+unit,strict,B,5,10,unit,clock unit,9,0
+clock+gap+copy+unit,strict,B,6,9,gap,clock gap unit,9,0
+clock+gap+copy+unit,strict,B,7,9,copy gap unit,clock copy gap unit,7,0
+clock+gap+copy+unit,strict,B,8,8,copy gap,clock copy gap unit,6,0
+clock+gap+copy+unit,strict,B,9,10,,clock,10,0
+clock+gap+copy+unit,strict,B,10,0,gap,gap,0,0
+clock+gap+copy+unit,strict,B,11,11,copy,clock copy,10,0
+clock+gap+copy+unit,strict,B,12,10,copy gap unit,clock copy gap unit,7,0
+clock+gap+copy+unit,strict,C,1,8,copy gap unit,copy gap unit,6,5
+clock+gap+copy+unit,strict,C,2,11,copy,clock copy,9,5
+clock+gap+copy+unit,strict,C,3,0,gap,gap,0,0
+clock+gap+copy+unit,strict,C,4,10,unit,clock unit,9,0
+clock+gap+copy+unit,strict,C,5,10,copy gap,clock copy gap,9,0
+clock+gap+copy+unit,strict,C,6,9,clock copy gap unit,clock copy gap unit,0,0
+clock+gap+copy+unit,strict,C,7,7,clock gap,clock gap,1,0
+clock+gap+copy+unit,strict,C,8,10,clock,clock,0,0
+clock+gap+copy+unit,strict,C,9,0,gap,gap,0,0
+clock+gap+copy+unit,strict,C,10,11,clock copy,clock copy,0,0
+clock+gap+copy+unit,strict,C,11,9,clock gap unit,clock gap unit,0,0
+clock+gap+copy+unit,strict,C,12,8,clock gap,clock gap,0,0
+clock+gap+copy+unit,strict,D,1,10,,,10,10
+clock+gap+copy+unit,strict,D,2,0,gap,gap,0,0
+clock+gap+copy+unit,strict,D,3,11,copy unit,copy unit,9,8
+clock+gap+copy+unit,strict,D,4,10,copy gap,copy gap,8,8
+clock+gap+copy+unit,strict,D,5,8,gap unit,gap unit,7,7
+clock+gap+copy+unit,strict,D,6,7,gap,gap,7,7
+clock+gap+copy+unit,strict,D,7,11,copy,copy,10,9
+clock+gap+copy+unit,strict,D,8,0,gap,gap,0,0
+clock+gap+copy+unit,strict,D,9,10,,,10,10
+clock+gap+copy+unit,strict,D,10,9,gap unit,gap unit,8,8
+clock+gap+copy+unit,strict,D,11,9,copy gap,copy gap,8,7
+clock+gap+copy+unit,strict,D,12,8,copy gap,copy gap,6,6
+clock+gap+copy+unit,reconcile,A,1,10,copy gap unit,copy gap unit,8,8
+clock+gap+copy+unit,reconcile,A,2,9,copy gap,copy gap,7,7
+clock+gap+copy+unit,reconcile,A,3,7,gap unit,gap,6,7
+clock+gap+copy+unit,reconcile,A,4,10,,,10,10
+clock+gap+copy+unit,reconcile,A,5,0,gap,gap,0,0
+clock+gap+copy+unit,reconcile,A,6,11,clock copy unit,clock copy unit,0,0
+clock+gap+copy+unit,reconcile,A,7,9,clock gap,clock gap,0,0
+clock+gap+copy+unit,reconcile,A,8,8,clock gap unit,clock gap,0,0
+clock+gap+copy+unit,reconcile,A,9,8,clock copy gap,clock copy gap,0,0
+clock+gap+copy+unit,reconcile,A,10,11,clock copy,clock copy,0,0
+clock+gap+copy+unit,reconcile,A,11,0,gap,gap,0,0
+clock+gap+copy+unit,reconcile,A,12,10,clock,clock,0,0
+clock+gap+copy+unit,reconcile,B,1,8,gap,gap,8,8
+clock+gap+copy+unit,reconcile,B,2,7,gap unit,gap,6,7
+clock+gap+copy+unit,reconcile,B,3,11,copy,copy,10,10
+clock+gap+copy+unit,reconcile,B,4,0,gap,gap,0,0
+clock+gap+copy+unit,reconcile,B,5,10,unit,unit,9,9
+clock+gap+copy+unit,reconcile,B,6,9,gap,gap,9,9
+clock+gap+copy+unit,reconcile,B,7,9,copy gap unit,copy gap,7,8
+clock+gap+copy+unit,reconcile,B,8,8,copy gap,copy gap,6,6
+clock+gap+copy+unit,reconcile,B,9,10,,,10,10
+clock+gap+copy+unit,reconcile,B,10,0,gap,gap,0,0
+clock+gap+copy+unit,reconcile,B,11,11,copy,copy,10,10
+clock+gap+copy+unit,reconcile,B,12,10,copy gap unit,copy gap,7,8
+clock+gap+copy+unit,reconcile,C,1,8,copy gap unit,copy gap,6,7
+clock+gap+copy+unit,reconcile,C,2,11,copy,copy,9,9
+clock+gap+copy+unit,reconcile,C,3,0,gap,gap,0,0
+clock+gap+copy+unit,reconcile,C,4,10,unit,unit,9,9
+clock+gap+copy+unit,reconcile,C,5,10,copy gap,copy gap,9,9
+clock+gap+copy+unit,reconcile,C,6,9,clock copy gap unit,clock copy gap,0,0
+clock+gap+copy+unit,reconcile,C,7,7,clock gap,clock gap,1,1
+clock+gap+copy+unit,reconcile,C,8,10,clock,clock,0,0
+clock+gap+copy+unit,reconcile,C,9,0,gap,gap,0,0
+clock+gap+copy+unit,reconcile,C,10,11,clock copy,clock copy,0,0
+clock+gap+copy+unit,reconcile,C,11,9,clock gap unit,clock gap,0,0
+clock+gap+copy+unit,reconcile,C,12,8,clock gap,clock gap,0,0
+clock+gap+copy+unit,reconcile,D,1,10,,,10,10
+clock+gap+copy+unit,reconcile,D,2,0,gap,gap,0,0
+clock+gap+copy+unit,reconcile,D,3,11,copy unit,copy unit,9,9
+clock+gap+copy+unit,reconcile,D,4,10,copy gap,copy gap,8,8
+clock+gap+copy+unit,reconcile,D,5,8,gap unit,gap,7,8
+clock+gap+copy+unit,reconcile,D,6,7,gap,gap,7,7
+clock+gap+copy+unit,reconcile,D,7,11,copy,copy,10,10
+clock+gap+copy+unit,reconcile,D,8,0,gap,gap,0,0
+clock+gap+copy+unit,reconcile,D,9,10,,,10,10
+clock+gap+copy+unit,reconcile,D,10,9,gap unit,gap,8,9
+clock+gap+copy+unit,reconcile,D,11,9,copy gap,copy gap,8,8
+clock+gap+copy+unit,reconcile,D,12,8,copy gap,copy gap,6,6

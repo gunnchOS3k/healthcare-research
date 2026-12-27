@@ -54,7 +54,8 @@ class Catalog(unittest.TestCase):
         cases = sorted([r for r in registry("projects") if r["priority"]], key=lambda p:int(p["priority"]))
         ids = [p["id"] for p in cases]
         self.assertEqual(ids, ["HA-01","HF-01","HW-01","HQ-05","DH-01","PH-01",
-                               "AI-01","HW-02","SC-01","HI-05","CP-02","EX-01"])
+                               "AI-01","HW-02","SC-01","HI-05","CP-02","EX-01",
+                               "WR-01","HI-03","PH-02","OR-01","VC-01","RA-02"])
         for k in ids:
             self.assertTrue((ROOT / "projects" / k / "README.md").is_file())
         sources = registry("sources")

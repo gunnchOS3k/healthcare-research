@@ -13,7 +13,7 @@ Start with one lab. A first attempt can be short. Work through the remaining act
 
 **Guided work.** Choose **Full project**, unzip it, and make a working copy. Keep the original unchanged so you can check a result. Open CSV inputs in a spreadsheet or a text editor. Leave column names in row one. Import identifiers as text, especially geographic codes. Use a separate sheet for calculations and save the working file as a spreadsheet so formulas and extra sheets survive. JSON is a text file of named assumptions. Read it with a plain-text editor. The browser displays the lesson and data dictionary in each case.
 
-**Python option.** With Python 3.9 or newer, open a terminal in the unzipped project folder containing run.py. On macOS, type `cd` followed by a space, drag the folder into Terminal and press Return. On Windows, open the folder in Explorer and use Open in Terminal. If needed use `py` in place of `python3`. The twelve reference projects use only the standard library.
+**Python option.** With Python 3.9 or newer, open a terminal in the unzipped project folder containing run.py. On macOS, type `cd` followed by a space, drag the folder into Terminal and press Return. On Windows, open the folder in Explorer and use Open in Terminal. If needed use `py` in place of `python3`. The eighteen reference projects use only the standard library.
 
 ```sh
 python3 --version
@@ -36,7 +36,7 @@ First check that the tests report OK. Compare my-results to the supplied results
 | [Wearables](projects/DH-01/learn.md) | A timeline for a single reviewer under missing data | Why fewer reviews can create longer delays |
 | [Access](projects/PH-01/learn.md) | Survey shares, uncertainty and a hypothetical trip model | What a geographic proxy can and cannot reveal |
 
-## The next six
+## Projects 7–12
 
 Start with Forecasting. Predict which method will do best before choosing an error measure. Then move from prediction to the consequences of a resource decision. Each new study works by itself. To see the connections, compare Motion exchange with Wearables, Community benefit with Access, and Hospital simulation with Patient flow.
 
@@ -50,6 +50,21 @@ Start with Forecasting. Predict which method will do best before choosing an err
 | [Hospital simulation](projects/EX-01/learn.md) | A linked event log and a payroll audit for paired days | Why a balanced ledger can coexist with an impossible work schedule |
 
 For a final briefing, open your original capacity recommendation. Name the assumption that Hospital simulation changed, demonstrate it with one event and explain whether your recommendation survived. Keep a copy of both versions with the date, the files you used and the help you received.
+
+## Projects 13–18
+
+Begin with Motion features. Write your prediction for a missing block of data before checking the median and worst errors. Then try the other two measurement projects. For each one, save the number that most changed your interpretation. Use the final three projects to practice turning that evidence into an administrative decision.
+
+| Lab | What to recreate | What to explain without notes |
+| --- | --- | --- |
+| [Motion features](projects/WR-01/learn.md) | Three-axis motion traces, rotation and two kinds of gaps | Why a small typical error can conceal a missing peak |
+| [Message quality](projects/HI-03/learn.md) | A record of known faults, three checks and an error table | Why a stricter rule can hold a usable minute |
+| [Digital access](projects/PH-02/learn.md) | A tract map, two denominators and uncertain rankings | Why two area totals cannot identify households missing both resources |
+| [Operating rooms](projects/OR-01/learn.md) | Paired operating lists with beds and cancellation penalties | Why cancelled cases must remain in the denominator |
+| [Reimbursement](projects/VC-01/learn.md) | An accrual and cash ledger under different payment lags | How a settlement can arrive after the service year |
+| [Grant budgets](projects/RA-02/learn.md) | Grant selection, coordinator time and a fallback calendar | Why enough hours for the quarter can still mean a missed start |
+
+**Independent briefing.** Choose one assumption a reviewer could reasonably challenge. In a fresh copy, change only that assumption and rerun the comparison. Present the first decision, a number that supports it, the revised decision and what you would need to collect before applying either to an actual organization. Keep the first attempt alongside the revision. A two-minute explanation and one traceable calculation are enough to start.
 
 ## Evidence to keep for each case
 

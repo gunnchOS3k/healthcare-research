@@ -11,3 +11,9 @@ SC-01,G01,G01,Reorder and sourcing decisions under delay shocks,inputs.json,poli
 HI-05,B02,B02,Synthetic FHIR R4 motion exchange and error checks,windows.csv|session.json,roundtrip|mutations
 CP-02,G09,G09,Community investment under overlapping catchments,tracts.csv|partners.csv,plans
 EX-01,A01,A01,Shared resource simulation with a visit and payroll audit,arrivals.csv|assumptions.json,summary|decisions
+WR-01,C01,C01,Motion features under rotation and signal loss,traces.csv|rotations.csv|masks.csv,stability
+HI-03,B03,B03,Wearable message faults and usable minutes,clean.csv|faults.csv,quality|detection
+PH-02,D01,D01,Digital access across Indiana tracts,tracts.csv,atlas|sensitivity
+OR-01,G05,G05,Schedule buffers and downstream recovery capacity,cases.csv,frontier
+VC-01,G04,G04,Service payments and cash timing under shared risk,months.csv,summary|cash
+RA-02,G13,G13,Grant selection under monthly coordinator limits,proposals.csv|limits.json,decisions|stress

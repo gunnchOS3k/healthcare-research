@@ -28,6 +28,12 @@ For a capstone, pair HA-01 with EX-01. Explain why a financially balanced plan c
 
 Choose a narrow part to build. For a placement, ask a supervisor about a permitted process-improvement assignment with a defined decision owner and feedback date. Keep organizational materials in approved systems. Seek permission before describing any placement work externally.
 
+## Prepare a second example
+
+For measurement work, pair WR-01 with HI-03 and show a lost peak and a duplicate reading. Explain what each check can catch. For community planning, contrast the PH-02 shortlist with the PH-01 vehicle measure. Keep the denominators visible. For an operations interview, justify an OR-01 schedule and show the cost of a delayed payment in VC-01 using separate fictional settings.
+
+For research administration, present RA-02 on one page. Start with the proposed budget, mark the busiest month and show which file delays change the selection. Bring your own saved workbook and one checked calculation. Identify the assistance you used and the decisions you personally made.
+
 ## One fellowship example
 
 UChicago Medicine lists projects involving throughput, financial feasibility, operational reporting and community needs. Practice the underlying decisions using synthetic work. There is no affiliation or endorsement. [Rotation examples](https://www.uchicagomedicine.org/about-us/careers/career-development/administrative-fellowship/administrative-fellowship-structure)

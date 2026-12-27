@@ -12,22 +12,24 @@ const prompts = [
   ...DATA.manifest.slice(6).map(c=>labs[c.project].prompt)
 ]
 const stages = ["Interested","1 · Explored","2 · Explained","3 · Reproduced","4 · Rebuilt with guidance","5 · Rebuilt independently","6 · Extended","7 · Designed and defended"]
-const titles = {README:"Project setup and data dictionary",memo:"Executive decision memo",learn:"Step-by-step learning guide",challenge:"Independent rebuild assignment",answers:"Worked answers and troubleshooting",practice:"Additional practice",protocol:"Original protocol","A05-protocol":"Original protocol"}
+const titles = {limits:"Sensor limitations",README:"Project setup and data dictionary",memo:"Executive decision memo",learn:"Step-by-step learning guide",challenge:"Independent rebuild assignment",answers:"Worked answers and troubleshooting",practice:"Additional practice",protocol:"Original protocol","A05-protocol":"Original protocol"}
 const protocols = {}
+const labGroups=["basics","advanced","third"]
 for (const c of DATA.manifest) {
   titles[c.draft]=c.draft+(c.draft==="QI01"?" · Working draft for the G20 case study":" · Working manuscript")
   protocols[c.series_entry]=[c.project,c.draft]
   const b=document.createElement("button")
   b.dataset.open=c.project;b.textContent=labs[c.project].short
-  $(+index.get(c.project).priority<=6?"basics":"advanced").append(b)
+  $(labGroups[Math.floor((+index.get(c.project).priority-1)/6)]).append(b)
 }
-for (const [i,id] of ["basics","advanced"].entries()){
+for (const [i,id] of labGroups.entries()){
+  const range=[6*i+1,6*i+6].map(n=>String(n).padStart(2,"0")).join("-")
   const button=document.createElement("button")
   button.className="practice"
   button.textContent="Practice ZIP ↓"
   button.title="All six assignments and inputs without solutions"
-  button.setAttribute("aria-label","Download practice files for the "+(i?"next":"first")+" six labs without solutions")
-  button.onclick=()=>download(i?"Healthcare-07-12.zip":"Healthcare-01-06.zip",Uint8Array.from(atob(DATA.practice[i]),c=>c.charCodeAt(0)),"application/zip")
+  button.setAttribute("aria-label","Download practice files for labs "+range+" without solutions")
+  button.onclick=()=>download("Healthcare-"+range+".zip",Uint8Array.from(atob(DATA.practice[i]),c=>c.charCodeAt(0)),"application/zip")
   $(id).append(button)
 }
 const storageKey="healthcareResearch.entries.v1"
@@ -106,7 +108,7 @@ function show(next){
     const projects=next==="projects"
     $("heading").textContent=projects?"Project library":"Manuscript ideas"
     $("category").textContent=projects?"120 projects · 24 programs":"50 proposals · 7 series"
-    $("hint").textContent=projects?"Choose a decision you would enjoy explaining. Twelve labs include interactive experiments, learning guides and independent assignments. The other 108 projects are plans.":"Eleven entries have working drafts. G20 also includes the QI01 case study. All twelve drafts are unreviewed. Proposed authors are Jordan A. McGee and Edmund Gunn, Jr."
+    $("hint").textContent=projects?"Choose a decision you would enjoy explaining. Eighteen labs include interactive experiments, learning guides and independent assignments. The other 102 projects are plans.":"Seventeen entries have working drafts. G20 also includes the QI01 case study. All eighteen drafts are unreviewed. Proposed authors are Jordan A. McGee and Edmund Gunn, Jr."
     $("search").value=""
     for(const [id,func,title] of [["group",groupOf,projects?"All programs":"All series"],["status",statusOf,"All stages"]]){
       $(id).replaceChildren(new Option(title,""),...[...new Set(DATA[next].map(func))].map(v=>new Option(v,v)))
@@ -219,7 +221,9 @@ document.addEventListener("click",e=>{
     $("calc").querySelector("iframe").srcdoc=DATA.finance
   }
   if(b.dataset.file){
-    download(b.dataset.file.split("/").pop(), DATA.downloads[b.dataset.file])
+    const file=DATA.downloads[b.dataset.file], name=b.dataset.file.split("/").pop()
+    if(file.binary)download(name,Uint8Array.from(atob(file.binary),c=>c.charCodeAt(0)),"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+    else download(name,file)
   }
   if(b.dataset.article){
     if(b.closest("#onboard")){

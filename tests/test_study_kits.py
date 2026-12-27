@@ -24,7 +24,7 @@ class StudyKits(unittest.TestCase):
         papers={r["id"]:r for r in build.records("registry/manuscripts.csv")}
         self.assertEqual([r["id"] for r in sorted(projects,key=lambda r:int(r["priority"] or 999))
                           if r["technical_status"]=="reference"],[c["project"] for c in self.cases])
-        self.assertEqual(len({c["draft"] for c in self.cases}),12)
+        self.assertEqual(len({c["draft"] for c in self.cases}),18)
         for c in self.cases:
             paper=papers[c["series_entry"]]
             self.assertEqual(paper["proposed_authors"], "Jordan A. McGee and Edmund Gunn, Jr.")
@@ -55,7 +55,7 @@ class StudyKits(unittest.TestCase):
                                 self.assertIn(prefix+link.split("#")[0],names,file)
 
     def test_practice_sets_contain_only_prompts_inputs_and_blank_records(self):
-        for i in (0,6):
+        for i in range(0,len(self.cases),6):
             cases=self.cases[i:i+6]
             prefix=f"Healthcare-{i+1:02d}-{i+6:02d}/"
             expected={prefix+"START.txt",prefix+"My-attempt.md"}
@@ -68,6 +68,14 @@ class StudyKits(unittest.TestCase):
                             self.assertEqual(z.read(path),(ROOT/"projects"/c["project"]/name).read_bytes())
                 self.assertIsNone(z.testzip())
                 self.assertEqual(set(z.namelist()),expected)
+
+    def test_optional_teaching_materials(self):
+        for key,extra in (("WR-01",["features.ipynb","limits.md"]),("RA-02",["Grant-budget.xlsx"]),
+                          ("VC-01",["starter.csv"]),("PH-02",["extract.py"])):
+            case=next(c for c in self.cases if c["project"]==key)
+            with ZipFile(BytesIO(base64.b64decode(package(case)))) as z:
+                for name in extra:
+                    self.assertEqual(z.read(key+"/"+name),(ROOT/"projects"/key/name).read_bytes())
 
     def test_formulas_survive_markdown(self):
         for case in self.cases:
@@ -86,12 +94,12 @@ class StudyKits(unittest.TestCase):
             self.assertEqual({node.get(w+"name") for node in main.iter(w+"bookmarkStart")},
                              {case["draft"] for case in self.cases})
             text="".join(n.text or "" for n in main.iter(w+"t"))
-            self.assertGreaterEqual(text.count("Abstract"),12)
+            self.assertGreaterEqual(text.count("Abstract"),len(self.cases))
             byline="Jordan A. McGee and Edmund Gunn, Jr."
-            self.assertEqual(text.count(byline),13)
+            self.assertEqual(text.count(byline),1+len(self.cases))
             metadata=ET.fromstring(source.read("docProps/core.xml"))
             self.assertEqual(metadata.findtext("{http://purl.org/dc/elements/1.1/}creator"),byline)
-            self.assertGreaterEqual(len(list(main.iter(w+"tbl"))),12)
+            self.assertGreaterEqual(len(list(main.iter(w+"tbl"))),18)
             self.assertNotIn("](",text)
             for case in self.cases:
                 path=Path("projects")/case["project"]/(case["draft"]+".md")

@@ -21,9 +21,11 @@ These are proposed paths, not prerequisites for browsing. The [catalog](../regis
 | DH-01 review trace + WR-01 sensor model + HI-05 exchange design | F01, B01, B02, B03 | Assess missingness, interpretation and implementation | Version units and missing values. Validate any future mapping independently. |
 | PH-01 public counts + verified sites and transit schedules | D02, CP-01, G09 | Compare service access and possible investments | Match geography, service type, period, routing assumptions and survey uncertainty |
 
+PH-02 reuses the same 206 Indiana tract IDs and geographic points as PH-01 and CP-02. Their counts come from distinct tables. The WR-01 motion and HI-03 message fixtures are independent synthetic experiments. Combining them with HI-05 requires an explicit agreement on timestamps, sample counts, units and missing values. The RA-02 proposal names refer to research topics. They carry no real award commitments.
+
 The four proposed environments are the **Healthcare Executive Command Center**, **Health Informatics Research Laboratory**, **Edge I/O Biomedical Research Laboratory** and **Population Health and Global Healthcare Observatory**. Current cases share the catalog, offline reader, evidence registry and checks. They have separate units of observation. EX-01 reuses the HA-01 requests and adds its own turnaround and budget rules. The complete portfolio does not represent a single hospital.
 
-## Evidence for the twelve worked cases
+## Evidence for the eighteen worked cases
 
 | Project | Current evidence | Next unresolved question |
 | --- | --- | --- |
@@ -39,6 +41,12 @@ The four proposed environments are the **Healthcare Executive Command Center**, 
 | [HI-05](../projects/HI-05/) | Two local writers, two readers, altered messages and B02 | Can an independent implementation reproduce the exchange under an agreed profile? |
 | [CP-02](../projects/CP-02/) | 206 tracts, eight hypothetical partners, funding comparisons and G09 | Would actual opening hours, verified sites and local priorities change the choice? |
 | [EX-01](../projects/EX-01/) | Matched visit streams, 1,920 day-level audits and A01 | Which choice survives on fresh days after overtime is costed? |
+| [WR-01](../projects/WR-01/) | Four features, 200 samples per trace, loss experiments and C01 | How would attachment movement or new patterns affect the result? |
+| [HI-03](../projects/HI-03/) | Four devices, 16 fault combinations, three receiving rules and B03 | Which checks still work under an unfamiliar pattern of timing or unit errors? |
+| [PH-02](../projects/PH-02/) | Two Census tables, a 206-tract atlas, sensitivity checks and D01 | How would local validation or direct measures of digital service use alter the shortlist? |
+| [OR-01](../projects/OR-01/) | 200 lists, 1,023 bookings, recovery constraints and G05 | Would the ordering persist with carryover and independent procedure lists? |
+| [VC-01](../projects/VC-01/) | Matched service volume, payment delays, risk sharing and G04 | How sensitive is the cash position to utilization and collection assumptions? |
+| [RA-02](../projects/RA-02/) | Eight proposals, 256 subsets, a budget workbook and G13 | Would the same portfolio win if startup work could be split across months? |
 
 ### Review checklist
 
@@ -52,7 +60,7 @@ Use the project ID in each review. Record the evidence path, revision, reviewer,
 | G12–G13 · Personal work | A human independently reproduces and explains the work. Contributors agree on intellectual contributions, disclosures and accountability. |
 | G14–G15 · External release | Independent scientific review, audience and venue assessment, data permissions, author approval, explicit release decision for the specific version |
 
-All twelve cases still need literature and novelty review, external evaluation and human reproduction. No final-stage approval is recorded. For each candidate, search by question and method, record databases, exact queries, dates and exclusions, inspect full texts and corrections, then document competing findings and why this analysis adds value. Preserve negative results. Consolidate redundant topics and retain the original IDs as cross-references.
+All eighteen cases still need literature and novelty review, external evaluation and human reproduction. No final-stage approval is recorded. For each candidate, search by question and method, record databases, exact queries, dates and exclusions, inspect full texts and corrections, then document competing findings and why this analysis adds value. Preserve negative results. Consolidate redundant topics and retain the original IDs as cross-references.
 
 The [source registry](../registry/sources.csv) distinguishes abstract-level reading from other verification and records limitations. It is a starting bibliography. Before use in a paper, verify each record, publication status, permissions and relevance against the original source. Follow the selected venue's AI disclosure and authorship rules. Do not infer a role, affiliation, clinical capability or approval.
 

@@ -1,6 +1,6 @@
 # Research catalog
 
-Browse [120 projects in 24 programs](projects.csv), [50 possible papers in seven series](manuscripts.csv) and [proposed designs for each paper](study_designs.csv). [Twelve study packages](cases.csv) connect each reference project to a working draft, raw inputs and interactive results. QI01 is a component of the proposed G20 paper. It does not add a 51st candidate. The catalog retains broad working titles while individual drafts narrow their claims to the available evidence.
+Browse [120 projects in 24 programs](projects.csv), [50 possible papers in seven series](manuscripts.csv) and [proposed designs for each paper](study_designs.csv). [Eighteen study packages](cases.csv) connect each reference project to a working draft, raw inputs and interactive results. QI01 is a component of the proposed G20 paper. It does not add a 51st candidate. The catalog retains broad working titles while individual drafts narrow their claims to the available evidence.
 
 Filter projects by `priority` for a starting sequence or by `flagship` to explore one area.
 
@@ -20,6 +20,12 @@ Filter projects by `priority` for a starting sequence or by `flagship` to explor
 | 10 | [HI-05](../projects/HI-05/) | B02 | Can a receiver distinguish missing data from a measured zero? |
 | 11 | [CP-02](../projects/CP-02/) | G09 | Which partnership adds the most reach after removing overlap? |
 | 12 | [EX-01](../projects/EX-01/) | A01 | Does the capacity choice change when bays share a turnaround crew? |
+| 13 | [WR-01](../projects/WR-01/) | C01 | Which measurements survive orientation changes and signal loss? |
+| 14 | [HI-03](../projects/HI-03/) | B03 | Can duplicate readings make an incomplete minute look usable? |
+| 15 | [PH-02](../projects/PH-02/) | D01 | Where do low subscription and device access rates coincide? |
+| 16 | [OR-01](../projects/OR-01/) | G05 | Which buffer balances overtime and cancellations when recovery beds are scarce? |
+| 17 | [VC-01](../projects/VC-01/) | G04 | Can a positive annual margin coexist with a cash shortfall? |
+| 18 | [RA-02](../projects/RA-02/) | G13 | Which affordable proposals can start by their deadlines? |
 
 DH-01 can branch into **WR-01** to characterize the motion signal and **HI-05** to study information exchange. These are separate projects. The reference study can run with supplied synthetic observations.
 

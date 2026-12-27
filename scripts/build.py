@@ -1,5 +1,6 @@
 """Bundle the catalogue, exercises and selected results for offline use."""
 from pathlib import Path
+import base64
 import csv
 import json
 import re
@@ -43,7 +44,10 @@ def article(path, files):
                     return f'<button class="inline" data-article="{target.parent.name}/{target.stem}">{label}</button>'
                 if target.name == "calculator.html":
                     return f'<button class="inline" data-finance>{label}</button>'
-                if target.suffix not in {".json", ".csv", ".py"}:
+                if target.suffix == ".xlsx":
+                    files[target.as_posix()] = {"binary": base64.b64encode((ROOT/target).read_bytes()).decode("ascii")}
+                    return f'<button class="inline" data-file="{target}">{label} ↓</button>'
+                if target.suffix not in {".json", ".csv", ".py", ".ipynb"}:
                     raise ValueError(f"Check download {target}")
                 files[target.as_posix()] = read(target)
                 return f'<button class="inline" data-file="{target}">{label} ↓</button>'
@@ -81,10 +85,13 @@ def build():
     for case in manifest:
         key=case["project"]
         base=Path("projects")/key
-        docs=["README","learn","challenge","answers","memo",case["draft"],"practice","protocol","A05-protocol"]
+        docs=["README","learn","challenge","answers","memo","limits",case["draft"],"practice","protocol","A05-protocol"]
         cases[key]={name:article(base/(name+".md"),files) for name in docs if (ROOT/base/(name+".md")).is_file()}
         packs[key]=[package(case),package(case,True)]
         charts[key]={name:records(base/"results"/(name+".csv")) for name in case["charts"].split("|")}
+    # Draw the same four-second trace and use the exact loss masks from the exercise.
+    for raw in ("traces", "masks"):
+        charts["WR-01"][raw]=records("projects/WR-01/"+raw+".csv")
     practice = [study_set(manifest[i:i+6], i) for i in range(0, len(manifest), 6)]
     data = dict(manifest=manifest, practice=practice, packs=packs, charts=charts, downloads=files, sources=records("registry/sources.csv"),
                 projects=projects, papers=records("registry/manuscripts.csv"),

@@ -159,7 +159,7 @@ button:disabled{cursor:default;color:#68757a;background:#eef1ef;text-decoration:
 @media(max-width:540px){
 #jump{margin:0 0 25px}
 #jump>div{gap:3px 13px}
-#advanced{margin-top:9px}
+#advanced,#third{margin-top:9px}
 #jump strong{width:100%}
 .quick{gap:5px 14px}
 .lab .bar{grid-template-columns:80px minmax(20px,1fr) 67px}

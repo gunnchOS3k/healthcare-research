@@ -15,7 +15,7 @@ def package(case, independent=False):
         files.extend(["README.md", "answers.md", "learn.md", "memo.md", case["draft"]+".md",
                       "run.py"])
         files.extend(p.name for p in base.glob("test_*.py"))
-        files.extend(name for name in ["starter.py","starter.csv","practice.md","results.csv",
+        files.extend(name for name in ["starter.py","starter.csv","limits.md","features.ipynb","Grant-budget.xlsx","practice.md","results.csv",
                                       "calculator.html","extract.py","generate.py","protocol.md","A05-protocol.md"]
                      if (base/name).is_file())
         files.extend("results/"+p.name for p in (base/"results").iterdir()
