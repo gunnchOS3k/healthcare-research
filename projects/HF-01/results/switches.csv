@@ -1,0 +1,13 @@
+uptake,adoption_y1,adoption_y2_to_y5,capital_limit,annual_operating_limit,affordable,break_even_pct,first_positive_grid_pct,first_investment,manual_cells,subscribe_cells,purchase_cells
+expected,0.5,0.8,70000,30000,none,,,none,21,0,0
+expected,0.5,0.8,70000,35000,subscribe,48.493,50,subscribe,10,11,0
+expected,0.5,0.8,88000,30000,purchase,44.210,45,purchase,9,0,12
+expected,0.5,0.8,88000,35000,subscribe|purchase,44.210,45,purchase,9,0,12
+expected,0.5,0.8,90000,30000,purchase,44.210,45,purchase,9,0,12
+expected,0.5,0.8,90000,35000,subscribe|purchase,44.210,45,purchase,9,0,12
+slow,0.25,0.65,70000,30000,none,,,none,21,0,0
+slow,0.25,0.65,70000,35000,subscribe,63.334,65,subscribe,13,8,0
+slow,0.25,0.65,88000,30000,purchase,57.741,60,purchase,12,0,9
+slow,0.25,0.65,88000,35000,subscribe|purchase,57.741,60,purchase,12,0,9
+slow,0.25,0.65,90000,30000,purchase,57.741,60,purchase,12,0,9
+slow,0.25,0.65,90000,35000,subscribe|purchase,57.741,60,purchase,12,0,9

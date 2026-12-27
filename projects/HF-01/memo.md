@@ -27,3 +27,7 @@ The subscription needs **48.493% conversion** to break even at the assumed uptak
 3. If at least $88,000 of capital becomes available, compare the extra $12,248.48 of modeled purchase value against competing uses of those funds. The model does not measure that opportunity cost.
 
 The comparison assumes identical operational effects for both contracts. A change in wait times, safety or workload distribution would require separate evidence. All numbers come from the [fictional scenarios](results/decisions.csv) and [yearly calculations](results/budget.csv).
+
+## What changes under slower adoption?
+
+The [wider analysis](results/switches.csv) puts subscription break-even at 63.334% under slower uptake. In 23 of 252 tested settings the committee would keep the manual process even though a disqualified investment has a positive NPV. The grid deliberately repeats similar budget conditions. These counts describe the test design and have no probability interpretation.

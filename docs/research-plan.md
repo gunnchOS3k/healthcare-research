@@ -4,10 +4,10 @@
 
 ## Next decisions
 
-1. Use HA-01 to validate the learning process. Reproduce one paired comparison and test a different mix. Preserve failed comparisons and explain the change in ranking. Keep A02 exploratory until the literature and model assumptions have been reviewed.
-2. Study one financial constraint in HF-01. Recalculate one year independently. Explore the A05 grid only after recording the design and what would change the decision. Keep the cost of a staffed bay distinct from the bed-board investment.
-3. Choose one pilot for deeper work. A local-access brief with uncertainty (PH-01) or an analysis of missing wearable data (DH-01) would diversify the first two cases. Let the learner choose. Add a method comparison, independent exercise and executive artifact before promoting a pilot.
-4. Develop the first linked hospital experiment under EX-01 after checking the data contracts below. Run a single shared scenario before constructing dashboards. Review the first three independently developed cases before increasing volume.
+1. Complete the [learner pathway](../LEARN.md) for one decision at a time. Keep the first independent attempt, including mistakes, and identify where assistance was needed.
+2. Record a new question and predictions before extending a model. Use HA-01 to examine whether average waits and long waits favor the same policy. Use HF-01 to compare a threshold with the first positive point on the spending grid.
+3. Ask a reviewer to reconstruct one table from inputs alone. Compare calculations, software versions and interpretation. A separate, human-led investigation is required for the wider G20 comparison.
+4. Design the first connected hospital experiment under EX-01 only after resolving the data definitions below. Treat the six teaching studies as separate models until then.
 
 ## Connections and dependencies
 
@@ -28,11 +28,11 @@ The four proposed environments are the **Healthcare Executive Command Center**, 
 | Project | Current evidence | Next unresolved question |
 | --- | --- | --- |
 | [HA-01](../projects/HA-01/) | Matched simulations, uncertainty, sensitivity, tests, learner lab, memo and exploratory A02 | What gives a defensible range for service times and costs, and what has already been published? |
-| [HF-01](../projects/HF-01/) | Reproducible budget, constraints, calculator, tests, practice, memo and A05 protocol | Which saved hours could plausibly reduce spending? |
-| [HW-01](../projects/HW-01/) | Four constructed cohorts and response bounds | How would results change with other roles, nonresponse mechanisms and measures? |
-| [HQ-05](../projects/HQ-05/) | Three synthetic phases, dual thresholds and improvement plan | Would a third cycle replicate the result and preserve accuracy? |
-| [DH-01](../projects/DH-01/) | Mock windows, two completeness thresholds and two review policies | What happens to workload and delay under bursty losses and clock drift? |
-| [PH-01](../projects/PH-01/) | Four official geographies, source hashes and survey count margins | Which services are actually reachable across time of day and travel modes? |
+| [HF-01](../projects/HF-01/) | Seven scenarios, 252 grid cells, break-even checks and A05 draft | Which saved hours could plausibly reduce spending? |
+| [HW-01](../projects/HW-01/) | Four cohorts, 363 unit-mix comparisons, nonresponse bounds and A04 draft | How would results change with other roles, nonresponse mechanisms and measures? |
+| [HQ-05](../projects/HQ-05/) | Four synthetic phases, 16 weeks, content audit, robustness tests and QI01 draft | Would a third cycle replicate the result and preserve accuracy? |
+| [DH-01](../projects/DH-01/) | Twelve-minute example and 5,400 hour-long schedules with F01 draft | How would competing duties, late packets and clock drift affect a single reviewer? |
+| [PH-01](../projects/PH-01/) | Four areas, 206 tracts, modeled travel and D02 draft | Which services are actually reachable across time of day and travel modes? |
 
 ### Review checklist
 

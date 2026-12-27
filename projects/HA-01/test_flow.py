@@ -78,9 +78,30 @@ class FlowTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             run.paired(a, b[:1])
 
+    def test_wait_boundary_and_pair_order(self):
+        fixture = [run.Event(1, 0, 30, 40, 70, 90, 100),
+                   run.Event(2, 0, 31, 40, 70, 90, 100)]
+        self.assertEqual(run.long_waits(fixture), 1)
+        self.assertEqual(run.long_waits([]), 0)
+        grid = run.frontier(5, 13, [50, 100])
+        for row in grid:
+            self.assertAlmostEqual(row["bay_min"] - row["intake_min"], row["difference_min"])
+            self.assertEqual(row["better_days"] + row["worse_days"] + row["tied_days"], 5)
+            self.assertAlmostEqual(row["bay_long_pct"], row["bay_long"] * 100 / row["visits"])
+
     def test_reference_csvs_and_effect_direction(self):
         tables = run.reference()
         self.assertEqual(len(tables["daily"]), 4000)
+        self.assertEqual(len(tables["frontier"]), 22)
+        for key in ("frontier", "recheck"):
+            at80 = next(r for r in tables[key] if r["demand"]=="usual" and r["stay_pct"]==80)
+            self.assertLess(at80["lower_min"], 0)
+            self.assertGreater(at80["upper_min"], 0)
+            self.assertLess(at80["bay_long_pct"], at80["intake_long_pct"])
+        for r in tables["case_mix"]:
+            point = next(pt for pt in tables["frontier"] if pt["demand"]==r["demand"]
+                         and pt["stay_pct"]==100*r["stay_scale"])
+            self.assertEqual(point["difference_min"],r["difference_min"])
         for row in tables["case_mix"]:
             self.assertAlmostEqual(row["bay_total_min"] - row["intake_total_min"],
                                    row["difference_min"])

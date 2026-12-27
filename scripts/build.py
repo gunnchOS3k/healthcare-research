@@ -3,6 +3,7 @@ from pathlib import Path
 import csv
 import json
 import re
+from kits import package
 from html import escape
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,7 +37,7 @@ def article(path, files):
                 if url.startswith("https://"):
                     return f'<a href="{url}" target="_blank" rel="noreferrer">{label} ↗</a>'
                 target = Path(path).parent / url.split("#")[0]
-                if not (ROOT / target).is_file():
+                if not (ROOT / target).is_file() or ROOT not in (ROOT / target).resolve().parents:
                     raise ValueError(f"Missing guide link {target}")
                 if target.suffix == ".md":
                     return f'<button class="inline" data-article="{target.parent.name}/{target.stem}">{label}</button>'
@@ -46,10 +47,16 @@ def article(path, files):
                     raise ValueError(f"Check download {target}")
                 files[target.as_posix()] = read(target)
                 return f'<button class="inline" data-file="{target}">{label} ↓</button>'
-            line = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', link, escape(line))
-            line = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', line)
-            line = re.sub(r'`([^`]+)`', r'<code>\1</code>', line)
-            line = re.sub(r'(?<!\w)\*([^*]+)\*', r'<em>\1</em>', line)
+            # Protect code from Markdown, especially ** exponentiation, * and |.
+            segments = escape(line).split("`")
+            for idx, part in enumerate(segments):
+                if idx % 2:
+                    segments[idx] = "<code>" + part.replace("|", "&#124;") + "</code>"
+                    continue
+                part = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', link, part)
+                part = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', part)
+                segments[idx] = re.sub(r'(?<!\w)\*([^*]+)\*', r'<em>\1</em>', part)
+            line = "".join(segments)
             if line.startswith("|"):
                 if not re.search("[^|: -]", line):
                     continue
@@ -60,7 +67,8 @@ def article(path, files):
                 parts.append("<tr>" + "".join(f"<{cell}>{v.strip()}</{cell}>" for v in
                                               line.strip("|").split("|")) + "</tr>")
             elif line.startswith("#"):
-                parts.append("<h3>" + line.lstrip("# ") + "</h3>")
+                tag = "h4" if line.startswith("###") else "h3"
+                parts.append(f"<{tag}>" + line.lstrip("# ") + f"</{tag}>")
             else:
                 parts.append("<p>" + re.sub(r"^[-*] ", "• ", line) + "</p>")
     return "".join(parts)
@@ -68,15 +76,18 @@ def article(path, files):
 
 def build():
     projects = records("registry/projects.csv")
-    cases, files = {}, {}
-    for p in projects:
-        if p["priority"]:
-            base = "projects/" + p["id"] + "/"
-            cases[p["id"]] = {path.stem: article(path.relative_to(ROOT), files) for path in
-                              sorted((ROOT / base).glob("*.md"))}
-    data = dict(downloads=files, sources=records("registry/sources.csv"),
+    cases, files, packs, charts = {}, {}, {}, {}
+    manifest=records("registry/cases.csv")
+    for case in manifest:
+        key=case["project"]
+        base=Path("projects")/key
+        docs=["README","learn","challenge","answers","memo",case["draft"],"practice","protocol","A05-protocol"]
+        cases[key]={name:article(base/(name+".md"),files) for name in docs if (ROOT/base/(name+".md")).is_file()}
+        packs[key]=[package(case),package(case,True)]
+        charts[key]={name:records(base/"results"/(name+".csv")) for name in case["charts"].split("|")}
+    data = dict(manifest=manifest, packs=packs, charts=charts, downloads=files, sources=records("registry/sources.csv"),
                 projects=projects, papers=records("registry/manuscripts.csv"),
-                career=article(Path("docs/career.md"), files),
+                learn=article(Path("LEARN.md"), files), career=article(Path("docs/career.md"), files),
                 template=article(Path("docs/case-template.md"), files),
                 designs=records("registry/study_designs.csv"),
                 flow=records("projects/HA-01/results/case_mix.csv"), guides=cases,
@@ -84,7 +95,7 @@ def build():
     # A file:// page needs no local server, requests, packages or bundled telemetry.
     content = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     return (read("studio/shell.html").replace("/*STYLE*/", read("studio/style.css"))
-            .replace("/*APP*/", read("studio/app.js")).replace("/*DATA*/", content))
+            .replace("/*APP*/", read("studio/labs.js")+"\n"+read("studio/app.js")).replace("/*DATA*/", content))
 
 
 if __name__ == "__main__":

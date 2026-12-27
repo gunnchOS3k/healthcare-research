@@ -29,6 +29,25 @@ Try two intake stations and one bay. The tiny fixture uses deliberately simple s
 3. For each transfer, start at the later of intake finish and bay availability. Add observation duration to obtain departure, then ten minutes to obtain the next available time.
 4. Sum the two queue waits, excluding service and turnover, for each visit. Calculate the average.
 
+### A spreadsheet you can inspect
+
+Create columns A to K for visit, arrival, intake duration, observation duration, desk 1 free, desk 2 free, intake start, intake end, bay start, departure and total wait. Enter the three rows above in A2:D4. E2 and F2 start at 0.
+
+1. Type `=MAX(B2,MIN(E2:F2))` in G2 and `=G2+C2` in H2. E3 is `=IF(E2<=F2,H2,E2)` and F3 is `=IF(F2<E2,H2,F2)`. Copy down, leaving the original zeros. Resolve a tie in favor of desk 1.
+2. Copy A2:H4 as **values** into a new sheet with the same headings. Sort all rows by H and then A ascending. Never sort a column in isolation.
+3. Type `=H2` in I2, `=I2+D2` in J2 and `=G2-B2+I2-H2` in K2. I3 is `=MAX(H3,J2+10)`. Copy the remaining formulas down. Compare `=AVERAGE(K2:K4)` with the answer key.
+
+### Build a full simulation in Python
+
+Python 3.9 or newer is enough. No packages are needed. Put [starter.py](starter.py) and [visits.csv](results/visits.csv) in a new folder. From that folder run `python3 starter.py` after each milestone. The first unfinished function deliberately stops. Use `py` if your Windows installation provides that launcher.
+
+1. In `allocate`, create a list of zeros per station. For each visit ordered by arrival and ID, find the earliest availability with `min`, get its index with `list.index`, compute start and finish and overwrite only that entry. Store finish, ID, the intake wait and the observation duration together.
+2. Sort the stored tuples. Repeat with a fresh list of bay times, now using intake finish as arrival and release at departure plus ten. Return a dictionary keyed by ID with the sum of both waits. Check the two assertions at the bottom of the starter. Add a hand case with no wait.
+3. In `generate`, loop over blocks (0,120,4), (120,360,6), (360,480,4) given as start, end and hourly rate. Reset time to each start. Repeatedly add `-math.log1p(-rng.random())*60/(rate*multiplier)`. Break on reaching the end. Otherwise draw `12+12*rng.random()` and `30+60*rng.random()` in that order. Number visits from one. Check seed 271828 against [the raw input](results/visits.csv), allowing 0.000001 minute for rounding. Keep full precision for the full run.
+4. For zero-based day d, use `seed + 2*d`. For a surge, append a second stream generated with the next seed and multiplier 0.25. Renumber before sorting. Multiply observation durations only by the chosen scale. Reuse the entire day for configurations (2,6), (3,6), (2,7) and (3,7).
+5. Average each policy's waits within day, recording zero on an empty day. Save one row per policy per day. On each day subtract the intake alternative from the bay alternative. Average those differences and divide their sample standard deviation by the square root of days. Add and subtract 1.96 times that standard error to quantify simulation noise.
+6. Repeat for 500 days under each demand level. For durations from 50 through 100 percent in steps of five, pool counts of waits strictly above 60 minutes and divide by visits per policy. Recheck 75, 80 and 85 percent with 1,000 days starting at 90000. Compare the signs and long waits against [the grid](results/frontier.csv) and [the second stream](results/recheck.csv). Record one discrepancy or near tie.
+
 ## 5 · Rebuild independently
 
 Close the reference code. In a blank spreadsheet or script, take only the current-policy rows for usual demand in the day-one trace. Recover service durations from intake end minus start and departure minus bay start. Use those durations and arrivals as fixed inputs. Implement all four policies independently. Replace the single bay in the hand exercise with one available-time value per bay. Check that every visit finishes exactly once and no resource serves two visits at once.
@@ -56,11 +75,5 @@ Write your own question before changing the model. For example, choose a distrib
 
 Give a two-minute briefing. What is the decision? Why is the faster desk potentially misleading? What is left out of the cost comparison? Why might a narrow interval still mislead a director? Which new evidence would be most valuable?
 
-## Check your work after making a prediction
 
-- **Visit 20.** Intake wait 10.3510 minutes, bay wait 3.2053, total about 13.5563. Exclude service and the visit's own cleanup. The bay stays unavailable for another ten minutes.
-- **Usual demand.** Bay minus intake averages −11.8075 minutes. The bay loses on 42 days, including day 1. Negative differences favor the bay. A visit-weighted mean answers a different question.
-- **Tiny fixture.** Intake ends at minutes 12, 6 and 12 for visits 1, 2 and 3. Bay order is 2, 1, 3. Bay starts are 6, 56, 96 in that order. Total waiting by visit number is 44, 0 and 88 minutes. The average is 44 minutes.
-- **Independent check.** Day 1 has 28 visits. Mean queue times are 3.7060 current, 2.8191 extra intake, 2.9464 extra bay and 1.0154 both.
-- **75% sensitivity.** Intake performs better by 2.56 minutes per visit at usual demand and 2.70 under surge. The smaller difference warrants testing nearby durations.
-- **Oral defense.** A precise simulated difference can still rest on poor assumptions. Explain how the ranking changes with the service mix, then name the assumption your own experiment tested.
+Use the [blank-build assignment](challenge.md) when ready. Check your work against the [worked answers](answers.md) only after saving your attempt.

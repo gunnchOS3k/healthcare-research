@@ -71,6 +71,12 @@ def simulate(visits, stations, bays):
     return result
 
 
+def long_waits(events, cutoff=60):
+    """Count visits with total waiting strictly greater than the cutoff."""
+    return sum((e.intake_start - e.arrival) + (e.bay_start - e.intake_end) > cutoff
+               for e in events)
+
+
 def measures(events):
     """Day-level endpoints. On a day without demand all totals and waits are zero."""
     n = len(events)
@@ -99,17 +105,21 @@ def paired(days_a, days_b):
                 better_days=lower, tied_days=len(delta)-lower-higher, worse_days=higher)
 
 
+def requests(day, seed, demand, scale):
+    """Overlapping demand streams for paired comparisons."""
+    stream = seed + (day - 1) * 2
+    visits = generate(random.Random(stream), 1)
+    if demand == "surge":
+        visits += generate(random.Random(stream + 1), 0.25)
+    return [v._replace(observation=v.observation * scale) for v in visits]
+
+
 def experiment(days=DAYS, seed=SEED, stay_scale=1):
     daily, summary, contrasts, trace = [], [], [], []
     for demand in ("usual", "surge"):
         by_policy = {key: [] for key in POLICIES}
         for day in range(1, days + 1):
-            stream = seed + (day - 1) * 2
-            visits = generate(random.Random(stream), 1)
-            if demand == "surge":
-                visits += generate(random.Random(stream + 1), 0.25)
-            if stay_scale != 1:
-                visits = [v._replace(observation=v.observation * stay_scale) for v in visits]
+            visits = requests(day, seed, demand, stay_scale)
             for policy, (stations, bays) in POLICIES.items():
                 events = simulate(visits, stations, bays)
                 row = measures(events)
@@ -127,9 +137,37 @@ def experiment(days=DAYS, seed=SEED, stay_scale=1):
     return {"summary": summary, "paired": contrasts, "daily": daily, "day_one": trace}
 
 
+def frontier(days=DAYS, seed=SEED, scales=range(50, 101, 5)):
+    """Hold all random draws fixed while moving between the two case mixes."""
+    rows = []
+    for demand in ("usual", "surge"):
+        for pct in scales:
+            scale = pct / 100
+            by_policy = {"bay": [], "intake": []}
+            counts = {"bay": 0, "intake": 0}
+            n = 0
+            for day in range(1, days + 1):
+                visits = requests(day, seed, demand, scale)
+                n += len(visits)
+                for policy, records in by_policy.items():
+                    events = simulate(visits, *POLICIES[policy])
+                    records.append(measures(events))
+                    counts[policy] += long_waits(events)
+            row = dict(demand=demand, stay_pct=pct, days=days, visits=n)
+            for policy, records in by_policy.items():
+                row[policy + "_min"] = statistics.mean(r["total_min"] for r in records)
+                row[policy + "_long"] = counts[policy]
+                row[policy + "_long_pct"] = 100 * counts[policy] / n if n else ""
+            row.update(paired(by_policy["bay"], by_policy["intake"]))
+            rows.append(row)
+    return rows
+
+
 def reference(days=DAYS, seed=SEED):
     """Keep the main tables and a focused comparison for the case-mix sensitivity."""
     base = experiment(days, seed)
+    base["visits"] = [dict(visit=i, arrival=v.arrival, intake=v.intake, observation=v.observation)
+                      for i, v in enumerate(requests(1, seed, "usual", 1), 1)]
     sensitivity = []
     for scale, tables in ((1, base), (0.5, experiment(days, seed, 0.5))):
         for contrast in tables["paired"]:
@@ -138,6 +176,9 @@ def reference(days=DAYS, seed=SEED):
                          if r["demand"] == contrast["demand"]}
                 sensitivity.append(dict(stay_scale=scale, **waits, **contrast))
     base["case_mix"] = sensitivity
+    base["frontier"] = frontier(days, seed)
+    if (days, seed) == (DAYS, SEED):
+        base["recheck"] = frontier(1000, 90000, (75, 80, 85))
     return base
 
 
@@ -155,7 +196,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--days", type=int, default=DAYS, help="paired replications per demand level")
     parser.add_argument("--seed", type=int, default=SEED, help="nonnegative first stream seed")
-    parser.add_argument("--output", type=Path, default=ROOT / "results", help="directory for five CSVs")
+    parser.add_argument("--output", type=Path, default=ROOT / "results", help="output directory for generated CSVs")
     args = parser.parse_args()
     if args.days < 2 or args.seed < 0:
         parser.error("Use at least two days and a nonnegative seed.")

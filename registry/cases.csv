@@ -1,0 +1,7 @@
+project,series_entry,draft,scope,inputs,charts
+HA-01,A02,A02,Paired simulation with a follow-up run,results/visits.csv,frontier|recheck
+HF-01,A05,A05,Incremental cash flow and budget constraints,inputs.json,switches
+HW-01,A04,A04,Unit standardization and nonresponse bounds,cohorts.csv,exit_grid
+HQ-05,G20,QI01,Checklist audit companion study for G20,weeks.csv|audit.csv,phases
+DH-01,F01,F01,Review workload and detection lag,windows.csv,summary
+PH-01,D02,D02,Vehicle availability and hypothetical travel,households.csv|sizes.csv|tracts.csv,areas|routes|hubs|scenarios

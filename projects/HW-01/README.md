@@ -1,27 +1,41 @@
 # HW-01 · Does the overtime story survive a fair comparison?
 
-**Workforce pilot · Fictional aggregate data.** A staffing committee thinks the 5+ weekly overtime group is leaving more often. You have five minutes to decide whether that comparison alone justifies a scheduling rule.
+**Fictional workforce analysis.** A committee wants a scheduling rule after seeing more voluntary exits in the higher overtime group. Would you support that proposal if the comparison went the other way within both units?
 
-## Rebuild the comparison
+Start with [four cohorts](cohorts.csv) and a prediction. The [learning guide](learn.md) walks from a calculator to a reproducible analysis. Then try [the blank rebuild](challenge.md). Keep the [answer key](answers.md), [committee memo](memo.md) and [A04 manuscript](A04.md) closed until your first attempt.
 
-Use [four cohort totals](cohorts.csv). Each row represents a separate group in one fictional unit. Weekly overtime is grouped into 0–4 or 5+ whole hours in a baseline week. Staff is the initial headcount. Voluntary exits are counted once per person over the next 90 days with complete follow-up assumed. Respondents answered a fictional yes/no exhaustion question at baseline. No survey answer is linked to an exit.
+## What the four rows mean
 
-1. Pool North and South within each band. Divide exits by initial staff, never by survey respondents.
-2. Compare bands inside each unit. Then give the two units equal weight in both bands. Which population does that represent?
-3. Estimate exhaustion among respondents. Bound the percentage among all staff by treating every nonrespondent as first answering no, then yes.
-4. Reproduce [the table](results.csv) with `python3 scripts/pilots.py` from the repository root. Inputs are deliberately constructed to demonstrate a reversal. There is no random sampling.
+Each synthetic staff member belongs to one mutually exclusive unit and band. There are no person-level records. Weekly overtime is measured in whole hours in one baseline week. Follow-up is assumed complete. Unit assignments are held fixed. The numbers were constructed to expose a misleading pooled comparison.
 
-| Weekly overtime | Pooled exits | North | South | Equal mix | Exhaustion among respondents | All-staff bounds |
-|---|---:|---:|---:|---:|---:|---:|
-| 0–4 h | 26/500 (5.2%) | 10% | 4% | 7% | 25.9% | 22–37% |
-| 5+ h | 39/500 (7.8%) | 9% | 3% | 6% | 46.0% | 32.2–62.2% |
+| Field | Meaning |
+| --- | --- |
+| unit | Fictional workplace, North or South |
+| weekly_overtime | 0–4 or 5+ hours. Import as text to keep the labels. |
+| staff | Initial headcount, the denominator for exits and survey participation |
+| voluntary_exits_90d | People who voluntarily leave within the following 90 days, at most once each |
+| respondents | People who answered a fictional yes/no exhaustion question at baseline |
+| reported_exhaustion | Yes answers among respondents. No response can be paired with a subsequent exit. |
 
-**Committee memo.** Hold the proposed rule. North has the higher baseline exit rate and accounts for 80% of the higher overtime group, versus 20% of the comparison group. The pooled difference of +2.6 percentage points changes to −1 point under equal weights. Neither direction establishes a causal effect. Survey response also differs (85% versus 70%). Missing answers could change the exhaustion comparison. Do not treat a single item as a measure of burnout or profile individuals.
+## Reproduce
 
-**Independent exercise.** Start a blank sheet and give North a weight of 0.7 in both bands. Predict the difference before recalculating. Which unmeasured factor, such as role or tenure, could still matter? What would a staff representative want to know before a new survey? Check yourself after trying it. The two standardized rates should be 8.2% and 7.2%.
+Open a terminal in this project directory with Python 3.9 or newer. No additional packages or network access are needed. The tests compare all output files to the reference. The second command writes a fresh copy in a separate folder. For an alternative scenario, pass a copy of the same schema using the input option.
 
-## A04 · Proposed protocol, unreviewed
+```sh
+python3 -B -m unittest discover -v
+python3 run.py --output scratch
+python3 run.py --input cohorts.csv --output scratch/repeat
+```
 
-Ask whether conclusions about voluntary exits change with unit mix and selective response. Freeze band definitions, the 90-day denominator, the equal-mix contrast and nonresponse bounds before generating new scenarios. Vary the unit mix, response mechanism and underlying exit rates independently. Test whether reversals persist when risk is equal across bands. Report the full grid, including null results. Compare with G14 before considering a separate cost analysis.
+Running [the model](run.py) without options regenerates the four tables under results. [The tests](test_workforce.py) also accept alternative cohort sizes. The stress grid requires lower-band unit exit rates between 1% and 99% inclusive so both shifts stay feasible. All decisions use exact ratios. Displayed percentages use six decimals. No random draws or seeds are involved.
 
-The [NIOSH WellBQ](https://www.cdc.gov/niosh/publications/numbered/2021-110.html) is a starting point for evaluating broader constructs. It was not administered. A study involving workers would require a defensible instrument, privacy and consent review, appropriate permissions and a plan to prevent re-identification or employment use. No human author or study approval is implied.
+## Follow the evidence
+
+| Download | Read it this way |
+| --- | --- |
+| [Cohort summary](results/cohorts_summary.csv) | North, South and their pooled counts per band. Low and high percentages bound all-staff yes answers under missing responses. Do not sum the pooled and unit rows together. |
+| [Common mix](results/common_mix.csv) | Compare actual unit rates at the same hypothetical North weight in both bands. Differences are higher minus lower overtime in percentage points. |
+| [Exit scenarios](results/exit_grid.csv) | Hold lower-band rates fixed, impose a common within-unit shift of −1, 0 or +1 point, then vary each band's North share independently. Reversal means strictly opposite signs. |
+| [Missing responses](results/response_grid.csv) | Each row fixes one possible count of missing yes answers in the lower band. The last three columns count higher-band totals yielding negative, zero and positive differences. Blank tie counts in the high_tie_yes column mean equality is impossible. |
+
+The original [pilot output](results.csv) remains for comparison. Its four-decimal summary is a subset of these analyses. No individual, institution, actual burnout rate or effect of a scheduling policy can be identified. This AI-assisted reference project has not undergone independent scientific or human authorship review.

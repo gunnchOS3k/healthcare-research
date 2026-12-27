@@ -1,58 +1,40 @@
 # Healthcare research portfolio
 
-A private workspace for exploring healthcare administration, informatics and applied research. Start with a decision, change one assumption, and explain what would make you choose differently.
+Six independent studies in healthcare administration and informatics. Each project includes a decision to investigate, an interactive experiment, a step-by-step lesson, runnable code, a working manuscript, a one-page memo, an independent assignment and a separate answer key.
 
-**[Open the portfolio file](index.html)** · [Project catalog](registry/projects.csv) · [Manuscript ideas](registry/manuscripts.csv) · [Career guide](docs/career.md)
+**[Open the offline studio](index.html)** · **[Follow the learning path](LEARN.md)** · **[Download the six editable drafts](manuscripts/Healthcare-research-drafts.docx)**
 
-On GitHub, open `index.html`, select **Download raw file**, then open the saved file in a browser. No installation, login or internet connection is needed after download. The simulation, investment calculator, guides and data downloads are inside the file. External references open online.
+On GitHub, open the studio file, choose **Download raw file**, and open the saved HTML in a browser. One file includes all six labs, the notebook and downloadable project files. External references and private repository links require a connection. No code or account is needed to begin with the saved copy.
 
-## Your first 20 minutes
+## A first decision
 
-1. **Predict.** A fictional unit can add a third intake station or a seventh staffed bay. What would you investigate first, and what result might change your mind?
-2. **Compare.** Try usual arrivals and a surge. Change the mix of visits from 30–90 to 15–45 minutes in a bay. Explain the reversal in plain language.
-3. **Write.** Use *Write my recommendation*. Include one number, one limitation and one fact you would request before spending money. Save it to your notebook.
-4. **Challenge.** Read the [director's memo](projects/HA-01/memo.md). How could a shorter line at intake move the wait elsewhere? Find a day when the average winner lost using the [guided exercise](projects/HA-01/learn.md).
+A fictional hospital can investigate adding an intake station or a staffed observation bay. Predict which option would help most, then change the duration setting in **Patient flow**. At 80% of the original observation times, the sign of the average difference changes on a fresh run. Explain which other measure you would want to inspect before spending money.
 
-The notebook saves to this browser profile when supported. Export a backup before moving the file or changing browsers. Keep backups, reflections and personal working files outside Git. Anyone with access to the same browser profile may see saved notes.
+Choose **Learning guide** for a walkthrough, **Full project** for the files or **Independent kit** to start again with only the assignment and inputs. Choose **Self-check** to try three calculations per lab. Each lesson and draft can be printed separately. Notes stay in your browser profile when supported. Export a private backup before moving files. Never enter patient, employee or confidential placement data.
 
-## Six starting cases
+## Study directory
 
-| Case | Decision to defend | Material available |
-| --- | --- | --- |
-| [HA-01 · Flow](projects/HA-01/) | Which resource reduces total waiting? | Two-stage simulation, paired experiments, learning guide, memo and [A02 draft](projects/HA-01/A02.md) |
-| [HF-01 · Finance](projects/HF-01/) | Can the hospital afford the highest-return option? | Five-year calculator, seven scenarios, exercises, memo and [A05 protocol](projects/HF-01/A05.md) |
-| [HW-01 · Workforce](projects/HW-01/) | Does turnover tell the same story within each unit? | Synthetic cohorts, nonresponse bounds and A04 study outline |
-| [HQ-05 · Quality](projects/HQ-05/) | Can documentation improve without slowing the process? | Two test cycles, balancing measure and improvement brief |
-| [DH-01 · Wearables](projects/DH-01/) | How much delay does a review team accept by batching? | Synthetic packet trace, missingness rules and F01 study outline |
-| [PH-01 · Access](projects/PH-01/) | What can household vehicle availability tell us about access? | Four verified Census geographies, count uncertainty and D02 study outline |
+| Project | Research question | Guide | Blank rebuild | Manuscript | Brief |
+| --- | --- | --- | --- | --- | --- |
+| [HA-01 · Flow](projects/HA-01/) | Which capacity choice changes with the case mix? | [Learn](projects/HA-01/learn.md) | [Rebuild](projects/HA-01/challenge.md) | [A02](projects/HA-01/A02.md) | [Memo](projects/HA-01/memo.md) |
+| [HF-01 · Finance](projects/HF-01/) | Can a higher-return investment be unaffordable? | [Learn](projects/HF-01/learn.md) | [Rebuild](projects/HF-01/challenge.md) | [A05](projects/HF-01/A05.md) | [Memo](projects/HF-01/memo.md) |
+| [HW-01 · Workforce](projects/HW-01/) | Can staffing mix reverse an apparent exit pattern? | [Learn](projects/HW-01/learn.md) | [Rebuild](projects/HW-01/challenge.md) | [A04](projects/HW-01/A04.md) | [Memo](projects/HW-01/memo.md) |
+| [HQ-05 · Quality](projects/HQ-05/) | Does improvement survive an accuracy audit? | [Learn](projects/HQ-05/learn.md) | [Rebuild](projects/HQ-05/challenge.md) | [QI01](projects/HQ-05/QI01.md) | [Memo](projects/HQ-05/memo.md) |
+| [DH-01 · Wearables](projects/DH-01/) | How does data loss change review workload and delay? | [Learn](projects/DH-01/learn.md) | [Rebuild](projects/DH-01/challenge.md) | [F01](projects/DH-01/F01.md) | [Memo](projects/DH-01/memo.md) |
+| [PH-01 · Access](projects/PH-01/) | How sensitive is modeled reach to waiting time? | [Learn](projects/PH-01/learn.md) | [Rebuild](projects/PH-01/challenge.md) | [D02](projects/PH-01/D02.md) | [Memo](projects/PH-01/memo.md) |
 
-## What exists
+## Evidence and scope
 
-The [24-program catalog](registry/README.md) preserves 120 project IDs, including two reference models, four pilots and 114 plans. The 50 manuscript ideas include one exploratory working draft, four preliminary protocols or outlines and 45 candidates. Each has a [proposed design, evidence needs and limitation](registry/study_designs.csv). Compare possible overlaps before starting another paper. The [14-source reading list](registry/sources.csv) and [BibTeX library](registry/library.bib) begin the evidence review.
+The [catalog](registry/README.md) preserves 24 programs and 120 projects. Six are reference studies, 114 are planned. Of [50 paper candidates](registry/manuscripts.csv), five have standalone working drafts. The sixth draft, QI01, covers the quality component of G20. G20's broader independent reproduction study is still proposed. See [the exact mapping](registry/cases.csv), [proposed designs](registry/study_designs.csv), [21 annotated sources](registry/sources.csv) and [BibTeX](registry/library.bib).
 
-These AI-assisted examples use invented data except for the public household estimates in PH-01. No individual work, institutional affiliation, clinical validation, completed scientific review, publication or authorship is claimed. Participation and pace are up to the learner.
+Five studies use synthetic examples. PH-01 uses public U.S. Census estimates with hypothetical transport scenarios. All are AI-assisted, unreviewed educational work. No clinical validation, personal accomplishment, authorship, affiliation or publication is claimed. Each study needs independent human assessment, literature and correction checks and approval before external use.
 
-## Working together
+- [Career guide](docs/career.md) and [case template](docs/case-template.md) for a personal portfolio.
+- [Research plan](docs/research-plan.md) for evidence requirements and later links between projects.
+- Keep personal work separate. An invited collaborator can submit a branch with their own question, analysis, disclosures and evidence for review. Keep private notes and identifiable records out of Git.
 
-- Use [the career guide](docs/career.md) to choose a path and [the case template](docs/case-template.md) to document an independent contribution.
-- Follow [the research plan](docs/research-plan.md) for evidence checks, scope and sequencing. The integrated hospital model and four larger environments are planned.
-- The owner can invite a collaborator to [gunnchOS3k/healthcare-research](https://github.com/gunnchOS3k/healthcare-research) once their account is ready. Make the first contribution a small branch with the learner's own question, analysis and limitations. Review it together before merging.
-- Keep drafts private. Exclude identifiable or confidential records, workplace exports and unpublished material from third parties. Review data use, study design, authorship and disclosure before sharing externally.
+## Reproduce and maintain
 
-## Reproduction
+Use Python 3.9 or newer. From the repository root run `python3 scripts/check.py` to check the catalog, downloads, offline bundle and all six studies. Within one project folder run `python3 -B -m unittest discover -v` and then `python3 run.py --output my-results` to regenerate a fresh copy. The original four small pilot tables remain as regression fixtures. The expanded studies use the local run.py files.
 
-From the repository root, use Python 3.9 or later with its standard library. Check the saved results first. Only run the rebuild commands if you intend to replace the reference outputs.
-
-```sh
-python3 scripts/check.py
-```
-
-```sh
-python3 projects/HA-01/run.py
-python3 projects/HF-01/run.py
-python3 scripts/pilots.py
-python3 scripts/build.py
-python3 scripts/check.py
-```
-
-Edit the source in `studio/`, the registry and project folders. Rebuild `index.html` after changes. The browser switches among precomputed HA-01 experiments. The finance calculator recalculates locally. Reference checks establish repeatability under the supplied assumptions. Independent human reproduction is still open.
+Edit the project, registry and studio source files before rebuilding with `python3 scripts/build.py`. Generate a new editable review copy with `python3 scripts/word.py manuscripts/next-review.docx`. Only that optional export needs python-docx. The script refuses to overwrite an existing draft. Preserve human edits separately.

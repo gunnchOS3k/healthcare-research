@@ -7,7 +7,9 @@
 | [Executive memo](memo.md) | Make a one-resource choice and identify a reason to reverse it. |
 | [Learning lab](learn.md) | Reconstruct a day with a pencil or a spreadsheet, then design a test. |
 | [Working manuscript A02](A02.md) | Inspect the method, effect estimates, sources and remaining research gaps. |
-| [Reference implementation](run.py) · [Tests](test_flow.py) | Reproduce the five evidence files below with Python. |
+| [Reference implementation](run.py) · [Tests](test_flow.py) | Reproduce the eight evidence files below with Python. |
+
+New to simulations? Start with the [rebuild guide](learn.md), [blank challenge](challenge.md) and [answer key](answers.md). Work on a copy of [the starter](starter.py) with [the arrival file](results/visits.csv) next to it.
 
 All inputs are invented. This AI-assisted reference exercise contains no patient, employee or hospital records. The work is unvalidated and has no assigned human authorship. Keep any personal analysis and evidence of independent work separate.
 
@@ -33,7 +35,7 @@ python3 -m unittest -v
 python3 run.py
 ```
 
-The second command rewrites the five reference files deterministically. To test a new random stream without changing them, use a new output directory.
+The second command rewrites the eight reference files deterministically. To test a new random stream without changing them, use a new output directory.
 
 ```sh
 python3 run.py --days 1000 --seed 90000 --output private/repeat
@@ -50,5 +52,8 @@ Compare the sign and magnitude of the paired differences. Exact matches are expe
 | [summary.csv](results/summary.csv) | Mean of each daily field across `days`, with starting `seed`. For a visit-weighted estimate divide the sum of `person_min` by the sum of `visits` across days within one scenario. |
 | [paired.csv](results/paired.csv) | Mean difference in daily `total_min`, policy minus comparator. Negative favors the policy. `mcse_min` measures Monte Carlo error. `lower_min` and `upper_min` give an approximate 95% interval for that mean difference. Better, tied and worse day counts use a tolerance of 0.000001 minute. |
 | [case_mix.csv](results/case_mix.csv) | Total wait by policy and the bay-minus-intake comparison when observation duration is multiplied by `stay_scale`. This file includes the alternate mix. The other files cover the base mix. |
+| [visits.csv](results/visits.csv) | Usual demand on day 1. Visit number, arrival from opening, intake duration and observation duration in minutes, before resource assignment. |
+| [frontier.csv](results/frontier.csv) | Case mix as percent of baseline duration, total visits, mean daily wait and count/percent waiting over 60 minutes by alternative, plus the paired contrast. Better days favor the extra bay. |
+| [recheck.csv](results/recheck.csv) | Same fields for a new 1,000-day run at three selected percentages, seed 90000. This extra table is generated only by the default run. |
 
 For the full experiment design and limitations, see [A02](A02.md). The code keeps unrounded values for comparisons and writes floating-point results to six decimals, so displayed sums can differ in the final place.

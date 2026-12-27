@@ -1,4 +1,5 @@
 """Independent arithmetic, policy and reproducibility checks for HF-01."""
+from collections import Counter
 import importlib.util
 import json
 from pathlib import Path
@@ -81,10 +82,52 @@ class BudgetTests(unittest.TestCase):
         data = re.search(r'<script id="stock" type="application/json">(.*?)</script>', markup, re.S)
         self.assertEqual(json.loads(data.group(1)), self.data)
 
+    def test_grid_completeness_and_counts(self):
+        grid, switches = model.sensitivity(self.data)
+        self.assertEqual(len(grid), 252)
+        self.assertEqual(len(switches), 12)
+        self.assertEqual(len({(r["uptake"], r["capital_limit"], r["annual_operating_limit"],
+                               r["conversion_pct"]) for r in grid}), 252)
+        self.assertEqual(Counter(r["preferred"] for r in grid),
+                         {"manual": 149, "purchase": 84, "subscribe": 19})
+        self.assertEqual(sum(r["preferred"] == "manual" and max(
+            r["subscribe_npv_usd"], r["purchase_npv_usd"]) > 0 for r in grid), 23)
+
+    def test_grid_independent_valuation(self):
+        grid, switches = model.sensitivity(self.data)
+        # Closed form for two uptake levels and constant payments in years 2 through 5.
+        factor = (1 - 1.05**-4) / .05 / 1.05
+        for row in grid:
+            early, later = (900, 1440) if row["uptake"] == "expected" else (450, 1170)
+            c = row["conversion_pct"] / 100
+            benefits = min(early*c, 1000)*50 / 1.05 + min(later*c, 1000)*50 * factor
+            sub = round(benefits - 5000 - 34000/1.05 - 30000*factor, 2)
+            buy = round(benefits - 88000 - 12000/1.05 - 8000*factor, 2)
+            self.assertEqual((sub, buy), (row["subscribe_npv_usd"], row["purchase_npv_usd"]))
+            values = {"manual": 0}
+            if row["annual_operating_limit"] >= 34000:
+                values["subscribe"] = sub
+            if row["capital_limit"] >= 88000:
+                values["purchase"] = buy
+            self.assertEqual(row["preferred"], max(values, key=values.get))
+        for group in switches:
+            first = group["first_positive_grid_pct"]
+            if first != "":
+                self.assertLessEqual(first-5, float(group["break_even_pct"]))
+                self.assertGreater(first, float(group["break_even_pct"]))
+            else:
+                self.assertEqual(group["affordable"], "none")
+
+    def test_grid_unreachable(self):
+        self.data["annual_overtime_hours"] = 0
+        grid, switches = model.sensitivity(self.data)
+        self.assertTrue(all(r["preferred"] == "manual" for r in grid))
+        self.assertTrue(all(r["break_even_pct"] == "" for r in switches))
+
     def test_reproduce_committed_tables(self):
         with tempfile.TemporaryDirectory() as directory:
-            results = model.evaluate(self.data)
-            for name, rows in zip(("decisions.csv", "budget.csv"), results):
+            results = model.evaluate(self.data) + model.sensitivity(self.data)
+            for name, rows in zip(("decisions.csv", "budget.csv", "grid.csv", "switches.csv"), results):
                 target = Path(directory) / name
                 model.write_csv(target, rows)
                 self.assertEqual(target.read_bytes(), (HERE / "results" / name).read_bytes())

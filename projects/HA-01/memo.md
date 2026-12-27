@@ -31,3 +31,7 @@ Times in minutes, averaged across 500 synthetic days. Queue waits are per visit 
 1. Ask operations to test a mix of short and long visits, including days when a bay closes or a scheduled break reduces capacity.
 2. Ask finance to price each option on the same daily basis, including equipment, space, relief coverage and turnover. Report waiting time and cost separately.
 3. Ask the review team to challenge the assumed unlimited waiting area, the absence of priority rules and the lack of information about unequal delays. Defer any real-world use pending authorization, appropriate evaluation and local validation.
+
+## The near-tie to take to the board
+
+At 80% of the original observation durations with usual arrivals, the average difference was under a quarter of a minute in two runs and favored different options. The extra bay had fewer waits over an hour in both. Decide in advance whether to prioritize average minutes or long waits. Request local evidence before using either model result. [Comparison](results/frontier.csv) and [repeat](results/recheck.csv).

@@ -1,0 +1,5 @@
+week,phase,eligible,complete,total_minutes,invalid_complete
+13,followup,30,29,390,1
+14,followup,30,30,420,0
+15,followup,28,27,392,1
+16,followup,32,30,418,1

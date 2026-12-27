@@ -1,0 +1,5 @@
+phase,eligible,complete,complete_pct,mean_min,change_min,meets_both,invalid_complete,audited_pct,audited_meets_both
+baseline,120,96,80.000000,13.000000,0.000000,False,,,
+prompt,120,114,95.000000,16.500000,3.500000,False,,,
+revised,120,114,95.000000,14.000000,1.000000,True,,,
+followup,120,116,96.666667,13.500000,0.500000,True,3,94.166667,False

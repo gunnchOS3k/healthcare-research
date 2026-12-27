@@ -128,3 +128,53 @@ details{scroll-margin-top:76px}
 .source{padding:10px 0;border-top:1px solid var(--rule);overflow-wrap:anywhere}
 #book details p{margin:12px 0}
 button:disabled{cursor:default;color:#68757a;background:#eef1ef;text-decoration:none}
+#jump,.quick,.materials{display:flex;align-items:center;gap:9px 18px;flex-wrap:wrap}
+#jump{margin:-17px 0 13px;border-bottom:1px solid var(--rule);padding:0 0 17px;font-size:14px}
+#jump strong{font-size:13px;margin-right:3px}
+#jump button,.quick button{font-size:14px;font-weight:600;color:var(--green);padding:5px 0}
+.quick{margin:14px 0}
+.materials{gap:9px;margin:15px 0 24px}
+.materials small,.lab small{display:block;width:100%;color:var(--muted);font-size:13px}
+.materials .outline{padding:8px 12px}
+.lab h3{margin-top:10px}
+.lab .bar{grid-template-columns:104px minmax(24px,1fr) 80px}
+.lab .insight{margin:15px 0}
+.lab .params{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:17px 0 22px}
+.params label{font-size:13px;font-weight:600;display:flex;flex-direction:column;justify-content:space-between}
+.params select{margin-top:6px;font-size:14px;padding:8px;text-transform:capitalize}
+.map{width:100%;display:block;background:#f5f8f7;border-radius:6px;margin:10px auto;max-height:260px}
+.check{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:end;border-top:1px solid var(--rule);padding:16px 0}
+.check label{display:block;grid-column:1/-1}
+.check input{display:block;margin:12px 0 0;border-radius:5px;width:100%;padding:10px;border:1px solid #91a8a0}
+.check button{grid-row:2;grid-column:1;justify-self:start}
+.check small{grid-column:1/-1;display:block}
+.pass small{color:var(--green);font-weight:600}
+.check.pass input{background:var(--mint)}
+#item{width:min(890px,96%)}
+#details p{overflow-wrap:anywhere}
+#details h4{font-size:17px;margin:18px 0 8px}
+@media(max-width:540px){
+#jump{margin:0 0 25px;gap:4px 13px}
+#jump strong{width:100%}
+.quick{gap:5px 14px}
+.lab .bar{grid-template-columns:80px minmax(20px,1fr) 67px}
+.materials .outline{font-size:13px;padding:9px}
+}
+
+#first{background:#eef4ef;border:0;margin:0 0 24px;padding:10px 15px}
+#first[open]{padding:15px 24px;background:white;border:1px solid var(--rule)}
+#onboard p{margin:10px 0}
+#onboard h3{font:normal 26px var(--serif)}
+.print{font-size:13px;padding:0}
+#printcopy{display:none}
+@media print{
+ body:has(#printcopy)>:not(#printcopy){display:none!important}
+ body:has(#printcopy){background:white;color:black;overflow:visible}
+ body:has(#printcopy) dialog::backdrop{display:none}
+ #printcopy{display:block;font-size:11pt}
+ #printcopy h3,#printcopy h4{break-after:avoid}
+ #printcopy tr{break-inside:avoid}
+ #printcopy .scroll{overflow:visible}
+ #printcopy td,#printcopy th{min-width:0;padding:4px;font-size:9pt}
+ #printcopy .inline,#printcopy a{color:inherit;text-decoration:none}
+}

@@ -1,23 +1,42 @@
-# HQ-05 · When a better checklist takes too long
+# HQ-05 · When a complete checklist still falls short
 
-**Improvement pilot · Synthetic weekly totals.** Chair a review of a fictional discharge documentation process. A form is complete when every required administrative field is filled. Completion says nothing about the accuracy of the entries or patient outcomes.
+**Synthetic process improvement case.** A director wants a faster, more reliable discharge form. The team added a prompt, removed duplicate steps and then audited a later period. Decide whether any version justifies a wider test.
 
-## Plan, do, study, act
+First use the [learning guide](learn.md), [original weeks](weeks.csv) and [follow-up audit](audit.csv). Save a prediction before consulting the [briefing](memo.md) or [QI01 manuscript](QI01.md). Finish with an [independent rebuild](challenge.md) and the [answer key](answers.md).
 
-Use the [IHI worksheet](https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet) as a method reference. The following thresholds and values are invented for practice.
+## Protocol and data dictionary
 
-* **Plan.** Test a prompt in one fictional unit. Aim for at least 95% complete forms while adding at most one minute per eligible form relative to baseline. Keep incomplete forms in both denominators.
-* **Do.** Examine [12 weeks](weeks.csv), four per phase. The second change condenses duplicate prompts into a single review. Eligible counts all forms, complete counts those with all fields, and total minutes sums elapsed processing time over all eligible forms.
-* **Study.** Sum each column within a phase before dividing. Rebuild [the scorecard](results.csv) with `python3 scripts/pilots.py` from the root.
+One fictional unit contributes 16 weeks in four successive periods. Baseline uses the original form. Prompt adds a completion reminder. Revised combines redundant reminders into one review. Followup retains the revised process and separately checks filled forms for a fictional content error. All numbers are invented, including the four additional audit weeks. The follow-up period is an illustrative stress test.
 
-| Phase | Complete / eligible | Completion | Mean minutes | Both targets? |
-|---|---:|---:|---:|:---:|
-| Baseline | 96 / 120 | 80% | 13 | No |
-| Prompt | 114 / 120 | 95% | 16.5 | No |
-| Revised prompt | 114 / 120 | 95% | 14 | Yes |
+| Field | Meaning |
+| --- | --- |
+| week | Consecutive week from 1 to 16 |
+| phase | baseline, prompt, revised or followup, in four-week blocks |
+| eligible | All forms expected in the period, including incomplete forms |
+| complete | Forms with every required field filled |
+| total_minutes | Summed administrative processing minutes across all eligible forms, excluding the separate audit |
+| invalid_complete | Filled forms failing a content check. Available only for weeks 13–16. Earlier weeks were never audited. |
 
-* **Act.** Test the revised prompt for another cycle before expanding. It lands exactly on both thresholds. A single additional incomplete form would reduce completion to 94.2%. Ask a second reviewer to audit correctness and look for missing eligible forms. There is no control unit, case-mix adjustment, or safety outcome. Four invented weeks cannot establish sustained improvement.
+The committee's teaching rule requires at least 95% completion and no more than one additional minute per eligible form relative to the weighted baseline. The audit replaces the numerator with verified complete forms. Eligibility remains fixed. No clinical accuracy, care quality, safety or patient outcomes are known.
 
-**Independent exercise.** Graph weekly completion and mean time on separate charts. Write the decision again with a half-minute allowance. Propose a check for work shifted to another team. State what could reverse your decision.
+## Reproduction
 
-**Writing route.** Produce a one-page improvement brief with an aim, timeline, two measures, a failed iteration and a next test. The reproducibility lessons can feed the broader G20 methods candidate. There is no separate effectiveness paper at this stage.
+Using Python 3.9 or newer, open a terminal in this folder. [The program](run.py) and [tests](test_quality.py) need no packages, access credentials or random draws. The commands below compare the saved tables and write a fresh copy separately. Use the input directory option for alternative copies of both CSV files with the same schema.
+
+```sh
+python3 -B -m unittest discover -v
+python3 run.py --output scratch
+python3 run.py --input-dir . --output scratch/repeat
+```
+
+Without options the program regenerates results in the results folder. The original three-phase [pilot table](results.csv) remains as a cross-check.
+
+| Output | Meaning |
+| --- | --- |
+| [Weekly run chart data](results/weekly.csv) | One point per week for completion and time, with audit results where available |
+| [Phase scorecard](results/phases.csv) | Ratios of sums, time changes and dual-target decisions |
+| [Threshold grid](results/thresholds.csv) | Raw decisions under 12 pairs of completion targets and time allowances per test period |
+| [Week omissions](results/omissions.csv) | Omit one baseline or test week, then recompute both measures and the time reference |
+| [Audit sensitivity](results/audit_sensitivity.csv) | Reclassify 0–5 filled forms and add 0–1 minute per eligible form in quarter-minute steps. These hypothetical losses replace the audit scenario, never add to it. |
+
+A blank audit field means unmeasured. The calculation uses exact ratios before rounding to six decimal places. Outputs describe a constructed process and require independent review.

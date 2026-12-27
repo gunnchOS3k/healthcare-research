@@ -11,8 +11,15 @@ const prompts = [
   "Read public Census estimates and identify what they cannot tell you about reaching care."
 ]
 const stages = ["Interested","1 · Explored","2 · Explained","3 · Reproduced","4 · Rebuilt with guidance","5 · Rebuilt independently","6 · Extended","7 · Designed and defended"]
-const titles = {README:"Case guide",memo:"Decision memo",learn:"Guided and independent practice",practice:"Guided and independent practice",A02:"A02 · Working draft",A05:"A05 · Protocol"}
-const protocols = {A02:["HA-01","A02"],A05:["HF-01","A05"],F01:["DH-01","README"],D02:["PH-01","README"],A04:["HW-01","README"]}
+const titles = {README:"Project setup and data dictionary",memo:"Executive decision memo",learn:"Step-by-step learning guide",challenge:"Independent rebuild assignment",answers:"Worked answers and troubleshooting",practice:"Additional practice",protocol:"Original protocol","A05-protocol":"Original protocol"}
+const protocols = {}
+for (const c of DATA.manifest) {
+  titles[c.draft]=c.draft+(c.draft==="QI01"?" · Working draft for the G20 case study":" · Working manuscript")
+  protocols[c.series_entry]=[c.project,c.draft]
+  const b=document.createElement("button")
+  b.dataset.open=c.project;b.textContent=labs[c.project].short
+  $("jump").append(b)
+}
 const storageKey="healthcareResearch.entries.v1"
 let entries={}, persisted=true, page="start", selected=null, dirty=false
 const statusOf = p=>p.technical_status||p.manuscript_status
@@ -89,7 +96,7 @@ function show(next){
     const projects=next==="projects"
     $("heading").textContent=projects?"Project library":"Manuscript ideas"
     $("category").textContent=projects?"120 projects · 24 programs":"50 proposals · 7 series"
-    $("hint").textContent=projects?"Choose a decision you would enjoy explaining. The two reference cases and four pilots have working materials. The remaining projects are plans.":"Inspect the question, proposed method and evidence gaps. No candidate has been peer reviewed or submitted. Human authorship is unassigned."
+    $("hint").textContent=projects?"Choose a decision you would enjoy explaining. Six labs include simulations, learning guides and independent assignments. The other 114 projects are plans.":"Five entries have working drafts. G20 includes a focused quality case draft, QI01. All are unreviewed, with no authors assigned."
     $("search").value=""
     for(const [id,func,title] of [["group",groupOf,projects?"All programs":"All series"],["status",statusOf,"All stages"]]){
       $(id).replaceChildren(new Option(title,""),...[...new Set(DATA[next].map(func))].map(v=>new Option(v,v)))
@@ -107,7 +114,18 @@ function addGuide(project,file,expanded){
   block.append(head)
   const body=document.createElement("div")
   body.innerHTML=DATA.guides[project][file]
-  block.append(body)
+  const print=document.createElement("button")
+  print.className="print text"
+  print.textContent="Print or save this section"
+  print.onclick=()=>{
+    const article=document.createElement("article")
+    article.id="printcopy"
+    article.innerHTML=body.innerHTML
+    document.body.append(article)
+    window.print()
+    article.remove()
+  }
+  block.append(print,body)
   block.open=expanded
   $("details").append(block)
 }
@@ -126,7 +144,7 @@ function openCase(id,write=false){
   $("details").replaceChildren()
   const project=!!p.program
   const d=DATA.designs.find(r=>r.id===id)
-  const fields=project?[["Proposed output",p.artifact],["Program",p.program]]:
+  const fields=project?(p.priority?[]:[["Proposed output",p.artifact],["Program",p.program]]):
     [["Proposed design",d.design],["Evidence needed",d.data_needed],["Main limitation",d.main_threat],["Check for overlap",d.overlap_ids.replaceAll("|",", ")]]
   for(const [label,val] of fields){
     if(!val)continue
@@ -135,17 +153,14 @@ function openCase(id,write=false){
     line.append(strong,val)
     $("details").append(line)
   }
-  if(id==="HF-01"){
-    const btn=document.createElement("button")
-    btn.className="primary";btn.textContent="Try the investment calculator →";btn.dataset.finance=""
-    $("details").append(btn)
-  }
-  if(DATA.guides[id]){
-    for(const f of Object.keys(titles))if(DATA.guides[id][f])addGuide(id,f,f==="README"&&!write)
-  }else if(protocols[id]){
-    const [projectID,doc]=protocols[id]
-    addGuide(projectID,doc,true)
-    for(const f of Object.keys(titles))if(f!==doc&&DATA.guides[projectID][f])addGuide(projectID,f,false)
+  if(DATA.guides[id])caseRoom(id,write?"journal":null)
+  else if(protocols[id]){
+    if(id==="G20"){
+      const sub=document.createElement("p")
+      sub.textContent="G20 is still a proposal. QI01 below is its worked checklist study. A cross-project reproduction with independent reviewers remains future work."
+      $("details").append(sub)
+    }
+    caseRoom(...protocols[id])
   }
   const sources=DATA.sources.filter(r=>r.project_id===(project?id:protocols[id]?.[0]))
   if(sources.length){
@@ -179,7 +194,10 @@ function openCase(id,write=false){
   if(!$("item").open)$("item").showModal()
   $("item").scrollTop=0
   if(write){$("note").value=saved?.note||"My choice is …\nThe comparison that supports it is …\nI would change my recommendation if …";$("note").focus()}
-  else $("close").focus()
+  else {
+    $("close").focus()
+    if(protocols[id])$("details").querySelector('details[open]').scrollIntoView({block:"start"})
+  }
 }
 document.addEventListener("click",e=>{
   const b=e.target.closest("button")
@@ -194,8 +212,15 @@ document.addEventListener("click",e=>{
     download(b.dataset.file.split("/").pop(), DATA.downloads[b.dataset.file])
   }
   if(b.dataset.article){
+    if(b.closest("#onboard")){
+      openCase(b.dataset.article.split("/")[0])
+    }
     const target=[...document.querySelectorAll("details")].find(d=>d.dataset.doc===b.dataset.article)
-    if(target){target.open=true;target.scrollIntoView({block:"start"})}
+    if(target){
+      target.open=true
+      target.querySelector("summary").focus({preventScroll:true})
+      target.scrollIntoView({block:"start"})
+    }
     else if(b.dataset.article==="docs/case-template"){
       $("template").parentElement.open=true
       $("template").scrollIntoView({block:"start"})
@@ -223,6 +248,7 @@ function download(name,content,type="text/plain;charset=utf-8"){
   a.download=name;a.click()
   setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
+$("onboard").innerHTML=DATA.learn
 $("career").innerHTML=DATA.career
 $("template").innerHTML=DATA.template
 $("backup").onclick=()=>download("research-notebook.private.json",JSON.stringify({version:1,entries},null,2),"application/json")

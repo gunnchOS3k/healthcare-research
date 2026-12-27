@@ -2,6 +2,7 @@
 import argparse
 import csv
 import json
+from itertools import product
 import math
 from pathlib import Path
 import re
@@ -106,6 +107,46 @@ def evaluate(inputs):
     return summary, details
 
 
+def sensitivity(inputs):
+    """A05 factorial experiment. Fix grid axes independently of named overrides."""
+    validate(inputs)
+    grid, switches = [], []
+    for uptake, capital, operating in product(
+            ("expected", "slow"), (70000, 88000, 90000), (30000, 35000)):
+        first, later = {"expected": (0.50, 0.80), "slow": (0.25, 0.65)}[uptake]
+        axes = dict(uptake=uptake, adoption_y1=first, adoption_y2_to_y5=later,
+                    capital_limit=capital, annual_operating_limit=operating)
+        options = inputs["options"]
+        allowed = {key: costs["capital"] <= capital and
+                   costs["annual_fee"] + costs["training"] <= operating
+                   for key, costs in options.items()}
+        cutoff = {key: threshold(inputs, axes, key) for key in options}
+        rows = []
+        for pct in range(0, 101, 5):
+            scenario = dict(axes, conversion=pct / 100)
+            values = {"manual": 0.0}
+            for name in ("subscribe", "purchase"):
+                flows = ledger(inputs, scenario, name)
+                values[name] = round(math.fsum(r["discounted_net_usd"] for r in flows), 2)
+            best = max((k for k in values if k == "manual" or allowed[k]), key=values.get)
+            rows.append(dict(**axes, conversion_pct=pct, subscribe_feasible=allowed["subscribe"],
+                             purchase_feasible=allowed["purchase"],
+                             subscribe_npv_usd=values["subscribe"], purchase_npv_usd=values["purchase"],
+                             preferred=best, winner_npv_usd=values[best]))
+        grid.extend(rows)
+        winner = next((r for r in rows if r["preferred"] != "manual"), None)
+        eligible = [v for k, v in cutoff.items() if allowed[k] and v is not None]
+        switches.append(dict(
+            **axes, affordable="|".join(k for k in ("subscribe", "purchase") if allowed[k]) or "none",
+            break_even_pct=f"{100*min(eligible):.3f}" if eligible else "",
+            first_positive_grid_pct=winner["conversion_pct"] if winner else "",
+            first_investment=winner["preferred"] if winner else "none",
+            manual_cells=sum(r["preferred"] == "manual" for r in rows),
+            subscribe_cells=sum(r["preferred"] == "subscribe" for r in rows),
+            purchase_cells=sum(r["preferred"] == "purchase" for r in rows)))
+    return grid, switches
+
+
 def write_csv(path, rows):
     with path.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
@@ -123,11 +164,15 @@ def main():
     try:
         inputs = json.loads(args.inputs.read_text(encoding="utf-8"))
         summary, details = evaluate(inputs)
+        grid, switches = sensitivity(inputs)
     except (OSError, ValueError, AttributeError, TypeError) as error:
         parser.error(str(error))
     args.output.mkdir(parents=True, exist_ok=True)
     write_csv(args.output / "decisions.csv", summary)
     write_csv(args.output / "budget.csv", details)
+    write_csv(args.output / "grid.csv", grid)
+    write_csv(args.output / "switches.csv", switches)
+    print(f"A05 sensitivity analysis | {len(grid)} cases in {len(switches)} budget and uptake groups")
     print("Synthetic five-year scenarios | preferred feasible option and NPV vs manual")
     for choice in summary:
         if choice["preferred"]:
