@@ -1,0 +1,15 @@
+310e7f40e90368d17fa0fbdf6fcd8d47b903cdff9fd74b12f0eb9122f1d47831  design.md
+3dd9ad19b82f2055e8ec05d620925ea1f8eb6132af57542726ad6001c6a5c8d8  ../research_office/inputs.sha256
+5a31f67bbf1adf95c1066c66008e06c6d892b1a96a029c251da289a0618325e1  ../research_office/proof.sha256
+48f18739ef95e23c2c4f8d7eb2240b858111364951b4e417703a64a70088f0ad  ../research_office/case/settings.csv
+5c29dfabe5f583377de8a1e6a13c88db5b071c72acd9a4501927390d9cab4450  ../research_office/case/01/activity.csv
+0e3a253961afc4f6ffee160a6687e45fc704b7b5fa11939cbc8df2fa55a5a026  ../research_office/case/02/activity.csv
+8567b53445843e3b2f37a16fd277291c952fb9a7e1db3825b9d0a6c42e706baf  ../research_office/case/03/activity.csv
+017a6f00c713310b5851b8d512f643565e3d197f51c55e7e6d511d15e9f9a957  ../research_office/case/04/activity.csv
+8575bceddb3e85aa048a8cfff4b35d887de8707839f3177adcdff6ea0ac1f8a5  ../research_office/case/01/statement.csv
+958dcba5a0f0d547abf74074e0516c4584544eaaec9f6edcc588ea1e0ed89dfc  ../research_office/case/02/statement.csv
+9471c227c2d035b7116d503f6e43c50e9e572b83fc63290e0998048d5acd462a  ../research_office/case/03/statement.csv
+7b2b5cda0866a6306df10f89a929fe32cc56f863df01b8a769a2350472b228e7  ../research_office/case/04/statement.csv
+8b1798f748aa935ac9dcf5f65679950d30ce54c754ec9d7cad66d3fe8d8af930  ../research_office/results/accounts.csv
+c9a394a60fc681811cbaf1a16d3ddd7a350642ca95cb01e7e90525f4710c1392  ../research_office/results/decisions.csv
+a9fcf3d354e181d640b77e992089ee042e2f5edb49686391150d1b8dffcf2a38  ../research_office/results/feed.csv

@@ -1,0 +1,103 @@
+id	lab	next_measurement
+HA-03	Reserve	Check late arrival patterns, protected capacity and fairness criteria on independent scenarios.
+HA-04	Overlap	Compare task overlap and actual departure timestamps against an independently reviewed process map.
+FS-02	Reuse	Validate cleaning workloads and whether released space is assignable to waiting cases.
+HF-02	Expiry	Confirm monthly cancellable overtime, cash dates, paid block rules and contract authority.
+HI-02	Edition	Test missing and conflicting source editions with an independent receiver. The earlier substitutions need adjudication.
+CP-01	Weights	Test denominator uncertainty. Obtain separately authorized resident input on priorities before recommending weights.
+HW-03	Deferral	Validate vacancy timing, actual exit avoidance, relief allocation and all costs through replacement.
+HQ-04	Chain	Independently trace receipt, ownership and subsequent task completion against their distinct deadlines.
+HS-02	Evening	Verify daytime displacement, refill demand, receipt timing and the cost of unused coverage.
+DH-02	Fallback	Obtain independent documentation of eligibility, maintenance assumptions and actual fallback capacity.
+PH-03	Freshness	Seek a second reading of dated page evidence. Check current terms and coding rights before any new review.
+CP-04	Backup	Test shared staffing constraints and separate owner confirmation from verified completion.
+HA-02	Burst	Challenge the surge clock and task mix with independent coverage assumptions and equal paid hours.
+HA-05	Recovery	Establish which departments the recovery total covers and validate strata before comparing rates.
+OR-02	Release	Audit timestamps before release and compare workload-matched schedules under new demand.
+OR-03	Notice	Check staff calendars, advance notice and refill rights against separate operating assumptions.
+PE-02	Journey	Verify when the request begins and which parts of the delay matter to the person waiting.
+HI-04	Attribution	Obtain independent order evidence and visit attribution. Keep synthetic script agreement separate.
+HQ-01	Omissions	Review reporting periods, paired uncertainty bounds, missing facilities and measure compatibility.
+HQ-02	Readback	Validate the retry rule and desk calendar. Keep assignment and timely confirmation separate.
+HQ-03	Packets	Independently audit cohort rules, workload assumptions and losses within each channel.
+PE-01	Survey	Challenge perfect completion of selected checks and compare channel-specific response patterns.
+PE-04	Complaints	Define a separately observed resolution endpoint. Check which deadline determines escalation.
+HS-05	Agenda	Validate episode definitions with independent reviewers and measure decision delays before proposing a trigger.
+HF-03	Filing	Test filing dates, queue capacity and collectible amounts against an independently specified contract.
+HF-04	Quarter	Check channel reach, benefit, costs and dates of fund availability separately.
+VC-02	Revision	Independently verify the threshold interpretation, revisions, repayment timing and cash reserve.
+VC-03	Fields	Test correlated missing fields and an alternate closure calendar. Verify field requirements independently.
+VC-04	Corridor	Stress loss distributions beyond the supplied support and review who funds any credit.
+VC-05	Cutoff	Compare enrollment capacity and receipt lags over a second horizon with documented costs.
+HF-05	District	Measure cancellations, staff relief and district access weekly. A two-week promise requires separate scrutiny of skipped weeks.
+HS-01	Expansion	Reconcile project start commitments with actual receipt timing, recurrent costs and reserves beyond year five.
+HS-04	Partners	Confirm partner hours, common outages and zone-specific coverage under independently observed service failures.
+RA-01	Startup	Check receipt dates, rights review authority and extra-session costs. Queue time does not establish approval.
+RA-03	Teaching	Verify attendance, relief eligibility and competing service and research hours on a second roster.
+RA-04	VersionGate	Check current-version evidence, valid-through dates and time spent managing revisions. Require documented review decisions.
+HS-03	Repair	Reconcile cross-trained crew availability, evidence of completed repairs and realistic concurrency limits.
+HW-04	ReserveTeam	Measure travel time and verify role coverage, training completion and night availability under simultaneous absences.
+DH-03	Feed	Test late-arriving work, feed recovery, repeated backlog and reconciliation with the independent source of truth.
+DH-04	Restart	Compare interrupted rollout with measured backup capacity and a separately reviewed recovery order.
+DH-05	Owners	Reconcile assignment authority, acknowledgment times, routing exceptions and actual verification effort.
+RA-05	Horizon	Check actual meeting dates, expiry and renewal lead times. Confirm all decision prerequisites on the intended date.
+HI-01	Linkage	Verify keys and timestamps on independently adjudicated records. Shared aggregate counts can conceal mismatches.
+AI-02	Maturity	Establish label availability by fit date, audit delayed outcomes and repeat on a separate time interval.
+AI-03	Calendars	Recheck common-date support and missing-day causes. Collect additional matched blocks before any subgroup claim.
+AI-04	Exchange	Obtain independent labels for disagreements and audit common source errors in apparently consistent briefs.
+AI-05	Agreement	Time source checks and estimate severity of displaced review under alternative prioritization rules.
+HG-05	Proof	Require original and revised files, authority and exact time of correction. Verify every claimed change separately.
+PH-04	WeightsMap	Validate population inputs, geography, service access and need assumptions before interpreting a neighborhood gain.
+PH-05	RouteRepair	Test with actual assistive configurations and authorized users. Estimate repair effort and effects on slower routes.
+PE-03	Interpreter	Confirm language preferences and translations with qualified reviewers. Verify help availability and continuity across steps.
+PE-05	Reselect	Check accessibility, explicit selection and availability at confirmation with authorized independent users.
+CP-03	Updates	Trace the displaced update. Validate backup authority and contact evidence before treating an acceptance as a closed handoff.
+HE-05	PhoneBudget	Measure shared transfer, reading time and offline alternatives on real configurations under an approved evaluation.
+SP-01	TravelFloor	Confirm accessible routes, alternate capacity, one-way travel burden and eligibility for unserved requests.
+SP-02	Closure	Verify actual closures, arrivals and occupied days. Follow displacement beyond peak dates under another season.
+SP-03	DeskQueue	Verify the sequence of competing requests, shared staffing, service times and evidence of completed handoffs.
+SP-04	SupportShift	Measure receiving cost and early-task displacement. Require observed completion and separate task-priority review.
+SP-05	FamilyTime	Verify transport variation and separate family availability before treating a feasible time as an attended visit.
+EX-04	EvidenceLoss	Verify dated evidence, shared dependencies and independent review authority for any claim of readiness.
+WR-02	SignalClock	Compare actual timing error, noise and reference frequency under separate bench measurements and independent code.
+WR-03	RepeatErrors	Test predeclared gaps and independent scripts. Check event counts against reference labels before interpreting agreement.
+WR-04	ConfirmGesture	Test alternative input paths and investigate unintended activations with authorized usability review.
+WR-05	BoundaryCount	Validate file boundaries against continuous reference traces and independently marked events.
+HW-05	RotationTime	Time task transitions, task backlog and actual duty intervals separately. Do not infer movement from assignments.
+EX-03	ResumeTask	Check repair burden and cost under observed interruptions, independent review and approved workflow testing.
+HG-01	Display	Verify role needs and time to close each display. Compare active and idle visibility separately.
+HG-02	Stored	Measure real transfer overhead and justify local or shared retention for each purpose before relying on a summary.
+HG-04	FileDates	Check original evidence, status dates, support gaps, owner review and actual effectiveness independently.
+HP-02	Borrowed	Verify the audience, evidence identity and exact wording of each individual claim with a qualified specialist.
+HP-03	Appeal	Check simultaneous demand, phone-only access, reasons, clarification timing and actual independent review capacity.
+HP-05	Withdraw	Review job history, permission scope, withdrawal handling and recipient acknowledgments before any secondary use.
+HC-01	RetryOrder	Test burst alignment, retention, deadlines and measured packet delivery under separately authorized conditions.
+HC-02	CatchUp	Check the full age distribution of pending work against actual restoration timing and feasible staffing.
+HC-03	Message	Verify catalog scope, version agreement and unresolved alternatives before minimizing an offline message.
+HC-04	LinkCost	Obtain evidence on correlated failures, feasible capacity, costs and the value of timely priority work.
+HC-05	Buffer	Measure report loss, retained bytes, partial transfers and fidelity after interrupted recovery on independent fixtures.
+HG-03	Recheck	Verify authority, review duration and the last change to each item. Recheck stale approvals independently.
+GH-01	Mandate	Obtain versioned local authority, payment and audit evidence for the same cancellation action. Seek independent bilingual coding.
+GH-02	Settlement	Verify settlement boundaries, costs, sharing and ceiling terms for the intended service before comparing contracts.
+GH-03	Definitions	Confirm indicator frame, timing, action, boundary and sampling. The surviving artificial example cannot rank countries.
+GH-04	TravelWindow	Recheck service, date, place and distance definitions with authorized local review. Do not infer eligibility.
+HP-01	CopyReview	Verify the current version, channel and purpose against dated primary sources and obtain specialist review.
+HP-04	PeriodFee	Confirm period-level payment rules, support and cash timing. Check zero-volume months separately.
+SC-02	SupplyDays	Verify supplier independence, lead times, fees and accepted deliveries under shared disruption.
+SC-03	Install	Verify actual replacement hours, cost horizon and service loss assumptions. Obtain an independent asset schedule.
+SC-04	Bids	Resolve missing delivery evidence, decision weights and contractual eligibility. Recalculate in native Excel.
+SC-05	PackLoss	Verify packaging weights, substitute availability and extra fees when more than one option is lost.
+FS-01	Detour	Validate route lengths, real accessibility and alternative journeys under combined closures before using a layout.
+FS-05	InspectLater	Verify maintenance calendars, work-order duration, deferral terms and lost service against independent evidence.
+EX-02	StartEnergy	Measure service startup use and operating limits. Require minimum-service and priority review.
+EX-05	SecondChance	Verify site receipt limits, reserve objectives, order timing and who remains unserved after each delivery.
+FS-03	MealSweep	Check actual manifest changes, shared-line capacity, final completions and waste costs on additional days.
+FS-04	Retrofit	Verify operating hours, installation interaction, useful life and actual pricing before claiming a return.
+CP-05	Distribution	Review reserve costs and whether priority should follow the missing count or the unmet share in each area.
+OR-04	BatchDispatch	Measure actual dispatch time and geographic demand. Review worst-zone delays across feasible tie rules.
+OR-05	CapacityReport	Verify current site capacity, departure checks, authority and patient-level timing before any operational inference.
+GH-05	InternalMoves	Reconcile same-job and same-employer definitions and resolve missing follow-up with permission before comparing rates.
+HE-01	JointClass	Validate paired role objectives and participant availability. Test actual performance on a separate unassisted example.
+HE-02	VisitCredit	Independently score attribution and total accuracy on unfamiliar records. Check learner explanations for offsetting errors.
+HE-03	Rehearse	Track competency after ticket closure with a new task, another assessor and verified shift-level support availability.
+HE-04	Rubric	Use distinct unseen cases and blinded independent human scoring before estimating agreement or transfer.

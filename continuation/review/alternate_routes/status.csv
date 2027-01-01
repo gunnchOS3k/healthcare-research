@@ -1,0 +1,10 @@
+candidate,alternate,comparison_type,displayed_usd,historical_document,earlier_versions,technical_task_rows,unestablished_history,decision,release,specific_omission
+B01,JMIR Formative Research,Original Paper,2500,none,0,12,12,hold,not authorized,No independent reader verification or support for a claimed formative intervention.
+B02,JMIR Medical Informatics,Original Paper,2750,B02,2,10,10,hold,not authorized,A schema-valid message cannot establish equivalent meaning or external implementation.
+B04,JMIR Medical Informatics,Original Paper,2750,none,0,11,11,hold,not authorized,Scripted assignments alone cannot establish accountable human review.
+C03,JMIR Formative Research,Original Paper,2500,none,0,10,10,hold,not authorized,No observed therapy participants or authorized reference measurements.
+D02,Preventing Chronic Disease,Original Research,0,D02,3,11,11,hold,not authorized,Vehicle availability and constructed travel thresholds do not establish access to chronic disease services.
+D03,Preventing Chronic Disease,Original Research,0,none,0,11,11,hold,not authorized,A listing does not establish availability or chronic disease relevance. No calls authorized.
+D04,JMIR Formative Research,Original Paper,2500,none,0,11,11,hold,not authorized,Simulated availability does not establish accessibility for intended users.
+F01,JMIR Formative Research,Original Paper,2500,F01,3,9,9,hold,not authorized,The fictional report stream overlaps B02. No observed implementation or protected staff time.
+G15,JMIR Medical Informatics,Original Paper,2750,none,0,11,11,hold,not authorized,"Existing household indicators cannot establish actual referrals, uptake or feasibility."

@@ -1,0 +1,5 @@
+path,positive,zero,missing,match,mismatch,reject
+AA,9,2,1,2,2,15
+AB,9,2,1,2,2,15
+BA,9,2,1,2,2,15
+BB,9,2,1,2,2,15

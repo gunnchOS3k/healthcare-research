@@ -1,0 +1,11 @@
+test_flow_and_first_feasible_placement (test_capacity.Audit.test_flow_and_first_feasible_placement) ... ok
+test_grid_and_feedback_projection (test_capacity.Audit.test_grid_and_feedback_projection) ... ok
+test_paired_direction_and_identity (test_capacity.Audit.test_paired_direction_and_identity) ... ok
+test_payroll_groups_and_cash (test_capacity.Audit.test_payroll_groups_and_cash) ... ok
+test_priority_deadline_conflicts_and_time (test_capacity.Audit.test_priority_deadline_conflicts_and_time) ... ok
+test_rejections_and_reproduction (test_capacity.Audit.test_rejections_and_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.199s
+
+OK

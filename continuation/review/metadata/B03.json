@@ -1,0 +1,134 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:wearable AND TITLE_ABS:data AND TITLE_ABS:quality AND TITLE_ABS:missingness",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Adata+AND+TITLE_ABS%3Aquality+AND+TITLE_ABS%3Amissingness&format=json&pageSize=6&resultType=core",
+ "total": 7,
+ "records": [
+  {
+   "pmid": "41915671",
+   "doi": "10.2196/81123",
+   "pmcid": "PMC13037767",
+   "title": "Determining a Likely Mechanism of Missingness in Repeated Measures Sleep Data From Wearable Fitness Trackers: Longitudinal Analysis.",
+   "authorString": "Mobley K, Gittner KB, Nielsen K, Matheny LM, Taasoobshirazi G, Natuhamya C, Swahn MH.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR mHealth and uHealth",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41644756",
+   "doi": "10.1007/s12265-025-10741-9",
+   "pmcid": "PMC12885228",
+   "title": "Translational Methods for Wearable Heart Rate Variability Monitoring in Older Adults: Preoperative Risk Stratification and Postoperative Monitoring.",
+   "authorString": "Brooke N, Roberts KC, Heinz SAS, Metzler E, Peskoe S, Whitson HE, Ginsberg JP, Acker LC.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of cardiovascular translational research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42702296",
+   "doi": "10.1016/j.exger.2026.113308",
+   "pmcid": null,
+   "title": "Source-aware step-count representations for explainable prediction of physical activity recovery after a population-level stressor.",
+   "authorString": "Zhang B, Zhang SW, Wu TQ.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Experimental gerontology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42882326",
+   "doi": "10.3390/diagnostics16193171",
+   "pmcid": "PMC13664167",
+   "title": "Artificial Intelligence-Enabled Medical Diagnosis in the Internet of Medical Things: An End-to-End Survey of Connected Sensing, Distributed Intelligence, Clinical Applications, and Validation.",
+   "authorString": "Aziz A, Kaçmaz S, Aladwani AIA.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Diagnostics (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "39037970",
+   "doi": "10.1371/journal.pone.0305881",
+   "pmcid": "PMC11262664",
+   "title": "Pilot study comparing sleep logs to a commercial wearable device in describing the sleep patterns of physicians-in-training.",
+   "authorString": "Hassinger AB, Kwon M, Wang J, Mishra A, Wilding GE.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "Comparative Study",
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "PloS one",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "37133921",
+   "doi": "10.2196/40524",
+   "pmcid": "PMC10193221",
+   "title": "Data Quality Degradation on Prediction Models Generated From Continuous Activity and Heart Rate Monitoring: Exploratory Analysis Using Simulation.",
+   "authorString": "Hearn J, Van den Eynde J, Chinni B, Cedars A, Gottlieb Sen D, Kutty S, Manlhiot C.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR cardio",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:20.055054+00:00"
+}

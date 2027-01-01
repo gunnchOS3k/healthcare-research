@@ -1,0 +1,4 @@
+rule,AM_missed,PM_missed,total_missed,end,pending,returned,PM_worse_than_carry,PM_better_than_carry,overall_better_than_carry
+carry,9616,2359,11975,21302,0,0,0,0,0
+last,9596,2359,11955,21282,634,20,0,0,20
+daily,9539,2380,11919,21246,2792,104,21,0,56

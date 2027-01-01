@@ -1,0 +1,7 @@
+Reconstruction details
+
+Both appointment patterns begin at minute 15. Each day starts empty. A repeat form occupies no server. On return insert the request among all first and repeat arrivals by actual eligibility time then ID. Review starts only after the final desk step or form.
+
+Elapsed time includes all work, forms and waits from actual arrival to review completion. Queue time includes only first desk wait, second desk wait after the form, and review wait. For each component average over all visits, assigning zero second wait where absent. For each original repeat group sort waits and take the item at position ceiling of 0.95 times group size, counting from one.
+
+Average days equally. Compute paired daily changes in mean queue time and each group’s percentile as revised minus baseline at the same review staffing. Use mean change plus and minus 1.96 times the sample standard deviation of daily differences divided by the square root of the day count. Count strictly longer waits by matched day and ID across all visits.

@@ -1,0 +1,12 @@
+test_all_coverage_bounds (test_quality.Checks.test_all_coverage_bounds) ... ok
+test_choices_and_chart (test_quality.Checks.test_choices_and_chart) ... ok
+test_handoff_boundaries (test_quality.Checks.test_handoff_boundaries) ... ok
+test_handoffs_conserve_ownership_and_paid_minutes (test_quality.Checks.test_handoffs_conserve_ownership_and_paid_minutes) ... ok
+test_omission_by_exhaustion_and_invalid_records (test_quality.Checks.test_omission_by_exhaustion_and_invalid_records) ... ok
+test_packet_accounting_and_every_feasible_gap (test_quality.Checks.test_packet_accounting_and_every_feasible_gap) ... ok
+test_pilot_controls_and_regeneration (test_quality.Checks.test_pilot_controls_and_regeneration) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.065s
+
+OK

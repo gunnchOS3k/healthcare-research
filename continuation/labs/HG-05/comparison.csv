@@ -1,0 +1,9 @@
+setting,passes,passes_with_gap,source_gap,build_gap,owner_gap,action_gap
+complete stage 1,10,5,2,2,1,2
+complete stage 2,8,3,2,2,1,2
+complete stage 3,7,2,2,2,1,2
+complete stage 4,5,0,2,2,1,2
+M04 offline stage 1,8,4,4,4,1,2
+M04 offline stage 2,6,2,4,4,1,2
+M04 offline stage 3,5,1,4,4,1,2
+M04 offline stage 4,4,0,4,4,1,2

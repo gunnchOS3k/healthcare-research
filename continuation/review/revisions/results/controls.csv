@@ -1,0 +1,12 @@
+case,edition,status,total_minutes,a_minutes,total_signal,a_signal
+original,1,match,51,21,0,0
+original,2,match,56,21,1,0
+original,3,match,51,51,0,1
+reverse,1,match,51,21,0,0
+reverse,2,match,56,21,1,0
+reverse,3,match,51,51,0,1
+unit,3,held,,,,
+missing_active,3,held,,,,
+link,3,held,,,,
+duration,3,held,,,,
+same_edition_conflict,3,content_disagrees,51,21,0,0

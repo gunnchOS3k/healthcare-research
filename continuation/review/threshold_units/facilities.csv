@@ -1,0 +1,5 @@
+case,selected,openings,printed_closures,closures_by_balance,minimum_new,remaining_at_stated_limit,remaining_at_published_total,implied_new_pool
+low,168,38,58,58,0,109,111,91
+model1,223,44,9,9,35,54,56,91
+extended,225,,,,37,52,54,91
+high,238,50,,0,50,39,41,91

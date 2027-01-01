@@ -1,0 +1,7 @@
+index_day,source,tagged_cents,effective_cents,difference_cents
+2026-12-31,route,6060,6060,0
+2026-12-31,fees,6220,6060,160
+2026-12-31,schedule,6060,6060,0
+2027-01-01,route,6060,6220,-160
+2027-01-01,fees,6220,6220,0
+2027-01-01,schedule,6220,6220,0

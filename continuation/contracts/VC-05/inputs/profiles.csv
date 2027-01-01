@@ -1,0 +1,5 @@
+profile,y1,y2,y3,y4,y5
+full,1,1,1,1,1
+delayed,0,0,1,1,1
+short,1,1,1,0,0
+none,0,0,0,0,0

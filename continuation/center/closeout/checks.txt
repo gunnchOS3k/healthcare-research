@@ -1,0 +1,13 @@
+test_all_jobs_and_wait (test_closeout.Closeout.test_all_jobs_and_wait) ... ok
+test_before_outage (test_closeout.Closeout.test_before_outage) ... ok
+test_blind_packet (test_closeout.Closeout.test_blind_packet) ... ok
+test_cash_boundaries (test_closeout.Closeout.test_cash_boundaries) ... ok
+test_ledger (test_closeout.Closeout.test_ledger) ... ok
+test_regenerate (test_closeout.Closeout.test_regenerate) ... ok
+test_thresholds (test_closeout.Closeout.test_thresholds) ... ok
+test_view (test_closeout.Closeout.test_view) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.691s
+
+OK

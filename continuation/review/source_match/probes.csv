@@ -1,0 +1,22 @@
+probe,stream,stage,intervention,expected
+offset,visits,wire,Rewrite both offsets for v1 at the same UTC instants,equivalent
+reordered,A,wire,Reverse all entries while preserving identifiers,equivalent
+swap,A,wire,Exchange only speeds at minutes 2 and 11 with the same packet counts,changed
+rename,visits,wire,Change both v3 identifier and URL to v4,unpaired
+recurring,B,projection,Interchange equal rolling values at minutes 1 and 10,equivalent
+unknown,A,projection,Replace minute 7 explicit unknown speed with numeric zero,changed
+omitted,A,projection,Remove minute 7 speed field,unpaired
+truncated,B,projection,Remove minute 10 while minute 1 still has equal values,unpaired
+extra,B,projection,Append a thirteenth key repeating minute 1,unpaired
+same_key,A,projection,Append identical minute 2 with the same key,ambiguous
+conflict,visits,projection,Repeat person sim-b with the opposite active flag,ambiguous
+boolean,visits,projection,Substitute integer one for boolean true,changed
+no_reply,A,projection,Replace the entire reply with no response,unavailable
+orphan,visits,reference,Point v1 to an absent person,source_gap
+short,A,reference,Drop the final minute from the source,source_gap
+duplicate,B,reference,Repeat the minute 1 reference row exactly,ambiguous
+reused,visits,reference,Append conflicting v2 reference with another person,ambiguous
+clock,visits,reference,Add one to v1 source minutes without changing its instants,source_gap
+session,A,reference,Remove the session input,source_gap
+missing_file,visits,reference,Remove the people table,source_gap
+wrong_clock,B,reference,Move the session start by one second,source_gap

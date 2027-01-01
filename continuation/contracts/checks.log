@@ -1,0 +1,12 @@
+test_cents (test_contracts.Terms.test_cents) ... ok
+test_clean (test_contracts.Terms.test_clean) ... ok
+test_integer (test_contracts.Terms.test_integer) ... ok
+test_repeat (test_contracts.Terms.test_repeat) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.015s
+
+OK
+VC-03 24 240 468
+VC-04 24 480 0
+VC-05 36 212 0

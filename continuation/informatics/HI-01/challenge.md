@@ -1,0 +1,2 @@
+# HI-01 | Blind rebuild
+From the synthetic appointment slots and completed visits, calculate attended booked slots as a fraction of all booked slots twice. First use imported flags, then require one distinct completed encounter per claimed attendance. Join slot.encounter to visits.visit. Ignore cancelled and open slots. Audit disagreements by slot. Test a duplicated encounter, a missing reference and a period with no bookings. Draw the source diagram and explain which report you would withhold.

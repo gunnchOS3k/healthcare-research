@@ -1,0 +1,4 @@
+# HI-02 | Blind rebuild
+Using only the two CSVs and the public HL7 FHIR 4.0.1 base standard, write a collection containing Patient and Encounter records. Use patient and visit as local IDs. Preserve Boolean active, subject links, finished status, ambulatory class AMB, period and elapsed UCUM minutes with no breaks. Use unique absolute fictional URLs. Compare recovered fields to source records by ID and normalized instant. Record which fields survived.
+
+Design clean and reversed controls. Try omitting active, omitting class, pointing at an absent patient, duplicating an entry, using hours, extending duration by one minute, losing the offset, flipping active and reassigning to a different listed person. Predict which cases a parser, a local rule or only a source comparison can detect. Give a decision and a counterexample. Work offline. Do not send these data to a service.

@@ -1,0 +1,1189 @@
+valid_days,lead_days,horizon,meeting,cutoff,required_through,gate,topic,record,review_day,result,steward,age_at_end,reason,passed
+30,0,0,15,15,15,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+30,0,0,15,15,15,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+30,0,0,15,15,15,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+30,0,0,15,15,15,G4,resource estimate,Cost01,7,verified,Finance,8,,1
+30,0,0,15,15,15,G5,accessibility,Access01,10,failed,Design,5,failed,0
+30,0,0,15,15,15,G6,stop procedure,Hold01,15,verified,Operations,0,,1
+30,0,0,25,25,25,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+30,0,0,25,25,25,G2,usage rights,Scope02,20,verified,ResearchOffice,5,,1
+30,0,0,25,25,25,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+30,0,0,25,25,25,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+30,0,0,25,25,25,G5,accessibility,Access02,25,verified,Design,0,,1
+30,0,0,25,25,25,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+30,0,0,29,29,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+30,0,0,29,29,29,G2,usage rights,Scope02,20,verified,ResearchOffice,9,,1
+30,0,0,29,29,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+30,0,0,29,29,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+30,0,0,29,29,29,G5,accessibility,Access02,25,verified,Design,4,,1
+30,0,0,29,29,29,G6,stop procedure,Hold01,15,verified,Operations,14,,1
+30,0,0,30,30,30,G1,technical replay,Rebuild01,0,verified,Engineering,30,,1
+30,0,0,30,30,30,G2,usage rights,Scope02,20,verified,ResearchOffice,10,,1
+30,0,0,30,30,30,G3,independent oversight,Observer01,5,verified,Methods,25,,1
+30,0,0,30,30,30,G4,resource estimate,Cost01,7,verified,Finance,23,,1
+30,0,0,30,30,30,G5,accessibility,Access02,25,verified,Design,5,,1
+30,0,0,30,30,30,G6,stop procedure,Hold01,15,verified,Operations,15,,1
+30,0,0,31,31,31,G1,technical replay,Rebuild01,0,verified,Engineering,31,stale,0
+30,0,0,31,31,31,G2,usage rights,Scope02,20,verified,ResearchOffice,11,,1
+30,0,0,31,31,31,G3,independent oversight,Observer01,5,verified,Methods,26,,1
+30,0,0,31,31,31,G4,resource estimate,Cost01,7,verified,Finance,24,,1
+30,0,0,31,31,31,G5,accessibility,Access02,25,verified,Design,6,,1
+30,0,0,31,31,31,G6,stop procedure,Hold01,15,verified,Operations,16,,1
+30,0,0,43,43,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,stale,0
+30,0,0,43,43,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+30,0,0,43,43,43,G3,independent oversight,Observer01,5,verified,Methods,38,stale,0
+30,0,0,43,43,43,G4,resource estimate,Cost01,7,verified,Finance,36,stale,0
+30,0,0,43,43,43,G5,accessibility,Access02,25,verified,Design,18,,1
+30,0,0,43,43,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+30,0,0,45,45,45,G1,technical replay,Rebuild02,45,verified,Engineering,0,,1
+30,0,0,45,45,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+30,0,0,45,45,45,G3,independent oversight,Observer02,45,verified,Methods,0,,1
+30,0,0,45,45,45,G4,resource estimate,Cost02,45,verified,Finance,0,,1
+30,0,0,45,45,45,G5,accessibility,Access02,25,verified,Design,20,,1
+30,0,0,45,45,45,G6,stop procedure,Hold02,45,verified,Operations,0,,1
+30,0,0,50,50,50,G1,technical replay,Rebuild02,45,verified,Engineering,5,,1
+30,0,0,50,50,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+30,0,0,50,50,50,G3,independent oversight,Observer02,45,verified,Methods,5,,1
+30,0,0,50,50,50,G4,resource estimate,Cost02,45,verified,Finance,5,,1
+30,0,0,50,50,50,G5,accessibility,Access02,25,verified,Design,25,,1
+30,0,0,50,50,50,G6,stop procedure,Hold02,45,verified,Operations,5,,1
+30,0,0,55,55,55,G1,technical replay,Rebuild02,45,verified,Engineering,10,,1
+30,0,0,55,55,55,G2,usage rights,Scope02,20,verified,ResearchOffice,35,stale,0
+30,0,0,55,55,55,G3,independent oversight,Observer02,45,verified,Methods,10,,1
+30,0,0,55,55,55,G4,resource estimate,Cost02,45,verified,Finance,10,,1
+30,0,0,55,55,55,G5,accessibility,Access02,25,verified,Design,30,,1
+30,0,0,55,55,55,G6,stop procedure,Hold02,45,verified,Operations,10,,1
+30,0,0,57,57,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+30,0,0,57,57,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,stale,0
+30,0,0,57,57,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+30,0,0,57,57,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+30,0,0,57,57,57,G5,accessibility,Access02,25,verified,Design,32,stale,0
+30,0,0,57,57,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+30,0,0,80,80,80,G1,technical replay,Rebuild02,45,verified,Engineering,35,stale,0
+30,0,0,80,80,80,G2,usage rights,Scope02,20,verified,ResearchOffice,60,stale,0
+30,0,0,80,80,80,G3,independent oversight,Observer02,45,verified,Methods,35,stale,0
+30,0,0,80,80,80,G4,resource estimate,Cost02,45,verified,Finance,35,stale,0
+30,0,0,80,80,80,G5,accessibility,Access02,25,verified,Design,55,stale,0
+30,0,0,80,80,80,G6,stop procedure,Hold02,45,verified,Operations,35,stale,0
+30,0,7,15,15,22,G1,technical replay,Rebuild01,0,verified,Engineering,22,,1
+30,0,7,15,15,22,G2,usage rights,,0,pending,ResearchOffice,22,no record / pending,0
+30,0,7,15,15,22,G3,independent oversight,Observer01,5,verified,Methods,17,,1
+30,0,7,15,15,22,G4,resource estimate,Cost01,7,verified,Finance,15,,1
+30,0,7,15,15,22,G5,accessibility,Access01,10,failed,Design,12,failed,0
+30,0,7,15,15,22,G6,stop procedure,Hold01,15,verified,Operations,7,,1
+30,0,7,25,25,32,G1,technical replay,Rebuild01,0,verified,Engineering,32,stale,0
+30,0,7,25,25,32,G2,usage rights,Scope02,20,verified,ResearchOffice,12,,1
+30,0,7,25,25,32,G3,independent oversight,Observer01,5,verified,Methods,27,,1
+30,0,7,25,25,32,G4,resource estimate,Cost01,7,verified,Finance,25,,1
+30,0,7,25,25,32,G5,accessibility,Access02,25,verified,Design,7,,1
+30,0,7,25,25,32,G6,stop procedure,Hold01,15,verified,Operations,17,,1
+30,0,7,29,29,36,G1,technical replay,Rebuild01,0,verified,Engineering,36,stale,0
+30,0,7,29,29,36,G2,usage rights,Scope02,20,verified,ResearchOffice,16,,1
+30,0,7,29,29,36,G3,independent oversight,Observer01,5,verified,Methods,31,stale,0
+30,0,7,29,29,36,G4,resource estimate,Cost01,7,verified,Finance,29,,1
+30,0,7,29,29,36,G5,accessibility,Access02,25,verified,Design,11,,1
+30,0,7,29,29,36,G6,stop procedure,Hold01,15,verified,Operations,21,,1
+30,0,7,30,30,37,G1,technical replay,Rebuild01,0,verified,Engineering,37,stale,0
+30,0,7,30,30,37,G2,usage rights,Scope02,20,verified,ResearchOffice,17,,1
+30,0,7,30,30,37,G3,independent oversight,Observer01,5,verified,Methods,32,stale,0
+30,0,7,30,30,37,G4,resource estimate,Cost01,7,verified,Finance,30,,1
+30,0,7,30,30,37,G5,accessibility,Access02,25,verified,Design,12,,1
+30,0,7,30,30,37,G6,stop procedure,Hold01,15,verified,Operations,22,,1
+30,0,7,31,31,38,G1,technical replay,Rebuild01,0,verified,Engineering,38,stale,0
+30,0,7,31,31,38,G2,usage rights,Scope02,20,verified,ResearchOffice,18,,1
+30,0,7,31,31,38,G3,independent oversight,Observer01,5,verified,Methods,33,stale,0
+30,0,7,31,31,38,G4,resource estimate,Cost01,7,verified,Finance,31,stale,0
+30,0,7,31,31,38,G5,accessibility,Access02,25,verified,Design,13,,1
+30,0,7,31,31,38,G6,stop procedure,Hold01,15,verified,Operations,23,,1
+30,0,7,43,43,50,G1,technical replay,Rebuild01,0,verified,Engineering,50,stale,0
+30,0,7,43,43,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+30,0,7,43,43,50,G3,independent oversight,Observer01,5,verified,Methods,45,stale,0
+30,0,7,43,43,50,G4,resource estimate,Cost01,7,verified,Finance,43,stale,0
+30,0,7,43,43,50,G5,accessibility,Access02,25,verified,Design,25,,1
+30,0,7,43,43,50,G6,stop procedure,Hold01,15,verified,Operations,35,stale,0
+30,0,7,45,45,52,G1,technical replay,Rebuild02,45,verified,Engineering,7,,1
+30,0,7,45,45,52,G2,usage rights,Scope02,20,verified,ResearchOffice,32,stale,0
+30,0,7,45,45,52,G3,independent oversight,Observer02,45,verified,Methods,7,,1
+30,0,7,45,45,52,G4,resource estimate,Cost02,45,verified,Finance,7,,1
+30,0,7,45,45,52,G5,accessibility,Access02,25,verified,Design,27,,1
+30,0,7,45,45,52,G6,stop procedure,Hold02,45,verified,Operations,7,,1
+30,0,7,50,50,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+30,0,7,50,50,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,stale,0
+30,0,7,50,50,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+30,0,7,50,50,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+30,0,7,50,50,57,G5,accessibility,Access02,25,verified,Design,32,stale,0
+30,0,7,50,50,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+30,0,7,55,55,62,G1,technical replay,Rebuild02,45,verified,Engineering,17,,1
+30,0,7,55,55,62,G2,usage rights,Scope02,20,verified,ResearchOffice,42,stale,0
+30,0,7,55,55,62,G3,independent oversight,Observer02,45,verified,Methods,17,,1
+30,0,7,55,55,62,G4,resource estimate,Cost02,45,verified,Finance,17,,1
+30,0,7,55,55,62,G5,accessibility,Access02,25,verified,Design,37,stale,0
+30,0,7,55,55,62,G6,stop procedure,Hold02,45,verified,Operations,17,,1
+30,0,7,57,57,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+30,0,7,57,57,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,stale,0
+30,0,7,57,57,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+30,0,7,57,57,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+30,0,7,57,57,64,G5,accessibility,Access02,25,verified,Design,39,stale,0
+30,0,7,57,57,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+30,0,7,80,80,87,G1,technical replay,Rebuild02,45,verified,Engineering,42,stale,0
+30,0,7,80,80,87,G2,usage rights,Scope02,20,verified,ResearchOffice,67,stale,0
+30,0,7,80,80,87,G3,independent oversight,Observer02,45,verified,Methods,42,stale,0
+30,0,7,80,80,87,G4,resource estimate,Cost02,45,verified,Finance,42,stale,0
+30,0,7,80,80,87,G5,accessibility,Access02,25,verified,Design,62,stale,0
+30,0,7,80,80,87,G6,stop procedure,Hold02,45,verified,Operations,42,stale,0
+30,0,14,15,15,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+30,0,14,15,15,29,G2,usage rights,,0,pending,ResearchOffice,29,no record / pending,0
+30,0,14,15,15,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+30,0,14,15,15,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+30,0,14,15,15,29,G5,accessibility,Access01,10,failed,Design,19,failed,0
+30,0,14,15,15,29,G6,stop procedure,Hold01,15,verified,Operations,14,,1
+30,0,14,25,25,39,G1,technical replay,Rebuild01,0,verified,Engineering,39,stale,0
+30,0,14,25,25,39,G2,usage rights,Scope02,20,verified,ResearchOffice,19,,1
+30,0,14,25,25,39,G3,independent oversight,Observer01,5,verified,Methods,34,stale,0
+30,0,14,25,25,39,G4,resource estimate,Cost01,7,verified,Finance,32,stale,0
+30,0,14,25,25,39,G5,accessibility,Access02,25,verified,Design,14,,1
+30,0,14,25,25,39,G6,stop procedure,Hold01,15,verified,Operations,24,,1
+30,0,14,29,29,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,stale,0
+30,0,14,29,29,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+30,0,14,29,29,43,G3,independent oversight,Observer01,5,verified,Methods,38,stale,0
+30,0,14,29,29,43,G4,resource estimate,Cost01,7,verified,Finance,36,stale,0
+30,0,14,29,29,43,G5,accessibility,Access02,25,verified,Design,18,,1
+30,0,14,29,29,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+30,0,14,30,30,44,G1,technical replay,Rebuild01,0,verified,Engineering,44,stale,0
+30,0,14,30,30,44,G2,usage rights,Scope02,20,verified,ResearchOffice,24,,1
+30,0,14,30,30,44,G3,independent oversight,Observer01,5,verified,Methods,39,stale,0
+30,0,14,30,30,44,G4,resource estimate,Cost01,7,verified,Finance,37,stale,0
+30,0,14,30,30,44,G5,accessibility,Access02,25,verified,Design,19,,1
+30,0,14,30,30,44,G6,stop procedure,Hold01,15,verified,Operations,29,,1
+30,0,14,31,31,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,stale,0
+30,0,14,31,31,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+30,0,14,31,31,45,G3,independent oversight,Observer01,5,verified,Methods,40,stale,0
+30,0,14,31,31,45,G4,resource estimate,Cost01,7,verified,Finance,38,stale,0
+30,0,14,31,31,45,G5,accessibility,Access02,25,verified,Design,20,,1
+30,0,14,31,31,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+30,0,14,43,43,57,G1,technical replay,Rebuild01,0,verified,Engineering,57,stale,0
+30,0,14,43,43,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,stale,0
+30,0,14,43,43,57,G3,independent oversight,Observer01,5,verified,Methods,52,stale,0
+30,0,14,43,43,57,G4,resource estimate,Cost01,7,verified,Finance,50,stale,0
+30,0,14,43,43,57,G5,accessibility,Access02,25,verified,Design,32,stale,0
+30,0,14,43,43,57,G6,stop procedure,Hold01,15,verified,Operations,42,stale,0
+30,0,14,45,45,59,G1,technical replay,Rebuild02,45,verified,Engineering,14,,1
+30,0,14,45,45,59,G2,usage rights,Scope02,20,verified,ResearchOffice,39,stale,0
+30,0,14,45,45,59,G3,independent oversight,Observer02,45,verified,Methods,14,,1
+30,0,14,45,45,59,G4,resource estimate,Cost02,45,verified,Finance,14,,1
+30,0,14,45,45,59,G5,accessibility,Access02,25,verified,Design,34,stale,0
+30,0,14,45,45,59,G6,stop procedure,Hold02,45,verified,Operations,14,,1
+30,0,14,50,50,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+30,0,14,50,50,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,stale,0
+30,0,14,50,50,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+30,0,14,50,50,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+30,0,14,50,50,64,G5,accessibility,Access02,25,verified,Design,39,stale,0
+30,0,14,50,50,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+30,0,14,55,55,69,G1,technical replay,Rebuild02,45,verified,Engineering,24,,1
+30,0,14,55,55,69,G2,usage rights,Scope02,20,verified,ResearchOffice,49,stale,0
+30,0,14,55,55,69,G3,independent oversight,Observer02,45,verified,Methods,24,,1
+30,0,14,55,55,69,G4,resource estimate,Cost02,45,verified,Finance,24,,1
+30,0,14,55,55,69,G5,accessibility,Access02,25,verified,Design,44,stale,0
+30,0,14,55,55,69,G6,stop procedure,Hold02,45,verified,Operations,24,,1
+30,0,14,57,57,71,G1,technical replay,Rebuild02,45,verified,Engineering,26,,1
+30,0,14,57,57,71,G2,usage rights,Scope02,20,verified,ResearchOffice,51,stale,0
+30,0,14,57,57,71,G3,independent oversight,Observer02,45,verified,Methods,26,,1
+30,0,14,57,57,71,G4,resource estimate,Cost02,45,verified,Finance,26,,1
+30,0,14,57,57,71,G5,accessibility,Access02,25,verified,Design,46,stale,0
+30,0,14,57,57,71,G6,stop procedure,Hold02,45,verified,Operations,26,,1
+30,0,14,80,80,94,G1,technical replay,Rebuild02,45,verified,Engineering,49,stale,0
+30,0,14,80,80,94,G2,usage rights,Scope02,20,verified,ResearchOffice,74,stale,0
+30,0,14,80,80,94,G3,independent oversight,Observer02,45,verified,Methods,49,stale,0
+30,0,14,80,80,94,G4,resource estimate,Cost02,45,verified,Finance,49,stale,0
+30,0,14,80,80,94,G5,accessibility,Access02,25,verified,Design,69,stale,0
+30,0,14,80,80,94,G6,stop procedure,Hold02,45,verified,Operations,49,stale,0
+30,5,0,15,10,15,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+30,5,0,15,10,15,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+30,5,0,15,10,15,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+30,5,0,15,10,15,G4,resource estimate,Cost01,7,verified,Finance,8,,1
+30,5,0,15,10,15,G5,accessibility,Access01,10,failed,Design,5,failed,0
+30,5,0,15,10,15,G6,stop procedure,,,,,,absent,0
+30,5,0,25,20,25,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+30,5,0,25,20,25,G2,usage rights,Scope02,20,verified,ResearchOffice,5,,1
+30,5,0,25,20,25,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+30,5,0,25,20,25,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+30,5,0,25,20,25,G5,accessibility,Access01,10,failed,Design,15,failed,0
+30,5,0,25,20,25,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+30,5,0,29,24,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+30,5,0,29,24,29,G2,usage rights,Scope02,20,verified,ResearchOffice,9,,1
+30,5,0,29,24,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+30,5,0,29,24,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+30,5,0,29,24,29,G5,accessibility,Access01,10,failed,Design,19,failed,0
+30,5,0,29,24,29,G6,stop procedure,Hold01,15,verified,Operations,14,,1
+30,5,0,30,25,30,G1,technical replay,Rebuild01,0,verified,Engineering,30,,1
+30,5,0,30,25,30,G2,usage rights,Scope02,20,verified,ResearchOffice,10,,1
+30,5,0,30,25,30,G3,independent oversight,Observer01,5,verified,Methods,25,,1
+30,5,0,30,25,30,G4,resource estimate,Cost01,7,verified,Finance,23,,1
+30,5,0,30,25,30,G5,accessibility,Access02,25,verified,Design,5,,1
+30,5,0,30,25,30,G6,stop procedure,Hold01,15,verified,Operations,15,,1
+30,5,0,31,26,31,G1,technical replay,Rebuild01,0,verified,Engineering,31,stale,0
+30,5,0,31,26,31,G2,usage rights,Scope02,20,verified,ResearchOffice,11,,1
+30,5,0,31,26,31,G3,independent oversight,Observer01,5,verified,Methods,26,,1
+30,5,0,31,26,31,G4,resource estimate,Cost01,7,verified,Finance,24,,1
+30,5,0,31,26,31,G5,accessibility,Access02,25,verified,Design,6,,1
+30,5,0,31,26,31,G6,stop procedure,Hold01,15,verified,Operations,16,,1
+30,5,0,43,38,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,stale,0
+30,5,0,43,38,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+30,5,0,43,38,43,G3,independent oversight,Observer01,5,verified,Methods,38,stale,0
+30,5,0,43,38,43,G4,resource estimate,Cost01,7,verified,Finance,36,stale,0
+30,5,0,43,38,43,G5,accessibility,Access02,25,verified,Design,18,,1
+30,5,0,43,38,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+30,5,0,45,40,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,stale,0
+30,5,0,45,40,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+30,5,0,45,40,45,G3,independent oversight,Observer01,5,verified,Methods,40,stale,0
+30,5,0,45,40,45,G4,resource estimate,Cost01,7,verified,Finance,38,stale,0
+30,5,0,45,40,45,G5,accessibility,Access02,25,verified,Design,20,,1
+30,5,0,45,40,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+30,5,0,50,45,50,G1,technical replay,Rebuild02,45,verified,Engineering,5,,1
+30,5,0,50,45,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+30,5,0,50,45,50,G3,independent oversight,Observer02,45,verified,Methods,5,,1
+30,5,0,50,45,50,G4,resource estimate,Cost02,45,verified,Finance,5,,1
+30,5,0,50,45,50,G5,accessibility,Access02,25,verified,Design,25,,1
+30,5,0,50,45,50,G6,stop procedure,Hold02,45,verified,Operations,5,,1
+30,5,0,55,50,55,G1,technical replay,Rebuild02,45,verified,Engineering,10,,1
+30,5,0,55,50,55,G2,usage rights,Scope02,20,verified,ResearchOffice,35,stale,0
+30,5,0,55,50,55,G3,independent oversight,Observer02,45,verified,Methods,10,,1
+30,5,0,55,50,55,G4,resource estimate,Cost02,45,verified,Finance,10,,1
+30,5,0,55,50,55,G5,accessibility,Access02,25,verified,Design,30,,1
+30,5,0,55,50,55,G6,stop procedure,Hold02,45,verified,Operations,10,,1
+30,5,0,57,52,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+30,5,0,57,52,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,stale,0
+30,5,0,57,52,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+30,5,0,57,52,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+30,5,0,57,52,57,G5,accessibility,Access02,25,verified,Design,32,stale,0
+30,5,0,57,52,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+30,5,0,80,75,80,G1,technical replay,Rebuild02,45,verified,Engineering,35,stale,0
+30,5,0,80,75,80,G2,usage rights,Scope02,20,verified,ResearchOffice,60,stale,0
+30,5,0,80,75,80,G3,independent oversight,Observer02,45,verified,Methods,35,stale,0
+30,5,0,80,75,80,G4,resource estimate,Cost02,45,verified,Finance,35,stale,0
+30,5,0,80,75,80,G5,accessibility,Access02,25,verified,Design,55,stale,0
+30,5,0,80,75,80,G6,stop procedure,Hold02,45,verified,Operations,35,stale,0
+30,5,7,15,10,22,G1,technical replay,Rebuild01,0,verified,Engineering,22,,1
+30,5,7,15,10,22,G2,usage rights,,0,pending,ResearchOffice,22,no record / pending,0
+30,5,7,15,10,22,G3,independent oversight,Observer01,5,verified,Methods,17,,1
+30,5,7,15,10,22,G4,resource estimate,Cost01,7,verified,Finance,15,,1
+30,5,7,15,10,22,G5,accessibility,Access01,10,failed,Design,12,failed,0
+30,5,7,15,10,22,G6,stop procedure,,,,,,absent,0
+30,5,7,25,20,32,G1,technical replay,Rebuild01,0,verified,Engineering,32,stale,0
+30,5,7,25,20,32,G2,usage rights,Scope02,20,verified,ResearchOffice,12,,1
+30,5,7,25,20,32,G3,independent oversight,Observer01,5,verified,Methods,27,,1
+30,5,7,25,20,32,G4,resource estimate,Cost01,7,verified,Finance,25,,1
+30,5,7,25,20,32,G5,accessibility,Access01,10,failed,Design,22,failed,0
+30,5,7,25,20,32,G6,stop procedure,Hold01,15,verified,Operations,17,,1
+30,5,7,29,24,36,G1,technical replay,Rebuild01,0,verified,Engineering,36,stale,0
+30,5,7,29,24,36,G2,usage rights,Scope02,20,verified,ResearchOffice,16,,1
+30,5,7,29,24,36,G3,independent oversight,Observer01,5,verified,Methods,31,stale,0
+30,5,7,29,24,36,G4,resource estimate,Cost01,7,verified,Finance,29,,1
+30,5,7,29,24,36,G5,accessibility,Access01,10,failed,Design,26,failed,0
+30,5,7,29,24,36,G6,stop procedure,Hold01,15,verified,Operations,21,,1
+30,5,7,30,25,37,G1,technical replay,Rebuild01,0,verified,Engineering,37,stale,0
+30,5,7,30,25,37,G2,usage rights,Scope02,20,verified,ResearchOffice,17,,1
+30,5,7,30,25,37,G3,independent oversight,Observer01,5,verified,Methods,32,stale,0
+30,5,7,30,25,37,G4,resource estimate,Cost01,7,verified,Finance,30,,1
+30,5,7,30,25,37,G5,accessibility,Access02,25,verified,Design,12,,1
+30,5,7,30,25,37,G6,stop procedure,Hold01,15,verified,Operations,22,,1
+30,5,7,31,26,38,G1,technical replay,Rebuild01,0,verified,Engineering,38,stale,0
+30,5,7,31,26,38,G2,usage rights,Scope02,20,verified,ResearchOffice,18,,1
+30,5,7,31,26,38,G3,independent oversight,Observer01,5,verified,Methods,33,stale,0
+30,5,7,31,26,38,G4,resource estimate,Cost01,7,verified,Finance,31,stale,0
+30,5,7,31,26,38,G5,accessibility,Access02,25,verified,Design,13,,1
+30,5,7,31,26,38,G6,stop procedure,Hold01,15,verified,Operations,23,,1
+30,5,7,43,38,50,G1,technical replay,Rebuild01,0,verified,Engineering,50,stale,0
+30,5,7,43,38,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+30,5,7,43,38,50,G3,independent oversight,Observer01,5,verified,Methods,45,stale,0
+30,5,7,43,38,50,G4,resource estimate,Cost01,7,verified,Finance,43,stale,0
+30,5,7,43,38,50,G5,accessibility,Access02,25,verified,Design,25,,1
+30,5,7,43,38,50,G6,stop procedure,Hold01,15,verified,Operations,35,stale,0
+30,5,7,45,40,52,G1,technical replay,Rebuild01,0,verified,Engineering,52,stale,0
+30,5,7,45,40,52,G2,usage rights,Scope02,20,verified,ResearchOffice,32,stale,0
+30,5,7,45,40,52,G3,independent oversight,Observer01,5,verified,Methods,47,stale,0
+30,5,7,45,40,52,G4,resource estimate,Cost01,7,verified,Finance,45,stale,0
+30,5,7,45,40,52,G5,accessibility,Access02,25,verified,Design,27,,1
+30,5,7,45,40,52,G6,stop procedure,Hold01,15,verified,Operations,37,stale,0
+30,5,7,50,45,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+30,5,7,50,45,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,stale,0
+30,5,7,50,45,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+30,5,7,50,45,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+30,5,7,50,45,57,G5,accessibility,Access02,25,verified,Design,32,stale,0
+30,5,7,50,45,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+30,5,7,55,50,62,G1,technical replay,Rebuild02,45,verified,Engineering,17,,1
+30,5,7,55,50,62,G2,usage rights,Scope02,20,verified,ResearchOffice,42,stale,0
+30,5,7,55,50,62,G3,independent oversight,Observer02,45,verified,Methods,17,,1
+30,5,7,55,50,62,G4,resource estimate,Cost02,45,verified,Finance,17,,1
+30,5,7,55,50,62,G5,accessibility,Access02,25,verified,Design,37,stale,0
+30,5,7,55,50,62,G6,stop procedure,Hold02,45,verified,Operations,17,,1
+30,5,7,57,52,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+30,5,7,57,52,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,stale,0
+30,5,7,57,52,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+30,5,7,57,52,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+30,5,7,57,52,64,G5,accessibility,Access02,25,verified,Design,39,stale,0
+30,5,7,57,52,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+30,5,7,80,75,87,G1,technical replay,Rebuild02,45,verified,Engineering,42,stale,0
+30,5,7,80,75,87,G2,usage rights,Scope02,20,verified,ResearchOffice,67,stale,0
+30,5,7,80,75,87,G3,independent oversight,Observer02,45,verified,Methods,42,stale,0
+30,5,7,80,75,87,G4,resource estimate,Cost02,45,verified,Finance,42,stale,0
+30,5,7,80,75,87,G5,accessibility,Access02,25,verified,Design,62,stale,0
+30,5,7,80,75,87,G6,stop procedure,Hold02,45,verified,Operations,42,stale,0
+30,5,14,15,10,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+30,5,14,15,10,29,G2,usage rights,,0,pending,ResearchOffice,29,no record / pending,0
+30,5,14,15,10,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+30,5,14,15,10,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+30,5,14,15,10,29,G5,accessibility,Access01,10,failed,Design,19,failed,0
+30,5,14,15,10,29,G6,stop procedure,,,,,,absent,0
+30,5,14,25,20,39,G1,technical replay,Rebuild01,0,verified,Engineering,39,stale,0
+30,5,14,25,20,39,G2,usage rights,Scope02,20,verified,ResearchOffice,19,,1
+30,5,14,25,20,39,G3,independent oversight,Observer01,5,verified,Methods,34,stale,0
+30,5,14,25,20,39,G4,resource estimate,Cost01,7,verified,Finance,32,stale,0
+30,5,14,25,20,39,G5,accessibility,Access01,10,failed,Design,29,failed,0
+30,5,14,25,20,39,G6,stop procedure,Hold01,15,verified,Operations,24,,1
+30,5,14,29,24,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,stale,0
+30,5,14,29,24,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+30,5,14,29,24,43,G3,independent oversight,Observer01,5,verified,Methods,38,stale,0
+30,5,14,29,24,43,G4,resource estimate,Cost01,7,verified,Finance,36,stale,0
+30,5,14,29,24,43,G5,accessibility,Access01,10,failed,Design,33,failed / stale,0
+30,5,14,29,24,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+30,5,14,30,25,44,G1,technical replay,Rebuild01,0,verified,Engineering,44,stale,0
+30,5,14,30,25,44,G2,usage rights,Scope02,20,verified,ResearchOffice,24,,1
+30,5,14,30,25,44,G3,independent oversight,Observer01,5,verified,Methods,39,stale,0
+30,5,14,30,25,44,G4,resource estimate,Cost01,7,verified,Finance,37,stale,0
+30,5,14,30,25,44,G5,accessibility,Access02,25,verified,Design,19,,1
+30,5,14,30,25,44,G6,stop procedure,Hold01,15,verified,Operations,29,,1
+30,5,14,31,26,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,stale,0
+30,5,14,31,26,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+30,5,14,31,26,45,G3,independent oversight,Observer01,5,verified,Methods,40,stale,0
+30,5,14,31,26,45,G4,resource estimate,Cost01,7,verified,Finance,38,stale,0
+30,5,14,31,26,45,G5,accessibility,Access02,25,verified,Design,20,,1
+30,5,14,31,26,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+30,5,14,43,38,57,G1,technical replay,Rebuild01,0,verified,Engineering,57,stale,0
+30,5,14,43,38,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,stale,0
+30,5,14,43,38,57,G3,independent oversight,Observer01,5,verified,Methods,52,stale,0
+30,5,14,43,38,57,G4,resource estimate,Cost01,7,verified,Finance,50,stale,0
+30,5,14,43,38,57,G5,accessibility,Access02,25,verified,Design,32,stale,0
+30,5,14,43,38,57,G6,stop procedure,Hold01,15,verified,Operations,42,stale,0
+30,5,14,45,40,59,G1,technical replay,Rebuild01,0,verified,Engineering,59,stale,0
+30,5,14,45,40,59,G2,usage rights,Scope02,20,verified,ResearchOffice,39,stale,0
+30,5,14,45,40,59,G3,independent oversight,Observer01,5,verified,Methods,54,stale,0
+30,5,14,45,40,59,G4,resource estimate,Cost01,7,verified,Finance,52,stale,0
+30,5,14,45,40,59,G5,accessibility,Access02,25,verified,Design,34,stale,0
+30,5,14,45,40,59,G6,stop procedure,Hold01,15,verified,Operations,44,stale,0
+30,5,14,50,45,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+30,5,14,50,45,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,stale,0
+30,5,14,50,45,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+30,5,14,50,45,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+30,5,14,50,45,64,G5,accessibility,Access02,25,verified,Design,39,stale,0
+30,5,14,50,45,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+30,5,14,55,50,69,G1,technical replay,Rebuild02,45,verified,Engineering,24,,1
+30,5,14,55,50,69,G2,usage rights,Scope02,20,verified,ResearchOffice,49,stale,0
+30,5,14,55,50,69,G3,independent oversight,Observer02,45,verified,Methods,24,,1
+30,5,14,55,50,69,G4,resource estimate,Cost02,45,verified,Finance,24,,1
+30,5,14,55,50,69,G5,accessibility,Access02,25,verified,Design,44,stale,0
+30,5,14,55,50,69,G6,stop procedure,Hold02,45,verified,Operations,24,,1
+30,5,14,57,52,71,G1,technical replay,Rebuild02,45,verified,Engineering,26,,1
+30,5,14,57,52,71,G2,usage rights,Scope02,20,verified,ResearchOffice,51,stale,0
+30,5,14,57,52,71,G3,independent oversight,Observer02,45,verified,Methods,26,,1
+30,5,14,57,52,71,G4,resource estimate,Cost02,45,verified,Finance,26,,1
+30,5,14,57,52,71,G5,accessibility,Access02,25,verified,Design,46,stale,0
+30,5,14,57,52,71,G6,stop procedure,Hold02,45,verified,Operations,26,,1
+30,5,14,80,75,94,G1,technical replay,Rebuild02,45,verified,Engineering,49,stale,0
+30,5,14,80,75,94,G2,usage rights,Scope02,20,verified,ResearchOffice,74,stale,0
+30,5,14,80,75,94,G3,independent oversight,Observer02,45,verified,Methods,49,stale,0
+30,5,14,80,75,94,G4,resource estimate,Cost02,45,verified,Finance,49,stale,0
+30,5,14,80,75,94,G5,accessibility,Access02,25,verified,Design,69,stale,0
+30,5,14,80,75,94,G6,stop procedure,Hold02,45,verified,Operations,49,stale,0
+30,10,0,15,5,15,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+30,10,0,15,5,15,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+30,10,0,15,5,15,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+30,10,0,15,5,15,G4,resource estimate,,,,,,absent,0
+30,10,0,15,5,15,G5,accessibility,,,,,,absent,0
+30,10,0,15,5,15,G6,stop procedure,,,,,,absent,0
+30,10,0,25,15,25,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+30,10,0,25,15,25,G2,usage rights,,0,pending,ResearchOffice,25,no record / pending,0
+30,10,0,25,15,25,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+30,10,0,25,15,25,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+30,10,0,25,15,25,G5,accessibility,Access01,10,failed,Design,15,failed,0
+30,10,0,25,15,25,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+30,10,0,29,19,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+30,10,0,29,19,29,G2,usage rights,,0,pending,ResearchOffice,29,no record / pending,0
+30,10,0,29,19,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+30,10,0,29,19,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+30,10,0,29,19,29,G5,accessibility,Access01,10,failed,Design,19,failed,0
+30,10,0,29,19,29,G6,stop procedure,Hold01,15,verified,Operations,14,,1
+30,10,0,30,20,30,G1,technical replay,Rebuild01,0,verified,Engineering,30,,1
+30,10,0,30,20,30,G2,usage rights,Scope02,20,verified,ResearchOffice,10,,1
+30,10,0,30,20,30,G3,independent oversight,Observer01,5,verified,Methods,25,,1
+30,10,0,30,20,30,G4,resource estimate,Cost01,7,verified,Finance,23,,1
+30,10,0,30,20,30,G5,accessibility,Access01,10,failed,Design,20,failed,0
+30,10,0,30,20,30,G6,stop procedure,Hold01,15,verified,Operations,15,,1
+30,10,0,31,21,31,G1,technical replay,Rebuild01,0,verified,Engineering,31,stale,0
+30,10,0,31,21,31,G2,usage rights,Scope02,20,verified,ResearchOffice,11,,1
+30,10,0,31,21,31,G3,independent oversight,Observer01,5,verified,Methods,26,,1
+30,10,0,31,21,31,G4,resource estimate,Cost01,7,verified,Finance,24,,1
+30,10,0,31,21,31,G5,accessibility,Access01,10,failed,Design,21,failed,0
+30,10,0,31,21,31,G6,stop procedure,Hold01,15,verified,Operations,16,,1
+30,10,0,43,33,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,stale,0
+30,10,0,43,33,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+30,10,0,43,33,43,G3,independent oversight,Observer01,5,verified,Methods,38,stale,0
+30,10,0,43,33,43,G4,resource estimate,Cost01,7,verified,Finance,36,stale,0
+30,10,0,43,33,43,G5,accessibility,Access02,25,verified,Design,18,,1
+30,10,0,43,33,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+30,10,0,45,35,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,stale,0
+30,10,0,45,35,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+30,10,0,45,35,45,G3,independent oversight,Observer01,5,verified,Methods,40,stale,0
+30,10,0,45,35,45,G4,resource estimate,Cost01,7,verified,Finance,38,stale,0
+30,10,0,45,35,45,G5,accessibility,Access02,25,verified,Design,20,,1
+30,10,0,45,35,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+30,10,0,50,40,50,G1,technical replay,Rebuild01,0,verified,Engineering,50,stale,0
+30,10,0,50,40,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+30,10,0,50,40,50,G3,independent oversight,Observer01,5,verified,Methods,45,stale,0
+30,10,0,50,40,50,G4,resource estimate,Cost01,7,verified,Finance,43,stale,0
+30,10,0,50,40,50,G5,accessibility,Access02,25,verified,Design,25,,1
+30,10,0,50,40,50,G6,stop procedure,Hold01,15,verified,Operations,35,stale,0
+30,10,0,55,45,55,G1,technical replay,Rebuild02,45,verified,Engineering,10,,1
+30,10,0,55,45,55,G2,usage rights,Scope02,20,verified,ResearchOffice,35,stale,0
+30,10,0,55,45,55,G3,independent oversight,Observer02,45,verified,Methods,10,,1
+30,10,0,55,45,55,G4,resource estimate,Cost02,45,verified,Finance,10,,1
+30,10,0,55,45,55,G5,accessibility,Access02,25,verified,Design,30,,1
+30,10,0,55,45,55,G6,stop procedure,Hold02,45,verified,Operations,10,,1
+30,10,0,57,47,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+30,10,0,57,47,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,stale,0
+30,10,0,57,47,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+30,10,0,57,47,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+30,10,0,57,47,57,G5,accessibility,Access02,25,verified,Design,32,stale,0
+30,10,0,57,47,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+30,10,0,80,70,80,G1,technical replay,Rebuild02,45,verified,Engineering,35,stale,0
+30,10,0,80,70,80,G2,usage rights,Scope02,20,verified,ResearchOffice,60,stale,0
+30,10,0,80,70,80,G3,independent oversight,Observer02,45,verified,Methods,35,stale,0
+30,10,0,80,70,80,G4,resource estimate,Cost02,45,verified,Finance,35,stale,0
+30,10,0,80,70,80,G5,accessibility,Access02,25,verified,Design,55,stale,0
+30,10,0,80,70,80,G6,stop procedure,Hold02,45,verified,Operations,35,stale,0
+30,10,7,15,5,22,G1,technical replay,Rebuild01,0,verified,Engineering,22,,1
+30,10,7,15,5,22,G2,usage rights,,0,pending,ResearchOffice,22,no record / pending,0
+30,10,7,15,5,22,G3,independent oversight,Observer01,5,verified,Methods,17,,1
+30,10,7,15,5,22,G4,resource estimate,,,,,,absent,0
+30,10,7,15,5,22,G5,accessibility,,,,,,absent,0
+30,10,7,15,5,22,G6,stop procedure,,,,,,absent,0
+30,10,7,25,15,32,G1,technical replay,Rebuild01,0,verified,Engineering,32,stale,0
+30,10,7,25,15,32,G2,usage rights,,0,pending,ResearchOffice,32,no record / pending / stale,0
+30,10,7,25,15,32,G3,independent oversight,Observer01,5,verified,Methods,27,,1
+30,10,7,25,15,32,G4,resource estimate,Cost01,7,verified,Finance,25,,1
+30,10,7,25,15,32,G5,accessibility,Access01,10,failed,Design,22,failed,0
+30,10,7,25,15,32,G6,stop procedure,Hold01,15,verified,Operations,17,,1
+30,10,7,29,19,36,G1,technical replay,Rebuild01,0,verified,Engineering,36,stale,0
+30,10,7,29,19,36,G2,usage rights,,0,pending,ResearchOffice,36,no record / pending / stale,0
+30,10,7,29,19,36,G3,independent oversight,Observer01,5,verified,Methods,31,stale,0
+30,10,7,29,19,36,G4,resource estimate,Cost01,7,verified,Finance,29,,1
+30,10,7,29,19,36,G5,accessibility,Access01,10,failed,Design,26,failed,0
+30,10,7,29,19,36,G6,stop procedure,Hold01,15,verified,Operations,21,,1
+30,10,7,30,20,37,G1,technical replay,Rebuild01,0,verified,Engineering,37,stale,0
+30,10,7,30,20,37,G2,usage rights,Scope02,20,verified,ResearchOffice,17,,1
+30,10,7,30,20,37,G3,independent oversight,Observer01,5,verified,Methods,32,stale,0
+30,10,7,30,20,37,G4,resource estimate,Cost01,7,verified,Finance,30,,1
+30,10,7,30,20,37,G5,accessibility,Access01,10,failed,Design,27,failed,0
+30,10,7,30,20,37,G6,stop procedure,Hold01,15,verified,Operations,22,,1
+30,10,7,31,21,38,G1,technical replay,Rebuild01,0,verified,Engineering,38,stale,0
+30,10,7,31,21,38,G2,usage rights,Scope02,20,verified,ResearchOffice,18,,1
+30,10,7,31,21,38,G3,independent oversight,Observer01,5,verified,Methods,33,stale,0
+30,10,7,31,21,38,G4,resource estimate,Cost01,7,verified,Finance,31,stale,0
+30,10,7,31,21,38,G5,accessibility,Access01,10,failed,Design,28,failed,0
+30,10,7,31,21,38,G6,stop procedure,Hold01,15,verified,Operations,23,,1
+30,10,7,43,33,50,G1,technical replay,Rebuild01,0,verified,Engineering,50,stale,0
+30,10,7,43,33,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+30,10,7,43,33,50,G3,independent oversight,Observer01,5,verified,Methods,45,stale,0
+30,10,7,43,33,50,G4,resource estimate,Cost01,7,verified,Finance,43,stale,0
+30,10,7,43,33,50,G5,accessibility,Access02,25,verified,Design,25,,1
+30,10,7,43,33,50,G6,stop procedure,Hold01,15,verified,Operations,35,stale,0
+30,10,7,45,35,52,G1,technical replay,Rebuild01,0,verified,Engineering,52,stale,0
+30,10,7,45,35,52,G2,usage rights,Scope02,20,verified,ResearchOffice,32,stale,0
+30,10,7,45,35,52,G3,independent oversight,Observer01,5,verified,Methods,47,stale,0
+30,10,7,45,35,52,G4,resource estimate,Cost01,7,verified,Finance,45,stale,0
+30,10,7,45,35,52,G5,accessibility,Access02,25,verified,Design,27,,1
+30,10,7,45,35,52,G6,stop procedure,Hold01,15,verified,Operations,37,stale,0
+30,10,7,50,40,57,G1,technical replay,Rebuild01,0,verified,Engineering,57,stale,0
+30,10,7,50,40,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,stale,0
+30,10,7,50,40,57,G3,independent oversight,Observer01,5,verified,Methods,52,stale,0
+30,10,7,50,40,57,G4,resource estimate,Cost01,7,verified,Finance,50,stale,0
+30,10,7,50,40,57,G5,accessibility,Access02,25,verified,Design,32,stale,0
+30,10,7,50,40,57,G6,stop procedure,Hold01,15,verified,Operations,42,stale,0
+30,10,7,55,45,62,G1,technical replay,Rebuild02,45,verified,Engineering,17,,1
+30,10,7,55,45,62,G2,usage rights,Scope02,20,verified,ResearchOffice,42,stale,0
+30,10,7,55,45,62,G3,independent oversight,Observer02,45,verified,Methods,17,,1
+30,10,7,55,45,62,G4,resource estimate,Cost02,45,verified,Finance,17,,1
+30,10,7,55,45,62,G5,accessibility,Access02,25,verified,Design,37,stale,0
+30,10,7,55,45,62,G6,stop procedure,Hold02,45,verified,Operations,17,,1
+30,10,7,57,47,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+30,10,7,57,47,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,stale,0
+30,10,7,57,47,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+30,10,7,57,47,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+30,10,7,57,47,64,G5,accessibility,Access02,25,verified,Design,39,stale,0
+30,10,7,57,47,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+30,10,7,80,70,87,G1,technical replay,Rebuild02,45,verified,Engineering,42,stale,0
+30,10,7,80,70,87,G2,usage rights,Scope02,20,verified,ResearchOffice,67,stale,0
+30,10,7,80,70,87,G3,independent oversight,Observer02,45,verified,Methods,42,stale,0
+30,10,7,80,70,87,G4,resource estimate,Cost02,45,verified,Finance,42,stale,0
+30,10,7,80,70,87,G5,accessibility,Access02,25,verified,Design,62,stale,0
+30,10,7,80,70,87,G6,stop procedure,Hold02,45,verified,Operations,42,stale,0
+30,10,14,15,5,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+30,10,14,15,5,29,G2,usage rights,,0,pending,ResearchOffice,29,no record / pending,0
+30,10,14,15,5,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+30,10,14,15,5,29,G4,resource estimate,,,,,,absent,0
+30,10,14,15,5,29,G5,accessibility,,,,,,absent,0
+30,10,14,15,5,29,G6,stop procedure,,,,,,absent,0
+30,10,14,25,15,39,G1,technical replay,Rebuild01,0,verified,Engineering,39,stale,0
+30,10,14,25,15,39,G2,usage rights,,0,pending,ResearchOffice,39,no record / pending / stale,0
+30,10,14,25,15,39,G3,independent oversight,Observer01,5,verified,Methods,34,stale,0
+30,10,14,25,15,39,G4,resource estimate,Cost01,7,verified,Finance,32,stale,0
+30,10,14,25,15,39,G5,accessibility,Access01,10,failed,Design,29,failed,0
+30,10,14,25,15,39,G6,stop procedure,Hold01,15,verified,Operations,24,,1
+30,10,14,29,19,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,stale,0
+30,10,14,29,19,43,G2,usage rights,,0,pending,ResearchOffice,43,no record / pending / stale,0
+30,10,14,29,19,43,G3,independent oversight,Observer01,5,verified,Methods,38,stale,0
+30,10,14,29,19,43,G4,resource estimate,Cost01,7,verified,Finance,36,stale,0
+30,10,14,29,19,43,G5,accessibility,Access01,10,failed,Design,33,failed / stale,0
+30,10,14,29,19,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+30,10,14,30,20,44,G1,technical replay,Rebuild01,0,verified,Engineering,44,stale,0
+30,10,14,30,20,44,G2,usage rights,Scope02,20,verified,ResearchOffice,24,,1
+30,10,14,30,20,44,G3,independent oversight,Observer01,5,verified,Methods,39,stale,0
+30,10,14,30,20,44,G4,resource estimate,Cost01,7,verified,Finance,37,stale,0
+30,10,14,30,20,44,G5,accessibility,Access01,10,failed,Design,34,failed / stale,0
+30,10,14,30,20,44,G6,stop procedure,Hold01,15,verified,Operations,29,,1
+30,10,14,31,21,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,stale,0
+30,10,14,31,21,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+30,10,14,31,21,45,G3,independent oversight,Observer01,5,verified,Methods,40,stale,0
+30,10,14,31,21,45,G4,resource estimate,Cost01,7,verified,Finance,38,stale,0
+30,10,14,31,21,45,G5,accessibility,Access01,10,failed,Design,35,failed / stale,0
+30,10,14,31,21,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+30,10,14,43,33,57,G1,technical replay,Rebuild01,0,verified,Engineering,57,stale,0
+30,10,14,43,33,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,stale,0
+30,10,14,43,33,57,G3,independent oversight,Observer01,5,verified,Methods,52,stale,0
+30,10,14,43,33,57,G4,resource estimate,Cost01,7,verified,Finance,50,stale,0
+30,10,14,43,33,57,G5,accessibility,Access02,25,verified,Design,32,stale,0
+30,10,14,43,33,57,G6,stop procedure,Hold01,15,verified,Operations,42,stale,0
+30,10,14,45,35,59,G1,technical replay,Rebuild01,0,verified,Engineering,59,stale,0
+30,10,14,45,35,59,G2,usage rights,Scope02,20,verified,ResearchOffice,39,stale,0
+30,10,14,45,35,59,G3,independent oversight,Observer01,5,verified,Methods,54,stale,0
+30,10,14,45,35,59,G4,resource estimate,Cost01,7,verified,Finance,52,stale,0
+30,10,14,45,35,59,G5,accessibility,Access02,25,verified,Design,34,stale,0
+30,10,14,45,35,59,G6,stop procedure,Hold01,15,verified,Operations,44,stale,0
+30,10,14,50,40,64,G1,technical replay,Rebuild01,0,verified,Engineering,64,stale,0
+30,10,14,50,40,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,stale,0
+30,10,14,50,40,64,G3,independent oversight,Observer01,5,verified,Methods,59,stale,0
+30,10,14,50,40,64,G4,resource estimate,Cost01,7,verified,Finance,57,stale,0
+30,10,14,50,40,64,G5,accessibility,Access02,25,verified,Design,39,stale,0
+30,10,14,50,40,64,G6,stop procedure,Hold01,15,verified,Operations,49,stale,0
+30,10,14,55,45,69,G1,technical replay,Rebuild02,45,verified,Engineering,24,,1
+30,10,14,55,45,69,G2,usage rights,Scope02,20,verified,ResearchOffice,49,stale,0
+30,10,14,55,45,69,G3,independent oversight,Observer02,45,verified,Methods,24,,1
+30,10,14,55,45,69,G4,resource estimate,Cost02,45,verified,Finance,24,,1
+30,10,14,55,45,69,G5,accessibility,Access02,25,verified,Design,44,stale,0
+30,10,14,55,45,69,G6,stop procedure,Hold02,45,verified,Operations,24,,1
+30,10,14,57,47,71,G1,technical replay,Rebuild02,45,verified,Engineering,26,,1
+30,10,14,57,47,71,G2,usage rights,Scope02,20,verified,ResearchOffice,51,stale,0
+30,10,14,57,47,71,G3,independent oversight,Observer02,45,verified,Methods,26,,1
+30,10,14,57,47,71,G4,resource estimate,Cost02,45,verified,Finance,26,,1
+30,10,14,57,47,71,G5,accessibility,Access02,25,verified,Design,46,stale,0
+30,10,14,57,47,71,G6,stop procedure,Hold02,45,verified,Operations,26,,1
+30,10,14,80,70,94,G1,technical replay,Rebuild02,45,verified,Engineering,49,stale,0
+30,10,14,80,70,94,G2,usage rights,Scope02,20,verified,ResearchOffice,74,stale,0
+30,10,14,80,70,94,G3,independent oversight,Observer02,45,verified,Methods,49,stale,0
+30,10,14,80,70,94,G4,resource estimate,Cost02,45,verified,Finance,49,stale,0
+30,10,14,80,70,94,G5,accessibility,Access02,25,verified,Design,69,stale,0
+30,10,14,80,70,94,G6,stop procedure,Hold02,45,verified,Operations,49,stale,0
+60,0,0,15,15,15,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+60,0,0,15,15,15,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+60,0,0,15,15,15,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+60,0,0,15,15,15,G4,resource estimate,Cost01,7,verified,Finance,8,,1
+60,0,0,15,15,15,G5,accessibility,Access01,10,failed,Design,5,failed,0
+60,0,0,15,15,15,G6,stop procedure,Hold01,15,verified,Operations,0,,1
+60,0,0,25,25,25,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+60,0,0,25,25,25,G2,usage rights,Scope02,20,verified,ResearchOffice,5,,1
+60,0,0,25,25,25,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+60,0,0,25,25,25,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+60,0,0,25,25,25,G5,accessibility,Access02,25,verified,Design,0,,1
+60,0,0,25,25,25,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+60,0,0,29,29,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+60,0,0,29,29,29,G2,usage rights,Scope02,20,verified,ResearchOffice,9,,1
+60,0,0,29,29,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+60,0,0,29,29,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+60,0,0,29,29,29,G5,accessibility,Access02,25,verified,Design,4,,1
+60,0,0,29,29,29,G6,stop procedure,Hold01,15,verified,Operations,14,,1
+60,0,0,30,30,30,G1,technical replay,Rebuild01,0,verified,Engineering,30,,1
+60,0,0,30,30,30,G2,usage rights,Scope02,20,verified,ResearchOffice,10,,1
+60,0,0,30,30,30,G3,independent oversight,Observer01,5,verified,Methods,25,,1
+60,0,0,30,30,30,G4,resource estimate,Cost01,7,verified,Finance,23,,1
+60,0,0,30,30,30,G5,accessibility,Access02,25,verified,Design,5,,1
+60,0,0,30,30,30,G6,stop procedure,Hold01,15,verified,Operations,15,,1
+60,0,0,31,31,31,G1,technical replay,Rebuild01,0,verified,Engineering,31,,1
+60,0,0,31,31,31,G2,usage rights,Scope02,20,verified,ResearchOffice,11,,1
+60,0,0,31,31,31,G3,independent oversight,Observer01,5,verified,Methods,26,,1
+60,0,0,31,31,31,G4,resource estimate,Cost01,7,verified,Finance,24,,1
+60,0,0,31,31,31,G5,accessibility,Access02,25,verified,Design,6,,1
+60,0,0,31,31,31,G6,stop procedure,Hold01,15,verified,Operations,16,,1
+60,0,0,43,43,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,,1
+60,0,0,43,43,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+60,0,0,43,43,43,G3,independent oversight,Observer01,5,verified,Methods,38,,1
+60,0,0,43,43,43,G4,resource estimate,Cost01,7,verified,Finance,36,,1
+60,0,0,43,43,43,G5,accessibility,Access02,25,verified,Design,18,,1
+60,0,0,43,43,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+60,0,0,45,45,45,G1,technical replay,Rebuild02,45,verified,Engineering,0,,1
+60,0,0,45,45,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+60,0,0,45,45,45,G3,independent oversight,Observer02,45,verified,Methods,0,,1
+60,0,0,45,45,45,G4,resource estimate,Cost02,45,verified,Finance,0,,1
+60,0,0,45,45,45,G5,accessibility,Access02,25,verified,Design,20,,1
+60,0,0,45,45,45,G6,stop procedure,Hold02,45,verified,Operations,0,,1
+60,0,0,50,50,50,G1,technical replay,Rebuild02,45,verified,Engineering,5,,1
+60,0,0,50,50,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+60,0,0,50,50,50,G3,independent oversight,Observer02,45,verified,Methods,5,,1
+60,0,0,50,50,50,G4,resource estimate,Cost02,45,verified,Finance,5,,1
+60,0,0,50,50,50,G5,accessibility,Access02,25,verified,Design,25,,1
+60,0,0,50,50,50,G6,stop procedure,Hold02,45,verified,Operations,5,,1
+60,0,0,55,55,55,G1,technical replay,Rebuild02,45,verified,Engineering,10,,1
+60,0,0,55,55,55,G2,usage rights,Scope02,20,verified,ResearchOffice,35,,1
+60,0,0,55,55,55,G3,independent oversight,Observer02,45,verified,Methods,10,,1
+60,0,0,55,55,55,G4,resource estimate,Cost02,45,verified,Finance,10,,1
+60,0,0,55,55,55,G5,accessibility,Access02,25,verified,Design,30,,1
+60,0,0,55,55,55,G6,stop procedure,Hold02,45,verified,Operations,10,,1
+60,0,0,57,57,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+60,0,0,57,57,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,,1
+60,0,0,57,57,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+60,0,0,57,57,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+60,0,0,57,57,57,G5,accessibility,Access02,25,verified,Design,32,,1
+60,0,0,57,57,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+60,0,0,80,80,80,G1,technical replay,Rebuild02,45,verified,Engineering,35,,1
+60,0,0,80,80,80,G2,usage rights,Scope02,20,verified,ResearchOffice,60,,1
+60,0,0,80,80,80,G3,independent oversight,Observer02,45,verified,Methods,35,,1
+60,0,0,80,80,80,G4,resource estimate,Cost02,45,verified,Finance,35,,1
+60,0,0,80,80,80,G5,accessibility,Access02,25,verified,Design,55,,1
+60,0,0,80,80,80,G6,stop procedure,Hold02,45,verified,Operations,35,,1
+60,0,7,15,15,22,G1,technical replay,Rebuild01,0,verified,Engineering,22,,1
+60,0,7,15,15,22,G2,usage rights,,0,pending,ResearchOffice,22,no record / pending,0
+60,0,7,15,15,22,G3,independent oversight,Observer01,5,verified,Methods,17,,1
+60,0,7,15,15,22,G4,resource estimate,Cost01,7,verified,Finance,15,,1
+60,0,7,15,15,22,G5,accessibility,Access01,10,failed,Design,12,failed,0
+60,0,7,15,15,22,G6,stop procedure,Hold01,15,verified,Operations,7,,1
+60,0,7,25,25,32,G1,technical replay,Rebuild01,0,verified,Engineering,32,,1
+60,0,7,25,25,32,G2,usage rights,Scope02,20,verified,ResearchOffice,12,,1
+60,0,7,25,25,32,G3,independent oversight,Observer01,5,verified,Methods,27,,1
+60,0,7,25,25,32,G4,resource estimate,Cost01,7,verified,Finance,25,,1
+60,0,7,25,25,32,G5,accessibility,Access02,25,verified,Design,7,,1
+60,0,7,25,25,32,G6,stop procedure,Hold01,15,verified,Operations,17,,1
+60,0,7,29,29,36,G1,technical replay,Rebuild01,0,verified,Engineering,36,,1
+60,0,7,29,29,36,G2,usage rights,Scope02,20,verified,ResearchOffice,16,,1
+60,0,7,29,29,36,G3,independent oversight,Observer01,5,verified,Methods,31,,1
+60,0,7,29,29,36,G4,resource estimate,Cost01,7,verified,Finance,29,,1
+60,0,7,29,29,36,G5,accessibility,Access02,25,verified,Design,11,,1
+60,0,7,29,29,36,G6,stop procedure,Hold01,15,verified,Operations,21,,1
+60,0,7,30,30,37,G1,technical replay,Rebuild01,0,verified,Engineering,37,,1
+60,0,7,30,30,37,G2,usage rights,Scope02,20,verified,ResearchOffice,17,,1
+60,0,7,30,30,37,G3,independent oversight,Observer01,5,verified,Methods,32,,1
+60,0,7,30,30,37,G4,resource estimate,Cost01,7,verified,Finance,30,,1
+60,0,7,30,30,37,G5,accessibility,Access02,25,verified,Design,12,,1
+60,0,7,30,30,37,G6,stop procedure,Hold01,15,verified,Operations,22,,1
+60,0,7,31,31,38,G1,technical replay,Rebuild01,0,verified,Engineering,38,,1
+60,0,7,31,31,38,G2,usage rights,Scope02,20,verified,ResearchOffice,18,,1
+60,0,7,31,31,38,G3,independent oversight,Observer01,5,verified,Methods,33,,1
+60,0,7,31,31,38,G4,resource estimate,Cost01,7,verified,Finance,31,,1
+60,0,7,31,31,38,G5,accessibility,Access02,25,verified,Design,13,,1
+60,0,7,31,31,38,G6,stop procedure,Hold01,15,verified,Operations,23,,1
+60,0,7,43,43,50,G1,technical replay,Rebuild01,0,verified,Engineering,50,,1
+60,0,7,43,43,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+60,0,7,43,43,50,G3,independent oversight,Observer01,5,verified,Methods,45,,1
+60,0,7,43,43,50,G4,resource estimate,Cost01,7,verified,Finance,43,,1
+60,0,7,43,43,50,G5,accessibility,Access02,25,verified,Design,25,,1
+60,0,7,43,43,50,G6,stop procedure,Hold01,15,verified,Operations,35,,1
+60,0,7,45,45,52,G1,technical replay,Rebuild02,45,verified,Engineering,7,,1
+60,0,7,45,45,52,G2,usage rights,Scope02,20,verified,ResearchOffice,32,,1
+60,0,7,45,45,52,G3,independent oversight,Observer02,45,verified,Methods,7,,1
+60,0,7,45,45,52,G4,resource estimate,Cost02,45,verified,Finance,7,,1
+60,0,7,45,45,52,G5,accessibility,Access02,25,verified,Design,27,,1
+60,0,7,45,45,52,G6,stop procedure,Hold02,45,verified,Operations,7,,1
+60,0,7,50,50,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+60,0,7,50,50,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,,1
+60,0,7,50,50,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+60,0,7,50,50,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+60,0,7,50,50,57,G5,accessibility,Access02,25,verified,Design,32,,1
+60,0,7,50,50,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+60,0,7,55,55,62,G1,technical replay,Rebuild02,45,verified,Engineering,17,,1
+60,0,7,55,55,62,G2,usage rights,Scope02,20,verified,ResearchOffice,42,,1
+60,0,7,55,55,62,G3,independent oversight,Observer02,45,verified,Methods,17,,1
+60,0,7,55,55,62,G4,resource estimate,Cost02,45,verified,Finance,17,,1
+60,0,7,55,55,62,G5,accessibility,Access02,25,verified,Design,37,,1
+60,0,7,55,55,62,G6,stop procedure,Hold02,45,verified,Operations,17,,1
+60,0,7,57,57,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+60,0,7,57,57,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,,1
+60,0,7,57,57,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+60,0,7,57,57,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+60,0,7,57,57,64,G5,accessibility,Access02,25,verified,Design,39,,1
+60,0,7,57,57,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+60,0,7,80,80,87,G1,technical replay,Rebuild02,45,verified,Engineering,42,,1
+60,0,7,80,80,87,G2,usage rights,Scope02,20,verified,ResearchOffice,67,stale,0
+60,0,7,80,80,87,G3,independent oversight,Observer02,45,verified,Methods,42,,1
+60,0,7,80,80,87,G4,resource estimate,Cost02,45,verified,Finance,42,,1
+60,0,7,80,80,87,G5,accessibility,Access02,25,verified,Design,62,stale,0
+60,0,7,80,80,87,G6,stop procedure,Hold02,45,verified,Operations,42,,1
+60,0,14,15,15,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+60,0,14,15,15,29,G2,usage rights,,0,pending,ResearchOffice,29,no record / pending,0
+60,0,14,15,15,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+60,0,14,15,15,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+60,0,14,15,15,29,G5,accessibility,Access01,10,failed,Design,19,failed,0
+60,0,14,15,15,29,G6,stop procedure,Hold01,15,verified,Operations,14,,1
+60,0,14,25,25,39,G1,technical replay,Rebuild01,0,verified,Engineering,39,,1
+60,0,14,25,25,39,G2,usage rights,Scope02,20,verified,ResearchOffice,19,,1
+60,0,14,25,25,39,G3,independent oversight,Observer01,5,verified,Methods,34,,1
+60,0,14,25,25,39,G4,resource estimate,Cost01,7,verified,Finance,32,,1
+60,0,14,25,25,39,G5,accessibility,Access02,25,verified,Design,14,,1
+60,0,14,25,25,39,G6,stop procedure,Hold01,15,verified,Operations,24,,1
+60,0,14,29,29,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,,1
+60,0,14,29,29,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+60,0,14,29,29,43,G3,independent oversight,Observer01,5,verified,Methods,38,,1
+60,0,14,29,29,43,G4,resource estimate,Cost01,7,verified,Finance,36,,1
+60,0,14,29,29,43,G5,accessibility,Access02,25,verified,Design,18,,1
+60,0,14,29,29,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+60,0,14,30,30,44,G1,technical replay,Rebuild01,0,verified,Engineering,44,,1
+60,0,14,30,30,44,G2,usage rights,Scope02,20,verified,ResearchOffice,24,,1
+60,0,14,30,30,44,G3,independent oversight,Observer01,5,verified,Methods,39,,1
+60,0,14,30,30,44,G4,resource estimate,Cost01,7,verified,Finance,37,,1
+60,0,14,30,30,44,G5,accessibility,Access02,25,verified,Design,19,,1
+60,0,14,30,30,44,G6,stop procedure,Hold01,15,verified,Operations,29,,1
+60,0,14,31,31,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,,1
+60,0,14,31,31,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+60,0,14,31,31,45,G3,independent oversight,Observer01,5,verified,Methods,40,,1
+60,0,14,31,31,45,G4,resource estimate,Cost01,7,verified,Finance,38,,1
+60,0,14,31,31,45,G5,accessibility,Access02,25,verified,Design,20,,1
+60,0,14,31,31,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+60,0,14,43,43,57,G1,technical replay,Rebuild01,0,verified,Engineering,57,,1
+60,0,14,43,43,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,,1
+60,0,14,43,43,57,G3,independent oversight,Observer01,5,verified,Methods,52,,1
+60,0,14,43,43,57,G4,resource estimate,Cost01,7,verified,Finance,50,,1
+60,0,14,43,43,57,G5,accessibility,Access02,25,verified,Design,32,,1
+60,0,14,43,43,57,G6,stop procedure,Hold01,15,verified,Operations,42,,1
+60,0,14,45,45,59,G1,technical replay,Rebuild02,45,verified,Engineering,14,,1
+60,0,14,45,45,59,G2,usage rights,Scope02,20,verified,ResearchOffice,39,,1
+60,0,14,45,45,59,G3,independent oversight,Observer02,45,verified,Methods,14,,1
+60,0,14,45,45,59,G4,resource estimate,Cost02,45,verified,Finance,14,,1
+60,0,14,45,45,59,G5,accessibility,Access02,25,verified,Design,34,,1
+60,0,14,45,45,59,G6,stop procedure,Hold02,45,verified,Operations,14,,1
+60,0,14,50,50,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+60,0,14,50,50,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,,1
+60,0,14,50,50,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+60,0,14,50,50,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+60,0,14,50,50,64,G5,accessibility,Access02,25,verified,Design,39,,1
+60,0,14,50,50,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+60,0,14,55,55,69,G1,technical replay,Rebuild02,45,verified,Engineering,24,,1
+60,0,14,55,55,69,G2,usage rights,Scope02,20,verified,ResearchOffice,49,,1
+60,0,14,55,55,69,G3,independent oversight,Observer02,45,verified,Methods,24,,1
+60,0,14,55,55,69,G4,resource estimate,Cost02,45,verified,Finance,24,,1
+60,0,14,55,55,69,G5,accessibility,Access02,25,verified,Design,44,,1
+60,0,14,55,55,69,G6,stop procedure,Hold02,45,verified,Operations,24,,1
+60,0,14,57,57,71,G1,technical replay,Rebuild02,45,verified,Engineering,26,,1
+60,0,14,57,57,71,G2,usage rights,Scope02,20,verified,ResearchOffice,51,,1
+60,0,14,57,57,71,G3,independent oversight,Observer02,45,verified,Methods,26,,1
+60,0,14,57,57,71,G4,resource estimate,Cost02,45,verified,Finance,26,,1
+60,0,14,57,57,71,G5,accessibility,Access02,25,verified,Design,46,,1
+60,0,14,57,57,71,G6,stop procedure,Hold02,45,verified,Operations,26,,1
+60,0,14,80,80,94,G1,technical replay,Rebuild02,45,verified,Engineering,49,,1
+60,0,14,80,80,94,G2,usage rights,Scope02,20,verified,ResearchOffice,74,stale,0
+60,0,14,80,80,94,G3,independent oversight,Observer02,45,verified,Methods,49,,1
+60,0,14,80,80,94,G4,resource estimate,Cost02,45,verified,Finance,49,,1
+60,0,14,80,80,94,G5,accessibility,Access02,25,verified,Design,69,stale,0
+60,0,14,80,80,94,G6,stop procedure,Hold02,45,verified,Operations,49,,1
+60,5,0,15,10,15,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+60,5,0,15,10,15,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+60,5,0,15,10,15,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+60,5,0,15,10,15,G4,resource estimate,Cost01,7,verified,Finance,8,,1
+60,5,0,15,10,15,G5,accessibility,Access01,10,failed,Design,5,failed,0
+60,5,0,15,10,15,G6,stop procedure,,,,,,absent,0
+60,5,0,25,20,25,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+60,5,0,25,20,25,G2,usage rights,Scope02,20,verified,ResearchOffice,5,,1
+60,5,0,25,20,25,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+60,5,0,25,20,25,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+60,5,0,25,20,25,G5,accessibility,Access01,10,failed,Design,15,failed,0
+60,5,0,25,20,25,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+60,5,0,29,24,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+60,5,0,29,24,29,G2,usage rights,Scope02,20,verified,ResearchOffice,9,,1
+60,5,0,29,24,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+60,5,0,29,24,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+60,5,0,29,24,29,G5,accessibility,Access01,10,failed,Design,19,failed,0
+60,5,0,29,24,29,G6,stop procedure,Hold01,15,verified,Operations,14,,1
+60,5,0,30,25,30,G1,technical replay,Rebuild01,0,verified,Engineering,30,,1
+60,5,0,30,25,30,G2,usage rights,Scope02,20,verified,ResearchOffice,10,,1
+60,5,0,30,25,30,G3,independent oversight,Observer01,5,verified,Methods,25,,1
+60,5,0,30,25,30,G4,resource estimate,Cost01,7,verified,Finance,23,,1
+60,5,0,30,25,30,G5,accessibility,Access02,25,verified,Design,5,,1
+60,5,0,30,25,30,G6,stop procedure,Hold01,15,verified,Operations,15,,1
+60,5,0,31,26,31,G1,technical replay,Rebuild01,0,verified,Engineering,31,,1
+60,5,0,31,26,31,G2,usage rights,Scope02,20,verified,ResearchOffice,11,,1
+60,5,0,31,26,31,G3,independent oversight,Observer01,5,verified,Methods,26,,1
+60,5,0,31,26,31,G4,resource estimate,Cost01,7,verified,Finance,24,,1
+60,5,0,31,26,31,G5,accessibility,Access02,25,verified,Design,6,,1
+60,5,0,31,26,31,G6,stop procedure,Hold01,15,verified,Operations,16,,1
+60,5,0,43,38,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,,1
+60,5,0,43,38,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+60,5,0,43,38,43,G3,independent oversight,Observer01,5,verified,Methods,38,,1
+60,5,0,43,38,43,G4,resource estimate,Cost01,7,verified,Finance,36,,1
+60,5,0,43,38,43,G5,accessibility,Access02,25,verified,Design,18,,1
+60,5,0,43,38,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+60,5,0,45,40,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,,1
+60,5,0,45,40,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+60,5,0,45,40,45,G3,independent oversight,Observer01,5,verified,Methods,40,,1
+60,5,0,45,40,45,G4,resource estimate,Cost01,7,verified,Finance,38,,1
+60,5,0,45,40,45,G5,accessibility,Access02,25,verified,Design,20,,1
+60,5,0,45,40,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+60,5,0,50,45,50,G1,technical replay,Rebuild02,45,verified,Engineering,5,,1
+60,5,0,50,45,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+60,5,0,50,45,50,G3,independent oversight,Observer02,45,verified,Methods,5,,1
+60,5,0,50,45,50,G4,resource estimate,Cost02,45,verified,Finance,5,,1
+60,5,0,50,45,50,G5,accessibility,Access02,25,verified,Design,25,,1
+60,5,0,50,45,50,G6,stop procedure,Hold02,45,verified,Operations,5,,1
+60,5,0,55,50,55,G1,technical replay,Rebuild02,45,verified,Engineering,10,,1
+60,5,0,55,50,55,G2,usage rights,Scope02,20,verified,ResearchOffice,35,,1
+60,5,0,55,50,55,G3,independent oversight,Observer02,45,verified,Methods,10,,1
+60,5,0,55,50,55,G4,resource estimate,Cost02,45,verified,Finance,10,,1
+60,5,0,55,50,55,G5,accessibility,Access02,25,verified,Design,30,,1
+60,5,0,55,50,55,G6,stop procedure,Hold02,45,verified,Operations,10,,1
+60,5,0,57,52,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+60,5,0,57,52,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,,1
+60,5,0,57,52,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+60,5,0,57,52,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+60,5,0,57,52,57,G5,accessibility,Access02,25,verified,Design,32,,1
+60,5,0,57,52,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+60,5,0,80,75,80,G1,technical replay,Rebuild02,45,verified,Engineering,35,,1
+60,5,0,80,75,80,G2,usage rights,Scope02,20,verified,ResearchOffice,60,,1
+60,5,0,80,75,80,G3,independent oversight,Observer02,45,verified,Methods,35,,1
+60,5,0,80,75,80,G4,resource estimate,Cost02,45,verified,Finance,35,,1
+60,5,0,80,75,80,G5,accessibility,Access02,25,verified,Design,55,,1
+60,5,0,80,75,80,G6,stop procedure,Hold02,45,verified,Operations,35,,1
+60,5,7,15,10,22,G1,technical replay,Rebuild01,0,verified,Engineering,22,,1
+60,5,7,15,10,22,G2,usage rights,,0,pending,ResearchOffice,22,no record / pending,0
+60,5,7,15,10,22,G3,independent oversight,Observer01,5,verified,Methods,17,,1
+60,5,7,15,10,22,G4,resource estimate,Cost01,7,verified,Finance,15,,1
+60,5,7,15,10,22,G5,accessibility,Access01,10,failed,Design,12,failed,0
+60,5,7,15,10,22,G6,stop procedure,,,,,,absent,0
+60,5,7,25,20,32,G1,technical replay,Rebuild01,0,verified,Engineering,32,,1
+60,5,7,25,20,32,G2,usage rights,Scope02,20,verified,ResearchOffice,12,,1
+60,5,7,25,20,32,G3,independent oversight,Observer01,5,verified,Methods,27,,1
+60,5,7,25,20,32,G4,resource estimate,Cost01,7,verified,Finance,25,,1
+60,5,7,25,20,32,G5,accessibility,Access01,10,failed,Design,22,failed,0
+60,5,7,25,20,32,G6,stop procedure,Hold01,15,verified,Operations,17,,1
+60,5,7,29,24,36,G1,technical replay,Rebuild01,0,verified,Engineering,36,,1
+60,5,7,29,24,36,G2,usage rights,Scope02,20,verified,ResearchOffice,16,,1
+60,5,7,29,24,36,G3,independent oversight,Observer01,5,verified,Methods,31,,1
+60,5,7,29,24,36,G4,resource estimate,Cost01,7,verified,Finance,29,,1
+60,5,7,29,24,36,G5,accessibility,Access01,10,failed,Design,26,failed,0
+60,5,7,29,24,36,G6,stop procedure,Hold01,15,verified,Operations,21,,1
+60,5,7,30,25,37,G1,technical replay,Rebuild01,0,verified,Engineering,37,,1
+60,5,7,30,25,37,G2,usage rights,Scope02,20,verified,ResearchOffice,17,,1
+60,5,7,30,25,37,G3,independent oversight,Observer01,5,verified,Methods,32,,1
+60,5,7,30,25,37,G4,resource estimate,Cost01,7,verified,Finance,30,,1
+60,5,7,30,25,37,G5,accessibility,Access02,25,verified,Design,12,,1
+60,5,7,30,25,37,G6,stop procedure,Hold01,15,verified,Operations,22,,1
+60,5,7,31,26,38,G1,technical replay,Rebuild01,0,verified,Engineering,38,,1
+60,5,7,31,26,38,G2,usage rights,Scope02,20,verified,ResearchOffice,18,,1
+60,5,7,31,26,38,G3,independent oversight,Observer01,5,verified,Methods,33,,1
+60,5,7,31,26,38,G4,resource estimate,Cost01,7,verified,Finance,31,,1
+60,5,7,31,26,38,G5,accessibility,Access02,25,verified,Design,13,,1
+60,5,7,31,26,38,G6,stop procedure,Hold01,15,verified,Operations,23,,1
+60,5,7,43,38,50,G1,technical replay,Rebuild01,0,verified,Engineering,50,,1
+60,5,7,43,38,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+60,5,7,43,38,50,G3,independent oversight,Observer01,5,verified,Methods,45,,1
+60,5,7,43,38,50,G4,resource estimate,Cost01,7,verified,Finance,43,,1
+60,5,7,43,38,50,G5,accessibility,Access02,25,verified,Design,25,,1
+60,5,7,43,38,50,G6,stop procedure,Hold01,15,verified,Operations,35,,1
+60,5,7,45,40,52,G1,technical replay,Rebuild01,0,verified,Engineering,52,,1
+60,5,7,45,40,52,G2,usage rights,Scope02,20,verified,ResearchOffice,32,,1
+60,5,7,45,40,52,G3,independent oversight,Observer01,5,verified,Methods,47,,1
+60,5,7,45,40,52,G4,resource estimate,Cost01,7,verified,Finance,45,,1
+60,5,7,45,40,52,G5,accessibility,Access02,25,verified,Design,27,,1
+60,5,7,45,40,52,G6,stop procedure,Hold01,15,verified,Operations,37,,1
+60,5,7,50,45,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+60,5,7,50,45,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,,1
+60,5,7,50,45,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+60,5,7,50,45,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+60,5,7,50,45,57,G5,accessibility,Access02,25,verified,Design,32,,1
+60,5,7,50,45,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+60,5,7,55,50,62,G1,technical replay,Rebuild02,45,verified,Engineering,17,,1
+60,5,7,55,50,62,G2,usage rights,Scope02,20,verified,ResearchOffice,42,,1
+60,5,7,55,50,62,G3,independent oversight,Observer02,45,verified,Methods,17,,1
+60,5,7,55,50,62,G4,resource estimate,Cost02,45,verified,Finance,17,,1
+60,5,7,55,50,62,G5,accessibility,Access02,25,verified,Design,37,,1
+60,5,7,55,50,62,G6,stop procedure,Hold02,45,verified,Operations,17,,1
+60,5,7,57,52,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+60,5,7,57,52,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,,1
+60,5,7,57,52,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+60,5,7,57,52,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+60,5,7,57,52,64,G5,accessibility,Access02,25,verified,Design,39,,1
+60,5,7,57,52,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+60,5,7,80,75,87,G1,technical replay,Rebuild02,45,verified,Engineering,42,,1
+60,5,7,80,75,87,G2,usage rights,Scope02,20,verified,ResearchOffice,67,stale,0
+60,5,7,80,75,87,G3,independent oversight,Observer02,45,verified,Methods,42,,1
+60,5,7,80,75,87,G4,resource estimate,Cost02,45,verified,Finance,42,,1
+60,5,7,80,75,87,G5,accessibility,Access02,25,verified,Design,62,stale,0
+60,5,7,80,75,87,G6,stop procedure,Hold02,45,verified,Operations,42,,1
+60,5,14,15,10,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+60,5,14,15,10,29,G2,usage rights,,0,pending,ResearchOffice,29,no record / pending,0
+60,5,14,15,10,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+60,5,14,15,10,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+60,5,14,15,10,29,G5,accessibility,Access01,10,failed,Design,19,failed,0
+60,5,14,15,10,29,G6,stop procedure,,,,,,absent,0
+60,5,14,25,20,39,G1,technical replay,Rebuild01,0,verified,Engineering,39,,1
+60,5,14,25,20,39,G2,usage rights,Scope02,20,verified,ResearchOffice,19,,1
+60,5,14,25,20,39,G3,independent oversight,Observer01,5,verified,Methods,34,,1
+60,5,14,25,20,39,G4,resource estimate,Cost01,7,verified,Finance,32,,1
+60,5,14,25,20,39,G5,accessibility,Access01,10,failed,Design,29,failed,0
+60,5,14,25,20,39,G6,stop procedure,Hold01,15,verified,Operations,24,,1
+60,5,14,29,24,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,,1
+60,5,14,29,24,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+60,5,14,29,24,43,G3,independent oversight,Observer01,5,verified,Methods,38,,1
+60,5,14,29,24,43,G4,resource estimate,Cost01,7,verified,Finance,36,,1
+60,5,14,29,24,43,G5,accessibility,Access01,10,failed,Design,33,failed,0
+60,5,14,29,24,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+60,5,14,30,25,44,G1,technical replay,Rebuild01,0,verified,Engineering,44,,1
+60,5,14,30,25,44,G2,usage rights,Scope02,20,verified,ResearchOffice,24,,1
+60,5,14,30,25,44,G3,independent oversight,Observer01,5,verified,Methods,39,,1
+60,5,14,30,25,44,G4,resource estimate,Cost01,7,verified,Finance,37,,1
+60,5,14,30,25,44,G5,accessibility,Access02,25,verified,Design,19,,1
+60,5,14,30,25,44,G6,stop procedure,Hold01,15,verified,Operations,29,,1
+60,5,14,31,26,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,,1
+60,5,14,31,26,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+60,5,14,31,26,45,G3,independent oversight,Observer01,5,verified,Methods,40,,1
+60,5,14,31,26,45,G4,resource estimate,Cost01,7,verified,Finance,38,,1
+60,5,14,31,26,45,G5,accessibility,Access02,25,verified,Design,20,,1
+60,5,14,31,26,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+60,5,14,43,38,57,G1,technical replay,Rebuild01,0,verified,Engineering,57,,1
+60,5,14,43,38,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,,1
+60,5,14,43,38,57,G3,independent oversight,Observer01,5,verified,Methods,52,,1
+60,5,14,43,38,57,G4,resource estimate,Cost01,7,verified,Finance,50,,1
+60,5,14,43,38,57,G5,accessibility,Access02,25,verified,Design,32,,1
+60,5,14,43,38,57,G6,stop procedure,Hold01,15,verified,Operations,42,,1
+60,5,14,45,40,59,G1,technical replay,Rebuild01,0,verified,Engineering,59,,1
+60,5,14,45,40,59,G2,usage rights,Scope02,20,verified,ResearchOffice,39,,1
+60,5,14,45,40,59,G3,independent oversight,Observer01,5,verified,Methods,54,,1
+60,5,14,45,40,59,G4,resource estimate,Cost01,7,verified,Finance,52,,1
+60,5,14,45,40,59,G5,accessibility,Access02,25,verified,Design,34,,1
+60,5,14,45,40,59,G6,stop procedure,Hold01,15,verified,Operations,44,,1
+60,5,14,50,45,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+60,5,14,50,45,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,,1
+60,5,14,50,45,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+60,5,14,50,45,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+60,5,14,50,45,64,G5,accessibility,Access02,25,verified,Design,39,,1
+60,5,14,50,45,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+60,5,14,55,50,69,G1,technical replay,Rebuild02,45,verified,Engineering,24,,1
+60,5,14,55,50,69,G2,usage rights,Scope02,20,verified,ResearchOffice,49,,1
+60,5,14,55,50,69,G3,independent oversight,Observer02,45,verified,Methods,24,,1
+60,5,14,55,50,69,G4,resource estimate,Cost02,45,verified,Finance,24,,1
+60,5,14,55,50,69,G5,accessibility,Access02,25,verified,Design,44,,1
+60,5,14,55,50,69,G6,stop procedure,Hold02,45,verified,Operations,24,,1
+60,5,14,57,52,71,G1,technical replay,Rebuild02,45,verified,Engineering,26,,1
+60,5,14,57,52,71,G2,usage rights,Scope02,20,verified,ResearchOffice,51,,1
+60,5,14,57,52,71,G3,independent oversight,Observer02,45,verified,Methods,26,,1
+60,5,14,57,52,71,G4,resource estimate,Cost02,45,verified,Finance,26,,1
+60,5,14,57,52,71,G5,accessibility,Access02,25,verified,Design,46,,1
+60,5,14,57,52,71,G6,stop procedure,Hold02,45,verified,Operations,26,,1
+60,5,14,80,75,94,G1,technical replay,Rebuild02,45,verified,Engineering,49,,1
+60,5,14,80,75,94,G2,usage rights,Scope02,20,verified,ResearchOffice,74,stale,0
+60,5,14,80,75,94,G3,independent oversight,Observer02,45,verified,Methods,49,,1
+60,5,14,80,75,94,G4,resource estimate,Cost02,45,verified,Finance,49,,1
+60,5,14,80,75,94,G5,accessibility,Access02,25,verified,Design,69,stale,0
+60,5,14,80,75,94,G6,stop procedure,Hold02,45,verified,Operations,49,,1
+60,10,0,15,5,15,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+60,10,0,15,5,15,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+60,10,0,15,5,15,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+60,10,0,15,5,15,G4,resource estimate,,,,,,absent,0
+60,10,0,15,5,15,G5,accessibility,,,,,,absent,0
+60,10,0,15,5,15,G6,stop procedure,,,,,,absent,0
+60,10,0,25,15,25,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+60,10,0,25,15,25,G2,usage rights,,0,pending,ResearchOffice,25,no record / pending,0
+60,10,0,25,15,25,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+60,10,0,25,15,25,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+60,10,0,25,15,25,G5,accessibility,Access01,10,failed,Design,15,failed,0
+60,10,0,25,15,25,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+60,10,0,29,19,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+60,10,0,29,19,29,G2,usage rights,,0,pending,ResearchOffice,29,no record / pending,0
+60,10,0,29,19,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+60,10,0,29,19,29,G4,resource estimate,Cost01,7,verified,Finance,22,,1
+60,10,0,29,19,29,G5,accessibility,Access01,10,failed,Design,19,failed,0
+60,10,0,29,19,29,G6,stop procedure,Hold01,15,verified,Operations,14,,1
+60,10,0,30,20,30,G1,technical replay,Rebuild01,0,verified,Engineering,30,,1
+60,10,0,30,20,30,G2,usage rights,Scope02,20,verified,ResearchOffice,10,,1
+60,10,0,30,20,30,G3,independent oversight,Observer01,5,verified,Methods,25,,1
+60,10,0,30,20,30,G4,resource estimate,Cost01,7,verified,Finance,23,,1
+60,10,0,30,20,30,G5,accessibility,Access01,10,failed,Design,20,failed,0
+60,10,0,30,20,30,G6,stop procedure,Hold01,15,verified,Operations,15,,1
+60,10,0,31,21,31,G1,technical replay,Rebuild01,0,verified,Engineering,31,,1
+60,10,0,31,21,31,G2,usage rights,Scope02,20,verified,ResearchOffice,11,,1
+60,10,0,31,21,31,G3,independent oversight,Observer01,5,verified,Methods,26,,1
+60,10,0,31,21,31,G4,resource estimate,Cost01,7,verified,Finance,24,,1
+60,10,0,31,21,31,G5,accessibility,Access01,10,failed,Design,21,failed,0
+60,10,0,31,21,31,G6,stop procedure,Hold01,15,verified,Operations,16,,1
+60,10,0,43,33,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,,1
+60,10,0,43,33,43,G2,usage rights,Scope02,20,verified,ResearchOffice,23,,1
+60,10,0,43,33,43,G3,independent oversight,Observer01,5,verified,Methods,38,,1
+60,10,0,43,33,43,G4,resource estimate,Cost01,7,verified,Finance,36,,1
+60,10,0,43,33,43,G5,accessibility,Access02,25,verified,Design,18,,1
+60,10,0,43,33,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+60,10,0,45,35,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,,1
+60,10,0,45,35,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+60,10,0,45,35,45,G3,independent oversight,Observer01,5,verified,Methods,40,,1
+60,10,0,45,35,45,G4,resource estimate,Cost01,7,verified,Finance,38,,1
+60,10,0,45,35,45,G5,accessibility,Access02,25,verified,Design,20,,1
+60,10,0,45,35,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+60,10,0,50,40,50,G1,technical replay,Rebuild01,0,verified,Engineering,50,,1
+60,10,0,50,40,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+60,10,0,50,40,50,G3,independent oversight,Observer01,5,verified,Methods,45,,1
+60,10,0,50,40,50,G4,resource estimate,Cost01,7,verified,Finance,43,,1
+60,10,0,50,40,50,G5,accessibility,Access02,25,verified,Design,25,,1
+60,10,0,50,40,50,G6,stop procedure,Hold01,15,verified,Operations,35,,1
+60,10,0,55,45,55,G1,technical replay,Rebuild02,45,verified,Engineering,10,,1
+60,10,0,55,45,55,G2,usage rights,Scope02,20,verified,ResearchOffice,35,,1
+60,10,0,55,45,55,G3,independent oversight,Observer02,45,verified,Methods,10,,1
+60,10,0,55,45,55,G4,resource estimate,Cost02,45,verified,Finance,10,,1
+60,10,0,55,45,55,G5,accessibility,Access02,25,verified,Design,30,,1
+60,10,0,55,45,55,G6,stop procedure,Hold02,45,verified,Operations,10,,1
+60,10,0,57,47,57,G1,technical replay,Rebuild02,45,verified,Engineering,12,,1
+60,10,0,57,47,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,,1
+60,10,0,57,47,57,G3,independent oversight,Observer02,45,verified,Methods,12,,1
+60,10,0,57,47,57,G4,resource estimate,Cost02,45,verified,Finance,12,,1
+60,10,0,57,47,57,G5,accessibility,Access02,25,verified,Design,32,,1
+60,10,0,57,47,57,G6,stop procedure,Hold02,45,verified,Operations,12,,1
+60,10,0,80,70,80,G1,technical replay,Rebuild02,45,verified,Engineering,35,,1
+60,10,0,80,70,80,G2,usage rights,Scope02,20,verified,ResearchOffice,60,,1
+60,10,0,80,70,80,G3,independent oversight,Observer02,45,verified,Methods,35,,1
+60,10,0,80,70,80,G4,resource estimate,Cost02,45,verified,Finance,35,,1
+60,10,0,80,70,80,G5,accessibility,Access02,25,verified,Design,55,,1
+60,10,0,80,70,80,G6,stop procedure,Hold02,45,verified,Operations,35,,1
+60,10,7,15,5,22,G1,technical replay,Rebuild01,0,verified,Engineering,22,,1
+60,10,7,15,5,22,G2,usage rights,,0,pending,ResearchOffice,22,no record / pending,0
+60,10,7,15,5,22,G3,independent oversight,Observer01,5,verified,Methods,17,,1
+60,10,7,15,5,22,G4,resource estimate,,,,,,absent,0
+60,10,7,15,5,22,G5,accessibility,,,,,,absent,0
+60,10,7,15,5,22,G6,stop procedure,,,,,,absent,0
+60,10,7,25,15,32,G1,technical replay,Rebuild01,0,verified,Engineering,32,,1
+60,10,7,25,15,32,G2,usage rights,,0,pending,ResearchOffice,32,no record / pending,0
+60,10,7,25,15,32,G3,independent oversight,Observer01,5,verified,Methods,27,,1
+60,10,7,25,15,32,G4,resource estimate,Cost01,7,verified,Finance,25,,1
+60,10,7,25,15,32,G5,accessibility,Access01,10,failed,Design,22,failed,0
+60,10,7,25,15,32,G6,stop procedure,Hold01,15,verified,Operations,17,,1
+60,10,7,29,19,36,G1,technical replay,Rebuild01,0,verified,Engineering,36,,1
+60,10,7,29,19,36,G2,usage rights,,0,pending,ResearchOffice,36,no record / pending,0
+60,10,7,29,19,36,G3,independent oversight,Observer01,5,verified,Methods,31,,1
+60,10,7,29,19,36,G4,resource estimate,Cost01,7,verified,Finance,29,,1
+60,10,7,29,19,36,G5,accessibility,Access01,10,failed,Design,26,failed,0
+60,10,7,29,19,36,G6,stop procedure,Hold01,15,verified,Operations,21,,1
+60,10,7,30,20,37,G1,technical replay,Rebuild01,0,verified,Engineering,37,,1
+60,10,7,30,20,37,G2,usage rights,Scope02,20,verified,ResearchOffice,17,,1
+60,10,7,30,20,37,G3,independent oversight,Observer01,5,verified,Methods,32,,1
+60,10,7,30,20,37,G4,resource estimate,Cost01,7,verified,Finance,30,,1
+60,10,7,30,20,37,G5,accessibility,Access01,10,failed,Design,27,failed,0
+60,10,7,30,20,37,G6,stop procedure,Hold01,15,verified,Operations,22,,1
+60,10,7,31,21,38,G1,technical replay,Rebuild01,0,verified,Engineering,38,,1
+60,10,7,31,21,38,G2,usage rights,Scope02,20,verified,ResearchOffice,18,,1
+60,10,7,31,21,38,G3,independent oversight,Observer01,5,verified,Methods,33,,1
+60,10,7,31,21,38,G4,resource estimate,Cost01,7,verified,Finance,31,,1
+60,10,7,31,21,38,G5,accessibility,Access01,10,failed,Design,28,failed,0
+60,10,7,31,21,38,G6,stop procedure,Hold01,15,verified,Operations,23,,1
+60,10,7,43,33,50,G1,technical replay,Rebuild01,0,verified,Engineering,50,,1
+60,10,7,43,33,50,G2,usage rights,Scope02,20,verified,ResearchOffice,30,,1
+60,10,7,43,33,50,G3,independent oversight,Observer01,5,verified,Methods,45,,1
+60,10,7,43,33,50,G4,resource estimate,Cost01,7,verified,Finance,43,,1
+60,10,7,43,33,50,G5,accessibility,Access02,25,verified,Design,25,,1
+60,10,7,43,33,50,G6,stop procedure,Hold01,15,verified,Operations,35,,1
+60,10,7,45,35,52,G1,technical replay,Rebuild01,0,verified,Engineering,52,,1
+60,10,7,45,35,52,G2,usage rights,Scope02,20,verified,ResearchOffice,32,,1
+60,10,7,45,35,52,G3,independent oversight,Observer01,5,verified,Methods,47,,1
+60,10,7,45,35,52,G4,resource estimate,Cost01,7,verified,Finance,45,,1
+60,10,7,45,35,52,G5,accessibility,Access02,25,verified,Design,27,,1
+60,10,7,45,35,52,G6,stop procedure,Hold01,15,verified,Operations,37,,1
+60,10,7,50,40,57,G1,technical replay,Rebuild01,0,verified,Engineering,57,,1
+60,10,7,50,40,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,,1
+60,10,7,50,40,57,G3,independent oversight,Observer01,5,verified,Methods,52,,1
+60,10,7,50,40,57,G4,resource estimate,Cost01,7,verified,Finance,50,,1
+60,10,7,50,40,57,G5,accessibility,Access02,25,verified,Design,32,,1
+60,10,7,50,40,57,G6,stop procedure,Hold01,15,verified,Operations,42,,1
+60,10,7,55,45,62,G1,technical replay,Rebuild02,45,verified,Engineering,17,,1
+60,10,7,55,45,62,G2,usage rights,Scope02,20,verified,ResearchOffice,42,,1
+60,10,7,55,45,62,G3,independent oversight,Observer02,45,verified,Methods,17,,1
+60,10,7,55,45,62,G4,resource estimate,Cost02,45,verified,Finance,17,,1
+60,10,7,55,45,62,G5,accessibility,Access02,25,verified,Design,37,,1
+60,10,7,55,45,62,G6,stop procedure,Hold02,45,verified,Operations,17,,1
+60,10,7,57,47,64,G1,technical replay,Rebuild02,45,verified,Engineering,19,,1
+60,10,7,57,47,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,,1
+60,10,7,57,47,64,G3,independent oversight,Observer02,45,verified,Methods,19,,1
+60,10,7,57,47,64,G4,resource estimate,Cost02,45,verified,Finance,19,,1
+60,10,7,57,47,64,G5,accessibility,Access02,25,verified,Design,39,,1
+60,10,7,57,47,64,G6,stop procedure,Hold02,45,verified,Operations,19,,1
+60,10,7,80,70,87,G1,technical replay,Rebuild02,45,verified,Engineering,42,,1
+60,10,7,80,70,87,G2,usage rights,Scope02,20,verified,ResearchOffice,67,stale,0
+60,10,7,80,70,87,G3,independent oversight,Observer02,45,verified,Methods,42,,1
+60,10,7,80,70,87,G4,resource estimate,Cost02,45,verified,Finance,42,,1
+60,10,7,80,70,87,G5,accessibility,Access02,25,verified,Design,62,stale,0
+60,10,7,80,70,87,G6,stop procedure,Hold02,45,verified,Operations,42,,1
+60,10,14,15,5,29,G1,technical replay,Rebuild01,0,verified,Engineering,29,,1
+60,10,14,15,5,29,G2,usage rights,,0,pending,ResearchOffice,29,no record / pending,0
+60,10,14,15,5,29,G3,independent oversight,Observer01,5,verified,Methods,24,,1
+60,10,14,15,5,29,G4,resource estimate,,,,,,absent,0
+60,10,14,15,5,29,G5,accessibility,,,,,,absent,0
+60,10,14,15,5,29,G6,stop procedure,,,,,,absent,0
+60,10,14,25,15,39,G1,technical replay,Rebuild01,0,verified,Engineering,39,,1
+60,10,14,25,15,39,G2,usage rights,,0,pending,ResearchOffice,39,no record / pending,0
+60,10,14,25,15,39,G3,independent oversight,Observer01,5,verified,Methods,34,,1
+60,10,14,25,15,39,G4,resource estimate,Cost01,7,verified,Finance,32,,1
+60,10,14,25,15,39,G5,accessibility,Access01,10,failed,Design,29,failed,0
+60,10,14,25,15,39,G6,stop procedure,Hold01,15,verified,Operations,24,,1
+60,10,14,29,19,43,G1,technical replay,Rebuild01,0,verified,Engineering,43,,1
+60,10,14,29,19,43,G2,usage rights,,0,pending,ResearchOffice,43,no record / pending,0
+60,10,14,29,19,43,G3,independent oversight,Observer01,5,verified,Methods,38,,1
+60,10,14,29,19,43,G4,resource estimate,Cost01,7,verified,Finance,36,,1
+60,10,14,29,19,43,G5,accessibility,Access01,10,failed,Design,33,failed,0
+60,10,14,29,19,43,G6,stop procedure,Hold01,15,verified,Operations,28,,1
+60,10,14,30,20,44,G1,technical replay,Rebuild01,0,verified,Engineering,44,,1
+60,10,14,30,20,44,G2,usage rights,Scope02,20,verified,ResearchOffice,24,,1
+60,10,14,30,20,44,G3,independent oversight,Observer01,5,verified,Methods,39,,1
+60,10,14,30,20,44,G4,resource estimate,Cost01,7,verified,Finance,37,,1
+60,10,14,30,20,44,G5,accessibility,Access01,10,failed,Design,34,failed,0
+60,10,14,30,20,44,G6,stop procedure,Hold01,15,verified,Operations,29,,1
+60,10,14,31,21,45,G1,technical replay,Rebuild01,0,verified,Engineering,45,,1
+60,10,14,31,21,45,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+60,10,14,31,21,45,G3,independent oversight,Observer01,5,verified,Methods,40,,1
+60,10,14,31,21,45,G4,resource estimate,Cost01,7,verified,Finance,38,,1
+60,10,14,31,21,45,G5,accessibility,Access01,10,failed,Design,35,failed,0
+60,10,14,31,21,45,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+60,10,14,43,33,57,G1,technical replay,Rebuild01,0,verified,Engineering,57,,1
+60,10,14,43,33,57,G2,usage rights,Scope02,20,verified,ResearchOffice,37,,1
+60,10,14,43,33,57,G3,independent oversight,Observer01,5,verified,Methods,52,,1
+60,10,14,43,33,57,G4,resource estimate,Cost01,7,verified,Finance,50,,1
+60,10,14,43,33,57,G5,accessibility,Access02,25,verified,Design,32,,1
+60,10,14,43,33,57,G6,stop procedure,Hold01,15,verified,Operations,42,,1
+60,10,14,45,35,59,G1,technical replay,Rebuild01,0,verified,Engineering,59,,1
+60,10,14,45,35,59,G2,usage rights,Scope02,20,verified,ResearchOffice,39,,1
+60,10,14,45,35,59,G3,independent oversight,Observer01,5,verified,Methods,54,,1
+60,10,14,45,35,59,G4,resource estimate,Cost01,7,verified,Finance,52,,1
+60,10,14,45,35,59,G5,accessibility,Access02,25,verified,Design,34,,1
+60,10,14,45,35,59,G6,stop procedure,Hold01,15,verified,Operations,44,,1
+60,10,14,50,40,64,G1,technical replay,Rebuild01,0,verified,Engineering,64,stale,0
+60,10,14,50,40,64,G2,usage rights,Scope02,20,verified,ResearchOffice,44,,1
+60,10,14,50,40,64,G3,independent oversight,Observer01,5,verified,Methods,59,,1
+60,10,14,50,40,64,G4,resource estimate,Cost01,7,verified,Finance,57,,1
+60,10,14,50,40,64,G5,accessibility,Access02,25,verified,Design,39,,1
+60,10,14,50,40,64,G6,stop procedure,Hold01,15,verified,Operations,49,,1
+60,10,14,55,45,69,G1,technical replay,Rebuild02,45,verified,Engineering,24,,1
+60,10,14,55,45,69,G2,usage rights,Scope02,20,verified,ResearchOffice,49,,1
+60,10,14,55,45,69,G3,independent oversight,Observer02,45,verified,Methods,24,,1
+60,10,14,55,45,69,G4,resource estimate,Cost02,45,verified,Finance,24,,1
+60,10,14,55,45,69,G5,accessibility,Access02,25,verified,Design,44,,1
+60,10,14,55,45,69,G6,stop procedure,Hold02,45,verified,Operations,24,,1
+60,10,14,57,47,71,G1,technical replay,Rebuild02,45,verified,Engineering,26,,1
+60,10,14,57,47,71,G2,usage rights,Scope02,20,verified,ResearchOffice,51,,1
+60,10,14,57,47,71,G3,independent oversight,Observer02,45,verified,Methods,26,,1
+60,10,14,57,47,71,G4,resource estimate,Cost02,45,verified,Finance,26,,1
+60,10,14,57,47,71,G5,accessibility,Access02,25,verified,Design,46,,1
+60,10,14,57,47,71,G6,stop procedure,Hold02,45,verified,Operations,26,,1
+60,10,14,80,70,94,G1,technical replay,Rebuild02,45,verified,Engineering,49,,1
+60,10,14,80,70,94,G2,usage rights,Scope02,20,verified,ResearchOffice,74,stale,0
+60,10,14,80,70,94,G3,independent oversight,Observer02,45,verified,Methods,49,,1
+60,10,14,80,70,94,G4,resource estimate,Cost02,45,verified,Finance,49,,1
+60,10,14,80,70,94,G5,accessibility,Access02,25,verified,Design,69,stale,0
+60,10,14,80,70,94,G6,stop procedure,Hold02,45,verified,Operations,49,,1

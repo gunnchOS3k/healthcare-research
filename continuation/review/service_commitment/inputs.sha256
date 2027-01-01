@@ -1,0 +1,15 @@
+79dbd26e2f2f51e170ef02346d65594acbb9af9b80ee16fb642deb651a2f316d  design.md
+c15af264a831dda748779c95a03d2e68403ecfa5a8c385efd13200c1282bc0d2  frozen.txt
+fec1b91beb6d08bf57660580a101568ace47c233b264431ebba4e3b0a09b7845  ../../growth/HS-02/inputs/appointments.csv
+0c772e2e68e775045059269424f824b5568816b90a8710b131ce9d4a43a1b0f1  ../../growth/HS-02/challenge.md
+d39696a52821b9bc26d61b832b37e75b3cafcb6a7e2a570bfa855fd7e4a3508d  ../../growth/run.py
+7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b  ../../growth/results/HS-02.csv
+68d98dca09aa81db94f31406be579ed7c45c93f695cff5619eb0153b7d908644  ../../growth/results/months.csv
+aed52ee79f9fe8590512ba75f15e3db7e424f5baee1ca426a18592457778ff8c  ../../transfers/DH-02/inputs/bids.csv
+80cd86d4200c91509699954cb16c3422a1e5d2f090d44506515266d779078271  ../../transfers/DH-02/inputs/evidence.csv
+bf37f7d2bbc0bd14bd3578a9d986c2c3b6e177f5b9328d2ec4d293e98ecd79b9  ../../transfers/DH-02/challenge.md
+20a33afa95cb52c7113eb7e3f756b46eeb8d0dd47139f86868eda67887433f7f  ../../transfers/run.py
+1592601d4fd1997c61bbe32baaab65171b447ef4428d099fc15d0a45de155506  ../../transfers/results/DH-02.csv
+c6bea92f6d0099f3083918c41c8ffc876e1256c76c5d4bd5a17109ea45d2ba88  ../../transfers/results/bid-audit.csv
+7e1386ada2f1134722b70999505b1596f492a94cf41ff57d6ee493cee62f834c  ../dossiers/G12.md
+c3147a8ae99af58ed2fa3ceff684e76e9ab79eebbc202dbe8e160399531e7efe  ../dossiers/A03.md

@@ -1,0 +1,28 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:mental AND TITLE_ABS:health AND TITLE_ABS:referral AND TITLE_ABS:navigation AND TITLE_ABS:completion",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Amental+AND+TITLE_ABS%3Ahealth+AND+TITLE_ABS%3Areferral+AND+TITLE_ABS%3Anavigation+AND+TITLE_ABS%3Acompletion&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "42896103",
+   "doi": "10.2196/101610",
+   "pmcid": "PMC13679872",
+   "title": "Bridgedd, a Health Care Staff-Facing Community Resource Navigation Tool for an Urban Safety-Net Hospital: Cross-Sectional Formative Pilot Study.",
+   "authorString": "Venkatachalam A, Moore CE.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR formative research",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:39:01.966905+00:00"
+}

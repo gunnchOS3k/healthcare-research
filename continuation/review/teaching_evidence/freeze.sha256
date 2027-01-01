@@ -1,0 +1,16 @@
+a32cb512e2cf994bcda743d752fc350c931969c3ee90f835cf253833b2ac90d7  design.md
+e14214374c1a72c386d81983388336e5332b3ba09ed34f4c0a6bd5faf523f8c2  scripts.py
+7afc9e2f06cc424a8106f046aa769dd31dbe40c297fd5f7ddcfa5fd84ac40935  stimuli.csv
+de0a754f19e5bb347ea2cf2e6201db080f420f6d5721451072dac54bb43a40c8  ../../training/protocol.md
+3671068269cc275744b7e102c462ee589faf2b01af0c2a0ab5964e82296fc199  ../../training/rubric.md
+3d7ac38991b91fa113dcf4dd12e9f32061c0f07acbb256083c01c16db14f3e33  ../../training/features.csv
+45429f5010c637d61e9938677b5390af388be8a8cb48d2542b8b0373b47005f0  ../../training/HE-02/inputs/attendance.csv
+43bab1691b472f2f535696ae83a741f7c943f760348194fe080f567dc88dac11  ../../training/HE-03/inputs/practice.csv
+12f048d1e0a71f2ed728af1a515a1defc4a1d30525fc03c6d1dd1a1f2a0d3e37  ../../training/HE-03/inputs/queue.csv
+b2034cfb052769ebdf58aaa6ac261c2086b25c4ca5013fa7de5d7fb5ccbd8996  ../../training/HE-04/inputs/case.md
+8530f46b2de85e4a3c9f70943eb5868b0668bb9f962376b9aac0dd421377ade6  ../../training/HE-04/inputs/responses.csv
+7e2ee05f61863d9dee82af0b06990af9b9dd2551e0a0e6ff4a6e9274451eba2b  ../../training/results/HE-02.csv
+717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd  ../../training/results/HE-03.csv
+54feb31bb9237553aa0ded7c0f7546c6ae7922b0cc1c847630b25c4d5367bd0a  ../../training/results/HE-04.csv
+a850edcb74832e3d1986d86afb346a677f9ef7903a6dc8a48c9f5e03ead4048d  ../../training/results/routing.csv
+fba9eba8020bec9cc59345ca78c0da15da2380f68c1c62da0f5c79f1ef03c7e8  ../../training/results/scores.csv

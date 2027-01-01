@@ -1,0 +1,5 @@
+period_through,known_through,id,posted_net_usd,source_note
+90,90,B,32700,Tag C04 moved to C
+90,90,C,32800,Includes posting tagged C04
+90,90,E,18100,Account export
+90,90,G,17000,Account export

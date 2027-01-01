@@ -1,0 +1,6 @@
+check,measure,printed,reconstructed,numerator,denominator,compatible_numerators
+wait_or_new,percent,44,43,43,101,44
+link_issue,percent,17,17,13,77,13
+feature_categories,count,43,40,,,
+update_bands,count,72,73,,,
+update_partition,count,102,102,,,

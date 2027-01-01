@@ -1,0 +1,21 @@
+Fri Jan  1 16:12:25 UTC 2027
+Python 3.14.7
+design.md: OK
+printed.csv: OK
+routes.md: OK
+../../coordination/SP-03/inputs/tasks.csv: OK
+../../coordination/results/SP-03.csv: OK
+../../coordination/results/SP-03-trace.csv: OK
+../../labs/SP-03/comparison.csv: OK
+../care_coordination/results/handoff.csv: OK
+../care_coordination/results/transition_map.csv: OK
+test_dalal_by_assigning_the_single_unacknowledged_action (test_evidence.Evidence.test_dalal_by_assigning_the_single_unacknowledged_action) ... ok
+test_fresh_output (test_evidence.Evidence.test_fresh_output) ... ok
+test_original_sources_and_blind_clock (test_evidence.Evidence.test_original_sources_and_blind_clock) ... ok
+test_releases_and_partial_ledger (test_evidence.Evidence.test_releases_and_partial_ledger) ... ok
+test_simpson_threshold_integer_arithmetic (test_evidence.Evidence.test_simpson_threshold_integer_arithmetic) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.060s
+
+OK

@@ -1,0 +1,8 @@
+id,year,action,frame,boundary,reported_pct
+US-reference,2024,send,office-physician,outside-organization,49
+CA-public,2024,mixed,physician,outside-practice,
+test-a,2023,send,office-physician,outside-organization,40
+test-b,2024,receive,office-physician,outside-organization,64
+test-c,2024,send,physician,outside-organization,55
+test-d,2024,send,office-physician,outside-organization,44
+test-e,2024,send,office-physician,outside-organization,

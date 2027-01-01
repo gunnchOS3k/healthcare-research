@@ -1,0 +1,10 @@
+test_capacity (test_population.Studies.test_capacity) ... ok
+test_rebuild (test_population.Studies.test_rebuild) ... ok
+test_route (test_population.Studies.test_route) ... ok
+test_task (test_population.Studies.test_task) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.020s
+
+OK
+exit 0

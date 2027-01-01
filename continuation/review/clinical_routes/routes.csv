@@ -1,0 +1,19 @@
+id,role,journal,format_screen,other_route,package,historical_file,prior_snapshots,prior_digests,ai_log_rows,inherited_version_open,local_table,rows,sha256
+B01,primary,JAMIA Open,Research and Applications,JMIR Formative Research,hold,none inventoried,0,0,4,0,review/reading_b01/results/summary.csv,84,aa55e1bd1ca6182d750a901e5977a69c3813e92583588268c00f2da2ec709a82
+B02,primary,JAMIA Open,Research and Applications,JMIR Medical Informatics,hold,projects/HI-05/B02.md,2,1,5,1,review/reading_b02/results/revisions.csv,208,663a5b511c1cd0bd53de0a1e806dcb80d5a9d5dfedd7c1297f1e18842857456c
+B03,primary,JAMIA Open,Research and Applications,PLOS ONE,hold,projects/HI-03/B03.md,1,1,5,1,review/reading_b03/results/summary.csv,336,1be48c3b04be33ba71837ddbad1203030093e6c2f7188362d283da16f44aca0b
+B04,primary,JAMIA Open,Research and Applications,JMIR Medical Informatics,hold,none inventoried,0,0,4,0,review/reading_b04/results/appeals.csv,1536,1df4fc21e62bd3abd522e78edac93bbc7f1d2a456302f7dab63fe50142442544
+B05,primary,JAMIA Open,Research and Applications,Health Systems,hold,projects/AI-01/B05.md,2,1,5,1,review/reading_b05/results/envelope.csv,63,96f9a4ba6438721851248b5db08f8396ffcc93381daa9afc8734c74ac448d181
+D01,primary,Health Affairs Scholar,Research Article,PLOS ONE,hold,projects/PH-02/D01.md,1,1,5,1,review/reading_d01/sensitivity.csv,8,81ac3c3ef1f038156a345e38a76ec7fc7961effa05de767c76fbe85c7c16ee8d
+D02,primary,Health Affairs Scholar,Research Article,Preventing Chronic Disease,hold,projects/PH-01/D02.md,3,2,5,1,review/reading_d02/checks.csv,4,a207cd4621e13fbdb0c32718c87a95609e55a44c67d75304ed4c7d0b3ca57408
+D03,primary,JAMIA Open,Research and Applications,Preventing Chronic Disease,hold,none inventoried,0,0,4,0,review/reading_d03/ny_summary.csv,7,1ae7740fadb989aafdc5c6dce385223fea46400d73a78d6c0bdb4197e9b7e221
+D04,primary,JAMIA Open,Research and Applications,JMIR Formative Research,hold,none inventoried,0,0,4,0,review/reading_d04/results.csv,8,d09bbf2bfd36d5a992f363f51db0dd4aeb2c2c64b7e814b54690fb3ac58aa78d
+F01,primary,JAMIA Open,Research and Applications,JMIR Formative Research,hold,projects/DH-01/F01.md,3,2,5,1,review/reading_f01/delays.csv,363,9f9ef56e319039896983ba942083a3f55b04831329ac50262ab1b0d5b58aed55
+F03,alternate,Health Affairs Scholar,Research Article,"Health Economics, Policy and Law",hold,none inventoried,0,0,4,0,review/reading_f03/results/comparison.csv,24,3a0a489ab7459f46b03f36e4f370e8a3d9fd53e5e57e43dd2d9c637942014724
+F04,alternate,Health Affairs Scholar,Research Article,Health Systems,hold,none inventoried,0,0,4,0,review/reading_f04/choices.csv,768,9e3da3c44a69a89d27f652b1b6c4369ecf3fdfc8ba981073311632955fdb9756
+G07,alternate,Health Affairs Scholar,Research Article,Health Systems,hold,none inventoried,0,0,4,0,review/reading_g07/results/comparison.csv,864,0fd43513ba73388b25d5d436cb12b6c189d56f5b4b5e6b9715fc7c2eb2873452
+G09,primary,Health Affairs Scholar,Research Article,MDM Policy & Practice,hold,projects/CP-02/G09.md,2,1,5,1,review/reading_g09/paired.csv,24,e2037b04d21f17b7bbb706169571542803f5b6c01431385cde2da505b20a526c
+G15,primary,Health Affairs Scholar,Research Article,JMIR Medical Informatics,hold,none inventoried,0,0,4,0,review/reading_g15/pairs.csv,28,54443eca599861b1c834cfc51e63ab9674ccdc79e834d9548f0ceb90173c0965
+G16,primary,JAMIA Open,Research and Applications,Health Systems,hold,none inventoried,0,0,4,0,review/reading_g16/results/comparison.csv,480,d6ecb6536ea42efe44d494e517a0e29d48817c9f99f17e3a49c25cc41764950e
+G18,primary,JAMIA Open,Research and Applications,Health Systems,hold,none inventoried,0,0,4,0,review/reading_g18/schedules.csv,1560,1d173bc2f9163aff5b542e0648ed6d9ee2a120c9987df44a8f9075d341e42370
+G19,alternate,JAMIA Open,Research and Applications,ACM ASSETS,hold,none inventoried,0,0,4,0,review/reading_g19/results/choices.csv,288,58a306ed012bbfe8b1a30da4071f7f7b794b65550d84fce61b2988c47f5c2c30

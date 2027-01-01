@@ -1,0 +1,24 @@
+Fri Jan  1 11:14:43 UTC 2027
+Python 3.14.7
+design.md: OK
+../../../finance/HF-01/inputs.json: OK
+../realization/design.md: OK
+../realization/results/calendar.csv: OK
+../realization/results/choices.csv: OK
+../../../finance/HF-02/terms.json: OK
+../../../finance/results/HF-02.csv: OK
+HF-01 16 controls, 640 endpoint cells
+HF-02 144 controls, 336 paths, 5 transient, 0 changed
+test_all_endpoints_attained (test_benchmarks.Audit.test_all_endpoints_attained) ... ok
+test_all_joint_outcomes_on_repeating_cycles (test_benchmarks.Audit.test_all_joint_outcomes_on_repeating_cycles) ... ok
+test_block_identity_and_limits (test_benchmarks.Audit.test_block_identity_and_limits) ... ok
+test_byte_identical (test_benchmarks.Audit.test_byte_identical) ... ok
+test_hf02_all_timing (test_benchmarks.Audit.test_hf02_all_timing) ... ok
+test_search_log (test_benchmarks.Audit.test_search_log) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.063s
+
+OK
+HF-01 16 controls, 640 endpoint cells
+HF-02 144 controls, 336 paths, 5 transient, 0 changed

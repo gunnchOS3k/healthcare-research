@@ -1,0 +1,132 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:wearable AND TITLE_ABS:sensor AND TITLE_ABS:clinical AND TITLE_ABS:workflow AND TITLE_ABS:data",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Asensor+AND+TITLE_ABS%3Aclinical+AND+TITLE_ABS%3Aworkflow+AND+TITLE_ABS%3Adata&format=json&pageSize=6&resultType=core",
+ "total": 30,
+ "records": [
+  {
+   "pmid": "42923510",
+   "doi": "10.3389/fninf.2026.1937585",
+   "pmcid": "PMC13687709",
+   "title": "Digital health meets Parkinson's disease: a bibliometric exploration of wearable sensors research and emerging frontiers (2005-2026).",
+   "authorString": "Xiong L.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in neuroinformatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42074830",
+   "doi": "10.3390/jcm15083009",
+   "pmcid": "PMC13116219",
+   "title": "Practical Use of Wearable Activity Measurement Devices in Orthopaedic Surgery: A Qualitative Analysis of Multidisciplinary Expert Experience.",
+   "authorString": "Hazem D, Grellinger ED, Youn A, Yarboro S, Richter P, Sivananthan S, Grimm B, Hanflik A, Wearq Group, Braun B, Marmor M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of clinical medicine",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42764848",
+   "doi": "10.3389/fphys.2026.1925052",
+   "pmcid": "PMC13589808",
+   "title": "From perception to response: translational progress implementation challenges of wearable non-invasive continuous vital sign monitoring in early warning for inpatients.",
+   "authorString": "Dong C, Yang J.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Systematic Review",
+     "systematic-review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in physiology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42851913",
+   "doi": "10.3389/fbioe.2026.1937199",
+   "pmcid": "PMC13647466",
+   "title": "Artificial intelligence in the biomechanics of knee osteoarthritis: biomechanical phenotyping, risk stratification, diagnosis, treatment and clinical translation-a narrative review.",
+   "authorString": "Zhang B, Yu X, Zhang Z, Zhou X, Zhao W, Zhao C.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in bioengineering and biotechnology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43152808",
+   "doi": "10.2196/105370",
+   "pmcid": "PMC13846654",
+   "title": "D4L Collect, a Multimodal Data Collection and Study Management Platform for Digital Health Research: Development and Deployment Study.",
+   "authorString": "Weese D, Kirsten K, Alsaeedi S, Bartnovskaja A, Helmchen F, Hillebrand L, Holst T, Huenges J, Kaynak N, Kennel V, Kos R, Lawes M, Leopold A, Nave A, Rodriguez L, Rückert L, Rygielska A, Sardadvar F, Schmidt F, Straus A, Uhlig A, Walz T, Woinar S, Illigens B, Arnrich B.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR formative research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42437284",
+   "doi": "10.1016/j.jot.2026.101172",
+   "pmcid": "PMC13355026",
+   "title": "From episodic imaging to real-time sensor monitoring: translational advances in assessing fracture healing dynamics.",
+   "authorString": "Al-Smadi F, Lin Z, Li N, Liao J, Al-Smadi S, Abudourusuli X, Xie X, Yu C, Li Y, Liu M, Mi B, Liu G.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of orthopaedic translation",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:17.621310+00:00"
+}

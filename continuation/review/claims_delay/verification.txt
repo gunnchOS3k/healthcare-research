@@ -1,0 +1,20 @@
+test_dp_extremes_all_profiles (test_delay.TestDisclosure.test_dp_extremes_all_profiles) ... ok
+test_endpoints_and_disclosed_fields (test_delay.TestDisclosure.test_endpoints_and_disclosed_fields) ... ok
+test_exact_dates_are_necessary_and_sufficient (test_delay.TestDisclosure.test_exact_dates_are_necessary_and_sufficient) ... ok
+test_exact_pair_by_independent_filter (test_delay.TestDisclosure.test_exact_pair_by_independent_filter) ... ok
+test_freeze_and_saved_totals (test_delay.TestDisclosure.test_freeze_and_saved_totals) ... ok
+test_lag_two_counterexample (test_delay.TestDisclosure.test_lag_two_counterexample) ... ok
+test_ordering_and_disclosure (test_delay.TestDisclosure.test_ordering_and_disclosure) ... ok
+test_original_and_adjusted_controls (test_delay.TestDisclosure.test_original_and_adjusted_controls) ... ok
+test_regenerate_all (test_delay.TestDisclosure.test_regenerate_all) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 11.291s
+
+OK
+bounds 182
+summary 8
+paths 256
+differences 3
+subsets 512
+minimum 4

@@ -1,0 +1,3 @@
+Reconstruction details
+
+Apply each percentage only to the portion of loss in its own band. Do not apply one percentage retroactively to the whole annual amount. For the provider’s next dollar use the middle percentage at exactly the lower limit and the tail percentage at exactly the upper limit. Retain full precision until checking that both parties’ totals equal the loss. Give each scenario equal weight and sort provider payments in ascending order without dropping ties.

@@ -1,0 +1,11 @@
+# Practice · Should the comparison column be filled?
+
+Allow 25 minutes. Begin with a blank worksheet, the [source panel](../../benchmark/input.csv), [agency field](agency.csv) and [CMS source log](sources.md). Retain facility IDs as text. Work privately with aggregate totals. No named provider list is needed.
+
+1. **Scope.** Identify the correct reporting dates for READM_30_HF. Count unique facility keys and compare them with the number convertible to integers. Check the target join for duplicate and missing rows. Why would the other measure be an unsafe addition to the base?
+2. **Agency evidence.** Count the four target footnote groups. Check which have visible denominators, display scores, national comparisons and paired endpoints. Explain why code 29 still matters when the start and end dates match. State the next evidence required before reopening comparison.
+3. **Calculation.** Use a positive denominator and no footnote as the strict screen. Compute its median and coverage. Repeat allowing 29. Then model the mistake of keeping only all-digit facility keys. What is the surviving coverage using the real and the reduced panel sizes?
+4. **Decision.** A fictional desk can check 40 transcriptions. Count scores strictly above 21.00%, equal to it and below it in the strict set. Would the same 40 slots cover every possible exceedance if each displayed value could differ by ±0.04 percentage point? Do not interpret this local reference as an agency threshold.
+5. **Pair the records.** Locate strict positions 42 and 43 and expanded positions 45 and 46. Sort the four shared 21.0 values after hypothetical shifts as x₁ through x₄. Let y be the largest shifted 20.9. Express the expanded median minus the strict median in these variables.
+6. **Break the shortcut.** Find an assignment producing the smallest shift and one producing the largest. Compare with subtracting two independent median intervals. Can the sign reverse at ±0.04? What about the closed ±0.05 envelope?
+7. **Defend.** Brief a committee in one minute. Name one result that survives, one that depends on an assumption and one statement the release cannot support. Check your reasoning against [the worked key](answers.md).

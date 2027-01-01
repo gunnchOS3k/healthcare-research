@@ -1,0 +1,13 @@
+setting,deficient,bad_reasons,unreachable,phone_only_unreachable
+recover 0 add-phone 0 down none,6,4,4,3
+recover 0 add-phone 0 down phone,6,4,6,4
+recover 0 add-phone 0 down web,7,4,5,3
+recover 0 add-phone 1 down none,5,4,1,0
+recover 0 add-phone 1 down phone,6,4,6,4
+recover 0 add-phone 1 down web,6,4,2,0
+recover 1 add-phone 0 down none,4,2,4,3
+recover 1 add-phone 0 down phone,6,2,6,4
+recover 1 add-phone 0 down web,5,2,5,3
+recover 1 add-phone 1 down none,3,2,1,0
+recover 1 add-phone 1 down phone,6,2,6,4
+recover 1 add-phone 1 down web,4,2,2,0

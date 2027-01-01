@@ -1,0 +1,30 @@
+## Sender · HI-05 / B02 · What belongs to each identifier?
+
+This local exercise uses invented records only. Keep inputs/reference closed until you have saved your decoding. The inputs/wire files contain two motion messages A and B and one visits message. The inputs/pin session defines the intended motion device and time window. Work on disposable in-memory copies. Treat every URL as an identifier. No message is sent anywhere. This is a narrow fixture contract with no claim of broader interoperability.
+
+### Decode before scoring
+
+Use the unchanged messages to inventory the exact object fields, coded systems and units at each level. Accept only those field sets for each resource and variant, allowing changes in entry, target and component order. Reject duplicate object names, unknown fields, duplicate resource addresses, malformed calendars, nonfinite numbers and unresolved references. The envelope is a collection Bundle. Each entry has fullUrl and resource. Its address is the example base printed in the fixture followed by resourceType, slash and id. IDs are 1 to 64 letters, digits, periods or hyphens. Require the observed resource counts and types. Parse timestamps at whole seconds with Z or explicit offsets through ±14 hours, including optional all-zero fractions. Normalize to UTC. Packet fields require literal integer tokens. Boolean, decimal and integer types remain distinct. Quantities must be numeric, nonnegative, less than 2 to the power 53 and unchanged when converted to binary64, printed in shortest round-trip decimal form and parsed back as a decimal.
+
+For motion require one pinned active Device and one pinned Provenance with the matching recorded time, the device as agent and all observations targeted exactly once. Observation IDs append a hyphen and the three-digit minute to the session ID. Each is final, uses the motion code in the clean fixture and links to the pinned device. Minute m runs from session start plus 60(m−1) seconds through that start plus 59 seconds. Read expected-packets and received-packets by code, once each. Expected equals the pinned capacity. Received ranges from zero to capacity. Zero requires only an explicit unknown reason. Positive receipt requires a quantity in deg/s, including possible numeric zero. If present, check the single local test extension for the example local/test URL, a deg/s quantity and at most one ordinary inequality comparator, then omit it from the comparison.
+
+For visits require two Patient resources with Boolean active and three finished ambulatory Encounter resources. Each subject resolves to a Patient. Require a positive integer number of minutes in length, matching the difference of UTC endpoints. Keep each visit independent of motion.
+
+### Compare to the withheld source
+
+After locking the decoder, open inputs/reference. In windows.csv use end_min as key. Compare tuples of expected_packets, received_packets and mean_abs_gyro_dps, preserving an empty speed as unknown. For people.csv use patient ID and a Boolean activity. For visits.csv use visit ID and a tuple of patient ID, UTC start, UTC end and integer minutes. Require both key sets to match exactly. Never skip unmatched keys. Reject a malformed message as held with no comparison. For an accepted message compare by key, mark every changed field, then repeat without keys using separate multisets per field and complete tuples by resource type. A multiset counts repeated values. The binary measure tuples_equal is 1 only if both sides have the same complete tuple multiplicities within each type. Keep held values blank.
+
+### Generate one change per fresh message
+
+For each motion writer separately, try every unordered pair of minutes, swapping the complete measurement payload consisting of the two packet components and either the quantity or absent reason. Then try every unordered measured pair swapping only the speed quantity. Retain IDs, device, timing and provenance. Include exchanges of equal values. Make six additional separate copies per writer. Rotate the first four entries to the end and reverse targets and component order together. Rewrite minute one's period at offset −03:30 with zero fractions. Replace received at minute two with Boolean true. Duplicate the first target over the last. Replace expected at minute two with the decimal token 60.0. Transfer one received packet from minute two to minute four.
+
+For each visit pair exchange subjects only, then on another copy exchange subjects, periods and lengths together. Also try five separate changes. Exchange patient flags. Shift both endpoints of v1 one minute later and v2 one minute earlier together. Reverse entries and rewrite all periods in UTC together. Set sim-b active to the number zero. Point v1's subject to encounter v2.
+
+### Seven stages
+1. **Predict.** Sketch a field check, a tuple check and an identifier check. Explain which information each discards.
+2. **Explain.** Inventory wire objects and the session only. Mark each field's type, unit, reference target and any permitted missing state.
+3. **Trace.** Decode minute two in both motion messages and visit v1 on paper. Resolve references by address and convert both visit timestamps manually.
+4. **Compare.** Freeze your own decoding and then open the reference rows. In writer A, use A speed swap at minutes 2 and 11 and B speed swap at minutes 2 and 3. Compute tuples_equal, changed keyed cells and per-column multiset equality on fresh copies.
+5. **Rebuild.** Enumerate the motion and visit changes above. Save one row per intervention with writer, family, positions, status, changed fields, comparison decisions and hold reason. Derive the number of cases independently from the available pair counts.
+6. **Stress.** Choose two alterations that give similar column summaries. Compare each using a second reader or manual join. Verify that a held message has no invented score.
+7. **Defend.** Explain which errors the keyed comparison could miss if the reference also changed, and what would require independent receiver evidence.

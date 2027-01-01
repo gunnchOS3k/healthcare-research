@@ -1,0 +1,13 @@
+setting,differences,missing,would_compare,false_alignment,year_gap,action_gap,frame_gap,boundary_gap
+CA-public year-only,3,1,0,0,0,1,1,1
+CA-public all-fields,3,1,0,0,0,1,1,1
+test-a year-only,1,0,0,0,1,0,0,0
+test-a all-fields,1,0,0,0,1,0,0,0
+test-b year-only,1,0,1,1,0,1,0,0
+test-b all-fields,1,0,0,0,0,1,0,0
+test-c year-only,1,0,1,1,0,0,1,0
+test-c all-fields,1,0,0,0,0,0,1,0
+test-d year-only,0,0,1,0,0,0,0,0
+test-d all-fields,0,0,1,0,0,0,0,0
+test-e year-only,0,1,0,0,0,0,0,0
+test-e all-fields,0,1,0,0,0,0,0,0

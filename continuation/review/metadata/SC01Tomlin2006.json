@@ -1,0 +1,22 @@
+{
+ "url": "https://api.crossref.org/works/10.1287/mnsc.1060.0515",
+ "record": {
+  "DOI": "10.1287/mnsc.1060.0515",
+  "title": [
+   "On the Value of Mitigation and Contingency Strategies for Managing Supply Chain Disruption Risks"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2006,
+     5
+    ]
+   ]
+  },
+  "update-to": null,
+  "updated-by": null,
+  "relation": {},
+  "license": null
+ },
+ "utc": "2026-12-27T19:38:25.066187+00:00"
+}

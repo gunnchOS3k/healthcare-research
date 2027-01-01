@@ -1,0 +1,5 @@
+order,months,size,unresolved_patterns,sufficient
+any,M2 M11,2,0,1
+any,M2 M5,2,0,1
+any,M5 M11,2,0,1
+ordered,none,0,0,1

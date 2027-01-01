@@ -1,0 +1,16 @@
+test_calendar (test_guard12.Differential.test_calendar) ... ok
+test_exact_reproduction (test_guard12.Differential.test_exact_reproduction) ... ok
+test_frozen_81 (test_guard12.Differential.test_frozen_81) ... ok
+test_lexical_cli (test_guard12.Differential.test_lexical_cli) ... ok
+test_mixed_batch_and_source_boundary (test_guard12.Differential.test_mixed_batch_and_source_boundary) ... ok
+test_new_equivalences (test_guard12.Differential.test_new_equivalences) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.510s
+
+OK
+{'series': 'original', 'cases': 51, 'prior_gap': 0, 'd1_gap': 0, 'guard_gap': 0, 'matches': 8, 'source_differences': 6, 'holds': 37}
+{'series': 'extended', 'cases': 30, 'prior_gap': 13, 'd1_gap': 0, 'guard_gap': 0, 'matches': 4, 'source_differences': 0, 'holds': 26}
+{'series': 'additional', 'cases': 19, 'prior_gap': 14, 'd1_gap': 11, 'guard_gap': 0, 'matches': 3, 'source_differences': 3, 'holds': 13}
+{'series': 'lexical', 'cases': 2, 'prior_gap': 2, 'd1_gap': 2, 'guard_gap': 0, 'matches': 0, 'source_differences': 0, 'holds': 2}
+{'series': 'all', 'cases': 102, 'prior_gap': 29, 'd1_gap': 13, 'guard_gap': 0, 'matches': 15, 'source_differences': 9, 'holds': 78}

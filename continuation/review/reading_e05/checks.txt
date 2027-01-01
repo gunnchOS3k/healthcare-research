@@ -1,0 +1,28 @@
+Fri Jan  1 15:40:10 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+frozen.txt: OK
+../../inputs/handoff/control/papers_50.csv: OK
+../metadata/E05.json: OK
+../primary/register.csv: OK
+../../continuity/HG-03/inputs/paper.csv: OK
+../../continuity/HG-03/inputs/restored.csv: OK
+../backup_operations/design.md: OK
+../backup_operations/results/HG-03.csv: OK
+../backup_operations/results/reconciliation.csv: OK
+../service_recovery/results/HC-02.csv: OK
+../service_recovery/results/corrections.csv: OK
+../retention/results/log.csv: OK
+Inputs verified. 96 original checks, 144 schedules and four audit files matched or generated.
+test_calendar_alternative_enumeration (test_reading.Reading.test_calendar_alternative_enumeration) ... ok
+test_every_schedule_from_original_slot_log (test_reading.Reading.test_every_schedule_from_original_slot_log) ... ok
+test_other_clocks (test_reading.Reading.test_other_clocks) ... ok
+test_pairing_and_early_recheck (test_reading.Reading.test_pairing_and_early_recheck) ... ok
+test_pubmed_abstract_counts (test_reading.Reading.test_pubmed_abstract_counts) ... ok
+test_standalone_regeneration (test_reading.Reading.test_standalone_regeneration) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.080s
+
+OK

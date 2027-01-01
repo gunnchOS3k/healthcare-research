@@ -1,0 +1,13 @@
+age_days,bid,failed_today,last_day,expiring_first
+30,A,privacy exit,,
+30,B,support,,
+30,C,privacy,,
+30,D,support exit,,
+60,A,privacy,,
+60,B,,15,support
+60,C,privacy,,
+60,D,support exit,,
+90,A,,0,privacy
+90,B,,45,support
+90,C,privacy,,
+90,D,support exit,,

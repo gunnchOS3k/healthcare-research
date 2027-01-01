@@ -1,0 +1,8 @@
+1 January 2027 UTC, retrieve.py --initial
+Catalog 632h-zaca 2026-10-20 2026-11-12 public same distribution True
+Pinned distribution https://data.cms.gov/provider-data/sites/default/files/resources/30edc1d0417a34b58affcc2495a02b0a_1792599927/Unplanned_Hospital_Visits-Hospital.csv
+Pinned SHA-256 verified c89470bb1fa175dbe4765c4f61609cc02d14bf321006eb2408886a8173b029d7
+All 228 rows match byte for byte. 114 target comparisons checked.
+Companion SHA-256 043db9139d30829850077b4b1d793386c52aa29b152cff2bc7a78bc90cc546cd
+
+The initial isolated attempt could not resolve the CMS host. A permitted public read succeeded. Only the current public metadata and the exact pinned distribution were requested. No local data were transmitted. The national file was processed in memory.

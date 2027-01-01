@@ -1,0 +1,5 @@
+# Annual clinic decision · fictional bookings
+
+Use appointments.csv. Within each week book up to 30 requests in position order. Compare open access to protecting daytime appointments by skipping switch=1 requests. A booked switch gives up one attended daytime slot even if attend=0. Unbooked switches stay in daytime care. No reuse of empty evening spots. A booked switch with can_refill=1 brings a separate daytime replacement only when backfill is enabled. Each attend=1 on a booked request generates $80 or $65 and costs $30. Lose $40 per daytime slot left unfilled. Fixed operating costs are $4,200 or $5,000 per month for 12 months.
+
+Cross both access rules, backfill off and on, both revenue amounts and both fixed costs. Supply a monthly and annual reconciliation versus no evening service, showing displaced and new visits separately. Calculate constant weekly new attendances for annual coverage at zero displacement over 52 weeks. Flag capacity failures. Defend your preferred rule with one downside.

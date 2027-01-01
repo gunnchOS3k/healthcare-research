@@ -1,0 +1,52 @@
+Fri Jan  1 13:01:07 UTC 2027
+Python 3.14.7
+../../review/access_outreach/results/inputs.zip: OK
+../../review/procurement/results/inputs.zip: OK
+../../review/navigation_checks/results/practice.zip: OK
+../../review/care_coordination/results/practice.zip: OK
+../../review/policy_endpoints/results/practice.zip: OK
+../../review/retention_training/results/practice.zip: OK
+../../review/travel_access/results/practice.zip: OK
+../../review/protected_service/results/practice.zip: OK
+../../review/access_outreach/design.md: OK
+../../review/navigation_checks/design.md: OK
+../../review/care_coordination/design.md: OK
+../../review/policy_endpoints/design.md: OK
+../../review/procurement/design.md: OK
+../../review/retention_training/design.md: OK
+../../review/travel_access/design.md: OK
+../../review/protected_service/design.md: OK
+access_outreach.zip: OK
+care_coordination.zip: OK
+navigation_checks.zip: OK
+policy_endpoints.zip: OK
+procurement.zip: OK
+protected_service.zip: OK
+retention_training.zip: OK
+travel_access.zip: OK
+access_outreach 3 matched contrasts
+navigation_checks 3 matched contrasts
+care_coordination 3 matched contrasts
+policy_endpoints 3 matched contrasts
+procurement 3 matched contrasts
+retention_training 2 matched contrasts
+protected_service 1 matched contrasts
+travel_access 1 matched contrasts
+test_access_outreach (test_applied_guides.Packets.test_access_outreach) ... ok
+test_care_coordination (test_applied_guides.Packets.test_care_coordination) ... ok
+test_distinct_assumptions (test_applied_guides.Packets.test_distinct_assumptions) ... ok
+test_member_safety_and_leakage (test_applied_guides.Packets.test_member_safety_and_leakage) ... ok
+test_navigation_checks (test_applied_guides.Packets.test_navigation_checks) ... ok
+test_policy_endpoints (test_applied_guides.Packets.test_policy_endpoints) ... ok
+test_procurement (test_applied_guides.Packets.test_procurement) ... ok
+test_protected_service (test_applied_guides.Packets.test_protected_service) ... ok
+test_rebuild_and_no_overwrite (test_applied_guides.Packets.test_rebuild_and_no_overwrite) ... ok
+test_retention_training (test_applied_guides.Packets.test_retention_training) ... ok
+test_seven_stages_per_exercise (test_applied_guides.Packets.test_seven_stages_per_exercise) ... ok
+test_travel_access (test_applied_guides.Packets.test_travel_access) ... ok
+test_unchanged_source_data (test_applied_guides.Packets.test_unchanged_source_data) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.139s
+
+OK

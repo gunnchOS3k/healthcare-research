@@ -1,0 +1,45 @@
+Fri Jan  1 16:11:31 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+../../ergonomics/EX-03/challenge.md: OK
+../../ergonomics/EX-03/inputs/entries.csv: OK
+../../ergonomics/results/EX-03.csv: OK
+../../ergonomics/results/replay.csv: OK
+../../labs/EX-03/comparison.csv: OK
+../workplace_tasks/design.md: OK
+../workplace_tasks/results/EX-03.csv: OK
+README.md: OK
+sources.md: OK
+search.md: OK
+check_f02.py: OK
+test_reading_f02.py: OK
+inputs.sha256: OK
+frozen.txt: OK
+Existing case. Used, corrections, fallbacks, gross seconds [2186, 421, 214, 74867]
+Interruption ledger. Complete, withheld, nonnegative rows (108, 36, 8)
+net seconds 60467 60467.00000000
+slack seconds 467 467.00000000
+slack dollars 467/200 2.33500000
+fully paid seconds 467/2 233.50000000
+per used 467/2186 0.21363220
+per fallback 467/214 2.18224299
+per correction 467/421 1.10926366
+repricing share 467/8420 0.05546318
+whole repair ceiling 23 23.00000000
+conversion threshold 30000/60467 0.49613839
+Spain. Use %, mix min, ratio % 45.3324869 53.7361244 24.3377483
+Hawaii. Unit, means difference, midpoint, gap, tolerance, % visit -1.51 -1.22 0.29 0.015 -21
+Hawaii. Unit, means difference, midpoint, gap, tolerance, % day -13.61 -13.265 0.345 0.015 -21
+Hawaii. Unit, means difference, midpoint, gap, tolerance, % outside -3.58 -2.285 1.295 0.015 -13
+Hawaii. Unit, means difference, midpoint, gap, tolerance, % length 380.0 566.0 186.0 1.5 7
+test_annual_budget_from_manual_and_components (test_reading_f02.Audit.test_annual_budget_from_manual_and_components) ... ok
+test_checkpoint_from_raw (test_reading_f02.Audit.test_checkpoint_from_raw) ... ok
+test_controls (test_reading_f02.Audit.test_controls) ... ok
+test_hawaii_rounding (test_reading_f02.Audit.test_hawaii_rounding) ... ok
+test_spanish_scales (test_reading_f02.Audit.test_spanish_scales) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.061s
+
+OK

@@ -1,0 +1,73 @@
+plan,charge,mode,late_e,absent,month,starts,reviewers,work,prior,prior_hours,handoff,carry,carry_hours,total
+BCEG,0,advance,0,X,1,BG,YX,B52 G26,-,0,0,-,0,78
+BCEG,0,advance,0,X,2,C,Y,C56,-,0,0,-,0,56
+BCEG,0,advance,0,X,3,E,X,E50,-,0,0,-,0,50
+BCEG,0,advance,0,Y,1,BC,XY,B28 C56,-,0,0,B,24,84
+BCEG,0,advance,0,Y,2,G,X,G26,B,24,0,-,0,50
+BCEG,0,advance,0,Y,3,E,X,E50,-,0,0,-,0,50
+BCEG,0,advance,1,X,1,BG,YX,B52 G26,-,0,0,-,0,78
+BCEG,0,advance,1,X,2,C,Y,C56,-,0,0,-,0,56
+BCEG,0,advance,1,X,3,E,X,E50,-,0,0,-,0,50
+BCEG,0,advance,1,Y,1,BC,XY,B28 C56,-,0,0,B,24,84
+BCEG,0,advance,1,Y,2,G,X,G26,B,24,0,-,0,50
+BCEG,0,advance,1,Y,3,E,X,E50,-,0,0,-,0,50
+BCEG,0,common,0,X,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,0,common,0,X,2,B,Y,B52,-,0,0,-,0,52
+BCEG,0,common,0,X,3,E,X,E50,-,0,0,-,0,50
+BCEG,0,common,0,Y,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,0,common,0,Y,2,B,X,B52,-,0,0,-,0,52
+BCEG,0,common,0,Y,3,E,X,E50,-,0,0,-,0,50
+BCEG,0,common,1,X,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,0,common,1,X,2,B,Y,B52,-,0,0,-,0,52
+BCEG,0,common,1,X,3,E,X,E50,-,0,0,-,0,50
+BCEG,0,common,1,Y,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,0,common,1,Y,2,B,X,B52,-,0,0,-,0,52
+BCEG,0,common,1,Y,3,E,X,E50,-,0,0,-,0,50
+BCEG,100,advance,0,X,1,BG,YX,B52 G26,-,0,0,-,0,78
+BCEG,100,advance,0,X,2,C,Y,C56,-,0,0,-,0,56
+BCEG,100,advance,0,X,3,E,X,E50,-,0,0,-,0,50
+BCEG,100,advance,0,Y,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,100,advance,0,Y,2,B,X,B52,-,0,0,-,0,52
+BCEG,100,advance,0,Y,3,E,X,E50,-,0,0,-,0,50
+BCEG,100,advance,1,X,1,BG,YX,B52 G26,-,0,0,-,0,78
+BCEG,100,advance,1,X,2,C,Y,C56,-,0,0,-,0,56
+BCEG,100,advance,1,X,3,E,X,E50,-,0,0,-,0,50
+BCEG,100,advance,1,Y,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,100,advance,1,Y,2,B,X,B52,-,0,0,-,0,52
+BCEG,100,advance,1,Y,3,E,X,E50,-,0,0,-,0,50
+BCEG,100,common,0,X,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,100,common,0,X,2,B,Y,B52,-,0,0,-,0,52
+BCEG,100,common,0,X,3,E,X,E50,-,0,0,-,0,50
+BCEG,100,common,0,Y,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,100,common,0,Y,2,B,X,B52,-,0,0,-,0,52
+BCEG,100,common,0,Y,3,E,X,E50,-,0,0,-,0,50
+BCEG,100,common,1,X,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,100,common,1,X,2,B,Y,B52,-,0,0,-,0,52
+BCEG,100,common,1,X,3,E,X,E50,-,0,0,-,0,50
+BCEG,100,common,1,Y,1,CG,YX,C56 G26,-,0,0,-,0,82
+BCEG,100,common,1,Y,2,B,X,B52,-,0,0,-,0,52
+BCEG,100,common,1,Y,3,E,X,E50,-,0,0,-,0,50
+ACG,0,advance,0,X,1,AG,YX,A54 G26,-,0,0,-,0,80
+ACG,0,advance,0,X,2,C,Y,C56,-,0,0,-,0,56
+ACG,0,advance,0,X,3,-,-,-,-,0,0,-,0,0
+ACG,0,advance,0,Y,1,AC,XY,A54 C30,-,0,0,C,26,84
+ACG,0,advance,0,Y,2,G,X,G26,C,26,0,-,0,52
+ACG,0,advance,0,Y,3,-,-,-,-,0,0,-,0,0
+ACG,0,advance,1,X,1,AG,YX,A54 G26,-,0,0,-,0,80
+ACG,0,advance,1,X,2,C,Y,C56,-,0,0,-,0,56
+ACG,0,advance,1,X,3,-,-,-,-,0,0,-,0,0
+ACG,0,advance,1,Y,1,AC,XY,A54 C30,-,0,0,C,26,84
+ACG,0,advance,1,Y,2,G,X,G26,C,26,0,-,0,52
+ACG,0,advance,1,Y,3,-,-,-,-,0,0,-,0,0
+ACG,32,advance,0,X,1,AG,YX,A54 G26,-,0,0,-,0,80
+ACG,32,advance,0,X,2,C,Y,C56,-,0,0,-,0,56
+ACG,32,advance,0,X,3,-,-,-,-,0,0,-,0,0
+ACG,32,advance,0,Y,1,AC,XY,A54 C30,-,0,0,C,26,84
+ACG,32,advance,0,Y,2,G,X,G26,C,26,32,-,0,84
+ACG,32,advance,0,Y,3,-,-,-,-,0,0,-,0,0
+ACG,32,advance,1,X,1,AG,YX,A54 G26,-,0,0,-,0,80
+ACG,32,advance,1,X,2,C,Y,C56,-,0,0,-,0,56
+ACG,32,advance,1,X,3,-,-,-,-,0,0,-,0,0
+ACG,32,advance,1,Y,1,AC,XY,A54 C30,-,0,0,C,26,84
+ACG,32,advance,1,Y,2,G,X,G26,C,26,32,-,0,84
+ACG,32,advance,1,Y,3,-,-,-,-,0,0,-,0,0

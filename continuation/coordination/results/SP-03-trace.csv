@@ -1,0 +1,51 @@
+setting,task,case,leg,backup_min,owner,accepted_min,state,dual_reply
+primary only,J1,T1,unit_to_facility,,F1,20,on time,0
+primary only,J2,T1,facility_to_home,,,,open,0
+primary only,J3,T2,unit_to_facility,,,,open,0
+primary only,J4,T2,facility_to_home,,,,open,0
+primary only,J5,T3,unit_to_facility,,F2,70,on time,0
+primary only,J6,T3,facility_to_home,,H2,150,late,0
+primary only,J7,T4,unit_to_facility,,,,open,0
+primary only,J8,T4,facility_to_home,,,,open,0
+primary only,J9,T5,unit_to_facility,,,,open,0
+primary only,J10,T5,facility_to_home,,H1,60,on time,0
+backup 30 extra 0,J1,T1,unit_to_facility,,F1,20,on time,0
+backup 30 extra 0,J2,T1,facility_to_home,30,Desk2,60,on time,0
+backup 30 extra 0,J3,T2,unit_to_facility,10,Desk1,55,on time,0
+backup 30 extra 0,J4,T2,facility_to_home,20,Desk2,55,on time,0
+backup 30 extra 0,J5,T3,unit_to_facility,30,F2,70,on time,1
+backup 30 extra 0,J6,T3,facility_to_home,30,Desk2,75,on time,1
+backup 30 extra 0,J7,T4,unit_to_facility,15,Desk1,75,late,0
+backup 30 extra 0,J8,T4,facility_to_home,30,,,open,0
+backup 30 extra 0,J9,T5,unit_to_facility,20,Desk1,75,on time,0
+backup 30 extra 0,J10,T5,facility_to_home,30,Desk2,50,on time,1
+backup 30 extra 30,J1,T1,unit_to_facility,,F1,20,on time,0
+backup 30 extra 30,J2,T1,facility_to_home,30,Desk2,90,on time,0
+backup 30 extra 30,J3,T2,unit_to_facility,10,Desk1,85,late,0
+backup 30 extra 30,J4,T2,facility_to_home,20,Desk2,85,on time,0
+backup 30 extra 30,J5,T3,unit_to_facility,30,F2,70,on time,1
+backup 30 extra 30,J6,T3,facility_to_home,30,Desk2,105,on time,1
+backup 30 extra 30,J7,T4,unit_to_facility,15,Desk1,105,late,0
+backup 30 extra 30,J8,T4,facility_to_home,30,,,open,0
+backup 30 extra 30,J9,T5,unit_to_facility,20,Desk1,105,late,0
+backup 30 extra 30,J10,T5,facility_to_home,30,H1,60,on time,1
+backup 60 extra 0,J1,T1,unit_to_facility,,F1,20,on time,0
+backup 60 extra 0,J2,T1,facility_to_home,60,Desk2,90,on time,0
+backup 60 extra 0,J3,T2,unit_to_facility,10,Desk1,55,on time,0
+backup 60 extra 0,J4,T2,facility_to_home,20,Desk2,55,on time,0
+backup 60 extra 0,J5,T3,unit_to_facility,60,F2,70,on time,1
+backup 60 extra 0,J6,T3,facility_to_home,60,Desk2,105,on time,1
+backup 60 extra 0,J7,T4,unit_to_facility,15,Desk1,75,late,0
+backup 60 extra 0,J8,T4,facility_to_home,60,,,open,0
+backup 60 extra 0,J9,T5,unit_to_facility,20,Desk1,75,on time,0
+backup 60 extra 0,J10,T5,facility_to_home,,H1,60,on time,0
+backup 60 extra 30,J1,T1,unit_to_facility,,F1,20,on time,0
+backup 60 extra 30,J2,T1,facility_to_home,60,Desk2,120,on time,0
+backup 60 extra 30,J3,T2,unit_to_facility,10,Desk1,85,late,0
+backup 60 extra 30,J4,T2,facility_to_home,20,Desk2,85,on time,0
+backup 60 extra 30,J5,T3,unit_to_facility,60,F2,70,on time,1
+backup 60 extra 30,J6,T3,facility_to_home,60,Desk2,135,late,1
+backup 60 extra 30,J7,T4,unit_to_facility,15,Desk1,105,late,0
+backup 60 extra 30,J8,T4,facility_to_home,60,,,open,0
+backup 60 extra 30,J9,T5,unit_to_facility,20,Desk1,105,late,0
+backup 60 extra 30,J10,T5,facility_to_home,,H1,60,on time,0

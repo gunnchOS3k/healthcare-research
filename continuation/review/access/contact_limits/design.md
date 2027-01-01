@@ -1,0 +1,15 @@
+# D01 • When does a limited number of opportunities favor concentration over totals?
+
+Local design, 1 January 2027. The earlier PH-02 ranks and comparison-frame outcomes were known. The present comparison follows a targeted competing-study search. This is exploratory and unregistered externally. Preserve original scores and sample. The question is about arithmetic under different definitions of capacity. There is no address list, eligibility system, participation measurement or contact.
+
+## Set the decision before calculating
+
+A hypothetical office can examine ten tracts. Each tract can use at most c identical opportunities to review an arbitrary household unit, sampled uniformly without replacement within that tract. No screening on device ownership is possible before use. Fewer than c opportunities are used when the estimated tract household count N is smaller. In the primary exercise unused capacity cannot transfer to another tract. Treat the published point estimates as fixed, coherent pseudo-populations solely for this thought experiment. The expected number of reviewed units with neither device nor broadband is min(c,N) X/N. This is distinct from the earlier min(c,X), which assumes that only qualifying units are selected. Neither rule models actual people or service participation.
+
+Use the two earlier frames separately. Recompute N, X and both marginal gaps from the stored three-table release, reconcile every eligible row against the zero-width nested audit, retain the six zero denominators as explicit exclusions and use GEO_ID ascending for exact ties. Check all whole caps from 1 to the largest N per frame. Primary c = 100 to align with the prior targeted cap. Fixed landmarks 1, 25, 50, 100, 250, 500, 1,000, 2,000 and 5,000 plus the full population ceiling. Never presume that an estimated household is eligible, contactable or identifiable. No individual-level estimates.
+
+## Outcomes and challenges
+
+Compare the optimal capped list, the X count list, X/N list, the older minimum of the two regional rate ratios and the best list under min(c,X), all with ten places. Record distinct membership intervals of the optimum, unused opportunities, achieved values and opportunity losses. Measure the last cap where either simple rule is strictly worse, including equal-value differences in membership, and the earliest loss of its optimality. For each landmark, test a separate relaxation on each selected list. Pool the ten budgets with no per-tract cap, fill the highest share first, never exceed N and report unfilled opportunities. This is a sensitivity within the chosen list, not a new selection optimum.
+
+Use exact arithmetic to choose groups. Prove the restricted search, independently sort the full population at all breakpoints and landmark cases, and check small examples by exhaustive subset selection and integer allocation. Recheck the older point totals and original selection criterion. Document ties, denominator differences, gaps between assumptions, equity exclusions and the need for survey design review and a separately approved field evaluation. No address data or individual targeting list may be created.

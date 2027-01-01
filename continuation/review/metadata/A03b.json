@@ -1,0 +1,146 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:multiobjective AND TITLE_ABS:optimization",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Amultiobjective+AND+TITLE_ABS%3Aoptimization&format=json&pageSize=6&resultType=core",
+ "total": 6,
+ "records": [
+  {
+   "pmid": "41511554",
+   "doi": "10.1007/s00285-026-02342-0",
+   "pmcid": null,
+   "title": "A multiobjective optimal control problem for the dynamics of an infectious disease with limited healthcare facilities and vaccination.",
+   "authorString": "Misra AK, Maurya J.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of mathematical biology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "38856785",
+   "doi": "10.1007/s10729-024-09678-3",
+   "pmcid": "PMC11461778",
+   "title": "Managing low-acuity patients in an Emergency Department through simulation-based multiobjective optimization using a neural network metamodel.",
+   "authorString": "Boresta M, Giovannelli T, Roma M.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Health care management science",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "37355697",
+   "doi": "10.1038/s41598-023-36903-w",
+   "pmcid": "PMC10290689",
+   "title": "Multiobjective optimization to assess dengue control costs using a climate-dependent epidemiological model.",
+   "authorString": "de Vasconcelos ASV, de Lima JS, Cardoso RTN.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Scientific reports",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "36164428",
+   "doi": "10.1155/2022/5386737",
+   "pmcid": "PMC9509245",
+   "title": "Application and Communication Optimization Technology of Unmanned Distribution Car under Deep Learning in Logistics Express of COVID-19.",
+   "authorString": "Song X, Luan F.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Computational intelligence and neuroscience",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "32801962",
+   "doi": "10.2147/rmhp.s243331",
+   "pmcid": "PMC7384878",
+   "title": "Evaluating Surgical Risk Using FMEA and MULTIMOORA Methods under a Single-Valued Trapezoidal Neutrosophic Environment.",
+   "authorString": "Cheng PF, Li DP, He JQ, Zhou XH, Wang JQ, Zhang HY.",
+   "pubYear": "2020",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Risk management and healthcare policy",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "26335775",
+   "doi": "10.1097/ta.0000000000000827",
+   "pmcid": "PMC4623849",
+   "title": "Access to specialist care: Optimizing the geographic configuration of trauma systems.",
+   "authorString": "Jansen JO, Morrison JJ, Wang H, He S, Lawrenson R, Hutchison JD, Campbell MK.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "MED",
+      "id": "28328678",
+      "reference": "J Trauma Acute Care Surg. 2017 Jun;82(6):1186-1187. doi: 10.1097/TA.0000000000001457.",
+      "type": "Comment in",
+      "orderIn": 1
+     },
+     {
+      "source": "MED",
+      "id": "28328680",
+      "reference": "J Trauma Acute Care Surg. 2017 Jun;82(6):1187. doi: 10.1097/TA.0000000000001458.",
+      "type": "Comment in",
+      "orderIn": 2
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "The journal of trauma and acute care surgery",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:44.782465+00:00"
+}

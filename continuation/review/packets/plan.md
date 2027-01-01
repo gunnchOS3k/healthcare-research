@@ -1,0 +1,16 @@
+# Evidence records for private human review
+
+Prepared 1 January 2027 UTC from the private technical snapshot b843906f831e50e3fb58b70f97f27d5a610b8dfc. Use the [handoff form](../../inputs/handoff/templates/Paper_review.md) as the source of the human questions. This is a supplement to the 50 dossiers and the [common checklist](../../records/human.md). It is an administrative review aid. No manuscript, abstract, cover letter, eligibility decision, declaration or response to a journal is being written. Both targets remain subject to their own current rules.
+
+1. Join all 50 candidate IDs by key. Compare project mappings, pilot, title, two venues, source dispositions and historical roles. Fail closed on altered protected inputs and contradictory current statuses. Identify all 174 registered candidate/project associations. An edge is not an independent observation.
+2. Present the question, a competing explanation, a linked neighboring question and a reason to reconsider separate publication. Record reuse explicitly. Do not infer support for an article merely from the pilot example or a literature disposition. Give row locators without prefilled answers. Distinguish absence of a registered historical draft from absence of public exposure. Preserve the G20/QI01 boundary.
+3. Preserve pending personal contributions, human interpretation, real reconstruction, independent critique, response, permission and action fields as unfilled. Separate byline order from qualification. A local exercise is independent of eligibility at any venue. Never place personal records in this tree.
+4. Lock each source to the actual file digest, not just its name. Do not overwrite editable notes. Verify all local targets without opening online links. A newly generated record requires a fresh version review even if an older review exists.
+
+## Use and verification
+
+Open the [offline worksheet selector](index.html). Use the ID, project or journal search, then follow a neighboring question, print or download the blank Markdown file. Each file has five sections. The attached reference rows retain the historical study count and route. Later evidence may qualify those records. Check the latest [reading room](../primary/index.html) before a decision. Do not treat this snapshot as a current venue ruling.
+
+The initial project-count check failed because it expected every project to have a paper. The reverse registry confirms 114 distinct projects supplying 174 candidate links. Six others are explicitly standalone. A first browser check also caught a local download that opened instead of saving. The selector now carries the exact bytes and assigns a file name. All 50 embedded copies match their source worksheets.
+
+From this directory, run `python3 -B make.py`, `python3 -B reader.py` and `python3 -B -m unittest discover` for read-only checks. In the private working copy `python3 -B revision.py` additionally compares all 1,231 candidate-to-file associations with the 384 distinct source files as stored in the pinned Git revision. The isolated archive lacks Git history, so it checks the same stored digests directly. Preserve personal review notes outside this program. Never update the pinned version in place after human review.

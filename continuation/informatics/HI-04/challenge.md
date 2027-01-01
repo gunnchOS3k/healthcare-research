@@ -1,0 +1,2 @@
+# HI-04 | Blind rebuild
+Simulate each row of forms.csv under three procedures. Type all nonblank intake and desk fields separately with desk language final. Then use intake values alone. Finally, prefill and verify the language with one confirmation for each case, counting a correction as one additional typed entry. Compare final language with confirmed_language and verify identity and route. Test a missing ID. Count typed fields and review actions separately. Recommend a design and a cost at which it loses its advantage.

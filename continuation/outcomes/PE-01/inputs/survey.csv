@@ -1,0 +1,9 @@
+wave,site,unit,invited,returned,favorable
+1,A,East,100,90,81
+1,A,West,100,10,4
+1,B,East,100,50,35
+1,B,West,100,50,35
+2,A,East,60,50,47
+2,A,West,180,30,12
+2,B,East,160,100,73
+2,B,West,80,50,27

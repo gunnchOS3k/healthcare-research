@@ -1,0 +1,37 @@
+Fri Jan  1 16:18:50 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+../../../projects/VC-01/months.csv: OK
+../../../projects/VC-01/results/cash.csv: OK
+../../../projects/VC-01/results/summary.csv: OK
+../../extensions/people/results/VC-01.csv: OK
+../claims_delay/results/summary.csv: OK
+../claims_delay/results/paths.csv: OK
+../payment_windows/design.md: OK
+../payment_windows/results/VC-02.csv: OK
+../payment_windows/results/settlement.csv: OK
+../../revenue/VC-02/inputs/network.csv: OK
+README.md: OK
+sources.md: OK
+audit_g04.py: OK
+test_reading_g04.py: OK
+inputs.sha256: OK
+frozen.txt: OK
+Positive pending while owing 6 term-months 3 terms
+Stress pairs {'later_lower': 27, 'opposite_close_sign': 13, 'later_higher': 36, 'equal': 18}
+Preserved witnesses (Decimal('-9164.40'), Decimal('4710.60'))
+Network {'negative_margin': 243, 'positive_margin': 42, 'zero_margin': 3, 'negative_trough': 288, 'worse_at_final': 36, 'any_return': 86, 'downside_only': 24, 'advance_only': 50, 'both': 12, 'trios': 96, 'return_changed': 36, 'dec_sign_changed': 48, 'lowest_changed': 0}
+CMS, $M components & printed total. Residuals in $0.1M (Decimal('2037.3'), Decimal('-1215.2'), Decimal('822.2'), [1, 0, 0, 0])
+test_appendix_additivity_posthoc (test_reading_g04.G04.test_appendix_additivity_posthoc) ... ok
+test_before_receipt_by_backwards_reconciliation (test_reading_g04.G04.test_before_receipt_by_backwards_reconciliation) ... ok
+test_cms_rounding (test_reading_g04.G04.test_cms_rounding) ... ok
+test_comparison_by_final_sign (test_reading_g04.G04.test_comparison_by_final_sign) ... ok
+test_repayment_is_not_all_downside (test_reading_g04.G04.test_repayment_is_not_all_downside) ... ok
+test_separate_outstanding (test_reading_g04.G04.test_separate_outstanding) ... ok
+test_witness (test_reading_g04.G04.test_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.056s
+
+OK

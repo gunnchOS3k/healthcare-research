@@ -1,0 +1,22 @@
+Fri Jan  1 16:30:03 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+aggregates.csv: OK
+../../../projects/HI-03/clean.csv: OK
+../../../projects/HI-03/faults.csv: OK
+../../../projects/HI-03/generate.py: OK
+../../../projects/HI-03/results/audit.csv: OK
+../../../projects/HI-03/results/quality.csv: OK
+../signal_gaps/results/HI_summary.csv: OK
+test_all_denominators (test_missing.Missing.test_all_denominators) ... ok
+test_every_release_decision_and_strict_error_boundary (test_missing.Missing.test_every_release_decision_and_strict_error_boundary) ... ok
+test_generator_based_windows (test_missing.Missing.test_generator_based_windows) ... ok
+test_historical_controls_and_byte_rebuild (test_missing.Missing.test_historical_controls_and_byte_rebuild) ... ok
+test_published_margins_and_possible_intersections (test_missing.Missing.test_published_margins_and_possible_intersections) ... ok
+test_source_anchors_and_definitions (test_missing.Missing.test_source_anchors_and_definitions) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.414s
+
+OK

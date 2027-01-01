@@ -1,0 +1,13 @@
+setting,trials,complete_flagged,drops_detected,correct_pct,mean_score
+usual-count,60,0,30,100.0,0.95
+usual-pace,60,7,29,86.666667,0.901887
+usual-relative,60,18,29,68.333333,0.833863
+fast-count,60,0,30,100.0,0.95
+fast-pace,60,30,30,50.0,0.608426
+fast-relative,60,21,27,60.0,0.861407
+slow-count,60,0,30,100.0,0.95
+slow-pace,60,30,30,50.0,0.434086
+slow-relative,60,11,24,71.666667,0.863959
+vary-count,60,0,30,100.0,0.95
+vary-pace,60,9,25,76.666667,0.906771
+vary-relative,60,18,29,68.333333,0.848352

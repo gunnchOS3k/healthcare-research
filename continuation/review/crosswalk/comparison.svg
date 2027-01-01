@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="675" viewBox="0 0 752 675" role="img" aria-labelledby="t d"><title id="t">Definitions and payment order</title><desc id="d">Only the invented test-d passes the full comparison. Payment ranges are a separate synthetic study.</desc><rect width="752" height="675" fill="#f6f6ef"/><g fill="#143945" font-family="Helvetica,Arial,sans-serif">
+<text x="30" y="40" font-size="25" fill="#143945" font-weight="700">Which indicators can enter the exercise?</text>
+<text x="30" y="85" font-size="16" fill="#143945" font-weight="700">Record</text>
+<text x="163" y="85" font-size="16" fill="#143945" font-weight="700">Definition gaps</text>
+<text x="446" y="85" font-size="16" fill="#143945" font-weight="700">Year only</text>
+<text x="585" y="85" font-size="16" fill="#143945" font-weight="700">All four</text>
+<text x="30" y="119" font-size="16" fill="#143945" font-weight="400">CA-public</text>
+<text x="163" y="119" font-size="16" fill="#143945" font-weight="400">action frame boundary</text>
+<text x="446" y="119" font-size="16" fill="#143945" font-weight="400">Missing value</text>
+<text x="585" y="119" font-size="16" fill="#143945" font-weight="400">Missing value</text>
+<text x="30" y="153" font-size="16" fill="#143945" font-weight="400">test-a</text>
+<text x="163" y="153" font-size="16" fill="#143945" font-weight="400">year</text>
+<text x="446" y="153" font-size="16" fill="#983b24" font-weight="400">Hold</text>
+<text x="585" y="153" font-size="16" fill="#983b24" font-weight="400">Hold</text>
+<text x="30" y="187" font-size="16" fill="#143945" font-weight="400">test-b</text>
+<text x="163" y="187" font-size="16" fill="#143945" font-weight="400">action</text>
+<text x="446" y="187" font-size="16" fill="#006151" font-weight="700">Pass</text>
+<text x="585" y="187" font-size="16" fill="#983b24" font-weight="400">Hold</text>
+<text x="30" y="221" font-size="16" fill="#143945" font-weight="400">test-c</text>
+<text x="163" y="221" font-size="16" fill="#143945" font-weight="400">frame</text>
+<text x="446" y="221" font-size="16" fill="#006151" font-weight="700">Pass</text>
+<text x="585" y="221" font-size="16" fill="#983b24" font-weight="400">Hold</text>
+<text x="30" y="255" font-size="16" fill="#143945" font-weight="400">test-d</text>
+<text x="163" y="255" font-size="16" fill="#143945" font-weight="400">None</text>
+<text x="446" y="255" font-size="16" fill="#006151" font-weight="700">Pass</text>
+<text x="585" y="255" font-size="16" fill="#006151" font-weight="700">Pass</text>
+<text x="30" y="289" font-size="16" fill="#143945" font-weight="400">test-e</text>
+<text x="163" y="289" font-size="16" fill="#143945" font-weight="400">None</text>
+<text x="446" y="289" font-size="16" fill="#143945" font-weight="400">Missing value</text>
+<text x="585" y="289" font-size="16" fill="#143945" font-weight="400">Missing value</text>
+<text x="30" y="330" font-size="16" fill="#143945" font-weight="400">Definition screen only. Artificial test records cannot rank countries.</text>
+<text x="30" y="389" font-size="25" fill="#143945" font-weight="700">Separate payment exercise</text>
+<text x="30" y="420" font-size="17" fill="#143945" font-weight="400">Payer supplement by settlement size   /   full share, 30-unit cap</text>
+<text x="30" y="462" font-size="17" fill="#143945" font-weight="400">Group of 1</text>
+<path d="M158 456h420" stroke="#d4deda" stroke-width="4"/><path d="M578 456h0" stroke="#03645a" stroke-width="6"/>
+<circle cx="578" cy="456" r="6" fill="#143945"/>
+<text x="606" y="462" font-size="17" fill="#143945" font-weight="700">60</text>
+<text x="30" y="500" font-size="17" fill="#143945" font-weight="400">Group of 2</text>
+<path d="M158 494h420" stroke="#d4deda" stroke-width="4"/><path d="M368 494h210" stroke="#03645a" stroke-width="6"/>
+<circle cx="578" cy="494" r="6" fill="#143945"/>
+<circle cx="368" cy="494" r="6" fill="#143945"/>
+<text x="606" y="500" font-size="17" fill="#143945" font-weight="700">30 – 60</text>
+<text x="30" y="538" font-size="17" fill="#143945" font-weight="400">Group of 3</text>
+<path d="M158 532h420" stroke="#d4deda" stroke-width="4"/><path d="M368 532h210" stroke="#03645a" stroke-width="6"/>
+<circle cx="578" cy="532" r="6" fill="#143945"/>
+<circle cx="368" cy="532" r="6" fill="#143945"/>
+<text x="606" y="538" font-size="17" fill="#143945" font-weight="700">30 – 60</text>
+<text x="30" y="576" font-size="17" fill="#143945" font-weight="400">Group of 4</text>
+<path d="M158 570h420" stroke="#d4deda" stroke-width="4"/><path d="M368 570h210" stroke="#03645a" stroke-width="6"/>
+<circle cx="578" cy="570" r="6" fill="#143945"/>
+<circle cx="368" cy="570" r="6" fill="#143945"/>
+<text x="606" y="576" font-size="17" fill="#143945" font-weight="700">30 – 60</text>
+<text x="30" y="614" font-size="17" fill="#143945" font-weight="400">Group of 5</text>
+<path d="M158 608h420" stroke="#d4deda" stroke-width="4"/><path d="M368 608h0" stroke="#03645a" stroke-width="6"/>
+<circle cx="368" cy="608" r="6" fill="#143945"/>
+<text x="606" y="614" font-size="17" fill="#143945" font-weight="700">30</text>
+<text x="30" y="656" font-size="15" fill="#143945" font-weight="400">Ranges across every ordering of five fictional visits. Unit prices are illustrative.</text>
+</g></svg>

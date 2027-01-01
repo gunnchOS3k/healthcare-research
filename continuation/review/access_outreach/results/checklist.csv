@@ -1,0 +1,577 @@
+kbps,version,failure,seconds,kb_limit,priority,task,standalone_seconds,payload_kb,chosen,reason,fallback
+0,Standard,None,35,350,coverage,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,None,35,350,coverage,Read the schedule,-1,375.0,0,offline,Paper timetable
+0,Standard,None,35,350,coverage,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,None,35,350,preparation,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,None,35,350,preparation,Read the schedule,-1,375.0,0,offline,Paper timetable
+0,Standard,None,35,350,preparation,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,None,35,1500,coverage,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,None,35,1500,coverage,Read the schedule,-1,375.0,0,offline,Paper timetable
+0,Standard,None,35,1500,coverage,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,None,35,1500,preparation,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,None,35,1500,preparation,Read the schedule,-1,375.0,0,offline,Paper timetable
+0,Standard,None,35,1500,preparation,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,None,105,350,coverage,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,None,105,350,coverage,Read the schedule,-1,375.0,0,offline,Paper timetable
+0,Standard,None,105,350,coverage,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,None,105,350,preparation,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,None,105,350,preparation,Read the schedule,-1,375.0,0,offline,Paper timetable
+0,Standard,None,105,350,preparation,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,None,105,1500,coverage,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,None,105,1500,coverage,Read the schedule,-1,375.0,0,offline,Paper timetable
+0,Standard,None,105,1500,coverage,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,None,105,1500,preparation,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,None,105,1500,preparation,Read the schedule,-1,375.0,0,offline,Paper timetable
+0,Standard,None,105,1500,preparation,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,Schedule,35,350,coverage,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,Schedule,35,350,coverage,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Schedule,35,350,coverage,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,Schedule,35,350,preparation,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,Schedule,35,350,preparation,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Schedule,35,350,preparation,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,Schedule,35,1500,coverage,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,Schedule,35,1500,coverage,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Schedule,35,1500,coverage,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,Schedule,35,1500,preparation,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,Schedule,35,1500,preparation,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Schedule,35,1500,preparation,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,Schedule,105,350,coverage,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,Schedule,105,350,coverage,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Schedule,105,350,coverage,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,Schedule,105,350,preparation,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,Schedule,105,350,preparation,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Schedule,105,350,preparation,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,Schedule,105,1500,coverage,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,Schedule,105,1500,coverage,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Schedule,105,1500,coverage,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,Schedule,105,1500,preparation,Find the clinic,-1,75.0,0,offline,Printed locator
+0,Standard,Schedule,105,1500,preparation,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Schedule,105,1500,preparation,Review preparation,-1,1000.0,0,offline,Staffed callback
+0,Standard,Every,35,350,coverage,Find the clinic,-1,112.5,0,offline,Printed locator
+0,Standard,Every,35,350,coverage,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Every,35,350,coverage,Review preparation,-1,1500.0,0,offline,Staffed callback
+0,Standard,Every,35,350,preparation,Find the clinic,-1,112.5,0,offline,Printed locator
+0,Standard,Every,35,350,preparation,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Every,35,350,preparation,Review preparation,-1,1500.0,0,offline,Staffed callback
+0,Standard,Every,35,1500,coverage,Find the clinic,-1,112.5,0,offline,Printed locator
+0,Standard,Every,35,1500,coverage,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Every,35,1500,coverage,Review preparation,-1,1500.0,0,offline,Staffed callback
+0,Standard,Every,35,1500,preparation,Find the clinic,-1,112.5,0,offline,Printed locator
+0,Standard,Every,35,1500,preparation,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Every,35,1500,preparation,Review preparation,-1,1500.0,0,offline,Staffed callback
+0,Standard,Every,105,350,coverage,Find the clinic,-1,112.5,0,offline,Printed locator
+0,Standard,Every,105,350,coverage,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Every,105,350,coverage,Review preparation,-1,1500.0,0,offline,Staffed callback
+0,Standard,Every,105,350,preparation,Find the clinic,-1,112.5,0,offline,Printed locator
+0,Standard,Every,105,350,preparation,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Every,105,350,preparation,Review preparation,-1,1500.0,0,offline,Staffed callback
+0,Standard,Every,105,1500,coverage,Find the clinic,-1,112.5,0,offline,Printed locator
+0,Standard,Every,105,1500,coverage,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Every,105,1500,coverage,Review preparation,-1,1500.0,0,offline,Staffed callback
+0,Standard,Every,105,1500,preparation,Find the clinic,-1,112.5,0,offline,Printed locator
+0,Standard,Every,105,1500,preparation,Read the schedule,-1,562.5,0,offline,Paper timetable
+0,Standard,Every,105,1500,preparation,Review preparation,-1,1500.0,0,offline,Staffed callback
+0,Compact,None,35,350,coverage,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,None,35,350,coverage,Read the schedule,-1,100.0,0,offline,Paper timetable
+0,Compact,None,35,350,coverage,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,None,35,350,preparation,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,None,35,350,preparation,Read the schedule,-1,100.0,0,offline,Paper timetable
+0,Compact,None,35,350,preparation,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,None,35,1500,coverage,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,None,35,1500,coverage,Read the schedule,-1,100.0,0,offline,Paper timetable
+0,Compact,None,35,1500,coverage,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,None,35,1500,preparation,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,None,35,1500,preparation,Read the schedule,-1,100.0,0,offline,Paper timetable
+0,Compact,None,35,1500,preparation,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,None,105,350,coverage,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,None,105,350,coverage,Read the schedule,-1,100.0,0,offline,Paper timetable
+0,Compact,None,105,350,coverage,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,None,105,350,preparation,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,None,105,350,preparation,Read the schedule,-1,100.0,0,offline,Paper timetable
+0,Compact,None,105,350,preparation,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,None,105,1500,coverage,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,None,105,1500,coverage,Read the schedule,-1,100.0,0,offline,Paper timetable
+0,Compact,None,105,1500,coverage,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,None,105,1500,preparation,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,None,105,1500,preparation,Read the schedule,-1,100.0,0,offline,Paper timetable
+0,Compact,None,105,1500,preparation,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,Schedule,35,350,coverage,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,Schedule,35,350,coverage,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Schedule,35,350,coverage,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,Schedule,35,350,preparation,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,Schedule,35,350,preparation,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Schedule,35,350,preparation,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,Schedule,35,1500,coverage,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,Schedule,35,1500,coverage,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Schedule,35,1500,coverage,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,Schedule,35,1500,preparation,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,Schedule,35,1500,preparation,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Schedule,35,1500,preparation,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,Schedule,105,350,coverage,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,Schedule,105,350,coverage,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Schedule,105,350,coverage,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,Schedule,105,350,preparation,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,Schedule,105,350,preparation,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Schedule,105,350,preparation,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,Schedule,105,1500,coverage,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,Schedule,105,1500,coverage,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Schedule,105,1500,coverage,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,Schedule,105,1500,preparation,Find the clinic,-1,25.0,0,offline,Printed locator
+0,Compact,Schedule,105,1500,preparation,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Schedule,105,1500,preparation,Review preparation,-1,225.0,0,offline,Staffed callback
+0,Compact,Every,35,350,coverage,Find the clinic,-1,37.5,0,offline,Printed locator
+0,Compact,Every,35,350,coverage,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Every,35,350,coverage,Review preparation,-1,337.5,0,offline,Staffed callback
+0,Compact,Every,35,350,preparation,Find the clinic,-1,37.5,0,offline,Printed locator
+0,Compact,Every,35,350,preparation,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Every,35,350,preparation,Review preparation,-1,337.5,0,offline,Staffed callback
+0,Compact,Every,35,1500,coverage,Find the clinic,-1,37.5,0,offline,Printed locator
+0,Compact,Every,35,1500,coverage,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Every,35,1500,coverage,Review preparation,-1,337.5,0,offline,Staffed callback
+0,Compact,Every,35,1500,preparation,Find the clinic,-1,37.5,0,offline,Printed locator
+0,Compact,Every,35,1500,preparation,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Every,35,1500,preparation,Review preparation,-1,337.5,0,offline,Staffed callback
+0,Compact,Every,105,350,coverage,Find the clinic,-1,37.5,0,offline,Printed locator
+0,Compact,Every,105,350,coverage,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Every,105,350,coverage,Review preparation,-1,337.5,0,offline,Staffed callback
+0,Compact,Every,105,350,preparation,Find the clinic,-1,37.5,0,offline,Printed locator
+0,Compact,Every,105,350,preparation,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Every,105,350,preparation,Review preparation,-1,337.5,0,offline,Staffed callback
+0,Compact,Every,105,1500,coverage,Find the clinic,-1,37.5,0,offline,Printed locator
+0,Compact,Every,105,1500,coverage,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Every,105,1500,coverage,Review preparation,-1,337.5,0,offline,Staffed callback
+0,Compact,Every,105,1500,preparation,Find the clinic,-1,37.5,0,offline,Printed locator
+0,Compact,Every,105,1500,preparation,Read the schedule,-1,150.0,0,offline,Paper timetable
+0,Compact,Every,105,1500,preparation,Review preparation,-1,337.5,0,offline,Staffed callback
+25,Standard,None,35,350,coverage,Find the clinic,26.0,75.0,1,selected,
+25,Standard,None,35,350,coverage,Read the schedule,122.0,375.0,0,time_and_data,Paper timetable
+25,Standard,None,35,350,coverage,Review preparation,322.0,1000.0,0,time_and_data,Staffed callback
+25,Standard,None,35,350,preparation,Find the clinic,26.0,75.0,1,selected,
+25,Standard,None,35,350,preparation,Read the schedule,122.0,375.0,0,time_and_data,Paper timetable
+25,Standard,None,35,350,preparation,Review preparation,322.0,1000.0,0,time_and_data,Staffed callback
+25,Standard,None,35,1500,coverage,Find the clinic,26.0,75.0,1,selected,
+25,Standard,None,35,1500,coverage,Read the schedule,122.0,375.0,0,time,Paper timetable
+25,Standard,None,35,1500,coverage,Review preparation,322.0,1000.0,0,time,Staffed callback
+25,Standard,None,35,1500,preparation,Find the clinic,26.0,75.0,1,selected,
+25,Standard,None,35,1500,preparation,Read the schedule,122.0,375.0,0,time,Paper timetable
+25,Standard,None,35,1500,preparation,Review preparation,322.0,1000.0,0,time,Staffed callback
+25,Standard,None,105,350,coverage,Find the clinic,26.0,75.0,1,selected,
+25,Standard,None,105,350,coverage,Read the schedule,122.0,375.0,0,time_and_data,Paper timetable
+25,Standard,None,105,350,coverage,Review preparation,322.0,1000.0,0,time_and_data,Staffed callback
+25,Standard,None,105,350,preparation,Find the clinic,26.0,75.0,1,selected,
+25,Standard,None,105,350,preparation,Read the schedule,122.0,375.0,0,time_and_data,Paper timetable
+25,Standard,None,105,350,preparation,Review preparation,322.0,1000.0,0,time_and_data,Staffed callback
+25,Standard,None,105,1500,coverage,Find the clinic,26.0,75.0,1,selected,
+25,Standard,None,105,1500,coverage,Read the schedule,122.0,375.0,0,time,Paper timetable
+25,Standard,None,105,1500,coverage,Review preparation,322.0,1000.0,0,time,Staffed callback
+25,Standard,None,105,1500,preparation,Find the clinic,26.0,75.0,1,selected,
+25,Standard,None,105,1500,preparation,Read the schedule,122.0,375.0,0,time,Paper timetable
+25,Standard,None,105,1500,preparation,Review preparation,322.0,1000.0,0,time,Staffed callback
+25,Standard,Schedule,35,350,coverage,Find the clinic,26.0,75.0,1,selected,
+25,Standard,Schedule,35,350,coverage,Read the schedule,187.0,562.5,0,time_and_data,Paper timetable
+25,Standard,Schedule,35,350,coverage,Review preparation,322.0,1000.0,0,time_and_data,Staffed callback
+25,Standard,Schedule,35,350,preparation,Find the clinic,26.0,75.0,1,selected,
+25,Standard,Schedule,35,350,preparation,Read the schedule,187.0,562.5,0,time_and_data,Paper timetable
+25,Standard,Schedule,35,350,preparation,Review preparation,322.0,1000.0,0,time_and_data,Staffed callback
+25,Standard,Schedule,35,1500,coverage,Find the clinic,26.0,75.0,1,selected,
+25,Standard,Schedule,35,1500,coverage,Read the schedule,187.0,562.5,0,time,Paper timetable
+25,Standard,Schedule,35,1500,coverage,Review preparation,322.0,1000.0,0,time,Staffed callback
+25,Standard,Schedule,35,1500,preparation,Find the clinic,26.0,75.0,1,selected,
+25,Standard,Schedule,35,1500,preparation,Read the schedule,187.0,562.5,0,time,Paper timetable
+25,Standard,Schedule,35,1500,preparation,Review preparation,322.0,1000.0,0,time,Staffed callback
+25,Standard,Schedule,105,350,coverage,Find the clinic,26.0,75.0,1,selected,
+25,Standard,Schedule,105,350,coverage,Read the schedule,187.0,562.5,0,time_and_data,Paper timetable
+25,Standard,Schedule,105,350,coverage,Review preparation,322.0,1000.0,0,time_and_data,Staffed callback
+25,Standard,Schedule,105,350,preparation,Find the clinic,26.0,75.0,1,selected,
+25,Standard,Schedule,105,350,preparation,Read the schedule,187.0,562.5,0,time_and_data,Paper timetable
+25,Standard,Schedule,105,350,preparation,Review preparation,322.0,1000.0,0,time_and_data,Staffed callback
+25,Standard,Schedule,105,1500,coverage,Find the clinic,26.0,75.0,1,selected,
+25,Standard,Schedule,105,1500,coverage,Read the schedule,187.0,562.5,0,time,Paper timetable
+25,Standard,Schedule,105,1500,coverage,Review preparation,322.0,1000.0,0,time,Staffed callback
+25,Standard,Schedule,105,1500,preparation,Find the clinic,26.0,75.0,1,selected,
+25,Standard,Schedule,105,1500,preparation,Read the schedule,187.0,562.5,0,time,Paper timetable
+25,Standard,Schedule,105,1500,preparation,Review preparation,322.0,1000.0,0,time,Staffed callback
+25,Standard,Every,35,350,coverage,Find the clinic,43.0,112.5,0,time,Printed locator
+25,Standard,Every,35,350,coverage,Read the schedule,187.0,562.5,0,time_and_data,Paper timetable
+25,Standard,Every,35,350,coverage,Review preparation,487.0,1500.0,0,time_and_data,Staffed callback
+25,Standard,Every,35,350,preparation,Find the clinic,43.0,112.5,0,time,Printed locator
+25,Standard,Every,35,350,preparation,Read the schedule,187.0,562.5,0,time_and_data,Paper timetable
+25,Standard,Every,35,350,preparation,Review preparation,487.0,1500.0,0,time_and_data,Staffed callback
+25,Standard,Every,35,1500,coverage,Find the clinic,43.0,112.5,0,time,Printed locator
+25,Standard,Every,35,1500,coverage,Read the schedule,187.0,562.5,0,time,Paper timetable
+25,Standard,Every,35,1500,coverage,Review preparation,487.0,1500.0,0,time,Staffed callback
+25,Standard,Every,35,1500,preparation,Find the clinic,43.0,112.5,0,time,Printed locator
+25,Standard,Every,35,1500,preparation,Read the schedule,187.0,562.5,0,time,Paper timetable
+25,Standard,Every,35,1500,preparation,Review preparation,487.0,1500.0,0,time,Staffed callback
+25,Standard,Every,105,350,coverage,Find the clinic,43.0,112.5,1,selected,
+25,Standard,Every,105,350,coverage,Read the schedule,187.0,562.5,0,time_and_data,Paper timetable
+25,Standard,Every,105,350,coverage,Review preparation,487.0,1500.0,0,time_and_data,Staffed callback
+25,Standard,Every,105,350,preparation,Find the clinic,43.0,112.5,1,selected,
+25,Standard,Every,105,350,preparation,Read the schedule,187.0,562.5,0,time_and_data,Paper timetable
+25,Standard,Every,105,350,preparation,Review preparation,487.0,1500.0,0,time_and_data,Staffed callback
+25,Standard,Every,105,1500,coverage,Find the clinic,43.0,112.5,1,selected,
+25,Standard,Every,105,1500,coverage,Read the schedule,187.0,562.5,0,time,Paper timetable
+25,Standard,Every,105,1500,coverage,Review preparation,487.0,1500.0,0,time,Staffed callback
+25,Standard,Every,105,1500,preparation,Find the clinic,43.0,112.5,1,selected,
+25,Standard,Every,105,1500,preparation,Read the schedule,187.0,562.5,0,time,Paper timetable
+25,Standard,Every,105,1500,preparation,Review preparation,487.0,1500.0,0,time,Staffed callback
+25,Compact,None,35,350,coverage,Find the clinic,10.0,25.0,1,selected,
+25,Compact,None,35,350,coverage,Read the schedule,34.0,100.0,0,shared_budget,Paper timetable
+25,Compact,None,35,350,coverage,Review preparation,74.0,225.0,0,time,Staffed callback
+25,Compact,None,35,350,preparation,Find the clinic,10.0,25.0,1,selected,
+25,Compact,None,35,350,preparation,Read the schedule,34.0,100.0,0,shared_budget,Paper timetable
+25,Compact,None,35,350,preparation,Review preparation,74.0,225.0,0,time,Staffed callback
+25,Compact,None,35,1500,coverage,Find the clinic,10.0,25.0,1,selected,
+25,Compact,None,35,1500,coverage,Read the schedule,34.0,100.0,0,shared_budget,Paper timetable
+25,Compact,None,35,1500,coverage,Review preparation,74.0,225.0,0,time,Staffed callback
+25,Compact,None,35,1500,preparation,Find the clinic,10.0,25.0,1,selected,
+25,Compact,None,35,1500,preparation,Read the schedule,34.0,100.0,0,shared_budget,Paper timetable
+25,Compact,None,35,1500,preparation,Review preparation,74.0,225.0,0,time,Staffed callback
+25,Compact,None,105,350,coverage,Find the clinic,10.0,25.0,1,selected,
+25,Compact,None,105,350,coverage,Read the schedule,34.0,100.0,1,selected,
+25,Compact,None,105,350,coverage,Review preparation,74.0,225.0,0,shared_budget,Staffed callback
+25,Compact,None,105,350,preparation,Find the clinic,10.0,25.0,1,selected,
+25,Compact,None,105,350,preparation,Read the schedule,34.0,100.0,0,shared_budget,Paper timetable
+25,Compact,None,105,350,preparation,Review preparation,74.0,225.0,1,selected,
+25,Compact,None,105,1500,coverage,Find the clinic,10.0,25.0,1,selected,
+25,Compact,None,105,1500,coverage,Read the schedule,34.0,100.0,1,selected,
+25,Compact,None,105,1500,coverage,Review preparation,74.0,225.0,0,shared_budget,Staffed callback
+25,Compact,None,105,1500,preparation,Find the clinic,10.0,25.0,1,selected,
+25,Compact,None,105,1500,preparation,Read the schedule,34.0,100.0,0,shared_budget,Paper timetable
+25,Compact,None,105,1500,preparation,Review preparation,74.0,225.0,1,selected,
+25,Compact,Schedule,35,350,coverage,Find the clinic,10.0,25.0,1,selected,
+25,Compact,Schedule,35,350,coverage,Read the schedule,55.0,150.0,0,time,Paper timetable
+25,Compact,Schedule,35,350,coverage,Review preparation,74.0,225.0,0,time,Staffed callback
+25,Compact,Schedule,35,350,preparation,Find the clinic,10.0,25.0,1,selected,
+25,Compact,Schedule,35,350,preparation,Read the schedule,55.0,150.0,0,time,Paper timetable
+25,Compact,Schedule,35,350,preparation,Review preparation,74.0,225.0,0,time,Staffed callback
+25,Compact,Schedule,35,1500,coverage,Find the clinic,10.0,25.0,1,selected,
+25,Compact,Schedule,35,1500,coverage,Read the schedule,55.0,150.0,0,time,Paper timetable
+25,Compact,Schedule,35,1500,coverage,Review preparation,74.0,225.0,0,time,Staffed callback
+25,Compact,Schedule,35,1500,preparation,Find the clinic,10.0,25.0,1,selected,
+25,Compact,Schedule,35,1500,preparation,Read the schedule,55.0,150.0,0,time,Paper timetable
+25,Compact,Schedule,35,1500,preparation,Review preparation,74.0,225.0,0,time,Staffed callback
+25,Compact,Schedule,105,350,coverage,Find the clinic,10.0,25.0,1,selected,
+25,Compact,Schedule,105,350,coverage,Read the schedule,55.0,150.0,1,selected,
+25,Compact,Schedule,105,350,coverage,Review preparation,74.0,225.0,0,shared_budget,Staffed callback
+25,Compact,Schedule,105,350,preparation,Find the clinic,10.0,25.0,1,selected,
+25,Compact,Schedule,105,350,preparation,Read the schedule,55.0,150.0,0,shared_budget,Paper timetable
+25,Compact,Schedule,105,350,preparation,Review preparation,74.0,225.0,1,selected,
+25,Compact,Schedule,105,1500,coverage,Find the clinic,10.0,25.0,1,selected,
+25,Compact,Schedule,105,1500,coverage,Read the schedule,55.0,150.0,1,selected,
+25,Compact,Schedule,105,1500,coverage,Review preparation,74.0,225.0,0,shared_budget,Staffed callback
+25,Compact,Schedule,105,1500,preparation,Find the clinic,10.0,25.0,1,selected,
+25,Compact,Schedule,105,1500,preparation,Read the schedule,55.0,150.0,0,shared_budget,Paper timetable
+25,Compact,Schedule,105,1500,preparation,Review preparation,74.0,225.0,1,selected,
+25,Compact,Every,35,350,coverage,Find the clinic,19.0,37.5,1,selected,
+25,Compact,Every,35,350,coverage,Read the schedule,55.0,150.0,0,time,Paper timetable
+25,Compact,Every,35,350,coverage,Review preparation,115.0,337.5,0,time,Staffed callback
+25,Compact,Every,35,350,preparation,Find the clinic,19.0,37.5,1,selected,
+25,Compact,Every,35,350,preparation,Read the schedule,55.0,150.0,0,time,Paper timetable
+25,Compact,Every,35,350,preparation,Review preparation,115.0,337.5,0,time,Staffed callback
+25,Compact,Every,35,1500,coverage,Find the clinic,19.0,37.5,1,selected,
+25,Compact,Every,35,1500,coverage,Read the schedule,55.0,150.0,0,time,Paper timetable
+25,Compact,Every,35,1500,coverage,Review preparation,115.0,337.5,0,time,Staffed callback
+25,Compact,Every,35,1500,preparation,Find the clinic,19.0,37.5,1,selected,
+25,Compact,Every,35,1500,preparation,Read the schedule,55.0,150.0,0,time,Paper timetable
+25,Compact,Every,35,1500,preparation,Review preparation,115.0,337.5,0,time,Staffed callback
+25,Compact,Every,105,350,coverage,Find the clinic,19.0,37.5,1,selected,
+25,Compact,Every,105,350,coverage,Read the schedule,55.0,150.0,1,selected,
+25,Compact,Every,105,350,coverage,Review preparation,115.0,337.5,0,time,Staffed callback
+25,Compact,Every,105,350,preparation,Find the clinic,19.0,37.5,1,selected,
+25,Compact,Every,105,350,preparation,Read the schedule,55.0,150.0,1,selected,
+25,Compact,Every,105,350,preparation,Review preparation,115.0,337.5,0,time,Staffed callback
+25,Compact,Every,105,1500,coverage,Find the clinic,19.0,37.5,1,selected,
+25,Compact,Every,105,1500,coverage,Read the schedule,55.0,150.0,1,selected,
+25,Compact,Every,105,1500,coverage,Review preparation,115.0,337.5,0,time,Staffed callback
+25,Compact,Every,105,1500,preparation,Find the clinic,19.0,37.5,1,selected,
+25,Compact,Every,105,1500,preparation,Read the schedule,55.0,150.0,1,selected,
+25,Compact,Every,105,1500,preparation,Review preparation,115.0,337.5,0,time,Staffed callback
+100,Standard,None,35,350,coverage,Find the clinic,8.0,75.0,1,selected,
+100,Standard,None,35,350,coverage,Read the schedule,32.0,375.0,0,data,Paper timetable
+100,Standard,None,35,350,coverage,Review preparation,82.0,1000.0,0,time_and_data,Staffed callback
+100,Standard,None,35,350,preparation,Find the clinic,8.0,75.0,1,selected,
+100,Standard,None,35,350,preparation,Read the schedule,32.0,375.0,0,data,Paper timetable
+100,Standard,None,35,350,preparation,Review preparation,82.0,1000.0,0,time_and_data,Staffed callback
+100,Standard,None,35,1500,coverage,Find the clinic,8.0,75.0,1,selected,
+100,Standard,None,35,1500,coverage,Read the schedule,32.0,375.0,0,shared_budget,Paper timetable
+100,Standard,None,35,1500,coverage,Review preparation,82.0,1000.0,0,time,Staffed callback
+100,Standard,None,35,1500,preparation,Find the clinic,8.0,75.0,1,selected,
+100,Standard,None,35,1500,preparation,Read the schedule,32.0,375.0,0,shared_budget,Paper timetable
+100,Standard,None,35,1500,preparation,Review preparation,82.0,1000.0,0,time,Staffed callback
+100,Standard,None,105,350,coverage,Find the clinic,8.0,75.0,1,selected,
+100,Standard,None,105,350,coverage,Read the schedule,32.0,375.0,0,data,Paper timetable
+100,Standard,None,105,350,coverage,Review preparation,82.0,1000.0,0,data,Staffed callback
+100,Standard,None,105,350,preparation,Find the clinic,8.0,75.0,1,selected,
+100,Standard,None,105,350,preparation,Read the schedule,32.0,375.0,0,data,Paper timetable
+100,Standard,None,105,350,preparation,Review preparation,82.0,1000.0,0,data,Staffed callback
+100,Standard,None,105,1500,coverage,Find the clinic,8.0,75.0,1,selected,
+100,Standard,None,105,1500,coverage,Read the schedule,32.0,375.0,1,selected,
+100,Standard,None,105,1500,coverage,Review preparation,82.0,1000.0,0,shared_budget,Staffed callback
+100,Standard,None,105,1500,preparation,Find the clinic,8.0,75.0,1,selected,
+100,Standard,None,105,1500,preparation,Read the schedule,32.0,375.0,0,shared_budget,Paper timetable
+100,Standard,None,105,1500,preparation,Review preparation,82.0,1000.0,1,selected,
+100,Standard,Schedule,35,350,coverage,Find the clinic,8.0,75.0,1,selected,
+100,Standard,Schedule,35,350,coverage,Read the schedule,52.0,562.5,0,time_and_data,Paper timetable
+100,Standard,Schedule,35,350,coverage,Review preparation,82.0,1000.0,0,time_and_data,Staffed callback
+100,Standard,Schedule,35,350,preparation,Find the clinic,8.0,75.0,1,selected,
+100,Standard,Schedule,35,350,preparation,Read the schedule,52.0,562.5,0,time_and_data,Paper timetable
+100,Standard,Schedule,35,350,preparation,Review preparation,82.0,1000.0,0,time_and_data,Staffed callback
+100,Standard,Schedule,35,1500,coverage,Find the clinic,8.0,75.0,1,selected,
+100,Standard,Schedule,35,1500,coverage,Read the schedule,52.0,562.5,0,time,Paper timetable
+100,Standard,Schedule,35,1500,coverage,Review preparation,82.0,1000.0,0,time,Staffed callback
+100,Standard,Schedule,35,1500,preparation,Find the clinic,8.0,75.0,1,selected,
+100,Standard,Schedule,35,1500,preparation,Read the schedule,52.0,562.5,0,time,Paper timetable
+100,Standard,Schedule,35,1500,preparation,Review preparation,82.0,1000.0,0,time,Staffed callback
+100,Standard,Schedule,105,350,coverage,Find the clinic,8.0,75.0,1,selected,
+100,Standard,Schedule,105,350,coverage,Read the schedule,52.0,562.5,0,data,Paper timetable
+100,Standard,Schedule,105,350,coverage,Review preparation,82.0,1000.0,0,data,Staffed callback
+100,Standard,Schedule,105,350,preparation,Find the clinic,8.0,75.0,1,selected,
+100,Standard,Schedule,105,350,preparation,Read the schedule,52.0,562.5,0,data,Paper timetable
+100,Standard,Schedule,105,350,preparation,Review preparation,82.0,1000.0,0,data,Staffed callback
+100,Standard,Schedule,105,1500,coverage,Find the clinic,8.0,75.0,1,selected,
+100,Standard,Schedule,105,1500,coverage,Read the schedule,52.0,562.5,1,selected,
+100,Standard,Schedule,105,1500,coverage,Review preparation,82.0,1000.0,0,shared_budget,Staffed callback
+100,Standard,Schedule,105,1500,preparation,Find the clinic,8.0,75.0,1,selected,
+100,Standard,Schedule,105,1500,preparation,Read the schedule,52.0,562.5,0,shared_budget,Paper timetable
+100,Standard,Schedule,105,1500,preparation,Review preparation,82.0,1000.0,1,selected,
+100,Standard,Every,35,350,coverage,Find the clinic,16.0,112.5,1,selected,
+100,Standard,Every,35,350,coverage,Read the schedule,52.0,562.5,0,time_and_data,Paper timetable
+100,Standard,Every,35,350,coverage,Review preparation,127.0,1500.0,0,time_and_data,Staffed callback
+100,Standard,Every,35,350,preparation,Find the clinic,16.0,112.5,1,selected,
+100,Standard,Every,35,350,preparation,Read the schedule,52.0,562.5,0,time_and_data,Paper timetable
+100,Standard,Every,35,350,preparation,Review preparation,127.0,1500.0,0,time_and_data,Staffed callback
+100,Standard,Every,35,1500,coverage,Find the clinic,16.0,112.5,1,selected,
+100,Standard,Every,35,1500,coverage,Read the schedule,52.0,562.5,0,time,Paper timetable
+100,Standard,Every,35,1500,coverage,Review preparation,127.0,1500.0,0,time,Staffed callback
+100,Standard,Every,35,1500,preparation,Find the clinic,16.0,112.5,1,selected,
+100,Standard,Every,35,1500,preparation,Read the schedule,52.0,562.5,0,time,Paper timetable
+100,Standard,Every,35,1500,preparation,Review preparation,127.0,1500.0,0,time,Staffed callback
+100,Standard,Every,105,350,coverage,Find the clinic,16.0,112.5,1,selected,
+100,Standard,Every,105,350,coverage,Read the schedule,52.0,562.5,0,data,Paper timetable
+100,Standard,Every,105,350,coverage,Review preparation,127.0,1500.0,0,time_and_data,Staffed callback
+100,Standard,Every,105,350,preparation,Find the clinic,16.0,112.5,1,selected,
+100,Standard,Every,105,350,preparation,Read the schedule,52.0,562.5,0,data,Paper timetable
+100,Standard,Every,105,350,preparation,Review preparation,127.0,1500.0,0,time_and_data,Staffed callback
+100,Standard,Every,105,1500,coverage,Find the clinic,16.0,112.5,1,selected,
+100,Standard,Every,105,1500,coverage,Read the schedule,52.0,562.5,1,selected,
+100,Standard,Every,105,1500,coverage,Review preparation,127.0,1500.0,0,time,Staffed callback
+100,Standard,Every,105,1500,preparation,Find the clinic,16.0,112.5,1,selected,
+100,Standard,Every,105,1500,preparation,Read the schedule,52.0,562.5,1,selected,
+100,Standard,Every,105,1500,preparation,Review preparation,127.0,1500.0,0,time,Staffed callback
+100,Compact,None,35,350,coverage,Find the clinic,4.0,25.0,1,selected,
+100,Compact,None,35,350,coverage,Read the schedule,10.0,100.0,1,selected,
+100,Compact,None,35,350,coverage,Review preparation,20.0,225.0,1,selected,
+100,Compact,None,35,350,preparation,Find the clinic,4.0,25.0,1,selected,
+100,Compact,None,35,350,preparation,Read the schedule,10.0,100.0,1,selected,
+100,Compact,None,35,350,preparation,Review preparation,20.0,225.0,1,selected,
+100,Compact,None,35,1500,coverage,Find the clinic,4.0,25.0,1,selected,
+100,Compact,None,35,1500,coverage,Read the schedule,10.0,100.0,1,selected,
+100,Compact,None,35,1500,coverage,Review preparation,20.0,225.0,1,selected,
+100,Compact,None,35,1500,preparation,Find the clinic,4.0,25.0,1,selected,
+100,Compact,None,35,1500,preparation,Read the schedule,10.0,100.0,1,selected,
+100,Compact,None,35,1500,preparation,Review preparation,20.0,225.0,1,selected,
+100,Compact,None,105,350,coverage,Find the clinic,4.0,25.0,1,selected,
+100,Compact,None,105,350,coverage,Read the schedule,10.0,100.0,1,selected,
+100,Compact,None,105,350,coverage,Review preparation,20.0,225.0,1,selected,
+100,Compact,None,105,350,preparation,Find the clinic,4.0,25.0,1,selected,
+100,Compact,None,105,350,preparation,Read the schedule,10.0,100.0,1,selected,
+100,Compact,None,105,350,preparation,Review preparation,20.0,225.0,1,selected,
+100,Compact,None,105,1500,coverage,Find the clinic,4.0,25.0,1,selected,
+100,Compact,None,105,1500,coverage,Read the schedule,10.0,100.0,1,selected,
+100,Compact,None,105,1500,coverage,Review preparation,20.0,225.0,1,selected,
+100,Compact,None,105,1500,preparation,Find the clinic,4.0,25.0,1,selected,
+100,Compact,None,105,1500,preparation,Read the schedule,10.0,100.0,1,selected,
+100,Compact,None,105,1500,preparation,Review preparation,20.0,225.0,1,selected,
+100,Compact,Schedule,35,350,coverage,Find the clinic,4.0,25.0,1,selected,
+100,Compact,Schedule,35,350,coverage,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Schedule,35,350,coverage,Review preparation,20.0,225.0,0,shared_budget,Staffed callback
+100,Compact,Schedule,35,350,preparation,Find the clinic,4.0,25.0,1,selected,
+100,Compact,Schedule,35,350,preparation,Read the schedule,19.0,150.0,0,shared_budget,Paper timetable
+100,Compact,Schedule,35,350,preparation,Review preparation,20.0,225.0,1,selected,
+100,Compact,Schedule,35,1500,coverage,Find the clinic,4.0,25.0,1,selected,
+100,Compact,Schedule,35,1500,coverage,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Schedule,35,1500,coverage,Review preparation,20.0,225.0,0,shared_budget,Staffed callback
+100,Compact,Schedule,35,1500,preparation,Find the clinic,4.0,25.0,1,selected,
+100,Compact,Schedule,35,1500,preparation,Read the schedule,19.0,150.0,0,shared_budget,Paper timetable
+100,Compact,Schedule,35,1500,preparation,Review preparation,20.0,225.0,1,selected,
+100,Compact,Schedule,105,350,coverage,Find the clinic,4.0,25.0,1,selected,
+100,Compact,Schedule,105,350,coverage,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Schedule,105,350,coverage,Review preparation,20.0,225.0,0,shared_budget,Staffed callback
+100,Compact,Schedule,105,350,preparation,Find the clinic,4.0,25.0,1,selected,
+100,Compact,Schedule,105,350,preparation,Read the schedule,19.0,150.0,0,shared_budget,Paper timetable
+100,Compact,Schedule,105,350,preparation,Review preparation,20.0,225.0,1,selected,
+100,Compact,Schedule,105,1500,coverage,Find the clinic,4.0,25.0,1,selected,
+100,Compact,Schedule,105,1500,coverage,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Schedule,105,1500,coverage,Review preparation,20.0,225.0,1,selected,
+100,Compact,Schedule,105,1500,preparation,Find the clinic,4.0,25.0,1,selected,
+100,Compact,Schedule,105,1500,preparation,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Schedule,105,1500,preparation,Review preparation,20.0,225.0,1,selected,
+100,Compact,Every,35,350,coverage,Find the clinic,10.0,37.5,1,selected,
+100,Compact,Every,35,350,coverage,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Every,35,350,coverage,Review preparation,34.0,337.5,0,shared_budget,Staffed callback
+100,Compact,Every,35,350,preparation,Find the clinic,10.0,37.5,0,shared_budget,Printed locator
+100,Compact,Every,35,350,preparation,Read the schedule,19.0,150.0,0,shared_budget,Paper timetable
+100,Compact,Every,35,350,preparation,Review preparation,34.0,337.5,1,selected,
+100,Compact,Every,35,1500,coverage,Find the clinic,10.0,37.5,1,selected,
+100,Compact,Every,35,1500,coverage,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Every,35,1500,coverage,Review preparation,34.0,337.5,0,shared_budget,Staffed callback
+100,Compact,Every,35,1500,preparation,Find the clinic,10.0,37.5,0,shared_budget,Printed locator
+100,Compact,Every,35,1500,preparation,Read the schedule,19.0,150.0,0,shared_budget,Paper timetable
+100,Compact,Every,35,1500,preparation,Review preparation,34.0,337.5,1,selected,
+100,Compact,Every,105,350,coverage,Find the clinic,10.0,37.5,1,selected,
+100,Compact,Every,105,350,coverage,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Every,105,350,coverage,Review preparation,34.0,337.5,0,shared_budget,Staffed callback
+100,Compact,Every,105,350,preparation,Find the clinic,10.0,37.5,0,shared_budget,Printed locator
+100,Compact,Every,105,350,preparation,Read the schedule,19.0,150.0,0,shared_budget,Paper timetable
+100,Compact,Every,105,350,preparation,Review preparation,34.0,337.5,1,selected,
+100,Compact,Every,105,1500,coverage,Find the clinic,10.0,37.5,1,selected,
+100,Compact,Every,105,1500,coverage,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Every,105,1500,coverage,Review preparation,34.0,337.5,1,selected,
+100,Compact,Every,105,1500,preparation,Find the clinic,10.0,37.5,1,selected,
+100,Compact,Every,105,1500,preparation,Read the schedule,19.0,150.0,1,selected,
+100,Compact,Every,105,1500,preparation,Review preparation,34.0,337.5,1,selected,
+800,Standard,None,35,350,coverage,Find the clinic,2.75,75.0,1,selected,
+800,Standard,None,35,350,coverage,Read the schedule,5.75,375.0,0,data,Paper timetable
+800,Standard,None,35,350,coverage,Review preparation,12.0,1000.0,0,data,Staffed callback
+800,Standard,None,35,350,preparation,Find the clinic,2.75,75.0,1,selected,
+800,Standard,None,35,350,preparation,Read the schedule,5.75,375.0,0,data,Paper timetable
+800,Standard,None,35,350,preparation,Review preparation,12.0,1000.0,0,data,Staffed callback
+800,Standard,None,35,1500,coverage,Find the clinic,2.75,75.0,1,selected,
+800,Standard,None,35,1500,coverage,Read the schedule,5.75,375.0,1,selected,
+800,Standard,None,35,1500,coverage,Review preparation,12.0,1000.0,1,selected,
+800,Standard,None,35,1500,preparation,Find the clinic,2.75,75.0,1,selected,
+800,Standard,None,35,1500,preparation,Read the schedule,5.75,375.0,1,selected,
+800,Standard,None,35,1500,preparation,Review preparation,12.0,1000.0,1,selected,
+800,Standard,None,105,350,coverage,Find the clinic,2.75,75.0,1,selected,
+800,Standard,None,105,350,coverage,Read the schedule,5.75,375.0,0,data,Paper timetable
+800,Standard,None,105,350,coverage,Review preparation,12.0,1000.0,0,data,Staffed callback
+800,Standard,None,105,350,preparation,Find the clinic,2.75,75.0,1,selected,
+800,Standard,None,105,350,preparation,Read the schedule,5.75,375.0,0,data,Paper timetable
+800,Standard,None,105,350,preparation,Review preparation,12.0,1000.0,0,data,Staffed callback
+800,Standard,None,105,1500,coverage,Find the clinic,2.75,75.0,1,selected,
+800,Standard,None,105,1500,coverage,Read the schedule,5.75,375.0,1,selected,
+800,Standard,None,105,1500,coverage,Review preparation,12.0,1000.0,1,selected,
+800,Standard,None,105,1500,preparation,Find the clinic,2.75,75.0,1,selected,
+800,Standard,None,105,1500,preparation,Read the schedule,5.75,375.0,1,selected,
+800,Standard,None,105,1500,preparation,Review preparation,12.0,1000.0,1,selected,
+800,Standard,Schedule,35,350,coverage,Find the clinic,2.75,75.0,1,selected,
+800,Standard,Schedule,35,350,coverage,Read the schedule,12.625,562.5,0,data,Paper timetable
+800,Standard,Schedule,35,350,coverage,Review preparation,12.0,1000.0,0,data,Staffed callback
+800,Standard,Schedule,35,350,preparation,Find the clinic,2.75,75.0,1,selected,
+800,Standard,Schedule,35,350,preparation,Read the schedule,12.625,562.5,0,data,Paper timetable
+800,Standard,Schedule,35,350,preparation,Review preparation,12.0,1000.0,0,data,Staffed callback
+800,Standard,Schedule,35,1500,coverage,Find the clinic,2.75,75.0,1,selected,
+800,Standard,Schedule,35,1500,coverage,Read the schedule,12.625,562.5,0,shared_budget,Paper timetable
+800,Standard,Schedule,35,1500,coverage,Review preparation,12.0,1000.0,1,selected,
+800,Standard,Schedule,35,1500,preparation,Find the clinic,2.75,75.0,1,selected,
+800,Standard,Schedule,35,1500,preparation,Read the schedule,12.625,562.5,0,shared_budget,Paper timetable
+800,Standard,Schedule,35,1500,preparation,Review preparation,12.0,1000.0,1,selected,
+800,Standard,Schedule,105,350,coverage,Find the clinic,2.75,75.0,1,selected,
+800,Standard,Schedule,105,350,coverage,Read the schedule,12.625,562.5,0,data,Paper timetable
+800,Standard,Schedule,105,350,coverage,Review preparation,12.0,1000.0,0,data,Staffed callback
+800,Standard,Schedule,105,350,preparation,Find the clinic,2.75,75.0,1,selected,
+800,Standard,Schedule,105,350,preparation,Read the schedule,12.625,562.5,0,data,Paper timetable
+800,Standard,Schedule,105,350,preparation,Review preparation,12.0,1000.0,0,data,Staffed callback
+800,Standard,Schedule,105,1500,coverage,Find the clinic,2.75,75.0,1,selected,
+800,Standard,Schedule,105,1500,coverage,Read the schedule,12.625,562.5,0,shared_budget,Paper timetable
+800,Standard,Schedule,105,1500,coverage,Review preparation,12.0,1000.0,1,selected,
+800,Standard,Schedule,105,1500,preparation,Find the clinic,2.75,75.0,1,selected,
+800,Standard,Schedule,105,1500,preparation,Read the schedule,12.625,562.5,0,shared_budget,Paper timetable
+800,Standard,Schedule,105,1500,preparation,Review preparation,12.0,1000.0,1,selected,
+800,Standard,Every,35,350,coverage,Find the clinic,8.125,112.5,1,selected,
+800,Standard,Every,35,350,coverage,Read the schedule,12.625,562.5,0,data,Paper timetable
+800,Standard,Every,35,350,coverage,Review preparation,22.0,1500.0,0,data,Staffed callback
+800,Standard,Every,35,350,preparation,Find the clinic,8.125,112.5,1,selected,
+800,Standard,Every,35,350,preparation,Read the schedule,12.625,562.5,0,data,Paper timetable
+800,Standard,Every,35,350,preparation,Review preparation,22.0,1500.0,0,data,Staffed callback
+800,Standard,Every,35,1500,coverage,Find the clinic,8.125,112.5,1,selected,
+800,Standard,Every,35,1500,coverage,Read the schedule,12.625,562.5,1,selected,
+800,Standard,Every,35,1500,coverage,Review preparation,22.0,1500.0,0,shared_budget,Staffed callback
+800,Standard,Every,35,1500,preparation,Find the clinic,8.125,112.5,0,shared_budget,Printed locator
+800,Standard,Every,35,1500,preparation,Read the schedule,12.625,562.5,0,shared_budget,Paper timetable
+800,Standard,Every,35,1500,preparation,Review preparation,22.0,1500.0,1,selected,
+800,Standard,Every,105,350,coverage,Find the clinic,8.125,112.5,1,selected,
+800,Standard,Every,105,350,coverage,Read the schedule,12.625,562.5,0,data,Paper timetable
+800,Standard,Every,105,350,coverage,Review preparation,22.0,1500.0,0,data,Staffed callback
+800,Standard,Every,105,350,preparation,Find the clinic,8.125,112.5,1,selected,
+800,Standard,Every,105,350,preparation,Read the schedule,12.625,562.5,0,data,Paper timetable
+800,Standard,Every,105,350,preparation,Review preparation,22.0,1500.0,0,data,Staffed callback
+800,Standard,Every,105,1500,coverage,Find the clinic,8.125,112.5,1,selected,
+800,Standard,Every,105,1500,coverage,Read the schedule,12.625,562.5,1,selected,
+800,Standard,Every,105,1500,coverage,Review preparation,22.0,1500.0,0,shared_budget,Staffed callback
+800,Standard,Every,105,1500,preparation,Find the clinic,8.125,112.5,0,shared_budget,Printed locator
+800,Standard,Every,105,1500,preparation,Read the schedule,12.625,562.5,0,shared_budget,Paper timetable
+800,Standard,Every,105,1500,preparation,Review preparation,22.0,1500.0,1,selected,
+800,Compact,None,35,350,coverage,Find the clinic,2.25,25.0,1,selected,
+800,Compact,None,35,350,coverage,Read the schedule,3.0,100.0,1,selected,
+800,Compact,None,35,350,coverage,Review preparation,4.25,225.0,1,selected,
+800,Compact,None,35,350,preparation,Find the clinic,2.25,25.0,1,selected,
+800,Compact,None,35,350,preparation,Read the schedule,3.0,100.0,1,selected,
+800,Compact,None,35,350,preparation,Review preparation,4.25,225.0,1,selected,
+800,Compact,None,35,1500,coverage,Find the clinic,2.25,25.0,1,selected,
+800,Compact,None,35,1500,coverage,Read the schedule,3.0,100.0,1,selected,
+800,Compact,None,35,1500,coverage,Review preparation,4.25,225.0,1,selected,
+800,Compact,None,35,1500,preparation,Find the clinic,2.25,25.0,1,selected,
+800,Compact,None,35,1500,preparation,Read the schedule,3.0,100.0,1,selected,
+800,Compact,None,35,1500,preparation,Review preparation,4.25,225.0,1,selected,
+800,Compact,None,105,350,coverage,Find the clinic,2.25,25.0,1,selected,
+800,Compact,None,105,350,coverage,Read the schedule,3.0,100.0,1,selected,
+800,Compact,None,105,350,coverage,Review preparation,4.25,225.0,1,selected,
+800,Compact,None,105,350,preparation,Find the clinic,2.25,25.0,1,selected,
+800,Compact,None,105,350,preparation,Read the schedule,3.0,100.0,1,selected,
+800,Compact,None,105,350,preparation,Review preparation,4.25,225.0,1,selected,
+800,Compact,None,105,1500,coverage,Find the clinic,2.25,25.0,1,selected,
+800,Compact,None,105,1500,coverage,Read the schedule,3.0,100.0,1,selected,
+800,Compact,None,105,1500,coverage,Review preparation,4.25,225.0,1,selected,
+800,Compact,None,105,1500,preparation,Find the clinic,2.25,25.0,1,selected,
+800,Compact,None,105,1500,preparation,Read the schedule,3.0,100.0,1,selected,
+800,Compact,None,105,1500,preparation,Review preparation,4.25,225.0,1,selected,
+800,Compact,Schedule,35,350,coverage,Find the clinic,2.25,25.0,1,selected,
+800,Compact,Schedule,35,350,coverage,Read the schedule,8.5,150.0,0,shared_budget,Paper timetable
+800,Compact,Schedule,35,350,coverage,Review preparation,4.25,225.0,1,selected,
+800,Compact,Schedule,35,350,preparation,Find the clinic,2.25,25.0,1,selected,
+800,Compact,Schedule,35,350,preparation,Read the schedule,8.5,150.0,0,shared_budget,Paper timetable
+800,Compact,Schedule,35,350,preparation,Review preparation,4.25,225.0,1,selected,
+800,Compact,Schedule,35,1500,coverage,Find the clinic,2.25,25.0,1,selected,
+800,Compact,Schedule,35,1500,coverage,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Schedule,35,1500,coverage,Review preparation,4.25,225.0,1,selected,
+800,Compact,Schedule,35,1500,preparation,Find the clinic,2.25,25.0,1,selected,
+800,Compact,Schedule,35,1500,preparation,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Schedule,35,1500,preparation,Review preparation,4.25,225.0,1,selected,
+800,Compact,Schedule,105,350,coverage,Find the clinic,2.25,25.0,1,selected,
+800,Compact,Schedule,105,350,coverage,Read the schedule,8.5,150.0,0,shared_budget,Paper timetable
+800,Compact,Schedule,105,350,coverage,Review preparation,4.25,225.0,1,selected,
+800,Compact,Schedule,105,350,preparation,Find the clinic,2.25,25.0,1,selected,
+800,Compact,Schedule,105,350,preparation,Read the schedule,8.5,150.0,0,shared_budget,Paper timetable
+800,Compact,Schedule,105,350,preparation,Review preparation,4.25,225.0,1,selected,
+800,Compact,Schedule,105,1500,coverage,Find the clinic,2.25,25.0,1,selected,
+800,Compact,Schedule,105,1500,coverage,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Schedule,105,1500,coverage,Review preparation,4.25,225.0,1,selected,
+800,Compact,Schedule,105,1500,preparation,Find the clinic,2.25,25.0,1,selected,
+800,Compact,Schedule,105,1500,preparation,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Schedule,105,1500,preparation,Review preparation,4.25,225.0,1,selected,
+800,Compact,Every,35,350,coverage,Find the clinic,7.375,37.5,1,selected,
+800,Compact,Every,35,350,coverage,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Every,35,350,coverage,Review preparation,10.375,337.5,0,shared_budget,Staffed callback
+800,Compact,Every,35,350,preparation,Find the clinic,7.375,37.5,0,shared_budget,Printed locator
+800,Compact,Every,35,350,preparation,Read the schedule,8.5,150.0,0,shared_budget,Paper timetable
+800,Compact,Every,35,350,preparation,Review preparation,10.375,337.5,1,selected,
+800,Compact,Every,35,1500,coverage,Find the clinic,7.375,37.5,1,selected,
+800,Compact,Every,35,1500,coverage,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Every,35,1500,coverage,Review preparation,10.375,337.5,1,selected,
+800,Compact,Every,35,1500,preparation,Find the clinic,7.375,37.5,1,selected,
+800,Compact,Every,35,1500,preparation,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Every,35,1500,preparation,Review preparation,10.375,337.5,1,selected,
+800,Compact,Every,105,350,coverage,Find the clinic,7.375,37.5,1,selected,
+800,Compact,Every,105,350,coverage,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Every,105,350,coverage,Review preparation,10.375,337.5,0,shared_budget,Staffed callback
+800,Compact,Every,105,350,preparation,Find the clinic,7.375,37.5,0,shared_budget,Printed locator
+800,Compact,Every,105,350,preparation,Read the schedule,8.5,150.0,0,shared_budget,Paper timetable
+800,Compact,Every,105,350,preparation,Review preparation,10.375,337.5,1,selected,
+800,Compact,Every,105,1500,coverage,Find the clinic,7.375,37.5,1,selected,
+800,Compact,Every,105,1500,coverage,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Every,105,1500,coverage,Review preparation,10.375,337.5,1,selected,
+800,Compact,Every,105,1500,preparation,Find the clinic,7.375,37.5,1,selected,
+800,Compact,Every,105,1500,preparation,Read the schedule,8.5,150.0,1,selected,
+800,Compact,Every,105,1500,preparation,Review preparation,10.375,337.5,1,selected,

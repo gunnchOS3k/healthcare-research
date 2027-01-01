@@ -1,0 +1,7 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:healthcare AND TITLE_ABS:simulation AND TITLE_ABS:reproducibility AND TITLE_ABS:open AND TITLE_ABS:source",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahealthcare+AND+TITLE_ABS%3Asimulation+AND+TITLE_ABS%3Areproducibility+AND+TITLE_ABS%3Aopen+AND+TITLE_ABS%3Asource&format=json&pageSize=6&resultType=core",
+ "total": 0,
+ "records": [],
+ "utc": "2026-12-27T19:39:06.390793+00:00"
+}

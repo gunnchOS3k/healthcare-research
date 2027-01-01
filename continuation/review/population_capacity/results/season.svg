@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 645" width="1150" height="645" role="img">
+<title>When should a 20-day increase in inventory begin?</title><desc>Each added roster supplies 60 staffed bed-days. Unplaced requests count once. Lower values mean fewer unplaced requests.</desc>
+<rect width="1150" height="645" fill="white"/>
+<g font-family="Arial,sans-serif">
+<text x="30.00" y="36.00" text-anchor="start" fill="#163950" font-size="24">When should a 20-day increase in inventory begin?</text>
+<text x="30.00" y="64.00" text-anchor="start" fill="#163950" font-size="16">Each added roster supplies 60 staffed bed-days. Unplaced requests count once. Lower values mean fewer unplaced requests.</text>
+<text x="300.00" y="118.00" text-anchor="middle" fill="#163950" font-size="18">No physical closure</text>
+<text x="300.00" y="145.00" text-anchor="middle" fill="#163950" font-size="14">Base unplaced    ·    peak 70    ·    full season 91</text>
+<path d="M75.00 470.00 L525.00 470.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="61.00" y="475.00" text-anchor="end" fill="#163950" font-size="14">50</text>
+<path d="M75.00 410.00 L525.00 410.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="61.00" y="415.00" text-anchor="end" fill="#163950" font-size="14">60</text>
+<path d="M75.00 350.00 L525.00 350.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="61.00" y="355.00" text-anchor="end" fill="#163950" font-size="14">70</text>
+<path d="M75.00 290.00 L525.00 290.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="61.00" y="295.00" text-anchor="end" fill="#163950" font-size="14">80</text>
+<path d="M75.00 230.00 L525.00 230.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="61.00" y="235.00" text-anchor="end" fill="#163950" font-size="14">90</text>
+<path d="M75.00 170.00 L525.00 170.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="61.00" y="175.00" text-anchor="end" fill="#163950" font-size="14">100</text>
+<text x="75.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">41</text>
+<text x="165.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">45</text>
+<text x="255.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">49</text>
+<text x="345.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">53</text>
+<text x="435.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">57</text>
+<text x="525.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">61</text>
+<path d="M75.00 458.00 L525.00 458.00" stroke="#057063" stroke-width="1.6" stroke-dasharray="8 5"/>
+<path d="M75.00 452.00 L525.00 452.00" stroke="#057063" stroke-width="1.6" stroke-dasharray="2 5"/>
+<polyline points="75.00,452.00 97.50,452.00 120.00,446.00 142.50,446.00 165.00,452.00 187.50,452.00 210.00,470.00 232.50,458.00 255.00,452.00 277.50,458.00 300.00,458.00 322.50,452.00 345.00,446.00 367.50,458.00 390.00,446.00 412.50,440.00 435.00,446.00 457.50,446.00 480.00,446.00 502.50,434.00 525.00,446.00" fill="none" stroke="#057063" stroke-width="2.6"/>
+<circle cx="75.00" cy="452" r="3.3" fill="#057063"><title>Peak, start day 41, 53 requests unplaced</title></circle>
+<circle cx="97.50" cy="452" r="3.3" fill="#057063"><title>Peak, start day 42, 53 requests unplaced</title></circle>
+<circle cx="120.00" cy="446" r="3.3" fill="#057063"><title>Peak, start day 43, 54 requests unplaced</title></circle>
+<circle cx="142.50" cy="446" r="3.3" fill="#057063"><title>Peak, start day 44, 54 requests unplaced</title></circle>
+<circle cx="165.00" cy="452" r="3.3" fill="#057063"><title>Peak, start day 45, 53 requests unplaced</title></circle>
+<circle cx="187.50" cy="452" r="3.3" fill="#057063"><title>Peak, start day 46, 53 requests unplaced</title></circle>
+<circle cx="210.00" cy="470" r="3.3" fill="#057063"><title>Peak, start day 47, 50 requests unplaced</title></circle>
+<circle cx="232.50" cy="458" r="3.3" fill="#057063"><title>Peak, start day 48, 52 requests unplaced</title></circle>
+<circle cx="255.00" cy="452" r="3.3" fill="#057063"><title>Peak, start day 49, 53 requests unplaced</title></circle>
+<circle cx="277.50" cy="458" r="3.3" fill="#057063"><title>Peak, start day 50, 52 requests unplaced</title></circle>
+<circle cx="300.00" cy="458" r="3.3" fill="#057063"><title>Peak, start day 51, 52 requests unplaced</title></circle>
+<circle cx="322.50" cy="452" r="3.3" fill="#057063"><title>Peak, start day 52, 53 requests unplaced</title></circle>
+<circle cx="345.00" cy="446" r="3.3" fill="#057063"><title>Peak, start day 53, 54 requests unplaced</title></circle>
+<circle cx="367.50" cy="458" r="3.3" fill="#057063"><title>Peak, start day 54, 52 requests unplaced</title></circle>
+<circle cx="390.00" cy="446" r="3.3" fill="#057063"><title>Peak, start day 55, 54 requests unplaced</title></circle>
+<circle cx="412.50" cy="440" r="3.3" fill="#057063"><title>Peak, start day 56, 55 requests unplaced</title></circle>
+<circle cx="435.00" cy="446" r="3.3" fill="#057063"><title>Peak, start day 57, 54 requests unplaced</title></circle>
+<circle cx="457.50" cy="446" r="3.3" fill="#057063"><title>Peak, start day 58, 54 requests unplaced</title></circle>
+<circle cx="480.00" cy="446" r="3.3" fill="#057063"><title>Peak, start day 59, 54 requests unplaced</title></circle>
+<circle cx="502.50" cy="434" r="3.3" fill="#057063"><title>Peak, start day 60, 56 requests unplaced</title></circle>
+<circle cx="525.00" cy="446" r="3.3" fill="#057063"><title>Peak, start day 61, 54 requests unplaced</title></circle>
+<path d="M75.00 326.00 L525.00 326.00" stroke="#92421a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<path d="M75.00 320.00 L525.00 320.00" stroke="#92421a" stroke-width="1.6" stroke-dasharray="2 5"/>
+<polyline points="75.00,326.00 97.50,326.00 120.00,320.00 142.50,320.00 165.00,326.00 187.50,326.00 210.00,344.00 232.50,332.00 255.00,326.00 277.50,332.00 300.00,332.00 322.50,326.00 345.00,320.00 367.50,332.00 390.00,320.00 412.50,314.00 435.00,320.00 457.50,320.00 480.00,326.00 502.50,308.00 525.00,308.00" fill="none" stroke="#92421a" stroke-width="2.6"/>
+<circle cx="75.00" cy="326" r="3.3" fill="#92421a"><title>Full season, start day 41, 74 requests unplaced</title></circle>
+<circle cx="97.50" cy="326" r="3.3" fill="#92421a"><title>Full season, start day 42, 74 requests unplaced</title></circle>
+<circle cx="120.00" cy="320" r="3.3" fill="#92421a"><title>Full season, start day 43, 75 requests unplaced</title></circle>
+<circle cx="142.50" cy="320" r="3.3" fill="#92421a"><title>Full season, start day 44, 75 requests unplaced</title></circle>
+<circle cx="165.00" cy="326" r="3.3" fill="#92421a"><title>Full season, start day 45, 74 requests unplaced</title></circle>
+<circle cx="187.50" cy="326" r="3.3" fill="#92421a"><title>Full season, start day 46, 74 requests unplaced</title></circle>
+<circle cx="210.00" cy="344" r="3.3" fill="#92421a"><title>Full season, start day 47, 71 requests unplaced</title></circle>
+<circle cx="232.50" cy="332" r="3.3" fill="#92421a"><title>Full season, start day 48, 73 requests unplaced</title></circle>
+<circle cx="255.00" cy="326" r="3.3" fill="#92421a"><title>Full season, start day 49, 74 requests unplaced</title></circle>
+<circle cx="277.50" cy="332" r="3.3" fill="#92421a"><title>Full season, start day 50, 73 requests unplaced</title></circle>
+<circle cx="300.00" cy="332" r="3.3" fill="#92421a"><title>Full season, start day 51, 73 requests unplaced</title></circle>
+<circle cx="322.50" cy="326" r="3.3" fill="#92421a"><title>Full season, start day 52, 74 requests unplaced</title></circle>
+<circle cx="345.00" cy="320" r="3.3" fill="#92421a"><title>Full season, start day 53, 75 requests unplaced</title></circle>
+<circle cx="367.50" cy="332" r="3.3" fill="#92421a"><title>Full season, start day 54, 73 requests unplaced</title></circle>
+<circle cx="390.00" cy="320" r="3.3" fill="#92421a"><title>Full season, start day 55, 75 requests unplaced</title></circle>
+<circle cx="412.50" cy="314" r="3.3" fill="#92421a"><title>Full season, start day 56, 76 requests unplaced</title></circle>
+<circle cx="435.00" cy="320" r="3.3" fill="#92421a"><title>Full season, start day 57, 75 requests unplaced</title></circle>
+<circle cx="457.50" cy="320" r="3.3" fill="#92421a"><title>Full season, start day 58, 75 requests unplaced</title></circle>
+<circle cx="480.00" cy="326" r="3.3" fill="#92421a"><title>Full season, start day 59, 74 requests unplaced</title></circle>
+<circle cx="502.50" cy="308" r="3.3" fill="#92421a"><title>Full season, start day 60, 77 requests unplaced</title></circle>
+<circle cx="525.00" cy="308" r="3.3" fill="#92421a"><title>Full season, start day 61, 77 requests unplaced</title></circle>
+<text x="855.00" y="118.00" text-anchor="middle" fill="#163950" font-size="18">Six physical places closed on days 51–60</text>
+<text x="855.00" y="145.00" text-anchor="middle" fill="#163950" font-size="14">Base unplaced    ·    peak 76    ·    full season 97</text>
+<path d="M630.00 470.00 L1080.00 470.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="616.00" y="475.00" text-anchor="end" fill="#163950" font-size="14">50</text>
+<path d="M630.00 410.00 L1080.00 410.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="616.00" y="415.00" text-anchor="end" fill="#163950" font-size="14">60</text>
+<path d="M630.00 350.00 L1080.00 350.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="616.00" y="355.00" text-anchor="end" fill="#163950" font-size="14">70</text>
+<path d="M630.00 290.00 L1080.00 290.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="616.00" y="295.00" text-anchor="end" fill="#163950" font-size="14">80</text>
+<path d="M630.00 230.00 L1080.00 230.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="616.00" y="235.00" text-anchor="end" fill="#163950" font-size="14">90</text>
+<path d="M630.00 170.00 L1080.00 170.00" stroke="#c0d0de" stroke-width="1" stroke-dasharray="none"/>
+<text x="616.00" y="175.00" text-anchor="end" fill="#163950" font-size="14">100</text>
+<text x="630.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">41</text>
+<text x="720.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">45</text>
+<text x="810.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">49</text>
+<text x="900.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">53</text>
+<text x="990.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">57</text>
+<text x="1080.00" y="524.00" text-anchor="middle" fill="#163950" font-size="14">61</text>
+<path d="M630.00 392.00 L1080.00 392.00" stroke="#057063" stroke-width="1.6" stroke-dasharray="8 5"/>
+<path d="M630.00 380.00 L1080.00 380.00" stroke="#057063" stroke-width="1.6" stroke-dasharray="2 5"/>
+<polyline points="630.00,356.00 652.50,356.00 675.00,350.00 697.50,350.00 720.00,350.00 742.50,350.00 765.00,368.00 787.50,362.00 810.00,356.00 832.50,356.00 855.00,356.00 877.50,362.00 900.00,362.00 922.50,374.00 945.00,374.00 967.50,374.00 990.00,380.00 1012.50,392.00 1035.00,392.00 1057.50,398.00 1080.00,410.00" fill="none" stroke="#057063" stroke-width="2.6"/>
+<circle cx="630.00" cy="356" r="3.3" fill="#057063"><title>Peak, start day 41, 69 requests unplaced</title></circle>
+<circle cx="652.50" cy="356" r="3.3" fill="#057063"><title>Peak, start day 42, 69 requests unplaced</title></circle>
+<circle cx="675.00" cy="350" r="3.3" fill="#057063"><title>Peak, start day 43, 70 requests unplaced</title></circle>
+<circle cx="697.50" cy="350" r="3.3" fill="#057063"><title>Peak, start day 44, 70 requests unplaced</title></circle>
+<circle cx="720.00" cy="350" r="3.3" fill="#057063"><title>Peak, start day 45, 70 requests unplaced</title></circle>
+<circle cx="742.50" cy="350" r="3.3" fill="#057063"><title>Peak, start day 46, 70 requests unplaced</title></circle>
+<circle cx="765.00" cy="368" r="3.3" fill="#057063"><title>Peak, start day 47, 67 requests unplaced</title></circle>
+<circle cx="787.50" cy="362" r="3.3" fill="#057063"><title>Peak, start day 48, 68 requests unplaced</title></circle>
+<circle cx="810.00" cy="356" r="3.3" fill="#057063"><title>Peak, start day 49, 69 requests unplaced</title></circle>
+<circle cx="832.50" cy="356" r="3.3" fill="#057063"><title>Peak, start day 50, 69 requests unplaced</title></circle>
+<circle cx="855.00" cy="356" r="3.3" fill="#057063"><title>Peak, start day 51, 69 requests unplaced</title></circle>
+<circle cx="877.50" cy="362" r="3.3" fill="#057063"><title>Peak, start day 52, 68 requests unplaced</title></circle>
+<circle cx="900.00" cy="362" r="3.3" fill="#057063"><title>Peak, start day 53, 68 requests unplaced</title></circle>
+<circle cx="922.50" cy="374" r="3.3" fill="#057063"><title>Peak, start day 54, 66 requests unplaced</title></circle>
+<circle cx="945.00" cy="374" r="3.3" fill="#057063"><title>Peak, start day 55, 66 requests unplaced</title></circle>
+<circle cx="967.50" cy="374" r="3.3" fill="#057063"><title>Peak, start day 56, 66 requests unplaced</title></circle>
+<circle cx="990.00" cy="380" r="3.3" fill="#057063"><title>Peak, start day 57, 65 requests unplaced</title></circle>
+<circle cx="1012.50" cy="392" r="3.3" fill="#057063"><title>Peak, start day 58, 63 requests unplaced</title></circle>
+<circle cx="1035.00" cy="392" r="3.3" fill="#057063"><title>Peak, start day 59, 63 requests unplaced</title></circle>
+<circle cx="1057.50" cy="398" r="3.3" fill="#057063"><title>Peak, start day 60, 62 requests unplaced</title></circle>
+<circle cx="1080.00" cy="410" r="3.3" fill="#057063"><title>Peak, start day 61, 60 requests unplaced</title></circle>
+<path d="M630.00 260.00 L1080.00 260.00" stroke="#92421a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<path d="M630.00 248.00 L1080.00 248.00" stroke="#92421a" stroke-width="1.6" stroke-dasharray="2 5"/>
+<polyline points="630.00,230.00 652.50,230.00 675.00,224.00 697.50,224.00 720.00,224.00 742.50,224.00 765.00,242.00 787.50,236.00 810.00,230.00 832.50,230.00 855.00,230.00 877.50,236.00 900.00,236.00 922.50,248.00 945.00,248.00 967.50,248.00 990.00,254.00 1012.50,266.00 1035.00,272.00 1057.50,272.00 1080.00,272.00" fill="none" stroke="#92421a" stroke-width="2.6"/>
+<circle cx="630.00" cy="230" r="3.3" fill="#92421a"><title>Full season, start day 41, 90 requests unplaced</title></circle>
+<circle cx="652.50" cy="230" r="3.3" fill="#92421a"><title>Full season, start day 42, 90 requests unplaced</title></circle>
+<circle cx="675.00" cy="224" r="3.3" fill="#92421a"><title>Full season, start day 43, 91 requests unplaced</title></circle>
+<circle cx="697.50" cy="224" r="3.3" fill="#92421a"><title>Full season, start day 44, 91 requests unplaced</title></circle>
+<circle cx="720.00" cy="224" r="3.3" fill="#92421a"><title>Full season, start day 45, 91 requests unplaced</title></circle>
+<circle cx="742.50" cy="224" r="3.3" fill="#92421a"><title>Full season, start day 46, 91 requests unplaced</title></circle>
+<circle cx="765.00" cy="242" r="3.3" fill="#92421a"><title>Full season, start day 47, 88 requests unplaced</title></circle>
+<circle cx="787.50" cy="236" r="3.3" fill="#92421a"><title>Full season, start day 48, 89 requests unplaced</title></circle>
+<circle cx="810.00" cy="230" r="3.3" fill="#92421a"><title>Full season, start day 49, 90 requests unplaced</title></circle>
+<circle cx="832.50" cy="230" r="3.3" fill="#92421a"><title>Full season, start day 50, 90 requests unplaced</title></circle>
+<circle cx="855.00" cy="230" r="3.3" fill="#92421a"><title>Full season, start day 51, 90 requests unplaced</title></circle>
+<circle cx="877.50" cy="236" r="3.3" fill="#92421a"><title>Full season, start day 52, 89 requests unplaced</title></circle>
+<circle cx="900.00" cy="236" r="3.3" fill="#92421a"><title>Full season, start day 53, 89 requests unplaced</title></circle>
+<circle cx="922.50" cy="248" r="3.3" fill="#92421a"><title>Full season, start day 54, 87 requests unplaced</title></circle>
+<circle cx="945.00" cy="248" r="3.3" fill="#92421a"><title>Full season, start day 55, 87 requests unplaced</title></circle>
+<circle cx="967.50" cy="248" r="3.3" fill="#92421a"><title>Full season, start day 56, 87 requests unplaced</title></circle>
+<circle cx="990.00" cy="254" r="3.3" fill="#92421a"><title>Full season, start day 57, 86 requests unplaced</title></circle>
+<circle cx="1012.50" cy="266" r="3.3" fill="#92421a"><title>Full season, start day 58, 84 requests unplaced</title></circle>
+<circle cx="1035.00" cy="272" r="3.3" fill="#92421a"><title>Full season, start day 59, 83 requests unplaced</title></circle>
+<circle cx="1057.50" cy="272" r="3.3" fill="#92421a"><title>Full season, start day 60, 83 requests unplaced</title></circle>
+<circle cx="1080.00" cy="272" r="3.3" fill="#92421a"><title>Full season, start day 61, 83 requests unplaced</title></circle>
+<text x="575.00" y="556.00" text-anchor="middle" fill="#163950" font-size="15">Start day of 20 consecutive days with three additional staffed places</text>
+<path d="M128.00 590.00 L163.00 590.00" stroke="#057063" stroke-width="3" stroke-dasharray="none"/>
+<text x="173.00" y="595.00" text-anchor="start" fill="#163950" font-size="15">Peak days 41–80</text>
+<path d="M397.00 590.00 L432.00 590.00" stroke="#92421a" stroke-width="3" stroke-dasharray="none"/>
+<text x="442.00" y="595.00" text-anchor="start" fill="#163950" font-size="15">Full season</text>
+<path d="M670.00 590.00 L705.00 590.00" stroke="#163950" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="716.00" y="595.00" text-anchor="start" fill="#163950" font-size="15">+1 then +2</text>
+<path d="M858.00 590.00 L893.00 590.00" stroke="#163950" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="904.00" y="595.00" text-anchor="start" fill="#163950" font-size="15">+2 then +1</text>
+<text x="575.00" y="625.00" text-anchor="middle" fill="#163950" font-size="14">Horizontal references alternate added places throughout the peak. The vertical axis counts unplaced requests.</text>
+</g></svg>

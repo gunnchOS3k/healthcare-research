@@ -1,0 +1,5 @@
+population,low_risk_pct,high_risk_pct,risk_gap_pp,minimum_per_1000_days,maximum_per_1000_days,direction
+North,10.000000,9.000000,-1.000000,-0.233046,-0.013416,negative
+South,4.000000,3.000000,-1.000000,-0.129415,-0.100920,negative
+Pooled,5.200000,7.800000,2.600000,0.257568,0.361325,positive
+50:50,7.000000,6.000000,-1.000000,-0.181231,-0.057168,negative

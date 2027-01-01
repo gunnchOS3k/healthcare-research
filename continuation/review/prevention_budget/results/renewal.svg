@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 589" role="img" aria-labelledby="h d">
+<title id="h">VC-05 hypothetical incremental cash value at the end of year three</title>
+<desc id="d">Renewal maintains 40 hypothetical avoided visits. As stopping preserves more, incremental value falls. Through year five it stays negative. Including year six it first goes negative at 18 preserved visits per year.</desc>
+<rect width="984" height="589" fill="#f9fbfc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="40" font-size="27" fill="#172f45" font-weight="700" text-anchor="start">How much of the effect would continue after stopping?</text>
+<text x="36" y="73" font-size="18" fill="#172f45" font-weight="400" text-anchor="start">Renewal maintains 40 hypothetical units annually. Values are incremental USD at the year 3 decision.</text>
+<line x1="111" y1="107" x2="149" y2="107" stroke="#14659b" stroke-width="4" stroke-dasharray="none"/>
+<text x="160" y="113" font-size="17" fill="#14659b" font-weight="700" text-anchor="start">All payments through year 6</text>
+<line x1="481" y1="107" x2="519" y2="107" stroke="#99410f" stroke-width="4" stroke-dasharray="8 5"/>
+<text x="532" y="113" font-size="17" fill="#99410f" font-weight="700" text-anchor="start">Only payments through year 5</text>
+<line x1="112" y1="142.0" x2="912" y2="142.0" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="97" y="148.0" font-size="16" fill="#172f45" font-weight="400" text-anchor="end">$4,000</text>
+<line x1="112" y1="220.0" x2="912" y2="220.0" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="97" y="226.0" font-size="16" fill="#172f45" font-weight="400" text-anchor="end">$2,000</text>
+<line x1="112" y1="298.0" x2="912" y2="298.0" stroke="#172f45" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="97" y="304.0" font-size="16" fill="#172f45" font-weight="400" text-anchor="end">$0</text>
+<line x1="112" y1="376.0" x2="912" y2="376.0" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="97" y="382.0" font-size="16" fill="#172f45" font-weight="400" text-anchor="end">−$2,000</text>
+<line x1="112" y1="454.0" x2="912" y2="454.0" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="97" y="460.0" font-size="16" fill="#172f45" font-weight="400" text-anchor="end">−$4,000</text>
+<line x1="112" y1="454" x2="112" y2="460" stroke="#172f45" stroke-width="1" stroke-dasharray="none"/>
+<text x="112" y="482" font-size="16" fill="#172f45" font-weight="400" text-anchor="middle">0</text>
+<line x1="212" y1="454" x2="212" y2="460" stroke="#172f45" stroke-width="1" stroke-dasharray="none"/>
+<text x="212" y="482" font-size="16" fill="#172f45" font-weight="400" text-anchor="middle">5</text>
+<line x1="312" y1="454" x2="312" y2="460" stroke="#172f45" stroke-width="1" stroke-dasharray="none"/>
+<text x="312" y="482" font-size="16" fill="#172f45" font-weight="400" text-anchor="middle">10</text>
+<line x1="412" y1="454" x2="412" y2="460" stroke="#172f45" stroke-width="1" stroke-dasharray="none"/>
+<text x="412" y="482" font-size="16" fill="#172f45" font-weight="400" text-anchor="middle">15</text>
+<line x1="512" y1="454" x2="512" y2="460" stroke="#172f45" stroke-width="1" stroke-dasharray="none"/>
+<text x="512" y="482" font-size="16" fill="#172f45" font-weight="400" text-anchor="middle">20</text>
+<line x1="612" y1="454" x2="612" y2="460" stroke="#172f45" stroke-width="1" stroke-dasharray="none"/>
+<text x="612" y="482" font-size="16" fill="#172f45" font-weight="400" text-anchor="middle">25</text>
+<line x1="712" y1="454" x2="712" y2="460" stroke="#172f45" stroke-width="1" stroke-dasharray="none"/>
+<text x="712" y="482" font-size="16" fill="#172f45" font-weight="400" text-anchor="middle">30</text>
+<line x1="812" y1="454" x2="812" y2="460" stroke="#172f45" stroke-width="1" stroke-dasharray="none"/>
+<text x="812" y="482" font-size="16" fill="#172f45" font-weight="400" text-anchor="middle">35</text>
+<line x1="912" y1="454" x2="912" y2="460" stroke="#172f45" stroke-width="1" stroke-dasharray="none"/>
+<text x="912" y="482" font-size="16" fill="#172f45" font-weight="400" text-anchor="middle">40</text>
+<polyline id="net_to_y6_usd" points="112,174.030 132,180.937 152,187.843 172,194.749 192,201.656 212,208.562 232,215.469 252,222.375 272,229.282 292,236.188 312,243.094 332,250.001 352,256.907 372,263.813 392,270.720 412,277.626 432,284.533 452,291.439 472,298.345 492,305.252 512,312.158 532,319.064 552,325.971 572,332.877 592,339.783 612,346.690 632,353.596 652,360.503 672,367.409 692,374.316 712,381.222 732,388.128 752,395.035 772,401.941 792,408.847 812,415.754 832,422.660 852,429.567 872,436.473 892,443.380 912,450.286" stroke="#14659b" fill="none" stroke-width="4" stroke-dasharray="none"/>
+<polyline id="net_to_y5_usd" points="112,308.789 132,312.327 152,315.864 172,319.401 192,322.939 212,326.476 232,330.014 252,333.551 272,337.089 292,340.626 312,344.163 332,347.701 352,351.238 372,354.775 392,358.313 412,361.850 432,365.388 452,368.925 472,372.463 492,376.000 512,379.537 532,383.075 552,386.612 572,390.150 592,393.687 612,397.225 632,400.762 652,404.299 672,407.837 692,411.374 712,414.911 732,418.449 752,421.986 772,425.524 792,429.061 812,432.599 832,436.136 852,439.673 872,443.211 892,446.748 912,450.286" stroke="#99410f" fill="none" stroke-width="4" stroke-dasharray="9 6"/>
+<circle cx="452" cy="291.4389374797538" r="6" stroke="#fff" stroke-width="2" fill="#006558"/>
+<circle cx="472" cy="298.345319080013" r="6" stroke="#fff" stroke-width="2" fill="#99410f"/>
+<line x1="455" y1="281" x2="505" y2="188" stroke="#006558" stroke-width="2" stroke-dasharray="none"/>
+<line x1="505" y1="188" x2="539" y2="188" stroke="#006558" stroke-width="2" stroke-dasharray="none"/>
+<text x="549" y="194" font-size="17" fill="#006558" font-weight="700" text-anchor="start">17 retained    +$168.23</text>
+<text x="549" y="224" font-size="17" fill="#99410f" font-weight="700" text-anchor="start">18 retained    −$8.85</text>
+<line x1="540" y1="218" x2="527" y2="218" stroke="#99410f" stroke-width="2" stroke-dasharray="none"/>
+<line x1="527" y1="218" x2="478" y2="289" stroke="#99410f" stroke-width="2" stroke-dasharray="none"/>
+<text x="512" y="514" font-size="18" fill="#172f45" font-weight="700" text-anchor="middle">Hypothetical units retained per year if the program stops</text>
+<text x="36" y="548" font-size="16" fill="#172f45" font-weight="400" text-anchor="start">One-year payment delay   •   $2,000 at each year start   •   5% discount   •   $100 per unit converted</text>
+<text x="36" y="574" font-size="16" fill="#172f45" font-weight="400" text-anchor="start">Fictional scenario. Annual budget limits and the cash needed before settlement are separate tests.</text>
+</g></svg>

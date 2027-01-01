@@ -1,0 +1,10 @@
+test_clean (test_queues.Queues.test_clean) ... ok
+test_notice (test_queues.Queues.test_notice) ... ok
+test_reentry (test_queues.Queues.test_reentry) ... ok
+test_stages (test_queues.Queues.test_stages) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.203s
+
+OK
+exit 0

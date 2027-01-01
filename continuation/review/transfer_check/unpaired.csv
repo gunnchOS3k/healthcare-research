@@ -1,0 +1,35 @@
+id,row,side,actual,absent
+PH-02,3,first,"10 sites, device central, broadband lower, floor 1","10 sites, device central, broadband lower, floor 500"
+PH-02,4,first,"10 sites, device central, broadband upper, floor 1","10 sites, device central, broadband upper, floor 500"
+PH-02,5,first,"10 sites, device lower, broadband central, floor 1","10 sites, device lower, broadband central, floor 500"
+PH-02,6,first,"10 sites, device lower, broadband lower, floor 1","10 sites, device lower, broadband lower, floor 500"
+PH-02,7,first,"10 sites, device lower, broadband upper, floor 1","10 sites, device lower, broadband upper, floor 500"
+PH-02,8,first,"10 sites, device upper, broadband central, floor 1","10 sites, device upper, broadband central, floor 500"
+PH-02,9,first,"10 sites, device upper, broadband lower, floor 1","10 sites, device upper, broadband lower, floor 500"
+PH-02,10,first,"10 sites, device upper, broadband upper, floor 1","10 sites, device upper, broadband upper, floor 500"
+PH-02,13,first,"5 sites, device central, broadband lower, floor 1","5 sites, device central, broadband lower, floor 500"
+PH-02,14,first,"5 sites, device central, broadband upper, floor 1","5 sites, device central, broadband upper, floor 500"
+PH-02,15,first,"5 sites, device lower, broadband central, floor 1","5 sites, device lower, broadband central, floor 500"
+PH-02,16,first,"5 sites, device lower, broadband lower, floor 1","5 sites, device lower, broadband lower, floor 500"
+PH-02,17,first,"5 sites, device lower, broadband upper, floor 1","5 sites, device lower, broadband upper, floor 500"
+PH-02,18,first,"5 sites, device upper, broadband central, floor 1","5 sites, device upper, broadband central, floor 500"
+PH-02,19,first,"5 sites, device upper, broadband lower, floor 1","5 sites, device upper, broadband lower, floor 500"
+PH-02,20,first,"5 sites, device upper, broadband upper, floor 1","5 sites, device upper, broadband upper, floor 500"
+PH-02,23,first,"20 sites, device central, broadband lower, floor 1","20 sites, device central, broadband lower, floor 500"
+PH-02,24,first,"20 sites, device central, broadband upper, floor 1","20 sites, device central, broadband upper, floor 500"
+PH-02,25,first,"20 sites, device lower, broadband central, floor 1","20 sites, device lower, broadband central, floor 500"
+PH-02,26,first,"20 sites, device lower, broadband lower, floor 1","20 sites, device lower, broadband lower, floor 500"
+PH-02,27,first,"20 sites, device lower, broadband upper, floor 1","20 sites, device lower, broadband upper, floor 500"
+PH-02,28,first,"20 sites, device upper, broadband central, floor 1","20 sites, device upper, broadband central, floor 500"
+PH-02,29,first,"20 sites, device upper, broadband lower, floor 1","20 sites, device upper, broadband lower, floor 500"
+PH-02,30,first,"20 sites, device upper, broadband upper, floor 1","20 sites, device upper, broadband upper, floor 500"
+PE-04,5,second,central A starts 0 transfer 15,unit A starts 0 transfer 15
+PE-04,7,second,central A starts 0 transfer 30,unit A starts 0 transfer 30
+PE-04,12,second,central A starts 60 transfer 15,unit A starts 60 transfer 15
+PE-04,14,second,central A starts 60 transfer 30,unit A starts 60 transfer 30
+PE-04,19,second,central A starts 120 transfer 15,unit A starts 120 transfer 15
+PE-04,21,second,central A starts 120 transfer 30,unit A starts 120 transfer 30
+HS-04,8,first,End 21 USD 750 Total pick Bridge+East+West,End 20 USD 750 Total pick Bridge+East+West
+HS-04,9,first,End 21 USD 750 Priority pick Bridge+East+West,End 20 USD 750 Priority pick Bridge+East+West
+HS-04,16,second,End 20 USD 750 Total pick Bridge+East,End 21 USD 750 Total pick Bridge+East
+HS-04,17,second,End 20 USD 750 Priority pick Bridge+East,End 21 USD 750 Priority pick Bridge+East

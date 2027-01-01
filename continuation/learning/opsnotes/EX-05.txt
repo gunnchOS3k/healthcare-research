@@ -1,0 +1,5 @@
+Reconstruction details
+
+Start with zero outstanding orders at each site. Each hour add new orders to carryover and add that hour’s delivery to central stock. Under the delay test add the postponed delivery to the regular delivery in hour three. In the other stress halve B’s receipt limit each hour without changing deliveries. Run these stresses separately.
+
+Reset each site’s issued count every hour. Before each kit exclude sites already at their receipt limit or with no unmet demand. Compare either this hour’s counts issued so far or each site’s still unmet amount. Stop when stock runs out or neither site qualifies. Carry unmet demand and unissued stock forward. Measure both site gaps after all issues.

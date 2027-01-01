@@ -1,0 +1,16 @@
+0d02eef87d6ed7386291d057aa9ad9df1b13c3b882f0045f560ca593df5721c3  design.md
+325f63675794d2562e8c92b3b6a4268bf3251f37ba75a9588e3446d2a8eec26e  frozen.txt
+6c21cdf5987042e2452cee535a689dad22d4719745aa4597a100d30a6e607efc  ../../benchmark/input.csv
+9b5b90df5ebda0ed79689f0264d277f0eae8ba98e1798cdaa3b070e084da5c97  ../../benchmark/run.py
+fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942  ../../benchmark/results/HQ-01.csv
+ee92e6cc90990bb73a00b87d30398a2b832d08759c4b94a9c4e3a622c98dc8b5  ../../benchmark/results/exclusions.csv
+ffd56de71620be4c47763df9e6f9b408715bf7ed6e01a7a9e854193092ca3a84  ../../escalation/run.py
+9260de90d433717995db1132a6595aea2a501a311620ea9bfa810bb7a2bbe29d  ../../escalation/HQ-02/inputs/reports.csv
+5548aa75ed768124d0ea76d5eb258e159c8dff0edb97799fe5dddc5a8fab72a2  ../../escalation/HQ-02/inputs/roster.csv
+0c343a70edc60755c4c37cc9f09f791d57909badd4451b9f9b7d4b4d0c867798  ../../escalation/results/HQ-02-trace.csv
+c5697a29467802fb23a168f3275284d5567a0f2a9f5257a57adb7168aed57446  ../../escalation/results/HQ-02.csv
+12c29956432477e0ef8dd99be0050e8e9ed6e94025b20a065119e20f7294f2d5  ../../outcomes/run.py
+0051e311e5a952102b6385024db51dc270ae73f56e36222603ae65b8421e32fb  ../../outcomes/HQ-03/inputs/cohort.csv
+c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f  ../../outcomes/results/HQ-03.csv
+c8b13170160818c1e820f1e77bcb59a0a1039eba2678172fa1279b7659bad2af  ../../outcomes/results/attrition.csv
+39d328b6f9faa2e0ab2f772ead3dceff4e0a55a817499f6f6118bedd9fbf989e  ../../outcomes/results/assignments.csv

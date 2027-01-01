@@ -1,0 +1,27 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:return AND TITLE_ABS:investment AND TITLE_ABS:overtime AND TITLE_ABS:technology",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Areturn+AND+TITLE_ABS%3Ainvestment+AND+TITLE_ABS%3Aovertime+AND+TITLE_ABS%3Atechnology&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "42784745",
+   "doi": "10.1093/ajhp/zxag271",
+   "pmcid": null,
+   "title": "Impact of a rural dual-credit high school and college pharmacy technician program with an associate degree pathway on a community hospital and region.",
+   "authorString": "Bredeson EJ, Loy M, Crandall L, Meyer A, Sillerud B, Richter LM.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:13.950102+00:00"
+}

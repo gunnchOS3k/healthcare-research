@@ -1,0 +1,18 @@
+# A03 • Worked answer and boundary checks
+
+1. Ceiling of (8/5, 6/5, 5/5) is (2,2,1). A high quarter total may mask a low week, and a high weekly total may omit a district. No patient demand, travel or underserved designation is observed here.
+2. All three options use twelve hours including one setup for C. The pairs of spending and achieved share are ($1,050, 1/5), ($1,050, 1/6) and ($1,000, 1/3). The second fails one fifth in B. The first offers eight slots vs seven in the third.
+3. Base hours 1,520 plus 260 paid relief less 24 absent gives 1,756 usable hours. Coverage 1,206, teaching 104, service 156 and research 256 use 1,722. The residual 34 includes unused hours and fragments. Costs are $11,700 for relief and $13,650 for districts. No monetary valuation is available for the base workforce. The quarter closes without pending research under the original loss pattern.
+4. Week 3 has 112 paid and 95 required hours. The four added hours leave 13 discretionary hours after an eight-hour loss. Teaching and the weekly menu need 20, a shortfall of seven. Exactly 12 × 11 / 2 = 66 triples include week 3. Moving eight hours from week 6 raises relief in week 3 to twelve and leaves eight in week 6. With the changed calendar, a week 3 loss now leaves one spare hour. All 286 timelines pass when replayed, including those with a week 6 loss. The [worked ledger](results/weeks.csv) for this calendar shows a 12-block backlog at week 6 under the original losses. Quarter completion does not promise a short wait.
+5. For 13 weekly service hours, sum floor((paid − coverage − 8 − 13) / 4) over the 13 weeks and then add the 65 relief units. Floor negatives down, because relief arrives in multiples of four. This gives at most 69 blocks before absences and 63 after six lost units. Sixty-four are needed. At 12 weekly service hours the successful calendar above provides a witness. With at least two B slots and one C, each menu of nine or more slots requires at least 9 + 2 + 1 + 1 = 13 service hours. Thus eight slots is optimal at q = 1/5.
+
+   The flat calendar with eight service hours and eight teaching hours has only 3, 2 and 8 research blocks available in weeks 11–13 under losses there. Fifteen new requests arrive, two more than the last three weeks can handle. An earlier surplus cannot process unreleased work. With six service hours those last capacities are 4, 3 and 8. The other suffixes also fit.
+6. Beating nine slots at 1/6 requires λ ≥ 1/(1/5 − 1/6) = 30. Beating seven at 1/3 requires λ ≤ 1/(1/3 − 1/5) = 15/2. Even allowing ties leaves no common weight.
+7. Examine release timestamps, binding deadlines, staff eligibility and uninterrupted availability, queue age by request, cancellations and deferrals. A bound on the oldest request would change feasibility. The first calendar is one witness, not a forecast or a unique optimizer.
+
+## Table status key
+
+* `time_ceiling` and `money` screen the minimum menu against 16 additional service hours then $1,400. The second screen may never be reached on costly menus.
+* `weekly_hours` indicates mandatory work fails even with the allowed weekly relief maximum under the timing rule. `mandatory_pool` indicates that sustaining it needs more than 260 hours in total.
+* `research` marks a failed flat-calendar queue constraint. `suffix_cap` indicates that even seven relief units per week cannot cover the affected tail. `research_pool` marks a required total above the 65 available units. The first stopping gate is reported, so failures can coexist.
+* `ok` means all modeled constraints pass for that row's timing assumption only. Check the separate timing column for fixed-date witnesses.

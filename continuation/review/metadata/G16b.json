@@ -1,0 +1,126 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:mental AND TITLE_ABS:health AND TITLE_ABS:referral AND TITLE_ABS:navigation",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Amental+AND+TITLE_ABS%3Ahealth+AND+TITLE_ABS%3Areferral+AND+TITLE_ABS%3Anavigation&format=json&pageSize=6&resultType=core",
+ "total": 72,
+ "records": [
+  {
+   "pmid": "43068904",
+   "doi": "10.1080/13607863.2026.2745110",
+   "pmcid": null,
+   "title": "Healthcare professionals' perspectives on older patients' Mental health treatment engagement.",
+   "authorString": "Rapaport LE, Mackenzie CS, Ramkissoon R, Del Rosario N, Mailey M, Kaushik V, Krysanski V, Reynolds KA.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Aging & mental health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42712035",
+   "doi": "10.1017/s0714980826100816",
+   "pmcid": null,
+   "title": "A Mental Health Care Navigation Program for Older Adults: Scope of Practice and Patient Outcomes.",
+   "authorString": "Motsenok M, Clarke M, Cheng I, Morrow K, Knoepfli A, Ziegler N, Landau S, DasGupta T, Hitzig SL.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Canadian journal on aging = La revue canadienne du vieillissement",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42991122",
+   "doi": "10.1136/bmjph-2026-005180",
+   "pmcid": "PMC13735251",
+   "title": "Long-term physical health needs of UK military veterans: evaluation of the Op RESTORE health navigation service.",
+   "authorString": "Sanchez-Thompson NL, Bhaskaran A, Brocklehurst N, Nimer A, Lambert B, Hall P, Swarbrick R, Hettiaratchy S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMJ public health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43186045",
+   "doi": "10.1097/phh.0000000000002517",
+   "pmcid": null,
+   "title": "Community-Based Patient Engagement to Identify Gaps in Postpartum Care After Obstetric Anal Sphincter Injury: Implications for Maternal Health Practice.",
+   "authorString": "Prophett A, Kidd E, Powell TC, Lehmann I, Stadler C, Washington J, Fifolt M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of public health management and practice : JPHMP",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42948339",
+   "doi": "10.3389/fonc.2026.1982346",
+   "pmcid": "PMC13711054",
+   "title": "From missed diagnosis to lifelong survivorship: a precision oncology roadmap for equity in pediatric and AYA cancer care.",
+   "authorString": "Obeagu EI.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in oncology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42434369",
+   "doi": "10.3389/fdgth.2026.1833693",
+   "pmcid": "PMC13350331",
+   "title": "Inclusive design in digital mental health: stakeholders with disabilities must be central to usability testing.",
+   "authorString": "Tranter H, Giles N, Price T, Stockton-Powdrell C, Foster S, Alam S, Hassan L, Edbrooke Childs J, Chmielowska M, Vines Booth M, Abel KM, Whelan P.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "brief-report",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in digital health",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:44:05.648989+00:00"
+}

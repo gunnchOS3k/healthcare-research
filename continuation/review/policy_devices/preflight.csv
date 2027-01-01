@@ -1,0 +1,5 @@
+id,primary,alternative,input,scenarios,pilot_sha256,decision
+E01,IEEE Internet of Things Journal,IEEE Access,permissions/results/HG-02.csv,15,6791b95e5ef66b4bcfa2fd2bad8c63d5054f5aaf9f63eb63aa49952cbcd6da14,HOLD
+E02,IEEE Internet of Things Journal,IEEE Access,transport/results/HC-01.csv,504,e5f1948e86d393f986de543fba448e9c9281a58c3803f4f2532b975e130a3918,HOLD
+E03,IEEE Access,IEEE Internet of Things Journal,transport/results/HC-03.csv,40,d2f9bb62971c8472f779dddf1dc50d4eb15c3a0f66939388d3ce377817e5276b,HOLD
+E04,IEEE Internet of Things Journal,IEEE Access,continuity/results/HC-04.csv,324,e6c32d5e6304cf83d140f6047c56023ea077e8d7266b1315b3f79ed7e52edae1,HOLD

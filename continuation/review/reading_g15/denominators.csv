@@ -1,0 +1,9 @@
+source,measure,numerator,denominator,percent
+DC,unassigned_active,118,216,54.629630
+Chicago,missing_all,9435,40852,23.095564
+Chicago,missing_inactive,9435,26870,35.113509
+Chicago,active_all,13982,40852,34.225986
+Chicago,active_omit_unknown,13982,31417,44.504568
+trial,delivery_failures_assigned,590,3340,17.664671
+trial,remaining_assigned,2750,3340,82.335329
+trial,remaining_all,2750,5009,54.901178

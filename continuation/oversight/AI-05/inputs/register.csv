@@ -1,0 +1,13 @@
+period,area,scheduled,late,scope,priority
+M01,East,120,18,pilot,high
+M01,West,60,15,pilot,high
+M02,East,105,10,partial,low
+M02,West,98,14,partial,high
+M03,East,90,9,complete,low
+M03,West,80,16,complete,low
+M04,East,150,31,partial,high
+M04,West,95,19,pilot,high
+M05,East,180,20,pilot,low
+M05,West,110,22,complete,high
+M06,East,175,21,complete,high
+M06,West,140,13,partial,low

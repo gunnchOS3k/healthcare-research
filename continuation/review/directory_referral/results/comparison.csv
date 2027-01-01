@@ -1,0 +1,161 @@
+review,E_owner,backup_limit,order,deadline,review_minutes,requests,attempts_sent,backup_sent,sent_cases,receipt_cases,owner_cases,unsent,sent_no_reply,replied_no_owner,owner_unconfirmed,possible_min,possible_max,max_no_desk_cap,max_no_lag_or_cap,actual_service,owner_ids,waiting_ids,all_dispatches,batch_busy_minutes,blocked_backup_ids
+none,0,0,ascending,120,0,10,4,0,4,2,1,6,2,1,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,4,40,Q2 Q4 Q6 Q7 Q8 Q10
+none,0,0,ascending,480,0,10,4,0,4,4,3,6,0,1,7,0,2,2,3,unknown,Q1 Q5 Q9,Q2 Q3 Q4 Q6 Q7 Q8 Q10,4,40,Q2 Q4 Q6 Q7 Q8 Q10
+none,0,0,descending,120,0,10,4,0,4,2,1,6,2,1,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,4,40,Q10 Q8 Q7 Q6 Q4 Q2
+none,0,0,descending,480,0,10,4,0,4,4,3,6,0,1,7,0,2,2,3,unknown,Q1 Q5 Q9,Q2 Q3 Q4 Q6 Q7 Q8 Q10,4,40,Q10 Q8 Q7 Q6 Q4 Q2
+none,0,2,ascending,120,0,10,6,2,6,3,1,4,3,2,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,60,Q6 Q7 Q8 Q10
+none,0,2,ascending,480,0,10,6,2,6,5,3,4,1,2,7,0,3,3,3,unknown,Q1 Q2 Q9,Q3 Q4 Q5 Q6 Q7 Q8 Q10,6,60,Q6 Q7 Q8 Q10
+none,0,2,descending,120,0,10,6,2,6,2,1,4,4,1,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,60,Q7 Q6 Q4 Q2
+none,0,2,descending,480,0,10,6,2,6,5,4,4,1,1,6,0,3,3,4,unknown,Q1 Q8 Q9 Q10,Q2 Q3 Q4 Q5 Q6 Q7,6,60,Q7 Q6 Q4 Q2
+none,0,5,ascending,120,0,10,9,5,9,4,1,1,5,3,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,9,90,Q10
+none,0,5,ascending,480,0,10,9,5,9,8,5,1,1,3,5,0,3,5,5,unknown,Q1 Q2 Q6 Q8 Q9,Q3 Q4 Q5 Q7 Q10,9,90,Q10
+none,0,5,descending,120,0,10,9,5,9,3,0,1,6,3,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,9,90,Q2
+none,0,5,descending,480,0,10,9,5,9,8,5,1,1,3,5,0,3,4,5,unknown,Q1 Q6 Q8 Q9 Q10,Q2 Q3 Q4 Q5 Q7,9,90,Q2
+none,0,10,ascending,120,0,10,10,6,10,4,1,0,6,3,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,10,100,
+none,0,10,ascending,480,0,10,10,6,10,8,5,0,2,3,5,0,3,5,5,unknown,Q1 Q2 Q6 Q8 Q9,Q3 Q4 Q5 Q7 Q10,10,100,
+none,0,10,descending,120,0,10,10,6,10,3,0,0,7,3,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,10,100,
+none,0,10,descending,480,0,10,10,6,10,9,6,0,1,3,4,0,3,5,6,unknown,Q1 Q2 Q6 Q8 Q9 Q10,Q3 Q4 Q5 Q7,10,100,
+none,1,0,ascending,120,0,10,4,0,4,2,2,6,2,0,8,0,1,1,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,4,40,Q2 Q4 Q6 Q7 Q8 Q10
+none,1,0,ascending,480,0,10,4,0,4,4,4,6,0,0,6,0,3,3,4,unknown,Q1 Q3 Q5 Q9,Q2 Q4 Q6 Q7 Q8 Q10,4,40,Q2 Q4 Q6 Q7 Q8 Q10
+none,1,0,descending,120,0,10,4,0,4,2,2,6,2,0,8,0,1,1,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,4,40,Q10 Q8 Q7 Q6 Q4 Q2
+none,1,0,descending,480,0,10,4,0,4,4,4,6,0,0,6,0,3,3,4,unknown,Q1 Q3 Q5 Q9,Q2 Q4 Q6 Q7 Q8 Q10,4,40,Q10 Q8 Q7 Q6 Q4 Q2
+none,1,2,ascending,120,0,10,6,2,6,3,3,4,3,0,7,0,1,1,3,unknown,Q1 Q3 Q4,Q2 Q5 Q6 Q7 Q8 Q9 Q10,6,60,Q6 Q7 Q8 Q10
+none,1,2,ascending,480,0,10,6,2,6,5,5,4,1,0,5,0,4,5,5,unknown,Q1 Q2 Q3 Q4 Q9,Q5 Q6 Q7 Q8 Q10,6,60,Q6 Q7 Q8 Q10
+none,1,2,descending,120,0,10,6,2,6,2,2,4,4,0,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,60,Q7 Q6 Q4 Q2
+none,1,2,descending,480,0,10,6,2,6,5,5,4,1,0,5,0,4,4,5,unknown,Q1 Q3 Q8 Q9 Q10,Q2 Q4 Q5 Q6 Q7,6,60,Q7 Q6 Q4 Q2
+none,1,5,ascending,120,0,10,9,5,9,4,4,1,5,0,6,0,1,1,4,unknown,Q1 Q3 Q4 Q7,Q2 Q5 Q6 Q8 Q9 Q10,9,90,Q10
+none,1,5,ascending,480,0,10,9,5,9,8,8,1,1,0,2,0,4,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,9,90,Q10
+none,1,5,descending,120,0,10,9,5,9,3,3,1,6,0,7,0,0,0,3,unknown,Q3 Q4 Q7,Q1 Q2 Q5 Q6 Q8 Q9 Q10,9,90,Q2
+none,1,5,descending,480,0,10,9,5,9,8,8,1,1,0,2,0,4,7,8,unknown,Q1 Q3 Q4 Q6 Q7 Q8 Q9 Q10,Q2 Q5,9,90,Q2
+none,1,10,ascending,120,0,10,10,6,10,4,4,0,6,0,6,0,1,1,4,unknown,Q1 Q3 Q4 Q7,Q2 Q5 Q6 Q8 Q9 Q10,10,100,
+none,1,10,ascending,480,0,10,10,6,10,8,8,0,2,0,2,0,4,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,10,100,
+none,1,10,descending,120,0,10,10,6,10,3,3,0,7,0,7,0,0,0,3,unknown,Q3 Q4 Q7,Q1 Q2 Q5 Q6 Q8 Q9 Q10,10,100,
+none,1,10,descending,480,0,10,10,6,10,9,9,0,1,0,1,0,4,8,9,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9 Q10,Q5,10,100,
+B,0,0,ascending,120,20,10,5,0,5,3,1,5,2,2,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,5,70,Q4 Q6 Q7 Q8 Q10 Q2
+B,0,0,ascending,480,20,10,5,0,5,4,2,5,1,2,8,0,2,2,2,unknown,Q1 Q9,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q10,5,70,Q4 Q6 Q7 Q8 Q10 Q2
+B,0,0,descending,120,20,10,5,0,5,2,0,5,3,2,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,5,70,Q10 Q8 Q7 Q6 Q4 Q2
+B,0,0,descending,480,20,10,5,0,5,4,2,5,1,2,8,0,2,2,2,unknown,Q1 Q9,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q10,5,70,Q10 Q8 Q7 Q6 Q4 Q2
+B,0,2,ascending,120,20,10,7,2,7,4,1,3,3,3,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,7,90,Q7 Q8 Q10 Q2
+B,0,2,ascending,480,20,10,7,2,7,6,3,3,1,3,7,0,2,3,3,unknown,Q1 Q6 Q9,Q2 Q3 Q4 Q5 Q7 Q8 Q10,7,90,Q7 Q8 Q10 Q2
+B,0,2,descending,120,20,10,7,2,7,2,0,3,5,2,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,7,90,Q7 Q6 Q4 Q2
+B,0,2,descending,480,20,10,7,2,7,6,4,3,1,2,6,0,3,3,4,unknown,Q1 Q8 Q9 Q10,Q2 Q3 Q4 Q5 Q6 Q7,7,90,Q7 Q6 Q4 Q2
+B,0,5,ascending,120,20,10,10,5,10,5,1,0,5,4,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,10,120,Q2
+B,0,5,ascending,480,20,10,10,5,10,8,4,0,2,4,6,0,3,4,4,unknown,Q1 Q6 Q8 Q9,Q2 Q3 Q4 Q5 Q7 Q10,10,120,Q2
+B,0,5,descending,120,20,10,10,5,10,2,0,0,8,2,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,10,120,Q2
+B,0,5,descending,480,20,10,10,5,10,9,5,0,1,4,5,0,3,4,5,unknown,Q1 Q6 Q8 Q9 Q10,Q2 Q3 Q4 Q5 Q7,10,120,Q2
+B,0,10,ascending,120,20,10,10,5,10,5,1,0,5,4,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,11,130,
+B,0,10,ascending,480,20,10,11,6,10,8,5,0,2,3,5,0,3,5,5,unknown,Q1 Q2 Q6 Q8 Q9,Q3 Q4 Q5 Q7 Q10,11,130,
+B,0,10,descending,120,20,10,10,5,10,2,0,0,8,2,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,11,130,
+B,0,10,descending,480,20,10,11,6,10,9,6,0,1,3,4,0,3,5,6,unknown,Q1 Q2 Q6 Q8 Q9 Q10,Q3 Q4 Q5 Q7,11,130,
+B,1,0,ascending,120,20,10,5,0,5,3,2,5,2,1,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,5,70,Q4 Q6 Q7 Q8 Q10 Q2
+B,1,0,ascending,480,20,10,5,0,5,4,3,5,1,1,7,0,3,3,3,unknown,Q1 Q3 Q9,Q2 Q4 Q5 Q6 Q7 Q8 Q10,5,70,Q4 Q6 Q7 Q8 Q10 Q2
+B,1,0,descending,120,20,10,5,0,5,2,1,5,3,1,9,0,0,0,1,unknown,Q3,Q1 Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,5,70,Q10 Q8 Q7 Q6 Q4 Q2
+B,1,0,descending,480,20,10,5,0,5,4,3,5,1,1,7,0,3,3,3,unknown,Q1 Q3 Q9,Q2 Q4 Q5 Q6 Q7 Q8 Q10,5,70,Q10 Q8 Q7 Q6 Q4 Q2
+B,1,2,ascending,120,20,10,7,2,7,4,3,3,3,1,7,0,0,0,3,unknown,Q1 Q3 Q4,Q2 Q5 Q6 Q7 Q8 Q9 Q10,7,90,Q7 Q8 Q10 Q2
+B,1,2,ascending,480,20,10,7,2,7,6,5,3,1,1,5,0,3,5,5,unknown,Q1 Q3 Q4 Q6 Q9,Q2 Q5 Q7 Q8 Q10,7,90,Q7 Q8 Q10 Q2
+B,1,2,descending,120,20,10,7,2,7,2,1,3,5,1,9,0,0,0,1,unknown,Q3,Q1 Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,7,90,Q7 Q6 Q4 Q2
+B,1,2,descending,480,20,10,7,2,7,6,5,3,1,1,5,0,4,4,5,unknown,Q1 Q3 Q8 Q9 Q10,Q2 Q4 Q5 Q6 Q7,7,90,Q7 Q6 Q4 Q2
+B,1,5,ascending,120,20,10,10,5,10,5,4,0,5,1,6,0,0,0,4,unknown,Q1 Q3 Q4 Q7,Q2 Q5 Q6 Q8 Q9 Q10,10,120,Q2
+B,1,5,ascending,480,20,10,10,5,10,8,7,0,2,1,3,0,4,7,7,unknown,Q1 Q3 Q4 Q6 Q7 Q8 Q9,Q2 Q5 Q10,10,120,Q2
+B,1,5,descending,120,20,10,10,5,10,2,2,0,8,0,8,0,0,0,2,unknown,Q4 Q7,Q1 Q2 Q3 Q5 Q6 Q8 Q9 Q10,10,120,Q2
+B,1,5,descending,480,20,10,10,5,10,9,8,0,1,1,2,0,4,7,8,unknown,Q1 Q3 Q4 Q6 Q7 Q8 Q9 Q10,Q2 Q5,10,120,Q2
+B,1,10,ascending,120,20,10,10,5,10,5,4,0,5,1,6,0,0,0,4,unknown,Q1 Q3 Q4 Q7,Q2 Q5 Q6 Q8 Q9 Q10,11,130,
+B,1,10,ascending,480,20,10,11,6,10,8,8,0,2,0,2,0,4,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,11,130,
+B,1,10,descending,120,20,10,10,5,10,2,2,0,8,0,8,0,0,0,2,unknown,Q4 Q7,Q1 Q2 Q3 Q5 Q6 Q8 Q9 Q10,11,130,
+B,1,10,descending,480,20,10,11,6,10,9,9,0,1,0,1,0,4,8,9,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9 Q10,Q5,11,130,
+D,0,0,ascending,120,20,10,5,0,5,2,1,5,3,1,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,5,70,Q2 Q6 Q7 Q8 Q10 Q3
+D,0,0,ascending,480,20,10,5,0,5,4,3,5,1,1,7,0,3,3,3,unknown,Q1 Q4 Q9,Q2 Q3 Q5 Q6 Q7 Q8 Q10,5,70,Q2 Q6 Q7 Q8 Q10 Q3
+D,0,0,descending,120,20,10,5,0,5,1,0,5,4,1,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,5,70,Q10 Q8 Q7 Q6 Q2 Q3
+D,0,0,descending,480,20,10,5,0,5,4,3,5,1,1,7,0,3,3,3,unknown,Q1 Q4 Q9,Q2 Q3 Q5 Q6 Q7 Q8 Q10,5,70,Q10 Q8 Q7 Q6 Q2 Q3
+D,0,2,ascending,120,20,10,7,2,7,2,1,3,5,1,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,7,90,Q7 Q8 Q10 Q3
+D,0,2,ascending,480,20,10,7,2,7,6,5,3,1,1,5,0,4,5,5,unknown,Q1 Q2 Q4 Q6 Q9,Q3 Q5 Q7 Q8 Q10,7,90,Q7 Q8 Q10 Q3
+D,0,2,descending,120,20,10,7,2,7,1,0,3,6,1,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,7,90,Q7 Q6 Q2 Q3
+D,0,2,descending,480,20,10,7,2,7,6,5,3,1,1,5,0,4,4,5,unknown,Q1 Q4 Q8 Q9 Q10,Q2 Q3 Q5 Q6 Q7,7,90,Q7 Q6 Q2 Q3
+D,0,5,ascending,120,20,10,10,5,10,3,1,0,7,2,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,10,120,Q3
+D,0,5,ascending,480,20,10,10,5,10,8,6,0,2,2,4,0,4,6,6,unknown,Q1 Q2 Q4 Q6 Q8 Q9,Q3 Q5 Q7 Q10,10,120,Q3
+D,0,5,descending,120,20,10,10,5,10,1,0,0,9,1,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,10,120,Q3
+D,0,5,descending,480,20,10,10,5,10,9,7,0,1,2,3,0,4,6,7,unknown,Q1 Q2 Q4 Q6 Q8 Q9 Q10,Q3 Q5 Q7,10,120,Q3
+D,0,10,ascending,120,20,10,10,5,10,3,1,0,7,2,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,11,130,
+D,0,10,ascending,480,20,10,11,6,10,8,7,0,2,1,3,0,4,7,7,unknown,Q1 Q2 Q3 Q4 Q6 Q8 Q9,Q5 Q7 Q10,11,130,
+D,0,10,descending,120,20,10,10,5,10,1,0,0,9,1,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,11,130,
+D,0,10,descending,480,20,10,11,6,10,9,8,0,1,1,2,0,4,7,8,unknown,Q1 Q2 Q3 Q4 Q6 Q8 Q9 Q10,Q5 Q7,11,130,
+D,1,0,ascending,120,20,10,5,0,5,2,2,5,3,0,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,5,70,Q2 Q6 Q7 Q8 Q10
+D,1,0,ascending,480,20,10,5,0,5,4,4,5,1,0,6,0,4,4,4,unknown,Q1 Q3 Q4 Q9,Q2 Q5 Q6 Q7 Q8 Q10,5,70,Q2 Q6 Q7 Q8 Q10
+D,1,0,descending,120,20,10,5,0,5,1,1,5,4,0,9,0,0,0,1,unknown,Q3,Q1 Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,5,70,Q10 Q8 Q7 Q6 Q2
+D,1,0,descending,480,20,10,5,0,5,4,4,5,1,0,6,0,4,4,4,unknown,Q1 Q3 Q4 Q9,Q2 Q5 Q6 Q7 Q8 Q10,5,70,Q10 Q8 Q7 Q6 Q2
+D,1,2,ascending,120,20,10,7,2,7,2,2,3,5,0,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,7,90,Q7 Q8 Q10
+D,1,2,ascending,480,20,10,7,2,7,6,6,3,1,0,4,0,5,6,6,unknown,Q1 Q2 Q3 Q4 Q6 Q9,Q5 Q7 Q8 Q10,7,90,Q7 Q8 Q10
+D,1,2,descending,120,20,10,7,2,7,1,1,3,6,0,9,0,0,0,1,unknown,Q3,Q1 Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,7,90,Q7 Q6 Q2
+D,1,2,descending,480,20,10,7,2,7,6,6,3,1,0,4,0,5,5,6,unknown,Q1 Q3 Q4 Q8 Q9 Q10,Q2 Q5 Q6 Q7,7,90,Q7 Q6 Q2
+D,1,5,ascending,120,20,10,10,5,10,3,3,0,7,0,7,0,0,0,3,unknown,Q1 Q3 Q7,Q2 Q4 Q5 Q6 Q8 Q9 Q10,10,120,
+D,1,5,ascending,480,20,10,10,5,10,8,8,0,2,0,2,0,5,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,10,120,
+D,1,5,descending,120,20,10,10,5,10,1,1,0,9,0,9,0,0,0,1,unknown,Q7,Q1 Q2 Q3 Q4 Q5 Q6 Q8 Q9 Q10,10,120,
+D,1,5,descending,480,20,10,10,5,10,9,9,0,1,0,1,0,5,8,9,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9 Q10,Q5,10,120,
+D,1,10,ascending,120,20,10,10,5,10,3,3,0,7,0,7,0,0,0,3,unknown,Q1 Q3 Q7,Q2 Q4 Q5 Q6 Q8 Q9 Q10,10,120,
+D,1,10,ascending,480,20,10,10,5,10,8,8,0,2,0,2,0,5,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,10,120,
+D,1,10,descending,120,20,10,10,5,10,1,1,0,9,0,9,0,0,0,1,unknown,Q7,Q1 Q2 Q3 Q4 Q5 Q6 Q8 Q9 Q10,10,120,
+D,1,10,descending,480,20,10,10,5,10,9,9,0,1,0,1,0,5,8,9,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9 Q10,Q5,10,120,
+B+D,0,0,ascending,120,40,10,6,0,6,3,1,4,3,2,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,100,Q6 Q7 Q8 Q10 Q3 Q2
+B+D,0,0,ascending,480,40,10,6,0,6,5,3,4,1,2,7,0,3,3,3,unknown,Q1 Q4 Q9,Q2 Q3 Q5 Q6 Q7 Q8 Q10,6,100,Q6 Q7 Q8 Q10 Q3 Q2
+B+D,0,0,descending,120,40,10,6,0,6,1,0,4,5,1,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,100,Q10 Q8 Q7 Q6 Q3 Q2
+B+D,0,0,descending,480,40,10,6,0,6,5,3,4,1,2,7,0,3,3,3,unknown,Q1 Q4 Q9,Q2 Q3 Q5 Q6 Q7 Q8 Q10,6,100,Q10 Q8 Q7 Q6 Q3 Q2
+B+D,0,2,ascending,120,40,10,8,2,8,3,1,2,5,2,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,8,120,Q8 Q10 Q3 Q2
+B+D,0,2,ascending,480,40,10,8,2,8,7,4,2,1,3,6,0,3,4,4,unknown,Q1 Q4 Q6 Q9,Q2 Q3 Q5 Q7 Q8 Q10,8,120,Q8 Q10 Q3 Q2
+B+D,0,2,descending,120,40,10,8,2,8,0,0,2,8,0,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,8,120,Q7 Q6 Q3 Q2
+B+D,0,2,descending,480,40,10,8,2,8,6,4,2,2,2,6,0,4,4,4,unknown,Q1 Q4 Q8 Q9,Q2 Q3 Q5 Q6 Q7 Q10,8,120,Q7 Q6 Q3 Q2
+B+D,0,5,ascending,120,40,10,8,3,8,3,1,2,5,2,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,11,150,Q2
+B+D,0,5,ascending,480,40,10,11,5,10,8,6,0,2,2,4,0,4,6,6,unknown,Q1 Q3 Q4 Q6 Q8 Q9,Q2 Q5 Q7 Q10,11,150,Q2
+B+D,0,5,descending,120,40,10,8,4,8,1,0,2,7,1,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,11,150,Q2
+B+D,0,5,descending,480,40,10,11,5,10,8,6,0,2,2,4,0,4,6,6,unknown,Q1 Q3 Q4 Q6 Q8 Q9,Q2 Q5 Q7 Q10,11,150,Q2
+B+D,0,10,ascending,120,40,10,8,3,8,3,1,2,5,2,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,12,160,
+B+D,0,10,ascending,480,40,10,12,6,10,8,7,0,2,1,3,0,4,7,7,unknown,Q1 Q2 Q3 Q4 Q6 Q8 Q9,Q5 Q7 Q10,12,160,
+B+D,0,10,descending,120,40,10,8,4,8,1,0,2,7,1,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,12,160,
+B+D,0,10,descending,480,40,10,12,6,10,8,7,0,2,1,3,0,4,7,7,unknown,Q1 Q2 Q3 Q4 Q6 Q8 Q9,Q5 Q7 Q10,12,160,
+B+D,1,0,ascending,120,40,10,6,0,6,3,2,4,3,1,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,100,Q6 Q7 Q8 Q10 Q2
+B+D,1,0,ascending,480,40,10,6,0,6,5,4,4,1,1,6,0,4,4,4,unknown,Q1 Q3 Q4 Q9,Q2 Q5 Q6 Q7 Q8 Q10,6,100,Q6 Q7 Q8 Q10 Q2
+B+D,1,0,descending,120,40,10,6,0,6,1,1,4,5,0,9,0,0,0,1,unknown,Q3,Q1 Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,100,Q10 Q8 Q7 Q6 Q2
+B+D,1,0,descending,480,40,10,6,0,6,5,4,4,1,1,6,0,4,4,4,unknown,Q1 Q3 Q4 Q9,Q2 Q5 Q6 Q7 Q8 Q10,6,100,Q10 Q8 Q7 Q6 Q2
+B+D,1,2,ascending,120,40,10,8,2,8,3,2,2,5,1,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,8,120,Q8 Q10 Q2
+B+D,1,2,ascending,480,40,10,8,2,8,7,6,2,1,1,4,0,4,6,6,unknown,Q1 Q3 Q4 Q6 Q7 Q9,Q2 Q5 Q8 Q10,8,120,Q8 Q10 Q2
+B+D,1,2,descending,120,40,10,8,2,8,0,0,2,8,0,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,8,120,Q7 Q6 Q2
+B+D,1,2,descending,480,40,10,8,2,8,6,5,2,2,1,5,0,5,5,5,unknown,Q1 Q3 Q4 Q8 Q9,Q2 Q5 Q6 Q7 Q10,8,120,Q7 Q6 Q2
+B+D,1,5,ascending,120,40,10,8,3,8,3,2,2,5,1,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,11,150,
+B+D,1,5,ascending,480,40,10,11,5,10,8,8,0,2,0,2,0,5,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,11,150,
+B+D,1,5,descending,120,40,10,8,4,8,1,1,2,7,0,9,0,0,0,1,unknown,Q7,Q1 Q2 Q3 Q4 Q5 Q6 Q8 Q9 Q10,11,150,
+B+D,1,5,descending,480,40,10,11,5,10,8,8,0,2,0,2,0,5,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,11,150,
+B+D,1,10,ascending,120,40,10,8,3,8,3,2,2,5,1,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,11,150,
+B+D,1,10,ascending,480,40,10,11,5,10,8,8,0,2,0,2,0,5,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,11,150,
+B+D,1,10,descending,120,40,10,8,4,8,1,1,2,7,0,9,0,0,0,1,unknown,Q7,Q1 Q2 Q3 Q4 Q5 Q6 Q8 Q9 Q10,11,150,
+B+D,1,10,descending,480,40,10,11,5,10,8,8,0,2,0,2,0,5,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,11,150,
+D_failed,0,0,ascending,120,20,10,4,0,4,2,1,6,2,1,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,4,60,Q2 Q4 Q6 Q7 Q8 Q10
+D_failed,0,0,ascending,480,20,10,4,0,4,3,2,6,1,1,8,0,2,2,2,unknown,Q1 Q9,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q10,4,60,Q2 Q4 Q6 Q7 Q8 Q10
+D_failed,0,0,descending,120,20,10,4,0,4,2,1,6,2,1,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,4,60,Q10 Q8 Q7 Q6 Q4 Q2
+D_failed,0,0,descending,480,20,10,4,0,4,3,2,6,1,1,8,0,2,2,2,unknown,Q1 Q9,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q10,4,60,Q10 Q8 Q7 Q6 Q4 Q2
+D_failed,0,2,ascending,120,20,10,6,2,6,3,1,4,3,2,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,80,Q6 Q7 Q8 Q10
+D_failed,0,2,ascending,480,20,10,6,2,6,5,3,4,1,2,7,0,3,3,3,unknown,Q1 Q2 Q9,Q3 Q4 Q5 Q6 Q7 Q8 Q10,6,80,Q6 Q7 Q8 Q10
+D_failed,0,2,descending,120,20,10,6,2,6,1,0,4,5,1,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,80,Q7 Q6 Q4 Q2
+D_failed,0,2,descending,480,20,10,6,2,6,5,4,4,1,1,6,0,3,3,4,unknown,Q1 Q8 Q9 Q10,Q2 Q3 Q4 Q5 Q6 Q7,6,80,Q7 Q6 Q4 Q2
+D_failed,0,5,ascending,120,20,10,9,5,9,4,1,1,5,3,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,9,110,Q10
+D_failed,0,5,ascending,480,20,10,9,5,9,8,5,1,1,3,5,0,3,5,5,unknown,Q1 Q2 Q6 Q8 Q9,Q3 Q4 Q5 Q7 Q10,9,110,Q10
+D_failed,0,5,descending,120,20,10,9,5,9,2,0,1,7,2,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,9,110,Q2
+D_failed,0,5,descending,480,20,10,9,5,9,8,5,1,1,3,5,0,3,4,5,unknown,Q1 Q6 Q8 Q9 Q10,Q2 Q3 Q4 Q5 Q7,9,110,Q2
+D_failed,0,10,ascending,120,20,10,10,6,10,4,1,0,6,3,9,0,0,0,1,unknown,Q1,Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,10,120,
+D_failed,0,10,ascending,480,20,10,10,6,10,8,5,0,2,3,5,0,3,5,5,unknown,Q1 Q2 Q6 Q8 Q9,Q3 Q4 Q5 Q7 Q10,10,120,
+D_failed,0,10,descending,120,20,10,10,6,10,2,0,0,8,2,10,0,0,0,0,unknown,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10,10,120,
+D_failed,0,10,descending,480,20,10,10,6,10,9,6,0,1,3,4,0,3,5,6,unknown,Q1 Q2 Q6 Q8 Q9 Q10,Q3 Q4 Q5 Q7,10,120,
+D_failed,1,0,ascending,120,20,10,4,0,4,2,2,6,2,0,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,4,60,Q2 Q4 Q6 Q7 Q8 Q10
+D_failed,1,0,ascending,480,20,10,4,0,4,3,3,6,1,0,7,0,3,3,3,unknown,Q1 Q3 Q9,Q2 Q4 Q5 Q6 Q7 Q8 Q10,4,60,Q2 Q4 Q6 Q7 Q8 Q10
+D_failed,1,0,descending,120,20,10,4,0,4,2,2,6,2,0,8,0,0,0,2,unknown,Q1 Q3,Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,4,60,Q10 Q8 Q7 Q6 Q4 Q2
+D_failed,1,0,descending,480,20,10,4,0,4,3,3,6,1,0,7,0,3,3,3,unknown,Q1 Q3 Q9,Q2 Q4 Q5 Q6 Q7 Q8 Q10,4,60,Q10 Q8 Q7 Q6 Q4 Q2
+D_failed,1,2,ascending,120,20,10,6,2,6,3,3,4,3,0,7,0,0,0,3,unknown,Q1 Q3 Q4,Q2 Q5 Q6 Q7 Q8 Q9 Q10,6,80,Q6 Q7 Q8 Q10
+D_failed,1,2,ascending,480,20,10,6,2,6,5,5,4,1,0,5,0,4,5,5,unknown,Q1 Q2 Q3 Q4 Q9,Q5 Q6 Q7 Q8 Q10,6,80,Q6 Q7 Q8 Q10
+D_failed,1,2,descending,120,20,10,6,2,6,1,1,4,5,0,9,0,0,0,1,unknown,Q3,Q1 Q2 Q4 Q5 Q6 Q7 Q8 Q9 Q10,6,80,Q7 Q6 Q4 Q2
+D_failed,1,2,descending,480,20,10,6,2,6,5,5,4,1,0,5,0,4,4,5,unknown,Q1 Q3 Q8 Q9 Q10,Q2 Q4 Q5 Q6 Q7,6,80,Q7 Q6 Q4 Q2
+D_failed,1,5,ascending,120,20,10,9,5,9,4,4,1,5,0,6,0,0,0,4,unknown,Q1 Q3 Q4 Q7,Q2 Q5 Q6 Q8 Q9 Q10,9,110,Q10
+D_failed,1,5,ascending,480,20,10,9,5,9,8,8,1,1,0,2,0,4,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,9,110,Q10
+D_failed,1,5,descending,120,20,10,9,5,9,2,2,1,7,0,8,0,0,0,2,unknown,Q4 Q7,Q1 Q2 Q3 Q5 Q6 Q8 Q9 Q10,9,110,Q2
+D_failed,1,5,descending,480,20,10,9,5,9,8,8,1,1,0,2,0,4,7,8,unknown,Q1 Q3 Q4 Q6 Q7 Q8 Q9 Q10,Q2 Q5,9,110,Q2
+D_failed,1,10,ascending,120,20,10,10,6,10,4,4,0,6,0,6,0,0,0,4,unknown,Q1 Q3 Q4 Q7,Q2 Q5 Q6 Q8 Q9 Q10,10,120,
+D_failed,1,10,ascending,480,20,10,10,6,10,8,8,0,2,0,2,0,4,8,8,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9,Q5 Q10,10,120,
+D_failed,1,10,descending,120,20,10,10,6,10,2,2,0,8,0,8,0,0,0,2,unknown,Q4 Q7,Q1 Q2 Q3 Q5 Q6 Q8 Q9 Q10,10,120,
+D_failed,1,10,descending,480,20,10,10,6,10,9,9,0,1,0,1,0,4,8,9,unknown,Q1 Q2 Q3 Q4 Q6 Q7 Q8 Q9 Q10,Q5,10,120,

@@ -1,0 +1,29 @@
+case,version,id,screen,wording,audience,proof,edition,component,prompts,gaps,letter_prompts,letter_gaps
+a,old,2,log,Counts movements exactly,self,count,A,software display,count accuracy,accuracy,count accuracy,accuracy
+a,edited,2,log,COUNTS MOVEMENTS EXACTLY,self,count,A,software display,count accuracy,accuracy,count accuracy,accuracy
+b,old,5,activity,Detects disorder X,self,count,A,software display,count accuracy purpose,accuracy purpose,count accuracy purpose,accuracy purpose
+b,edited,5,activity,Detects  disorder X,self,count,A,software display,count accuracy purpose,accuracy purpose,count accuracy purpose,accuracy purpose
+c,old,2,log,Counts movements exactly,self,count,A,software display,count accuracy,accuracy,count accuracy,accuracy
+c,edited,2,log,Counts movements exactly.,self,count,A,software display,count,none,count accuracy,accuracy
+d,old,3,log,Counts movements exactly,team,count accuracy,A,software display,count accuracy audience,audience,count accuracy audience,audience
+d,edited,3,log,"Counts movements exactly,",team,count accuracy,A,software display,count audience,audience,count accuracy audience,audience
+e,old,5,activity,Detects disorder X,self,count,A,software display,count accuracy purpose,accuracy purpose,count accuracy purpose,accuracy purpose
+e,edited,5,activity,Prevents disorder X,self,count,A,software display,count accuracy purpose,accuracy purpose,count accuracy purpose,accuracy purpose
+f,old,9,alert,Prevents disorder X,team,count purpose audience,A,software display,count accuracy purpose audience,accuracy,count accuracy purpose audience,accuracy
+f,edited,9,alert,Detects disorder X,team,count purpose audience,A,software display,count accuracy purpose audience,accuracy,count accuracy purpose audience,accuracy
+g,old,2,log,Counts movements exactly,self,count,A,software display,count accuracy,accuracy,count accuracy,accuracy
+g,edited,2,log,Does not count movements exactly,self,count,A,software display,count accuracy,accuracy,count accuracy,accuracy
+h,old,8,alert,Prevents disorder X,self,count accuracy,A,software display,count accuracy purpose,purpose,count accuracy purpose,purpose
+h,edited,8,alert,Does not prevent disorder X,self,count accuracy,A,software display,count accuracy purpose,purpose,count accuracy purpose,purpose
+i,old,1,log,Counts movements,self,count,A,software display,count,none,count,none
+i,edited,1,log,Counts movements exactly,self,count,A,software display,count accuracy,accuracy,count accuracy,accuracy
+j,old,4,activity,Summarizes daily movement,self,count,A,software display,count,none,count,none
+j,edited,4,activity,Detects disorder X,self,count,A,software display,count accuracy purpose,accuracy purpose,count accuracy purpose,accuracy purpose
+k,old,2,log,Counts movements exactly,self,count,A,software display,count accuracy,accuracy,count accuracy,accuracy
+k,edited,2,log,Counts movements exactly,team,count,A,software display,count accuracy audience,accuracy audience,count accuracy audience,accuracy audience
+l,old,6,activity,Detects disorder X,team,count purpose,A,software display,count accuracy purpose audience,accuracy audience,count accuracy purpose audience,accuracy audience
+l,edited,6,activity,Detects disorder X,self,count purpose,A,software display,count accuracy purpose,accuracy,count accuracy purpose,accuracy
+m,old,3,log,Counts movements exactly,team,count accuracy,A,software display,count accuracy audience,audience,count accuracy audience,audience
+m,edited,3,log,Counts movements exactly,team,count accuracy,A,ring hardware,count accuracy audience,audience,count accuracy audience,audience
+n,old,8,alert,Prevents disorder X,self,count accuracy,A,software display,count accuracy purpose,purpose,count accuracy purpose,purpose
+n,edited,8,alert,Prevents disorder X,self,count accuracy,B,software display,count accuracy purpose,purpose,count accuracy purpose,purpose

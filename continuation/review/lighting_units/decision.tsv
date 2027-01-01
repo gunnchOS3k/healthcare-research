@@ -1,0 +1,3 @@
+floor_kWh	areas	mask	capital_USD	fictional_before_kWh	fictional_after_kWh	fictional_saving_kWh	literal_drop_unverified	scheduled_ceiling_kWh	continuous_leap_ceiling_kWh	literal_reaches	scheduled_reaches	continuous_reaches
+14100	records hall	24	5150	23160	9060	14100	56500	4616.52	7167.744	yes	no	no
+15000	office hall	20	5850	25500	10500	15000	56500	4616.52	7167.744	yes	no	no

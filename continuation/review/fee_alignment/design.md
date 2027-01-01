@@ -1,0 +1,32 @@
+# F03 · Does a cancellation route leave time to act?
+
+Local exploratory protocol, 1 January 2027 UTC. Written after source screening and seeing prior GH-01 outcomes, before the new computations. No public registration, human coding or confirmatory inference. All new events are hypothetical. The source IDs below are local to this exercise. The frozen data are selected transcriptions and assumptions, without archived web pages.
+
+## Two questions with different units
+
+1. For the same ordinary weekday visit, when does a documented channel permit an opportunity to initiate contact at least 1,440 minutes ahead under a specified clock? Does a fixed administrative lag change that classification? Pair Columbia VA Health Care System (South Carolina) primary care with City of Helsinki health stations. Restrict the scenario to an established adult eligible for care with a booked in-person primary care physician visit, acting on their own behalf. Treat the 24-hour benchmark as a common descriptive ruler. V2 is a preference. H1 and H5 describe conditional fee instructions. Do not transfer one rule to the other.
+2. On either side of the Helsinki edition change, would coding by a page amount or a convenient event date select the same edition as the public effective-date schedule? Never output a bill, individual fee eligibility, savings, or a VA amount. No join between the timing grid and the edition grid.
+
+## Eligibility and clocks
+
+Use inputs/plan.json exactly. A week starts Monday 00:00 at each site separately. All visits begin at 10:00 local. Ordinary weeks repeat, including the previous Friday. No holidays, eves of public holidays, clock changes, waiting lists or actual New Year's week. Notice is minutes from first opportunity to attempt a cancellation until the appointment. Subtract it from visit time. Each setting has its own local clock with the same labels. No cross-zone date conversion.
+
+* Online assumes the specific cancellation action is available at both sites and can be initiated immediately. The alternative phone scenario assumes it is unavailable at both. No eligibility shares are supplied.
+* Helsinki phone follows inputs/desk.csv in minutes from local midnight. Use inclusive open, exclusive close at one-minute precision. Treat weekends as closed for the desk. H1 supplies the weekday schedule. The treatment of the exact closing minute and successful access during hours is a modeling choice.
+* VA phone hours are unknown for action-specific transactions. Leave that arm blank. Stress with identical desk hours (matched), then uninterrupted initiation (continuous) motivated by V3 general support. Neither stress is measured availability.
+* Assisted denotes a need for facilitated contact. Do not collapse an interpreter pathway into an ordinary phone call. Both action-specific clocks remain unknown. No waiting time or language access imputed.
+* Calculate each known side's waiting minutes to first opening, lead at initiation, lead after the same fixed elapsed lag, and both inclusive benchmark flags. Lag can carry across closure or the visit. This is hypothetical processing outside the desk schedule. Preserve negative leads and distinguish absence of timing evidence from a missed benchmark. Keep a paired indicator only where both clocks are modeled. Counts by control tuple summarize five weekdays. No weights, probabilities or inferential intervals.
+* Retain a high-resolution boundary test. Move the assumed closing minute one minute later and recompute every known phone scenario. Tabulate newly available minutes of lead and any change in classification on each side. This tests whether a small change in coding the stated hours can dominate a difference between sites.
+
+## Edition and event tests
+
+Use integer euro cents. Anchor the 2026 edition to the adopted H2 resolution and the 2027 edition to H3 plus H4. Check the latter by multiplying the old amount by one plus the basis-point index, rounding once to the nearest stated multiple in cents (positive ties upward). Never extrapolate before the first listed effective day. Use only the frozen announcements, with no assumed later revisions in the January scenarios.
+
+* For the two index days in plan.json compare the effective edition to each page display in displays.csv and the dated schedule. Record signed page-minus-schedule cents. The dates attached to pages are labels, not proof of the content available at any earlier time. Treat each display as a static extraction.
+* From dates.csv take every strictly increasing selection of four distinct days, in order booking, attempted contact, visit, hypothetical invoice record. These are synthetic metadata fields, without times of day, eligibility, payment or observation. Record the edition at each anchor, minimum, maximum, count of distinct editions, and whether changing anchors can change the tag. Compare adjacent anchors as well as extremes. Do not adjudicate which event legally controls. Date selection intentionally enriches crossings. Count combinations without estimating frequencies.
+
+## Reconciliation and stopping rule
+
+Reconstruct all original GH-01 fictional actor controls from routes.csv using the base mappings US-B (Medicare, practice, clinic), FI-county (state, county, clinic), and the expanded mapping additionally admitting FI-capital (state, city, clinic). Unknown mappings are unresolved with no mismatch assessment. Check both preserved copies. Separately rebuild the earlier five-field support matrix from crosswalk/scope.csv across every gate and omission, including full document lists, and match both summary and detail files. Preserve those populations, versions and support counts. The fictional actors supply no financing evidence for either new site.
+
+Stop on hash, schema or reconciliation failure. Complete the finite grids without outcome-dependent tuning. Report discordances and missing support even if no reversal occurs. Independently check clocks by minute search, editions by a direct date split and combinatorics, deterministic file regeneration, and kit contents. These are code checks from one development session. Require independent bilingual extraction, institutional scope and authority checks, actual action timestamps, overlapping eligibility definitions, ethics and data permissions before any empirical comparison. No claims about national systems, liability, patient behavior, clinical outcomes or real service levels.

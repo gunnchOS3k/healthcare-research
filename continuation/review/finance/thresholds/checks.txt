@@ -1,0 +1,12 @@
+test_full_regions (test_regret.Regret.test_full_regions) ... ok
+test_invalid (test_regret.Regret.test_invalid) ... ok
+test_payroll_and_tie (test_regret.Regret.test_payroll_and_tie) ... ok
+test_replay (test_regret.Regret.test_replay) ... ok
+test_structural_penalty (test_regret.Regret.test_structural_penalty) ... ok
+test_witness_and_sets (test_regret.Regret.test_witness_and_sets) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.124s
+
+OK
+exit 0

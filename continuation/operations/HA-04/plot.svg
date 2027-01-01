@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 351" font-family="sans-serif" fill="#103644"><title>Bed-hours recovered (Cuts to paperwork / transport)</title>
+<text x="14" y="28" font-size="18">Bed-hours recovered</text><text x="14" y="52">Cuts to paperwork / transport</text>
+<text x="14" y="78">0% / 0%</text>
+<rect x="443" y="65" width="0.0" height="13" fill="#007568"/>
+<text x="637" y="78">0.00</text>
+<text x="14" y="107">0% / 50%</text>
+<rect x="443" y="94" width="42.800000000000004" height="13" fill="#007568"/>
+<text x="637" y="107">1.78</text>
+<text x="14" y="136">0% / 100%</text>
+<rect x="443" y="123" width="60.0" height="13" fill="#007568"/>
+<text x="637" y="136">2.50</text>
+<text x="14" y="165">50% / 0%</text>
+<rect x="443" y="152" width="32.800000000000004" height="13" fill="#007568"/>
+<text x="637" y="165">1.37</text>
+<text x="14" y="194">50% / 50%</text>
+<rect x="443" y="181" width="92.0" height="13" fill="#007568"/>
+<text x="637" y="194">3.83</text>
+<text x="14" y="223">50% / 100%</text>
+<rect x="443" y="210" width="122.0" height="13" fill="#007568"/>
+<text x="637" y="223">5.08</text>
+<text x="14" y="252">100% / 0%</text>
+<rect x="443" y="239" width="40.0" height="13" fill="#007568"/>
+<text x="637" y="252">1.67</text>
+<text x="14" y="281">100% / 50%</text>
+<rect x="443" y="268" width="112.0" height="13" fill="#007568"/>
+<text x="637" y="281">4.67</text>
+<text x="14" y="310">100% / 100%</text>
+<rect x="443" y="297" width="186.0" height="13" fill="#007568"/>
+<text x="637" y="310">7.75</text>
+</svg>

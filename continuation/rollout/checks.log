@@ -1,0 +1,12 @@
+test_clean (test_rollout.Rollout.test_clean) ... ok
+test_future (test_rollout.Rollout.test_future) ... ok
+test_queue (test_rollout.Rollout.test_queue) ... ok
+test_requirements (test_rollout.Rollout.test_requirements) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK
+DH-03 18 378
+DH-05 8 48
+RA-05 16 96

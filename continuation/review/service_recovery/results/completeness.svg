@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 584" width="1100" height="584" role="img">
+<title>Which lost readings can still complete a report?</title><desc>Mean complete reports out of three across 12 starts. Retain all positions. Grace is 12 ticks. Two retry opportunities.</desc>
+<rect width="1100" height="584" fill="#ffffff"/>
+<g font-family="Arial,sans-serif" fill="#18354a">
+<text x="30.00" y="40.00" font-size="24" text-anchor="start">Which lost readings can still complete a report?</text>
+<text x="30.00" y="69.00" font-size="16" text-anchor="start">Mean complete reports out of three across 12 starts. Retain all positions. Grace is 12 ticks. Two retry opportunities.</text>
+<text x="288.00" y="121.00" font-size="18" text-anchor="middle">Consecutive losses</text>
+<polyline points="78.00,449.00 498.00,449.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="62.00" y="454.00" font-size="15" text-anchor="middle">0</text>
+<polyline points="78.00,354.00 498.00,354.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="62.00" y="359.00" font-size="15" text-anchor="middle">1</text>
+<polyline points="78.00,259.00 498.00,259.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="62.00" y="264.00" font-size="15" text-anchor="middle">2</text>
+<polyline points="78.00,164.00 498.00,164.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="62.00" y="169.00" font-size="15" text-anchor="middle">3</text>
+<text x="78.00" y="478.00" font-size="15" text-anchor="middle">0</text>
+<text x="148.00" y="478.00" font-size="15" text-anchor="middle">1</text>
+<text x="218.00" y="478.00" font-size="15" text-anchor="middle">2</text>
+<text x="288.00" y="478.00" font-size="15" text-anchor="middle">3</text>
+<text x="358.00" y="478.00" font-size="15" text-anchor="middle">4</text>
+<text x="428.00" y="478.00" font-size="15" text-anchor="middle">5</text>
+<text x="498.00" y="478.00" font-size="15" text-anchor="middle">6</text>
+<polyline points="78.00,164.00 148.00,259.00 218.00,282.75 288.00,306.50 358.00,330.25 428.00,354.00 498.00,377.75" fill="none" stroke="#667987" stroke-width="3" stroke-dasharray="3 5"/>
+<circle cx="78.00" cy="164.00" r="3.4" fill="#667987"/>
+<circle cx="148.00" cy="259.00" r="3.4" fill="#667987"/>
+<circle cx="218.00" cy="282.75" r="3.4" fill="#667987"/>
+<circle cx="288.00" cy="306.50" r="3.4" fill="#667987"/>
+<circle cx="358.00" cy="330.25" r="3.4" fill="#667987"/>
+<circle cx="428.00" cy="354.00" r="3.4" fill="#667987"/>
+<circle cx="498.00" cy="377.75" r="3.4" fill="#667987"/>
+<polyline points="78.00,164.00 148.00,164.00 218.00,164.00 288.00,259.00 358.00,282.75 428.00,306.50 498.00,330.25" fill="none" stroke="#b74817" stroke-width="3" stroke-dasharray="9 5"/>
+<circle cx="78.00" cy="164.00" r="3.4" fill="#b74817"/>
+<circle cx="148.00" cy="164.00" r="3.4" fill="#b74817"/>
+<circle cx="218.00" cy="164.00" r="3.4" fill="#b74817"/>
+<circle cx="288.00" cy="259.00" r="3.4" fill="#b74817"/>
+<circle cx="358.00" cy="282.75" r="3.4" fill="#b74817"/>
+<circle cx="428.00" cy="306.50" r="3.4" fill="#b74817"/>
+<circle cx="498.00" cy="330.25" r="3.4" fill="#b74817"/>
+<polyline points="78.00,164.00 148.00,164.00 218.00,164.00 288.00,259.00 358.00,259.00 428.00,259.00 498.00,282.75" fill="none" stroke="#036c61" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="78.00" cy="164.00" r="3.4" fill="#036c61"/>
+<circle cx="148.00" cy="164.00" r="3.4" fill="#036c61"/>
+<circle cx="218.00" cy="164.00" r="3.4" fill="#036c61"/>
+<circle cx="288.00" cy="259.00" r="3.4" fill="#036c61"/>
+<circle cx="358.00" cy="259.00" r="3.4" fill="#036c61"/>
+<circle cx="428.00" cy="259.00" r="3.4" fill="#036c61"/>
+<circle cx="498.00" cy="282.75" r="3.4" fill="#036c61"/>
+<text x="822.00" y="121.00" font-size="18" text-anchor="middle">Every second reading lost</text>
+<polyline points="612.00,449.00 1032.00,449.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="596.00" y="454.00" font-size="15" text-anchor="middle">0</text>
+<polyline points="612.00,354.00 1032.00,354.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="596.00" y="359.00" font-size="15" text-anchor="middle">1</text>
+<polyline points="612.00,259.00 1032.00,259.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="596.00" y="264.00" font-size="15" text-anchor="middle">2</text>
+<polyline points="612.00,164.00 1032.00,164.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="596.00" y="169.00" font-size="15" text-anchor="middle">3</text>
+<text x="612.00" y="478.00" font-size="15" text-anchor="middle">0</text>
+<text x="682.00" y="478.00" font-size="15" text-anchor="middle">1</text>
+<text x="752.00" y="478.00" font-size="15" text-anchor="middle">2</text>
+<text x="822.00" y="478.00" font-size="15" text-anchor="middle">3</text>
+<text x="892.00" y="478.00" font-size="15" text-anchor="middle">4</text>
+<text x="962.00" y="478.00" font-size="15" text-anchor="middle">5</text>
+<text x="1032.00" y="478.00" font-size="15" text-anchor="middle">6</text>
+<polyline points="612.00,164.00 682.00,259.00 752.00,306.50 822.00,354.00 892.00,401.50 962.00,449.00 1032.00,449.00" fill="none" stroke="#667987" stroke-width="3" stroke-dasharray="3 5"/>
+<circle cx="612.00" cy="164.00" r="3.4" fill="#667987"/>
+<circle cx="682.00" cy="259.00" r="3.4" fill="#667987"/>
+<circle cx="752.00" cy="306.50" r="3.4" fill="#667987"/>
+<circle cx="822.00" cy="354.00" r="3.4" fill="#667987"/>
+<circle cx="892.00" cy="401.50" r="3.4" fill="#667987"/>
+<circle cx="962.00" cy="449.00" r="3.4" fill="#667987"/>
+<circle cx="1032.00" cy="449.00" r="3.4" fill="#667987"/>
+<polyline points="612.00,164.00 682.00,164.00 752.00,164.00 822.00,259.00 892.00,290.67 962.00,354.00 1032.00,354.00" fill="none" stroke="#b74817" stroke-width="3" stroke-dasharray="9 5"/>
+<circle cx="612.00" cy="164.00" r="3.4" fill="#b74817"/>
+<circle cx="682.00" cy="164.00" r="3.4" fill="#b74817"/>
+<circle cx="752.00" cy="164.00" r="3.4" fill="#b74817"/>
+<circle cx="822.00" cy="259.00" r="3.4" fill="#b74817"/>
+<circle cx="892.00" cy="290.67" r="3.4" fill="#b74817"/>
+<circle cx="962.00" cy="354.00" r="3.4" fill="#b74817"/>
+<circle cx="1032.00" cy="354.00" r="3.4" fill="#b74817"/>
+<polyline points="612.00,164.00 682.00,164.00 752.00,164.00 822.00,259.00 892.00,259.00 962.00,354.00 1032.00,354.00" fill="none" stroke="#036c61" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="612.00" cy="164.00" r="3.4" fill="#036c61"/>
+<circle cx="682.00" cy="164.00" r="3.4" fill="#036c61"/>
+<circle cx="752.00" cy="164.00" r="3.4" fill="#036c61"/>
+<circle cx="822.00" cy="259.00" r="3.4" fill="#036c61"/>
+<circle cx="892.00" cy="259.00" r="3.4" fill="#036c61"/>
+<circle cx="962.00" cy="354.00" r="3.4" fill="#036c61"/>
+<circle cx="1032.00" cy="354.00" r="3.4" fill="#036c61"/>
+<text x="550.00" y="509.00" font-size="16" text-anchor="middle">Lost positions out of twelve</text>
+<polyline points="222.00,545.00 267.00,545.00" fill="none" stroke="#667987" stroke-width="3" stroke-dasharray="3 5"/>
+<text x="278.00" y="550.00" font-size="15" text-anchor="start">No retry</text>
+<polyline points="472.00,545.00 517.00,545.00" fill="none" stroke="#b74817" stroke-width="3" stroke-dasharray="9 5"/>
+<text x="528.00" y="550.00" font-size="15" text-anchor="start">Oldest first</text>
+<polyline points="722.00,545.00 767.00,545.00" fill="none" stroke="#036c61" stroke-width="3" stroke-dasharray="none"/>
+<text x="778.00" y="550.00" font-size="15" text-anchor="start">Finish first</text>
+</g></svg>

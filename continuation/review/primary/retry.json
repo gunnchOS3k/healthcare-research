@@ -1,0 +1,1320 @@
+{
+ "A03": {
+  "pmid": "38856785",
+  "doi": "10.1007/s10729-024-09678-3",
+  "pmc": "PMC11461778",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11461778/fullTextXML",
+  "utc": "2027-01-01T10:23:43.800762+00:00",
+  "sha256": "a1d0ec3110705d328c9f2a9d90f8ef9703af6df21ce9bd841bcfa35bb5066e08",
+  "xml_ids": {
+   "pmcid": "PMC11461778",
+   "pmid": "38856785",
+   "doi": "10.1007/s10729-024-09678-3"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "Sec1",
+    "Highlights",
+    1,
+    "246ab454d113e02611e2ca0293b35a8c0d67003185bae9de11a3b57a560c47f2"
+   ],
+   [
+    2,
+    "Sec2",
+    "Introduction",
+    11,
+    "686aa7af8d50966dbd60a7a8a8f175e363448422bb03a8a8e918e6c4b4b29ff5"
+   ],
+   [
+    3,
+    "Sec3",
+    "Literature review",
+    4,
+    "20ce09d7a9e43518bdce25e35f250788a37711a9a929f6d0c4e61c040db21a9c"
+   ],
+   [
+    4,
+    "Sec4",
+    "Statement of the MIU optimal resource allocation problem",
+    5,
+    "f9b208799e617972ae4d6f5770c406a4e172bfeea11cb7e813839ace462e0c0c"
+   ],
+   [
+    5,
+    "Sec5",
+    "The decision variables",
+    3,
+    "2b5f211e8eac6b36d3d39129dab04767b8ab142fbd1a01d0320c77c2eeb76545"
+   ],
+   [
+    6,
+    "Sec6",
+    "The objective functions",
+    3,
+    "c252cdda8a1af2254d5c8658edb4d37219cc0664a87f0886a6a38fa42dbd160f"
+   ],
+   [
+    7,
+    "Sec7",
+    "The constraints",
+    3,
+    "0c48dd73d7e1edb66b2363d6e1c029ed215a578c959e6d0edc5eb99adfe10878"
+   ],
+   [
+    8,
+    "Sec8",
+    "The multiobjective simulation-based optimization problem",
+    3,
+    "5accf97592548ebc891706fc56402f26fdd5e1c7f9271a54b49e57dbd6a2b46c"
+   ],
+   [
+    9,
+    "Sec9",
+    "Methodology",
+    1,
+    "c7e22f2b5002d98d2908bae81216782d6e4eadcf68c0fcb94bb7ec5b604d4125"
+   ],
+   [
+    10,
+    "Sec10",
+    "Sample average approximation",
+    2,
+    "d9c8f85821a713f8b59ed9eb785ef1a1a3a4f8dc41fd1781b1bf94be43f50ae0"
+   ],
+   [
+    11,
+    "Sec11",
+    "Response surface methodology",
+    3,
+    "f048dd0a92464c43d1dc37ab5c27ac710d243c8b89180a823e4fbd9948a77a81"
+   ],
+   [
+    12,
+    "Sec12",
+    "The proposed Artificial Neural Network-based metamodeling approach",
+    4,
+    "809dfb3942a047242b105e4e7833a20403186ff427987eb3f3eba4b22eba1c73"
+   ],
+   [
+    13,
+    "Sec13",
+    "Generation of the dataset",
+    3,
+    "b45c800f92d0254073aa5c2c787a6f943490db6a15913a0d6960358a75a436ec"
+   ],
+   [
+    14,
+    "Sec14",
+    "Identification of the hyperparameters",
+    2,
+    "7e6117d313b4492a56746a8151baf9889c44c93fbfa9de972765d8d80ab8b00f"
+   ],
+   [
+    15,
+    "Sec15",
+    "Training of the MLP",
+    1,
+    "81578b922fa8151d18b7ba511d462faabf3c89bba7f399b3b79ec7d84378406c"
+   ],
+   [
+    16,
+    "Sec16",
+    "Generation of the Pareto optimal points",
+    3,
+    "0b616c2da42fefeaee2ce332d17fb660c25465b4cb95e463582b5fabdacb0eb7"
+   ],
+   [
+    17,
+    "Sec17",
+    "The case study",
+    2,
+    "f12cdcba6c352a8642364553fc7f0b010c74b3e5b8179f99e959bed7aa9dd074"
+   ],
+   [
+    18,
+    "Sec18",
+    "The ED units",
+    2,
+    "e674cf2170c10aec4a1a1af13aaba3e4a649ac33b43e7b6cbe064c9dd230f937"
+   ],
+   [
+    19,
+    "Sec19",
+    "The patient flow",
+    2,
+    "70ec1cde927e2ddb70c80797d0649ef0df9b549e581ca9c28a699498b11ef15a"
+   ],
+   [
+    20,
+    "Sec20",
+    "Data collection",
+    3,
+    "69f9129407776f1b1cc70f8fbe46f03bab0ba2454802d328bb00ad3c2e984121"
+   ],
+   [
+    21,
+    "Sec21",
+    "The discrete event simulation model",
+    2,
+    "2345210e3210e759fbe903a50da0f697a3d1b78ccc69f783f23488f9b5e62875"
+   ],
+   [
+    22,
+    "Sec22",
+    "Statement of the MIU optimal resource allocation problem for the case study",
+    5,
+    "854ba963704587d0f8704d7b89be3e33c28d093d8bef28c9ba560485a5261264"
+   ],
+   [
+    23,
+    "Sec23",
+    "Experimentation",
+    10,
+    "a590d1ed49a32439b6850ad404e258b1113d06c08ebd93e0dca24a72062c721c"
+   ],
+   [
+    24,
+    "Sec24",
+    "Comparison with the use of Derivative-Free Optimization",
+    5,
+    "c10517e8fcecdae37b19b424e0c387dbde8cc3c9eda5e3189f7507287bff00d5"
+   ],
+   [
+    25,
+    "Sec25",
+    "Results from sensitivity analysis experiments",
+    8,
+    "b640b80b59d4b868387b6beb588ccb59217b968700cebec6039299924d558712"
+   ],
+   [
+    26,
+    "Sec26",
+    "Conclusions",
+    4,
+    "846fc9baefe68848a10382f20fcacdc4aa238782deb69de188e41f15ab620480"
+   ]
+  ]
+ },
+ "A06": {
+  "pmid": "43202030",
+  "doi": "10.2147/jhl.s656141",
+  "pmc": "PMC13876231",
+  "license_index": "cc by-nc",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13876231/fullTextXML",
+  "utc": "2027-01-01T10:23:48.168759+00:00",
+  "sha256": "ace7ea5fe2e83c787390f3d04c7c9d570bd9ccd68a7271859478be9d837cad65",
+  "xml_ids": {
+   "pmcid": "PMC13876231",
+   "pmid": "43202030",
+   "doi": "10.2147/JHL.S656141"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "review-article",
+  "sections": [
+   [
+    1,
+    "s0001",
+    "Introduction",
+    5,
+    "cda81e74eb3fed793a3870d7012086b4958883a2f44ab6f576fa28d60ee82e71"
+   ],
+   [
+    2,
+    "s0002",
+    "Materials and Methods",
+    1,
+    "2af6146557859cf1d9187dee0c4baa927b6fbe1366d1f7996c36f9763f77c410"
+   ],
+   [
+    3,
+    "s0002-s2001",
+    "Eligibility Criteria",
+    2,
+    "c45d7f9481b26a2398d5483a8ab3df65fcebd77ee8f421a81d3b466e981bacda"
+   ],
+   [
+    4,
+    "s0002-s2002",
+    "Search Strategy",
+    3,
+    "f9e55081585edb7ecc9ac6738bcf9e12633eee2396917e6cd7e066ea0c35fbc3"
+   ],
+   [
+    5,
+    "s0002-s2003",
+    "Study Selection",
+    1,
+    "304757933f3e4a703f089aa7b9079977cc8b4b2c69662c2fa067c34a029c6038"
+   ],
+   [
+    6,
+    "s0002-s2004",
+    "Data Extraction",
+    1,
+    "d59f32e9e13119b63b2035aebe5e048227023d6f8be9b38f634dc7899fc70889"
+   ],
+   [
+    7,
+    "s0002-s2005",
+    "Data Synthesis",
+    3,
+    "06f5e818428d4d00171acb7b51503671228fcd5ca4247f11d2d080dbf75e9e2f"
+   ],
+   [
+    8,
+    "s0003",
+    "Results",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    9,
+    "s0003-s2001",
+    "Study Selection",
+    2,
+    "5a2a93b41c8d167524ce028dc252537f2752d74b72d764cb1534d8941950d064"
+   ],
+   [
+    10,
+    "s0003-s2002",
+    "Characteristics of Included Sources",
+    1,
+    "34b437478f6fa98b2be908448f5191942f915d0af39acc99dfdf1c433ce2c542"
+   ],
+   [
+    11,
+    "s0003-s2003",
+    "Thematic Findings",
+    1,
+    "8589c0f8768117df6ad562f85a86292dc0a7fb792142d4284b1fe97a1d699e62"
+   ],
+   [
+    12,
+    "s0003-s2004",
+    "Theme 1: The Innovation — A Growing but Context-Dependent Evidence Base",
+    1,
+    "cf0d7a249f2a1f9d1bca7b5a9311fa21c0eeab12e44828c86021344b46268ad9"
+   ],
+   [
+    13,
+    "s0003-s2004-s3001",
+    "Evidence",
+    1,
+    "919f24a18b1fa958dd4c784d5f15449242991a4a7c229b23ff08cf7fa06eeb3a"
+   ],
+   [
+    14,
+    "s0003-s2004-s3002",
+    "Clarity and Sense-Making",
+    1,
+    "11db077e4c57ec8fcb1f5d211eccab6734abc891fdb6dc96cdb8bb6fb59b6787"
+   ],
+   [
+    15,
+    "s0003-s2004-s3003",
+    "Relative Advantage",
+    1,
+    "490e48fb48b0e80ec46f1b77a0fa45778be541399a85376bf0bb37bc5fef5427"
+   ],
+   [
+    16,
+    "s0003-s2004-s3004",
+    "Compatibility and Adaptability",
+    1,
+    "4226b4ec61d811a4818e1e28be9906a9e62aef9469c35bca5f9661d7e704d4ec"
+   ],
+   [
+    17,
+    "s0003-s2004-s3005",
+    "Trialability and Risk",
+    1,
+    "4fa1e6158361c4905adffeed80fc1a35aee3cb92bebbfe20e810a55c70abfadc"
+   ],
+   [
+    18,
+    "s0003-s2005",
+    "Theme 2: The Recipients — Heterogeneous Readiness Among Professionals and Patients",
+    1,
+    "d49f232f9784bce37f034c383e3ac5a2e6a563b33521853be0979dc41d510283"
+   ],
+   [
+    19,
+    "s0003-s2005-s3001",
+    "Values, Beliefs, and Attitudes",
+    1,
+    "6eab13cbd47eb406a9953ef3fa8b482979c46386aec5e674c1224f88041a0726"
+   ],
+   [
+    20,
+    "s0003-s2005-s3002",
+    "Skills and Competencies",
+    1,
+    "9b6a89df92231863f710088b164a4c895ac35f91d7c61ed1c7052d2220e510ff"
+   ],
+   [
+    21,
+    "s0003-s2005-s3003",
+    "Motivation and Engagement",
+    1,
+    "10732edce0052e1a1a9ae1e79dcda015ffd4ebcb09df925eb39beccbe73cf76d"
+   ],
+   [
+    22,
+    "s0003-s2005-s3004",
+    "Team and Social Networks",
+    1,
+    "1883243fcf2c13a82b26ceb2d824301f4ed260ffbc2ef36ff04685110d8bcbea"
+   ],
+   [
+    23,
+    "s0003-s2005-s3005",
+    "Patient/Family Readiness",
+    1,
+    "0e6f72549bf70968b7cbf1a73a1899dcecff078e1ae96b06cefe5d01fdb77ec2"
+   ],
+   [
+    24,
+    "s0003-s2006",
+    "Theme 3: The Context — Inner Organizational Conditions and Outer System Forces",
+    1,
+    "b6d267bc84183be7060acf3e4c4283cc6ef40cf639185fdd09e518bdcd93398c"
+   ],
+   [
+    25,
+    "s0003-s2006-s3001",
+    "Organizational (Inner) Context",
+    1,
+    "5cf5bab31627032c97f60f6f5b6845cb415c7a6c179e420a8ebfbb489b358b90"
+   ],
+   [
+    26,
+    "s0003-s2006-s3002",
+    "External (Outer) Context",
+    1,
+    "85906c6401b0dfdafdb0a2b0ef3fbc62ee933c5be1b087d20787337257b71caa"
+   ],
+   [
+    27,
+    "s0003-s2007",
+    "Facilitation — Roles and Activities Described Across Sources",
+    1,
+    "0680fba87d3df9fb647f98b8502d8a06d8026d37d495c5ac43cb878c8aace309"
+   ],
+   [
+    28,
+    "s0003-s2007-s3001",
+    "Roles",
+    1,
+    "1152f0e6c14bf6196037fcb06aae3e401a7479b5997b63ace9ced5bd0ddd9622"
+   ],
+   [
+    29,
+    "s0003-s2007-s3002",
+    "Purpose",
+    1,
+    "01069dd0c2cda231f4df0ff6bb735a6625ae5369635af673cb1a2c79b2945d27"
+   ],
+   [
+    30,
+    "s0003-s2007-s3003",
+    "Skills and Characteristics",
+    1,
+    "a4af2edeefb148a87ab9ab879c009eb89f5e3a28b018c92b650a88a6eab87931"
+   ],
+   [
+    31,
+    "s0003-s2007-s3004",
+    "Activities",
+    1,
+    "6d5ad42eeec243e871128fd6be6a4202b4a8f3458cd4a5a3706d03e6eeef0e70"
+   ],
+   [
+    32,
+    "s0003-s2008",
+    "Cross-Cutting Findings: Barriers, Enablers, and Implementation Strategies",
+    3,
+    "137e6c5a2e90cd79a75c2fdfba2795bd9f5fd586b7ff3be2296c95cc9fd5c1ce"
+   ],
+   [
+    33,
+    "s0004",
+    "Discussion",
+    5,
+    "228884a01f1c516645bad18c80c7816da09542ee20ae7babdab3e6515c238f05"
+   ],
+   [
+    34,
+    "s0004-s2001",
+    "Strength of the Evidence Underlying the Findings",
+    3,
+    "f0e88b422ea041c6cf26331a80adb2ecc16f7b28c156fcc562849de8362d1037"
+   ],
+   [
+    35,
+    "s0004-s2002",
+    "Implications for Healthcare Leaders",
+    3,
+    "2aa40f673df12a2c82cbcc7c0acbb794a9a1a6ad23bf2c7bc7b2e6f6e8ea0e47"
+   ],
+   [
+    36,
+    "s0005",
+    "Strengths and Limitations",
+    2,
+    "d7d46d56bbe541171d238c6b8aabb634d42e845f934e0bfd98c009a798a504a8"
+   ],
+   [
+    37,
+    "s0006",
+    "Conclusion",
+    1,
+    "973831bc1caea86fff6d03c3b910c6834e28b5f3ef0f9b062cfda4c1a9dfb880"
+   ]
+  ]
+ },
+ "C03": {
+  "pmid": "36264782",
+  "doi": "10.1371/journal.pone.0274142",
+  "pmc": "PMC9584451",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9584451/fullTextXML",
+  "utc": "2027-01-01T10:24:08.038507+00:00",
+  "sha256": "c58385b7bb04005885c84d7b3e8d695aad62d608cb63ac45f3ec852b9de5f5dc",
+  "xml_ids": {
+   "pmcid": "PMC9584451",
+   "pmid": "36264782",
+   "doi": "10.1371/journal.pone.0274142"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "sec006",
+    "Introduction",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    2,
+    "sec007",
+    "Motivation",
+    5,
+    "f5b7160ab896c71721bec5dad18166d65d3febc618bb32f4292039de3fce1bc1"
+   ],
+   [
+    3,
+    "sec008",
+    "Related work",
+    3,
+    "ae10d7cbe0ca71321bceefeb1213fc905c51a38c8f0499ce62458bd65f2e17d4"
+   ],
+   [
+    4,
+    "sec009",
+    "Methods",
+    1,
+    "be8cbb98bfbcbcf9064fad52784635afe7584ce9b29cc6f47155cb3d3b1d48e7"
+   ],
+   [
+    5,
+    "sec010",
+    "Participants",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    6,
+    "sec011",
+    "Stroke survivors",
+    1,
+    "4a9f58b0301900b796b7e9b4c2e420fdc48c8d1dd7c94e6862cf51d9b56481f4"
+   ],
+   [
+    7,
+    "sec012",
+    "Occupational therapists",
+    1,
+    "655708008eeeb61f4308ee9ee99cee21a91973f9641bfb080ed41cb9a5e0af69"
+   ],
+   [
+    8,
+    "sec013",
+    "Study procedure",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    9,
+    "sec014",
+    "Stroke survivors",
+    1,
+    "26787e183ad0f5b3e9e55422477684d374628d81006619b2385a9333a85fdfaf"
+   ],
+   [
+    10,
+    "sec015",
+    "Occupational therapists",
+    3,
+    "1f2d4603f548cdc89dae7d2f1b9a57d8ef29a545b119dbc96db6101af3821450"
+   ],
+   [
+    11,
+    "sec016",
+    "Analysis",
+    1,
+    "d226b875cc3cafe7fca21dbdb89bcb5185db8cc26d3101761ba316affcea79b0"
+   ],
+   [
+    12,
+    "sec017",
+    "Results",
+    1,
+    "4671f8eceda679785bfe32e921191f265ef2087b67715b6b667898302944dd85"
+   ],
+   [
+    13,
+    "sec018",
+    "Receptiveness of the ring sensors and arm movement data",
+    1,
+    "f236fa074221b8ad401938fcdb31399e2bc66cff8ed5491758ee5d8ff2489137"
+   ],
+   [
+    14,
+    "sec019",
+    "Willingness to wear the ring sensor by stroke survivors",
+    4,
+    "95919f87665d705fa85012e4a89d742c8cc4d0a521bc433f56b3ec1c9dad63b5"
+   ],
+   [
+    15,
+    "sec020",
+    "Incorporation of the sensor data in the rehabilitation practice by OTs",
+    3,
+    "a682062265acde2cdb5bf3719085cf2d7fa465a50f6694b1881fd6b900a403ee"
+   ],
+   [
+    16,
+    "sec021",
+    "Opportunities to support performance-driven therapy personalization",
+    1,
+    "01eaefde6d31c1b6a7dd58fc9a3dff45f8cee22ab1975a8554f1920cdd0bd945"
+   ],
+   [
+    17,
+    "sec022",
+    "Personalized therapy goals around daily performance",
+    7,
+    "1867fa96c89fa1a0611a602a64057c98a8dde1adbdbba7a79b719bb17f6cb24e"
+   ],
+   [
+    18,
+    "sec023",
+    "Collaborative personalization of therapy programs",
+    4,
+    "1cd60cb15a41d45e84ed4d6174b10be7923bf37ba4fe3b959eb9144cf5cd4859"
+   ],
+   [
+    19,
+    "sec024",
+    "Personalization of the frequency and form of therapy sessions",
+    2,
+    "04c750420682cdcbba458af4f7e281d3bbfa9a7852df2feb6eedc76f4896160d"
+   ],
+   [
+    20,
+    "sec025",
+    "From promise to delivery: Practical challenges and design considerations",
+    1,
+    "c59bbca0eba92f356a730be29f578e1c2b073770f61202942305580bbb1ab8f3"
+   ],
+   [
+    21,
+    "sec026",
+    "Sensor-wearing experience",
+    4,
+    "5917629e3f19d259367a4318e6d30f1922bae63d6230554b38789681f0c2e82f"
+   ],
+   [
+    22,
+    "sec027",
+    "Different preferences in technology",
+    2,
+    "c8b11c6c514a3741072dfd915a08ce56be3be6444f3ef9dbb2f18ed00fdb08a8"
+   ],
+   [
+    23,
+    "sec028",
+    "Comprehensive roles of OTs in using the sensor data",
+    3,
+    "f40afc9132cc8d356d80a64c05bc75b55956b889aa17d6e38b397e125bf23116"
+   ],
+   [
+    24,
+    "sec029",
+    "Discussion",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    25,
+    "sec030",
+    "Data as justification",
+    2,
+    "5d49e743b7e6312cf1367c84ab721cacd756db632e43b38a02d692582f90efee"
+   ],
+   [
+    26,
+    "sec031",
+    "Misrepresenting daily performance",
+    1,
+    "42c88175c3a11fb009db10836637d0884e61bd2081d8722f0b491d54301569f7"
+   ],
+   [
+    27,
+    "sec032",
+    "Data analytics and feedback tools for OTs and patients",
+    3,
+    "efc8d0a0e0deeaf89eae8bf483472961a2c9d172200cb0f0a8ab994ade21caf4"
+   ],
+   [
+    28,
+    "sec033",
+    "Promoting the use of sensor for self-monitoring",
+    2,
+    "22479458de5942753bbf778120dc6924515fc7210df6a15b9101ffaa6dd679d1"
+   ],
+   [
+    29,
+    "sec034",
+    "Limitations and future work",
+    1,
+    "7c789c7405c51de404833bc9efadc812e6876b81c05139d211d95406a7a089d5"
+   ],
+   [
+    30,
+    "sec035",
+    "Conclusion",
+    1,
+    "7c701d112d02cc5881ee4a8fbc98e11a14ad2bb058c805dbd03da247b7d97908"
+   ],
+   [
+    31,
+    "sec036",
+    "Supporting information",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    32,
+    "notes1",
+    "Data Availability",
+    1,
+    "4c7123cf90cbe508e4d5effea0578731c8b93b22992d5cc9f52746950f417fba"
+   ],
+   [
+    33,
+    "funding-statement1",
+    "Funding Statement",
+    1,
+    "fe7ddadb14d60b71ca5108247a733766a317102333a39b603b42143f29caa9c0"
+   ],
+   [
+    34,
+    "ref-list1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    35,
+    "ref-list1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    36,
+    "_ad93_",
+    "Associated Data",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    37,
+    "_adsm93_",
+    "Supplementary Materials",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    38,
+    "_adda93_",
+    "Data Availability Statement",
+    1,
+    "4c7123cf90cbe508e4d5effea0578731c8b93b22992d5cc9f52746950f417fba"
+   ]
+  ]
+ },
+ "E02": {
+  "pmid": "29558433",
+  "doi": "10.3390/s18030923",
+  "pmc": "PMC5876517",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5876517/fullTextXML",
+  "utc": "2027-01-01T10:24:15.970726+00:00",
+  "sha256": "5e3f0622348935b238afc436edad8fd81c7dfb980a9690068425f79c57041b4a",
+  "xml_ids": {
+   "pmcid": "PMC5876517",
+   "pmid": "29558433",
+   "doi": "10.3390/s18030923"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "sec1-sensors-18-00923",
+    "1. Introduction",
+    6,
+    "45bb80aecea4266c6d83e6b5e56b532ba92ce2d6c8dcc0941865629b7ec87f0b"
+   ],
+   [
+    2,
+    "sec2-sensors-18-00923",
+    "2. Related Work",
+    5,
+    "edf994d98a601f2fd75b68aa1bb8e58697803542249481bf1df450d597cc3734"
+   ],
+   [
+    3,
+    "sec3-sensors-18-00923",
+    "3. Materials and Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    4,
+    "sec3dot1-sensors-18-00923",
+    "3.1. Wearable Platform for ECG Collection",
+    3,
+    "c158b80ab70854c29080ed444cb60bc7fcf9f00f482602e963f807f4cca83120"
+   ],
+   [
+    5,
+    "sec3dot2-sensors-18-00923",
+    "3.2. Filtering of ECG Signal",
+    5,
+    "60ba24989d1327c9c1898f3c6f823f2964f9985ec7857d36ba37e08d605a7dff"
+   ],
+   [
+    6,
+    "sec4-sensors-18-00923",
+    "4. Proposed Energy-Efficient Algorithm",
+    2,
+    "c64863a55465b6d3499f576c2ceedc243d9f50d1d7df49028c979d1e8080c714"
+   ],
+   [
+    7,
+    "sec5-sensors-18-00923",
+    "5. Experimental Results and Discussion",
+    7,
+    "325d937055350bab10038a94e7b4277e421ac682e94de232412b3cf446da7048"
+   ],
+   [
+    8,
+    "sec6-sensors-18-00923",
+    "6. Conclusions and Future Work",
+    1,
+    "86091b0122ab7b463d8dcd0a07f5814817ca206df8e62d79a923c3baa73f3e8c"
+   ]
+  ]
+ },
+ "F04": {
+  "pmid": "40369547",
+  "doi": "10.1186/s12961-025-01338-4",
+  "pmc": "PMC12077005",
+  "license_index": "cc by-nc-nd",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12077005/fullTextXML",
+  "utc": "2027-01-01T10:24:22.639101+00:00",
+  "sha256": "ba53c5f5c2d9edcbe63a354b0f4f87e6daf75e07dfccf4c36de69f97d2fe74a3",
+  "xml_ids": {
+   "pmcid": "PMC12077005",
+   "pmid": "40369547",
+   "doi": "10.1186/s12961-025-01338-4"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "Sec1",
+    "Background",
+    5,
+    "1e1d87c5211c9cd118faa1f6a4afc6febf2f9ae3ad2039ddefba3a4322adb6bb"
+   ],
+   [
+    2,
+    "Sec2",
+    "Design",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    3,
+    "Sec3",
+    "Aim",
+    1,
+    "f89dd28f041860249fe55cd4fc8fda2885fa4a2809ab81b1b7c7f97b0b8776dd"
+   ],
+   [
+    4,
+    "Sec4",
+    "Study design",
+    1,
+    "8dfc7c2ecb1b7cb2203af1aad161bcbb11969ea3e018fe32569f2a9f0c611f1f"
+   ],
+   [
+    5,
+    "Sec5",
+    "WP1: Floods and health impacts",
+    2,
+    "d44590e5b022aa08e1e0410c12ea75cad5a69b7c4c125b99d10ac54efd3a883d"
+   ],
+   [
+    6,
+    "Sec6",
+    "Data collection and analysis",
+    1,
+    "e95d71c913c07ee6f9ac784f8d14524c6f4d372fdbd4a12237d4f9e06830e916"
+   ],
+   [
+    7,
+    "Sec7",
+    "WP2: Real time logistics of patients and decision-making strategies for disasters",
+    2,
+    "417ff37a6bc07f08ef229f5ee26b8014ba3006f8cc0feecc6ddb98ecc3b1155d"
+   ],
+   [
+    8,
+    "Sec8",
+    "Data collection and analysis",
+    1,
+    "5f49dc706b200a941b0a0a0572669b650c20de21a5fb89c52f5987897b5fc632"
+   ],
+   [
+    9,
+    "Sec9",
+    "WP3: Governance and crisis organisation of health care systems for floods",
+    2,
+    "94ed1a5996a1a4e27df81b2b7f109c977cba3c699c98ebd9b908116b03c1b4e6"
+   ],
+   [
+    10,
+    "Sec10",
+    "Data collection and analysis",
+    3,
+    "4fb3306d4791b2c6c52aa5bc261b808d8042827a97df92cf26243fac2d799ec5"
+   ],
+   [
+    11,
+    "Sec11",
+    "WP4: Policy game, stakeholder engagement and knowledge translation",
+    1,
+    "90e4d22f56aee6b48c8a3acd06573035c311f18e5b282683b93d4ed1e5d4dcd8"
+   ],
+   [
+    12,
+    "Sec12",
+    "Study context",
+    3,
+    "35281aaaa4e87c332c2b7adbd02960a6adfba64c07979f95f69e9cc030341d38"
+   ],
+   [
+    13,
+    "Sec13",
+    "Engaged key actors",
+    1,
+    "dcf26970dca2fff2d7fd87642b10ebeb77a352164aa32e80d613f76966b37d52"
+   ],
+   [
+    14,
+    "Sec14",
+    "Patient and public involvement",
+    1,
+    "29d8515dd571f61288c877be6add69106bb8e81cc741f1e5f2e2265d76fcfd3f"
+   ],
+   [
+    15,
+    "Sec15",
+    "Status of study",
+    1,
+    "2ddb75ffab44af22f447297a5d1f2999fc87040379e9fe36ce33ac16ce6f049d"
+   ],
+   [
+    16,
+    "Sec16",
+    "Discussion",
+    2,
+    "284da9e32098fb7179db52a1585f00a5467daa9dcdd54ab12b59dfd3b067776a"
+   ]
+  ]
+ },
+ "G05": {
+  "pmid": "35340826",
+  "doi": "10.1007/s10479-022-04645-z",
+  "pmc": "PMC8939402",
+  "license_index": "",
+  "status": "fetch failed 56",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8939402/fullTextXML",
+  "utc": "2027-01-01T10:24:31.306437+00:00"
+ },
+ "G19": {
+  "pmid": "42995698",
+  "doi": "10.2196/90442",
+  "pmc": "PMC13788430",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13788430/fullTextXML",
+  "utc": "2027-01-01T10:24:42.950292+00:00",
+  "sha256": "403d5c567ac6a12d53ed08f5638b2acdf06206f25ba2368edd5a1378469b0348",
+  "xml_ids": {
+   "pmcid": "PMC13788430",
+   "pmid": "42995698",
+   "doi": "10.2196/90442"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "",
+    "Introduction",
+    5,
+    "c00dbd43184dd2853148a832e648801e1b98ac02d86124b39a92c0103ce777c7"
+   ],
+   [
+    2,
+    "",
+    "Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    3,
+    "",
+    "Materials",
+    1,
+    "c5a8b3157fac884e6b663f30dcb38e38eb80283434b25ac045d34cbc9a435284"
+   ],
+   [
+    4,
+    "",
+    "Product Information and Workflow Overview",
+    3,
+    "70eb70906c2a3359574ec71f2fdd96a9a0c38c6202a6a2a806476cfff1326835"
+   ],
+   [
+    5,
+    "",
+    "Setting",
+    1,
+    "25a76fb68f7d3d367e7cf78b76f5238ee5b046165e6aa27c7061695154ec8cfa"
+   ],
+   [
+    6,
+    "",
+    "Recruitment and Participants",
+    1,
+    "6ad563c4974bc3474654b4540b43cd9703d8dece3948ab53cdb200226484d4cb"
+   ],
+   [
+    7,
+    "",
+    "Procedure",
+    2,
+    "31b020bc87d2fd679c03a57966ff2c5e934071f3b71c1cae0425e8a4ad1e6d7a"
+   ],
+   [
+    8,
+    "",
+    "Patient Information Resources",
+    1,
+    "a2a6d3faaad3573082db8566379ec5291129001e3f704e0a30cdb325223df964"
+   ],
+   [
+    9,
+    "",
+    "Inclusion Criteria",
+    1,
+    "5e8256a2fcb02c5a4085da69ae17f906f6e72c38481c82a2b7e50f0ad4e285fe"
+   ],
+   [
+    10,
+    "",
+    "Exclusion Criteria",
+    1,
+    "fe7d00a2e89511ce4eb994ba9867ee247eefe24ec515bbd55328dad86e36e2c9"
+   ],
+   [
+    11,
+    "",
+    "Outcomes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    12,
+    "",
+    "PU and Usability",
+    1,
+    "c17fd69a250bdeec547220b275f66010f432f83d34014e860587459c22c9c3cf"
+   ],
+   [
+    13,
+    "",
+    "TAM Methodology",
+    2,
+    "d6204fd9a7edff697bb7cbb0036113df513e36019a7ab59326fff484004efb5c"
+   ],
+   [
+    14,
+    "",
+    "SUS",
+    1,
+    "464234dbecbb9343017c07b1f09a17a1a6148bddc7031f9542a1fd5a90c7bd34"
+   ],
+   [
+    15,
+    "",
+    "Perception of Documentation Fatigue",
+    1,
+    "2d38bf047b9f6c920e8530a1a82dee22d673ee6764b2d09520339f561daeefd6"
+   ],
+   [
+    16,
+    "",
+    "Perceived Benefits and Challenges of Using the AI Scribe",
+    1,
+    "1f95b016f5cca6c2748207ed36ffa6336350180809990d001779284f1f4b33ad"
+   ],
+   [
+    17,
+    "",
+    "Perceived Impact on Clinician-Patient Interaction",
+    2,
+    "2ba8f713947927be51851b3c19753d90d39951ba90e82c30877fc1e9fc5554f8"
+   ],
+   [
+    18,
+    "",
+    "General Attitude Toward AI Technology",
+    1,
+    "e4ffec517016c692e22b3d1b0c01ee9cb34ada2b083c16ad1f2744c7f81b551b"
+   ],
+   [
+    19,
+    "",
+    "Quality of Notes",
+    1,
+    "49f5a03d61b59d3dc07880dd850aad05228aef3481c8abc7c705e20e9cd38f92"
+   ],
+   [
+    20,
+    "",
+    "Data Collection Method",
+    1,
+    "b01b8167bf5391b090dafae440125d2419ab78e0b79fdf5922ee27d8478d3cac"
+   ],
+   [
+    21,
+    "",
+    "Analysis",
+    1,
+    "f398a3018366f36028aa6997ddb22bba3e4dc70b55f545a5f07c2cf4612bbca0"
+   ],
+   [
+    22,
+    "",
+    "Qualitative Analysis of Free-Text Responses",
+    4,
+    "ca0cc07447605ea4419bcdebe374b47ea2e3eff4308b5c86273c898298649020"
+   ],
+   [
+    23,
+    "",
+    "Role of the Vendor",
+    1,
+    "4ebd9c1c690bfbefe6f2b10bba0d91dac5c2991af4af5a8272e31079c246a299"
+   ],
+   [
+    24,
+    "",
+    "Ethical Considerations",
+    1,
+    "9bdb4126d1e464a932ceb1192d579a18bcaacc369ebba35cc4d28326a6a57d9e"
+   ],
+   [
+    25,
+    "",
+    "Results",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    26,
+    "",
+    "Sample Characteristics",
+    1,
+    "a30cbfd352cd57137fd4708ffe992f89b2777a7ed71a206eee6bf1f9f8df4bd4"
+   ],
+   [
+    27,
+    "",
+    "TAM Constructs, Usability, Attitudes to AI Technology, and Patient Interaction Support",
+    1,
+    "9c324883a54019c673b9f992ef7f9ef9eb6210d1f60fcf8e21eda1a5545808d1"
+   ],
+   [
+    28,
+    "",
+    "PU",
+    1,
+    "dc2e143ca21b1727b3244f6df38f5c4b3923199b95251143446d802072b9136c"
+   ],
+   [
+    29,
+    "",
+    "PEOU",
+    1,
+    "1abbbd2d23f1c36bd713ce695b411a999f9cb26c2b35b582de2af8bd6e9afb04"
+   ],
+   [
+    30,
+    "",
+    "Behavioral Intention",
+    1,
+    "5064a6f52ed5f1b9a370741090c0c42e7ba10783a38b3595aa3eb37a503386bb"
+   ],
+   [
+    31,
+    "",
+    "JR",
+    2,
+    "3ac127a0b96a633ee8f121cabe6e260019697e35e9a6a17dba437098b5818702"
+   ],
+   [
+    32,
+    "",
+    "QO",
+    1,
+    "e6d12488a5f3301c0cdd8fd92a22d2039e5715305c016bc594a25938f1b0c6f9"
+   ],
+   [
+    33,
+    "",
+    "System Usability",
+    1,
+    "38e62d05eb24897b6779f5fc4e8529a42ffcf9081b7774bdda23f396f42ea4ae"
+   ],
+   [
+    34,
+    "",
+    "General Attitude Toward AI Technology",
+    1,
+    "ae61004f332a697a5bdcf5707836b8d2165a7c23bb51e01839819945d2d9dfba"
+   ],
+   [
+    35,
+    "",
+    "Perception of Documentation Time and Documentation Fatigue",
+    1,
+    "d0bda0bd281fc06477bc4d15a13bf959cc255f501338b1a97309381dcc88dcf3"
+   ],
+   [
+    36,
+    "",
+    "PIS",
+    1,
+    "4feb9718fe3d21f8d7b5b9d9468e3033ea05c820f9bbb3d68864b6b009973ed5"
+   ],
+   [
+    37,
+    "",
+    "Qualitative Comments",
+    1,
+    "d377f13791f01f32dd592e705745f182cd8b06b21bfe3d13f18924788c71e2c8"
+   ],
+   [
+    38,
+    "",
+    "Psychometric Properties of the PIS Scale",
+    1,
+    "9a2c4235dd49e42908230f4fecafb917269171134946efe2d3973d1c84c799c4"
+   ],
+   [
+    39,
+    "",
+    "Quality of Notes",
+    3,
+    "413e4ad0e1b2f7f4bcc49c67ec2577093f41df4c3a8db1503d1c9c97d1fc04bd"
+   ],
+   [
+    40,
+    "",
+    "Discussion",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    41,
+    "",
+    "Principal Findings",
+    10,
+    "b3a44fe2c498e1d3b77cfa857f0aeb26bb9fab5cf612a6df151ca2b9a275d63b"
+   ],
+   [
+    42,
+    "",
+    "Relationship Between System Usability Score and TAM Constructs",
+    1,
+    "cb9e4587f8ff0c7e064fafdddc09f81155329828750c35d2637f9849ce4bfc4b"
+   ],
+   [
+    43,
+    "",
+    "Limitations",
+    4,
+    "5d6cddbcaa3a8a4aa9b6d73118162bce7d3da4347c08825e159e7ae08b10095a"
+   ],
+   [
+    44,
+    "",
+    "Conclusion",
+    1,
+    "4a947f0e8c377c99b54ffb4126dcbb288d35a19f4e6b7ec0ec239fba520b70a3"
+   ]
+  ]
+ }
+}

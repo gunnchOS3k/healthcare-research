@@ -1,0 +1,5 @@
+incident,seed_assets,practice_fault
+Count480,E480.count,Question the earlier count panel denominator
+Description960,E960.description,An earlier observation window appears in the later alternative description
+InputBoth,E480.source|E960.source,The common source version cannot be reconciled
+Staff960,E960.practitioner,A staff exercise uses an obsolete local note

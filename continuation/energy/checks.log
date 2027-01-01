@@ -1,0 +1,14 @@
+test_clean (test_energy.Audit.test_clean) ... ok
+test_kit_balance (test_energy.Audit.test_kit_balance) ... ok
+test_lights (test_energy.Audit.test_lights) ... ok
+test_limits (test_energy.Audit.test_limits) ... ok
+test_noon (test_energy.Audit.test_noon) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK
+EX-02 12 72
+EX-05 12 48
+FS-03 9 27
+FS-04 12 384

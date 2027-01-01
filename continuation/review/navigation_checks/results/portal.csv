@@ -1,0 +1,49 @@
+loss,moment,rule,retry,remaining,withdrawn,reviews,reselections,attempted,stale,substituted,valid,result
+none,review,blind,0,2,0,1,0,1,0,0,1,Thursday 14:00
+none,review,blind,1,2,0,1,0,1,0,0,1,Thursday 14:00
+none,review,substitute,0,2,0,1,0,1,0,0,1,Thursday 14:00
+none,review,substitute,1,2,0,1,0,1,0,0,1,Thursday 14:00
+none,review,recheck,0,2,0,1,0,1,0,0,1,Thursday 14:00
+none,review,recheck,1,2,0,1,0,1,0,0,1,Thursday 14:00
+none,confirm,blind,0,2,0,1,0,1,0,0,1,Thursday 14:00
+none,confirm,blind,1,2,0,1,0,1,0,0,1,Thursday 14:00
+none,confirm,substitute,0,2,0,1,0,1,0,0,1,Thursday 14:00
+none,confirm,substitute,1,2,0,1,0,1,0,0,1,Thursday 14:00
+none,confirm,recheck,0,2,0,1,0,1,0,0,1,Thursday 14:00
+none,confirm,recheck,1,2,0,1,0,1,0,0,1,Thursday 14:00
+chosen,review,blind,0,1,1,1,0,1,1,0,0,Thursday 14:00
+chosen,review,blind,1,1,1,1,0,1,1,0,0,Thursday 14:00
+chosen,review,substitute,0,1,1,1,0,1,0,1,0,Friday 10:00
+chosen,review,substitute,1,1,1,1,0,1,0,1,0,Friday 10:00
+chosen,review,recheck,0,1,1,0,0,0,0,0,0,stopped
+chosen,review,recheck,1,1,1,1,1,1,0,0,1,Friday 10:00
+chosen,confirm,blind,0,1,1,1,0,1,1,0,0,Thursday 14:00
+chosen,confirm,blind,1,1,1,1,0,1,1,0,0,Thursday 14:00
+chosen,confirm,substitute,0,1,1,1,0,1,0,1,0,Friday 10:00
+chosen,confirm,substitute,1,1,1,1,0,1,0,1,0,Friday 10:00
+chosen,confirm,recheck,0,1,1,1,0,0,0,0,0,stopped
+chosen,confirm,recheck,1,1,1,2,1,1,0,0,1,Friday 10:00
+other,review,blind,0,1,0,1,0,1,0,0,1,Thursday 14:00
+other,review,blind,1,1,0,1,0,1,0,0,1,Thursday 14:00
+other,review,substitute,0,1,0,1,0,1,0,0,1,Thursday 14:00
+other,review,substitute,1,1,0,1,0,1,0,0,1,Thursday 14:00
+other,review,recheck,0,1,0,1,0,1,0,0,1,Thursday 14:00
+other,review,recheck,1,1,0,1,0,1,0,0,1,Thursday 14:00
+other,confirm,blind,0,1,0,1,0,1,0,0,1,Thursday 14:00
+other,confirm,blind,1,1,0,1,0,1,0,0,1,Thursday 14:00
+other,confirm,substitute,0,1,0,1,0,1,0,0,1,Thursday 14:00
+other,confirm,substitute,1,1,0,1,0,1,0,0,1,Thursday 14:00
+other,confirm,recheck,0,1,0,1,0,1,0,0,1,Thursday 14:00
+other,confirm,recheck,1,1,0,1,0,1,0,0,1,Thursday 14:00
+both,review,blind,0,0,1,1,0,1,1,0,0,Thursday 14:00
+both,review,blind,1,0,1,1,0,1,1,0,0,Thursday 14:00
+both,review,substitute,0,0,1,0,0,0,0,0,0,stopped
+both,review,substitute,1,0,1,0,0,0,0,0,0,stopped
+both,review,recheck,0,0,1,0,0,0,0,0,0,stopped
+both,review,recheck,1,0,1,0,0,0,0,0,0,stopped
+both,confirm,blind,0,0,1,1,0,1,1,0,0,Thursday 14:00
+both,confirm,blind,1,0,1,1,0,1,1,0,0,Thursday 14:00
+both,confirm,substitute,0,0,1,1,0,0,0,0,0,stopped
+both,confirm,substitute,1,0,1,1,0,0,0,0,0,stopped
+both,confirm,recheck,0,0,1,1,0,0,0,0,0,stopped
+both,confirm,recheck,1,0,1,1,0,0,0,0,0,stopped

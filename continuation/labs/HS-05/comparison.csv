@@ -1,0 +1,15 @@
+setting,detected,missed,reviews,outside,controls_flagged,first_lag_sum_weeks,exceptions
+count spike,2,3,8,4,1,2,2
+count persistent 3 weeks,3,2,9,2,1,8,2
+count persistent 2 weeks,3,2,13,3,1,5,2
+count persistent 4 weeks,2,3,5,1,1,6,2
+count either 3 weeks,4,1,12,4,1,8,2
+count either 2 weeks,4,1,15,4,1,5,2
+count either 4 weeks,3,2,10,4,1,5,2
+rate spike,3,2,6,0,0,5,2
+rate persistent 3 weeks,4,1,10,0,0,10,2
+rate persistent 2 weeks,4,1,14,0,0,6,2
+rate persistent 4 weeks,3,2,6,0,0,9,2
+rate either 3 weeks,5,0,11,0,0,10,2
+rate either 2 weeks,5,0,15,0,0,6,2
+rate either 4 weeks,4,1,8,0,0,8,2

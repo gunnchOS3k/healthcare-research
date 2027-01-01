@@ -1,0 +1,14 @@
+test_66_changes_witness (test_counts.Independent.test_66_changes_witness) ... ok
+test_all_logit_rounding_corners (test_counts.Independent.test_all_logit_rounding_corners) ... ok
+test_allocation_by_truth (test_counts.Independent.test_allocation_by_truth) ... ok
+test_bytes (test_counts.Independent.test_bytes) ... ok
+test_fail_closed (test_counts.Independent.test_fail_closed) ... ok
+test_flips_from_counts_removed_and_added (test_counts.Independent.test_flips_from_counts_removed_and_added) ... ok
+test_rounding_inversion (test_counts.Independent.test_rounding_inversion) ... ok
+test_site_crossfoot_and_endpoints (test_counts.Independent.test_site_crossfoot_and_endpoints) ... ok
+test_small_sets (test_counts.Independent.test_small_sets) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.047s
+
+OK

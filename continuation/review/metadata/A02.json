@@ -1,0 +1,90 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:patient AND TITLE_ABS:flow AND TITLE_ABS:discrete AND TITLE_ABS:event AND TITLE_ABS:simulation AND TITLE_ABS:waiting AND TITLE_ABS:time AND TITLE_ABS:observation",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Apatient+AND+TITLE_ABS%3Aflow+AND+TITLE_ABS%3Adiscrete+AND+TITLE_ABS%3Aevent+AND+TITLE_ABS%3Asimulation+AND+TITLE_ABS%3Awaiting+AND+TITLE_ABS%3Atime+AND+TITLE_ABS%3Aobservation&format=json&pageSize=6&resultType=core",
+ "total": 4,
+ "records": [
+  {
+   "pmid": "38737391",
+   "doi": "10.1016/j.smhl.2024.100467",
+   "pmcid": "PMC11085016",
+   "title": "Patient flow modeling and simulation to study HAI incidence in an Emergency Department.",
+   "authorString": "Sara SM, Thota RC, Uddin YS, Bani-Yaghoub M, Sutkin G, Abourraja MN.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Smart health : international conference, ICSH ... ICSH (Conference : Smart Health)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "18387699",
+   "doi": "10.1016/j.annemergmed.2007.12.011",
+   "pmcid": "PMC7252622",
+   "title": "Forecasting emergency department crowding: a discrete event simulation.",
+   "authorString": "Hoot NR, LeBlanc LJ, Jones I, Levin SR, Zhou C, Gadd CS, Aronsky D.",
+   "pubYear": "2008",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Validation Study",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Annals of emergency medicine",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "17228213",
+   "doi": "10.1097/pec.0b013e31802c611e",
+   "pmcid": null,
+   "title": "Computer modeling of patient flow in a pediatric emergency department using discrete event simulation.",
+   "authorString": "Hung GR, Whitehouse SR, O'Neill C, Gray AP, Kissoon N.",
+   "pubYear": "2007",
+   "pubTypeList": {
+    "pubType": [
+     "Validation Study",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Pediatric emergency care",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "23386870",
+   "doi": "10.4066/amj.2011.837",
+   "pmcid": "PMC3562880",
+   "title": "Developing an efficient scheduling template of a chemotherapy treatment unit: A case study.",
+   "authorString": "Ahmed Z, Elmekkawy T, Bates S.",
+   "pubYear": "2011",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The Australasian medical journal",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:10.114834+00:00"
+}

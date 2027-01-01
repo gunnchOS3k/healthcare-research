@@ -1,0 +1,30 @@
+Fri Jan  1 17:49:22 UTC 2027
+Python 3.14.7
+design.md: OK
+sources.md: OK
+../../../projects/HI-05/windows.csv: OK
+../../informatics/protocol.md: OK
+../exchange/protocol.md: OK
+../guard12/README.md: OK
+../receiver_trial/design.md: OK
+../revisions/design.md: OK
+../reading_b02/results/catalog_link.csv: OK
+../reading_b02/results/motion.csv: OK
+../reading_b02/results/revisions.csv: OK
+../reading_b02/results/substitutions.csv: OK
+followup.md: OK
+audit.py: OK
+results/controls.csv: OK
+results/patterns.csv: OK
+results/summary.csv: OK
+test_authority_and_complete_set (test_versions.Decisions.test_authority_and_complete_set) ... ok
+test_label_permutation (test_versions.Decisions.test_label_permutation) ... ok
+test_log_partition_and_errors (test_versions.Decisions.test_log_partition_and_errors) ... ok
+test_minimum_questions (test_versions.Decisions.test_minimum_questions) ... ok
+test_rebuild (test_versions.Decisions.test_rebuild) ... ok
+test_time_counterexamples (test_versions.Decisions.test_time_counterexamples) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.109s
+
+OK

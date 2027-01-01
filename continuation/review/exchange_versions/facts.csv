@@ -1,0 +1,231 @@
+rule,log,histories,depth,first,actual_queries,fixed_depth,fixed_queries,fixed_set
+bucket,b111,6,2,count_before_loss,12,3,18,count_before_loss count_before_speed loss_before_speed
+bucket,b112,18,2,speed_by5,24,2,36,speed_by5 count_before_loss
+bucket,b113,18,1,count_before_loss,18,1,18,count_before_loss
+bucket,b121,18,2,loss_by5,24,2,36,loss_by5 count_before_speed
+bucket,b122,18,2,loss_before_speed,36,3,54,loss_by5 speed_by5 loss_before_speed
+bucket,b123,27,1,loss_by5,27,1,27,loss_by5
+bucket,b131,18,1,count_before_speed,18,1,18,count_before_speed
+bucket,b132,27,1,speed_by5,27,1,27,speed_by5
+bucket,b133,18,0,,0,0,0,
+bucket,b211,18,2,count_by5,24,2,36,count_by5 loss_before_speed
+bucket,b212,18,2,count_before_speed,36,3,54,count_by5 speed_by5 count_before_speed
+bucket,b213,27,1,count_by5,27,1,27,count_by5
+bucket,b221,18,2,count_before_loss,36,3,54,count_by5 loss_by5 count_before_loss
+bucket,b222,6,3,count_by5,16,3,18,count_before_loss count_before_speed loss_before_speed
+bucket,b223,18,2,count_before_loss,36,3,54,count_by5 loss_by5 count_before_loss
+bucket,b231,27,1,count_by5,27,1,27,count_by5
+bucket,b232,18,2,count_before_speed,36,3,54,count_by5 speed_by5 count_before_speed
+bucket,b233,18,1,count_by5,18,1,18,count_by5
+bucket,b311,18,1,loss_before_speed,18,1,18,loss_before_speed
+bucket,b312,27,1,speed_by5,27,1,27,speed_by5
+bucket,b313,18,0,,0,0,0,
+bucket,b321,27,1,loss_by5,27,1,27,loss_by5
+bucket,b322,18,2,loss_before_speed,36,3,54,loss_by5 speed_by5 loss_before_speed
+bucket,b323,18,1,loss_by5,18,1,18,loss_by5
+bucket,b331,18,0,,0,0,0,
+bucket,b332,18,1,speed_by5,18,1,18,speed_by5
+bucket,b333,6,0,,0,0,0,
+order,b111 o123,1,0,,0,0,0,
+order,b111 o132,1,0,,0,0,0,
+order,b111 o213,1,0,,0,0,0,
+order,b111 o231,1,0,,0,0,0,
+order,b111 o312,1,0,,0,0,0,
+order,b111 o321,1,0,,0,0,0,
+order,b112 o123,9,1,speed_by5,9,1,9,speed_by5
+order,b112 o213,9,1,speed_by5,9,1,9,speed_by5
+order,b113 o123,9,0,,0,0,0,
+order,b113 o213,9,0,,0,0,0,
+order,b121 o132,9,1,loss_by5,9,1,9,loss_by5
+order,b121 o312,9,1,loss_by5,9,1,9,loss_by5
+order,b122 o123,9,1,speed_by5,9,1,9,speed_by5
+order,b122 o132,9,1,loss_by5,9,1,9,loss_by5
+order,b123 o123,27,1,loss_by5,27,1,27,loss_by5
+order,b131 o132,9,0,,0,0,0,
+order,b131 o312,9,0,,0,0,0,
+order,b132 o132,27,1,speed_by5,27,1,27,speed_by5
+order,b133 o123,9,0,,0,0,0,
+order,b133 o132,9,0,,0,0,0,
+order,b211 o231,9,1,count_by5,9,1,9,count_by5
+order,b211 o321,9,1,count_by5,9,1,9,count_by5
+order,b212 o213,9,1,speed_by5,9,1,9,speed_by5
+order,b212 o231,9,1,count_by5,9,1,9,count_by5
+order,b213 o213,27,1,count_by5,27,1,27,count_by5
+order,b221 o312,9,1,loss_by5,9,1,9,loss_by5
+order,b221 o321,9,1,count_by5,9,1,9,count_by5
+order,b222 o123,1,0,,0,0,0,
+order,b222 o132,1,0,,0,0,0,
+order,b222 o213,1,0,,0,0,0,
+order,b222 o231,1,0,,0,0,0,
+order,b222 o312,1,0,,0,0,0,
+order,b222 o321,1,0,,0,0,0,
+order,b223 o123,9,1,loss_by5,9,1,9,loss_by5
+order,b223 o213,9,1,count_by5,9,1,9,count_by5
+order,b231 o312,27,1,count_by5,27,1,27,count_by5
+order,b232 o132,9,1,speed_by5,9,1,9,speed_by5
+order,b232 o312,9,1,count_by5,9,1,9,count_by5
+order,b233 o123,9,1,count_by5,9,1,9,count_by5
+order,b233 o132,9,1,count_by5,9,1,9,count_by5
+order,b311 o231,9,0,,0,0,0,
+order,b311 o321,9,0,,0,0,0,
+order,b312 o231,27,1,speed_by5,27,1,27,speed_by5
+order,b313 o213,9,0,,0,0,0,
+order,b313 o231,9,0,,0,0,0,
+order,b321 o321,27,1,loss_by5,27,1,27,loss_by5
+order,b322 o231,9,1,speed_by5,9,1,9,speed_by5
+order,b322 o321,9,1,loss_by5,9,1,9,loss_by5
+order,b323 o213,9,1,loss_by5,9,1,9,loss_by5
+order,b323 o231,9,1,loss_by5,9,1,9,loss_by5
+order,b331 o312,9,0,,0,0,0,
+order,b331 o321,9,0,,0,0,0,
+order,b332 o312,9,1,speed_by5,9,1,9,speed_by5
+order,b332 o321,9,1,speed_by5,9,1,9,speed_by5
+order,b333 o123,1,0,,0,0,0,
+order,b333 o132,1,0,,0,0,0,
+order,b333 o213,1,0,,0,0,0,
+order,b333 o231,1,0,,0,0,0,
+order,b333 o312,1,0,,0,0,0,
+order,b333 o321,1,0,,0,0,0,
+boundary,b111 f111,6,2,count_before_loss,12,3,18,count_before_loss count_before_speed loss_before_speed
+boundary,b112 f110,6,1,count_before_loss,6,1,6,count_before_loss
+boundary,b112 f111,12,0,,0,0,0,
+boundary,b113 f110,18,1,count_before_loss,18,1,18,count_before_loss
+boundary,b121 f101,6,1,count_before_speed,6,1,6,count_before_speed
+boundary,b121 f111,12,0,,0,0,0,
+boundary,b122 f101,6,0,,0,0,0,
+boundary,b122 f110,6,0,,0,0,0,
+boundary,b122 f111,6,1,loss_before_speed,6,1,6,loss_before_speed
+boundary,b123 f100,9,0,,0,0,0,
+boundary,b123 f110,18,0,,0,0,0,
+boundary,b131 f101,18,1,count_before_speed,18,1,18,count_before_speed
+boundary,b132 f100,9,0,,0,0,0,
+boundary,b132 f101,18,0,,0,0,0,
+boundary,b133 f100,18,0,,0,0,0,
+boundary,b211 f011,6,1,loss_before_speed,6,1,6,loss_before_speed
+boundary,b211 f111,12,0,,0,0,0,
+boundary,b212 f011,6,0,,0,0,0,
+boundary,b212 f110,6,0,,0,0,0,
+boundary,b212 f111,6,1,count_before_speed,6,1,6,count_before_speed
+boundary,b213 f010,9,0,,0,0,0,
+boundary,b213 f110,18,0,,0,0,0,
+boundary,b221 f011,6,0,,0,0,0,
+boundary,b221 f101,6,0,,0,0,0,
+boundary,b221 f111,6,1,count_before_loss,6,1,6,count_before_loss
+boundary,b222 f011,2,1,loss_before_speed,2,1,2,loss_before_speed
+boundary,b222 f101,2,1,count_before_speed,2,1,2,count_before_speed
+boundary,b222 f110,2,1,count_before_loss,2,1,2,count_before_loss
+boundary,b223 f010,6,0,,0,0,0,
+boundary,b223 f100,6,0,,0,0,0,
+boundary,b223 f110,6,1,count_before_loss,6,1,6,count_before_loss
+boundary,b231 f001,9,0,,0,0,0,
+boundary,b231 f101,18,0,,0,0,0,
+boundary,b232 f001,6,0,,0,0,0,
+boundary,b232 f100,6,0,,0,0,0,
+boundary,b232 f101,6,1,count_before_speed,6,1,6,count_before_speed
+boundary,b233 f000,6,0,,0,0,0,
+boundary,b233 f100,12,0,,0,0,0,
+boundary,b311 f011,18,1,loss_before_speed,18,1,18,loss_before_speed
+boundary,b312 f010,9,0,,0,0,0,
+boundary,b312 f011,18,0,,0,0,0,
+boundary,b313 f010,18,0,,0,0,0,
+boundary,b321 f001,9,0,,0,0,0,
+boundary,b321 f011,18,0,,0,0,0,
+boundary,b322 f001,6,0,,0,0,0,
+boundary,b322 f010,6,0,,0,0,0,
+boundary,b322 f011,6,1,loss_before_speed,6,1,6,loss_before_speed
+boundary,b323 f000,6,0,,0,0,0,
+boundary,b323 f010,12,0,,0,0,0,
+boundary,b331 f001,18,0,,0,0,0,
+boundary,b332 f000,6,0,,0,0,0,
+boundary,b332 f001,12,0,,0,0,0,
+boundary,b333 f000,6,0,,0,0,0,
+both,b111 o123 f111,1,0,,0,0,0,
+both,b111 o132 f111,1,0,,0,0,0,
+both,b111 o213 f111,1,0,,0,0,0,
+both,b111 o231 f111,1,0,,0,0,0,
+both,b111 o312 f111,1,0,,0,0,0,
+both,b111 o321 f111,1,0,,0,0,0,
+both,b112 o123 f110,3,0,,0,0,0,
+both,b112 o123 f111,6,0,,0,0,0,
+both,b112 o213 f110,3,0,,0,0,0,
+both,b112 o213 f111,6,0,,0,0,0,
+both,b113 o123 f110,9,0,,0,0,0,
+both,b113 o213 f110,9,0,,0,0,0,
+both,b121 o132 f101,3,0,,0,0,0,
+both,b121 o132 f111,6,0,,0,0,0,
+both,b121 o312 f101,3,0,,0,0,0,
+both,b121 o312 f111,6,0,,0,0,0,
+both,b122 o123 f110,6,0,,0,0,0,
+both,b122 o123 f111,3,0,,0,0,0,
+both,b122 o132 f101,6,0,,0,0,0,
+both,b122 o132 f111,3,0,,0,0,0,
+both,b123 o123 f100,9,0,,0,0,0,
+both,b123 o123 f110,18,0,,0,0,0,
+both,b131 o132 f101,9,0,,0,0,0,
+both,b131 o312 f101,9,0,,0,0,0,
+both,b132 o132 f100,9,0,,0,0,0,
+both,b132 o132 f101,18,0,,0,0,0,
+both,b133 o123 f100,9,0,,0,0,0,
+both,b133 o132 f100,9,0,,0,0,0,
+both,b211 o231 f011,3,0,,0,0,0,
+both,b211 o231 f111,6,0,,0,0,0,
+both,b211 o321 f011,3,0,,0,0,0,
+both,b211 o321 f111,6,0,,0,0,0,
+both,b212 o213 f110,6,0,,0,0,0,
+both,b212 o213 f111,3,0,,0,0,0,
+both,b212 o231 f011,6,0,,0,0,0,
+both,b212 o231 f111,3,0,,0,0,0,
+both,b213 o213 f010,9,0,,0,0,0,
+both,b213 o213 f110,18,0,,0,0,0,
+both,b221 o312 f101,6,0,,0,0,0,
+both,b221 o312 f111,3,0,,0,0,0,
+both,b221 o321 f011,6,0,,0,0,0,
+both,b221 o321 f111,3,0,,0,0,0,
+both,b222 o123 f110,1,0,,0,0,0,
+both,b222 o132 f101,1,0,,0,0,0,
+both,b222 o213 f110,1,0,,0,0,0,
+both,b222 o231 f011,1,0,,0,0,0,
+both,b222 o312 f101,1,0,,0,0,0,
+both,b222 o321 f011,1,0,,0,0,0,
+both,b223 o123 f100,6,0,,0,0,0,
+both,b223 o123 f110,3,0,,0,0,0,
+both,b223 o213 f010,6,0,,0,0,0,
+both,b223 o213 f110,3,0,,0,0,0,
+both,b231 o312 f001,9,0,,0,0,0,
+both,b231 o312 f101,18,0,,0,0,0,
+both,b232 o132 f100,6,0,,0,0,0,
+both,b232 o132 f101,3,0,,0,0,0,
+both,b232 o312 f001,6,0,,0,0,0,
+both,b232 o312 f101,3,0,,0,0,0,
+both,b233 o123 f000,3,0,,0,0,0,
+both,b233 o123 f100,6,0,,0,0,0,
+both,b233 o132 f000,3,0,,0,0,0,
+both,b233 o132 f100,6,0,,0,0,0,
+both,b311 o231 f011,9,0,,0,0,0,
+both,b311 o321 f011,9,0,,0,0,0,
+both,b312 o231 f010,9,0,,0,0,0,
+both,b312 o231 f011,18,0,,0,0,0,
+both,b313 o213 f010,9,0,,0,0,0,
+both,b313 o231 f010,9,0,,0,0,0,
+both,b321 o321 f001,9,0,,0,0,0,
+both,b321 o321 f011,18,0,,0,0,0,
+both,b322 o231 f010,6,0,,0,0,0,
+both,b322 o231 f011,3,0,,0,0,0,
+both,b322 o321 f001,6,0,,0,0,0,
+both,b322 o321 f011,3,0,,0,0,0,
+both,b323 o213 f000,3,0,,0,0,0,
+both,b323 o213 f010,6,0,,0,0,0,
+both,b323 o231 f000,3,0,,0,0,0,
+both,b323 o231 f010,6,0,,0,0,0,
+both,b331 o312 f001,9,0,,0,0,0,
+both,b331 o321 f001,9,0,,0,0,0,
+both,b332 o312 f000,3,0,,0,0,0,
+both,b332 o312 f001,6,0,,0,0,0,
+both,b332 o321 f000,3,0,,0,0,0,
+both,b332 o321 f001,6,0,,0,0,0,
+both,b333 o123 f000,1,0,,0,0,0,
+both,b333 o132 f000,1,0,,0,0,0,
+both,b333 o213 f000,1,0,,0,0,0,
+both,b333 o231 f000,1,0,,0,0,0,
+both,b333 o312 f000,1,0,,0,0,0,
+both,b333 o321 f000,1,0,,0,0,0,

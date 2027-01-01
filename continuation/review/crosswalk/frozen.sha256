@@ -1,0 +1,12 @@
+73b735991054ed6c514b32f90d01e8b7dd9fcef64d162848100fbceb71d95a3a  design.md
+b9c2ff820ccfaeca5b4ab92ddad88d85acc7fe8f3259e48f6a9ae0b6a2f384c7  evidence.md
+2a553dd09b76691984ed5978b5842a73328dfe38c1dda91c12967d3397cd5e56  scope.csv
+1fcf2a6fde4029606b26d9540066333e34d5734e02aef57b35518a5513eabbe7  ../../comparison/GH-01/inputs/routes.csv
+81f2cf14cfaa932fb16b6e4a79035696ed02101e37dbd7392b2a9e42405f4a05  ../../comparison/GH-02/inputs/claims.csv
+e44fec7a46f745ae77a5a6687ff3c2b40f0a56590156c67dcbb7ca1781f20ecf  ../../comparison/GH-03/inputs/indicators.csv
+cb9d9e2c5c90404745a4c9b82c50803abade5e3ce1972b60d85d3f02653d803b  ../../comparison/results/GH-01.csv
+f85a4ad01031cae2e04a48f6cbf8131e1ad985ab30042ab5d24ba4f7491cfa1a  ../../comparison/results/GH-02.csv
+628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506  ../../comparison/results/GH-03.csv
+cb9d9e2c5c90404745a4c9b82c50803abade5e3ce1972b60d85d3f02653d803b  ../../labs/GH-01/comparison.csv
+f85a4ad01031cae2e04a48f6cbf8131e1ad985ab30042ab5d24ba4f7491cfa1a  ../../labs/GH-02/comparison.csv
+628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506  ../../labs/GH-03/comparison.csv

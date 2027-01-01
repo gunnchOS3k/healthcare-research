@@ -1,0 +1,14 @@
+test_byte_rebuild (test_payment.PaymentTests.test_byte_rebuild) ... ok
+test_cutoff_weekend_and_control (test_payment.PaymentTests.test_cutoff_weekend_and_control) ... ok
+test_examples_and_all_whole_dollar_boundaries (test_payment.PaymentTests.test_examples_and_all_whole_dollar_boundaries) ... ok
+test_hypothetical_prepay_and_one_time_charge (test_payment.PaymentTests.test_hypothetical_prepay_and_one_time_charge) ... ok
+test_independent (test_payment.PaymentTests.test_independent) ... ok
+test_screen_equalities (test_payment.PaymentTests.test_screen_equalities) ... ok
+test_teaching_packet (test_payment.PaymentTests.test_teaching_packet) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.599s
+
+OK
+{'operations': 20480, 'events': 1392, 'streams': 21504, 'balances': 2200, 'receipts': 9744, 'choices': 84, 'limits': 126, 'misclassification': 40, 'controls': 14}
+4872 receipts and 1100 balances against original event timestamps and charges. 21504 timing rows from daily counts. 84 choices reselected.

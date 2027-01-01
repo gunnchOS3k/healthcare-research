@@ -1,0 +1,17 @@
+# One worker and two follow-up queues
+
+Private exercise for HQ-02 and PE-04 • 1 January 2027 UTC. Standalone portfolio work. Known before this protocol are the earlier times in the [ownership log](../quality_denominators/results/ownership.csv) and [follow-up cases](../voice_response/results/cases.csv). Neither earlier exercise linked these fictional offices. The same-minute convention and cross-trained worker below are new assumptions. No people, clinical prioritization, costs, protected records or actual service standards are represented.
+
+## Locked comparison
+
+Use only local fictional clocks. Treat minute zero as a common opening, ignore calendar dates and retain ticket IDs in separate pools. Keep the original first-response and original role assignments immutable. Give one shared additional worker the PE follow-ups and eligibility for HQ exceptions only in a 40-minute window starting at minute 210, 230 or 240. This is a resource-sharing test, not a claim that anyone has permission to take such duties.
+
+- HQ-02. A returns at 240. Early cover is present. Extract reports still unassigned before the extra desk. Work requires ten uninterrupted minutes plus either zero or five minutes for confirmation, with no simulated loss in this comparison. Neither start nor end may fall outside the window. The opening and original due minute remain binding for a timely result.
+- PE-04. Keep the central route, A at 120, zero transfer time and a 60-minute recovery extension. Each late first response releases 20 uninterrupted minutes. Keep the original follow-up due minute even for a deadline impossible at release. Count service responses separately from confirmed exception receipts. Neither is a resolution.
+- Include the original mutually separate desks as an opportunity comparison with different staffing. Replay prior FIFO first. As a timing sensitivity let the additional worker spend 0, 5 or 10 minutes to switch between streams on each change. Apply the setup immediately after the previous job, before release if necessary. No setup before the first job. Work within a stream pays no switching cost.
+
+## Calculation and limits
+
+Primary window begins at 210 with zero additional confirmation and zero switch time. Compare the best achievable counts by queue under a single worker. Keep both counts visible. No rate combining unlike tasks and no real priority ranking. Contrast the maximum timely PE count with and without protecting the greatest feasible number of timely exception confirmations. Check whether the separate-desk best counts can coincide, quantify the peak simultaneous minutes in the original scripts and locate any conflicting tasks.
+
+Compute a hindsight feasibility frontier. Track scheduled subsets with the earliest possible finish for each last stream. Earlier finish weakly dominates later finish when future tasks may be delayed freely. Enumerate all valid next jobs and retain one earliest schedule for each state. A job counted as timely must finish by the earlier applicable cutoff, including equality. Leave late or omitted tasks for a separate backlog, with no implication they may be discarded in actual work. This is a best-case upper bound. It need not respect FIFO or observable decisions, and valid service of the backlog can reduce achievable performance. Record witness times and check every eligible job against the original services. Test the recursion against exhaustive enumeration in smaller examples, including a forced change of stream, an impossible deadline and equal-time boundaries.

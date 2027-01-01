@@ -1,0 +1,3 @@
+# Stress test after the first comparison
+
+The first run inferred a passing decision from three displayed numbers in 12 views. To test dependency on the assumed error type, add one different response per context. Start with the fully correct record and flip the last action after both totals were entered. Leave both numeric totals unchanged. This challenges automatic completion when a previous decision was overwritten. Keep the original 16-script results. Record wrong passes, inconclusive views, outside-model records and changed decisions among the original forms. Treat outside-model records as requests for review. This is an exploratory check made after seeing the first comparison.

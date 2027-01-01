@@ -1,0 +1,14 @@
+test_bid_math_all_grid_rows (test_procurement.Audit.test_bid_math_all_grid_rows) ... ok
+test_blind_archive (test_procurement.Audit.test_blind_archive) ... ok
+test_byte_regeneration (test_procurement.Audit.test_byte_regeneration) ... ok
+test_cart_small_brute_force (test_procurement.Audit.test_cart_small_brute_force) ... ok
+test_every_integer_completion (test_procurement.Audit.test_every_integer_completion) ... ok
+test_exported_workbook (test_procurement.Audit.test_exported_workbook) ... ok
+test_subset_solver_and_caps (test_procurement.Audit.test_subset_solver_and_caps) ... ok
+test_supply_conservation_and_independent_receipts (test_procurement.Audit.test_supply_conservation_and_independent_receipts) ... ok
+test_ties_and_inclusion (test_procurement.Audit.test_ties_and_inclusion) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.076s
+
+OK

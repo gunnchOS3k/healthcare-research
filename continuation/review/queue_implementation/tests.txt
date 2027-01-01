@@ -1,0 +1,14 @@
+test_endpoints_and_no_audit_crossing (test_dispatch.Dispatch.test_endpoints_and_no_audit_crossing) ... ok
+test_every_activation_time_trace_checks (test_dispatch.Dispatch.test_every_activation_time_trace_checks) ... ok
+test_exact_regeneration (test_dispatch.Dispatch.test_exact_regeneration) ... ok
+test_grid_signed_changes_and_paid_delay (test_dispatch.Dispatch.test_grid_signed_changes_and_paid_delay) ... ok
+test_learner_case (test_dispatch.Dispatch.test_learner_case) ... ok
+test_primary_full_event_replay (test_dispatch.Dispatch.test_primary_full_event_replay) ... ok
+test_public_denominator (test_dispatch.Dispatch.test_public_denominator) ... ok
+test_each_missing_outcome (test_missed.Missed.test_each_missing_outcome) ... ok
+test_regeneration (test_missed.Missed.test_regeneration) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 7.615s
+
+OK

@@ -1,0 +1,6 @@
+Sun Dec 27 20:05:03 UTC 2026
+00d4654498e5aa4c0b1602b6dcd2211df23b3bbe2a20f85f1eb1ab60f26bb8c9  protocol.md
+8e816ac2006af3e3eabdeb82c9560d0f96f05172f1ea75c47baabeb61b42bdf6  HF-05/inputs/districts.csv
+38da9908e2a26a40276542bb47e243409ac6ed8cecd29d6bfb24726c7f2aab85  HS-01/inputs/phases.csv
+47a2d36aa8d88fa9cd5b72fe52d79bcea3c2405cb5f518d664c0cf4cc53b018e  HS-04/inputs/calendar.csv
+286ce65b587f94a6d84865483f494243b6e5a46bad0017bc734d792c158d5706  HS-04/inputs/partners.csv

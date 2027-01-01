@@ -1,0 +1,38 @@
+candidate	document	path	direct_link	stage	sha256
+A01	A01	projects/EX-01/results/daily.csv	yes	direct	f816663616904b97c8c3785080fb48166a58dd2f94cc67e1afd965c89c663c4c
+A01	A01	projects/EX-01/results/decisions.csv	yes	direct	c4411a9e757383779a5349a30579c7642c19b3e6e5023dfe41e6a82c24e8fcef
+A01	A01	projects/EX-01/results/ledger.csv	no	direct	bc481f514a499d543931bb49d26d891b798015582b326d969bd401d5dd1b2af4
+A01	A01	projects/EX-01/results/summary.csv	no	direct	73c8257bae11af763993be9d25c8e92a6c55e11b1810503d1d7ab86d8fbec599
+A02	A02	projects/HA-01/results/case_mix.csv	yes	direct	458bdf7f20fae5b73f126824213a507eeb7278d51449124076a70ad16cebc109
+A02	A02	projects/HA-01/results/daily.csv	no	direct	2c0a37bfe72b80c5fafc0c0fad1abe784938757083c8953a6183ba5a26178416
+A02	A02	projects/HA-01/results/day_one.csv	no	direct	f9c97c831b6766fdf0335196068ee4ca495d77f2747557f2d3402a742cdc2972
+A02	A02	projects/HA-01/results/frontier.csv	yes	direct	a3594d4044320ca8be68cfe21af17a813f77182e7626bb4bd752f849489f4b9a
+A02	A02	projects/HA-01/results/paired.csv	yes	direct	d89712b26bc2ce37c20b62875b4d1d2af98ab6fa52ee5ef9f15a8b60bba60f09
+A02	A02	projects/HA-01/results/recheck.csv	yes	direct	ab0ae2e76c77624d0700fa43da2c5e160a4b34bb008fc9a124ee8b344ca0042f
+A02	A02	projects/HA-01/results/summary.csv	yes	direct	8d95ce57dc610a921eb762d64c3890eefb37c1d309373e03e6ebdcb2a2773230
+A02	A02	projects/HA-01/results/visits.csv	no	direct	b2f40e00c116779c3bacee20276265703bc0bbb9ebceb5b14ef92bc56707d102
+B05	B05	projects/AI-01/results/neighbors.csv	yes	direct	de63c2b08cac12b1f2b29ef2a25380926c58913ce8441f41ef5467f7d884131c
+B05	B05	projects/AI-01/results/predictions.csv	yes	direct	50275b90b92deae1ce8049d1f035c4c69501493a7d7c292236c4112825a636b5
+B05	B05	projects/AI-01/results/summary.csv	yes	direct	6e65d2b8dc06eea56044bff135011f0aeb1d7e492efa02d024d8e7ed60d90ac2
+B05	B05	projects/AI-01/results/windows.csv	yes	direct	3a8b735d62f6674fc1b35bede9f0042bce7a45f7eee694daf7735ebfb9d540b4
+G01	G01	projects/SC-01/results/decisions.csv	no	direct	00f0eb95b1501245b6260c0f6cb6cb2982254593fcd6b3ec89d35a5a09433e4e
+G01	G01	projects/SC-01/results/ledger.csv	no	direct	7cbbfad19b0b057f2f19b2298667cb6190d6c5ef3b54b53ecce66a70e37ae638
+G01	G01	projects/SC-01/results/paired.csv	yes	direct	67fd0e1b5f35f667e67625115f56d7a24f9456b608d6ec3c3ed06285450de880
+G01	G01	projects/SC-01/results/policies.csv	yes	direct	a0a473fab06099752e0c13ec88345a548b88cecb07cfc87d8a178a3721297088
+G01	G01	projects/SC-01/results/trials.csv	yes	direct	3900510350d8dd139f9a573e95a51c80b6610a89c92fdbbd26ffdae93b603cf6
+G03	G03	projects/HW-02/results/coverage.csv	yes	direct	3c9a05b3b94266360965c63cfe6306209db11db970ba3c88405b9b8108f1a93b
+G03	G03	projects/HW-02/results/daily.csv	yes	direct	de6415428c95c1283257410c0a13b9570f286016ad8bd4b39ea544d29461ffb2
+G03	G03	projects/HW-02/results/day_one.csv	yes	direct	43a1f103370e95dac6922e4a92c631c1b30d82b2dccc9521f2511fb14988800b
+G03	G03	projects/HW-02/results/summary.csv	yes	direct	19f5d58657b5ac64cdced29d86f7905d23780bf6b95c13bb48626d139e05c123
+G05	G05	projects/OR-01/results/daily.csv	no	folder repair	3027d2119841d629135e834d91425312907232ab42dc05b0e92a7115221c389a
+G05	G05	projects/OR-01/results/frontier.csv	no	folder repair	244b48bcca45c0c17fc59fd92b7444030eb0c2f11e6c4ce0fa39b4b6fe75f6b4
+G05	G05	projects/OR-01/results/trace.csv	no	folder repair	c76c638c77314851cb707789ed4096097c303e20bab1e4807ceb3a2c3d6c5d0c
+G13	G13	projects/RA-02/results/decisions.csv	yes	direct	93d42c6db0d5f4137bf1bd4a43529c402abd1ebefab5f81461d861bf3203aa53
+G13	G13	projects/RA-02/results/feasible.csv	no	direct	6e99398e570c3be0179900f0325353cf8cef36de6dff2f37bec3e59d5e7b96d6
+G13	G13	projects/RA-02/results/stress.csv	yes	direct	d07ed554590300707168dc47df0acfdee900b520569e7c740068079ec24f7039
+G13	G13	projects/RA-02/results/subsets.csv	no	direct	12dad1ac37322c5f1e355faf87c6840304edca4074d5ed23ec195d956a377120
+G20	QI01	projects/HQ-05/results/audit_sensitivity.csv	yes	direct	d77975f738ef5a75305b27242dab7d8748fd969f77338505486ece6ac24e0948
+G20	QI01	projects/HQ-05/results/omissions.csv	yes	direct	597314264bb6b1cdfd0393c6a2b5524263bd21e92df6f98c1edfb93a88bd4ce6
+G20	QI01	projects/HQ-05/results/phases.csv	yes	direct	e4b2908cce606fa7937c80ff916f1f626ec655711af3e372d787dc7d7e75dcbb
+G20	QI01	projects/HQ-05/results/thresholds.csv	yes	direct	41c7202378d8b5ab64722124d76acee76a1e33b7363e6eb1b8f8e021e4acad56
+G20	QI01	projects/HQ-05/results/weekly.csv	yes	direct	864abce76e53bad114d37be3ea1b41902b4b45f009f500fe1deea0d55196d1bc

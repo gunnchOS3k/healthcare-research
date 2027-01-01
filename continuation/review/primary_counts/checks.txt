@@ -1,0 +1,19 @@
+Fri Jan  1 18:48:30 UTC 2027
+Python 3.14.7
+study.csv: OK
+routes.md: OK
+sources.md: OK
+design.md: OK
+../reading_e01/external.csv: OK
+../reading_e01/results/published.csv: OK
+test_byte_reproduction (test_primary_counts.Primary.test_byte_reproduction) ... ok
+test_every_clock_phase_and_integer_overhead (test_primary_counts.Primary.test_every_clock_phase_and_integer_overhead) ... ok
+test_intermediate_calibration_with_nominal_rates (test_primary_counts.Primary.test_intermediate_calibration_with_nominal_rates) ... ok
+test_joint_reference_bounds_are_necessary (test_primary_counts.Primary.test_joint_reference_bounds_are_necessary) ... ok
+test_minimum_body_boundary (test_primary_counts.Primary.test_minimum_body_boundary) ... ok
+test_one_exact_denominator_for_every_reported_reduction (test_primary_counts.Primary.test_one_exact_denominator_for_every_reported_reduction) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.209s
+
+OK

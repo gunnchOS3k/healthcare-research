@@ -1,0 +1,5 @@
+Reconstruction details
+
+Test prevention of owner, attachment and contact separately. Treat the selected field as present throughout, regardless of its original state. Skip all fields already present. The first check happens one full interval after each repair starts. Include checks before readiness and the check closing the repair.
+
+A review round counts once per case per calendar day even if several fields are checked then. Cases needing no repairs use only the initial processing days. Sum closure days from day zero, including those initial days. Compare prevention to unchanged inputs with the same sequencing and review interval.

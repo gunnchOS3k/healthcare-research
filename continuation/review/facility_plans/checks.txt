@@ -1,0 +1,12 @@
+test_all_calendars_by_backlog (test_facility_plans.FacilityTests.test_all_calendars_by_backlog) ... ok
+test_all_mix_choices_and_funding (test_facility_plans.FacilityTests.test_all_mix_choices_and_funding) ... ok
+test_all_routes_by_distance_matrix (test_facility_plans.FacilityTests.test_all_routes_by_distance_matrix) ... ok
+test_frozen_controls (test_facility_plans.FacilityTests.test_frozen_controls) ... ok
+test_reconstruction (test_facility_plans.FacilityTests.test_reconstruction) ... ok
+test_threshold_equality_and_no_reset_on_repair (test_facility_plans.FacilityTests.test_threshold_equality_and_no_reset_on_repair) ... ok
+test_tie_and_stair_exclusion (test_facility_plans.FacilityTests.test_tie_and_stair_exclusion) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.725s
+
+OK

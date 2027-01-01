@@ -1,0 +1,3 @@
+Reconstruction details
+
+Treat each cut as a percentage of the original duration removed. Round each remaining task upward before taking the longer task. Define each room’s remaining delay as departure minus clearance and time saved as original departure minus revised departure. Sum each measure over all rooms. Convert the total saved minutes to hours only at the end. A tie means both tasks finish together.

@@ -1,0 +1,17 @@
+stream,trial,outcome,field
+v1,dual,complete,6 entries + 0 checks
+v1,prefill,complete,3 entries + 0 checks
+v1,confirm,complete,3 entries + 1 checks
+v1,identity absent,hold,missing ID
+v2,dual,language discrepancy,6 entries + 0 checks
+v2,prefill,complete,3 entries + 0 checks
+v2,confirm,complete,3 entries + 1 checks
+v2,identity absent,hold,missing ID
+v3,dual,complete,6 entries + 0 checks
+v3,prefill,complete,3 entries + 0 checks
+v3,confirm,complete,3 entries + 1 checks
+v3,identity absent,hold,missing ID
+v4,dual,complete,5 entries + 0 checks
+v4,prefill,language discrepancy,2 entries + 0 checks
+v4,confirm,complete,3 entries + 1 checks
+v4,identity absent,hold,missing ID

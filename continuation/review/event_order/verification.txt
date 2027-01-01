@@ -1,0 +1,36 @@
+Fri Jan  1 10:59:55 UTC 2027
+Python 3.14.7
+design.md: OK
+../../queues/PE-02/inputs/requests.csv: OK
+../../queues/protocol.md: OK
+../../queues/results/PE-02.csv: OK
+../../queues/results/journey_days.csv: OK
+../../queues/results/journey_log.csv: OK
+../../informatics/HI-04/inputs/forms.csv: OK
+../../informatics/protocol.md: OK
+../../informatics/results/audit.csv: OK
+../../labs/PE-02/comparison.csv: OK
+../../labs/HI-04/comparison.csv: OK
+../dossiers/F02.md: OK
+../dossiers/G06.md: OK
+../dossiers/G19.md: OK
+Matched pe.csv 32 data rows
+Matched pe_detail.csv 32 data rows
+Matched pe_days.csv 240 data rows
+Matched hi.csv 40 data rows
+Matched hi_orders.csv 520 data rows
+PE-02 matched synthetic days and journey runs 60 7200
+HI-04 checked summaries and complete order assignments 40 14090
+test_private_temporary_build (test_event_order.BuildTests.test_private_temporary_build) ... ok
+test_joint_order_enumeration (test_event_order.FormsTests.test_joint_order_enumeration) ... ok
+test_late_blank_and_disagreement (test_event_order.FormsTests.test_late_blank_and_disagreement) ... ok
+test_unreliable_link (test_event_order.FormsTests.test_unreliable_link) ... ok
+test_witnesses (test_event_order.FormsTests.test_witnesses) ... ok
+test_minute_replay (test_event_order.QueueTests.test_minute_replay) ... ok
+test_positive_duration_preserved (test_event_order.QueueTests.test_positive_duration_preserved) ... ok
+test_tied_desk_return (test_event_order.QueueTests.test_tied_desk_return) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.756s
+
+OK

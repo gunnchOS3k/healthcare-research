@@ -1,0 +1,8 @@
+group,uses,members
+1,2,DH-01/windows.csv|HI-05/windows.csv
+2,3,PH-01/tracts.csv|CP-02/tracts.csv|CP-01/vehicles.csv
+3,2,PH-02/tracts.csv|CP-01/tracts.csv
+4,2,HA-03/discharges.csv|HA-04/discharges.csv
+5,2,HI-02/visits.csv|HI-01/visits.csv
+6,2,AI-04/briefs.csv|AI-05/briefs.csv
+7,2,AI-04/register.csv|AI-05/register.csv

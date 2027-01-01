@@ -1,0 +1,132 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:simulation AND TITLE_ABS:healthcare AND TITLE_ABS:management AND TITLE_ABS:competency AND TITLE_ABS:assessment",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Asimulation+AND+TITLE_ABS%3Ahealthcare+AND+TITLE_ABS%3Amanagement+AND+TITLE_ABS%3Acompetency+AND+TITLE_ABS%3Aassessment&format=json&pageSize=6&resultType=core",
+ "total": 29,
+ "records": [
+  {
+   "pmid": "42873238",
+   "doi": "10.1007/s00120-026-02945-x",
+   "pmcid": null,
+   "title": "[Crisis, disaster and war: the role of urology in resilient healthcare structures].",
+   "authorString": "Nestler T, Zimmermann K, Ruf C, Matthies C, von Dobschütz K, Schmelz H.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article",
+     "English Abstract"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Urologie (Heidelberg, Germany)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40636942",
+   "doi": "10.1080/24740527.2025.2512728",
+   "pmcid": "PMC12239774",
+   "title": "Development of a pain management competency assessment for physiotherapy students: Integrating simulation and written assessments.",
+   "authorString": "Augeard N, Miller J, Bostick G, St-Onge C, Tousignant-Laflamme Y, Hudon A, Walton D, Singer L, Cooper L, Bussières A, Thomas A, Perreault K, Tupper S, Carlesso LC, Stilwell P, Amari F, Varette K, Ashton-James C, Wideman TH.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Canadian journal of pain = Revue canadienne de la douleur",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41457205",
+   "doi": "10.1186/s12909-025-08489-6",
+   "pmcid": "PMC12853980",
+   "title": "Leadership and management competency frameworks in undergraduate medical education: a scoping review.",
+   "authorString": "Alhadithi A, Almansour M.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Scoping Review",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC medical education",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40063591",
+   "doi": "10.1371/journal.pone.0316646",
+   "pmcid": "PMC11892806",
+   "title": "Developing a competency assessment framework for pharmacists in primary health care settings in India.",
+   "authorString": "Kumar S, Bhoi P, Gharat MS, Mohanta GP.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Systematic Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "PloS one",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43042486",
+   "doi": "10.1080/0142159x.2026.2749545",
+   "pmcid": null,
+   "title": "Approaches to conflict management education in health professions: A scoping review.",
+   "authorString": "Afonso N, Petrescu M, Jacob S, Ruth A, White HD, Borges N, Ouellette L, Thammasitboon S, White BAA.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Medical teacher",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42638328",
+   "doi": "10.1111/nicc.70650",
+   "pmcid": "PMC13504068",
+   "title": "Team Situation Awareness Within the Medical Field Context: A Scoping Review.",
+   "authorString": "Shi T, Ma H, Yao X, Zhang S, Luo Y.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Scoping Review",
+     "review-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Nursing in critical care",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:39:03.232543+00:00"
+}

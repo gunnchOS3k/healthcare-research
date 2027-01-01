@@ -1,0 +1,5 @@
+Reconstruction details
+
+Run text and calls as separate alternatives. Calls include both the dual-channel group and phone-only group. No contacts go to the third group. Calculate baseline attendance from all bookings less all misses and track misses in the third group separately. Doubling multiplies bookings and missed counts, leaving setup charges unchanged.
+
+Keep text recovery at 20 percent in the low-call run. In the zero-effect run both campaigns still incur costs. Sum costs and expected gains across months before dividing. For the marginal comparison divide call cost less text cost by call gain less text gain, reporting undefined for no positive additional gain. Compare each entire annual campaign cost to each cap including equality.

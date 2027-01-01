@@ -1,0 +1,126 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:nurse AND TITLE_ABS:scheduling AND TITLE_ABS:overtime",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Anurse+AND+TITLE_ABS%3Ascheduling+AND+TITLE_ABS%3Aovertime&format=json&pageSize=6&resultType=core",
+ "total": 6,
+ "records": [
+  {
+   "pmid": "30441246",
+   "doi": "10.1109/embc.2018.8513391",
+   "pmcid": null,
+   "title": "Methodologies for workforce optimization in Hospital's Emergency Department.",
+   "authorString": "Paul S, Krishnamoorthy P, Dinesh MS, Kailash S, Bussa N, Mariyanna S.",
+   "pubYear": "2018",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "32315478",
+   "doi": "10.1111/jonm.13033",
+   "pmcid": null,
+   "title": "Transition shock and newly graduated nurses' job outcomes and select patient outcomes: A cross-sectional study.",
+   "authorString": "Labrague LJ, De Los Santos JAA.",
+   "pubYear": "2020",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of nursing management",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "25563674",
+   "doi": "10.1016/j.artmed.2014.12.005",
+   "pmcid": null,
+   "title": "A short-term operating room surgery scheduling problem integrating multiple nurses roster constraints.",
+   "authorString": "Xiang W, Yin J, Lim G.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Artificial intelligence in medicine",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "26169450",
+   "doi": "10.1016/j.ijnurstu.2015.06.011",
+   "pmcid": null,
+   "title": "Scheduling and shift work characteristics associated with risk for occupational injury in newly licensed registered nurses: An observational study.",
+   "authorString": "Stimpfel AW, Brewer CS, Kovner CT.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Observational Study"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "International journal of nursing studies",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "23796747",
+   "doi": "10.1542/peds.2012-2820",
+   "pmcid": null,
+   "title": "Improving on-time start of day and end of day for a pediatric surgical service.",
+   "authorString": "Varughese AM, Adler E, Anneken A, Kurth CD.",
+   "pubYear": "2013",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Pediatrics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "16379414",
+   "doi": "10.1007/s10729-005-4141-9",
+   "pmcid": null,
+   "title": "Short-term nurse scheduling in response to daily fluctuations in supply and demand.",
+   "authorString": "Bard JF, Purnomo HW.",
+   "pubYear": "2005",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Health care management science",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:44:01.153295+00:00"
+}

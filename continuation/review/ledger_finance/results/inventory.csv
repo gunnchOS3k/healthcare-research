@@ -1,0 +1,535 @@
+project,paper,inventory_line,md_line,token_position,printed,source,source_lines,field,denominator_or_unit,calculation,reconstructed,decimal_places,rounded,status,human_review
+HF-01,A05,81,1,1,05,,,,,heading,,,,identifier_or_context_review,open
+HF-01,A05,82,7,1,-01,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+HF-01,A05,83,13,1,252,projects/HF-01/results/grid.csv,2-253,row_count,2 uptake x 3 capital x 2 operating x 21 conversion,count all unique keyed data rows,252,0,252,derived,open
+HF-01,A05,84,15,1,55%,projects/HF-01/results/decisions.csv,3,conversion,one option or grid setting,rebuild conversion from declared controls times 100,55.00,0,55,keyed,open
+HF-01,A05,84,15,2,"$70,000",projects/HF-01/results/decisions.csv,3,capital_limit,one option or grid setting,rebuild capital_limit from declared controls,70000,0,70000,keyed,open
+HF-01,A05,84,15,3,"$35,000",projects/HF-01/results/decisions.csv,3,annual_operating_limit,one option or grid setting,rebuild annual_operating_limit from declared controls,35000,0,35000,keyed,open
+HF-01,A05,84,15,4,"$18,610.60",projects/HF-01/results/decisions.csv,3,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",18610.5950856749135244206742193692075685689,2,18610.60,keyed,open
+HF-01,A05,84,15,5,"$30,859.08",projects/HF-01/results/decisions.csv,4,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",30859.0818395529395575672589879633241195553,2,30859.08,keyed,open
+HF-01,A05,84,15,6,"$18,000",projects/HF-01/results/decisions.csv,4,capital_room_usd,one option or grid setting,rebuild capital_room_usd from declared controls times -1,18000,0,18000,keyed,open
+HF-01,A05,84,15,7,48.493%,projects/HF-01/results/decisions.csv,3,break_even_pct,"one option, years 0–5",100 times zero NPV conversion by linear segments capped at overtime limit,48.4929817221459007673837630235521246429092,3,48.493,keyed,open
+HF-01,A05,84,15,8,63.334%,projects/HF-01/results/decisions.csv,6,break_even_pct,"one option, years 0–5",100 times zero NPV conversion by linear segments capped at overtime limit,63.3337895194263996569212235380619369896313,3,63.334,keyed,open
+HF-01,A05,84,15,9,23,projects/HF-01/results/grid.csv,2-253,manual_positive,252 unweighted settings,manual chosen despite a positive NPV investment,23,0,23,derived,open
+HF-01,A05,85,21,1,1,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+HF-01,A05,86,23,1,2,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+HF-01,A05,86,23,2,3,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+HF-01,A05,87,31,1,05,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+HF-01,A05,88,35,1,0,projects/HF-01/results/budget.csv,8,year,one option or grid setting,rebuild year from declared controls,0,0,0,keyed,open
+HF-01,A05,88,35,2,"$5,000",projects/HF-01/results/budget.csv,8,capital_usd,one option or grid setting,one upfront capital payment at year zero,5000,0,5000,keyed,open
+HF-01,A05,88,35,3,"$88,000",projects/HF-01/results/budget.csv,14,capital_usd,one option or grid setting,one upfront capital payment at year zero,88000,0,88000,keyed,open
+HF-01,A05,89,36,1,1,projects/HF-01/results/budget.csv,9,year,one option or grid setting,rebuild year from declared controls,1,0,1,keyed,open
+HF-01,A05,89,36,2,5,projects/HF-01/results/budget.csv,13,year,one option or grid setting,rebuild year from declared controls,5,0,5,keyed,open
+HF-01,A05,89,36,3,"$30,000",projects/HF-01/results/budget.csv,10,operating_usd,one option or grid setting,annual fee plus first-year training if due,30000,0,30000,keyed,open
+HF-01,A05,89,36,4,"$8,000",projects/HF-01/results/budget.csv,16,operating_usd,one option or grid setting,annual fee plus first-year training if due,8000,0,8000,keyed,open
+HF-01,A05,90,37,1,1,projects/HF-01/results/budget.csv,9,year,one option or grid setting,rebuild year from declared controls,1,0,1,keyed,open
+HF-01,A05,90,37,2,"$4,000",projects/HF-01/results/budget.csv,9 10,operating_usd,one contract,year 1 less year 2,4000,0,4000,derived,open
+HF-01,A05,90,37,3,"$4,000",projects/HF-01/results/budget.csv,15 16,operating_usd,one contract,year 1 less year 2,4000,0,4000,derived,open
+HF-01,A05,91,38,1,"$34,000",projects/HF-01/results/budget.csv,9,operating_usd,one option or grid setting,annual fee plus first-year training if due,34000,0,34000,keyed,open
+HF-01,A05,91,38,2,"$12,000",projects/HF-01/results/budget.csv,15,operating_usd,one option or grid setting,annual fee plus first-year training if due,12000,0,12000,keyed,open
+HF-01,A05,92,40,1,"5,",projects/HF-01/results/budget.csv,13,year,one option or grid setting,rebuild year from declared controls,5,0,5,keyed,open
+HF-01,A05,93,44,1,"18,000",projects/HF-01/inputs.json,,annual_coordination_tasks,one fictional input,read named parameter,18000,0,18000,input,open
+HF-01,A05,93,44,2,6,projects/HF-01/inputs.json,,minutes_released_per_task,one fictional input,read named parameter,6,0,6,input,open
+HF-01,A05,93,44,3,60,projects/HF-01/run.py,45,minutes per hour,one design constant,"protocol setting only, no empirical verification",60,0,60,protocol,open
+HF-01,A05,93,44,4,"1,800",projects/HF-01/inputs.json,,potential_hours,one year,annual tasks times released minutes / 60,1800,0,1800,derived,open
+HF-01,A05,93,44,5,"1,800",projects/HF-01/inputs.json,,potential_hours,one year,annual tasks times released minutes / 60,1800,0,1800,derived,open
+HF-01,A05,93,44,6,"1,000",projects/HF-01/inputs.json,,annual_overtime_hours,one fictional input,read named parameter,1000,0,1000,input,open
+HF-01,A05,93,44,7,"1,800",projects/HF-01/inputs.json,,potential_hours,one year,annual tasks times released minutes / 60,1800,0,1800,derived,open
+HF-01,A05,93,44,8,$50,projects/HF-01/inputs.json,,overtime_cost_per_hour,one fictional input,read named parameter,50,0,50,input,open
+HF-01,A05,94,46,1,1,projects/HF-01/results/budget.csv,9,year,one option or grid setting,rebuild year from declared controls,1,0,1,keyed,open
+HF-01,A05,94,46,2,5,projects/HF-01/results/budget.csv,13,year,one option or grid setting,rebuild year from declared controls,5,0,5,keyed,open
+HF-01,A05,94,46,3,1.05,projects/HF-01/inputs.json,,discount_rate,one year,1 plus rate,1.05,2,1.05,derived,open
+HF-01,A05,94,46,4,5%,projects/HF-01/inputs.json,,discount_rate,one fictional input,read named parameter x 100,5.00,0,5,input,open
+HF-01,A05,95,50,1,50%,projects/HF-01/results/decisions.csv,3,adoption_y1,one option or grid setting,rebuild adoption_y1 from declared controls times 100,50.00,0,50,keyed,open
+HF-01,A05,95,50,2,1,projects/HF-01/results/budget.csv,9,year,one option or grid setting,rebuild year from declared controls,1,0,1,keyed,open
+HF-01,A05,95,50,3,80%,projects/HF-01/results/decisions.csv,3,adoption_y2_to_y5,one option or grid setting,rebuild adoption_y2_to_y5 from declared controls times 100,80.00,0,80,keyed,open
+HF-01,A05,95,50,4,25%,projects/HF-01/results/decisions.csv,6,adoption_y1,one option or grid setting,rebuild adoption_y1 from declared controls times 100,25.00,0,25,keyed,open
+HF-01,A05,95,50,5,65%,projects/HF-01/results/decisions.csv,6,adoption_y2_to_y5,one option or grid setting,rebuild adoption_y2_to_y5 from declared controls times 100,65.00,0,65,keyed,open
+HF-01,A05,95,50,6,0%,projects/HF-01/results/grid.csv,2,conversion_pct,one option or grid setting,rebuild conversion_pct from declared controls,0,0,0,keyed,open
+HF-01,A05,95,50,7,100%,projects/HF-01/results/grid.csv,22,conversion_pct,one option or grid setting,rebuild conversion_pct from declared controls,100,0,100,keyed,open
+HF-01,A05,95,50,8,"$70,000,",projects/HF-01/results/switches.csv,2,capital_limit,one option or grid setting,rebuild capital_limit from declared controls,70000,0,70000,keyed,open
+HF-01,A05,95,50,9,"$88,000",projects/HF-01/results/switches.csv,4,capital_limit,one option or grid setting,rebuild capital_limit from declared controls,88000,0,88000,keyed,open
+HF-01,A05,95,50,10,"$90,000,",projects/HF-01/results/switches.csv,6,capital_limit,one option or grid setting,rebuild capital_limit from declared controls,90000,0,90000,keyed,open
+HF-01,A05,95,50,11,"$30,000",projects/HF-01/results/switches.csv,2,annual_operating_limit,one option or grid setting,rebuild annual_operating_limit from declared controls,30000,0,30000,keyed,open
+HF-01,A05,95,50,12,"$35,000",projects/HF-01/results/switches.csv,3,annual_operating_limit,one option or grid setting,rebuild annual_operating_limit from declared controls,35000,0,35000,keyed,open
+HF-01,A05,95,50,13,2,projects/HF-01/results/grid.csv,2-253,uptake,252 unweighted settings,count distinct uptake,2,0,2,derived,open
+HF-01,A05,95,50,14,21,projects/HF-01/results/grid.csv,2-253,conversion_pct,252 unweighted settings,count distinct conversion_pct,21,0,21,derived,open
+HF-01,A05,95,50,15,3,projects/HF-01/results/grid.csv,2-253,capital_limit,252 unweighted settings,count distinct capital_limit,3,0,3,derived,open
+HF-01,A05,95,50,16,2,projects/HF-01/results/grid.csv,2-253,annual_operating_limit,252 unweighted settings,count distinct annual_operating_limit,2,0,2,derived,open
+HF-01,A05,95,50,17,252,projects/HF-01/results/grid.csv,2-253,row_count,2 uptake x 3 capital x 2 operating x 21 conversion,count all unique keyed data rows,252,0,252,derived,open
+HF-01,A05,96,52,1,50,projects/HF-01/run.py,74,original bisection iterations,one design constant,"protocol setting only, no empirical verification",50,0,50,protocol,open
+HF-01,A05,97,54,1,2,projects/HF-01/results/budget.csv,10,year,one option or grid setting,rebuild year from declared controls,2,0,2,keyed,open
+HF-01,A05,97,54,2,"5,",projects/HF-01/results/budget.csv,13,year,one option or grid setting,rebuild year from declared controls,5,0,5,keyed,open
+HF-01,A05,98,60,1,900,projects/HF-01/results/budget.csv,9,hours_released,one option or grid setting,rebuild hours_released from declared controls,900.00,0,900,keyed,open
+HF-01,A05,98,60,2,495,projects/HF-01/results/budget.csv,9,overtime_hours_avoided,one option or grid setting,rebuild overtime_hours_avoided from declared controls,495.0000,0,495,keyed,open
+HF-01,A05,98,60,3,"$24,750",projects/HF-01/results/budget.csv,9,savings_usd,one option or grid setting,"min(converted released hours, overtime limit) times USD per hour",24750.0000,0,24750,keyed,open
+HF-01,A05,98,60,4,"$34,000",projects/HF-01/results/budget.csv,9,operating_usd,one option or grid setting,annual fee plus first-year training if due,34000,0,34000,keyed,open
+HF-01,A05,98,60,5,"−$9,250",projects/HF-01/results/budget.csv,9,net_usd,one option or grid setting,savings less operating and capital costs,-9250.0000,0,-9250,keyed,open
+HF-01,A05,98,60,6,1,projects/HF-01/results/budget.csv,9,year,one option or grid setting,rebuild year from declared controls,1,0,1,keyed,open
+HF-01,A05,98,60,7,"+$9,600",projects/HF-01/results/budget.csv,10,net_usd,one option or grid setting,savings less operating and capital costs,9600.0000,0,9600,keyed,open
+HF-01,A05,98,60,8,"$5,000",projects/HF-01/results/budget.csv,8,capital_usd,one option or grid setting,one upfront capital payment at year zero,5000,0,5000,keyed,open
+HF-01,A05,98,60,9,"$24,150",projects/HF-01/results/decisions.csv,3,net_5y_usd,"one option, years 0–5",sum undiscounted incremental net including capital,24150.0000,0,24150,keyed,open
+HF-01,A05,98,60,10,"$51,150",projects/HF-01/results/decisions.csv,4,net_5y_usd,"one option, years 0–5",sum undiscounted incremental net including capital,51150.0000,0,51150,keyed,open
+HF-01,A05,99,64,1,55%,projects/HF-01/results/decisions.csv,3,conversion,one option or grid setting,rebuild conversion from declared controls times 100,55.00,0,55,keyed,open
+HF-01,A05,99,64,2,"$18,610.60",projects/HF-01/results/decisions.csv,3,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",18610.5950856749135244206742193692075685689,2,18610.60,keyed,open
+HF-01,A05,99,64,3,"$30,859.08",projects/HF-01/results/decisions.csv,4,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",30859.0818395529395575672589879633241195553,2,30859.08,keyed,open
+HF-01,A05,100,65,1,"−$18,250.05",projects/HF-01/results/decisions.csv,6,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",-18250.0549080446345474805838543170210531033,2,-18250.05,keyed,open
+HF-01,A05,100,65,2,"−$6,001.57",projects/HF-01/results/decisions.csv,7,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",-6001.5681541666085143339990857229045021169,2,-6001.57,keyed,open
+HF-01,A05,101,66,1,35%,projects/HF-01/results/decisions.csv,9,conversion,one option or grid setting,rebuild conversion from declared controls times 100,35.00,0,35,keyed,open
+HF-01,A05,101,66,2,"−$38,591.01",projects/HF-01/results/decisions.csv,9,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",-38591.0118285517424764960513953988894985703,2,-38591.01,keyed,open
+HF-01,A05,101,66,3,"−$26,342.53",projects/HF-01/results/decisions.csv,10,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",-26342.5250746737164433494666268047729475839,2,-26342.53,keyed,open
+HF-01,A05,102,67,1,75%,projects/HF-01/results/decisions.csv,12,conversion,one option or grid setting,rebuild conversion from declared controls times 100,75.00,0,75,keyed,open
+HF-01,A05,102,67,2,"$62,303.82",projects/HF-01/results/decisions.csv,12,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",62303.8191269021015885748173220985475138837,2,62303.82,keyed,open
+HF-01,A05,102,67,3,"$74,552.31",projects/HF-01/results/decisions.csv,13,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",74552.3058807801276217214020906926640648700,2,74552.31,keyed,open
+HF-01,A05,103,68,1,"−$138,693.82",projects/HF-01/results/decisions.csv,15,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",-138693.823928448390478100321221243059366063,2,-138693.82,keyed,open
+HF-01,A05,103,68,2,"−$126,445.34",projects/HF-01/results/decisions.csv,16,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",-126445.337174570364444953736452648942815077,2,-126445.34,keyed,open
+HF-01,A05,104,69,1,"$90,000",projects/HF-01/results/decisions.csv,18,capital_limit,one option or grid setting,rebuild capital_limit from declared controls,90000,0,90000,keyed,open
+HF-01,A05,104,69,2,"$18,610.60",projects/HF-01/results/decisions.csv,18,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",18610.5950856749135244206742193692075685689,2,18610.60,keyed,open
+HF-01,A05,104,69,3,"$30,859.08",projects/HF-01/results/decisions.csv,19,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",30859.0818395529395575672589879633241195553,2,30859.08,keyed,open
+HF-01,A05,105,70,1,"$30,000",projects/HF-01/results/decisions.csv,21,annual_operating_limit,one option or grid setting,rebuild annual_operating_limit from declared controls,30000,0,30000,keyed,open
+HF-01,A05,105,70,2,"$18,610.60",projects/HF-01/results/decisions.csv,21,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",18610.5950856749135244206742193692075685689,2,18610.60,keyed,open
+HF-01,A05,105,70,3,"$30,859.08",projects/HF-01/results/decisions.csv,22,npv_usd,"one option, years 0–5","sum of year net/(1.05^year), years 0 to 5",30859.0818395529395575672589879633241195553,2,30859.08,keyed,open
+HF-01,A05,106,72,1,75%,projects/HF-01/results/decisions.csv,12,conversion,one option or grid setting,rebuild conversion from declared controls times 100,75.00,0,75,keyed,open
+HF-01,A05,106,72,2,"$50,000",projects/HF-01/results/budget.csv,64,savings_usd,one option or grid setting,"min(converted released hours, overtime limit) times USD per hour",50000,0,50000,keyed,open
+HF-01,A05,106,72,3,"1,080",projects/HF-01/results/budget.csv,64,hours_released,one year,released hours x 75% without cap,1080.0000,0,1080,derived,open
+HF-01,A05,106,72,4,"1,000",projects/HF-01/results/budget.csv,64,overtime_hours_avoided,one option or grid setting,rebuild overtime_hours_avoided from declared controls,1000,0,1000,keyed,open
+HF-01,A05,107,78,1,"$70,000",projects/HF-01/results/switches.csv,2,capital_limit,one option or grid setting,rebuild capital_limit from declared controls,70000,0,70000,keyed,open
+HF-01,A05,107,78,2,"$30,000",projects/HF-01/results/switches.csv,2,annual_operating_limit,one option or grid setting,rebuild annual_operating_limit from declared controls,30000,0,30000,keyed,open
+HF-01,A05,108,79,1,"$70,000",projects/HF-01/results/switches.csv,3,capital_limit,one option or grid setting,rebuild capital_limit from declared controls,70000,0,70000,keyed,open
+HF-01,A05,108,79,2,"$35,000",projects/HF-01/results/switches.csv,3,annual_operating_limit,one option or grid setting,rebuild annual_operating_limit from declared controls,35000,0,35000,keyed,open
+HF-01,A05,108,79,3,48.493%,projects/HF-01/results/switches.csv,3,break_even_pct,"one option, years 0–5",100 times zero NPV conversion by linear segments capped at overtime limit,48.4929817221459007673837630235521246429092,3,48.493,keyed,open
+HF-01,A05,108,79,4,50%,projects/HF-01/results/switches.csv,3,first_positive_grid_pct,one option or grid setting,minimum conversion grid point winning against manual subject to both budgets,50,0,50,keyed,open
+HF-01,A05,108,79,5,63.334%,projects/HF-01/results/switches.csv,9,break_even_pct,"one option, years 0–5",100 times zero NPV conversion by linear segments capped at overtime limit,63.3337895194263996569212235380619369896313,3,63.334,keyed,open
+HF-01,A05,108,79,6,65%,projects/HF-01/results/switches.csv,9,first_positive_grid_pct,one option or grid setting,minimum conversion grid point winning against manual subject to both budgets,65,0,65,keyed,open
+HF-01,A05,109,80,1,"$88,000",projects/HF-01/results/switches.csv,4,capital_limit,one option or grid setting,rebuild capital_limit from declared controls,88000,0,88000,keyed,open
+HF-01,A05,109,80,2,"$90,000",projects/HF-01/results/switches.csv,6,capital_limit,one option or grid setting,rebuild capital_limit from declared controls,90000,0,90000,keyed,open
+HF-01,A05,109,80,3,44.210%,projects/HF-01/results/switches.csv,4,break_even_pct,"one option, years 0–5",100 times zero NPV conversion by linear segments capped at overtime limit,44.2104143557274949945881539342532829568926,3,44.210,keyed,open
+HF-01,A05,109,80,4,45%,projects/HF-01/results/switches.csv,4,first_positive_grid_pct,one option or grid setting,minimum conversion grid point winning against manual subject to both budgets,45,0,45,keyed,open
+HF-01,A05,109,80,5,57.741%,projects/HF-01/results/switches.csv,10,break_even_pct,"one option, years 0–5",100 times zero NPV conversion by linear segments capped at overtime limit,57.7405838522310379066604119975377132006110,3,57.741,keyed,open
+HF-01,A05,109,80,6,60%,projects/HF-01/results/switches.csv,10,first_positive_grid_pct,one option or grid setting,minimum conversion grid point winning against manual subject to both budgets,60,0,60,keyed,open
+HF-01,A05,110,82,1,149,projects/HF-01/results/grid.csv,2-253,preferred,252 unweighted settings,count manual,149,0,149,derived,open
+HF-01,A05,110,82,2,84,projects/HF-01/results/grid.csv,2-253,preferred,252 unweighted settings,count purchase,84,0,84,derived,open
+HF-01,A05,110,82,3,19,projects/HF-01/results/grid.csv,2-253,preferred,252 unweighted settings,count subscribe,19,0,19,derived,open
+HF-01,A05,110,82,4,149,projects/HF-01/results/grid.csv,2-253,preferred,252 unweighted settings,count manual,149,0,149,derived,open
+HF-01,A05,110,82,5,23,projects/HF-01/results/grid.csv,2-253,manual_positive,252 unweighted settings,manual chosen despite a positive NPV investment,23,0,23,derived,open
+HF-01,A05,110,82,6,67,projects/HF-01/results/grid.csv,2-253,preferred,126 per uptake,count manual under expected,67,0,67,derived,open
+HF-01,A05,110,82,7,82,projects/HF-01/results/grid.csv,2-253,preferred,126 per uptake,count manual under slow,82,0,82,derived,open
+HF-01,A05,110,82,8,126,projects/HF-01/results/grid.csv,2-253,uptake,252 unweighted settings,count per uptake,126,0,126,derived,open
+HF-01,A05,111,86,1,"$12,248.48",projects/HF-01/results/decisions.csv,3 4,npv_usd,two base options,purchase less subscription before display rounding,12248.4867538780260331465847685941165509864,2,12248.49,difference,open
+HF-01,A05,111,86,2,"$83,000",projects/HF-01/results/budget.csv,8 14,capital_usd,two options,purchase less subscription,83000,0,83000,derived,open
+HF-01,A05,111,86,3,"$22,000",projects/HF-01/results/budget.csv,10 16,operating_usd,two options,subscription less purchase,22000,0,22000,derived,open
+HF-01,A05,112,88,1,6.5,projects/HF-01/results/decisions.csv,3,break_even_pct,percentage points,base conversion percent minus subscription threshold,6.5070182778540992326162369764478753570908,1,6.5,derived,open
+HF-01,A05,113,90,1,252,projects/HF-01/results/grid.csv,2-253,row_count,2 uptake x 3 capital x 2 operating x 21 conversion,count all unique keyed data rows,252,0,252,derived,open
+HF-01,A05,114,94,1,3.9,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+HF-01,A05,115,96,1,"12,",,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+HF-01,A05,116,100,1,1,,,,,references,,,,reference_review,open
+HF-01,A05,116,100,2,35673158,,,,,references,,,,reference_review,open
+HF-01,A05,116,100,3,"2022,",,,,,references,,,,reference_review,open
+HF-01,A05,116,100,4,"290,",,,,,references,,,,reference_review,open
+HF-01,A05,116,100,5,942,,,,,references,,,,reference_review,open
+HF-01,A05,116,100,6,946,,,,,references,,,,reference_review,open
+HF-01,A05,116,100,7,10.3233,,,,,references,,,,reference_review,open
+HF-01,A05,116,100,8,220219,,,,,references,,,,reference_review,open
+HF-01,A05,117,101,1,2,,,,,references,,,,reference_review,open
+HF-01,A05,117,101,2,"2014,",,,,,references,,,,reference_review,open
+HF-01,A05,117,101,3,17,,,,,references,,,,reference_review,open
+HF-01,A05,117,101,4,1,,,,,references,,,,reference_review,open
+HF-01,A05,117,101,5,5,,,,,references,,,,reference_review,open
+HF-01,A05,117,101,6,14,,,,,references,,,,reference_review,open
+HF-01,A05,117,101,7,10.1016,,,,,references,,,,reference_review,open
+HF-01,A05,117,101,8,2013.08,,,,,references,,,,reference_review,open
+HF-01,A05,117,101,9,2291,,,,,references,,,,reference_review,open
+HF-01,A05,118,102,1,3,,,,,references,,,,reference_review,open
+HF-01,A05,118,102,2,-2,,,,,references,,,,reference_review,open
+HF-01,A05,118,102,3,-2026,,,,,references,,,,reference_review,open
+HF-01,A05,118,102,4,2026,,,,,references,,,,reference_review,open
+HF-01,A05,118,102,5,6,,,,,references,,,,reference_review,open
+SC-01,G01,309,1,1,01,,,,,heading,,,,identifier_or_context_review,open
+SC-01,G01,310,9,1,100,projects/SC-01/inputs.json,,runs,one fictional input,read named parameter,100,0,100,input,open
+SC-01,G01,310,9,2,60,projects/SC-01/inputs.json,,days,one fictional input,read named parameter,60,0,60,input,open
+SC-01,G01,310,9,3,98%,projects/SC-01/results/decisions.csv,9,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,98,0,98,keyed,open
+SC-01,G01,310,9,4,"$12,000",projects/SC-01/results/decisions.csv,9,budget_usd,one policy or path control,rebuild budget_usd from declared controls,12000,0,12000,keyed,open
+SC-01,G01,310,9,5,90,projects/SC-01/results/decisions.csv,9,lowest_holding,eligible policies by cap and shock,parse chosen policy trigger,90,0,90,derived,open
+SC-01,G01,310,9,6,98.94%,projects/SC-01/results/policies.csv,29,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,98.9381911090096143476926395075861268032087,2,98.94,keyed,open
+SC-01,G01,310,9,7,$120.57,projects/SC-01/results/policies.csv,29,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,120.5744,2,120.57,keyed,open
+SC-01,G01,310,9,8,110,projects/SC-01/results/decisions.csv,9,fewest_shortages,eligible policies by cap and shock,parse chosen policy trigger,110,0,110,derived,open
+SC-01,G01,310,9,9,0.60,projects/SC-01/results/paired.csv,21,split_minus_single,100 matched split–single pairs,mean of within-run split minus single shortage days,0.6,2,0.60,keyed,open
+SC-01,G01,310,9,10,110,projects/SC-01/results/paired.csv,21,point,one policy or path control,rebuild point from declared controls,110,0,110,keyed,open
+SC-01,G01,310,9,11,98%,projects/SC-01/results/decisions.csv,3,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,98,0,98,keyed,open
+SC-01,G01,310,9,12,"$11,000",projects/SC-01/results/decisions.csv,3,budget_usd,one policy or path control,rebuild budget_usd from declared controls,11000,0,11000,keyed,open
+SC-01,G01,311,15,1,1,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+SC-01,G01,311,15,2,2,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+SC-01,G01,311,15,3,3,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+SC-01,G01,312,21,1,100,projects/SC-01/inputs.json,,initial_units,one fictional input,read named parameter,100,0,100,input,open
+SC-01,G01,312,21,2,12,projects/SC-01/inputs.json,,demand_low,one fictional input,read named parameter,12,0,12,input,open
+SC-01,G01,312,21,3,28,projects/SC-01/inputs.json,,demand_high,one fictional input,read named parameter,28,0,28,input,open
+SC-01,G01,312,21,4,60,projects/SC-01/inputs.json,,days,one fictional input,read named parameter,60,0,60,input,open
+SC-01,G01,312,21,5,"30,",projects/SC-01/results/policies.csv,2,point,one policy or path control,rebuild point from declared controls,30,0,30,keyed,open
+SC-01,G01,312,21,6,"50,",projects/SC-01/results/policies.csv,4,point,one policy or path control,rebuild point from declared controls,50,0,50,keyed,open
+SC-01,G01,312,21,7,"70,",projects/SC-01/results/policies.csv,6,point,one policy or path control,rebuild point from declared controls,70,0,70,keyed,open
+SC-01,G01,312,21,8,90,projects/SC-01/results/policies.csv,8,point,one policy or path control,rebuild point from declared controls,90,0,90,keyed,open
+SC-01,G01,312,21,9,110,projects/SC-01/results/policies.csv,10,point,one policy or path control,rebuild point from declared controls,110,0,110,keyed,open
+SC-01,G01,312,21,10,40,projects/SC-01/inputs.json,,lot,one fictional input,read named parameter,40,0,40,input,open
+SC-01,G01,312,21,11,$400,projects/SC-01/inputs.json,,lot price,one whole order,all A,400,0,400,derived,open
+SC-01,G01,312,21,12,$420,projects/SC-01/inputs.json,,lot price,one whole order,equal split,420,0,420,derived,open
+SC-01,G01,312,21,13,20,projects/SC-01/inputs.json,,lot,one split leg,lot / 2,20,0,20,derived,open
+SC-01,G01,312,21,14,$10,projects/SC-01/inputs.json,,supplier_a_usd,one fictional input,read named parameter,10,0,10,input,open
+SC-01,G01,312,21,15,20,projects/SC-01/inputs.json,,lot,one split leg,lot / 2,20,0,20,derived,open
+SC-01,G01,312,21,16,$11,projects/SC-01/inputs.json,,supplier_b_usd,one fictional input,read named parameter,11,0,11,input,open
+SC-01,G01,313,23,1,"$11,000,",projects/SC-01/results/decisions.csv,2,budget_usd,one policy or path control,rebuild budget_usd from declared controls,11000,0,11000,keyed,open
+SC-01,G01,313,23,2,"$12,000",projects/SC-01/results/decisions.csv,8,budget_usd,one policy or path control,rebuild budget_usd from declared controls,12000,0,12000,keyed,open
+SC-01,G01,313,23,3,"$13,000",projects/SC-01/results/decisions.csv,14,budget_usd,one policy or path control,rebuild budget_usd from declared controls,13000,0,13000,keyed,open
+SC-01,G01,314,29,1,25%,projects/SC-01/inputs.json,,delay_probability,one fictional input,read named parameter x 100,25.00,0,25,input,open
+SC-01,G01,315,33,1,1,projects/SC-01/results/trials.csv,2,run,one policy or path control,rebuild run from declared controls,1,0,1,keyed,open
+SC-01,G01,315,33,2,"100,",projects/SC-01/inputs.json,,runs,one fictional input,read named parameter,100,0,100,input,open
+SC-01,G01,315,33,3,"34,001",projects/SC-01/inputs.json,,seed,one fictional input,read named parameter,34001,0,34001,input,open
+SC-01,G01,316,35,1,100,projects/SC-01/run.py,90,percentage scale,one design constant,"protocol setting only, no empirical verification",100,0,100,protocol,open
+SC-01,G01,316,35,2,100,projects/SC-01/inputs.json,,runs,one fictional input,read named parameter,100,0,100,input,open
+SC-01,G01,316,35,3,"$12,000",projects/SC-01/results/decisions.csv,9,budget_usd,one policy or path control,rebuild budget_usd from declared controls,12000,0,12000,keyed,open
+SC-01,G01,316,35,4,98%,projects/SC-01/results/decisions.csv,9,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,98,0,98,keyed,open
+SC-01,G01,316,35,5,95%,projects/SC-01/results/decisions.csv,8,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,95,0,95,keyed,open
+SC-01,G01,316,35,6,99%,projects/SC-01/results/decisions.csv,10,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,99,0,99,keyed,open
+SC-01,G01,317,37,1,100,projects/SC-01/inputs.json,,runs,one fictional input,read named parameter,100,0,100,input,open
+SC-01,G01,317,37,2,1.96,projects/SC-01/run.py,103,normal multiplier,one design constant,"protocol setting only, no empirical verification",1.96,2,1.96,protocol,open
+SC-01,G01,318,41,1,60,projects/SC-01/results/policies.csv,2-61,row_count,3 caps x 2 shocks x 5 points x 2 sources,count all unique keyed data rows,60,0,60,derived,open
+SC-01,G01,318,41,2,"6,000",projects/SC-01/results/trials.csv,2-6001,row_count,60 policies x 100 paired runs,count all unique keyed data rows,6000,0,6000,derived,open
+SC-01,G01,318,41,3,"120,549",projects/SC-01/results/trials.csv,2-101,demand,100 reused demand paths,sum demand once per run,120549,0,120549,derived,open
+SC-01,G01,318,41,4,100,projects/SC-01/inputs.json,,runs,one fictional input,read named parameter,100,0,100,input,open
+SC-01,G01,318,41,5,"$12,000",projects/SC-01/results/decisions.csv,9,budget_usd,one policy or path control,rebuild budget_usd from declared controls,12000,0,12000,keyed,open
+SC-01,G01,318,41,6,98%,projects/SC-01/results/decisions.csv,9,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,98,0,98,keyed,open
+SC-01,G01,319,45,1,90,projects/SC-01/results/policies.csv,28,point,one policy or path control,rebuild point from declared controls,90,0,90,keyed,open
+SC-01,G01,319,45,2,97.89%,projects/SC-01/results/policies.csv,28,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,97.8913139055487809936208512720968236982472,2,97.89,keyed,open
+SC-01,G01,319,45,3,2.08,projects/SC-01/results/policies.csv,28,mean_shortage_days,100 simulated paths per policy,total days with any lost demand divided by runs,2.08,2,2.08,keyed,open
+SC-01,G01,319,45,4,$126.62,projects/SC-01/results/policies.csv,28,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,126.6232,2,126.62,keyed,open
+SC-01,G01,320,46,1,90,projects/SC-01/results/policies.csv,29,point,one policy or path control,rebuild point from declared controls,90,0,90,keyed,open
+SC-01,G01,320,46,2,98.94%,projects/SC-01/results/policies.csv,29,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,98.9381911090096143476926395075861268032087,2,98.94,keyed,open
+SC-01,G01,320,46,3,1.34,projects/SC-01/results/policies.csv,29,mean_shortage_days,100 simulated paths per policy,total days with any lost demand divided by runs,1.34,2,1.34,keyed,open
+SC-01,G01,320,46,4,$120.57,projects/SC-01/results/policies.csv,29,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,120.5744,2,120.57,keyed,open
+SC-01,G01,321,47,1,110,projects/SC-01/results/policies.csv,30,point,one policy or path control,rebuild point from declared controls,110,0,110,keyed,open
+SC-01,G01,321,47,2,99.48%,projects/SC-01/results/policies.csv,30,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,99.4757318600734970841732407568706501090843,2,99.48,keyed,open
+SC-01,G01,321,47,3,0.76,projects/SC-01/results/policies.csv,30,mean_shortage_days,100 simulated paths per policy,total days with any lost demand divided by runs,0.76,2,0.76,keyed,open
+SC-01,G01,321,47,4,$168.03,projects/SC-01/results/policies.csv,30,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,168.0296,2,168.03,keyed,open
+SC-01,G01,322,48,1,110,projects/SC-01/results/policies.csv,31,point,one policy or path control,rebuild point from declared controls,110,0,110,keyed,open
+SC-01,G01,322,48,2,99.23%,projects/SC-01/results/policies.csv,31,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,99.2285294776397979244954333922305452554563,2,99.23,keyed,open
+SC-01,G01,322,48,3,0.72,projects/SC-01/results/policies.csv,31,mean_shortage_days,100 simulated paths per policy,total days with any lost demand divided by runs,0.72,2,0.72,keyed,open
+SC-01,G01,322,48,4,$160.99,projects/SC-01/results/policies.csv,31,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,160.9928,2,160.99,keyed,open
+SC-01,G01,323,49,1,90,projects/SC-01/results/policies.csv,38,point,one policy or path control,rebuild point from declared controls,90,0,90,keyed,open
+SC-01,G01,323,49,2,97.89%,projects/SC-01/results/policies.csv,38,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,97.8913139055487809936208512720968236982472,2,97.89,keyed,open
+SC-01,G01,323,49,3,2.08,projects/SC-01/results/policies.csv,38,mean_shortage_days,100 simulated paths per policy,total days with any lost demand divided by runs,2.08,2,2.08,keyed,open
+SC-01,G01,323,49,4,$126.62,projects/SC-01/results/policies.csv,38,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,126.6232,2,126.62,keyed,open
+SC-01,G01,324,50,1,90,projects/SC-01/results/policies.csv,39,point,one policy or path control,rebuild point from declared controls,90,0,90,keyed,open
+SC-01,G01,324,50,2,97.58%,projects/SC-01/results/policies.csv,39,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,97.5843847729968726410007548797584384772997,2,97.58,keyed,open
+SC-01,G01,324,50,3,2.43,projects/SC-01/results/policies.csv,39,mean_shortage_days,100 simulated paths per policy,total days with any lost demand divided by runs,2.43,2,2.43,keyed,open
+SC-01,G01,324,50,4,$124.62,projects/SC-01/results/policies.csv,39,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,124.6184,2,124.62,keyed,open
+SC-01,G01,325,51,1,110,projects/SC-01/results/policies.csv,40,point,one policy or path control,rebuild point from declared controls,110,0,110,keyed,open
+SC-01,G01,325,51,2,99.48%,projects/SC-01/results/policies.csv,40,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,99.4757318600734970841732407568706501090843,2,99.48,keyed,open
+SC-01,G01,325,51,3,0.76,projects/SC-01/results/policies.csv,40,mean_shortage_days,100 simulated paths per policy,total days with any lost demand divided by runs,0.76,2,0.76,keyed,open
+SC-01,G01,325,51,4,$168.03,projects/SC-01/results/policies.csv,40,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,168.0296,2,168.03,keyed,open
+SC-01,G01,326,52,1,110,projects/SC-01/results/policies.csv,41,point,one policy or path control,rebuild point from declared controls,110,0,110,keyed,open
+SC-01,G01,326,52,2,98.88%,projects/SC-01/results/policies.csv,41,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,98.8759757443031464383777551037337514205842,2,98.88,keyed,open
+SC-01,G01,326,52,3,1.36,projects/SC-01/results/policies.csv,41,mean_shortage_days,100 simulated paths per policy,total days with any lost demand divided by runs,1.36,2,1.36,keyed,open
+SC-01,G01,326,52,4,$162.93,projects/SC-01/results/policies.csv,41,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,162.93,2,162.93,keyed,open
+SC-01,G01,327,56,1,90,projects/SC-01/results/decisions.csv,9,lowest_holding,eligible policies by cap and shock,parse chosen policy trigger,90,0,90,derived,open
+SC-01,G01,327,56,2,0.74,projects/SC-01/results/paired.csv,15,split_minus_single,100 matched split–single pairs,mean of within-run split minus single shortage days times -1,0.74,2,0.74,keyed,open
+SC-01,G01,327,56,3,−1.124,projects/SC-01/results/paired.csv,15,low,100 matched split–single pairs,paired mean minus 1.96 times paired sample SD / sqrt(100),-1.12361496689816838829499919601135475448340,3,-1.124,keyed,open
+SC-01,G01,327,56,4,−0.356,projects/SC-01/results/paired.csv,15,high,100 matched split–single pairs,paired mean plus 1.96 times paired sample SD / sqrt(100),-0.356385033101831611705000803988645245516600,3,-0.356,keyed,open
+SC-01,G01,327,56,5,110,projects/SC-01/results/decisions.csv,9,fewest_shortages,eligible policies by cap and shock,parse chosen policy trigger,110,0,110,derived,open
+SC-01,G01,327,56,6,110,projects/SC-01/results/paired.csv,16,point,one policy or path control,rebuild point from declared controls,110,0,110,keyed,open
+SC-01,G01,327,56,7,−0.04,projects/SC-01/results/paired.csv,16,split_minus_single,100 matched split–single pairs,mean of within-run split minus single shortage days,-0.04,2,-0.04,keyed,open
+SC-01,G01,327,56,8,−0.294,projects/SC-01/results/paired.csv,16,low,100 matched split–single pairs,paired mean minus 1.96 times paired sample SD / sqrt(100),-0.293678183149557829808010167254270485607299,3,-0.294,keyed,open
+SC-01,G01,327,56,9,0.214,projects/SC-01/results/paired.csv,16,high,100 matched split–single pairs,paired mean plus 1.96 times paired sample SD / sqrt(100),0.213678183149557829808010167254270485607299,3,0.214,keyed,open
+SC-01,G01,327,56,10,100,projects/SC-01/inputs.json,,runs,one fictional input,read named parameter,100,0,100,input,open
+SC-01,G01,327,56,11,"35,",projects/SC-01/results/paired.csv,16,split_wins,100 matched split–single pairs,rebuild split_wins from declared controls,35,0,35,keyed,open
+SC-01,G01,327,56,12,38,projects/SC-01/results/paired.csv,16,ties,100 matched split–single pairs,rebuild ties from declared controls,38,0,38,keyed,open
+SC-01,G01,327,56,13,27,projects/SC-01/results/paired.csv,16,single_wins,100 matched split–single pairs,rebuild single_wins from declared controls,27,0,27,keyed,open
+SC-01,G01,327,56,14,9.30,projects/SC-01/results/policies.csv,31,mean_lost,100 simulated paths per policy,sum of lost units divided by runs,9.3,2,9.30,keyed,open
+SC-01,G01,327,56,15,6.32,projects/SC-01/results/policies.csv,30,mean_lost,100 simulated paths per policy,sum of lost units divided by runs,6.32,2,6.32,keyed,open
+SC-01,G01,328,58,1,110,projects/SC-01/results/decisions.csv,12,lowest_holding,eligible policies by cap and shock,parse chosen policy trigger,110,0,110,derived,open
+SC-01,G01,328,58,2,110,projects/SC-01/results/decisions.csv,12,fewest_shortages,eligible policies by cap and shock,parse chosen policy trigger,110,0,110,derived,open
+SC-01,G01,328,58,3,0.60,projects/SC-01/results/paired.csv,21,split_minus_single,100 matched split–single pairs,mean of within-run split minus single shortage days,0.6,2,0.60,keyed,open
+SC-01,G01,328,58,4,0.417,projects/SC-01/results/paired.csv,21,low,100 matched split–single pairs,paired mean minus 1.96 times paired sample SD / sqrt(100),0.417321389463695702558922538074635388348575,3,0.417,keyed,open
+SC-01,G01,328,58,5,0.783,projects/SC-01/results/paired.csv,21,high,100 matched split–single pairs,paired mean plus 1.96 times paired sample SD / sqrt(100),0.782678610536304297441077461925364611651425,3,0.783,keyed,open
+SC-01,G01,328,58,6,63,projects/SC-01/results/paired.csv,21,ties,100 matched split–single pairs,rebuild ties from declared controls,63,0,63,keyed,open
+SC-01,G01,328,58,7,37,projects/SC-01/results/paired.csv,21,single_wins,100 matched split–single pairs,rebuild single_wins from declared controls,37,0,37,keyed,open
+SC-01,G01,328,58,8,13.55,projects/SC-01/results/policies.csv,41,mean_lost,100 simulated paths per policy,sum of lost units divided by runs,13.55,2,13.55,keyed,open
+SC-01,G01,328,58,9,3.11,projects/SC-01/results/policies.csv,41,mean_blocked_days,100 simulated paths per policy,sum unaffordable triggered order days divided by runs,3.11,2,3.11,keyed,open
+SC-01,G01,328,58,10,0.35,projects/SC-01/results/policies.csv,40,mean_blocked_days,100 simulated paths per policy,sum unaffordable triggered order days divided by runs,0.35,2,0.35,keyed,open
+SC-01,G01,329,62,1,"$11,000",projects/SC-01/results/decisions.csv,3,budget_usd,one policy or path control,rebuild budget_usd from declared controls,11000,0,11000,keyed,open
+SC-01,G01,329,62,2,98%,projects/SC-01/results/decisions.csv,3,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,98,0,98,keyed,open
+SC-01,G01,329,62,3,99%,projects/SC-01/results/decisions.csv,4,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,99,0,99,keyed,open
+SC-01,G01,329,62,4,"$12,000",projects/SC-01/results/decisions.csv,9,budget_usd,one policy or path control,rebuild budget_usd from declared controls,12000,0,12000,keyed,open
+SC-01,G01,329,62,5,95%,projects/SC-01/results/decisions.csv,8,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,95,0,95,keyed,open
+SC-01,G01,329,62,6,70,projects/SC-01/results/decisions.csv,8,lowest_holding,eligible policies by cap and shock,parse chosen policy trigger,70,0,70,derived,open
+SC-01,G01,329,62,7,90,projects/SC-01/results/decisions.csv,11,lowest_holding,eligible policies by cap and shock,parse chosen policy trigger,90,0,90,derived,open
+SC-01,G01,329,62,8,99%,projects/SC-01/results/decisions.csv,10,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,99,0,99,keyed,open
+SC-01,G01,329,62,9,110,projects/SC-01/results/decisions.csv,10,lowest_holding,eligible policies by cap and shock,parse chosen policy trigger,110,0,110,derived,open
+SC-01,G01,329,62,10,"110,",projects/SC-01/results/decisions.csv,13,lowest_holding,eligible policies by cap and shock,parse chosen policy trigger,110,0,110,derived,open
+SC-01,G01,330,64,1,"$13,000",projects/SC-01/results/policies.csv,61,budget_usd,one policy or path control,rebuild budget_usd from declared controls,13000,0,13000,keyed,open
+SC-01,G01,330,64,2,110,projects/SC-01/results/policies.csv,61,point,one policy or path control,rebuild point from declared controls,110,0,110,keyed,open
+SC-01,G01,330,64,3,99.48%,projects/SC-01/results/policies.csv,61,fill_pct,120549 requested units over 100 shared demand paths,100 times total served divided by total requested across paths,99.4757318600734970841732407568706501090843,2,99.48,keyed,open
+SC-01,G01,330,64,4,0.76,projects/SC-01/results/policies.csv,61,mean_shortage_days,100 simulated paths per policy,total days with any lost demand divided by runs,0.76,2,0.76,keyed,open
+SC-01,G01,330,64,5,$168.03,projects/SC-01/results/policies.csv,61,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,168.0296,2,168.03,keyed,open
+SC-01,G01,330,64,6,$168.53,projects/SC-01/results/policies.csv,60,mean_holding_usd,100 simulated paths per policy,sum closing unit-days times 0.04 USD divided by runs,168.5256,2,168.53,keyed,open
+SC-01,G01,330,64,7,"$12,402.60",projects/SC-01/results/policies.csv,61,mean_committed_usd,100 simulated paths per policy,sum ordered lot costs divided by runs,12402.6,2,12402.60,keyed,open
+SC-01,G01,330,64,8,"$11,916.00",projects/SC-01/results/policies.csv,60,mean_committed_usd,100 simulated paths per policy,sum ordered lot costs divided by runs,11916,2,11916.00,keyed,open
+SC-01,G01,331,68,1,"$12,000",projects/SC-01/results/decisions.csv,9,budget_usd,one policy or path control,rebuild budget_usd from declared controls,12000,0,12000,keyed,open
+SC-01,G01,331,68,2,28,projects/SC-01/inputs.json,,maximum lots,one USD 12000 cap,floor cap / split lot price,28,0,28,derived,open
+SC-01,G01,331,68,3,30,projects/SC-01/inputs.json,,maximum lots,one USD 12000 cap,floor cap / single lot price,30,0,30,derived,open
+SC-01,G01,332,70,1,98%,projects/SC-01/results/decisions.csv,9,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,98,0,98,keyed,open
+SC-01,G01,332,70,2,110,projects/SC-01/results/paired.csv,16,point,one policy or path control,rebuild point from declared controls,110,0,110,keyed,open
+SC-01,G01,333,76,1,98%,projects/SC-01/results/decisions.csv,9,minimum_fill_pct,one policy or path control,rebuild minimum_fill_pct from declared controls,98,0,98,keyed,open
+SC-01,G01,333,76,2,"$12,000,",projects/SC-01/results/decisions.csv,9,budget_usd,one policy or path control,rebuild budget_usd from declared controls,12000,0,12000,keyed,open
+SC-01,G01,333,76,3,90,projects/SC-01/results/decisions.csv,9,lowest_holding,eligible policies by cap and shock,parse chosen policy trigger,90,0,90,derived,open
+SC-01,G01,333,76,4,110,projects/SC-01/results/decisions.csv,12,lowest_holding,eligible policies by cap and shock,parse chosen policy trigger,110,0,110,derived,open
+SC-01,G01,333,76,5,110,projects/SC-01/results/decisions.csv,12,fewest_shortages,eligible policies by cap and shock,parse chosen policy trigger,110,0,110,derived,open
+SC-01,G01,334,84,1,1,,,,,references,,,,reference_review,open
+SC-01,G01,334,84,2,39989918,,,,,references,,,,reference_review,open
+SC-01,G01,334,84,3,2025,,,,,references,,,,reference_review,open
+SC-01,G01,334,84,4,10.1080,,,,,references,,,,reference_review,open
+SC-01,G01,334,84,5,20476965.2024,,,,,references,,,,reference_review,open
+SC-01,G01,334,84,6,2325991,,,,,references,,,,reference_review,open
+SC-01,G01,335,85,1,2,,,,,references,,,,reference_review,open
+SC-01,G01,335,85,2,18581824,,,,,references,,,,reference_review,open
+SC-01,G01,335,85,3,2008,,,,,references,,,,reference_review,open
+SC-01,G01,335,85,4,10.1007,,,,,references,,,,reference_review,open
+SC-01,G01,335,85,5,10729,,,,,references,,,,reference_review,open
+SC-01,G01,335,85,6,-008,,,,,references,,,,reference_review,open
+SC-01,G01,335,85,7,-9066,,,,,references,,,,reference_review,open
+SC-01,G01,335,85,8,-7,,,,,references,,,,reference_review,open
+SC-01,G01,336,86,1,3,,,,,references,,,,reference_review,open
+SC-01,G01,336,86,2,10.1287,,,,,references,,,,reference_review,open
+SC-01,G01,336,86,3,1060.0515,,,,,references,,,,reference_review,open
+SC-01,G01,336,86,4,2006,,,,,references,,,,reference_review,open
+VC-01,G04,363,1,1,04,,,,,heading,,,,identifier_or_context_review,open
+VC-01,G04,364,11,1,"1,200",projects/VC-01/months.csv,2-13,visits,12 months,sum visits,1200,0,1200,derived,open
+VC-01,G04,364,11,2,"12,000",projects/VC-01/months.csv,2-13,members,12 months,sum members,12000,0,12000,derived,open
+VC-01,G04,365,13,1,"$6,000",projects/VC-01/results/summary.csv,2,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,6000,0,6000,keyed,open
+VC-01,G04,365,13,2,50%,projects/VC-01/results/summary.csv,25,share_pct,"one payment calendar, USD or month index",rebuild share_pct from declared controls,50,0,50,keyed,open
+VC-01,G04,365,13,3,"$10,131.20",projects/VC-01/results/summary.csv,25,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,10131.2,2,10131.20,keyed,open
+VC-01,G04,365,13,4,12,projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,365,13,5,"−$3,894.40",projects/VC-01/results/summary.csv,25,close12,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 12,-3894.4,2,-3894.40,keyed,open
+VC-01,G04,365,13,6,"$20,600",projects/VC-01/results/summary.csv,2,close12,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 12,20600,0,20600,keyed,open
+VC-01,G04,365,13,7,20%,projects/VC-01/results/summary.csv,26,outside_pct,percent above base,scaled percent less 100,20,0,20,derived,open
+VC-01,G04,365,13,8,"−$1,268.80",projects/VC-01/results/summary.csv,26,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,-1268.8,2,-1268.80,keyed,open
+VC-01,G04,365,13,9,12,projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,366,21,1,1,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+VC-01,G04,366,21,2,2,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+VC-01,G04,367,29,1,"12,000",projects/VC-01/months.csv,2-13,members,12 months,sum members,12000,0,12000,derived,open
+VC-01,G04,367,29,2,"1,200",projects/VC-01/months.csv,2-13,visits,12 months,sum visits,1200,0,1200,derived,open
+VC-01,G04,368,31,1,"$6,000",projects/VC-01/run.py,46,monthly fixed USD,one design constant,"protocol setting only, no empirical verification",6000,0,6000,protocol,open
+VC-01,G04,368,31,2,$75,projects/VC-01/run.py,46,USD per visit cost,one design constant,"protocol setting only, no empirical verification",75,0,75,protocol,open
+VC-01,G04,369,35,1,$140,projects/VC-01/run.py,44,visit receipt USD,one design constant,"protocol setting only, no empirical verification",140,0,140,protocol,open
+VC-01,G04,369,35,2,$14,projects/VC-01/run.py,45,base member USD,one design constant,"protocol setting only, no empirical verification",14,0,14,protocol,open
+VC-01,G04,369,35,3,1.04,projects/VC-01/run.py,45,upper multiplier,one design constant,"protocol setting only, no empirical verification",1.04,2,1.04,protocol,open
+VC-01,G04,369,35,4,90%,projects/VC-01/run.py,45,process cutoff %,one design constant,"protocol setting only, no empirical verification",90,0,90,protocol,open
+VC-01,G04,369,35,5,0.96,projects/VC-01/run.py,45,lower multiplier,one design constant,"protocol setting only, no empirical verification",0.96,2,0.96,protocol,open
+VC-01,G04,370,37,1,12,projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,370,37,2,$10,projects/VC-01/run.py,32,member benchmark USD,one design constant,"protocol setting only, no empirical verification",10,0,10,protocol,open
+VC-01,G04,370,37,3,0%,projects/VC-01/results/summary.csv,23,share_pct,"one payment calendar, USD or month index",rebuild share_pct from declared controls,0,0,0,keyed,open
+VC-01,G04,370,37,4,50%,projects/VC-01/results/summary.csv,25,share_pct,"one payment calendar, USD or month index",rebuild share_pct from declared controls,50,0,50,keyed,open
+VC-01,G04,370,37,5,100%,projects/VC-01/results/summary.csv,29,share_pct,"one payment calendar, USD or month index",rebuild share_pct from declared controls,100,0,100,keyed,open
+VC-01,G04,370,37,6,80%,projects/VC-01/results/summary.csv,24,outside_pct,"one payment calendar, USD or month index",rebuild outside_pct from declared controls,80,0,80,keyed,open
+VC-01,G04,370,37,7,100%,projects/VC-01/results/summary.csv,25,outside_pct,"one payment calendar, USD or month index",rebuild outside_pct from declared controls,100,0,100,keyed,open
+VC-01,G04,370,37,8,120%,projects/VC-01/results/summary.csv,26,outside_pct,"one payment calendar, USD or month index",rebuild outside_pct from declared controls,120,0,120,keyed,open
+VC-01,G04,370,37,9,13,projects/VC-01/results/cash.csv,382,month,"one payment calendar, USD or month index",rebuild month from declared controls,13,0,13,keyed,open
+VC-01,G04,371,41,1,"$30,000,",projects/VC-01/run.py,7,opening USD,one design constant,"protocol setting only, no empirical verification",30000,0,30000,protocol,open
+VC-01,G04,371,41,2,13,projects/VC-01/results/cash.csv,382,month,"one payment calendar, USD or month index",rebuild month from declared controls,13,0,13,keyed,open
+VC-01,G04,371,41,3,16,projects/VC-01/results/cash.csv,385,month,"one payment calendar, USD or month index",rebuild month from declared controls,16,0,16,keyed,open
+VC-01,G04,371,41,4,12,projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,372,43,1,"12,",projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,372,43,2,16,projects/VC-01/results/cash.csv,385,month,"one payment calendar, USD or month index",rebuild month from declared controls,16,0,16,keyed,open
+VC-01,G04,373,45,1,"12,",projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,373,45,2,16,projects/VC-01/results/cash.csv,385,month,"one payment calendar, USD or month index",rebuild month from declared controls,16,0,16,keyed,open
+VC-01,G04,373,45,3,27,projects/VC-01/results/summary.csv,3-29,plan,linked settings,count linked rows,27,0,27,derived,open
+VC-01,G04,374,51,1,"$162,000",projects/VC-01/results/summary.csv,2,cost,"one payment calendar, USD or month index",rebuild cost from declared controls,162000,0,162000,keyed,open
+VC-01,G04,374,51,2,"$168,000,",projects/VC-01/results/summary.csv,2,ordinary,"one payment calendar, USD or month index",rebuild ordinary from declared controls,168000,0,168000,keyed,open
+VC-01,G04,374,51,3,"$6,000",projects/VC-01/results/summary.csv,2,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,6000,0,6000,keyed,open
+VC-01,G04,374,51,4,3.57%,projects/VC-01/results/summary.csv,2,margin_pct,annual earned revenue including adjustment,100 times margin divided by earned revenue,3.57142857142857142857142857142857142857143,2,3.57,keyed,open
+VC-01,G04,374,51,5,"$168,000",projects/VC-01/months.csv,2-13,members,12 months,members times 14,168000,0,168000,derived,open
+VC-01,G04,374,51,6,"$169,131.20",projects/VC-01/results/summary.csv,25,ordinary,"one payment calendar, USD or month index",rebuild ordinary from declared controls,169131.2,2,169131.20,keyed,open
+VC-01,G04,374,51,7,"$1,131.20",projects/VC-01/results/summary.csv,2 25,ordinary,12 months USD,linked less visit ordinary,1131.2,2,1131.20,derived,open
+VC-01,G04,375,53,1,"$114,000",projects/VC-01/months.csv,2-13,outside_dollars,12 months,sum outside_dollars,114000,0,114000,derived,open
+VC-01,G04,375,53,2,"$6,000",projects/VC-01/months.csv,2-13,members outside_dollars,12 months,10 times members less external spending,6000,0,6000,derived,open
+VC-01,G04,375,53,3,"$3,000",projects/VC-01/results/summary.csv,25,adjustment,"one payment calendar, USD or month index","share times benchmark less scaled spending, signed",3000,0,3000,keyed,open
+VC-01,G04,375,53,4,"$10,131.20",projects/VC-01/results/summary.csv,25,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,10131.2,2,10131.20,keyed,open
+VC-01,G04,375,53,5,5.89%,projects/VC-01/results/summary.csv,25,margin_pct,annual earned revenue including adjustment,100 times margin divided by earned revenue,5.88574296815452399100221226599245226896693,2,5.89,keyed,open
+VC-01,G04,375,53,6,"$172,131.20",projects/VC-01/results/summary.csv,25,revenue,"one payment calendar, USD or month index",rebuild revenue from declared controls,172131.2,2,172131.20,keyed,open
+VC-01,G04,375,53,7,"$4,131.20",projects/VC-01/results/summary.csv,2 25,margin,USD per year,linked less visit margin,4131.2,2,4131.20,derived,open
+VC-01,G04,376,57,1,50%,projects/VC-01/results/summary.csv,25,share_pct,"one payment calendar, USD or month index",rebuild share_pct from declared controls,50,0,50,keyed,open
+VC-01,G04,377,59,1,12,projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,377,59,2,12,projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,378,61,1,1,projects/VC-01/results/summary.csv,2,lag,"one payment calendar, USD or month index",rebuild lag from declared controls,1,0,1,keyed,open
+VC-01,G04,378,61,2,"6,000.00",projects/VC-01/results/summary.csv,2,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,6000,2,6000.00,keyed,open
+VC-01,G04,378,61,3,"20,600.00",projects/VC-01/results/summary.csv,2,close12,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 12,20600,2,20600.00,keyed,open
+VC-01,G04,378,61,4,"15,400.00",projects/VC-01/results/summary.csv,2,pending12,"one payment calendar, USD or month index",earned less received through month 12 including signed adjustment,15400,2,15400.00,keyed,open
+VC-01,G04,378,61,5,"16,225.00",projects/VC-01/results/summary.csv,2,low_cash,"one payment calendar, USD or month index",minimum of 16 month-end balances,16225,2,16225.00,keyed,open
+VC-01,G04,379,62,1,0,projects/VC-01/results/summary.csv,7,lag,"one payment calendar, USD or month index",rebuild lag from declared controls,0,0,0,keyed,open
+VC-01,G04,379,62,2,"10,131.20",projects/VC-01/results/summary.csv,7,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,10131.2,2,10131.20,keyed,open
+VC-01,G04,379,62,3,"37,131.20",projects/VC-01/results/summary.csv,7,close12,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 12,37131.2,2,37131.20,keyed,open
+VC-01,G04,379,62,4,"3,000.00",projects/VC-01/results/summary.csv,7,pending12,"one payment calendar, USD or month index",earned less received through month 12 including signed adjustment,3000.0,2,3000.00,keyed,open
+VC-01,G04,379,62,5,"30,421.20",projects/VC-01/results/summary.csv,7,low_cash,"one payment calendar, USD or month index",minimum of 16 month-end balances,30421.2,2,30421.20,keyed,open
+VC-01,G04,380,63,1,1,projects/VC-01/results/summary.csv,16,lag,"one payment calendar, USD or month index",rebuild lag from declared controls,1,0,1,keyed,open
+VC-01,G04,380,63,2,"10,131.20",projects/VC-01/results/summary.csv,16,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,10131.2,2,10131.20,keyed,open
+VC-01,G04,380,63,3,"23,960.00",projects/VC-01/results/summary.csv,16,close12,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 12,23960.0,2,23960.00,keyed,open
+VC-01,G04,380,63,4,"16,171.20",projects/VC-01/results/summary.csv,16,pending12,"one payment calendar, USD or month index",earned less received through month 12 including signed adjustment,16171.2,2,16171.20,keyed,open
+VC-01,G04,380,63,5,"17,250.00",projects/VC-01/results/summary.csv,16,low_cash,"one payment calendar, USD or month index",minimum of 16 month-end balances,17250,2,17250.00,keyed,open
+VC-01,G04,381,64,1,3,projects/VC-01/results/summary.csv,25,lag,"one payment calendar, USD or month index",rebuild lag from declared controls,3,0,3,keyed,open
+VC-01,G04,381,64,2,"10,131.20",projects/VC-01/results/summary.csv,25,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,10131.2,2,10131.20,keyed,open
+VC-01,G04,381,64,3,"−3,894.40",projects/VC-01/results/summary.csv,25,close12,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 12,-3894.4,2,-3894.40,keyed,open
+VC-01,G04,381,64,4,"44,025.60",projects/VC-01/results/summary.csv,25,pending12,"one payment calendar, USD or month index",earned less received through month 12 including signed adjustment,44025.6,2,44025.60,keyed,open
+VC-01,G04,381,64,5,"−9,703.80",projects/VC-01/results/summary.csv,25,low_cash,"one payment calendar, USD or month index",minimum of 16 month-end balances,-9703.8,2,-9703.80,keyed,open
+VC-01,G04,382,66,1,3,projects/VC-01/results/cash.csv,370-385,closing,16 month ends,first negative month,3,0,3,derived,open
+VC-01,G04,382,66,2,4,projects/VC-01/results/summary.csv,25,low_month,"one payment calendar, USD or month index",earliest minimum of 16 month-end balances,4,0,4,keyed,open
+VC-01,G04,382,66,3,"$13,171.20",projects/VC-01/results/cash.csv,373,ordinary_paid,"one payment calendar, USD or month index",rebuild ordinary_paid from declared controls,13171.2,2,13171.20,keyed,open
+VC-01,G04,382,66,4,$28.80,projects/VC-01/results/cash.csv,373,cost ordinary_paid,month 4 USD,expense less ordinary paid,28.8,2,28.80,derived,open
+VC-01,G04,382,66,5,4,projects/VC-01/results/cash.csv,373,month,"one payment calendar, USD or month index",rebuild month from declared controls,4,0,4,keyed,open
+VC-01,G04,382,66,6,"12,",projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,382,66,7,"$41,025.60",projects/VC-01/results/summary.csv,25,pending12 adjustment,USD month 12,pending less settlement,41025.6,2,41025.60,derived,open
+VC-01,G04,382,66,8,"$3,000",projects/VC-01/results/summary.csv,25,adjustment,"one payment calendar, USD or month index","share times benchmark less scaled spending, signed",3000,0,3000,keyed,open
+VC-01,G04,382,66,9,"$40,131.20",projects/VC-01/results/summary.csv,25,close16,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 16,40131.2,2,40131.20,keyed,open
+VC-01,G04,382,66,10,"$36,000",projects/VC-01/results/summary.csv,2,close16,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 16,36000,0,36000,keyed,open
+VC-01,G04,383,70,1,12,projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,383,70,2,"−$3,894.40",projects/VC-01/results/summary.csv,25,close12,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 12,-3894.4,2,-3894.40,keyed,open
+VC-01,G04,384,72,1,16,projects/VC-01/results/cash.csv,385,month,"one payment calendar, USD or month index",rebuild month from declared controls,16,0,16,keyed,open
+VC-01,G04,385,74,1,80%,projects/VC-01/results/summary.csv,24,outside_pct,"one payment calendar, USD or month index",rebuild outside_pct from declared controls,80,0,80,keyed,open
+VC-01,G04,385,74,2,"14,400.00",projects/VC-01/results/summary.csv,24,adjustment,"one payment calendar, USD or month index","share times benchmark less scaled spending, signed",14400,2,14400.00,keyed,open
+VC-01,G04,385,74,3,"21,531.20",projects/VC-01/results/summary.csv,24,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,21531.2,2,21531.20,keyed,open
+VC-01,G04,385,74,4,"51,531.20",projects/VC-01/results/summary.csv,24,close16,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 16,51531.2,2,51531.20,keyed,open
+VC-01,G04,386,75,1,100%,projects/VC-01/results/summary.csv,25,outside_pct,"one payment calendar, USD or month index",rebuild outside_pct from declared controls,100,0,100,keyed,open
+VC-01,G04,386,75,2,"3,000.00",projects/VC-01/results/summary.csv,25,adjustment,"one payment calendar, USD or month index","share times benchmark less scaled spending, signed",3000,2,3000.00,keyed,open
+VC-01,G04,386,75,3,"10,131.20",projects/VC-01/results/summary.csv,25,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,10131.2,2,10131.20,keyed,open
+VC-01,G04,386,75,4,"40,131.20",projects/VC-01/results/summary.csv,25,close16,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 16,40131.2,2,40131.20,keyed,open
+VC-01,G04,387,76,1,120%,projects/VC-01/results/summary.csv,26,outside_pct,"one payment calendar, USD or month index",rebuild outside_pct from declared controls,120,0,120,keyed,open
+VC-01,G04,387,76,2,"−8,400.00",projects/VC-01/results/summary.csv,26,adjustment,"one payment calendar, USD or month index","share times benchmark less scaled spending, signed",-8400,2,-8400.00,keyed,open
+VC-01,G04,387,76,3,"−1,268.80",projects/VC-01/results/summary.csv,26,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,-1268.8,2,-1268.80,keyed,open
+VC-01,G04,387,76,4,"28,731.20",projects/VC-01/results/summary.csv,26,close16,"one payment calendar, USD or month index",opening plus cash collected minus expenses through month 16,28731.2,2,28731.20,keyed,open
+VC-01,G04,388,78,1,120%,projects/VC-01/results/summary.csv,29,outside_pct,"one payment calendar, USD or month index",rebuild outside_pct from declared controls,120,0,120,keyed,open
+VC-01,G04,388,78,2,"$7,131.20",projects/VC-01/results/summary.csv,23,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,7131.2,2,7131.20,keyed,open
+VC-01,G04,388,78,3,"−$9,668.80",projects/VC-01/results/summary.csv,29,margin,"one payment calendar, USD or month index",ordinary plus adjustment minus expenses,-9668.8,2,-9668.80,keyed,open
+VC-01,G04,388,78,4,"$1,131.20",projects/VC-01/results/summary.csv,2 25,ordinary,12 months USD,linked less visit ordinary,1131.2,2,1131.20,derived,open
+VC-01,G04,388,78,5,"$16,800",projects/VC-01/results/summary.csv,29,adjustment,"one payment calendar, USD or month index","share times benchmark less scaled spending, signed times -1",16800,0,16800,keyed,open
+VC-01,G04,388,78,6,6.73%,projects/VC-01/results/summary.csv,2 25 29,ordinary adjustment,adverse USD settlement magnitude,100 times ordinary advantage / full downside,6.73333333333333333333333333333333333333333,2,6.73,derived,open
+VC-01,G04,389,82,1,12,projects/VC-01/results/cash.csv,381,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,390,84,1,120%,projects/VC-01/results/summary.csv,20,outside_pct,"one payment calendar, USD or month index",rebuild outside_pct from declared controls,120,0,120,keyed,open
+VC-01,G04,390,84,2,"$13,171.20",projects/VC-01/results/cash.csv,301,ordinary,"one payment calendar, USD or month index",rebuild ordinary from declared controls,13171.2,2,13171.20,keyed,open
+VC-01,G04,390,84,3,12,projects/VC-01/results/cash.csv,301,month,"one payment calendar, USD or month index",rebuild month from declared controls,12,0,12,keyed,open
+VC-01,G04,390,84,4,"$16,800",projects/VC-01/results/summary.csv,20,adjustment,"one payment calendar, USD or month index","share times benchmark less scaled spending, signed times -1",16800,0,16800,keyed,open
+VC-01,G04,390,84,5,"−$3,628.80",projects/VC-01/results/summary.csv,20,pending12,"one payment calendar, USD or month index",earned less received through month 12 including signed adjustment,-3628.8,2,-3628.80,keyed,open
+VC-01,G04,391,94,1,-01,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+VC-01,G04,391,94,2,3,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+VC-01,G04,391,94,3,-01,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+VC-01,G04,392,98,1,1,,,,,references,,,,reference_review,open
+VC-01,G04,392,98,2,"2011,",,,,,references,,,,reference_review,open
+VC-01,G04,392,98,3,30,,,,,references,,,,reference_review,open
+VC-01,G04,392,98,4,1,,,,,references,,,,reference_review,open
+VC-01,G04,392,98,5,51,,,,,references,,,,reference_review,open
+VC-01,G04,392,98,6,61,,,,,references,,,,reference_review,open
+VC-01,G04,392,98,7,21209437,,,,,references,,,,reference_review,open
+VC-01,G04,392,98,8,10.1377,,,,,references,,,,reference_review,open
+VC-01,G04,392,98,9,2010.0980,,,,,references,,,,reference_review,open
+VC-01,G04,393,100,1,2,,,,,references,,,,reference_review,open
+VC-01,G04,393,100,2,"2003,",,,,,references,,,,reference_review,open
+VC-01,G04,393,100,3,35,,,,,references,,,,reference_review,open
+VC-01,G04,393,100,4,5,,,,,references,,,,reference_review,open
+VC-01,G04,393,100,5,355,,,,,references,,,,reference_review,open
+VC-01,G04,393,100,6,359,,,,,references,,,,reference_review,open
+VC-01,G04,393,100,7,12772938,,,,,references,,,,reference_review,open
+RA-02,G13,443,1,1,13,,,,,heading,,,,identifier_or_context_review,open
+RA-02,G13,444,13,1,256,projects/RA-02/results/subsets.csv,2-257,row_count,all subsets of eight files,count all unique keyed data rows,256,0,256,derived,open
+RA-02,G13,444,13,2,24,projects/RA-02/results/decisions.csv,2-73,budget_usd monthly_hours files,4 x 3 x 2 scenarios,distinct coordinates,24,0,24,derived,open
+RA-02,G13,445,15,1,18,projects/RA-02/results/decisions.csv,2-73,missed,24 settings for each of budget and pooled,settings with misses under both policies,18,0,18,derived,open
+RA-02,G13,445,15,2,24,projects/RA-02/results/decisions.csv,2-73,budget_usd monthly_hours files,4 x 3 x 2 scenarios,distinct coordinates,24,0,24,derived,open
+RA-02,G13,445,15,3,"$130,000",projects/RA-02/results/decisions.csv,38,budget_usd,one grant portfolio or limit,rebuild budget_usd from declared controls,130000,0,130000,keyed,open
+RA-02,G13,445,15,4,84,projects/RA-02/results/decisions.csv,38,monthly_hours,one grant portfolio or limit,rebuild monthly_hours from declared controls,84,0,84,keyed,open
+RA-02,G13,445,15,5,"$785,000",projects/RA-02/results/decisions.csv,38,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,785000,0,785000,keyed,open
+RA-02,G13,445,15,6,"$770,000",projects/RA-02/results/decisions.csv,40,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,770000,0,770000,keyed,open
+RA-02,G13,445,15,7,"$755,000",projects/RA-02/results/decisions.csv,43,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,755000,0,755000,keyed,open
+RA-02,G13,446,23,1,1,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+RA-02,G13,446,23,2,2,,,,,narrative or cross-reference,,,,identifier_or_context_review,open
+RA-02,G13,447,29,1,"$20,000",projects/RA-02/proposals.csv,2-9,internal_usd,eight requests,min,20000,0,20000,derived,open
+RA-02,G13,447,29,2,"$42,000",projects/RA-02/proposals.csv,2-9,internal_usd,eight requests,max,42000,0,42000,derived,open
+RA-02,G13,447,29,3,"$100,000",projects/RA-02/proposals.csv,2-9,award_usd,eight requests,min,100000,0,100000,derived,open
+RA-02,G13,447,29,4,"$245,000",projects/RA-02/proposals.csv,2-9,award_usd,eight requests,max,245000,0,245000,derived,open
+RA-02,G13,447,29,5,26,projects/RA-02/proposals.csv,2-9,hours,eight requests,min,26,0,26,derived,open
+RA-02,G13,447,29,6,56,projects/RA-02/proposals.csv,2-9,hours,eight requests,max,56,0,56,derived,open
+RA-02,G13,448,35,1,"$75,000,",projects/RA-02/results/decisions.csv,2,budget_usd,one grant portfolio or limit,rebuild budget_usd from declared controls,75000,0,75000,keyed,open
+RA-02,G13,448,35,2,"$100,000,",projects/RA-02/results/decisions.csv,8,budget_usd,one grant portfolio or limit,rebuild budget_usd from declared controls,100000,0,100000,keyed,open
+RA-02,G13,448,35,3,"$130,000",projects/RA-02/results/decisions.csv,14,budget_usd,one grant portfolio or limit,rebuild budget_usd from declared controls,130000,0,130000,keyed,open
+RA-02,G13,448,35,4,"$160,000",projects/RA-02/results/decisions.csv,20,budget_usd,one grant portfolio or limit,rebuild budget_usd from declared controls,160000,0,160000,keyed,open
+RA-02,G13,448,35,5,"68,",projects/RA-02/results/decisions.csv,2,monthly_hours,one grant portfolio or limit,rebuild monthly_hours from declared controls,68,0,68,keyed,open
+RA-02,G13,448,35,6,84,projects/RA-02/results/decisions.csv,26,monthly_hours,one grant portfolio or limit,rebuild monthly_hours from declared controls,84,0,84,keyed,open
+RA-02,G13,448,35,7,100,projects/RA-02/results/decisions.csv,50,monthly_hours,one grant portfolio or limit,rebuild monthly_hours from declared controls,100,0,100,keyed,open
+RA-02,G13,449,41,1,1,,,,,caption,,,,identifier_or_context_review,open
+RA-02,G13,449,41,2,"$130,000",projects/RA-02/results/decisions.csv,38,budget_usd,one grant portfolio or limit,rebuild budget_usd from declared controls,130000,0,130000,keyed,open
+RA-02,G13,449,41,3,84,projects/RA-02/results/decisions.csv,38,monthly_hours,one grant portfolio or limit,rebuild monthly_hours from declared controls,84,0,84,keyed,open
+RA-02,G13,450,45,1,138,projects/RA-02/results/decisions.csv,38,eligible,256 project sets including empty,count portfolio sets satisfying policy limits including empty,138,0,138,keyed,open
+RA-02,G13,450,45,2,"$785,000",projects/RA-02/results/decisions.csv,38,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,785000,0,785000,keyed,open
+RA-02,G13,450,45,3,1,projects/RA-02/results/decisions.csv,38,missed,one grant portfolio or limit,selected count minus largest feasible retained count,1,0,1,keyed,open
+RA-02,G13,450,45,4,"$555,000",projects/RA-02/results/decisions.csv,38,retained_usd,one grant portfolio or limit,sum nominal awards in best maximum-cardinality feasible retained set,555000,0,555000,keyed,open
+RA-02,G13,451,46,1,138,projects/RA-02/results/decisions.csv,39,eligible,256 project sets including empty,count portfolio sets satisfying policy limits including empty,138,0,138,keyed,open
+RA-02,G13,451,46,2,"$785,000",projects/RA-02/results/decisions.csv,39,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,785000,0,785000,keyed,open
+RA-02,G13,451,46,3,1,projects/RA-02/results/decisions.csv,39,missed,one grant portfolio or limit,selected count minus largest feasible retained count,1,0,1,keyed,open
+RA-02,G13,451,46,4,"$555,000",projects/RA-02/results/decisions.csv,39,retained_usd,one grant portfolio or limit,sum nominal awards in best maximum-cardinality feasible retained set,555000,0,555000,keyed,open
+RA-02,G13,452,47,1,136,projects/RA-02/results/decisions.csv,40,eligible,256 project sets including empty,count portfolio sets satisfying policy limits including empty,136,0,136,keyed,open
+RA-02,G13,452,47,2,"$770,000",projects/RA-02/results/decisions.csv,40,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,770000,0,770000,keyed,open
+RA-02,G13,452,47,3,0,projects/RA-02/results/decisions.csv,40,missed,one grant portfolio or limit,selected count minus largest feasible retained count,0,0,0,keyed,open
+RA-02,G13,452,47,4,"$770,000",projects/RA-02/results/decisions.csv,40,retained_usd,one grant portfolio or limit,sum nominal awards in best maximum-cardinality feasible retained set,770000,0,770000,keyed,open
+RA-02,G13,453,48,1,138,projects/RA-02/results/decisions.csv,41,eligible,256 project sets including empty,count portfolio sets satisfying policy limits including empty,138,0,138,keyed,open
+RA-02,G13,453,48,2,"$785,000",projects/RA-02/results/decisions.csv,41,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,785000,0,785000,keyed,open
+RA-02,G13,453,48,3,1,projects/RA-02/results/decisions.csv,41,missed,one grant portfolio or limit,selected count minus largest feasible retained count,1,0,1,keyed,open
+RA-02,G13,453,48,4,"$575,000",projects/RA-02/results/decisions.csv,41,retained_usd,one grant portfolio or limit,sum nominal awards in best maximum-cardinality feasible retained set,575000,0,575000,keyed,open
+RA-02,G13,454,49,1,138,projects/RA-02/results/decisions.csv,42,eligible,256 project sets including empty,count portfolio sets satisfying policy limits including empty,138,0,138,keyed,open
+RA-02,G13,454,49,2,"$785,000",projects/RA-02/results/decisions.csv,42,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,785000,0,785000,keyed,open
+RA-02,G13,454,49,3,1,projects/RA-02/results/decisions.csv,42,missed,one grant portfolio or limit,selected count minus largest feasible retained count,1,0,1,keyed,open
+RA-02,G13,454,49,4,"$575,000",projects/RA-02/results/decisions.csv,42,retained_usd,one grant portfolio or limit,sum nominal awards in best maximum-cardinality feasible retained set,575000,0,575000,keyed,open
+RA-02,G13,455,50,1,111,projects/RA-02/results/decisions.csv,43,eligible,256 project sets including empty,count portfolio sets satisfying policy limits including empty,111,0,111,keyed,open
+RA-02,G13,455,50,2,"$755,000",projects/RA-02/results/decisions.csv,43,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,755000,0,755000,keyed,open
+RA-02,G13,455,50,3,0,projects/RA-02/results/decisions.csv,43,missed,one grant portfolio or limit,selected count minus largest feasible retained count,0,0,0,keyed,open
+RA-02,G13,455,50,4,"$755,000",projects/RA-02/results/decisions.csv,43,retained_usd,one grant portfolio or limit,sum nominal awards in best maximum-cardinality feasible retained set,755000,0,755000,keyed,open
+RA-02,G13,456,52,1,188,projects/RA-02/results/decisions.csv,38,hours,one grant portfolio or limit,rebuild hours from declared controls,188,0,188,keyed,open
+RA-02,G13,456,52,2,"252,",projects/RA-02/results/decisions.csv,38,monthly_hours,staff hours,3 months x monthly capacity,252,0,252,derived,open
+RA-02,G13,456,52,3,168,projects/RA-02/results/decisions.csv,38,monthly_hours,staff hours,2 months x monthly capacity,168,0,168,derived,open
+RA-02,G13,457,54,1,2,,,,,caption,,,,identifier_or_context_review,open
+RA-02,G13,458,56,1,1,projects/RA-02/limits.json,4,month header,one design constant,"protocol setting only, no empirical verification",1,0,1,protocol,open
+RA-02,G13,458,56,2,2,projects/RA-02/limits.json,4,month header,one design constant,"protocol setting only, no empirical verification",2,0,2,protocol,open
+RA-02,G13,458,56,3,3,projects/RA-02/limits.json,4,month header,one design constant,"protocol setting only, no empirical verification",3,0,3,protocol,open
+RA-02,G13,459,58,1,78,projects/RA-02/results/decisions.csv,40,m1,hours per calendar month,sum proposal hours assigned in month 1 in first feasible start tuple,78,0,78,keyed,open
+RA-02,G13,459,58,2,56,projects/RA-02/results/decisions.csv,40,m2,hours per calendar month,sum proposal hours assigned in month 2 in first feasible start tuple,56,0,56,keyed,open
+RA-02,G13,459,58,3,50,projects/RA-02/results/decisions.csv,40,m3,hours per calendar month,sum proposal hours assigned in month 3 in first feasible start tuple,50,0,50,keyed,open
+RA-02,G13,459,58,4,"$127,000",projects/RA-02/results/decisions.csv,40,internal_usd,one grant portfolio or limit,sum internal costs of chosen proposals,127000,0,127000,keyed,open
+RA-02,G13,459,58,5,5,projects/RA-02/results/decisions.csv,40,priorities,5 priority categories,count distinct priorities of selected set,5,0,5,keyed,open
+RA-02,G13,460,59,1,84,projects/RA-02/results/decisions.csv,43,m1,hours per calendar month,sum proposal hours assigned in month 1 in first feasible start tuple,84,0,84,keyed,open
+RA-02,G13,460,59,2,56,projects/RA-02/results/decisions.csv,43,m2,hours per calendar month,sum proposal hours assigned in month 2 in first feasible start tuple,56,0,56,keyed,open
+RA-02,G13,460,59,3,36,projects/RA-02/results/decisions.csv,43,m3,hours per calendar month,sum proposal hours assigned in month 3 in first feasible start tuple,36,0,36,keyed,open
+RA-02,G13,460,59,4,"$128,000",projects/RA-02/results/decisions.csv,43,internal_usd,one grant portfolio or limit,sum internal costs of chosen proposals,128000,0,128000,keyed,open
+RA-02,G13,460,59,5,5,projects/RA-02/results/decisions.csv,43,priorities,5 priority categories,count distinct priorities of selected set,5,0,5,keyed,open
+RA-02,G13,461,61,1,108,projects/RA-02/proposals.csv,3 4,hours,two projects,B plus C,108,0,108,derived,open
+RA-02,G13,461,61,2,24,projects/RA-02/proposals.csv,3 4,hours,84 hours available,B plus C less monthly capacity,24,0,24,derived,open
+RA-02,G13,461,61,3,"$560,000",projects/RA-02/results/stress.csv,166,retained_usd,one grant portfolio or limit,sum nominal awards in best maximum-cardinality feasible retained set,560000,0,560000,keyed,open
+RA-02,G13,461,61,4,"$195,000",projects/RA-02/results/decisions.csv + results/stress.csv,43 166,award_usd retained_usd,USD nominal,ACDF less retained CEG,195000,0,195000,derived,open
+RA-02,G13,462,63,1,22,projects/RA-02/results/decisions.csv,2-73,missed,24 unweighted scenarios,sum missed for budget,22,0,22,derived,open
+RA-02,G13,462,63,2,21,projects/RA-02/results/decisions.csv,2-73,missed,24 unweighted scenarios,sum missed for pooled,21,0,21,derived,open
+RA-02,G13,462,63,3,"$75,000",projects/RA-02/results/decisions.csv,2,budget_usd,one grant portfolio or limit,rebuild budget_usd from declared controls,75000,0,75000,keyed,open
+RA-02,G13,462,63,4,"$160,000",projects/RA-02/results/decisions.csv,46,budget_usd,one grant portfolio or limit,rebuild budget_usd from declared controls,160000,0,160000,keyed,open
+RA-02,G13,462,63,5,84,projects/RA-02/results/decisions.csv,46,monthly_hours,one grant portfolio or limit,rebuild monthly_hours from declared controls,84,0,84,keyed,open
+RA-02,G13,462,63,6,"$930,000",projects/RA-02/results/decisions.csv,46,award_usd,one grant portfolio or limit,sum of nominal proposal awards in highest ranked eligible set,930000,0,930000,keyed,open
+RA-02,G13,463,67,1,118,projects/RA-02/results/decisions.csv,38,eligible,256 subsets,total sets minus funded sets,118,0,118,derived,open
+RA-02,G13,464,69,1,"$15,000",projects/RA-02/results/decisions.csv,38 40,award_usd,nominal USD,budget less calendar nominal,15000,0,15000,derived,open
+RA-02,G13,465,79,1,1,,,,,references,,,,reference_review,open
+RA-02,G13,465,79,2,29714592,,,,,references,,,,reference_review,open
+RA-02,G13,465,79,3,2019,,,,,references,,,,reference_review,open
+RA-02,G13,465,79,4,53,,,,,references,,,,reference_review,open
+RA-02,G13,465,79,5,1,,,,,references,,,,reference_review,open
+RA-02,G13,465,79,6,52,,,,,references,,,,reference_review,open
+RA-02,G13,465,79,7,58,,,,,references,,,,reference_review,open
+RA-02,G13,465,79,8,10.1177,,,,,references,,,,reference_review,open
+RA-02,G13,465,79,9,2168479018769290,,,,,references,,,,reference_review,open
+RA-02,G13,466,81,1,2,,,,,references,,,,reference_review,open
+RA-02,G13,466,81,2,30222419,,,,,references,,,,reference_review,open
+RA-02,G13,466,81,3,2015,,,,,references,,,,reference_review,open
+RA-02,G13,466,81,4,49,,,,,references,,,,reference_review,open
+RA-02,G13,466,81,5,2,,,,,references,,,,reference_review,open
+RA-02,G13,466,81,6,234,,,,,references,,,,reference_review,open
+RA-02,G13,466,81,7,238,,,,,references,,,,reference_review,open
+RA-02,G13,466,81,8,10.1177,,,,,references,,,,reference_review,open
+RA-02,G13,466,81,9,2168479014554399,,,,,references,,,,reference_review,open

@@ -1,0 +1,46 @@
+Fri Jan  1 11:46:45 UTC 2027
+Python 3.14.7
+design.md: OK
+charter.md: OK
+../../coordination/design.md: OK
+../../coordination/EX-04/inputs/files.csv: OK
+../../coordination/EX-04/inputs/rubric.csv: OK
+../../coordination/SP-03/inputs/tasks.csv: OK
+../../coordination/SP-05/inputs/families.csv: OK
+../../coordination/SP-05/inputs/windows.csv: OK
+../../coordination/results/EX-04-trace.csv: OK
+../../coordination/results/EX-04.csv: OK
+../../coordination/results/SP-03-trace.csv: OK
+../../coordination/results/SP-03.csv: OK
+../../coordination/results/SP-05-trace.csv: OK
+../../coordination/results/SP-05.csv: OK
+../../labs/SP-03/comparison.csv: OK
+../../labs/SP-05/comparison.csv: OK
+../../labs/EX-04/comparison.csv: OK
+../../inputs/handoff/control/projects_120.csv: OK
+controls 3 x 4
+handoff 48 x 13
+transition_map 480 x 22
+scheduling 72 x 14
+appointments 576 x 15
+evidence 24 x 12
+appraisal 144 x 13
+losses 128 x 9
+Minute-by-minute staffing scenarios 48
+Independent allocation scenarios 72
+Evidence settings and losses (24, 128)
+test_archive (test_care.Coordination.test_archive) ... ok
+test_controls (test_care.Coordination.test_controls) ... ok
+test_embedded_controls (test_care.Coordination.test_embedded_controls) ... ok
+test_family_constraints (test_care.Coordination.test_family_constraints) ... ok
+test_family_optimization (test_care.Coordination.test_family_optimization) ... ok
+test_gate_support (test_care.Coordination.test_gate_support) ... ok
+test_invalid (test_care.Coordination.test_invalid) ... ok
+test_rebuild (test_care.Coordination.test_rebuild) ... ok
+test_timing (test_care.Coordination.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.128s
+
+OK
+Family planner states checked with simulated elements 72

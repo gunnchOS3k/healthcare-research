@@ -1,0 +1,17 @@
+setting,mismatches,unresolved,financing_gap,organizer_gap,desk_gap
+1 base,0,0,0,0,0
+1 include capital,0,0,0,0,0
+2 base,2,0,1,1,0
+2 include capital,2,0,1,1,0
+3 base,0,0,0,0,0
+3 include capital,0,0,0,0,0
+4 base,3,0,1,1,1
+4 include capital,3,0,1,1,1
+5 base,0,1,0,0,0
+5 include capital,1,0,0,1,0
+6 base,0,1,0,0,0
+6 include capital,0,1,0,0,0
+7 base,0,1,0,0,0
+7 include capital,0,1,0,0,0
+8 base,1,0,0,0,1
+8 include capital,1,0,0,0,1

@@ -1,0 +1,7 @@
+table,city,profile,success,complement,calls,offers,recomputed_success,complement_after,rounded_separately,agrees_after,possible_denominators
+5,NYC,A,23,67,13,3,23,77,77,0,none
+6,Rochester,A,23,67,13,3,23,77,77,0,none
+7,NYC,all,16,84,20,3,15,85,85,0,19
+13,Albany,all,45,65,20,9,45,55,55,0,none
+10,NYC,B,13,87,8,1,13,87,88,1,8
+11,all,all,8,92,40,3,8,92,93,1,36 37 38 39 40

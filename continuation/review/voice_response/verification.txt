@@ -1,0 +1,42 @@
+Fri Jan  1 11:06:37 UTC 2027
+Python 3.14.7
+design.md: OK
+../../inputs/handoff/control/projects_120.csv: OK
+../../outcomes/PE-01/inputs/survey.csv: OK
+../../outcomes/results/PE-01.csv: OK
+../../outcomes/results/representation.csv: OK
+../../escalation/PE-04/inputs/complaints.csv: OK
+../../escalation/HS-05/inputs/backlogs.csv: OK
+../../escalation/HS-05/inputs/volumes.csv: OK
+../../escalation/HS-05/inputs/context.csv: OK
+../../escalation/results/PE-04.csv: OK
+../../escalation/results/PE-04-trace.csv: OK
+../../escalation/results/HS-05.csv: OK
+../../escalation/results/HS-05-trace.csv: OK
+../../labs/PE-01/comparison.csv: OK
+../../labs/PE-04/comparison.csv: OK
+../../labs/HS-05/comparison.csv: OK
+Matched survey.csv 72 data rows
+Matched coverage.csv 12 data rows
+Matched recovery.csv 84 data rows
+Matched cases.csv 1008 data rows
+Matched board.csv 72 data rows
+Matched agenda.csv 747 data rows
+Matched dashboard.html 549348 bytes
+Matched optimal survey rows, complaint ceilings and board ceilings 36 84 72
+test_delayed_end_and_pending (test_studies.BoardTests.test_delayed_end_and_pending) ... ok
+test_independent_all_settings (test_studies.BoardTests.test_independent_all_settings) ... ok
+test_invalid_breaks_streak (test_studies.BoardTests.test_invalid_breaks_streak) ... ok
+test_byte_repeat_private_folder (test_studies.BuildTests.test_byte_repeat_private_folder) ... ok
+test_all_upper_controls (test_studies.RecoveryTests.test_all_upper_controls) ... ok
+test_defer_unrecoverable_without_erasing (test_studies.RecoveryTests.test_defer_unrecoverable_without_erasing) ... ok
+test_direct_cases (test_studies.RecoveryTests.test_direct_cases) ... ok
+test_historical_and_sign (test_studies.SurveyTests.test_historical_and_sign) ... ok
+test_resolution_impact (test_studies.SurveyTests.test_resolution_impact) ... ok
+test_zero_and_one_boundary (test_studies.SurveyTests.test_zero_and_one_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.084s
+
+OK
+Offline dashboard states checked 228

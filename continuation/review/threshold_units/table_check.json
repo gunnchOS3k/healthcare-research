@@ -1,0 +1,39 @@
+[
+ {
+  "tolerance": 100,
+  "strict": 15,
+  "within": 15,
+  "exception": [],
+  "flip": 2,
+  "high": 0,
+  "low": 2,
+  "anti": 0
+ },
+ {
+  "tolerance": 115,
+  "strict": 15,
+  "within": 15,
+  "exception": [],
+  "flip": 4,
+  "high": 6,
+  "low": 10,
+  "anti": 0
+ },
+ {
+  "tolerance": 130,
+  "strict": 14,
+  "within": 14,
+  "exception": [
+   [
+    "CR",
+    "RN",
+    353,
+    535
+   ]
+  ],
+  "flip": 5,
+  "high": 6,
+  "low": 11,
+  "anti": 0
+ }
+]

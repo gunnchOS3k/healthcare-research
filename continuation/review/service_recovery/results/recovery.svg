@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 682" width="1100" height="682" role="img">
+<title>When does the backlog clear, and how old are the corrections?</title><desc>30 minutes offline. Oldest first. Each relief plan adds 30 places. Ages include time before restart. Target 30 minutes.</desc>
+<rect width="1100" height="682" fill="#ffffff"/>
+<g font-family="Arial,sans-serif" fill="#18354a">
+<text x="30.00" y="40.00" font-size="24" text-anchor="start">When does the backlog clear, and how old are the corrections?</text>
+<text x="30.00" y="69.00" font-size="16" text-anchor="start">30 minutes offline. Oldest first. Each relief plan adds 30 places. Ages include time before restart. Target 30 minutes.</text>
+<text x="282.00" y="121.00" font-size="18" text-anchor="middle">Midday</text>
+<polyline points="72.00,399.00 492.00,399.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="57.00" y="404.00" font-size="14" text-anchor="middle">0</text>
+<polyline points="72.00,339.00 492.00,339.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="57.00" y="344.00" font-size="14" text-anchor="middle">15</text>
+<polyline points="72.00,279.00 492.00,279.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="57.00" y="284.00" font-size="14" text-anchor="middle">30</text>
+<polyline points="72.00,219.00 492.00,219.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="57.00" y="224.00" font-size="14" text-anchor="middle">45</text>
+<polyline points="72.00,159.00 492.00,159.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="57.00" y="164.00" font-size="14" text-anchor="middle">60</text>
+<text x="72.00" y="422.00" font-size="14" text-anchor="middle">0</text>
+<text x="132.00" y="422.00" font-size="14" text-anchor="middle">10</text>
+<text x="192.00" y="422.00" font-size="14" text-anchor="middle">20</text>
+<text x="252.00" y="422.00" font-size="14" text-anchor="middle">30</text>
+<text x="312.00" y="422.00" font-size="14" text-anchor="middle">40</text>
+<text x="372.00" y="422.00" font-size="14" text-anchor="middle">50</text>
+<text x="432.00" y="422.00" font-size="14" text-anchor="middle">60</text>
+<text x="492.00" y="422.00" font-size="14" text-anchor="middle">70</text>
+<text x="282.00" y="453.00" font-size="15" text-anchor="middle">Minutes since restoration</text>
+<polyline points="72.00,521.00 110.00,521.00" fill="none" stroke="#026a5e" stroke-width="3" stroke-dasharray="none"/>
+<text x="120.00" y="526.00" font-size="15" text-anchor="start">Front</text>
+<text x="242.00" y="526.00" font-size="15" text-anchor="middle">20</text>
+<text x="377.00" y="526.00" font-size="15" text-anchor="middle">10 / 90</text>
+<text x="486.00" y="526.00" font-size="15" text-anchor="middle">40</text>
+<polyline points="72.00,558.00 110.00,558.00" fill="none" stroke="#304892" stroke-width="3" stroke-dasharray="10 4"/>
+<text x="120.00" y="563.00" font-size="15" text-anchor="start">Even</text>
+<text x="242.00" y="563.00" font-size="15" text-anchor="middle">30</text>
+<text x="377.00" y="563.00" font-size="15" text-anchor="middle">10 / 90</text>
+<text x="486.00" y="563.00" font-size="15" text-anchor="middle">40</text>
+<polyline points="72.00,595.00 110.00,595.00" fill="none" stroke="#af4117" stroke-width="3" stroke-dasharray="3 4"/>
+<text x="120.00" y="600.00" font-size="15" text-anchor="start">Back</text>
+<text x="242.00" y="600.00" font-size="15" text-anchor="middle">40</text>
+<text x="377.00" y="600.00" font-size="15" text-anchor="middle">15 / 90</text>
+<text x="486.00" y="600.00" font-size="15" text-anchor="middle">40</text>
+<polyline points="72.00,279.00 132.00,339.00 192.00,399.00 252.00,399.00 312.00,399.00 372.00,399.00 432.00,399.00" fill="none" stroke="#026a5e" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="72.00" cy="279.00" r="3.4" fill="#026a5e"/>
+<circle cx="132.00" cy="339.00" r="3.4" fill="#026a5e"/>
+<circle cx="192.00" cy="399.00" r="3.4" fill="#026a5e"/>
+<circle cx="252.00" cy="399.00" r="3.4" fill="#026a5e"/>
+<circle cx="312.00" cy="399.00" r="3.4" fill="#026a5e"/>
+<circle cx="372.00" cy="399.00" r="3.4" fill="#026a5e"/>
+<circle cx="432.00" cy="399.00" r="3.4" fill="#026a5e"/>
+<polyline points="72.00,279.00 132.00,319.00 192.00,359.00 252.00,399.00 312.00,399.00 372.00,399.00 432.00,399.00" fill="none" stroke="#304892" stroke-width="3" stroke-dasharray="10 4"/>
+<circle cx="72.00" cy="279.00" r="3.4" fill="#304892"/>
+<circle cx="132.00" cy="319.00" r="3.4" fill="#304892"/>
+<circle cx="192.00" cy="359.00" r="3.4" fill="#304892"/>
+<circle cx="252.00" cy="399.00" r="3.4" fill="#304892"/>
+<circle cx="312.00" cy="399.00" r="3.4" fill="#304892"/>
+<circle cx="372.00" cy="399.00" r="3.4" fill="#304892"/>
+<circle cx="432.00" cy="399.00" r="3.4" fill="#304892"/>
+<polyline points="72.00,279.00 132.00,299.00 192.00,319.00 252.00,339.00 312.00,399.00 372.00,399.00 432.00,399.00" fill="none" stroke="#af4117" stroke-width="3" stroke-dasharray="3 4"/>
+<circle cx="72.00" cy="279.00" r="3.4" fill="#af4117"/>
+<circle cx="132.00" cy="299.00" r="3.4" fill="#af4117"/>
+<circle cx="192.00" cy="319.00" r="3.4" fill="#af4117"/>
+<circle cx="252.00" cy="339.00" r="3.4" fill="#af4117"/>
+<circle cx="312.00" cy="399.00" r="3.4" fill="#af4117"/>
+<circle cx="372.00" cy="399.00" r="3.4" fill="#af4117"/>
+<circle cx="432.00" cy="399.00" r="3.4" fill="#af4117"/>
+<text x="127.00" y="491.00" font-size="14" text-anchor="middle">Relief</text>
+<text x="242.00" y="491.00" font-size="14" text-anchor="middle">Clear min</text>
+<text x="377.00" y="491.00" font-size="14" text-anchor="middle">Late / total</text>
+<text x="486.00" y="491.00" font-size="14" text-anchor="middle">Max age</text>
+<text x="822.00" y="121.00" font-size="18" text-anchor="middle">Shift change</text>
+<polyline points="612.00,399.00 1032.00,399.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="597.00" y="404.00" font-size="14" text-anchor="middle">0</text>
+<polyline points="612.00,339.00 1032.00,339.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="597.00" y="344.00" font-size="14" text-anchor="middle">15</text>
+<polyline points="612.00,279.00 1032.00,279.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="597.00" y="284.00" font-size="14" text-anchor="middle">30</text>
+<polyline points="612.00,219.00 1032.00,219.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="597.00" y="224.00" font-size="14" text-anchor="middle">45</text>
+<polyline points="612.00,159.00 1032.00,159.00" fill="none" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="597.00" y="164.00" font-size="14" text-anchor="middle">60</text>
+<text x="612.00" y="422.00" font-size="14" text-anchor="middle">0</text>
+<text x="672.00" y="422.00" font-size="14" text-anchor="middle">10</text>
+<text x="732.00" y="422.00" font-size="14" text-anchor="middle">20</text>
+<text x="792.00" y="422.00" font-size="14" text-anchor="middle">30</text>
+<text x="852.00" y="422.00" font-size="14" text-anchor="middle">40</text>
+<text x="912.00" y="422.00" font-size="14" text-anchor="middle">50</text>
+<text x="972.00" y="422.00" font-size="14" text-anchor="middle">60</text>
+<text x="1032.00" y="422.00" font-size="14" text-anchor="middle">70</text>
+<text x="822.00" y="453.00" font-size="15" text-anchor="middle">Minutes since restoration</text>
+<polyline points="612.00,521.00 650.00,521.00" fill="none" stroke="#026a5e" stroke-width="3" stroke-dasharray="none"/>
+<text x="660.00" y="526.00" font-size="15" text-anchor="start">Front</text>
+<text x="782.00" y="526.00" font-size="15" text-anchor="middle">70</text>
+<text x="917.00" y="526.00" font-size="15" text-anchor="middle">55 / 120</text>
+<text x="1026.00" y="526.00" font-size="15" text-anchor="middle">40</text>
+<polyline points="612.00,558.00 650.00,558.00" fill="none" stroke="#304892" stroke-width="3" stroke-dasharray="10 4"/>
+<text x="660.00" y="563.00" font-size="15" text-anchor="start">Even</text>
+<text x="782.00" y="563.00" font-size="15" text-anchor="middle">70</text>
+<text x="917.00" y="563.00" font-size="15" text-anchor="middle">75 / 120</text>
+<text x="1026.00" y="563.00" font-size="15" text-anchor="middle">43</text>
+<polyline points="612.00,595.00 650.00,595.00" fill="none" stroke="#af4117" stroke-width="3" stroke-dasharray="3 4"/>
+<text x="660.00" y="600.00" font-size="15" text-anchor="start">Back</text>
+<text x="782.00" y="600.00" font-size="15" text-anchor="middle">70</text>
+<text x="917.00" y="600.00" font-size="15" text-anchor="middle">80 / 120</text>
+<text x="1026.00" y="600.00" font-size="15" text-anchor="middle">50</text>
+<polyline points="612.00,159.00 672.00,199.00 732.00,259.00 792.00,319.00 852.00,339.00 912.00,359.00 972.00,379.00 1032.00,399.00" fill="none" stroke="#026a5e" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="612.00" cy="159.00" r="3.4" fill="#026a5e"/>
+<circle cx="672.00" cy="199.00" r="3.4" fill="#026a5e"/>
+<circle cx="732.00" cy="259.00" r="3.4" fill="#026a5e"/>
+<circle cx="792.00" cy="319.00" r="3.4" fill="#026a5e"/>
+<circle cx="852.00" cy="339.00" r="3.4" fill="#026a5e"/>
+<circle cx="912.00" cy="359.00" r="3.4" fill="#026a5e"/>
+<circle cx="972.00" cy="379.00" r="3.4" fill="#026a5e"/>
+<circle cx="1032.00" cy="399.00" r="3.4" fill="#026a5e"/>
+<polyline points="612.00,159.00 672.00,179.00 732.00,219.00 792.00,259.00 852.00,299.00 912.00,339.00 972.00,379.00 1032.00,399.00" fill="none" stroke="#304892" stroke-width="3" stroke-dasharray="10 4"/>
+<circle cx="612.00" cy="159.00" r="3.4" fill="#304892"/>
+<circle cx="672.00" cy="179.00" r="3.4" fill="#304892"/>
+<circle cx="732.00" cy="219.00" r="3.4" fill="#304892"/>
+<circle cx="792.00" cy="259.00" r="3.4" fill="#304892"/>
+<circle cx="852.00" cy="299.00" r="3.4" fill="#304892"/>
+<circle cx="912.00" cy="339.00" r="3.4" fill="#304892"/>
+<circle cx="972.00" cy="379.00" r="3.4" fill="#304892"/>
+<circle cx="1032.00" cy="399.00" r="3.4" fill="#304892"/>
+<polyline points="612.00,159.00 672.00,159.00 732.00,179.00 792.00,199.00 852.00,259.00 912.00,319.00 972.00,379.00 1032.00,399.00" fill="none" stroke="#af4117" stroke-width="3" stroke-dasharray="3 4"/>
+<circle cx="612.00" cy="159.00" r="3.4" fill="#af4117"/>
+<circle cx="672.00" cy="159.00" r="3.4" fill="#af4117"/>
+<circle cx="732.00" cy="179.00" r="3.4" fill="#af4117"/>
+<circle cx="792.00" cy="199.00" r="3.4" fill="#af4117"/>
+<circle cx="852.00" cy="259.00" r="3.4" fill="#af4117"/>
+<circle cx="912.00" cy="319.00" r="3.4" fill="#af4117"/>
+<circle cx="972.00" cy="379.00" r="3.4" fill="#af4117"/>
+<circle cx="1032.00" cy="399.00" r="3.4" fill="#af4117"/>
+<text x="667.00" y="491.00" font-size="14" text-anchor="middle">Relief</text>
+<text x="782.00" y="491.00" font-size="14" text-anchor="middle">Clear min</text>
+<text x="917.00" y="491.00" font-size="14" text-anchor="middle">Late / total</text>
+<text x="1026.00" y="491.00" font-size="14" text-anchor="middle">Max age</text>
+<text x="550.00" y="645.00" font-size="15" text-anchor="middle">Vertical scale counts corrections pending at restart and each block end. Table times are minutes.</text>
+</g></svg>

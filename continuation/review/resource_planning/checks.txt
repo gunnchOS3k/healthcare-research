@@ -1,0 +1,14 @@
+test_all_calendars (test_planning.Appointment.test_all_calendars) ... ok
+test_controls (test_planning.Appointment.test_controls) ... ok
+test_day_zero (test_planning.Appointment.test_day_zero) ... ok
+test_trace (test_planning.Appointment.test_trace) ... ok
+test_all_first_days (test_planning.Laboratory.test_all_first_days) ... ok
+test_controls (test_planning.Laboratory.test_controls) ... ok
+test_paired_limits (test_planning.Laboratory.test_paired_limits) ... ok
+test_partial_service_and_fifo (test_planning.Laboratory.test_partial_service_and_fifo) ... ok
+test_rebuild (test_planning.Replay.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.144s
+
+OK

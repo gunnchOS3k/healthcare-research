@@ -1,0 +1,5 @@
+budget,incomplete_tasks,exam_only,minutes,setting,tied_plans
+0,3,2,0,union baseline,1
+10,2,1,10,union Assurance,1
+20,1,1,18,union Assurance+Export,2
+30,0,0,30,union Correction+Assurance+Export,1

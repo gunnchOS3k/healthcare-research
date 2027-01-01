@@ -1,0 +1,142 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:socioeconomic AND TITLE_ABS:digital AND TITLE_ABS:health AND TITLE_ABS:adoption AND TITLE_ABS:portal AND TITLE_ABS:disparities",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Asocioeconomic+AND+TITLE_ABS%3Adigital+AND+TITLE_ABS%3Ahealth+AND+TITLE_ABS%3Aadoption+AND+TITLE_ABS%3Aportal+AND+TITLE_ABS%3Adisparities&format=json&pageSize=6&resultType=core",
+ "total": 6,
+ "records": [
+  {
+   "pmid": "42684304",
+   "doi": "10.2196/98695",
+   "pmcid": "PMC13515356",
+   "title": "Patient Portal Activation Disparities by Ward, Census Tract, and Zip Code in an Urban Landscape Among Neurology Patients: Cross-Sectional Multi-Scale Analysis.",
+   "authorString": "Streicher N.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Multicenter Study",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of medical Internet research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41825920",
+   "doi": "10.1136/bmjhci-2025-101587",
+   "pmcid": "PMC12993344",
+   "title": "Unlocking digital health: inequalities in the adoption of a patient portal.",
+   "authorString": "Barker RD, Gökmen R, Naylor D, Teo JT.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "PPR",
+      "id": "PPR1044657",
+      "type": "Preprint in",
+      "note": "Link created based on a title-first author match",
+      "orderIn": 10002
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMJ health & care informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42104368",
+   "doi": "10.1186/s12913-026-14690-0",
+   "pmcid": "PMC13326057",
+   "title": "The geographic digital divide among dementia caregivers in the U.S.: a cross-sectional study.",
+   "authorString": "Gao J, Jones EC, Brown LD, Radford BJ, Liang J, Tsai J.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC health services research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "39831027",
+   "doi": "10.2147/ppa.s495318",
+   "pmcid": "PMC11740600",
+   "title": "Assessing Health Disparities in Digital Services and Technologies During and After the COVID-19 Pandemic: A Pooled Cross-Sectional Analysis Using HINTS Data.",
+   "authorString": "Shih HJ, Min H, Chang J.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Patient preference and adherence",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40460427",
+   "doi": "10.2196/68091",
+   "pmcid": "PMC12174889",
+   "title": "Sociodemographic and Socioeconomic Determinants for the Usage of Digital Patient Portals in Hospitals: Systematic Review and Meta-Analysis on the Digital Divide.",
+   "authorString": "Goldberg N, Herrmann C, Di Gion P, Hautsch V, Hefter K, Langebartels G, Pfaff H, Ansmann L, Karbach U, Wurster F.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Meta-Analysis",
+     "Research Support, Non-U.S. Gov't",
+     "Systematic Review",
+     "review-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of medical Internet research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "39679006",
+   "doi": "10.18103/mra.v12i11.6087",
+   "pmcid": "PMC11646453",
+   "title": "Achieving Chronic Care Equity by Leveraging the Telehealth Ecosystem (ACCTIVATE): A Multilevel Randomized Controlled Trial Protocol.",
+   "authorString": "Omomukuyo A, Ramirez A, Davis A, Velasquez A, Najmabadi AL, Kong M, Willard-Grace R, Brown W, Broderick A, Suomala K, McCulloch CE, Franco N, Sarkar U, Lyles C, Tran AS, Sharma AE, Tuot DS.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Medical research archives",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:39:00.916133+00:00"
+}

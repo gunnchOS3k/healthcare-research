@@ -1,0 +1,17 @@
+id	first	second	third
+A01	hospital OR inpatient	"digital twin" OR simulation	"patient flow" OR "bed capacity"
+A04	nurse OR nursing	burnout OR exhaustion	turnover OR retention
+B04	"artificial intelligence" OR "machine learning"	governance OR oversight	hospital OR clinical
+B05	forecasting OR "demand prediction"	bias OR equity OR fairness	hospital OR healthcare
+C01	finger OR hand	"inertial sensor" OR accelerometer OR gyroscope	motion OR movement
+C02	tremor	accelerometer OR accelerometry OR wearable	frequency OR sampling
+C04	gesture OR switch	"assistive technology" OR "human computer interaction"	disability OR impairment
+E02	"body area network" OR wearable	"packet loss" OR retransmission	monitoring OR reliability
+F03	Finland OR Finnish	"health information exchange" OR "patient data repository"	access OR use OR consent
+G01	hospital OR healthcare	inventory OR "supply chain"	shortage OR resilience OR disruption
+G03	staffing OR roster	"patient flow" OR "waiting time"	hospital OR ward
+G04	"shared savings" OR "accountable care"	payment OR reimbursement	incentives OR risk
+G06	"patient journey" OR "patient flow"	"process mining"	hospital OR waiting
+G12	"medical device" OR "medical equipment"	procurement OR purchasing	cost OR technology
+G18	"health information exchange" OR interoperability	hospital OR hospitals	transfer OR capacity OR quality
+G20	reproducible OR reproducibility	"health services research" OR "medical informatics"	data OR software OR reporting

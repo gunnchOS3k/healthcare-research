@@ -1,0 +1,124 @@
+phase,family,series,stream,trial,status,locations,different
+development,visit,original,visits,clean,equivalent,14,0
+development,visit,extended,visits,duration bound,held,0,0
+development,visit,extended,visits,April 31,held,0,0
+development,visit,additional,visits,subject type,held,0,0
+development,visit,additional,visits,zero fractions,equivalent,14,0
+development,visit,additional,visits,shift both,changed,14,2
+development,visit,original,visits,reverse,equivalent,14,0
+development,visit,original,visits,drop active,held,0,0
+development,visit,original,visits,drop class,held,0,0
+development,visit,original,visits,broken subject,held,0,0
+development,visit,original,visits,duplicate URL,held,0,0
+development,visit,original,visits,wrong unit,held,0,0
+development,visit,original,visits,bad elapsed time,held,0,0
+development,visit,original,visits,missing offset,held,0,0
+development,visit,original,visits,flipped active,changed,14,1
+development,visit,original,visits,reassigned patient,changed,14,1
+development,motion,original,A,clean,equivalent,36,0
+development,motion,extended,A,<,held,0,0
+development,motion,extended,A,<=,held,0,0
+development,motion,extended,A,>,held,0,0
+development,motion,extended,A,>=,held,0,0
+development,motion,extended,A,metadata,held,0,0
+development,motion,extended,A,extra extension,equivalent,36,0
+development,motion,extended,A,zero fraction,equivalent,36,0
+development,motion,extended,A,half second,held,0,0
+development,motion,extended,A,converted,held,0,0
+development,motion,extended,A,two effective types,held,0,0
+development,motion,extended,A,two component types,held,0,0
+development,motion,extended,A,component absence,held,0,0
+development,motion,extended,A,modifier,held,0,0
+development,motion,extended,A,other logger,held,0,0
+development,motion,additional,A,+14:00,equivalent,36,0
+development,motion,additional,A,+14:01,held,0,0
+development,motion,additional,A,undeclared,held,0,0
+development,motion,additional,A,type conflict,held,0,0
+development,motion,additional,A,nested modifier,held,0,0
+development,motion,additional,A,subject,held,0,0
+development,motion,additional,A,origin shift,held,0,0
+development,motion,additional,A,paired drop,changed,36,2
+development,motion,original,A,reverse entries,equivalent,36,0
+development,motion,original,A,reverse components,equivalent,36,0
+development,motion,original,A,drop missing minute,held,0,0
+development,motion,original,A,duplicate entry,held,0,0
+development,motion,original,A,zero to absent,held,0,0
+development,motion,original,A,absent to zero,held,0,0
+development,motion,original,A,both value and reason,held,0,0
+development,motion,original,A,wrong UCUM code,held,0,0
+development,motion,original,A,wrong UCUM system,held,0,0
+development,motion,original,A,missing offset,held,0,0
+development,motion,original,A,inclusive end too late,held,0,0
+development,motion,original,A,wrong device,held,0,0
+development,motion,original,A,orphan target,held,0,0
+development,motion,original,A,wrong agent,held,0,0
+development,motion,original,A,late provenance,held,0,0
+development,motion,original,A,duplicate component,held,0,0
+development,motion,original,A,overcount,held,0,0
+development,motion,original,A,plausible speed edit,changed,36,1
+development,motion,original,A,plausible count edit,changed,36,1
+development,motion,original,B,clean,equivalent,36,0
+development,motion,extended,B,<,held,0,0
+development,motion,extended,B,<=,held,0,0
+development,motion,extended,B,>,held,0,0
+development,motion,extended,B,>=,held,0,0
+development,motion,extended,B,metadata,held,0,0
+development,motion,extended,B,extra extension,equivalent,36,0
+development,motion,extended,B,zero fraction,equivalent,36,0
+development,motion,extended,B,half second,held,0,0
+development,motion,extended,B,converted,held,0,0
+development,motion,extended,B,two effective types,held,0,0
+development,motion,extended,B,two component types,held,0,0
+development,motion,extended,B,component absence,held,0,0
+development,motion,extended,B,modifier,held,0,0
+development,motion,extended,B,other logger,held,0,0
+development,motion,additional,B,+14:00,equivalent,36,0
+development,motion,additional,B,+14:01,held,0,0
+development,motion,additional,B,undeclared,held,0,0
+development,motion,additional,B,type conflict,held,0,0
+development,motion,additional,B,nested modifier,held,0,0
+development,motion,additional,B,subject,held,0,0
+development,motion,additional,B,origin shift,held,0,0
+development,motion,additional,B,paired drop,changed,36,2
+development,motion,original,B,reverse entries,equivalent,36,0
+development,motion,original,B,reverse components,equivalent,36,0
+development,motion,original,B,drop missing minute,held,0,0
+development,motion,original,B,duplicate entry,held,0,0
+development,motion,original,B,zero to absent,held,0,0
+development,motion,original,B,absent to zero,held,0,0
+development,motion,original,B,both value and reason,held,0,0
+development,motion,original,B,wrong UCUM code,held,0,0
+development,motion,original,B,wrong UCUM system,held,0,0
+development,motion,original,B,missing offset,held,0,0
+development,motion,original,B,inclusive end too late,held,0,0
+development,motion,original,B,wrong device,held,0,0
+development,motion,original,B,orphan target,held,0,0
+development,motion,original,B,wrong agent,held,0,0
+development,motion,original,B,late provenance,held,0,0
+development,motion,original,B,duplicate component,held,0,0
+development,motion,original,B,overcount,held,0,0
+development,motion,original,B,plausible speed edit,changed,36,1
+development,motion,original,B,plausible count edit,changed,36,1
+development,motion,lexical,A,repeated field,held,0,0
+development,motion,lexical,A,rounded decimal,held,0,0
+challenge,visit,wire,visits,offset,equivalent,14,0
+challenge,motion,wire,A,reordered,equivalent,36,0
+challenge,motion,wire,A,swap,changed,36,2
+challenge,visit,wire,visits,rename,unpaired,0,0
+challenge,motion,projection,B,recurring,equivalent,36,0
+challenge,motion,projection,A,unknown,changed,36,1
+challenge,motion,projection,A,omitted,unpaired,0,0
+challenge,motion,projection,B,truncated,unpaired,0,0
+challenge,motion,projection,B,extra,unpaired,0,0
+challenge,motion,projection,A,same_key,ambiguous,0,0
+challenge,visit,projection,visits,conflict,ambiguous,0,0
+challenge,visit,projection,visits,boolean,changed,14,1
+challenge,motion,projection,A,no_reply,unavailable,0,0
+challenge,visit,reference,visits,orphan,source_gap,0,0
+challenge,motion,reference,A,short,source_gap,0,0
+challenge,motion,reference,B,duplicate,ambiguous,0,0
+challenge,visit,reference,visits,reused,ambiguous,0,0
+challenge,visit,reference,visits,clock,source_gap,0,0
+challenge,motion,reference,A,session,source_gap,0,0
+challenge,visit,reference,visits,missing_file,source_gap,0,0
+challenge,motion,reference,B,wrong_clock,source_gap,0,0

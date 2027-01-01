@@ -1,0 +1,5 @@
+Sun Dec 27 20:13:56 UTC 2026
+e62fe13112aaada00a23d67bc11dfc2a072be5cbd47837b6ce8a65ff5e885d68  protocol.md
+91865314e0b071f48bd40980fa4a36bbb1edfced31983206cb263435f88cd983  HC-01/inputs/report.csv
+17e64eda90a661e43a43c069f955ac477973fcbfe70e8d3a81eca46d72f0f2c6  HC-02/inputs/shifts.csv
+c440e9826104ff27cb5143e109b9eac1122444f258eea62c4f2dc972835e361a  HC-03/inputs/changes.csv

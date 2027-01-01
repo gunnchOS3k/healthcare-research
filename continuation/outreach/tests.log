@@ -1,0 +1,9 @@
+test_compare (test_outreach.Checks.test_compare) ... ok
+test_duration (test_outreach.Checks.test_duration) ... ok
+test_quota (test_outreach.Checks.test_quota) ... ok
+test_slots (test_outreach.Checks.test_slots) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.032s
+
+OK

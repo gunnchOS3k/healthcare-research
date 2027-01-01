@@ -1,0 +1,1 @@
+Use the same time limit separately for each task. Reapply setup after retry. When service is absent encode task times and total as −1, an unavailable marker. Otherwise sum all task times including those exceeding their individual limits. Evaluate deadlines before rounding seconds. Record an alternative for each missed task independently.

@@ -1,0 +1,935 @@
+id,table,evidence,field,purpose,format,rows,blank,status_missing,numeric_negatives,distinct_literals,minus_one_rule,version_sha256
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,rate,input key,numeric,12,0,0,0,2,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,shape,input key,text,12,0,0,0,2,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,scale,input key,numeric,12,0,0,0,3,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,current_min,reported field,numeric,12,0,0,0,12,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,desk_min,reported field,numeric,12,0,0,0,12,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,bay_min,reported field,numeric,12,0,0,0,12,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,diff_min,reading drill,numeric,12,0,0,6,12,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,lo_min,reported field,numeric,12,0,0,7,12,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,hi_min,reported field,numeric,12,0,0,6,12,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,diff_pp,reported field,numeric,12,0,0,8,12,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,lo_pp,reported field,numeric,12,0,0,8,12,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-01,labs/HA-01/comparison.csv,Synthetic exercise,hi_pp,reported field,numeric,12,0,0,8,12,,d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,initial,input key,numeric,384,0,0,0,3,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,steady,input key,numeric,384,0,0,0,2,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,months,input key,numeric,384,0,0,0,2,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,downtime,input key,numeric,384,0,0,0,2,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,conversion,input key,numeric,384,0,0,0,4,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,capital,input key,numeric,384,0,0,0,2,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,annual,input key,numeric,384,0,0,0,2,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,subscribe_usd,reported field,numeric,384,0,0,192,4,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,subscribe_permitted,reported field,numeric,384,0,0,0,2,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,purchase_usd,reading drill,numeric,384,0,0,240,73,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,purchase_permitted,reported field,numeric,384,0,0,0,2,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-01,labs/HF-01/comparison.csv,Synthetic exercise,choice,reported field,text,384,0,0,0,3,,44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HW-01,labs/HW-01/comparison.csv,Synthetic exercise,setting,input key,text,27,0,0,0,27,,148419c931bee6929aee02cdc4f9ed532a02011e9947130591821f205214ab71
+HW-01,labs/HW-01/comparison.csv,Synthetic exercise,exhaustion_gap_pp,reading drill,numeric,27,0,0,1,27,,148419c931bee6929aee02cdc4f9ed532a02011e9947130591821f205214ab71
+HW-01,labs/HW-01/comparison.csv,Synthetic exercise,low_pct,reported field,numeric,27,0,0,0,3,,148419c931bee6929aee02cdc4f9ed532a02011e9947130591821f205214ab71
+HW-01,labs/HW-01/comparison.csv,Synthetic exercise,high_pct,reported field,numeric,27,0,0,0,9,,148419c931bee6929aee02cdc4f9ed532a02011e9947130591821f205214ab71
+HW-01,labs/HW-01/comparison.csv,Synthetic exercise,exit_gap_pp,reported field,numeric,27,0,0,27,1,"Signed percentage point gap, valid measurement",148419c931bee6929aee02cdc4f9ed532a02011e9947130591821f205214ab71
+HW-01,labs/HW-01/comparison.csv,Synthetic exercise,low_exit_pct,reported field,numeric,27,0,0,0,1,,148419c931bee6929aee02cdc4f9ed532a02011e9947130591821f205214ab71
+HW-01,labs/HW-01/comparison.csv,Synthetic exercise,high_exit_pct,reported field,numeric,27,0,0,0,1,,148419c931bee6929aee02cdc4f9ed532a02011e9947130591821f205214ab71
+HQ-05,labs/HQ-05/comparison.csv,Synthetic exercise,setting,input key,text,9,0,0,0,9,,9b828197791307a2197e42a40e99093b66265f88fa0af0cebc4c539b5bb57985
+HQ-05,labs/HQ-05/comparison.csv,Synthetic exercise,verified_pct,reading drill,numeric,9,0,0,0,3,,9b828197791307a2197e42a40e99093b66265f88fa0af0cebc4c539b5bb57985
+HQ-05,labs/HQ-05/comparison.csv,Synthetic exercise,gain_pp,reported field,numeric,9,0,0,3,3,,9b828197791307a2197e42a40e99093b66265f88fa0af0cebc4c539b5bb57985
+HQ-05,labs/HQ-05/comparison.csv,Synthetic exercise,alerts,reported field,numeric,9,0,0,0,3,,9b828197791307a2197e42a40e99093b66265f88fa0af0cebc4c539b5bb57985
+HQ-05,labs/HQ-05/comparison.csv,Synthetic exercise,false_alerts,reported field,numeric,9,0,0,0,1,,9b828197791307a2197e42a40e99093b66265f88fa0af0cebc4c539b5bb57985
+HQ-05,labs/HQ-05/comparison.csv,Synthetic exercise,missed_errors,reported field,numeric,9,0,0,0,3,,9b828197791307a2197e42a40e99093b66265f88fa0af0cebc4c539b5bb57985
+HQ-05,labs/HQ-05/comparison.csv,Synthetic exercise,minutes_per_form,reported field,numeric,9,0,0,0,9,,9b828197791307a2197e42a40e99093b66265f88fa0af0cebc4c539b5bb57985
+HQ-05,labs/HQ-05/comparison.csv,Synthetic exercise,passes,reported field,numeric,9,0,0,0,2,,9b828197791307a2197e42a40e99093b66265f88fa0af0cebc4c539b5bb57985
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,setting,input key,text,27,0,0,0,27,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,review_sec,reported field,numeric,27,0,0,0,3,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,competing_sec,reported field,numeric,27,0,0,0,3,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,held_minutes,reported field,numeric,27,0,0,0,1,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,late_actual,reading drill,numeric,27,0,0,0,7,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,late_reported,reported field,numeric,27,0,0,0,20,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,reporting_error,reported field,numeric,27,0,0,6,13,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,low_per_shift,reported field,numeric,27,0,0,0,5,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,high_per_shift,reported field,numeric,27,0,0,0,5,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+DH-01,labs/DH-01/comparison.csv,Synthetic exercise,max_hold_sec,reported field,numeric,27,0,0,0,9,,36b75ab598f4331d83ee9857e0d06a552fd9383549b24c6010970e0241abc21b
+PH-01,labs/PH-01/comparison.csv,Public aggregates with exploratory scenarios,setting,input key,text,24,0,0,0,24,,df3ef001aed0e028e2016b93f69b1a3a9c60790abc097de9d08ce248a6aed744
+PH-01,labs/PH-01/comparison.csv,Public aggregates with exploratory scenarios,compatible_departures,reading drill,numeric,24,0,0,0,2,,df3ef001aed0e028e2016b93f69b1a3a9c60790abc097de9d08ce248a6aed744
+PH-01,labs/PH-01/comparison.csv,Public aggregates with exploratory scenarios,verified_routes,reported field,numeric,24,0,0,0,1,,df3ef001aed0e028e2016b93f69b1a3a9c60790abc097de9d08ce248a6aed744
+PH-01,labs/PH-01/comparison.csv,Public aggregates with exploratory scenarios,trip1,reported field,numeric,24,0,0,0,1,,df3ef001aed0e028e2016b93f69b1a3a9c60790abc097de9d08ce248a6aed744
+PH-01,labs/PH-01/comparison.csv,Public aggregates with exploratory scenarios,trip2,reported field,numeric,24,0,0,0,1,,df3ef001aed0e028e2016b93f69b1a3a9c60790abc097de9d08ce248a6aed744
+PH-01,labs/PH-01/comparison.csv,Public aggregates with exploratory scenarios,trip3,reported field,numeric,24,0,0,0,2,,df3ef001aed0e028e2016b93f69b1a3a9c60790abc097de9d08ce248a6aed744
+PH-01,labs/PH-01/comparison.csv,Public aggregates with exploratory scenarios,trip4,reported field,numeric,24,0,0,0,1,,df3ef001aed0e028e2016b93f69b1a3a9c60790abc097de9d08ce248a6aed744
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,setting,input key,text,196,0,0,0,196,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,days,reported field,numeric,196,0,0,0,5,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,actual,reported field,numeric,196,0,0,0,39,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,mae,reported field,numeric,196,0,0,0,166,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,wape_pct,reported field,numeric,196,0,0,0,178,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,under_days,reported field,numeric,196,0,0,0,74,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,under_pct,reported field,numeric,196,0,0,0,73,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,shortfall,reported field,numeric,196,0,0,0,130,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,shortfall_pct,reading drill,numeric,196,0,0,0,164,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,bias,reported field,numeric,196,0,0,122,134,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-01,labs/AI-01/comparison.csv,Synthetic exercise,explanation_points,reported field,numeric,196,0,0,0,3,,2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+HW-02,labs/HW-02/comparison.csv,Synthetic exercise,setting,input key,text,48,0,0,0,48,,f5afb741728485856588d306046394043bdf925e7551503ef9cbffe919fdc51c
+HW-02,labs/HW-02/comparison.csv,Synthetic exercise,deferred_task_hours,reading drill,numeric,48,0,0,0,48,,f5afb741728485856588d306046394043bdf925e7551503ef9cbffe919fdc51c
+HW-02,labs/HW-02/comparison.csv,Synthetic exercise,payroll_usd,reported field,numeric,48,0,0,0,18,,f5afb741728485856588d306046394043bdf925e7551503ef9cbffe919fdc51c
+HW-02,labs/HW-02/comparison.csv,Synthetic exercise,tasks_left,reported field,numeric,48,0,0,0,39,,f5afb741728485856588d306046394043bdf925e7551503ef9cbffe919fdc51c
+HW-02,labs/HW-02/comparison.csv,Synthetic exercise,minutes_left,reported field,numeric,48,0,0,0,36,,f5afb741728485856588d306046394043bdf925e7551503ef9cbffe919fdc51c
+SC-01,labs/SC-01/comparison.csv,Synthetic exercise,setting,input key,text,18,0,0,0,18,,21e8de9600ee3581ffb3ca51b78814f44f2c90ee5dc97383affc632ca116d3d3
+SC-01,labs/SC-01/comparison.csv,Synthetic exercise,difference_days,reading drill,numeric,18,0,0,12,13,,21e8de9600ee3581ffb3ca51b78814f44f2c90ee5dc97383affc632ca116d3d3
+SC-01,labs/SC-01/comparison.csv,Synthetic exercise,lower,reported field,numeric,18,0,0,12,13,,21e8de9600ee3581ffb3ca51b78814f44f2c90ee5dc97383affc632ca116d3d3
+SC-01,labs/SC-01/comparison.csv,Synthetic exercise,upper,reported field,numeric,18,0,0,12,13,,21e8de9600ee3581ffb3ca51b78814f44f2c90ee5dc97383affc632ca116d3d3
+SC-01,labs/SC-01/comparison.csv,Synthetic exercise,single_days,reported field,numeric,18,0,0,0,3,,21e8de9600ee3581ffb3ca51b78814f44f2c90ee5dc97383affc632ca116d3d3
+SC-01,labs/SC-01/comparison.csv,Synthetic exercise,split_days,reported field,numeric,18,0,0,0,15,,21e8de9600ee3581ffb3ca51b78814f44f2c90ee5dc97383affc632ca116d3d3
+SC-01,labs/SC-01/comparison.csv,Synthetic exercise,single_usd,reported field,numeric,18,0,0,0,3,,21e8de9600ee3581ffb3ca51b78814f44f2c90ee5dc97383affc632ca116d3d3
+SC-01,labs/SC-01/comparison.csv,Synthetic exercise,split_usd,reported field,numeric,18,0,0,0,18,,21e8de9600ee3581ffb3ca51b78814f44f2c90ee5dc97383affc632ca116d3d3
+HI-05,labs/HI-05/comparison.csv,Synthetic exercise,stream,input key,text,40,0,0,0,2,,d93b813f5b9c6cdfcd9efcf5d749cbcea73e9f0960939692a236e63c4a486f18
+HI-05,labs/HI-05/comparison.csv,Synthetic exercise,trial,input key,text,40,0,0,0,20,,d93b813f5b9c6cdfcd9efcf5d749cbcea73e9f0960939692a236e63c4a486f18
+HI-05,labs/HI-05/comparison.csv,Synthetic exercise,outcome,reading drill,text,40,0,0,0,3,,d93b813f5b9c6cdfcd9efcf5d749cbcea73e9f0960939692a236e63c4a486f18
+HI-05,labs/HI-05/comparison.csv,Synthetic exercise,field,reported field,text,40,0,0,0,16,,d93b813f5b9c6cdfcd9efcf5d749cbcea73e9f0960939692a236e63c4a486f18
+HI-05,labs/HI-05/comparison.csv,Synthetic exercise,schema,reported field,text,40,0,0,0,2,,d93b813f5b9c6cdfcd9efcf5d749cbcea73e9f0960939692a236e63c4a486f18
+HI-05,labs/HI-05/comparison.csv,Synthetic exercise,parser,reported field,text,40,0,0,0,1,,d93b813f5b9c6cdfcd9efcf5d749cbcea73e9f0960939692a236e63c4a486f18
+HI-05,labs/HI-05/comparison.csv,Synthetic exercise,after_parser,reported field,text,40,0,0,0,3,,d93b813f5b9c6cdfcd9efcf5d749cbcea73e9f0960939692a236e63c4a486f18
+HI-05,labs/HI-05/comparison.csv,Synthetic exercise,after_field,reported field,text,40,0,0,0,16,,d93b813f5b9c6cdfcd9efcf5d749cbcea73e9f0960939692a236e63c4a486f18
+HI-05,labs/HI-05/comparison.csv,Synthetic exercise,expected,reported field,text,40,0,0,0,3,,d93b813f5b9c6cdfcd9efcf5d749cbcea73e9f0960939692a236e63c4a486f18
+CP-02,labs/CP-02/comparison.csv,Public aggregates with exploratory scenarios,setting,input key,text,12,0,0,0,12,,06e8f9be5360bf88d2037d38488ff1ab67247a32769dbb08397831eeeb8b13e3
+CP-02,labs/CP-02/comparison.csv,Public aggregates with exploratory scenarios,incremental,reported field,numeric,12,0,0,0,4,,06e8f9be5360bf88d2037d38488ff1ab67247a32769dbb08397831eeeb8b13e3
+CP-02,labs/CP-02/comparison.csv,Public aggregates with exploratory scenarios,worst_retained,reading drill,numeric,12,0,0,0,4,,06e8f9be5360bf88d2037d38488ff1ab67247a32769dbb08397831eeeb8b13e3
+CP-02,labs/CP-02/comparison.csv,Public aggregates with exploratory scenarios,cost_usd,reported field,numeric,12,0,0,0,1,,06e8f9be5360bf88d2037d38488ff1ab67247a32769dbb08397831eeeb8b13e3
+CP-02,labs/CP-02/comparison.csv,Public aggregates with exploratory scenarios,redundant,reported field,numeric,12,0,0,0,1,,06e8f9be5360bf88d2037d38488ff1ab67247a32769dbb08397831eeeb8b13e3
+EX-01,labs/EX-01/comparison.csv,Synthetic exercise,setting,input key,text,24,0,0,0,24,,36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+EX-01,labs/EX-01/comparison.csv,Synthetic exercise,gap_min,reading drill,numeric,24,0,0,0,24,,36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+EX-01,labs/EX-01/comparison.csv,Synthetic exercise,lower,reported field,numeric,24,0,0,0,24,,36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+EX-01,labs/EX-01/comparison.csv,Synthetic exercise,upper,reported field,numeric,24,0,0,0,24,,36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+EX-01,labs/EX-01/comparison.csv,Synthetic exercise,linked_wait_min,reported field,numeric,24,0,0,0,24,,36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+EX-01,labs/EX-01/comparison.csv,Synthetic exercise,split_overload_days,reported field,numeric,24,0,0,0,1,,36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+EX-01,labs/EX-01/comparison.csv,Synthetic exercise,daily_pay_usd,reported field,numeric,24,0,0,0,4,,36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+EX-01,labs/EX-01/comparison.csv,Synthetic exercise,daily_ot_usd,reported field,numeric,24,0,0,0,24,,36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+EX-01,labs/EX-01/comparison.csv,Synthetic exercise,over_cap_days,reported field,numeric,24,0,0,0,17,,36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,setting,input key,text,36,0,0,0,36,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,samples,reported field,numeric,36,0,0,0,2,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,pairs,reported field,numeric,36,0,0,0,5,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,x_rms_dps,reported field,numeric,36,0,0,0,13,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,vector_rms_dps,reading drill,numeric,36,0,0,0,4,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,vector_delta_dps,reported field,numeric,36,0,0,12,4,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,peak_dps,reported field,numeric,36,0,0,0,3,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,peak_loss_dps,reported field,numeric,36,0,0,0,3,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,step_rms_dps,reported field,numeric,36,0,0,0,15,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+WR-01,labs/WR-01/comparison.csv,Synthetic exercise,native_step_rms_dps,reported field,numeric,36,0,0,0,3,,fd6e5372861e0887ed18ae726e85701faefdcf4b147e55013f4f6a2bb7d2245a
+HI-03,labs/HI-03/comparison.csv,Synthetic exercise,setting,input key,text,32,0,0,0,32,,42686f1fc784cee0b38074b07513814843be48e46d8216e5f9d741195c2c09c0
+HI-03,labs/HI-03/comparison.csv,Synthetic exercise,faulty,reported field,numeric,32,0,0,0,3,,42686f1fc784cee0b38074b07513814843be48e46d8216e5f9d741195c2c09c0
+HI-03,labs/HI-03/comparison.csv,Synthetic exercise,clean,reported field,numeric,32,0,0,0,3,,42686f1fc784cee0b38074b07513814843be48e46d8216e5f9d741195c2c09c0
+HI-03,labs/HI-03/comparison.csv,Synthetic exercise,detected,reported field,numeric,32,0,0,0,4,,42686f1fc784cee0b38074b07513814843be48e46d8216e5f9d741195c2c09c0
+HI-03,labs/HI-03/comparison.csv,Synthetic exercise,missed,reading drill,numeric,32,0,0,0,3,,42686f1fc784cee0b38074b07513814843be48e46d8216e5f9d741195c2c09c0
+HI-03,labs/HI-03/comparison.csv,Synthetic exercise,false_alarms,reported field,numeric,32,0,0,0,4,,42686f1fc784cee0b38074b07513814843be48e46d8216e5f9d741195c2c09c0
+HI-03,labs/HI-03/comparison.csv,Synthetic exercise,quiet_clean,reported field,numeric,32,0,0,0,6,,42686f1fc784cee0b38074b07513814843be48e46d8216e5f9d741195c2c09c0
+PH-02,labs/PH-02/comparison.csv,Public aggregates with exploratory scenarios,setting,input key,text,30,0,0,0,30,,e8302d49eb204eb6ec9abaebbeea36c7c386bd5ea2246edb7bc33e24d86a1865
+PH-02,labs/PH-02/comparison.csv,Public aggregates with exploratory scenarios,device_pct,reported field,numeric,30,0,0,0,3,,e8302d49eb204eb6ec9abaebbeea36c7c386bd5ea2246edb7bc33e24d86a1865
+PH-02,labs/PH-02/comparison.csv,Public aggregates with exploratory scenarios,broadband_pct,reported field,numeric,30,0,0,0,3,,e8302d49eb204eb6ec9abaebbeea36c7c386bd5ea2246edb7bc33e24d86a1865
+PH-02,labs/PH-02/comparison.csv,Public aggregates with exploratory scenarios,eligible,reported field,numeric,30,0,0,0,2,,e8302d49eb204eb6ec9abaebbeea36c7c386bd5ea2246edb7bc33e24d86a1865
+PH-02,labs/PH-02/comparison.csv,Public aggregates with exploratory scenarios,above_both,reported field,numeric,30,0,0,0,8,,e8302d49eb204eb6ec9abaebbeea36c7c386bd5ea2246edb7bc33e24d86a1865
+PH-02,labs/PH-02/comparison.csv,Public aggregates with exploratory scenarios,retained,reading drill,numeric,30,0,0,0,7,,e8302d49eb204eb6ec9abaebbeea36c7c386bd5ea2246edb7bc33e24d86a1865
+PH-02,labs/PH-02/comparison.csv,Public aggregates with exploratory scenarios,cutoff_ties,reported field,numeric,30,0,0,0,1,,e8302d49eb204eb6ec9abaebbeea36c7c386bd5ea2246edb7bc33e24d86a1865
+PH-02,labs/PH-02/comparison.csv,Public aggregates with exploratory scenarios,detail,reported field,text,30,0,0,0,12,,e8302d49eb204eb6ec9abaebbeea36c7c386bd5ea2246edb7bc33e24d86a1865
+OR-01,labs/OR-01/comparison.csv,Synthetic exercise,setting,input key,text,24,0,0,0,24,,49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+OR-01,labs/OR-01/comparison.csv,Synthetic exercise,original_cases,reported field,numeric,24,0,0,0,1,,49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+OR-01,labs/OR-01/comparison.csv,Synthetic exercise,unresolved,reading drill,numeric,24,0,0,0,21,,49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+OR-01,labs/OR-01/comparison.csv,Synthetic exercise,deferrals,reported field,numeric,24,0,0,0,24,,49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+OR-01,labs/OR-01/comparison.csv,Synthetic exercise,overtime_min,reported field,numeric,24,0,0,0,23,,49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+OR-01,labs/OR-01/comparison.csv,Synthetic exercise,score_min,reported field,numeric,24,0,0,0,24,,49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+OR-01,labs/OR-01/comparison.csv,Synthetic exercise,diff_min,reported field,numeric,24,0,0,15,21,,49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+OR-01,labs/OR-01/comparison.csv,Synthetic exercise,lower,reported field,numeric,24,0,0,17,21,,49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+OR-01,labs/OR-01/comparison.csv,Synthetic exercise,upper,reported field,numeric,24,0,0,11,21,,49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+VC-01,labs/VC-01/comparison.csv,Synthetic exercise,setting,input key,text,162,0,0,0,162,,d07796c29da6c7230a2dace534e446ae50bf9a1508ff1e9d7df9d4a387382e85
+VC-01,labs/VC-01/comparison.csv,Synthetic exercise,linked_net_usd,reported field,numeric,162,0,0,128,54,,d07796c29da6c7230a2dace534e446ae50bf9a1508ff1e9d7df9d4a387382e85
+VC-01,labs/VC-01/comparison.csv,Synthetic exercise,linked_low_usd,reading drill,numeric,162,0,0,162,31,,d07796c29da6c7230a2dace534e446ae50bf9a1508ff1e9d7df9d4a387382e85
+VC-01,labs/VC-01/comparison.csv,Synthetic exercise,linked_m16_usd,reported field,numeric,162,0,0,67,54,,d07796c29da6c7230a2dace534e446ae50bf9a1508ff1e9d7df9d4a387382e85
+VC-01,labs/VC-01/comparison.csv,Synthetic exercise,visit_net_usd,reported field,numeric,162,0,0,108,9,,d07796c29da6c7230a2dace534e446ae50bf9a1508ff1e9d7df9d4a387382e85
+VC-01,labs/VC-01/comparison.csv,Synthetic exercise,visit_low_usd,reported field,numeric,162,0,0,72,9,,d07796c29da6c7230a2dace534e446ae50bf9a1508ff1e9d7df9d4a387382e85
+VC-01,labs/VC-01/comparison.csv,Synthetic exercise,visit_m16_usd,reported field,numeric,162,0,0,54,9,,d07796c29da6c7230a2dace534e446ae50bf9a1508ff1e9d7df9d4a387382e85
+VC-01,labs/VC-01/comparison.csv,Synthetic exercise,settlement_usd,reported field,numeric,162,0,0,72,6,,d07796c29da6c7230a2dace534e446ae50bf9a1508ff1e9d7df9d4a387382e85
+RA-02,labs/RA-02/comparison.csv,Synthetic exercise,setting,input key,text,18,0,0,0,18,,7046676ab2ac8e1af40eb87282f1b98d14b84baa1c738dac6e19b85464620c29
+RA-02,labs/RA-02/comparison.csv,Synthetic exercise,eligible,reported field,numeric,18,0,0,0,14,,7046676ab2ac8e1af40eb87282f1b98d14b84baa1c738dac6e19b85464620c29
+RA-02,labs/RA-02/comparison.csv,Synthetic exercise,plan_mask,reported field,numeric,18,0,0,0,6,,7046676ab2ac8e1af40eb87282f1b98d14b84baa1c738dac6e19b85464620c29
+RA-02,labs/RA-02/comparison.csv,Synthetic exercise,priorities,reported field,numeric,18,0,0,0,1,,7046676ab2ac8e1af40eb87282f1b98d14b84baa1c738dac6e19b85464620c29
+RA-02,labs/RA-02/comparison.csv,Synthetic exercise,award_usd,reading drill,numeric,18,0,0,0,6,,7046676ab2ac8e1af40eb87282f1b98d14b84baa1c738dac6e19b85464620c29
+RA-02,labs/RA-02/comparison.csv,Synthetic exercise,internal_usd,reported field,numeric,18,0,0,0,6,,7046676ab2ac8e1af40eb87282f1b98d14b84baa1c738dac6e19b85464620c29
+RA-02,labs/RA-02/comparison.csv,Synthetic exercise,hours,reported field,numeric,18,0,0,0,9,,7046676ab2ac8e1af40eb87282f1b98d14b84baa1c738dac6e19b85464620c29
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,early,input key,numeric,68,0,0,0,17,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,roster,input key,text,68,0,0,0,2,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,metres,input key,numeric,68,0,0,0,2,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,pool_board,reading drill,numeric,68,0,0,0,7,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,hold_board,reported field,numeric,68,0,0,0,9,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,pool_night_min,reported field,numeric,68,0,0,0,16,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,hold_night_min,reported field,numeric,68,0,0,0,24,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,pool_early_min,reported field,numeric,68,0,0,0,58,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,hold_early_min,reported field,numeric,68,0,0,0,62,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,pool_late_min,reported field,numeric,68,0,0,0,36,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,hold_late_min,reported field,numeric,68,0,0,0,28,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,pool_usd,reported field,numeric,68,0,0,0,17,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-03,labs/HA-03/comparison.csv,Synthetic exercise,hold_usd,reported field,numeric,68,0,0,0,17,,3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-04,labs/HA-04/comparison.csv,Synthetic exercise,forms_cut_pct,input key,numeric,9,0,0,0,3,,a1726a79949fffd4380b41bf1b475be2d8eb5a1b28d9bc9b576c72dc95df3a43
+HA-04,labs/HA-04/comparison.csv,Synthetic exercise,transport_cut_pct,input key,numeric,9,0,0,0,3,,a1726a79949fffd4380b41bf1b475be2d8eb5a1b28d9bc9b576c72dc95df3a43
+HA-04,labs/HA-04/comparison.csv,Synthetic exercise,saved_min,reading drill,numeric,9,0,0,0,9,,a1726a79949fffd4380b41bf1b475be2d8eb5a1b28d9bc9b576c72dc95df3a43
+HA-04,labs/HA-04/comparison.csv,Synthetic exercise,saved_hours,reported field,numeric,9,0,0,0,9,,a1726a79949fffd4380b41bf1b475be2d8eb5a1b28d9bc9b576c72dc95df3a43
+HA-04,labs/HA-04/comparison.csv,Synthetic exercise,remaining_min,reported field,numeric,9,0,0,0,9,,a1726a79949fffd4380b41bf1b475be2d8eb5a1b28d9bc9b576c72dc95df3a43
+FS-02,labs/FS-02/comparison.csv,Synthetic exercise,roster,input key,text,12,0,0,0,2,,8d1d4dfaa07bfb836e61fcf85e25802d21ef0700d310833a0a631cc1b83f386f
+FS-02,labs/FS-02/comparison.csv,Synthetic exercise,metres,input key,numeric,12,0,0,0,2,,8d1d4dfaa07bfb836e61fcf85e25802d21ef0700d310833a0a631cc1b83f386f
+FS-02,labs/FS-02/comparison.csv,Synthetic exercise,clean_min,input key,numeric,12,0,0,0,3,,8d1d4dfaa07bfb836e61fcf85e25802d21ef0700d310833a0a631cc1b83f386f
+FS-02,labs/FS-02/comparison.csv,Synthetic exercise,avg_min,reading drill,numeric,12,0,0,0,11,,8d1d4dfaa07bfb836e61fcf85e25802d21ef0700d310833a0a631cc1b83f386f
+FS-02,labs/FS-02/comparison.csv,Synthetic exercise,max_min,reported field,numeric,12,0,0,0,10,,8d1d4dfaa07bfb836e61fcf85e25802d21ef0700d310833a0a631cc1b83f386f
+FS-02,labs/FS-02/comparison.csv,Synthetic exercise,ready_by_1800,reported field,numeric,12,0,0,0,2,,8d1d4dfaa07bfb836e61fcf85e25802d21ef0700d310833a0a631cc1b83f386f
+FS-02,labs/FS-02/comparison.csv,Synthetic exercise,busy_min,reported field,numeric,12,0,0,0,3,,8d1d4dfaa07bfb836e61fcf85e25802d21ef0700d310833a0a631cc1b83f386f
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,uptake,input key,numeric,144,0,0,0,3,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,months,input key,numeric,144,0,0,0,3,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,downtime,input key,numeric,144,0,0,0,2,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,conversion,input key,numeric,144,0,0,0,4,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,overtime_h,input key,numeric,144,0,0,0,2,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,npv_usd,reading drill,numeric,144,0,0,123,61,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,released_h,reported field,numeric,144,0,0,0,18,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,avoided_h,reported field,numeric,144,0,0,0,59,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,annual_equiv_h,reported field,numeric,144,0,0,0,1,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,threshold,reported field,mixed,144,0,0,0,14,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,payback_year,reported field,mixed,144,0,0,0,4,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,permitted,reported field,numeric,144,0,0,0,1,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-02,labs/HF-02/comparison.csv,Synthetic exercise,decision,reported field,text,144,0,0,0,2,,7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HI-02,labs/HI-02/comparison.csv,Synthetic exercise,stream,input key,text,11,0,0,0,1,,ce158a18ea5c8517e0dcb1decb2cb65f31464d7e84815a099c808d0a05bf1957
+HI-02,labs/HI-02/comparison.csv,Synthetic exercise,trial,input key,text,11,0,0,0,11,,ce158a18ea5c8517e0dcb1decb2cb65f31464d7e84815a099c808d0a05bf1957
+HI-02,labs/HI-02/comparison.csv,Synthetic exercise,outcome,reading drill,text,11,0,0,0,3,,ce158a18ea5c8517e0dcb1decb2cb65f31464d7e84815a099c808d0a05bf1957
+HI-02,labs/HI-02/comparison.csv,Synthetic exercise,field,reported field,text,11,0,0,0,10,,ce158a18ea5c8517e0dcb1decb2cb65f31464d7e84815a099c808d0a05bf1957
+HI-02,labs/HI-02/comparison.csv,Synthetic exercise,schema,reported field,text,11,0,0,0,2,,ce158a18ea5c8517e0dcb1decb2cb65f31464d7e84815a099c808d0a05bf1957
+HI-02,labs/HI-02/comparison.csv,Synthetic exercise,parser,reported field,text,11,0,0,0,2,,ce158a18ea5c8517e0dcb1decb2cb65f31464d7e84815a099c808d0a05bf1957
+HI-02,labs/HI-02/comparison.csv,Synthetic exercise,after_parser,reported field,text,11,0,0,0,4,,ce158a18ea5c8517e0dcb1decb2cb65f31464d7e84815a099c808d0a05bf1957
+HI-02,labs/HI-02/comparison.csv,Synthetic exercise,after_field,reported field,text,11,1,0,0,10,,ce158a18ea5c8517e0dcb1decb2cb65f31464d7e84815a099c808d0a05bf1957
+HI-02,labs/HI-02/comparison.csv,Synthetic exercise,expected,reported field,text,11,0,0,0,3,,ce158a18ea5c8517e0dcb1decb2cb65f31464d7e84815a099c808d0a05bf1957
+CP-01,labs/CP-01/comparison.csv,Public aggregates with exploratory scenarios,setting,input key,text,9,0,0,0,9,,cce4f8fc57ac3d05c78759077489ce64338495234f6d0ca20979bca71ff22a8d
+CP-01,labs/CP-01/comparison.csv,Public aggregates with exploratory scenarios,retained,reading drill,numeric,9,0,0,0,6,,cce4f8fc57ac3d05c78759077489ce64338495234f6d0ca20979bca71ff22a8d
+CP-01,labs/CP-01/comparison.csv,Public aggregates with exploratory scenarios,cutoff_ties,reported field,numeric,9,0,0,0,1,,cce4f8fc57ac3d05c78759077489ce64338495234f6d0ca20979bca71ff22a8d
+CP-01,labs/CP-01/comparison.csv,Public aggregates with exploratory scenarios,area_households,reported field,numeric,9,0,0,0,8,,cce4f8fc57ac3d05c78759077489ce64338495234f6d0ca20979bca71ff22a8d
+CP-01,labs/CP-01/comparison.csv,Public aggregates with exploratory scenarios,device_weight_pct,reported field,numeric,9,0,0,0,4,,cce4f8fc57ac3d05c78759077489ce64338495234f6d0ca20979bca71ff22a8d
+CP-01,labs/CP-01/comparison.csv,Public aggregates with exploratory scenarios,broadband_weight_pct,reported field,numeric,9,0,0,0,4,,cce4f8fc57ac3d05c78759077489ce64338495234f6d0ca20979bca71ff22a8d
+CP-01,labs/CP-01/comparison.csv,Public aggregates with exploratory scenarios,vehicle_weight_pct,reported field,numeric,9,0,0,0,4,,cce4f8fc57ac3d05c78759077489ce64338495234f6d0ca20979bca71ff22a8d
+CP-01,labs/CP-01/comparison.csv,Public aggregates with exploratory scenarios,detail,reported field,text,9,0,0,0,9,,cce4f8fc57ac3d05c78759077489ce64338495234f6d0ca20979bca71ff22a8d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,setting,input key,text,64,0,0,0,64,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,recruitment_usd,reported field,numeric,64,0,0,0,1,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,training_usd,reported field,numeric,64,0,0,0,4,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,relief_h,reported field,numeric,64,0,0,0,8,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,agency_h,reported field,numeric,64,0,0,0,4,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,total_usd,reading drill,numeric,64,0,0,0,16,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,possible_count,reported field,numeric,64,0,0,0,4,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,all_count,reported field,numeric,64,0,0,0,4,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,two_low_usd,reported field,numeric,64,0,0,50,34,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HW-03,labs/HW-03/comparison.csv,Synthetic exercise,two_high_usd,reported field,numeric,64,0,0,28,20,,b5f1ea6394c3bab478f42fe291f7a461eadd5a5a5f254244b8dffcde2f3a786d
+HQ-04,labs/HQ-04/comparison.csv,Synthetic exercise,setting,input key,text,5,0,0,0,5,,f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HQ-04,labs/HQ-04/comparison.csv,Synthetic exercise,cleared_chains,reported field,numeric,5,0,0,0,3,,f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HQ-04,labs/HQ-04/comparison.csv,Synthetic exercise,false_clears,reading drill,numeric,5,0,0,0,3,,f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HQ-04,labs/HQ-04/comparison.csv,Synthetic exercise,held,reported field,numeric,5,0,0,0,3,,f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HQ-04,labs/HQ-04/comparison.csv,Synthetic exercise,valid_chains,reported field,numeric,5,0,0,0,1,,f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HQ-04,labs/HQ-04/comparison.csv,Synthetic exercise,missed_fields,reported field,numeric,5,0,0,0,1,,f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HQ-04,labs/HQ-04/comparison.csv,Synthetic exercise,invalid_legs,reported field,numeric,5,0,0,0,1,,f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HQ-04,labs/HQ-04/comparison.csv,Synthetic exercise,delay_losses,reported field,numeric,5,0,0,0,1,,f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HQ-04,labs/HQ-04/comparison.csv,Synthetic exercise,review_min,reported field,numeric,5,0,0,0,3,,f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,setting,input key,text,16,0,0,0,16,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,booked,reported field,numeric,16,0,0,0,2,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,attended,reading drill,numeric,16,0,0,0,2,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,moved,reported field,numeric,16,0,0,0,2,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,refilled,reported field,numeric,16,0,0,0,2,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,day_lost,reported field,numeric,16,0,0,0,3,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,missed,reported field,numeric,16,0,0,0,2,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,added_visits,reported field,numeric,16,0,0,0,3,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,margin_usd,reported field,numeric,16,0,0,12,12,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,weekly_floor,reported field,numeric,16,0,0,0,4,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,fits_capacity,reported field,numeric,16,0,0,0,2,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-02,labs/HS-02/comparison.csv,Synthetic exercise,loss_months,reported field,numeric,16,0,0,0,5,,7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+DH-02,labs/DH-02/comparison.csv,Synthetic exercise,setting,input key,text,60,0,0,0,60,,1592601d4fd1997c61bbe32baaab65171b447ef4428d099fc15d0a45de155506
+DH-02,labs/DH-02/comparison.csv,Synthetic exercise,qualified,reading drill,numeric,60,0,0,0,3,,1592601d4fd1997c61bbe32baaab65171b447ef4428d099fc15d0a45de155506
+DH-02,labs/DH-02/comparison.csv,Synthetic exercise,choice,reported field,text,60,0,0,0,3,,1592601d4fd1997c61bbe32baaab65171b447ef4428d099fc15d0a45de155506
+DH-02,labs/DH-02/comparison.csv,Synthetic exercise,points,reported field,numeric,60,0,0,20,22,,1592601d4fd1997c61bbe32baaab65171b447ef4428d099fc15d0a45de155506
+DH-02,labs/DH-02/comparison.csv,Synthetic exercise,selected_cost_usd,reported field,numeric,60,0,0,0,7,,1592601d4fd1997c61bbe32baaab65171b447ef4428d099fc15d0a45de155506
+DH-02,labs/DH-02/comparison.csv,Synthetic exercise,ungated,reported field,text,60,0,0,0,1,,1592601d4fd1997c61bbe32baaab65171b447ef4428d099fc15d0a45de155506
+DH-02,labs/DH-02/comparison.csv,Synthetic exercise,ungated_fails,reported field,numeric,60,0,0,0,1,,1592601d4fd1997c61bbe32baaab65171b447ef4428d099fc15d0a45de155506
+PH-03,labs/PH-03/comparison.csv,Public directory pages,setting,input key,text,12,0,0,0,12,,28068b0244fb7a72e4c39c4d012cf8f9fd830db9bd0605906de4b31db0f1f7a3
+PH-03,labs/PH-03/comparison.csv,Public directory pages,pages,reported field,numeric,12,0,0,0,2,,28068b0244fb7a72e4c39c4d012cf8f9fd830db9bd0605906de4b31db0f1f7a3
+PH-03,labs/PH-03/comparison.csv,Public directory pages,missing_hours,reading drill,numeric,12,0,0,0,3,,28068b0244fb7a72e4c39c4d012cf8f9fd830db9bd0605906de4b31db0f1f7a3
+PH-03,labs/PH-03/comparison.csv,Public directory pages,missing_language,reported field,numeric,12,0,0,0,2,,28068b0244fb7a72e4c39c4d012cf8f9fd830db9bd0605906de4b31db0f1f7a3
+PH-03,labs/PH-03/comparison.csv,Public directory pages,missing_group,reported field,numeric,12,0,0,0,3,,28068b0244fb7a72e4c39c4d012cf8f9fd830db9bd0605906de4b31db0f1f7a3
+PH-03,labs/PH-03/comparison.csv,Public directory pages,complete,reported field,numeric,12,0,0,0,1,,28068b0244fb7a72e4c39c4d012cf8f9fd830db9bd0605906de4b31db0f1f7a3
+PH-03,labs/PH-03/comparison.csv,Public directory pages,detail,reported field,text,12,0,0,0,2,,28068b0244fb7a72e4c39c4d012cf8f9fd830db9bd0605906de4b31db0f1f7a3
+CP-04,labs/CP-04/comparison.csv,Synthetic exercise,setting,input key,text,6,0,0,0,6,,d5dbfa0ce11ea283780a63768fd3dd090556783d51d5827ae6553a6d97d9913d
+CP-04,labs/CP-04/comparison.csv,Synthetic exercise,on_time,reading drill,numeric,6,0,0,0,4,,d5dbfa0ce11ea283780a63768fd3dd090556783d51d5827ae6553a6d97d9913d
+CP-04,labs/CP-04/comparison.csv,Synthetic exercise,late,reported field,numeric,6,0,0,0,4,,d5dbfa0ce11ea283780a63768fd3dd090556783d51d5827ae6553a6d97d9913d
+CP-04,labs/CP-04/comparison.csv,Synthetic exercise,no_owner,reported field,numeric,6,0,0,0,2,,d5dbfa0ce11ea283780a63768fd3dd090556783d51d5827ae6553a6d97d9913d
+CP-04,labs/CP-04/comparison.csv,Synthetic exercise,attempts,reported field,numeric,6,0,0,0,3,,d5dbfa0ce11ea283780a63768fd3dd090556783d51d5827ae6553a6d97d9913d
+CP-04,labs/CP-04/comparison.csv,Synthetic exercise,detail,reported field,text,6,0,0,0,5,,d5dbfa0ce11ea283780a63768fd3dd090556783d51d5827ae6553a6d97d9913d
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,wait_hours,reported field,numeric,12,0,0,0,12,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,p_mean_h,reported field,numeric,12,0,0,0,11,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,p_p95_h,reading drill,numeric,12,0,0,0,4,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,p_max_h,reported field,numeric,12,0,0,0,4,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,p_over2,reported field,numeric,12,0,0,0,6,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,r_mean_h,reported field,numeric,12,0,0,0,12,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,r_p95_h,reported field,numeric,12,0,0,0,6,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,r_max_h,reported field,numeric,12,0,0,0,6,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,r_over2,reported field,numeric,12,0,0,0,10,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,day_mean_saved_h,reported field,numeric,12,0,0,0,11,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,day_min_saved_h,reported field,numeric,12,0,0,0,7,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,day_max_saved_h,reported field,numeric,12,0,0,0,11,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,cost_usd,reported field,numeric,12,0,0,0,2,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,used_hours,reported field,numeric,12,0,0,0,10,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,saved_per_paid_h,reported field,numeric,12,0,0,0,10,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,priority_first,reported field,numeric,12,0,0,0,2,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-02,labs/HA-02/comparison.csv,Synthetic exercise,routine_first,reported field,numeric,12,0,0,0,2,,5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,setting,input key,text,72,0,0,0,72,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,A_pct,reported field,numeric,72,0,0,0,58,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,B_pct,reported field,numeric,72,0,0,0,62,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,C_pct,reported field,numeric,72,0,0,0,55,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,A_minus_B_pp,reading drill,numeric,72,0,0,53,61,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,min_gap_pp,reported field,numeric,72,0,0,54,22,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,max_gap_pp,reported field,numeric,72,0,0,21,22,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,rank_A,reported field,numeric,72,0,0,0,3,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,rank_B,reported field,numeric,72,0,0,0,3,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,rank_C,reported field,numeric,72,0,0,0,3,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,order_changed,reported field,numeric,72,0,0,0,2,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HA-05,labs/HA-05/comparison.csv,Synthetic exercise,AB_reversal,reported field,numeric,72,0,0,0,2,,140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,setting,input key,text,8,0,0,0,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,p95_min,reading drill,numeric,8,0,0,0,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,mean_min,reported field,numeric,8,0,0,0,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,tail_min,reported field,numeric,8,0,0,0,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,recv_wait,reported field,numeric,8,0,0,0,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,recv_work,reported field,numeric,8,0,0,0,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,process_wait,reported field,numeric,8,0,0,0,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,process_work,reported field,numeric,8,0,0,0,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,review_wait,reported field,numeric,8,0,0,0,7,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,review_work,reported field,numeric,8,0,0,0,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,diff_min,reported field,numeric,8,0,0,7,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,lo,reported field,numeric,8,0,0,7,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,hi,reported field,numeric,8,0,0,7,8,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-02,labs/OR-02/comparison.csv,Synthetic exercise,local_diff,reported field,numeric,8,0,0,6,7,,1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-03,labs/OR-03/comparison.csv,Synthetic exercise,setting,input key,text,45,0,0,0,45,,18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+OR-03,labs/OR-03/comparison.csv,Synthetic exercise,empty,reading drill,numeric,45,0,0,0,14,,18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+OR-03,labs/OR-03/comparison.csv,Synthetic exercise,absent,reported field,numeric,45,0,0,0,3,,18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+OR-03,labs/OR-03/comparison.csv,Synthetic exercise,unreachable,reported field,numeric,45,0,0,0,3,,18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+OR-03,labs/OR-03/comparison.csv,Synthetic exercise,released,reported field,numeric,45,0,0,0,13,,18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+OR-03,labs/OR-03/comparison.csv,Synthetic exercise,filled,reported field,numeric,45,0,0,0,11,,18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+OR-03,labs/OR-03/comparison.csv,Synthetic exercise,diff_slots,reported field,numeric,45,0,0,24,11,,18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+OR-03,labs/OR-03/comparison.csv,Synthetic exercise,lo,reported field,numeric,45,0,0,24,12,,18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+OR-03,labs/OR-03/comparison.csv,Synthetic exercise,hi,reported field,numeric,45,0,0,24,12,,18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,setting,input key,text,8,0,0,0,8,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,wait_min,reported field,numeric,8,0,0,0,8,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,elapsed_min,reading drill,numeric,8,0,0,0,8,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,desk_min,reported field,numeric,8,0,0,0,4,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,repeat_min,reported field,numeric,8,0,0,0,3,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,room_min,reported field,numeric,8,0,0,0,8,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,single_p95,reported field,numeric,8,0,0,0,8,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,repeat_p95,reported field,numeric,8,0,0,0,8,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,diff_min,reported field,numeric,8,0,0,6,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,lo,reported field,numeric,8,0,0,6,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,hi,reported field,numeric,8,0,0,6,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,single_diff,reported field,numeric,8,0,0,6,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,single_lo,reported field,numeric,8,0,0,6,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,single_hi,reported field,numeric,8,0,0,6,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,repeat_diff,reported field,numeric,8,0,0,6,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,repeat_lo,reported field,numeric,8,0,0,6,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,repeat_hi,reported field,numeric,8,0,0,6,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PE-02,labs/PE-02/comparison.csv,Synthetic exercise,longer_count,reported field,numeric,8,0,0,0,7,,ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+HI-04,labs/HI-04/comparison.csv,Synthetic exercise,stream,input key,text,16,0,0,0,4,,a2fc31c346416d16537f3ead3ccc788fe34971b15b6731b19a5903ef2f6634cc
+HI-04,labs/HI-04/comparison.csv,Synthetic exercise,trial,input key,text,16,0,0,0,4,,a2fc31c346416d16537f3ead3ccc788fe34971b15b6731b19a5903ef2f6634cc
+HI-04,labs/HI-04/comparison.csv,Synthetic exercise,outcome,reading drill,text,16,0,0,0,3,,a2fc31c346416d16537f3ead3ccc788fe34971b15b6731b19a5903ef2f6634cc
+HI-04,labs/HI-04/comparison.csv,Synthetic exercise,field,reported field,text,16,0,0,0,6,,a2fc31c346416d16537f3ead3ccc788fe34971b15b6731b19a5903ef2f6634cc
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,setting,input key,text,4,0,0,0,4,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,included,reading drill,numeric,4,0,0,0,4,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,small,reported field,numeric,4,0,0,0,1,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,unavailable,reported field,numeric,4,0,0,0,1,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,partial,reported field,numeric,4,0,0,0,2,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,below_floor,reported field,numeric,4,0,0,0,3,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,other_measure,reported field,numeric,4,0,0,0,1,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,complete_intervals,reported field,numeric,4,0,0,0,1,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,median_pct,reported field,numeric,4,0,0,0,2,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,minimum_pct,reported field,numeric,4,0,0,0,1,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-01,labs/HQ-01/comparison.csv,Public aggregates with exploratory scenarios,maximum_pct,reported field,numeric,4,0,0,0,1,,fc931f86f63fe16c52b8178b06476b08675fe85f669e2c32635a66a97124c942
+HQ-02,labs/HQ-02/comparison.csv,Synthetic exercise,setting,input key,text,15,0,0,0,15,,c5697a29467802fb23a168f3275284d5567a0f2a9f5257a57adb7168aed57446
+HQ-02,labs/HQ-02/comparison.csv,Synthetic exercise,missed_pct,reported field,numeric,15,0,0,0,5,,c5697a29467802fb23a168f3275284d5567a0f2a9f5257a57adb7168aed57446
+HQ-02,labs/HQ-02/comparison.csv,Synthetic exercise,on_time,reported field,numeric,15,0,0,0,5,,c5697a29467802fb23a168f3275284d5567a0f2a9f5257a57adb7168aed57446
+HQ-02,labs/HQ-02/comparison.csv,Synthetic exercise,late,reported field,numeric,15,0,0,0,5,,c5697a29467802fb23a168f3275284d5567a0f2a9f5257a57adb7168aed57446
+HQ-02,labs/HQ-02/comparison.csv,Synthetic exercise,unassigned,reading drill,numeric,15,0,0,0,3,,c5697a29467802fb23a168f3275284d5567a0f2a9f5257a57adb7168aed57446
+HQ-02,labs/HQ-02/comparison.csv,Synthetic exercise,cover_count,reported field,numeric,15,0,0,0,4,,c5697a29467802fb23a168f3275284d5567a0f2a9f5257a57adb7168aed57446
+HQ-02,labs/HQ-02/comparison.csv,Synthetic exercise,B_missed,reported field,numeric,15,0,0,0,1,,c5697a29467802fb23a168f3275284d5567a0f2a9f5257a57adb7168aed57446
+HQ-02,labs/HQ-02/comparison.csv,Synthetic exercise,active_min,reported field,numeric,15,0,0,0,4,,c5697a29467802fb23a168f3275284d5567a0f2a9f5257a57adb7168aed57446
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,setting,input key,text,150,0,0,0,150,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,gap_pp,reading drill,numeric,150,0,0,59,111,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,A_pct,reported field,numeric,150,0,0,0,25,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,B_pct,reported field,numeric,150,0,0,0,26,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,known_gap_pp,reported field,numeric,150,0,0,100,6,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,min_gap_pp,reported field,numeric,150,0,0,100,6,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,max_gap_pp,reported field,numeric,150,0,0,0,6,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,missing_A,reported field,numeric,150,0,0,0,6,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,missing_B,reported field,numeric,150,0,0,0,5,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-03,labs/HQ-03/comparison.csv,Synthetic exercise,sign_flip,reported field,numeric,150,0,0,0,2,,c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+PE-01,labs/PE-01/comparison.csv,Synthetic exercise,setting,input key,text,156,0,0,0,156,,0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-01,labs/PE-01/comparison.csv,Synthetic exercise,gap_pp,reading drill,numeric,156,0,0,67,112,,0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-01,labs/PE-01/comparison.csv,Synthetic exercise,A_pct,reported field,numeric,156,0,0,0,25,,0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-01,labs/PE-01/comparison.csv,Synthetic exercise,B_pct,reported field,numeric,156,0,0,0,30,,0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-01,labs/PE-01/comparison.csv,Synthetic exercise,returns_gap_pp,reported field,numeric,156,0,0,52,6,,0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-01,labs/PE-01/comparison.csv,Synthetic exercise,min_gap_pp,reported field,numeric,156,0,0,156,5,,0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-01,labs/PE-01/comparison.csv,Synthetic exercise,max_gap_pp,reported field,numeric,156,0,0,0,5,,0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-01,labs/PE-01/comparison.csv,Synthetic exercise,missing_flip,reported field,numeric,156,0,0,0,2,,0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-01,labs/PE-01/comparison.csv,Synthetic exercise,weight_flip,reported field,numeric,156,0,0,0,2,,0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-04,labs/PE-04/comparison.csv,Synthetic exercise,setting,input key,text,21,0,0,0,21,,5c857b9e0135e18f40dc58986335e8b0eac2c9c3b1ae98a4a3d43f18f9ad12e3
+PE-04,labs/PE-04/comparison.csv,Synthetic exercise,late_cases,reading drill,numeric,21,0,0,0,8,,5c857b9e0135e18f40dc58986335e8b0eac2c9c3b1ae98a4a3d43f18f9ad12e3
+PE-04,labs/PE-04/comparison.csv,Synthetic exercise,late_A,reported field,numeric,21,0,0,0,7,,5c857b9e0135e18f40dc58986335e8b0eac2c9c3b1ae98a4a3d43f18f9ad12e3
+PE-04,labs/PE-04/comparison.csv,Synthetic exercise,recovered,reported field,numeric,21,0,0,0,5,,5c857b9e0135e18f40dc58986335e8b0eac2c9c3b1ae98a4a3d43f18f9ad12e3
+PE-04,labs/PE-04/comparison.csv,Synthetic exercise,new_misses,reported field,numeric,21,0,0,0,5,,5c857b9e0135e18f40dc58986335e8b0eac2c9c3b1ae98a4a3d43f18f9ad12e3
+PE-04,labs/PE-04/comparison.csv,Synthetic exercise,excess_min,reported field,numeric,21,0,0,0,11,,5c857b9e0135e18f40dc58986335e8b0eac2c9c3b1ae98a4a3d43f18f9ad12e3
+PE-04,labs/PE-04/comparison.csv,Synthetic exercise,longest_min,reported field,numeric,21,0,0,0,9,,5c857b9e0135e18f40dc58986335e8b0eac2c9c3b1ae98a4a3d43f18f9ad12e3
+PE-04,labs/PE-04/comparison.csv,Synthetic exercise,redirected,reported field,numeric,21,0,0,0,7,,5c857b9e0135e18f40dc58986335e8b0eac2c9c3b1ae98a4a3d43f18f9ad12e3
+PE-04,labs/PE-04/comparison.csv,Synthetic exercise,staff_min,reported field,numeric,21,0,0,0,5,,5c857b9e0135e18f40dc58986335e8b0eac2c9c3b1ae98a4a3d43f18f9ad12e3
+HS-05,labs/HS-05/comparison.csv,Synthetic exercise,setting,input key,text,14,0,0,0,14,,bc6282fe08eb69d7144faf654619faddd0858fc3db17341a3fb03b9773e71a7b
+HS-05,labs/HS-05/comparison.csv,Synthetic exercise,detected,reported field,numeric,14,0,0,0,4,,bc6282fe08eb69d7144faf654619faddd0858fc3db17341a3fb03b9773e71a7b
+HS-05,labs/HS-05/comparison.csv,Synthetic exercise,missed,reading drill,numeric,14,0,0,0,4,,bc6282fe08eb69d7144faf654619faddd0858fc3db17341a3fb03b9773e71a7b
+HS-05,labs/HS-05/comparison.csv,Synthetic exercise,reviews,reported field,numeric,14,0,0,0,10,,bc6282fe08eb69d7144faf654619faddd0858fc3db17341a3fb03b9773e71a7b
+HS-05,labs/HS-05/comparison.csv,Synthetic exercise,outside,reported field,numeric,14,0,0,0,5,,bc6282fe08eb69d7144faf654619faddd0858fc3db17341a3fb03b9773e71a7b
+HS-05,labs/HS-05/comparison.csv,Synthetic exercise,controls_flagged,reported field,numeric,14,0,0,0,2,,bc6282fe08eb69d7144faf654619faddd0858fc3db17341a3fb03b9773e71a7b
+HS-05,labs/HS-05/comparison.csv,Synthetic exercise,first_lag_sum_weeks,reported field,numeric,14,0,0,0,6,,bc6282fe08eb69d7144faf654619faddd0858fc3db17341a3fb03b9773e71a7b
+HS-05,labs/HS-05/comparison.csv,Synthetic exercise,exceptions,reported field,numeric,14,0,0,0,1,,bc6282fe08eb69d7144faf654619faddd0858fc3db17341a3fb03b9773e71a7b
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,setting,input key,text,8,0,0,0,8,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,denied,reported field,numeric,8,0,0,0,1,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,paid_age30,reported field,numeric,8,0,0,0,4,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,paid_age60,reading drill,numeric,8,0,0,0,6,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,paid_age90,reported field,numeric,8,0,0,0,6,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,coding_unpaid60,reported field,numeric,8,0,0,0,4,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,documents_unpaid60,reported field,numeric,8,0,0,0,6,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,eligibility_unpaid60,reported field,numeric,8,0,0,0,5,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,cash_day90,reported field,numeric,8,0,0,0,6,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-03,labs/HF-03/comparison.csv,Synthetic exercise,final_cash,reported field,numeric,8,0,0,0,1,,77965aff8e91973162650a0bb8e299c7140b671accb5db065c832631bce6c51d
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,baseline_kept,reported field,numeric,12,0,0,0,2,,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,unreachable_missed,reported field,numeric,12,0,0,0,2,,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,text_usd,reported field,numeric,12,0,0,0,2,,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,text_gain,reading drill,numeric,12,0,0,0,3,,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,call_usd,reported field,numeric,12,0,0,0,2,,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,call_gain,reported field,numeric,12,0,0,0,5,,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,text_ratio,reported field,numeric,12,0,4,0,3,No positive gain,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,call_ratio,reported field,numeric,12,0,4,0,5,No positive gain,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,marginal_ratio,reported field,numeric,12,0,8,0,3,No positive gain,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,text_fits,reported field,numeric,12,0,0,0,1,,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+HF-04,labs/HF-04/comparison.csv,Synthetic exercise,call_fits,reported field,numeric,12,0,0,0,2,,72fb613a53c4050e148f671a6c543d58649eeb3959dc7fd5ba3c648b53a1faf4
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,setting,input key,text,128,0,0,0,128,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,savings_usd,reported field,numeric,128,0,0,64,2,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,shared_usd,reported field,numeric,128,0,0,32,5,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,fee_usd,reported field,numeric,128,0,0,0,2,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,ceiling_usd,reported field,numeric,128,0,0,16,10,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,net_usd,reading drill,numeric,128,0,0,120,20,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,savings_needed,reported field,numeric,128,0,0,0,9,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,dec_cash,reported field,numeric,128,0,0,116,20,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,unpaid_net,reported field,numeric,128,0,0,16,10,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,lowest_cash,reported field,numeric,128,0,0,128,10,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-02,labs/VC-02/comparison.csv,Synthetic exercise,final_cash,reported field,numeric,128,0,0,104,20,,25c5285b709f3d71f06f60d42814cf2e3d0403473e62dec7dc8feac9f3c06a2b
+VC-03,labs/VC-03/comparison.csv,Synthetic exercise,setting,input key,text,24,0,0,0,24,,dc8d308e0b87418c5fbce0a1079154a8eba3d0965b92c8e5e909260f5228956b
+VC-03,labs/VC-03/comparison.csv,Synthetic exercise,elapsed_case_days,reading drill,numeric,24,0,0,0,15,,dc8d308e0b87418c5fbce0a1079154a8eba3d0965b92c8e5e909260f5228956b
+VC-03,labs/VC-03/comparison.csv,Synthetic exercise,days_saved,reported field,numeric,24,0,0,0,12,,dc8d308e0b87418c5fbce0a1079154a8eba3d0965b92c8e5e909260f5228956b
+VC-03,labs/VC-03/comparison.csv,Synthetic exercise,checks,reported field,numeric,24,0,0,0,11,,dc8d308e0b87418c5fbce0a1079154a8eba3d0965b92c8e5e909260f5228956b
+VC-03,labs/VC-03/comparison.csv,Synthetic exercise,repeat_rounds,reported field,numeric,24,0,0,0,19,,dc8d308e0b87418c5fbce0a1079154a8eba3d0965b92c8e5e909260f5228956b
+VC-03,labs/VC-03/comparison.csv,Synthetic exercise,paper_days,reported field,numeric,24,0,0,0,12,,dc8d308e0b87418c5fbce0a1079154a8eba3d0965b92c8e5e909260f5228956b
+VC-03,labs/VC-03/comparison.csv,Synthetic exercise,portal_days,reported field,numeric,24,0,0,0,10,,dc8d308e0b87418c5fbce0a1079154a8eba3d0965b92c8e5e909260f5228956b
+VC-04,labs/VC-04/comparison.csv,Synthetic exercise,setting,input key,text,24,0,0,0,24,,e7665b1c0ef35097612c11cca701bb202dcd0f7a853b8e0716b6bae30a119131
+VC-04,labs/VC-04/comparison.csv,Synthetic exercise,provider_mean_usd,reported field,numeric,24,0,0,0,20,,e7665b1c0ef35097612c11cca701bb202dcd0f7a853b8e0716b6bae30a119131
+VC-04,labs/VC-04/comparison.csv,Synthetic exercise,provider_p90_usd,reading drill,numeric,24,0,0,0,18,,e7665b1c0ef35097612c11cca701bb202dcd0f7a853b8e0716b6bae30a119131
+VC-04,labs/VC-04/comparison.csv,Synthetic exercise,insurer_mean_usd,reported field,numeric,24,0,0,0,20,,e7665b1c0ef35097612c11cca701bb202dcd0f7a853b8e0716b6bae30a119131
+VC-04,labs/VC-04/comparison.csv,Synthetic exercise,provider_max_usd,reported field,numeric,24,0,0,0,18,,e7665b1c0ef35097612c11cca701bb202dcd0f7a853b8e0716b6bae30a119131
+VC-04,labs/VC-04/comparison.csv,Synthetic exercise,insurer_max_usd,reported field,numeric,24,0,0,0,18,,e7665b1c0ef35097612c11cca701bb202dcd0f7a853b8e0716b6bae30a119131
+VC-05,labs/VC-05/comparison.csv,Synthetic exercise,setting,input key,text,36,0,0,0,36,,1a1e76c149c4fe35570fdf57a76cf9543e4c0fbd447f93e87d3d2fe01c253882
+VC-05,labs/VC-05/comparison.csv,Synthetic exercise,annual_needed,reported field,numeric,36,0,18,0,16,No positive cash value,1a1e76c149c4fe35570fdf57a76cf9543e4c0fbd447f93e87d3d2fe01c253882
+VC-05,labs/VC-05/comparison.csv,Synthetic exercise,total_needed,reported field,numeric,36,0,18,0,16,No positive cash value,1a1e76c149c4fe35570fdf57a76cf9543e4c0fbd447f93e87d3d2fe01c253882
+VC-05,labs/VC-05/comparison.csv,Synthetic exercise,within_limit,reported field,numeric,36,0,0,0,2,,1a1e76c149c4fe35570fdf57a76cf9543e4c0fbd447f93e87d3d2fe01c253882
+VC-05,labs/VC-05/comparison.csv,Synthetic exercise,net_at_40_usd,reported field,numeric,36,0,0,35,17,,1a1e76c149c4fe35570fdf57a76cf9543e4c0fbd447f93e87d3d2fe01c253882
+VC-05,labs/VC-05/comparison.csv,Synthetic exercise,net_at_cap_usd,reading drill,numeric,36,0,0,29,17,,1a1e76c149c4fe35570fdf57a76cf9543e4c0fbd447f93e87d3d2fe01c253882
+HF-05,labs/HF-05/comparison.csv,Synthetic exercise,setting,input key,text,48,0,0,0,48,,6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HF-05,labs/HF-05/comparison.csv,Synthetic exercise,feasible,reported field,numeric,48,0,0,0,2,,6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HF-05,labs/HF-05/comparison.csv,Synthetic exercise,visits,reading drill,numeric,48,0,18,0,10,Infeasible,6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HF-05,labs/HF-05/comparison.csv,Synthetic exercise,A,reported field,numeric,48,0,0,0,7,,6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HF-05,labs/HF-05/comparison.csv,Synthetic exercise,B,reported field,numeric,48,0,0,0,5,,6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HF-05,labs/HF-05/comparison.csv,Synthetic exercise,C,reported field,numeric,48,0,0,0,4,,6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HF-05,labs/HF-05/comparison.csv,Synthetic exercise,cost_usd,reported field,numeric,48,0,0,0,12,,6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HF-05,labs/HF-05/comparison.csv,Synthetic exercise,service_hours,reported field,numeric,48,0,0,0,8,,6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HF-05,labs/HF-05/comparison.csv,Synthetic exercise,visits_lost,reported field,numeric,48,0,18,0,5,Infeasible,6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HS-01,labs/HS-01/comparison.csv,Synthetic exercise,setting,input key,text,27,0,0,0,27,,96fc2da1c21bc6d895ddbf162d282dae882210717e2214af2bd1cf4526377a2e
+HS-01,labs/HS-01/comparison.csv,Synthetic exercise,funded,reported field,numeric,27,0,0,0,3,,96fc2da1c21bc6d895ddbf162d282dae882210717e2214af2bd1cf4526377a2e
+HS-01,labs/HS-01/comparison.csv,Synthetic exercise,phase1_year,reported field,numeric,27,0,0,0,3,,96fc2da1c21bc6d895ddbf162d282dae882210717e2214af2bd1cf4526377a2e
+HS-01,labs/HS-01/comparison.csv,Synthetic exercise,phase2_year,reported field,numeric,27,0,0,0,5,,96fc2da1c21bc6d895ddbf162d282dae882210717e2214af2bd1cf4526377a2e
+HS-01,labs/HS-01/comparison.csv,Synthetic exercise,phase3_year,reported field,numeric,27,0,0,0,4,,96fc2da1c21bc6d895ddbf162d282dae882210717e2214af2bd1cf4526377a2e
+HS-01,labs/HS-01/comparison.csv,Synthetic exercise,end_kusd,reading drill,numeric,27,0,0,0,19,,96fc2da1c21bc6d895ddbf162d282dae882210717e2214af2bd1cf4526377a2e
+HS-01,labs/HS-01/comparison.csv,Synthetic exercise,below_floor_years,reported field,numeric,27,0,0,0,1,,96fc2da1c21bc6d895ddbf162d282dae882210717e2214af2bd1cf4526377a2e
+HS-01,labs/HS-01/comparison.csv,Synthetic exercise,next_annual_kusd,reported field,numeric,27,0,0,0,4,,96fc2da1c21bc6d895ddbf162d282dae882210717e2214af2bd1cf4526377a2e
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,setting,input key,text,16,0,0,0,16,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,new_hours,reported field,numeric,16,0,0,0,5,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,priority_hours,reading drill,numeric,16,0,0,0,5,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,price_usd,reported field,numeric,16,0,0,0,3,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,River,reported field,numeric,16,0,0,0,2,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,Hill,reported field,numeric,16,0,0,0,4,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,Park,reported field,numeric,16,0,0,0,2,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,Bridge,reported field,numeric,16,0,0,0,1,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,East,reported field,numeric,16,0,0,0,2,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+HS-04,labs/HS-04/comparison.csv,Synthetic exercise,West,reported field,numeric,16,0,0,0,2,,6ea96848ff3e5408a52f3823d42d9d958e70afefda59605835cd28fafece4402
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,setting,input key,text,24,0,0,0,24,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,on_time,reading drill,numeric,24,0,0,0,6,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,late,reported field,numeric,24,0,0,0,6,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,held,reported field,numeric,24,0,0,0,1,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,gained,reported field,numeric,24,0,0,0,3,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,doc_extra_days,reported field,numeric,24,0,0,0,3,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,funds_extra_days,reported field,numeric,24,0,0,0,3,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,queue_days,reported field,numeric,24,0,0,0,17,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,closure_days,reported field,numeric,24,0,0,0,3,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,paid_work_h,reported field,numeric,24,0,0,0,1,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-01,labs/RA-01/comparison.csv,Synthetic exercise,final_day,reported field,numeric,24,0,0,0,6,,61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,paid_h,reported field,numeric,12,0,0,0,4,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,coverage_h,reported field,numeric,12,0,0,0,2,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,service_gap_h,reading drill,numeric,12,0,0,0,2,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,teach_h,reported field,numeric,12,0,0,0,11,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,teach_gap_h,reported field,numeric,12,0,0,0,9,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,available_h,reported field,numeric,12,0,0,0,10,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,research_h,reported field,numeric,12,0,0,0,8,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,fragment_h,reported field,numeric,12,0,0,0,3,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,backlog_blocks,reported field,numeric,12,0,0,0,8,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,relief_usd,reported field,numeric,12,0,0,0,2,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-03,labs/RA-03/comparison.csv,Synthetic exercise,feasible,reported field,numeric,12,0,0,0,2,,a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-04,labs/RA-04/comparison.csv,Synthetic exercise,setting,input key,text,10,0,0,0,10,,815875c180cd7c9918611d909a79821165de46fba584e169cacbc45efedec7bc
+RA-04,labs/RA-04/comparison.csv,Synthetic exercise,route_count,reported field,numeric,10,0,0,0,7,,815875c180cd7c9918611d909a79821165de46fba584e169cacbc45efedec7bc
+RA-04,labs/RA-04/comparison.csv,Synthetic exercise,protocol_first,reported field,numeric,10,0,0,0,3,,815875c180cd7c9918611d909a79821165de46fba584e169cacbc45efedec7bc
+RA-04,labs/RA-04/comparison.csv,Synthetic exercise,rights_first,reported field,numeric,10,0,0,0,6,,815875c180cd7c9918611d909a79821165de46fba584e169cacbc45efedec7bc
+RA-04,labs/RA-04/comparison.csv,Synthetic exercise,route_first,reported field,numeric,10,0,0,0,2,,815875c180cd7c9918611d909a79821165de46fba584e169cacbc45efedec7bc
+RA-04,labs/RA-04/comparison.csv,Synthetic exercise,missing_items,reading drill,numeric,10,0,0,0,8,,815875c180cd7c9918611d909a79821165de46fba584e169cacbc45efedec7bc
+RA-04,labs/RA-04/comparison.csv,Synthetic exercise,stale_error,reported field,numeric,10,0,0,0,4,,815875c180cd7c9918611d909a79821165de46fba584e169cacbc45efedec7bc
+HS-03,labs/HS-03/comparison.csv,Synthetic exercise,setting,input key,text,54,0,0,0,54,,1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HS-03,labs/HS-03/comparison.csv,Synthetic exercise,teams_ready,reading drill,numeric,54,0,0,0,4,,1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HS-03,labs/HS-03/comparison.csv,Synthetic exercise,weeks_to_all,reported field,numeric,54,0,0,0,5,,1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HS-03,labs/HS-03/comparison.csv,Synthetic exercise,raw_first,reported field,numeric,54,0,0,0,2,,1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HS-03,labs/HS-03/comparison.csv,Synthetic exercise,eligible_first,reported field,numeric,54,0,0,0,3,,1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HS-03,labs/HS-03/comparison.csv,Synthetic exercise,order_changed,reported field,numeric,54,0,0,0,2,,1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HS-03,labs/HS-03/comparison.csv,Synthetic exercise,A_ready,reported field,numeric,54,0,0,0,2,,1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HS-03,labs/HS-03/comparison.csv,Synthetic exercise,B_ready,reported field,numeric,54,0,0,0,2,,1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HS-03,labs/HS-03/comparison.csv,Synthetic exercise,C_ready,reported field,numeric,54,0,0,0,2,,1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HW-04,labs/HW-04/comparison.csv,Synthetic exercise,setting,input key,text,48,0,0,0,48,,6e0840533622eed8b8eb9530545de011c409c3afa736999f012d81e029c6f43c
+HW-04,labs/HW-04/comparison.csv,Synthetic exercise,uncovered_shifts,reported field,numeric,48,0,0,0,7,,6e0840533622eed8b8eb9530545de011c409c3afa736999f012d81e029c6f43c
+HW-04,labs/HW-04/comparison.csv,Synthetic exercise,unfilled_slots,reading drill,numeric,48,0,0,0,8,,6e0840533622eed8b8eb9530545de011c409c3afa736999f012d81e029c6f43c
+HW-04,labs/HW-04/comparison.csv,Synthetic exercise,relief_used,reported field,numeric,48,0,0,0,4,,6e0840533622eed8b8eb9530545de011c409c3afa736999f012d81e029c6f43c
+HW-04,labs/HW-04/comparison.csv,Synthetic exercise,teams_ready,reported field,numeric,48,0,0,0,4,,6e0840533622eed8b8eb9530545de011c409c3afa736999f012d81e029c6f43c
+HW-04,labs/HW-04/comparison.csv,Synthetic exercise,A_ready,reported field,numeric,48,0,0,0,2,,6e0840533622eed8b8eb9530545de011c409c3afa736999f012d81e029c6f43c
+HW-04,labs/HW-04/comparison.csv,Synthetic exercise,B_ready,reported field,numeric,48,0,0,0,2,,6e0840533622eed8b8eb9530545de011c409c3afa736999f012d81e029c6f43c
+HW-04,labs/HW-04/comparison.csv,Synthetic exercise,C_ready,reported field,numeric,48,0,0,0,2,,6e0840533622eed8b8eb9530545de011c409c3afa736999f012d81e029c6f43c
+DH-03,labs/DH-03/comparison.csv,Synthetic exercise,setting,input key,text,18,0,0,0,18,,0407e1ca16b6974960425f7e14395aa5f7f420161ccad2ad132261f9735018f3
+DH-03,labs/DH-03/comparison.csv,Synthetic exercise,recovery_days,reported field,numeric,18,0,7,0,7,No recovery in window,0407e1ca16b6974960425f7e14395aa5f7f420161ccad2ad132261f9735018f3
+DH-03,labs/DH-03/comparison.csv,Synthetic exercise,handled,reported field,numeric,18,0,0,0,10,,0407e1ca16b6974960425f7e14395aa5f7f420161ccad2ad132261f9735018f3
+DH-03,labs/DH-03/comparison.csv,Synthetic exercise,peak_close,reported field,numeric,18,0,0,0,13,,0407e1ca16b6974960425f7e14395aa5f7f420161ccad2ad132261f9735018f3
+DH-03,labs/DH-03/comparison.csv,Synthetic exercise,pending,reading drill,numeric,18,0,0,0,10,,0407e1ca16b6974960425f7e14395aa5f7f420161ccad2ad132261f9735018f3
+DH-03,labs/DH-03/comparison.csv,Synthetic exercise,longest_wait_days,reported field,numeric,18,0,0,0,11,,0407e1ca16b6974960425f7e14395aa5f7f420161ccad2ad132261f9735018f3
+DH-03,labs/DH-03/comparison.csv,Synthetic exercise,subsequent_positive_days,reported field,numeric,18,0,7,0,6,No recovery in window,0407e1ca16b6974960425f7e14395aa5f7f420161ccad2ad132261f9735018f3
+DH-04,labs/DH-04/comparison.csv,Synthetic exercise,setting,input key,text,72,0,0,0,72,,b760857f23422f68390fd689e6cce46695f707d3921fca748b7b9fbb92da4d55
+DH-04,labs/DH-04/comparison.csv,Synthetic exercise,sites_ready,reported field,numeric,72,0,0,0,4,,b760857f23422f68390fd689e6cce46695f707d3921fca748b7b9fbb92da4d55
+DH-04,labs/DH-04/comparison.csv,Synthetic exercise,support_holds,reading drill,numeric,72,0,0,0,3,,b760857f23422f68390fd689e6cce46695f707d3921fca748b7b9fbb92da4d55
+DH-04,labs/DH-04/comparison.csv,Synthetic exercise,network_holds,reported field,numeric,72,0,0,0,4,,b760857f23422f68390fd689e6cce46695f707d3921fca748b7b9fbb92da4d55
+DH-04,labs/DH-04/comparison.csv,Synthetic exercise,offline_needed,reported field,numeric,72,0,0,0,7,,b760857f23422f68390fd689e6cce46695f707d3921fca748b7b9fbb92da4d55
+DH-04,labs/DH-04/comparison.csv,Synthetic exercise,A_ready,reported field,numeric,72,0,0,0,2,,b760857f23422f68390fd689e6cce46695f707d3921fca748b7b9fbb92da4d55
+DH-04,labs/DH-04/comparison.csv,Synthetic exercise,B_ready,reported field,numeric,72,0,0,0,2,,b760857f23422f68390fd689e6cce46695f707d3921fca748b7b9fbb92da4d55
+DH-04,labs/DH-04/comparison.csv,Synthetic exercise,C_ready,reported field,numeric,72,0,0,0,2,,b760857f23422f68390fd689e6cce46695f707d3921fca748b7b9fbb92da4d55
+DH-05,labs/DH-05/comparison.csv,Synthetic exercise,setting,input key,text,8,0,0,0,8,,4e587392506fa65ccf6ae04bc82f0fa01d7dbbf31d9262dd9eebc5a9d1495928
+DH-05,labs/DH-05/comparison.csv,Synthetic exercise,traceable,reading drill,numeric,8,0,0,0,5,,4e587392506fa65ccf6ae04bc82f0fa01d7dbbf31d9262dd9eebc5a9d1495928
+DH-05,labs/DH-05/comparison.csv,Synthetic exercise,test_missing,reported field,numeric,8,0,0,0,2,,4e587392506fa65ccf6ae04bc82f0fa01d7dbbf31d9262dd9eebc5a9d1495928
+DH-05,labs/DH-05/comparison.csv,Synthetic exercise,test_short,reported field,numeric,8,0,0,0,2,,4e587392506fa65ccf6ae04bc82f0fa01d7dbbf31d9262dd9eebc5a9d1495928
+DH-05,labs/DH-05/comparison.csv,Synthetic exercise,owner_missing,reported field,numeric,8,0,0,0,2,,4e587392506fa65ccf6ae04bc82f0fa01d7dbbf31d9262dd9eebc5a9d1495928
+DH-05,labs/DH-05/comparison.csv,Synthetic exercise,date_gap,reported field,numeric,8,0,0,0,4,,4e587392506fa65ccf6ae04bc82f0fa01d7dbbf31d9262dd9eebc5a9d1495928
+RA-05,labs/RA-05/comparison.csv,Synthetic exercise,setting,input key,text,16,0,0,0,16,,99d8c858b4171a867b67443f5e2f9c43ac10bbe168b8551cbf4693dcc42c1dca
+RA-05,labs/RA-05/comparison.csv,Synthetic exercise,open_gates,reading drill,numeric,16,0,0,0,5,,99d8c858b4171a867b67443f5e2f9c43ac10bbe168b8551cbf4693dcc42c1dca
+RA-05,labs/RA-05/comparison.csv,Synthetic exercise,discussion_only,reported field,numeric,16,0,0,0,2,,99d8c858b4171a867b67443f5e2f9c43ac10bbe168b8551cbf4693dcc42c1dca
+RA-05,labs/RA-05/comparison.csv,Synthetic exercise,stale,reported field,numeric,16,0,0,0,4,,99d8c858b4171a867b67443f5e2f9c43ac10bbe168b8551cbf4693dcc42c1dca
+RA-05,labs/RA-05/comparison.csv,Synthetic exercise,rights_gap,reported field,numeric,16,0,0,0,2,,99d8c858b4171a867b67443f5e2f9c43ac10bbe168b8551cbf4693dcc42c1dca
+RA-05,labs/RA-05/comparison.csv,Synthetic exercise,access_gap,reported field,numeric,16,0,0,0,2,,99d8c858b4171a867b67443f5e2f9c43ac10bbe168b8551cbf4693dcc42c1dca
+HI-01,labs/HI-01/comparison.csv,Synthetic exercise,stream,input key,text,5,0,0,0,1,,621cf779085ee77d2155c74036488372d9681829b9511edb4489d9cd95bf69d7
+HI-01,labs/HI-01/comparison.csv,Synthetic exercise,trial,input key,text,5,0,0,0,5,,621cf779085ee77d2155c74036488372d9681829b9511edb4489d9cd95bf69d7
+HI-01,labs/HI-01/comparison.csv,Synthetic exercise,outcome,reading drill,text,5,0,0,0,2,,621cf779085ee77d2155c74036488372d9681829b9511edb4489d9cd95bf69d7
+HI-01,labs/HI-01/comparison.csv,Synthetic exercise,field,reported field,text,5,0,0,0,5,,621cf779085ee77d2155c74036488372d9681829b9511edb4489d9cd95bf69d7
+AI-02,labs/AI-02/comparison.csv,Synthetic exercise,setting,input key,text,8,0,0,0,8,,4fe0b7a48bfe292c7063d9f26b53b324d68b51d215030c855dbf85a90d6835bd
+AI-02,labs/AI-02/comparison.csv,Synthetic exercise,records,reported field,numeric,8,0,0,0,2,,4fe0b7a48bfe292c7063d9f26b53b324d68b51d215030c855dbf85a90d6835bd
+AI-02,labs/AI-02/comparison.csv,Synthetic exercise,available,reported field,numeric,8,0,0,0,2,,4fe0b7a48bfe292c7063d9f26b53b324d68b51d215030c855dbf85a90d6835bd
+AI-02,labs/AI-02/comparison.csv,Synthetic exercise,brier,reading drill,numeric,8,0,0,0,4,,4fe0b7a48bfe292c7063d9f26b53b324d68b51d215030c855dbf85a90d6835bd
+AI-02,labs/AI-02/comparison.csv,Synthetic exercise,signed_gap,reported field,numeric,8,0,0,4,4,,4fe0b7a48bfe292c7063d9f26b53b324d68b51d215030c855dbf85a90d6835bd
+AI-02,labs/AI-02/comparison.csv,Synthetic exercise,bin_gap,reported field,numeric,8,0,0,0,4,,4fe0b7a48bfe292c7063d9f26b53b324d68b51d215030c855dbf85a90d6835bd
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,setting,input key,text,16,0,0,0,16,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,open_days,reported field,numeric,16,0,0,0,4,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,misses,reported field,numeric,16,0,0,0,14,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,frequency,reading drill,numeric,16,0,0,0,13,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,shortage,reported field,numeric,16,0,0,0,14,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,wilson_lo,reported field,numeric,16,0,0,0,14,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,wilson_hi,reported field,numeric,16,0,0,0,14,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,block_lo,reported field,numeric,16,0,0,0,13,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,block_hi,reported field,numeric,16,0,0,0,10,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,frequency_rank,reported field,numeric,16,0,0,0,4,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-03,labs/AI-03/comparison.csv,Synthetic exercise,lower_rank,reported field,numeric,16,0,0,0,4,,1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-04,labs/AI-04/comparison.csv,Synthetic exercise,setting,input key,text,9,0,0,0,9,,cf464ff4b4f9152dfd0dacd407f451ced6e1a12245344a1e226a8f1081212ade
+AI-04,labs/AI-04/comparison.csv,Synthetic exercise,briefs,reported field,numeric,9,0,0,0,2,,cf464ff4b4f9152dfd0dacd407f451ced6e1a12245344a1e226a8f1081212ade
+AI-04,labs/AI-04/comparison.csv,Synthetic exercise,faulty,reported field,numeric,9,0,0,0,3,,cf464ff4b4f9152dfd0dacd407f451ced6e1a12245344a1e226a8f1081212ade
+AI-04,labs/AI-04/comparison.csv,Synthetic exercise,number_errors,reported field,numeric,9,0,0,0,3,,cf464ff4b4f9152dfd0dacd407f451ced6e1a12245344a1e226a8f1081212ade
+AI-04,labs/AI-04/comparison.csv,Synthetic exercise,scope_errors,reported field,numeric,9,0,0,0,2,,cf464ff4b4f9152dfd0dacd407f451ced6e1a12245344a1e226a8f1081212ade
+AI-04,labs/AI-04/comparison.csv,Synthetic exercise,decision_errors,reported field,numeric,9,0,0,0,2,,cf464ff4b4f9152dfd0dacd407f451ced6e1a12245344a1e226a8f1081212ade
+AI-04,labs/AI-04/comparison.csv,Synthetic exercise,caught,reported field,numeric,9,0,0,0,7,,cf464ff4b4f9152dfd0dacd407f451ced6e1a12245344a1e226a8f1081212ade
+AI-04,labs/AI-04/comparison.csv,Synthetic exercise,missed,reading drill,numeric,9,0,0,0,5,,cf464ff4b4f9152dfd0dacd407f451ced6e1a12245344a1e226a8f1081212ade
+AI-05,labs/AI-05/comparison.csv,Synthetic exercise,setting,input key,text,9,0,0,0,9,,6abe9f87baabce676805ca3a55178c82428932f72e14450ffe403c6f1e576e7a
+AI-05,labs/AI-05/comparison.csv,Synthetic exercise,high_missed,reading drill,numeric,9,0,0,0,2,,6abe9f87baabce676805ca3a55178c82428932f72e14450ffe403c6f1e576e7a
+AI-05,labs/AI-05/comparison.csv,Synthetic exercise,all_missed,reported field,numeric,9,0,0,0,4,,6abe9f87baabce676805ca3a55178c82428932f72e14450ffe403c6f1e576e7a
+AI-05,labs/AI-05/comparison.csv,Synthetic exercise,false_holds,reported field,numeric,9,0,0,0,2,,6abe9f87baabce676805ca3a55178c82428932f72e14450ffe403c6f1e576e7a
+AI-05,labs/AI-05/comparison.csv,Synthetic exercise,second_reads,reported field,numeric,9,0,0,0,4,,6abe9f87baabce676805ca3a55178c82428932f72e14450ffe403c6f1e576e7a
+AI-05,labs/AI-05/comparison.csv,Synthetic exercise,extra_minutes,reported field,numeric,9,0,0,0,4,,6abe9f87baabce676805ca3a55178c82428932f72e14450ffe403c6f1e576e7a
+AI-05,labs/AI-05/comparison.csv,Synthetic exercise,high_defects,reported field,numeric,9,0,0,0,1,,6abe9f87baabce676805ca3a55178c82428932f72e14450ffe403c6f1e576e7a
+HG-05,labs/HG-05/comparison.csv,Synthetic exercise,setting,input key,text,8,0,0,0,8,,4d5c8a151828af95278ded7bcaa2e9f5ab5350a77b5b244105cbbf83aa30c11e
+HG-05,labs/HG-05/comparison.csv,Synthetic exercise,passes,reported field,numeric,8,0,0,0,6,,4d5c8a151828af95278ded7bcaa2e9f5ab5350a77b5b244105cbbf83aa30c11e
+HG-05,labs/HG-05/comparison.csv,Synthetic exercise,passes_with_gap,reading drill,numeric,8,0,0,0,6,,4d5c8a151828af95278ded7bcaa2e9f5ab5350a77b5b244105cbbf83aa30c11e
+HG-05,labs/HG-05/comparison.csv,Synthetic exercise,source_gap,reported field,numeric,8,0,0,0,2,,4d5c8a151828af95278ded7bcaa2e9f5ab5350a77b5b244105cbbf83aa30c11e
+HG-05,labs/HG-05/comparison.csv,Synthetic exercise,build_gap,reported field,numeric,8,0,0,0,2,,4d5c8a151828af95278ded7bcaa2e9f5ab5350a77b5b244105cbbf83aa30c11e
+HG-05,labs/HG-05/comparison.csv,Synthetic exercise,owner_gap,reported field,numeric,8,0,0,0,1,,4d5c8a151828af95278ded7bcaa2e9f5ab5350a77b5b244105cbbf83aa30c11e
+HG-05,labs/HG-05/comparison.csv,Synthetic exercise,action_gap,reported field,numeric,8,0,0,0,1,,4d5c8a151828af95278ded7bcaa2e9f5ab5350a77b5b244105cbbf83aa30c11e
+PH-04,labs/PH-04/comparison.csv,Synthetic exercise,setting,input key,text,45,0,0,0,45,,80bedf7b5f127f1fc2563801f5907d7d5761cc191fae27fc78493de163fbebb0
+PH-04,labs/PH-04/comparison.csv,Synthetic exercise,west_h,reading drill,numeric,45,0,0,0,10,,80bedf7b5f127f1fc2563801f5907d7d5761cc191fae27fc78493de163fbebb0
+PH-04,labs/PH-04/comparison.csv,Synthetic exercise,center_h,reported field,numeric,45,0,0,0,5,,80bedf7b5f127f1fc2563801f5907d7d5761cc191fae27fc78493de163fbebb0
+PH-04,labs/PH-04/comparison.csv,Synthetic exercise,east_h,reported field,numeric,45,0,0,0,9,,80bedf7b5f127f1fc2563801f5907d7d5761cc191fae27fc78493de163fbebb0
+PH-04,labs/PH-04/comparison.csv,Synthetic exercise,west_change_h,reported field,numeric,45,0,0,32,6,,80bedf7b5f127f1fc2563801f5907d7d5761cc191fae27fc78493de163fbebb0
+PH-04,labs/PH-04/comparison.csv,Synthetic exercise,center_change_h,reported field,numeric,45,0,0,6,2,,80bedf7b5f127f1fc2563801f5907d7d5761cc191fae27fc78493de163fbebb0
+PH-04,labs/PH-04/comparison.csv,Synthetic exercise,east_change_h,reported field,numeric,45,0,0,0,6,,80bedf7b5f127f1fc2563801f5907d7d5761cc191fae27fc78493de163fbebb0
+PH-04,labs/PH-04/comparison.csv,Synthetic exercise,min_h_per100,reported field,numeric,45,0,0,0,27,,80bedf7b5f127f1fc2563801f5907d7d5761cc191fae27fc78493de163fbebb0
+PH-05,labs/PH-05/comparison.csv,Synthetic exercise,setting,input key,text,64,0,0,0,64,,b2ff61bd9109c0b309bb72bffc2c57ca673f5d17779151688761c87246bfc53c
+PH-05,labs/PH-05/comparison.csv,Synthetic exercise,barriers,reading drill,numeric,64,0,0,0,4,,b2ff61bd9109c0b309bb72bffc2c57ca673f5d17779151688761c87246bfc53c
+PH-05,labs/PH-05/comparison.csv,Synthetic exercise,first_block,reported field,numeric,64,0,0,0,5,,b2ff61bd9109c0b309bb72bffc2c57ca673f5d17779151688761c87246bfc53c
+PH-05,labs/PH-05/comparison.csv,Synthetic exercise,completed_steps,reported field,numeric,64,0,0,0,5,,b2ff61bd9109c0b309bb72bffc2c57ca673f5d17779151688761c87246bfc53c
+PH-05,labs/PH-05/comparison.csv,Synthetic exercise,finished,reported field,numeric,64,0,0,0,2,,b2ff61bd9109c0b309bb72bffc2c57ca673f5d17779151688761c87246bfc53c
+PH-05,labs/PH-05/comparison.csv,Synthetic exercise,unreached_steps,reported field,numeric,64,0,0,0,4,,b2ff61bd9109c0b309bb72bffc2c57ca673f5d17779151688761c87246bfc53c
+PH-05,labs/PH-05/comparison.csv,Synthetic exercise,repair_effort_h,reported field,numeric,64,0,0,0,8,,b2ff61bd9109c0b309bb72bffc2c57ca673f5d17779151688761c87246bfc53c
+PE-03,labs/PE-03/comparison.csv,Synthetic exercise,setting,input key,text,36,0,0,0,36,,d727daf27e20e145b7e85847697865f03a7a91b91cf0fec8f0107ace08c762e6
+PE-03,labs/PE-03/comparison.csv,Synthetic exercise,gaps,reported field,numeric,36,0,0,0,4,,d727daf27e20e145b7e85847697865f03a7a91b91cf0fec8f0107ace08c762e6
+PE-03,labs/PE-03/comparison.csv,Synthetic exercise,unaided_steps,reported field,numeric,36,0,0,0,4,,d727daf27e20e145b7e85847697865f03a7a91b91cf0fec8f0107ace08c762e6
+PE-03,labs/PE-03/comparison.csv,Synthetic exercise,assisted_steps,reading drill,numeric,36,0,0,0,4,,d727daf27e20e145b7e85847697865f03a7a91b91cf0fec8f0107ace08c762e6
+PE-03,labs/PE-03/comparison.csv,Synthetic exercise,first_block,reported field,numeric,36,0,0,0,5,,d727daf27e20e145b7e85847697865f03a7a91b91cf0fec8f0107ace08c762e6
+PE-03,labs/PE-03/comparison.csv,Synthetic exercise,completed_steps,reported field,numeric,36,0,0,0,5,,d727daf27e20e145b7e85847697865f03a7a91b91cf0fec8f0107ace08c762e6
+PE-03,labs/PE-03/comparison.csv,Synthetic exercise,finished,reported field,numeric,36,0,0,0,2,,d727daf27e20e145b7e85847697865f03a7a91b91cf0fec8f0107ace08c762e6
+PE-05,labs/PE-05/comparison.csv,Synthetic exercise,setting,input key,text,32,0,0,0,32,,34b51d941fe5b00e239c397d54685ed82d7db92d9250c8159539a700e9ba614e
+PE-05,labs/PE-05/comparison.csv,Synthetic exercise,static_defects,reading drill,numeric,32,0,0,0,4,,34b51d941fe5b00e239c397d54685ed82d7db92d9250c8159539a700e9ba614e
+PE-05,labs/PE-05/comparison.csv,Synthetic exercise,selection_lost,reported field,numeric,32,0,0,0,2,,34b51d941fe5b00e239c397d54685ed82d7db92d9250c8159539a700e9ba614e
+PE-05,labs/PE-05/comparison.csv,Synthetic exercise,first_block,reported field,numeric,32,0,0,0,4,,34b51d941fe5b00e239c397d54685ed82d7db92d9250c8159539a700e9ba614e
+PE-05,labs/PE-05/comparison.csv,Synthetic exercise,completed_steps,reported field,numeric,32,0,0,0,4,,34b51d941fe5b00e239c397d54685ed82d7db92d9250c8159539a700e9ba614e
+PE-05,labs/PE-05/comparison.csv,Synthetic exercise,finished,reported field,numeric,32,0,0,0,2,,34b51d941fe5b00e239c397d54685ed82d7db92d9250c8159539a700e9ba614e
+PE-05,labs/PE-05/comparison.csv,Synthetic exercise,repair_h,reported field,numeric,32,0,0,0,7,,34b51d941fe5b00e239c397d54685ed82d7db92d9250c8159539a700e9ba614e
+CP-03,labs/CP-03/comparison.csv,Synthetic exercise,setting,input key,text,14,0,0,0,14,,f7d08eb05cf83402c9ff84842fb0c2844f7fce2745f1b09154197afbe554e144
+CP-03,labs/CP-03/comparison.csv,Synthetic exercise,missed_acceptance,reading drill,numeric,14,0,0,0,5,,f7d08eb05cf83402c9ff84842fb0c2844f7fce2745f1b09154197afbe554e144
+CP-03,labs/CP-03/comparison.csv,Synthetic exercise,missed_update,reported field,numeric,14,0,0,0,4,,f7d08eb05cf83402c9ff84842fb0c2844f7fce2745f1b09154197afbe554e144
+CP-03,labs/CP-03/comparison.csv,Synthetic exercise,reserved,reported field,numeric,14,0,0,0,5,,f7d08eb05cf83402c9ff84842fb0c2844f7fce2745f1b09154197afbe554e144
+CP-03,labs/CP-03/comparison.csv,Synthetic exercise,backup_owners,reported field,numeric,14,0,0,0,4,,f7d08eb05cf83402c9ff84842fb0c2844f7fce2745f1b09154197afbe554e144
+CP-03,labs/CP-03/comparison.csv,Synthetic exercise,no_partner,reported field,numeric,14,0,0,0,3,,f7d08eb05cf83402c9ff84842fb0c2844f7fce2745f1b09154197afbe554e144
+HE-05,labs/HE-05/comparison.csv,Synthetic exercise,setting,input key,text,72,0,0,0,72,,4aacba1dd41de5147ea8173d92df2ead8122634d73bcab3e22449cfbb77a4c7b
+HE-05,labs/HE-05/comparison.csv,Synthetic exercise,blocked,reading drill,numeric,72,0,0,0,4,,4aacba1dd41de5147ea8173d92df2ead8122634d73bcab3e22449cfbb77a4c7b
+HE-05,labs/HE-05/comparison.csv,Synthetic exercise,locator_s,reported field,numeric,72,0,18,0,12,Offline,4aacba1dd41de5147ea8173d92df2ead8122634d73bcab3e22449cfbb77a4c7b
+HE-05,labs/HE-05/comparison.csv,Synthetic exercise,schedule_s,reported field,numeric,72,0,18,0,13,Offline,4aacba1dd41de5147ea8173d92df2ead8122634d73bcab3e22449cfbb77a4c7b
+HE-05,labs/HE-05/comparison.csv,Synthetic exercise,preparation_s,reported field,numeric,72,0,18,0,13,Offline,4aacba1dd41de5147ea8173d92df2ead8122634d73bcab3e22449cfbb77a4c7b
+HE-05,labs/HE-05/comparison.csv,Synthetic exercise,total_s,reported field,numeric,72,0,18,0,19,Offline,4aacba1dd41de5147ea8173d92df2ead8122634d73bcab3e22449cfbb77a4c7b
+SP-01,labs/SP-01/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,706dbb90477293b91f79689f1d5a62a9664421e8bf83b2e6e1285bab89ff1d16
+SP-01,labs/SP-01/comparison.csv,Synthetic exercise,worst_priority_min,reading drill,numeric,12,0,0,0,5,,706dbb90477293b91f79689f1d5a62a9664421e8bf83b2e6e1285bab89ff1d16
+SP-01,labs/SP-01/comparison.csv,Synthetic exercise,within_priority,reported field,numeric,12,0,0,0,8,,706dbb90477293b91f79689f1d5a62a9664421e8bf83b2e6e1285bab89ff1d16
+SP-01,labs/SP-01/comparison.csv,Synthetic exercise,priority_requests,reported field,numeric,12,0,0,0,1,,706dbb90477293b91f79689f1d5a62a9664421e8bf83b2e6e1285bab89ff1d16
+SP-01,labs/SP-01/comparison.csv,Synthetic exercise,weighted_min,reported field,numeric,12,0,0,0,6,,706dbb90477293b91f79689f1d5a62a9664421e8bf83b2e6e1285bab89ff1d16
+SP-01,labs/SP-01/comparison.csv,Synthetic exercise,worse_requests,reported field,numeric,12,0,0,0,3,,706dbb90477293b91f79689f1d5a62a9664421e8bf83b2e6e1285bab89ff1d16
+SP-02,labs/SP-02/comparison.csv,Synthetic exercise,setting,input key,text,4,0,0,0,4,,f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-02,labs/SP-02/comparison.csv,Synthetic exercise,blocked_bed_days,reading drill,numeric,4,0,0,0,4,,f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-02,labs/SP-02/comparison.csv,Synthetic exercise,above_limit_bed_days,reported field,numeric,4,0,0,0,2,,f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-02,labs/SP-02/comparison.csv,Synthetic exercise,free_bed_days,reported field,numeric,4,0,0,0,4,,f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-02,labs/SP-02/comparison.csv,Synthetic exercise,requests,reported field,numeric,4,0,0,0,1,,f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-02,labs/SP-02/comparison.csv,Synthetic exercise,admitted,reported field,numeric,4,0,0,0,4,,f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-02,labs/SP-02/comparison.csv,Synthetic exercise,unplaced,reported field,numeric,4,0,0,0,4,,f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-02,labs/SP-02/comparison.csv,Synthetic exercise,gap_days,reported field,numeric,4,0,0,0,3,,f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-02,labs/SP-02/comparison.csv,Synthetic exercise,all_unplaced,reported field,numeric,4,0,0,0,4,,f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-03,labs/SP-03/comparison.csv,Synthetic exercise,setting,input key,text,5,0,0,0,5,,ba5c07948cec66726ea0db17fb5a0df2ce54e51ba4c7790471d3abc65ab0aed0
+SP-03,labs/SP-03/comparison.csv,Synthetic exercise,deadline_gaps,reading drill,numeric,5,0,0,0,4,,ba5c07948cec66726ea0db17fb5a0df2ce54e51ba4c7790471d3abc65ab0aed0
+SP-03,labs/SP-03/comparison.csv,Synthetic exercise,late,reported field,numeric,5,0,0,0,3,,ba5c07948cec66726ea0db17fb5a0df2ce54e51ba4c7790471d3abc65ab0aed0
+SP-03,labs/SP-03/comparison.csv,Synthetic exercise,unresolved,reported field,numeric,5,0,0,0,2,,ba5c07948cec66726ea0db17fb5a0df2ce54e51ba4c7790471d3abc65ab0aed0
+SP-03,labs/SP-03/comparison.csv,Synthetic exercise,cases_with_gap,reported field,numeric,5,0,0,0,4,,ba5c07948cec66726ea0db17fb5a0df2ce54e51ba4c7790471d3abc65ab0aed0
+SP-03,labs/SP-03/comparison.csv,Synthetic exercise,backup_requests,reported field,numeric,5,0,0,0,3,,ba5c07948cec66726ea0db17fb5a0df2ce54e51ba4c7790471d3abc65ab0aed0
+SP-03,labs/SP-03/comparison.csv,Synthetic exercise,dual_reply,reported field,numeric,5,0,0,0,3,,ba5c07948cec66726ea0db17fb5a0df2ce54e51ba4c7790471d3abc65ab0aed0
+SP-04,labs/SP-04/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,a05d066875976d0ac86521c1b1989aa00c40393e86d5d5bb61dd908279bca02d
+SP-04,labs/SP-04/comparison.csv,Synthetic exercise,gap_days,reading drill,numeric,12,0,0,0,7,,a05d066875976d0ac86521c1b1989aa00c40393e86d5d5bb61dd908279bca02d
+SP-04,labs/SP-04/comparison.csv,Synthetic exercise,gap_fraction,reported field,numeric,12,0,0,0,7,,a05d066875976d0ac86521c1b1989aa00c40393e86d5d5bb61dd908279bca02d
+SP-04,labs/SP-04/comparison.csv,Synthetic exercise,early_missed,reported field,numeric,12,0,0,0,12,,a05d066875976d0ac86521c1b1989aa00c40393e86d5d5bb61dd908279bca02d
+SP-04,labs/SP-04/comparison.csv,Synthetic exercise,late_missed,reported field,numeric,12,0,0,0,12,,a05d066875976d0ac86521c1b1989aa00c40393e86d5d5bb61dd908279bca02d
+SP-04,labs/SP-04/comparison.csv,Synthetic exercise,missed_tasks,reported field,numeric,12,0,0,0,12,,a05d066875976d0ac86521c1b1989aa00c40393e86d5d5bb61dd908279bca02d
+SP-04,labs/SP-04/comparison.csv,Synthetic exercise,missed_min,reported field,numeric,12,0,0,0,12,,a05d066875976d0ac86521c1b1989aa00c40393e86d5d5bb61dd908279bca02d
+SP-05,labs/SP-05/comparison.csv,Synthetic exercise,setting,input key,text,18,0,0,0,18,,fdb8ca298ca9c947c8b175a530e1799334d98648accdfc22a870e539c5ba8352
+SP-05,labs/SP-05/comparison.csv,Synthetic exercise,feasible,reported field,numeric,18,0,0,0,5,,fdb8ca298ca9c947c8b175a530e1799334d98648accdfc22a870e539c5ba8352
+SP-05,labs/SP-05/comparison.csv,Synthetic exercise,greedy,reported field,numeric,18,0,0,0,4,,fdb8ca298ca9c947c8b175a530e1799334d98648accdfc22a870e539c5ba8352
+SP-05,labs/SP-05/comparison.csv,Synthetic exercise,placed,reported field,numeric,18,0,0,0,4,,fdb8ca298ca9c947c8b175a530e1799334d98648accdfc22a870e539c5ba8352
+SP-05,labs/SP-05/comparison.csv,Synthetic exercise,bus_placed,reported field,numeric,18,0,0,0,4,,fdb8ca298ca9c947c8b175a530e1799334d98648accdfc22a870e539c5ba8352
+SP-05,labs/SP-05/comparison.csv,Synthetic exercise,unplaced,reading drill,numeric,18,0,0,0,4,,fdb8ca298ca9c947c8b175a530e1799334d98648accdfc22a870e539c5ba8352
+EX-04,labs/EX-04/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,402b6183de15de40793091e9fc76a5371fe171b9aaf1daf040e005c797fa5075
+EX-04,labs/EX-04/comparison.csv,Synthetic exercise,supported,reported field,numeric,12,0,0,0,4,,402b6183de15de40793091e9fc76a5371fe171b9aaf1daf040e005c797fa5075
+EX-04,labs/EX-04/comparison.csv,Synthetic exercise,missing,reported field,numeric,12,0,0,0,4,,402b6183de15de40793091e9fc76a5371fe171b9aaf1daf040e005c797fa5075
+EX-04,labs/EX-04/comparison.csv,Synthetic exercise,incompatible_passes,reading drill,numeric,12,0,0,0,4,,402b6183de15de40793091e9fc76a5371fe171b9aaf1daf040e005c797fa5075
+EX-04,labs/EX-04/comparison.csv,Synthetic exercise,screen_complete,reported field,numeric,12,0,0,0,2,,402b6183de15de40793091e9fc76a5371fe171b9aaf1daf040e005c797fa5075
+WR-02,labs/WR-02/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,d34f2044a2ed0d3aad89f64fdcece5b1e7f257e78fa42d78a954ee866b881eb9
+WR-02,labs/WR-02/comparison.csv,Synthetic exercise,traces,reported field,numeric,12,0,0,0,1,,d34f2044a2ed0d3aad89f64fdcece5b1e7f257e78fa42d78a954ee866b881eb9
+WR-02,labs/WR-02/comparison.csv,Synthetic exercise,recovered,reported field,numeric,12,0,0,0,5,,d34f2044a2ed0d3aad89f64fdcece5b1e7f257e78fa42d78a954ee866b881eb9
+WR-02,labs/WR-02/comparison.csv,Synthetic exercise,within_pct,reported field,numeric,12,0,0,0,5,,d34f2044a2ed0d3aad89f64fdcece5b1e7f257e78fa42d78a954ee866b881eb9
+WR-02,labs/WR-02/comparison.csv,Synthetic exercise,mae_hz,reported field,numeric,12,0,0,0,5,,d34f2044a2ed0d3aad89f64fdcece5b1e7f257e78fa42d78a954ee866b881eb9
+WR-02,labs/WR-02/comparison.csv,Synthetic exercise,alias_count,reading drill,numeric,12,0,0,0,5,,d34f2044a2ed0d3aad89f64fdcece5b1e7f257e78fa42d78a954ee866b881eb9
+WR-03,labs/WR-03/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,622fade4622c0f39268a1a301764197651f41f4079da957da5598d5330d5a10f
+WR-03,labs/WR-03/comparison.csv,Synthetic exercise,trials,reported field,numeric,12,0,0,0,1,,622fade4622c0f39268a1a301764197651f41f4079da957da5598d5330d5a10f
+WR-03,labs/WR-03/comparison.csv,Synthetic exercise,complete_flagged,reported field,numeric,12,0,0,0,7,,622fade4622c0f39268a1a301764197651f41f4079da957da5598d5330d5a10f
+WR-03,labs/WR-03/comparison.csv,Synthetic exercise,drops_detected,reported field,numeric,12,0,0,0,5,,622fade4622c0f39268a1a301764197651f41f4079da957da5598d5330d5a10f
+WR-03,labs/WR-03/comparison.csv,Synthetic exercise,correct_pct,reading drill,numeric,12,0,0,0,7,,622fade4622c0f39268a1a301764197651f41f4079da957da5598d5330d5a10f
+WR-03,labs/WR-03/comparison.csv,Synthetic exercise,mean_score,reported field,numeric,12,0,0,0,9,,622fade4622c0f39268a1a301764197651f41f4079da957da5598d5330d5a10f
+WR-04,labs/WR-04/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,57e11fb0b6b24cfa53041e0a2ce27c4b47969e5bb7508f70b47c967ead42049f
+WR-04,labs/WR-04/comparison.csv,Synthetic exercise,commands,reported field,numeric,12,0,0,0,1,,57e11fb0b6b24cfa53041e0a2ce27c4b47969e5bb7508f70b47c967ead42049f
+WR-04,labs/WR-04/comparison.csv,Synthetic exercise,idle,reported field,numeric,12,0,0,0,1,,57e11fb0b6b24cfa53041e0a2ce27c4b47969e5bb7508f70b47c967ead42049f
+WR-04,labs/WR-04/comparison.csv,Synthetic exercise,activated,reported field,numeric,12,0,0,0,9,,57e11fb0b6b24cfa53041e0a2ce27c4b47969e5bb7508f70b47c967ead42049f
+WR-04,labs/WR-04/comparison.csv,Synthetic exercise,unintended,reading drill,numeric,12,0,0,0,8,,57e11fb0b6b24cfa53041e0a2ce27c4b47969e5bb7508f70b47c967ead42049f
+WR-04,labs/WR-04/comparison.csv,Synthetic exercise,missed,reported field,numeric,12,0,0,0,9,,57e11fb0b6b24cfa53041e0a2ce27c4b47969e5bb7508f70b47c967ead42049f
+WR-04,labs/WR-04/comparison.csv,Synthetic exercise,latency_ms,reported field,numeric,12,0,3,0,10,Latency undefined,57e11fb0b6b24cfa53041e0a2ce27c4b47969e5bb7508f70b47c967ead42049f
+WR-04,labs/WR-04/comparison.csv,Synthetic exercise,evaluable,reported field,numeric,12,0,0,0,2,,57e11fb0b6b24cfa53041e0a2ce27c4b47969e5bb7508f70b47c967ead42049f
+WR-05,labs/WR-05/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,49e1707970573dd44f47627ca36d7f566005b78a8fcd16d87961fb6cbabb62c1
+WR-05,labs/WR-05/comparison.csv,Synthetic exercise,actual_A,reported field,numeric,12,0,0,0,1,,49e1707970573dd44f47627ca36d7f566005b78a8fcd16d87961fb6cbabb62c1
+WR-05,labs/WR-05/comparison.csv,Synthetic exercise,actual_B,reported field,numeric,12,0,0,0,2,,49e1707970573dd44f47627ca36d7f566005b78a8fcd16d87961fb6cbabb62c1
+WR-05,labs/WR-05/comparison.csv,Synthetic exercise,counted_A,reported field,numeric,12,0,0,0,5,,49e1707970573dd44f47627ca36d7f566005b78a8fcd16d87961fb6cbabb62c1
+WR-05,labs/WR-05/comparison.csv,Synthetic exercise,counted_B,reported field,numeric,12,0,0,0,7,,49e1707970573dd44f47627ca36d7f566005b78a8fcd16d87961fb6cbabb62c1
+WR-05,labs/WR-05/comparison.csv,Synthetic exercise,abs_error,reading drill,numeric,12,0,0,0,8,,49e1707970573dd44f47627ca36d7f566005b78a8fcd16d87961fb6cbabb62c1
+WR-05,labs/WR-05/comparison.csv,Synthetic exercise,reversal,reported field,numeric,12,0,0,0,2,,49e1707970573dd44f47627ca36d7f566005b78a8fcd16d87961fb6cbabb62c1
+WR-05,labs/WR-05/comparison.csv,Synthetic exercise,tied,reported field,numeric,12,0,0,0,1,,49e1707970573dd44f47627ca36d7f566005b78a8fcd16d87961fb6cbabb62c1
+HW-05,labs/HW-05/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,0670aee70c403be4cb645d3793f892afa9e81af4044d4f7986a58838d0387768
+HW-05,labs/HW-05/comparison.csv,Synthetic exercise,max_run_min,reading drill,numeric,12,0,0,0,3,,0670aee70c403be4cb645d3793f892afa9e81af4044d4f7986a58838d0387768
+HW-05,labs/HW-05/comparison.csv,Synthetic exercise,handoffs,reported field,numeric,12,0,0,0,4,,0670aee70c403be4cb645d3793f892afa9e81af4044d4f7986a58838d0387768
+HW-05,labs/HW-05/comparison.csv,Synthetic exercise,repetitive_min,reported field,numeric,12,0,0,0,7,,0670aee70c403be4cb645d3793f892afa9e81af4044d4f7986a58838d0387768
+HW-05,labs/HW-05/comparison.csv,Synthetic exercise,interruption_min,reported field,numeric,12,0,0,0,7,,0670aee70c403be4cb645d3793f892afa9e81af4044d4f7986a58838d0387768
+HW-05,labs/HW-05/comparison.csv,Synthetic exercise,scheduling_left,reported field,numeric,12,0,0,0,7,,0670aee70c403be4cb645d3793f892afa9e81af4044d4f7986a58838d0387768
+HW-05,labs/HW-05/comparison.csv,Synthetic exercise,review_left,reported field,numeric,12,0,0,0,3,,0670aee70c403be4cb645d3793f892afa9e81af4044d4f7986a58838d0387768
+EX-03,labs/EX-03/comparison.csv,Synthetic exercise,setting,input key,text,36,0,0,0,36,,a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+EX-03,labs/EX-03/comparison.csv,Synthetic exercise,entries,reported field,numeric,36,0,0,0,3,,a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+EX-03,labs/EX-03/comparison.csv,Synthetic exercise,errors,reported field,numeric,36,0,0,0,3,,a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+EX-03,labs/EX-03/comparison.csv,Synthetic exercise,saved_min,reading drill,numeric,36,0,0,8,7,,a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+EX-03,labs/EX-03/comparison.csv,Synthetic exercise,correction_limit_s,reported field,numeric,36,0,12,0,3,No errors to correct,a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+EX-03,labs/EX-03/comparison.csv,Synthetic exercise,threshold_defined,reported field,numeric,36,0,0,0,2,,a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+EX-03,labs/EX-03/comparison.csv,Synthetic exercise,annual_fee_usd,reported field,numeric,36,0,0,0,2,,a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+EX-03,labs/EX-03/comparison.csv,Synthetic exercise,net_usd,reported field,numeric,36,0,0,15,14,,a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+EX-03,labs/EX-03/comparison.csv,Synthetic exercise,fallback_count,reported field,numeric,36,0,0,0,3,,a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+HG-01,labs/HG-01/comparison.csv,Synthetic exercise,setting,input key,text,24,0,0,0,24,,8e2295b05caf70fee2f62d24d18a18d25c01179cbc2ebbdbf8282f263f12dfec
+HG-01,labs/HG-01/comparison.csv,Synthetic exercise,tasks_possible,reported field,numeric,24,0,0,0,7,,8e2295b05caf70fee2f62d24d18a18d25c01179cbc2ebbdbf8282f263f12dfec
+HG-01,labs/HG-01/comparison.csv,Synthetic exercise,roles_blocked,reported field,numeric,24,0,0,0,5,,8e2295b05caf70fee2f62d24d18a18d25c01179cbc2ebbdbf8282f263f12dfec
+HG-01,labs/HG-01/comparison.csv,Synthetic exercise,excess_exposures,reading drill,numeric,24,0,0,0,9,,8e2295b05caf70fee2f62d24d18a18d25c01179cbc2ebbdbf8282f263f12dfec
+HG-01,labs/HG-01/comparison.csv,Synthetic exercise,observed_fields,reported field,numeric,24,0,0,0,16,,8e2295b05caf70fee2f62d24d18a18d25c01179cbc2ebbdbf8282f263f12dfec
+HG-02,labs/HG-02/comparison.csv,Synthetic exercise,setting,input key,text,15,0,0,0,15,,6791b95e5ef66b4bcfa2fd2bad8c63d5054f5aaf9f63eb63aa49952cbcd6da14
+HG-02,labs/HG-02/comparison.csv,Synthetic exercise,fields_shared,reading drill,numeric,15,0,0,0,3,,6791b95e5ef66b4bcfa2fd2bad8c63d5054f5aaf9f63eb63aa49952cbcd6da14
+HG-02,labs/HG-02/comparison.csv,Synthetic exercise,payload_bytes,reported field,numeric,15,0,0,0,5,,6791b95e5ef66b4bcfa2fd2bad8c63d5054f5aaf9f63eb63aa49952cbcd6da14
+HG-02,labs/HG-02/comparison.csv,Synthetic exercise,rows,reported field,numeric,15,0,0,0,2,,6791b95e5ef66b4bcfa2fd2bad8c63d5054f5aaf9f63eb63aa49952cbcd6da14
+HG-02,labs/HG-02/comparison.csv,Synthetic exercise,unavailable,reported field,numeric,15,0,0,0,4,,6791b95e5ef66b4bcfa2fd2bad8c63d5054f5aaf9f63eb63aa49952cbcd6da14
+HG-02,labs/HG-02/comparison.csv,Synthetic exercise,incorrect,reported field,numeric,15,0,0,0,3,,6791b95e5ef66b4bcfa2fd2bad8c63d5054f5aaf9f63eb63aa49952cbcd6da14
+HG-02,labs/HG-02/comparison.csv,Synthetic exercise,exact,reported field,numeric,15,0,0,0,2,,6791b95e5ef66b4bcfa2fd2bad8c63d5054f5aaf9f63eb63aa49952cbcd6da14
+HG-04,labs/HG-04/comparison.csv,Synthetic exercise,setting,input key,text,36,0,0,0,36,,548098d6f9ca3bdfbf824657b4ea3e76a406fa0748978b9da0febca1b3260c8f
+HG-04,labs/HG-04/comparison.csv,Synthetic exercise,vendors_passed,reported field,numeric,36,0,0,0,5,,548098d6f9ca3bdfbf824657b4ea3e76a406fa0748978b9da0febca1b3260c8f
+HG-04,labs/HG-04/comparison.csv,Synthetic exercise,documented,reported field,numeric,36,0,0,0,4,,548098d6f9ca3bdfbf824657b4ea3e76a406fa0748978b9da0febca1b3260c8f
+HG-04,labs/HG-04/comparison.csv,Synthetic exercise,unsupported_passes,reading drill,numeric,36,0,0,0,4,,548098d6f9ca3bdfbf824657b4ea3e76a406fa0748978b9da0febca1b3260c8f
+HG-04,labs/HG-04/comparison.csv,Synthetic exercise,vendors_held,reported field,numeric,36,0,0,0,5,,548098d6f9ca3bdfbf824657b4ea3e76a406fa0748978b9da0febca1b3260c8f
+HP-02,labs/HP-02/comparison.csv,Synthetic exercise,setting,input key,text,6,0,0,0,6,,3f7cac4162c97393d0bb04b98672612938fc0ef01dfe2aab003d1f7cea436954
+HP-02,labs/HP-02/comparison.csv,Synthetic exercise,incomplete,reading drill,numeric,6,0,0,0,3,,3f7cac4162c97393d0bb04b98672612938fc0ef01dfe2aab003d1f7cea436954
+HP-02,labs/HP-02/comparison.csv,Synthetic exercise,gaps,reported field,numeric,6,0,0,0,5,,3f7cac4162c97393d0bb04b98672612938fc0ef01dfe2aab003d1f7cea436954
+HP-02,labs/HP-02/comparison.csv,Synthetic exercise,questions,reported field,numeric,6,0,0,0,3,,3f7cac4162c97393d0bb04b98672612938fc0ef01dfe2aab003d1f7cea436954
+HP-03,labs/HP-03/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,b579f59e656d5d9e114b3d93c656b8bfc658b016bd0baec9cede6d99adaf7407
+HP-03,labs/HP-03/comparison.csv,Synthetic exercise,deficient,reading drill,numeric,12,0,0,0,5,,b579f59e656d5d9e114b3d93c656b8bfc658b016bd0baec9cede6d99adaf7407
+HP-03,labs/HP-03/comparison.csv,Synthetic exercise,bad_reasons,reported field,numeric,12,0,0,0,2,,b579f59e656d5d9e114b3d93c656b8bfc658b016bd0baec9cede6d99adaf7407
+HP-03,labs/HP-03/comparison.csv,Synthetic exercise,unreachable,reported field,numeric,12,0,0,0,5,,b579f59e656d5d9e114b3d93c656b8bfc658b016bd0baec9cede6d99adaf7407
+HP-03,labs/HP-03/comparison.csv,Synthetic exercise,phone_only_unreachable,reported field,numeric,12,0,0,0,3,,b579f59e656d5d9e114b3d93c656b8bfc658b016bd0baec9cede6d99adaf7407
+HP-05,labs/HP-05/comparison.csv,Synthetic exercise,setting,input key,text,9,0,0,0,9,,04f362ee9806165c3f8071a885e666157668d59bccaae5f96a8cc7542f729f8b
+HP-05,labs/HP-05/comparison.csv,Synthetic exercise,wrong_send,reading drill,numeric,9,0,0,0,2,,04f362ee9806165c3f8071a885e666157668d59bccaae5f96a8cc7542f729f8b
+HP-05,labs/HP-05/comparison.csv,Synthetic exercise,wrong_use,reported field,numeric,9,0,0,0,3,,04f362ee9806165c3f8071a885e666157668d59bccaae5f96a8cc7542f729f8b
+HP-05,labs/HP-05/comparison.csv,Synthetic exercise,send,reported field,numeric,9,0,0,0,5,,04f362ee9806165c3f8071a885e666157668d59bccaae5f96a8cc7542f729f8b
+HP-05,labs/HP-05/comparison.csv,Synthetic exercise,use,reported field,numeric,9,0,0,0,5,,04f362ee9806165c3f8071a885e666157668d59bccaae5f96a8cc7542f729f8b
+HP-05,labs/HP-05/comparison.csv,Synthetic exercise,blocked,reported field,numeric,9,0,0,0,2,,04f362ee9806165c3f8071a885e666157668d59bccaae5f96a8cc7542f729f8b
+HC-01,labs/HC-01/comparison.csv,Synthetic exercise,setting,input key,text,504,0,0,0,504,,e5f1948e86d393f986de543fba448e9c9281a58c3803f4f2532b975e130a3918
+HC-01,labs/HC-01/comparison.csv,Synthetic exercise,usable_reports,reading drill,numeric,504,0,0,0,4,,e5f1948e86d393f986de543fba448e9c9281a58c3803f4f2532b975e130a3918
+HC-01,labs/HC-01/comparison.csv,Synthetic exercise,complete_reports,reported field,numeric,504,0,0,0,4,,e5f1948e86d393f986de543fba448e9c9281a58c3803f4f2532b975e130a3918
+HC-01,labs/HC-01/comparison.csv,Synthetic exercise,lost_packets,reported field,numeric,504,0,0,0,7,,e5f1948e86d393f986de543fba448e9c9281a58c3803f4f2532b975e130a3918
+HC-01,labs/HC-01/comparison.csv,Synthetic exercise,retained_packets,reported field,numeric,504,0,0,0,7,,e5f1948e86d393f986de543fba448e9c9281a58c3803f4f2532b975e130a3918
+HC-02,labs/HC-02/comparison.csv,Synthetic exercise,setting,input key,text,36,0,0,0,36,,d62961faf4260769ca2b5d6bb35b1ad296066223ab740c428f6f0d0191bd5209
+HC-02,labs/HC-02/comparison.csv,Synthetic exercise,pending_at_restart,reported field,numeric,36,0,0,0,5,,d62961faf4260769ca2b5d6bb35b1ad296066223ab740c428f6f0d0191bd5209
+HC-02,labs/HC-02/comparison.csv,Synthetic exercise,blocks_to_zero,reading drill,numeric,36,0,12,0,12,Queue does not clear,d62961faf4260769ca2b5d6bb35b1ad296066223ab740c428f6f0d0191bd5209
+HC-02,labs/HC-02/comparison.csv,Synthetic exercise,pending_at_60,reported field,numeric,36,0,0,0,13,,d62961faf4260769ca2b5d6bb35b1ad296066223ab740c428f6f0d0191bd5209
+HC-02,labs/HC-02/comparison.csv,Synthetic exercise,peak_pending,reported field,numeric,36,0,0,0,8,,d62961faf4260769ca2b5d6bb35b1ad296066223ab740c428f6f0d0191bd5209
+HC-03,labs/HC-03/comparison.csv,Synthetic exercise,setting,input key,text,40,0,0,0,40,,d2f9bb62971c8472f779dddf1dc50d4eb15c3a0f66939388d3ce377817e5276b
+HC-03,labs/HC-03/comparison.csv,Synthetic exercise,reconciled,reading drill,numeric,40,0,0,0,3,,d2f9bb62971c8472f779dddf1dc50d4eb15c3a0f66939388d3ce377817e5276b
+HC-03,labs/HC-03/comparison.csv,Synthetic exercise,held,reported field,numeric,40,0,0,0,3,,d2f9bb62971c8472f779dddf1dc50d4eb15c3a0f66939388d3ce377817e5276b
+HC-03,labs/HC-03/comparison.csv,Synthetic exercise,duplicate_copies,reported field,numeric,40,0,0,0,2,,d2f9bb62971c8472f779dddf1dc50d4eb15c3a0f66939388d3ce377817e5276b
+HC-03,labs/HC-03/comparison.csv,Synthetic exercise,unsafe_applied,reported field,numeric,40,0,0,0,1,,d2f9bb62971c8472f779dddf1dc50d4eb15c3a0f66939388d3ce377817e5276b
+HC-03,labs/HC-03/comparison.csv,Synthetic exercise,bytes,reported field,numeric,40,0,0,0,8,,d2f9bb62971c8472f779dddf1dc50d4eb15c3a0f66939388d3ce377817e5276b
+HC-03,labs/HC-03/comparison.csv,Synthetic exercise,collisions,reported field,numeric,40,0,0,0,2,,d2f9bb62971c8472f779dddf1dc50d4eb15c3a0f66939388d3ce377817e5276b
+HC-04,labs/HC-04/comparison.csv,Synthetic exercise,setting,input key,text,324,0,0,0,324,,e6c32d5e6304cf83d140f6047c56023ea077e8d7266b1315b3f79ed7e52edae1
+HC-04,labs/HC-04/comparison.csv,Synthetic exercise,net_usd,reading drill,numeric,324,0,0,251,84,,e6c32d5e6304cf83d140f6047c56023ea077e8d7266b1315b3f79ed7e52edae1
+HC-04,labs/HC-04/comparison.csv,Synthetic exercise,extra_on_time,reported field,numeric,324,0,0,0,14,,e6c32d5e6304cf83d140f6047c56023ea077e8d7266b1315b3f79ed7e52edae1
+HC-04,labs/HC-04/comparison.csv,Synthetic exercise,backup_usd,reported field,numeric,324,0,0,0,8,,e6c32d5e6304cf83d140f6047c56023ea077e8d7266b1315b3f79ed7e52edae1
+HC-04,labs/HC-04/comparison.csv,Synthetic exercise,worthwhile,reported field,numeric,324,0,0,0,2,,e6c32d5e6304cf83d140f6047c56023ea077e8d7266b1315b3f79ed7e52edae1
+HC-04,labs/HC-04/comparison.csv,Synthetic exercise,primary_hours,reported field,numeric,324,0,0,0,5,,e6c32d5e6304cf83d140f6047c56023ea077e8d7266b1315b3f79ed7e52edae1
+HC-04,labs/HC-04/comparison.csv,Synthetic exercise,with_backup_hours,reported field,numeric,324,0,0,0,15,,e6c32d5e6304cf83d140f6047c56023ea077e8d7266b1315b3f79ed7e52edae1
+HC-04,labs/HC-04/comparison.csv,Synthetic exercise,timely,reported field,numeric,324,0,0,0,16,,e6c32d5e6304cf83d140f6047c56023ea077e8d7266b1315b3f79ed7e52edae1
+HC-05,labs/HC-05/comparison.csv,Synthetic exercise,setting,input key,text,48,0,0,0,48,,d2636351a07c2b66917f51b450bfe8b885675cb2bcfca173c22919debc2e5af7
+HC-05,labs/HC-05/comparison.csv,Synthetic exercise,bytes_needed,reported field,numeric,48,0,0,0,2,,d2636351a07c2b66917f51b450bfe8b885675cb2bcfca173c22919debc2e5af7
+HC-05,labs/HC-05/comparison.csv,Synthetic exercise,bytes_used,reported field,numeric,48,0,0,0,5,,d2636351a07c2b66917f51b450bfe8b885675cb2bcfca173c22919debc2e5af7
+HC-05,labs/HC-05/comparison.csv,Synthetic exercise,retained,reported field,numeric,48,0,0,0,4,,d2636351a07c2b66917f51b450bfe8b885675cb2bcfca173c22919debc2e5af7
+HC-05,labs/HC-05/comparison.csv,Synthetic exercise,lost,reading drill,numeric,48,0,0,0,4,,d2636351a07c2b66917f51b450bfe8b885675cb2bcfca173c22919debc2e5af7
+HC-05,labs/HC-05/comparison.csv,Synthetic exercise,usable,reported field,numeric,48,0,0,0,4,,d2636351a07c2b66917f51b450bfe8b885675cb2bcfca173c22919debc2e5af7
+HC-05,labs/HC-05/comparison.csv,Synthetic exercise,drain_seconds,reported field,numeric,48,0,0,0,11,,d2636351a07c2b66917f51b450bfe8b885675cb2bcfca173c22919debc2e5af7
+HC-05,labs/HC-05/comparison.csv,Synthetic exercise,mean_delay_seconds,reported field,numeric,48,0,6,0,13,No reports in mean,d2636351a07c2b66917f51b450bfe8b885675cb2bcfca173c22919debc2e5af7
+HG-03,labs/HG-03/comparison.csv,Synthetic exercise,setting,input key,text,16,0,0,0,16,,54d0873ebdaeb4851d97334b5f16d3a62adc15fbb9050826e86b113a5e871de4
+HG-03,labs/HG-03/comparison.csv,Synthetic exercise,held,reading drill,numeric,16,0,0,0,6,,54d0873ebdaeb4851d97334b5f16d3a62adc15fbb9050826e86b113a5e871de4
+HG-03,labs/HG-03/comparison.csv,Synthetic exercise,applied,reported field,numeric,16,0,0,0,4,,54d0873ebdaeb4851d97334b5f16d3a62adc15fbb9050826e86b113a5e871de4
+HG-03,labs/HG-03/comparison.csv,Synthetic exercise,duplicates,reported field,numeric,16,0,0,0,1,,54d0873ebdaeb4851d97334b5f16d3a62adc15fbb9050826e86b113a5e871de4
+HG-03,labs/HG-03/comparison.csv,Synthetic exercise,stale_applied,reported field,numeric,16,0,0,0,1,,54d0873ebdaeb4851d97334b5f16d3a62adc15fbb9050826e86b113a5e871de4
+GH-01,labs/GH-01/comparison.csv,Public definitions with illustrative cases,setting,input key,text,16,0,0,0,16,,cb9d9e2c5c90404745a4c9b82c50803abade5e3ce1972b60d85d3f02653d803b
+GH-01,labs/GH-01/comparison.csv,Public definitions with illustrative cases,mismatches,reported field,numeric,16,0,0,0,4,,cb9d9e2c5c90404745a4c9b82c50803abade5e3ce1972b60d85d3f02653d803b
+GH-01,labs/GH-01/comparison.csv,Public definitions with illustrative cases,unresolved,reading drill,numeric,16,0,0,0,2,,cb9d9e2c5c90404745a4c9b82c50803abade5e3ce1972b60d85d3f02653d803b
+GH-01,labs/GH-01/comparison.csv,Public definitions with illustrative cases,financing_gap,reported field,numeric,16,0,0,0,2,,cb9d9e2c5c90404745a4c9b82c50803abade5e3ce1972b60d85d3f02653d803b
+GH-01,labs/GH-01/comparison.csv,Public definitions with illustrative cases,organizer_gap,reported field,numeric,16,0,0,0,2,,cb9d9e2c5c90404745a4c9b82c50803abade5e3ce1972b60d85d3f02653d803b
+GH-01,labs/GH-01/comparison.csv,Public definitions with illustrative cases,desk_gap,reported field,numeric,16,0,0,0,2,,cb9d9e2c5c90404745a4c9b82c50803abade5e3ce1972b60d85d3f02653d803b
+GH-02,labs/GH-02/comparison.csv,Synthetic exercise,setting,input key,text,18,0,0,0,18,,f85a4ad01031cae2e04a48f6cbf8131e1ad985ab30042ab5d24ba4f7491cfa1a
+GH-02,labs/GH-02/comparison.csv,Synthetic exercise,provider_net_cost,reading drill,numeric,18,0,0,1,9,,f85a4ad01031cae2e04a48f6cbf8131e1ad985ab30042ab5d24ba4f7491cfa1a
+GH-02,labs/GH-02/comparison.csv,Synthetic exercise,payer_extra,reported field,numeric,18,0,0,0,9,,f85a4ad01031cae2e04a48f6cbf8131e1ad985ab30042ab5d24ba4f7491cfa1a
+GH-02,labs/GH-02/comparison.csv,Synthetic exercise,margin,reported field,numeric,18,0,0,16,9,,f85a4ad01031cae2e04a48f6cbf8131e1ad985ab30042ab5d24ba4f7491cfa1a
+GH-03,labs/GH-03/comparison.csv,Public definitions with illustrative cases,setting,input key,text,12,0,0,0,12,,628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506
+GH-03,labs/GH-03/comparison.csv,Public definitions with illustrative cases,differences,reported field,numeric,12,0,0,0,3,,628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506
+GH-03,labs/GH-03/comparison.csv,Public definitions with illustrative cases,missing,reported field,numeric,12,0,0,0,2,,628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506
+GH-03,labs/GH-03/comparison.csv,Public definitions with illustrative cases,would_compare,reported field,numeric,12,0,0,0,2,,628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506
+GH-03,labs/GH-03/comparison.csv,Public definitions with illustrative cases,false_alignment,reading drill,numeric,12,0,0,0,2,,628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506
+GH-03,labs/GH-03/comparison.csv,Public definitions with illustrative cases,year_gap,reported field,numeric,12,0,0,0,2,,628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506
+GH-03,labs/GH-03/comparison.csv,Public definitions with illustrative cases,action_gap,reported field,numeric,12,0,0,0,2,,628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506
+GH-03,labs/GH-03/comparison.csv,Public definitions with illustrative cases,frame_gap,reported field,numeric,12,0,0,0,2,,628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506
+GH-03,labs/GH-03/comparison.csv,Public definitions with illustrative cases,boundary_gap,reported field,numeric,12,0,0,0,2,,628e427f14f37dfb48499c750d4933e3058c796dc6c264a3393a8472ccec4506
+GH-04,labs/GH-04/comparison.csv,Public definitions with illustrative cases,setting,input key,text,24,0,0,0,24,,41e85a655049e33816f1fdf3cdda663b3286e01af4d715d3ef9de45cf51129d5
+GH-04,labs/GH-04/comparison.csv,Public definitions with illustrative cases,flag_difference,reading drill,numeric,24,0,0,0,2,,41e85a655049e33816f1fdf3cdda663b3286e01af4d715d3ef9de45cf51129d5
+GH-04,labs/GH-04/comparison.csv,Public definitions with illustrative cases,one_way_km,reported field,numeric,24,0,0,0,18,,41e85a655049e33816f1fdf3cdda663b3286e01af4d715d3ef9de45cf51129d5
+GH-04,labs/GH-04/comparison.csv,Public definitions with illustrative cases,week_km,reported field,numeric,24,0,0,0,15,,41e85a655049e33816f1fdf3cdda663b3286e01af4d715d3ef9de45cf51129d5
+GH-04,labs/GH-04/comparison.csv,Public definitions with illustrative cases,NSW_screen,reported field,numeric,24,0,0,0,2,,41e85a655049e33816f1fdf3cdda663b3286e01af4d715d3ef9de45cf51129d5
+GH-04,labs/GH-04/comparison.csv,Public definitions with illustrative cases,WA_screen,reported field,numeric,24,0,0,0,2,,41e85a655049e33816f1fdf3cdda663b3286e01af4d715d3ef9de45cf51129d5
+HP-01,labs/HP-01/comparison.csv,Public definitions with illustrative cases,setting,input key,text,24,0,0,0,24,,3e3a06f8cab17a366291ff2db9c824d36c3104b9c327f7157a75786f1ad5bcae
+HP-01,labs/HP-01/comparison.csv,Public definitions with illustrative cases,gaps_reported,reported field,numeric,24,0,0,0,3,,3e3a06f8cab17a366291ff2db9c824d36c3104b9c327f7157a75786f1ad5bcae
+HP-01,labs/HP-01/comparison.csv,Public definitions with illustrative cases,missed_hold,reading drill,numeric,24,0,0,0,2,,3e3a06f8cab17a366291ff2db9c824d36c3104b9c327f7157a75786f1ad5bcae
+HP-01,labs/HP-01/comparison.csv,Public definitions with illustrative cases,hold_in_full_review,reported field,numeric,24,0,0,0,2,,3e3a06f8cab17a366291ff2db9c824d36c3104b9c327f7157a75786f1ad5bcae
+HP-04,labs/HP-04/comparison.csv,Synthetic exercise,setting,input key,text,24,0,0,0,24,,37c20b66da1e642d540f74eb164d70daf511df96fe469ae8eeef2fdb6b8bf4ce
+HP-04,labs/HP-04/comparison.csv,Synthetic exercise,paid,reported field,numeric,24,0,0,0,4,,37c20b66da1e642d540f74eb164d70daf511df96fe469ae8eeef2fdb6b8bf4ce
+HP-04,labs/HP-04/comparison.csv,Synthetic exercise,total_cost_usd,reported field,numeric,24,0,0,0,1,,37c20b66da1e642d540f74eb164d70daf511df96fe469ae8eeef2fdb6b8bf4ce
+HP-04,labs/HP-04/comparison.csv,Synthetic exercise,fee_floor_usd,reported field,numeric,24,0,6,0,4,,37c20b66da1e642d540f74eb164d70daf511df96fe469ae8eeef2fdb6b8bf4ce
+HP-04,labs/HP-04/comparison.csv,Synthetic exercise,closing_usd,reading drill,numeric,24,0,0,20,19,,37c20b66da1e642d540f74eb164d70daf511df96fe469ae8eeef2fdb6b8bf4ce
+HP-04,labs/HP-04/comparison.csv,Synthetic exercise,pending_usd,reported field,numeric,24,0,0,0,10,,37c20b66da1e642d540f74eb164d70daf511df96fe469ae8eeef2fdb6b8bf4ce
+HP-04,labs/HP-04/comparison.csv,Synthetic exercise,lowest_usd,reported field,numeric,24,0,0,21,16,,37c20b66da1e642d540f74eb164d70daf511df96fe469ae8eeef2fdb6b8bf4ce
+HP-04,labs/HP-04/comparison.csv,Synthetic exercise,final_usd,reported field,numeric,24,0,0,18,10,,37c20b66da1e642d540f74eb164d70daf511df96fe469ae8eeef2fdb6b8bf4ce
+SC-02,labs/SC-02/comparison.csv,Synthetic exercise,setting,input key,text,18,0,0,0,18,,8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-02,labs/SC-02/comparison.csv,Synthetic exercise,shortage_days,reading drill,numeric,18,0,0,0,6,,8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-02,labs/SC-02/comparison.csv,Synthetic exercise,avoided_days,reported field,numeric,18,0,0,0,6,,8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-02,labs/SC-02/comparison.csv,Synthetic exercise,lost_units,reported field,numeric,18,0,0,0,7,,8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-02,labs/SC-02/comparison.csv,Synthetic exercise,spend_usd,reported field,numeric,18,0,0,0,3,,8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-02,labs/SC-02/comparison.csv,Synthetic exercise,extra_usd,reported field,numeric,18,0,0,0,3,,8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-02,labs/SC-02/comparison.csv,Synthetic exercise,within_budget,reported field,numeric,18,0,0,0,2,,8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-02,labs/SC-02/comparison.csv,Synthetic exercise,closing_stock,reported field,numeric,18,0,0,0,6,,8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-02,labs/SC-02/comparison.csv,Synthetic exercise,pending,reported field,numeric,18,0,0,0,4,,8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-03,labs/SC-03/comparison.csv,Synthetic exercise,setting,input key,text,48,0,0,0,48,,9735803f36697f43362057316a29744881e1f40c1b466a99a0f7a08098851125
+SC-03,labs/SC-03/comparison.csv,Synthetic exercise,total_usd,reading drill,numeric,48,0,0,0,24,,9735803f36697f43362057316a29744881e1f40c1b466a99a0f7a08098851125
+SC-03,labs/SC-03/comparison.csv,Synthetic exercise,downtime_h,reported field,numeric,48,0,0,0,6,,9735803f36697f43362057316a29744881e1f40c1b466a99a0f7a08098851125
+SC-03,labs/SC-03/comparison.csv,Synthetic exercise,capital_usd,reported field,numeric,48,0,0,0,2,,9735803f36697f43362057316a29744881e1f40c1b466a99a0f7a08098851125
+SC-03,labs/SC-03/comparison.csv,Synthetic exercise,feasible,reported field,numeric,48,0,0,0,2,,9735803f36697f43362057316a29744881e1f40c1b466a99a0f7a08098851125
+SC-03,labs/SC-03/comparison.csv,Synthetic exercise,preferred,reported field,numeric,48,0,0,0,2,,9735803f36697f43362057316a29744881e1f40c1b466a99a0f7a08098851125
+SC-04,labs/SC-04/comparison.csv,Synthetic exercise,setting,input key,text,36,0,0,0,36,,56a2dbd84db89562ce14d9f8ca984df720483d6acbfe11054d0ce6867c64fe9a
+SC-04,labs/SC-04/comparison.csv,Synthetic exercise,winner_code,reported field,numeric,36,0,0,0,4,,56a2dbd84db89562ce14d9f8ca984df720483d6acbfe11054d0ce6867c64fe9a
+SC-04,labs/SC-04/comparison.csv,Synthetic exercise,eligible,reading drill,numeric,36,0,0,0,4,,56a2dbd84db89562ce14d9f8ca984df720483d6acbfe11054d0ce6867c64fe9a
+SC-04,labs/SC-04/comparison.csv,Synthetic exercise,score_A,reported field,numeric,36,0,0,0,12,,56a2dbd84db89562ce14d9f8ca984df720483d6acbfe11054d0ce6867c64fe9a
+SC-04,labs/SC-04/comparison.csv,Synthetic exercise,score_B,reported field,numeric,36,0,0,0,12,,56a2dbd84db89562ce14d9f8ca984df720483d6acbfe11054d0ce6867c64fe9a
+SC-04,labs/SC-04/comparison.csv,Synthetic exercise,score_C,reported field,numeric,36,0,0,0,6,,56a2dbd84db89562ce14d9f8ca984df720483d6acbfe11054d0ce6867c64fe9a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,waste_g,reading drill,numeric,12,0,6,0,6,No feasible mix,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,spend_usd,reported field,numeric,12,0,6,0,6,No feasible mix,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,funding_gap_usd,reported field,numeric,12,0,0,0,4,,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,feasible_mixes,reported field,numeric,12,0,0,0,5,,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,A,reported field,numeric,12,0,6,0,3,No feasible mix,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,B,reported field,numeric,12,0,6,0,3,No feasible mix,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,C,reported field,numeric,12,0,6,0,4,No feasible mix,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,D,reported field,numeric,12,0,6,0,3,No feasible mix,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SC-05,labs/SC-05/comparison.csv,Synthetic exercise,E,reported field,numeric,12,0,6,0,3,No feasible mix,93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+FS-01,labs/FS-01/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,34293b8c12471805569888765396f8aaddd295ee7f3054d207774a14e372b62c
+FS-01,labs/FS-01/comparison.csv,Synthetic exercise,daily_metres,reading drill,numeric,12,0,0,0,12,,34293b8c12471805569888765396f8aaddd295ee7f3054d207774a14e372b62c
+FS-01,labs/FS-01/comparison.csv,Synthetic exercise,trips,reported field,numeric,12,0,0,0,2,,34293b8c12471805569888765396f8aaddd295ee7f3054d207774a14e372b62c
+FS-01,labs/FS-01/comparison.csv,Synthetic exercise,disconnected,reported field,numeric,12,0,0,0,1,,34293b8c12471805569888765396f8aaddd295ee7f3054d207774a14e372b62c
+FS-01,labs/FS-01/comparison.csv,Synthetic exercise,mean_metres,reported field,numeric,12,0,0,0,12,,34293b8c12471805569888765396f8aaddd295ee7f3054d207774a14e372b62c
+FS-01,labs/FS-01/comparison.csv,Synthetic exercise,longest_metres,reported field,numeric,12,0,0,0,5,,34293b8c12471805569888765396f8aaddd295ee7f3054d207774a14e372b62c
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,setting,input key,text,20,0,0,0,20,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,mean_cost_usd,reading drill,numeric,20,0,0,0,18,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,direct_usd,reported field,numeric,20,0,0,0,9,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,lost_h,reported field,numeric,20,0,0,0,9,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,failures,reported field,numeric,20,0,0,0,9,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,inspections,reported field,numeric,20,0,0,0,5,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,diff_usd,reported field,numeric,20,0,0,2,17,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,lo,reported field,numeric,20,0,0,2,17,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,hi,reported field,numeric,20,0,0,1,17,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+FS-05,labs/FS-05/comparison.csv,Synthetic exercise,preferred,reported field,numeric,20,0,0,0,2,,b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+EX-02,labs/EX-02/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,a3f2aa4f1f9fc1e3190a82a6b2e4a99d30cc0cfe182569b750e7a93d38e43d65
+EX-02,labs/EX-02/comparison.csv,Synthetic exercise,service_hours,reading drill,numeric,12,0,0,0,7,,a3f2aa4f1f9fc1e3190a82a6b2e4a99d30cc0cfe182569b750e7a93d38e43d65
+EX-02,labs/EX-02/comparison.csv,Synthetic exercise,total_points,reported field,numeric,12,0,0,0,9,,a3f2aa4f1f9fc1e3190a82a6b2e4a99d30cc0cfe182569b750e7a93d38e43d65
+EX-02,labs/EX-02/comparison.csv,Synthetic exercise,kWh,reported field,numeric,12,0,0,0,5,,a3f2aa4f1f9fc1e3190a82a6b2e4a99d30cc0cfe182569b750e7a93d38e43d65
+EX-05,labs/EX-05/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,d17d87a89494dd23e470c08b161e37624ca292e77a84afa49d1137827da63efc
+EX-05,labs/EX-05/comparison.csv,Synthetic exercise,peak_gap,reading drill,numeric,12,0,0,0,8,,d17d87a89494dd23e470c08b161e37624ca292e77a84afa49d1137827da63efc
+EX-05,labs/EX-05/comparison.csv,Synthetic exercise,kit_hours,reported field,numeric,12,0,0,0,6,,d17d87a89494dd23e470c08b161e37624ca292e77a84afa49d1137827da63efc
+EX-05,labs/EX-05/comparison.csv,Synthetic exercise,final_A,reported field,numeric,12,0,0,0,7,,d17d87a89494dd23e470c08b161e37624ca292e77a84afa49d1137827da63efc
+EX-05,labs/EX-05/comparison.csv,Synthetic exercise,final_B,reported field,numeric,12,0,0,0,10,,d17d87a89494dd23e470c08b161e37624ca292e77a84afa49d1137827da63efc
+EX-05,labs/EX-05/comparison.csv,Synthetic exercise,unused,reported field,numeric,12,0,0,0,5,,d17d87a89494dd23e470c08b161e37624ca292e77a84afa49d1137827da63efc
+FS-03,labs/FS-03/comparison.csv,Synthetic exercise,setting,input key,text,9,0,0,0,9,,a0ba7be0b0fe54466ce3940337452ee4787e971ec2e670727a0fde8bc42db45f
+FS-03,labs/FS-03/comparison.csv,Synthetic exercise,discarded,reading drill,numeric,9,0,0,0,3,,a0ba7be0b0fe54466ce3940337452ee4787e971ec2e670727a0fde8bc42db45f
+FS-03,labs/FS-03/comparison.csv,Synthetic exercise,late,reported field,numeric,9,0,0,0,4,,a0ba7be0b0fe54466ce3940337452ee4787e971ec2e670727a0fde8bc42db45f
+FS-03,labs/FS-03/comparison.csv,Synthetic exercise,prepared,reported field,numeric,9,0,0,0,3,,a0ba7be0b0fe54466ce3940337452ee4787e971ec2e670727a0fde8bc42db45f
+FS-03,labs/FS-03/comparison.csv,Synthetic exercise,passes,reported field,numeric,9,0,0,0,2,,a0ba7be0b0fe54466ce3940337452ee4787e971ec2e670727a0fde8bc42db45f
+FS-04,labs/FS-04/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,54415b98a7e2b5e3fb9827c8cbac002fc047f8301e42b868f3651d323eedd390
+FS-04,labs/FS-04/comparison.csv,Synthetic exercise,kWh_saved,reading drill,numeric,12,0,0,0,8,,54415b98a7e2b5e3fb9827c8cbac002fc047f8301e42b868f3651d323eedd390
+FS-04,labs/FS-04/comparison.csv,Synthetic exercise,capital,reported field,numeric,12,0,0,0,8,,54415b98a7e2b5e3fb9827c8cbac002fc047f8301e42b868f3651d323eedd390
+FS-04,labs/FS-04/comparison.csv,Synthetic exercise,mask,reported field,numeric,12,0,0,0,8,,54415b98a7e2b5e3fb9827c8cbac002fc047f8301e42b868f3651d323eedd390
+FS-04,labs/FS-04/comparison.csv,Synthetic exercise,avoided_cents,reported field,numeric,12,0,0,0,8,,54415b98a7e2b5e3fb9827c8cbac002fc047f8301e42b868f3651d323eedd390
+CP-05,labs/CP-05/comparison.csv,Synthetic exercise,setting,input key,text,18,0,0,0,18,,1cb5db2f75fd31ab6ba9f8652181b78c364e33dcde114aa0d018a0e8fff128f1
+CP-05,labs/CP-05/comparison.csv,Synthetic exercise,largest_gap,reading drill,numeric,18,0,0,0,9,,1cb5db2f75fd31ab6ba9f8652181b78c364e33dcde114aa0d018a0e8fff128f1
+CP-05,labs/CP-05/comparison.csv,Synthetic exercise,worst_fraction,reported field,numeric,18,0,0,0,10,,1cb5db2f75fd31ab6ba9f8652181b78c364e33dcde114aa0d018a0e8fff128f1
+CP-05,labs/CP-05/comparison.csv,Synthetic exercise,served,reported field,numeric,18,0,0,0,10,,1cb5db2f75fd31ab6ba9f8652181b78c364e33dcde114aa0d018a0e8fff128f1
+CP-05,labs/CP-05/comparison.csv,Synthetic exercise,spent,reported field,numeric,18,0,0,0,9,,1cb5db2f75fd31ab6ba9f8652181b78c364e33dcde114aa0d018a0e8fff128f1
+OR-04,labs/OR-04/comparison.csv,Synthetic exercise,setting,input key,text,12,0,0,0,12,,f6a5d76d2a3161ed54049efb232c42be1c2c17d146f893555cd6faa4b4ce8ec1
+OR-04,labs/OR-04/comparison.csv,Synthetic exercise,worst_mean_min,reading drill,numeric,12,0,0,0,11,,f6a5d76d2a3161ed54049efb232c42be1c2c17d146f893555cd6faa4b4ce8ec1
+OR-04,labs/OR-04/comparison.csv,Synthetic exercise,N,reported field,numeric,12,0,0,0,8,,f6a5d76d2a3161ed54049efb232c42be1c2c17d146f893555cd6faa4b4ce8ec1
+OR-04,labs/OR-04/comparison.csv,Synthetic exercise,C,reported field,numeric,12,0,0,0,11,,f6a5d76d2a3161ed54049efb232c42be1c2c17d146f893555cd6faa4b4ce8ec1
+OR-04,labs/OR-04/comparison.csv,Synthetic exercise,S,reported field,numeric,12,0,0,0,8,,f6a5d76d2a3161ed54049efb232c42be1c2c17d146f893555cd6faa4b4ce8ec1
+OR-04,labs/OR-04/comparison.csv,Synthetic exercise,p90,reported field,numeric,12,0,0,0,9,,f6a5d76d2a3161ed54049efb232c42be1c2c17d146f893555cd6faa4b4ce8ec1
+OR-04,labs/OR-04/comparison.csv,Synthetic exercise,peak,reported field,numeric,12,0,0,0,9,,f6a5d76d2a3161ed54049efb232c42be1c2c17d146f893555cd6faa4b4ce8ec1
+OR-04,labs/OR-04/comparison.csv,Synthetic exercise,queued_min,reported field,numeric,12,0,0,0,8,,f6a5d76d2a3161ed54049efb232c42be1c2c17d146f893555cd6faa4b4ce8ec1
+OR-05,labs/OR-05/comparison.csv,Synthetic exercise,setting,input key,text,24,0,0,0,24,,e52ee6bb51194a5e652bd279d461f97e483704ff1adfb4fbb58bc29951b3da73
+OR-05,labs/OR-05/comparison.csv,Synthetic exercise,saved_h,reading drill,numeric,24,0,0,6,7,,e52ee6bb51194a5e652bd279d461f97e483704ff1adfb4fbb58bc29951b3da73
+OR-05,labs/OR-05/comparison.csv,Synthetic exercise,wait_h,reported field,numeric,24,0,0,0,7,,e52ee6bb51194a5e652bd279d461f97e483704ff1adfb4fbb58bc29951b3da73
+OR-05,labs/OR-05/comparison.csv,Synthetic exercise,shifted_B_h,reported field,numeric,24,0,0,0,7,,e52ee6bb51194a5e652bd279d461f97e483704ff1adfb4fbb58bc29951b3da73
+OR-05,labs/OR-05/comparison.csv,Synthetic exercise,transfers,reported field,numeric,24,0,0,0,3,,e52ee6bb51194a5e652bd279d461f97e483704ff1adfb4fbb58bc29951b3da73
+OR-05,labs/OR-05/comparison.csv,Synthetic exercise,longest_h,reported field,numeric,24,0,0,0,5,,e52ee6bb51194a5e652bd279d461f97e483704ff1adfb4fbb58bc29951b3da73
+GH-05,labs/GH-05/comparison.csv,Synthetic exercise,setting,input key,text,5,0,0,0,5,,3b29f3bdd0e9a0b7b68a420a938e979e923d57bfad4ed85bc7ab3fed15de16e9
+GH-05,labs/GH-05/comparison.csv,Synthetic exercise,definition_gaps,reported field,numeric,5,0,0,0,2,,3b29f3bdd0e9a0b7b68a420a938e979e923d57bfad4ed85bc7ab3fed15de16e9
+GH-05,labs/GH-05/comparison.csv,Synthetic exercise,lower_pct,reported field,numeric,5,0,0,0,4,,3b29f3bdd0e9a0b7b68a420a938e979e923d57bfad4ed85bc7ab3fed15de16e9
+GH-05,labs/GH-05/comparison.csv,Synthetic exercise,upper_pct,reported field,numeric,5,0,0,0,5,,3b29f3bdd0e9a0b7b68a420a938e979e923d57bfad4ed85bc7ab3fed15de16e9
+GH-05,labs/GH-05/comparison.csv,Synthetic exercise,order_vs_x,reading drill,text,5,0,0,0,3,,3b29f3bdd0e9a0b7b68a420a938e979e923d57bfad4ed85bc7ab3fed15de16e9
+HE-01,labs/HE-01/comparison.csv,Synthetic exercise,setting,input key,text,24,0,0,0,24,,aaae63cf93d5a2e2778f16e0de1f32256348fce5d3ecfee32644968a8e819f97
+HE-01,labs/HE-01/comparison.csv,Synthetic exercise,incomplete_tasks,reading drill,numeric,24,0,0,0,4,,aaae63cf93d5a2e2778f16e0de1f32256348fce5d3ecfee32644968a8e819f97
+HE-01,labs/HE-01/comparison.csv,Synthetic exercise,missing_lessons,reported field,numeric,24,0,0,0,3,,aaae63cf93d5a2e2778f16e0de1f32256348fce5d3ecfee32644968a8e819f97
+HE-01,labs/HE-01/comparison.csv,Synthetic exercise,missing_drills,reported field,numeric,24,0,0,0,4,,aaae63cf93d5a2e2778f16e0de1f32256348fce5d3ecfee32644968a8e819f97
+HE-01,labs/HE-01/comparison.csv,Synthetic exercise,minutes,reported field,numeric,24,0,0,0,8,,aaae63cf93d5a2e2778f16e0de1f32256348fce5d3ecfee32644968a8e819f97
+HE-01,labs/HE-01/comparison.csv,Synthetic exercise,exam_only,reported field,numeric,24,0,0,0,3,,aaae63cf93d5a2e2778f16e0de1f32256348fce5d3ecfee32644968a8e819f97
+HE-02,labs/HE-02/comparison.csv,Synthetic exercise,setting,input key,text,64,0,0,0,64,,7e2ee05f61863d9dee82af0b06990af9b9dd2551e0a0e6ff4a6e9274451eba2b
+HE-02,labs/HE-02/comparison.csv,Synthetic exercise,count_error,reading drill,numeric,64,0,0,22,5,"Signed error, valid measurement",7e2ee05f61863d9dee82af0b06990af9b9dd2551e0a0e6ff4a6e9274451eba2b
+HE-02,labs/HE-02/comparison.csv,Synthetic exercise,reported_visits,reported field,numeric,64,0,0,0,5,,7e2ee05f61863d9dee82af0b06990af9b9dd2551e0a0e6ff4a6e9274451eba2b
+HE-02,labs/HE-02/comparison.csv,Synthetic exercise,input_rows,reported field,numeric,64,0,0,0,4,,7e2ee05f61863d9dee82af0b06990af9b9dd2551e0a0e6ff4a6e9274451eba2b
+HE-02,labs/HE-02/comparison.csv,Synthetic exercise,hidden_errors,reported field,numeric,64,0,0,0,2,,7e2ee05f61863d9dee82af0b06990af9b9dd2551e0a0e6ff4a6e9274451eba2b
+HE-02,labs/HE-02/comparison.csv,Synthetic exercise,conflicts,reported field,numeric,64,0,0,0,2,,7e2ee05f61863d9dee82af0b06990af9b9dd2551e0a0e6ff4a6e9274451eba2b
+HE-03,labs/HE-03/comparison.csv,Synthetic exercise,setting,input key,text,256,0,0,0,256,,717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd
+HE-03,labs/HE-03/comparison.csv,Synthetic exercise,uncovered,reading drill,numeric,256,0,0,0,8,,717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd
+HE-03,labs/HE-03/comparison.csv,Synthetic exercise,routed,reported field,numeric,256,0,0,0,4,,717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd
+HE-03,labs/HE-03/comparison.csv,Synthetic exercise,covered,reported field,numeric,256,0,0,0,4,,717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd
+HE-03,labs/HE-03/comparison.csv,Synthetic exercise,night_uncovered,reported field,numeric,256,0,0,0,5,,717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd
+HE-03,labs/HE-03/comparison.csv,Synthetic exercise,day_uncovered,reported field,numeric,256,0,0,0,4,,717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd
+HE-03,labs/HE-03/comparison.csv,Synthetic exercise,desk_handled,reported field,numeric,256,0,0,0,7,,717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd
+HE-03,labs/HE-03/comparison.csv,Synthetic exercise,mandatory_uncovered,reported field,numeric,256,0,0,0,3,,717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd
+HE-04,labs/HE-04/comparison.csv,Synthetic exercise,setting,input key,text,36,0,0,0,36,,54feb31bb9237553aa0ded7c0f7546c6ae7922b0cc1c847630b25c4d5367bd0a
+HE-04,labs/HE-04/comparison.csv,Synthetic exercise,supported_margin,reading drill,numeric,36,0,0,0,4,,54feb31bb9237553aa0ded7c0f7546c6ae7922b0cc1c847630b25c4d5367bd0a
+HE-04,labs/HE-04/comparison.csv,Synthetic exercise,passes,reported field,numeric,36,0,0,0,8,,54feb31bb9237553aa0ded7c0f7546c6ae7922b0cc1c847630b25c4d5367bd0a
+HE-04,labs/HE-04/comparison.csv,Synthetic exercise,slogan_pass,reported field,numeric,36,0,0,0,2,,54feb31bb9237553aa0ded7c0f7546c6ae7922b0cc1c847630b25c4d5367bd0a
+HE-04,labs/HE-04/comparison.csv,Synthetic exercise,supported_fail,reported field,numeric,36,0,0,0,2,,54feb31bb9237553aa0ded7c0f7546c6ae7922b0cc1c847630b25c4d5367bd0a
+HE-04,labs/HE-04/comparison.csv,Synthetic exercise,unsupported_passes,reported field,numeric,36,0,0,0,5,,54feb31bb9237553aa0ded7c0f7546c6ae7922b0cc1c847630b25c4d5367bd0a
+HE-04,labs/HE-04/comparison.csv,Synthetic exercise,missed_supported,reported field,numeric,36,0,0,0,3,,54feb31bb9237553aa0ded7c0f7546c6ae7922b0cc1c847630b25c4d5367bd0a

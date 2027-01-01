@@ -1,0 +1,40 @@
+Fri Jan  1 17:18:08 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+public_numbers.csv: OK
+../../supplies/SC-05/inputs/packages.csv: OK
+../../supplies/results/SC-05.csv: OK
+../../labs/SC-05/comparison.csv: OK
+../facility_plans/design.md: OK
+../facility_plans/results/SC-05.csv: OK
+../facility_plans/results/substitutions.csv: OK
+../../energy/FS-04/inputs/lighting.csv: OK
+../../energy/results/FS-04.csv: OK
+../../energy/results/FS-04-trace.csv: OK
+../../labs/FS-04/comparison.csv: OK
+../continuity_costs/results/FS-04.csv: OK
+../energy_rank/design.md: OK
+../energy_rank/results/decisions.csv: OK
+inputs.sha256: OK
+frozen.txt: OK
+README.md: OK
+sources.md: OK
+run_g11.py: OK
+test_reading_g11.py: OK
+results/bands.csv: OK
+results/comparison.csv: OK
+results/controls.csv: OK
+results/published.csv: OK
+results/states.csv: OK
+results/thresholds.csv: OK
+test_all_4002_supplier_cases (test_reading_g11.G11.test_all_4002_supplier_cases) ... ok
+test_controls_and_rebuild (test_reading_g11.G11.test_controls_and_rebuild) ... ok
+test_pairing_and_ledger (test_reading_g11.G11.test_pairing_and_ledger) ... ok
+test_service_and_thresholds (test_reading_g11.G11.test_service_and_thresholds) ... ok
+test_source_scale (test_reading_g11.G11.test_source_scale) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.375s
+
+OK

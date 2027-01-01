@@ -1,0 +1,19 @@
+series,stream,trial,received,known,positive,speed_sum,known_mean,scheduled_mean,positive_mean
+original,A,clean,625,11,9,106.4,9.67,8.87,11.82
+extended,A,extra extension,625,11,9,106.4,9.67,8.87,11.82
+extended,A,zero fraction,625,11,9,106.4,9.67,8.87,11.82
+additional,A,+14:00,625,11,9,106.4,9.67,8.87,11.82
+additional,A,paired drop,566,10,8,92.2,9.22,7.68,11.52
+original,A,reverse entries,625,11,9,106.4,9.67,8.87,11.82
+original,A,reverse components,625,11,9,106.4,9.67,8.87,11.82
+original,A,plausible speed edit,625,11,9,106.5,9.68,8.88,11.83
+original,A,plausible count edit,624,11,9,106.4,9.67,8.87,11.82
+original,B,clean,625,11,9,106.4,9.67,8.87,11.82
+extended,B,extra extension,625,11,9,106.4,9.67,8.87,11.82
+extended,B,zero fraction,625,11,9,106.4,9.67,8.87,11.82
+additional,B,+14:00,625,11,9,106.4,9.67,8.87,11.82
+additional,B,paired drop,566,10,8,92.2,9.22,7.68,11.52
+original,B,reverse entries,625,11,9,106.4,9.67,8.87,11.82
+original,B,reverse components,625,11,9,106.4,9.67,8.87,11.82
+original,B,plausible speed edit,625,11,9,106.5,9.68,8.88,11.83
+original,B,plausible count edit,624,11,9,106.4,9.67,8.87,11.82

@@ -1,0 +1,9 @@
+test_clean (test_accessflow.Checks.test_clean) ... ok
+test_fixture (test_accessflow.Checks.test_fixture) ... ok
+test_independent_replay (test_accessflow.Checks.test_independent_replay) ... ok
+test_standardize (test_accessflow.Checks.test_standardize) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.034s
+
+OK

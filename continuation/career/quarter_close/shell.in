@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src '@@CSS_DIGEST@@'; script-src '@@JS_DIGEST@@'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Quarter close · Private research office simulation</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<a class="skip" href="#report">Skip to report</a>
+<div class="bar"><div class="wrap top">
+<span class="brand"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18M9 9v12M12 15l2 2 4-5"/></svg>Research office</span>
+<span class="flag">Private simulation<span class="wide"> &nbsp; · &nbsp; Offline</span></span>
+</div></div>
+<main class="wrap">
+<header>
+<div>
+<p class="eyebrow">RA-02 &nbsp; / &nbsp; Administrative rehearsal</p>
+<h1>Quarter close</h1>
+<p class="question">Can the office forward a <strong>$2,500 archive request</strong> for a separate funding decision?</p>
+</div>
+<div class="session">
+<span>Practice only. Reloading clears your work.</span>
+<button class="plain" id="restart" type="button" aria-expanded="false" aria-controls="confirm">Restart</button>
+<div id="confirm" hidden><p>Clear all four reports and attempts?</p>
+<button type="button" id="keep" class="minor">Keep work</button>
+<button type="button" id="clear" class="destructive">Clear all</button></div>
+</div>
+</header>
+<noscript>This local rehearsal requires JavaScript. The separate research office packet works on paper.</noscript>
+<div id="fatal" role="alert" hidden>The case totals could not be verified. Stop here and rebuild from the original case.</div>
+<div id="app" hidden>
+<nav aria-label="Reports in order">
+<div id="steps"></div>
+<p class="small" id="navHint">Check a recommendation to open the next report. You can revisit any completed report.</p>
+</nav>
+<section class="report" aria-labelledby="report">
+<div>
+<p class="eyebrow" id="round"></p>
+<h2 tabindex="-1" id="report"></h2>
+<p id="lead"></p>
+</div>
+<dl class="dates">
+<div class="cut"><dt>Period ends</dt><dd id="period"></dd></div>
+<div class="received"><dt>Records in by</dt><dd id="known"></dd></div>
+</dl>
+</section>
+<p id="prior" class="callout" hidden></p>
+<div class="columns">
+<section class="panel records" aria-labelledby="accounts">
+<div class="head">
+<div><h3 id="accounts">Project accounts</h3><p>Cumulative amounts in whole USD</p></div>
+<a class="small" href="#worksheet">Go to entry</a>
+</div>
+<div id="table"></div>
+<div id="cards"></div>
+<div class="rules">
+<h4>How to check the request</h4>
+<ol>
+<li>Start at the <strong>$130,000 internal ceiling</strong>. Subtract local posted expenses, open reservations and pending additions. The result is headroom. Tentative returns free nothing.</li>
+<li>Compare each controller amount with local posted expense. Add the absolute differences. Any mismatch requires controller review first.</li>
+<li>With reconciled accounts, hold for funding if the full request exceeds headroom. Otherwise forward for consideration. No funds are committed.</li>
+</ol>
+</div>
+<details id="news" open>
+<summary id="newTitle">New records</summary>
+<p class="small">These records are already reflected where applicable. Do not add them to the balances again. Count each event once, using its effective day and receipt day.</p>
+<ul id="events"></ul>
+</details>
+<details id="sourceDetail">
+<summary>Check how each account was built</summary>
+<p class="small">Posted equals invoices less credits. Open equals opening reservation plus final additions less final releases and invoices. A credit does not reopen an order. Final changes replace estimates.</p>
+<div id="lines"></div>
+</details>
+</section>
+<section class="panel entry" aria-labelledby="worksheet">
+<h3 id="worksheet" tabindex="-1">Your recommendation</h3>
+<p id="guide" class="small">Whole dollars only, including zero. Commas are optional. Enter calculations only. No personal information.</p>
+<details id="reference">
+<summary>Keep account figures beside the form</summary>
+<p class="small">Read each line in B, C, E, G order. For differences, compare the first two lines project by project.</p>
+<div id="quick"></div>
+</details>
+<form autocomplete="off" id="work" novalidate>
+<div id="fields" class="fields"></div>
+<div class="arithmetic">
+<p class="small">Headroom from your first three entries</p>
+<p id="estimate">Enter posted, open and pending.</p>
+<button class="minor" id="copy" type="button" disabled>Use this subtotal</button>
+</div>
+<div id="answerField"></div>
+<fieldset aria-describedby="problem">
+<legend>What should happen to the $2,500 request?</legend>
+<label class="choice"><input type="radio" name="route" value="forward">Forward for a separate decision</label>
+<label class="choice"><input type="radio" name="route" value="review">Hold for controller review</label>
+<label class="choice"><input type="radio" name="route" value="funds">Hold for funding or repricing</label>
+</fieldset>
+<p id="problem" class="error" role="alert" hidden></p>
+<button type="submit" id="check" class="primary">Check recommendation</button>
+</form>
+</section>
+</div>
+<section id="review" hidden aria-labelledby="feedback">
+<div class="columns">
+<section class="panel feedback">
+<p class="eyebrow" id="attemptNo"></p>
+<h3 id="feedback" tabindex="-1"></h3>
+<p id="verdict"></p>
+<p id="why"></p>
+<div id="corrections"></div>
+<div id="history"></div>
+<button class="minor" type="button" id="retry">Try again with a blank form</button>
+</section>
+<section class="panel experiment" aria-labelledby="trial">
+<p class="eyebrow">Change one assumption</p>
+<h3 id="trial">Test a different request</h3>
+<p class="small">Use the same verified accounts. This comparison leaves your checked $2,500 answer intact.</p>
+<label for="size">Request in USD · $1 to $130,000</label>
+<input id="size" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="12" aria-describedby="sizeError">
+<p id="sizeError" class="error" role="alert" hidden></p>
+<div class="presets">
+<button type="button" class="minor" id="limit">At headroom</button>
+<button type="button" class="minor" id="over">$1 above</button>
+<button type="button" class="minor" id="original">Original</button>
+</div>
+<div id="compare" role="status" aria-atomic="true"></div>
+</section>
+</div>
+<div class="nextline">
+<p class="small" id="nextHint"></p>
+<button id="next" class="primary" type="button">Next report</button>
+</div>
+</section>
+<section id="recap" class="panel" hidden>
+<h3 id="summary" tabindex="-1">Defend the four decisions</h3>
+<p>Each row preserves your first check. Later edits and request tests do not replace it.</p>
+<div id="choices"></div>
+<p class="callout" id="defense"></p>
+<p>Explain the offsetting project differences. Then defend the first quarter close using only documents received by day 90. What changed by day 96?</p>
+</section>
+</div>
+<footer><strong>Private teaching case · Fictional records</strong><br>No live grants, spend authority or personal data. No network or saved attempt history. Evidence comes from the four frozen RA-02 research office reports.</footer>
+</main>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+sensor,cells,center_inside,center_edge,center_outside,half_inside,half_edge,half_outside,full_inside,full_edge,full_outside,final_even,final_away,components_even,components_away,joint_strict_of_six
+gyro,24,7,4,13,15,1,8,17,1,6,14,14,21,20,6
+accel,24,3,6,15,12,0,12,14,0,10,12,12,20,20,6

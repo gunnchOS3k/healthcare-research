@@ -1,0 +1,11 @@
+Reconstruction details
+
+Begin with the stated shifts and a 300 metre route. Then cross both reservation rules and every early demand count with both routes, 300 and 900 metres, and both daily shift pairs. The standard pair starts at 07:00 and 15:00. The staggered pair starts at 10:00 and 17:00. Each crew works eight hours. A shift starting at 17:00 ends at 01:00 the following day. Start counting days at zero.
+
+Transport minutes in both input tables assume 300 metres. Add one minute for every 50 extra metres to transport alone before comparing it with forms. Both tasks start at clearance. Order cleaning by departure then visit identifier. Keep the assignment with the earliest start that fits entirely in its shift. Break equal starts in favor of the first crew. Recompute future cleaning order as new departures enter the calendar. Never interrupt work already started.
+
+At each event include rooms finishing cleaning and requests arriving at that exact minute before assigning. Before minute 1140, with protection, subtract two from the number of vacant rooms, stopping at zero. Offer that many rooms in ascending room order. At minute 1140 move up to the first two requests arriving then to the front once. Assign available rooms in ascending order. After that instant all remaining requests follow ordinary arrival order, including any late request that could not enter.
+
+Count occupied, dirty, being cleaned and vacant rooms after placements. Waiting at midnight includes requests already arrived but still unplaced after minute 1440 assignments. Night waiting for each request runs from the later of arrival and 1440 to placement, with a minimum of zero. For early and late cohorts separately, sum all placement waits including time before midnight.
+
+Charge both complete shifts each roster day through the last shift used, identified by its start day. Each such day uses 16 staff hours costing $480 in total and two cart shifts costing $40 in total. Add $5 for every clean, including initial rooms. Compare total dollars, group waits and midnight counts within matching demand, route and roster.

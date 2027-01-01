@@ -1,0 +1,5 @@
+pack,action,item,zone,earliest,reason
+practice,book,F,east,15,new session
+practice,amend,A,east,17,requested later
+assessment,book,V,west,16,new session
+assessment,amend,P,west,18,requested later

@@ -1,0 +1,7 @@
+# How strong would dependence have to be?
+
+Exploratory question selected after the 50% sign reversal, before calculating its tipping point. Restrict to the same mean comparison and exactly 512 false reports per occupied rush stratum. Use distributions over the permitted allocations. In each stratum bound each day's chance of error between 0.5 − d and 0.5 + d. Here d runs from zero to one half. Preserve the total quota in every realized allocation.
+
+Calculate the worst expected change in mean waiting, verification minus direct. Rank contributions within stratum. Allocating the upper probability to the top half and the lower probability to the rest attains the linear optimum subject to the probability limits and sums. This profile is realizable by mixing the original uniformly sampled exact-quota model with the worst allowed assignment. The uniform model has the same expectation as independent errors at one half. It does not use independent errors inside a realized set. Compute the smallest d allowing a zero mean contrast. Repeat for the same draw subset in both strata. Include the lower endpoint in both analyses.
+
+Report sensitivity to an assumed probability spread. This is a bound on conditional expectations over constrained error patterns, not a confidence interval, an empirical rate or a claim of advance knowledge. Individual allocations may have effects outside the resulting expectation range.

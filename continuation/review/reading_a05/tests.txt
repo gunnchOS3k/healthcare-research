@@ -1,0 +1,13 @@
+test_against_original_gross_schedule_and_all_cited_lines (test_reading_a05.FinanceAudit.test_against_original_gross_schedule_and_all_cited_lines) ... ok
+test_counts_and_boundaries (test_reading_a05.FinanceAudit.test_counts_and_boundaries) ... ok
+test_cross_file_common_keys_only (test_reading_a05.FinanceAudit.test_cross_file_common_keys_only) ... ok
+test_hashes_rebuild_and_compare (test_reading_a05.FinanceAudit.test_hashes_rebuild_and_compare) ... ok
+test_input_completeness (test_reading_a05.FinanceAudit.test_input_completeness) ... ok
+test_positive_parts_and_order_independence (test_reading_a05.FinanceAudit.test_positive_parts_and_order_independence) ... ok
+test_published_economic_residuals (test_reading_a05.FinanceAudit.test_published_economic_residuals) ... ok
+test_published_financial_arithmetic (test_reading_a05.FinanceAudit.test_published_financial_arithmetic) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.045s
+
+OK

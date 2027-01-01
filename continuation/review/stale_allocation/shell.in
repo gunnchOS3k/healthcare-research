@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Which days had a wrong display?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f6ef;color:#1d3437;font:16px/1.5 system-ui,sans-serif}main{max-width:1010px;margin:auto;padding:24px clamp(14px,4vw,42px) 50px}
+header{border-top:4px solid #135a5d;padding-top:12px}header small{font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#006562}
+h1,h2{font:normal clamp(30px,5vw,49px)/1.13 Georgia,serif;margin:16px 0 10px}h2{font-size:clamp(23px,3vw,30px)}p{max-width:74ch;margin:10px 0}
+form{display:grid;gap:16px;grid-template-columns:1fr 1fr;align-items:end;margin:22px 0 10px}label{display:grid;min-width:0;gap:6px;font-size:14px;font-weight:650}
+select,button{width:100%;min-width:0;padding:9px 8px;color:#153c3e;border:1px solid #769699;border-radius:5px;min-height:44px;background:white;font:16px system-ui}
+button{width:auto;cursor:pointer;color:white;background:#125c5b;padding:8px 16px}button:hover{background:#064847}
+article{background:white;padding:clamp(14px,3vw,26px);margin:20px 0 14px;border:1px solid #d4dfd9;border-radius:10px}
+#band{position:relative;height:48px;background:linear-gradient(to right,#eff7f4 50%,#fff3e3 50%);margin-top:23px}
+#band:after{position:absolute;left:50%;width:1px;top:-7px;bottom:-7px;background:#1e4144;content:""}
+#interval{position:absolute;top:20px;height:8px;min-width:2px;background:#126866}
+#average{position:absolute;top:14px;width:20px;height:20px;transform:translateX(-50%);background:#f9bd51;border-radius:50%;border:3px solid #26373a;z-index:1}
+.ends,.values{display:flex;justify-content:space-between;gap:8px;font-size:14px;margin-top:8px;font-variant-numeric:tabular-nums}
+.values>div{flex:1 1 0;padding:10px 0}strong{display:block;font:normal clamp(20px,3vw,31px) Georgia;color:#125957;margin-top:4px}
+.values>div:nth-child(2){text-align:center}.values>div:last-child{text-align:right}.ends span:last-child{text-align:right}
+#meaning{font-weight:650}summary{cursor:pointer;font-weight:650;color:#145454;padding:12px 0}details{border-top:1px solid #ccdad3}a{color:#115f62;text-underline-offset:3px}nav{display:flex;gap:14px;flex-wrap:wrap;padding:12px 0}
+:focus-visible{outline:3px solid #b44b11;outline-offset:2px}
+@media(max-width:650px){form{grid-template-columns:1fr;gap:9px}.values{display:block;margin:16px 0 10px}.values>div{padding:6px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e3e9e5}.values strong{margin:0}main{padding-top:14px}}
+@media print{button,nav{display:none}body{background:white}article{break-inside:avoid}}
+</style>
+<main><header><small>Private teaching case · HA-01 / A02</small>
+<h1>Which days had a wrong display?</h1>
+<p>Six requests arrive together. An opening display may say every bay is empty when some are occupied. Should the worker spend 15 minutes checking before acting?</p>
+<p>Use the same 1,024 simulated days. Change which reports can be wrong. Predict whether the answer will change before you move a control.</p></header>
+<form id="controls">
+<label>First choice minus second choice
+<select id="choice"><option value="vs_direct">Check − act immediately</option><option value="verify">Check − fixed extra bay</option><option value="direct">Act − fixed extra bay</option></select></label>
+<label>Measure
+<select id="metric"><option value="mean_min">Mean wait</option><option value="over60_pp">Share waiting over an hour</option><option value="overrun_min">Time past minute 600</option></select></label>
+<label>False zeros among occupied rush openings (%)
+<select id="rate"><option>0</option><option>25</option><option selected>50</option><option>75</option><option>100</option></select></label>
+<label>How the errors can fall
+<select id="scope"><option value="same">Same days at both counts</option><option value="separate" selected>Separate quota for each count</option><option value="pooled">One pooled quota</option></select></label>
+</form>
+<button type="button" id="reset">Reset example</button>
+<article aria-live="polite" aria-atomic="true">
+<h2 id="verdict"></h2><p id="context"></p>
+<div id="band" aria-hidden="true"><i id="interval"></i><i id="average"></i></div>
+<div class="ends" aria-hidden="true"><span id="left"></span><span>0</span><span id="right"></span></div>
+<div class="values"><div>Lowest<strong id="lo"></strong></div><div>Equal chance<strong id="mid"></strong></div><div>Highest<strong id="hi"></strong></div></div>
+<p id="meaning"></p><p id="quota"></p>
+</article>
+<p>Negative differences favor the first choice. The dot gives the average when every occupied rush opening has the same error probability. The bar spans possible allocations. It is not a confidence interval. Very small differences can round to zero.</p>
+<details><summary>What does each option do?</summary>
+<p>A check starts only on a rush and a reported zero. If empty, a desk opens at minute 25. If occupied, a bay opens at minute 15. Acting immediately starts a desk after a ten-minute handoff on the same trigger. Without a trigger, both choices open a bay at minute zero. The fixed choice always opens a bay at zero.</p>
+<p>A draw combines three opening counts and two arrival patterns. Only rushes with three or six occupied bays can be affected by false zeros. The exercise assumes equal weight for all six alternatives. Each has its own daily average.</p></details>
+<details><summary>How can I check this?</summary><p>Choose 0% and then 100%. When every possible report is specified, the range should collapse. Return to 50% and compare a fixed bay on both average and long waits. Different outcomes need different justifications.</p>
+<p>The bar rescales for each measure and comparison. Its scale stays fixed across error rates and allocations for that comparison. The limits can require knowing the future. They cannot tell you which real shifts to change.</p></details>
+<nav><a href="learn.md">Try four days</a><a href="README.md">Study notes</a><a href="results/bounds.csv" download>Endpoint table</a><a href="reporting.md">Reporting review</a></nav></main>
+<script>
+const rows=/*MODEL*/,by=id=>document.getElementById(id);
+const label=id=>by(id).selectedOptions[0].textContent
+function draw(){
+ const f=by('choice').value+'_'+by('metric').value,rate=by('rate').value,scope=by('scope').value
+ const [values,counts]=rows[[rate,f,scope].join('|')],tail=by('metric').value==='over60_pp'
+ const unit=tail?'percentage points':'seconds',factor=tail?1:60
+ const norm=x=>Math.abs(x)<5e-10?0:x
+ const show=x=>{const y=norm(x*factor);return (y>0?'+':y<0?'−':'')+Math.abs(y).toFixed(tail?4:3)}
+ const nums=values.map(norm),[a,m,b]=nums
+ const cap=Math.max(...Object.entries(rows).filter(([k])=>k.split('|')[1]===f).flatMap(([,z])=>z[0].map(Math.abs)))*1.08||1
+ by('left').textContent=show(-cap);by('right').textContent=show(cap)
+ by('interval').style.left=(50+50*a/cap)+'%';by('interval').style.width=(50*(b-a)/cap)+'%'
+ by('average').style.left=(50+50*m/cap)+'%'
+ for(let i=0;i<3;i++)by(['lo','mid','hi'][i]).textContent=show(nums[i])
+ by('verdict').textContent=a<0&&b>0?'The ranking can reverse':b<0?'The first choice stays lower':a>0?'The second choice stays lower':a===b?'Both choices tie':'A tie is possible'
+ by('context').textContent=label('choice')+' · '+label('metric')+' in '+unit+' · '+rate+'% false zeros'
+ by('meaning').textContent=a===b?'Changing the error pattern leaves this value unchanged.':'The bar uses a separate placement of errors at each end.'
+ const report=([x,y])=>x+' errors with three bays occupied and '+y+' with six'
+ by('quota').textContent=counts[0][0]===counts[1][0]?'Both endpoints use '+report(counts[0])+'.':'Low end uses '+report(counts[0])+'. High end uses '+report(counts[1])+'.'
+}
+by('controls').onchange=draw;by('reset').onclick=()=>{by('controls').reset();draw()};draw()
+</script></html>

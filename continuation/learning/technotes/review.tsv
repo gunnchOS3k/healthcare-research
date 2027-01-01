@@ -1,0 +1,28 @@
+id	module	review	clarification	limit
+HI-01	informatics	compared to implementation	Denominator, encounter faults and reset between trials	Source truth is limited to listed completed visits. Imported flags are claims.
+HI-02	informatics	compared to implementation	Offline resource layout, time units and exact one-change controls	A local decoder can be tested without an external parser. Schema and parser predictions require separate verification.
+HI-04	informatics	compared to implementation	Early stopping, counted fields and blank-language handling	A correction cost model is an extension chosen by the learner.
+HQ-04	transfers	compared to implementation	Per-event review clock and chain versus leg totals	The optional form contains fields for learner judgment beyond the scored audit.
+DH-02	transfers	compared to implementation	Document uniqueness and no-selection display	Bids and evidence are synthetic. Display conventions are not monetary recommendations.
+DH-04	readiness	compared to implementation	Loss before restoration and overlapping deferrals	Single-project kit excludes the combined cross-team model.
+HS-03	readiness	compared to implementation	Readiness encoding, missing records and time to both floors	Independent team scorecard only. Weekly changes are hypothetical.
+HW-04	readiness	compared to implementation	Shift counts, relief assignment stopping and tie order	No cross-team float, fatigue or multi-shift staffing beyond the given relief pool.
+DH-03	rollout	compared to implementation	Day indexing, wait measurement and later positive closes	Recovery follows a finite queue horizon. Pending reports are excluded from completed waits.
+DH-05	rollout	compared to implementation	Batch reset, missing tests and overlapping failure labels	Acceptance text is screened for presence. Substantive adequacy needs separate judgment.
+RA-05	rollout	compared to implementation	Version choice, exclusions and named gate flags	The exercise scores document readiness without assessing actual permissions.
+AI-02	forecast	compared to implementation	Uniqueness, calendar gap, calibration weighting and scoring scale	Flag availability is a timing exercise. Predictive performance cannot establish clinical usefulness.
+AI-03	forecast	compared to implementation	Matched-week history, Wilson expression and bootstrap index reuse	Equal numbers of open days per week within a site are specific to this synthetic calendar.
+AI-04	oversight	compared to implementation	Faulty-row union, totals and independent decision audit	Scripted audit measures fields and rows, not real AI performance.
+AI-05	oversight	compared to implementation	Scope of faulty decisions and capacity allocation	No inference about real reviewers or independent error probabilities.
+HG-05	oversight	compared to implementation	Independent flags and cumulative stage acceptance	Blank review record is a worksheet and supplies no additional history.
+WR-02	movement	compared to implementation	Nominal versus effective rates, timestamps and alias denominator	No filtering, reindexing or interpolation. Frequencies are synthetic.
+WR-03	movement	compared to implementation	Peak segmentation, no-interval fallback and accuracy denominator	Score scaling is defined by the synthetic script, not an independent event detector.
+WR-04	movement	compared to implementation	Trigger state, zero-based event time and evaluability	No hardware activation or physiological interpretation.
+WR-05	movement	compared to implementation	Trace pairing, spacing in samples and ordering definitions	Programmed pauses are already present. No additional removal of samples.
+EX-03	ergonomics	compared to implementation	Annual aggregation, training timing and cash-versus-time cutoff	Fictional budget conventions. A negative threshold is retained if computed.
+HW-05	ergonomics	compared to implementation	Break and exchange timing, idle exposure and interruption accounting	Capacity is block-specific. No carryover of unused productive minutes.
+HP-02	choices	compared to implementation	Unique requests, additive variants and document withdrawal	Only literal words in a fictional inventory. No product classification.
+HP-03	choices	compared to implementation	Meaning of reason categories, channel intersection and phone-only grouping	Access is scripted availability, without a test of staffed responses.
+HP-05	choices	compared to implementation	Current versus delayed choices and missed eligible jobs	Point-in-time checks only. No simulated recall or primary-service changes.
+HQ-01	benchmark	compared to implementation	First applicable exclusion, interval presence and equal-weight median	Public Indiana extract only. No paired operations audit or external download.
+HF-02	finance	compared to implementation	Budget checks, hourly equivalent, discounted payback and conversion search	Independent of adoption in other exercises. Interpolation is over conversion only.

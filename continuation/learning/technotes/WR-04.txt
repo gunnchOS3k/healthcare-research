@@ -1,0 +1,3 @@
+Use zero-based sample positions. Start each trace with no earlier high and zero consecutive high and low counts. A low resets the high run. When testing a second rise, inspect the preceding low run before resetting it on a high. Only a high after an earlier high and a long enough uninterrupted low run qualifies. For the hold rule record the confirming sample, never backdate to the first high.
+
+Use truth only for scoring. One marks an intended command and zero an idle trace. Keep unintended triggers and missed intended commands separate. Average the signed time difference from index five for intended triggers only. Mark whether the average is defined and use −1 for an absent trigger in the trace log.

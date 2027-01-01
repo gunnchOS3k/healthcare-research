@@ -1,0 +1,289 @@
+
+Checking tests
+test_digital_access_census_footprint (test_connections.Connections.test_digital_access_census_footprint) ... ok
+test_motion_and_tract_copies (test_connections.Connections.test_motion_and_tract_copies) ... ok
+test_original_arrival_streams (test_connections.Connections.test_original_arrival_streams) ... ok
+test_original_queue_replayed_before_linkage (test_connections.Connections.test_original_queue_replayed_before_linkage) ... ok
+test_canonical_scope (test_portfolio.Catalog.test_canonical_scope) ... ok
+test_evidence (test_portfolio.Catalog.test_evidence) ... ok
+test_local_links (test_portfolio.Catalog.test_local_links) ... ok
+test_offline_bundle (test_portfolio.Catalog.test_offline_bundle) ... ok
+test_paper_links (test_portfolio.Catalog.test_paper_links) ... ok
+test_balancing_measure (test_portfolio.PilotChecks.test_balancing_measure) ... ok
+test_missing_is_not_zero (test_portfolio.PilotChecks.test_missing_is_not_zero) ... ok
+test_public_extract (test_portfolio.PilotChecks.test_public_extract) ... ok
+test_rerun_pilots (test_portfolio.PilotChecks.test_rerun_pilots) ... ok
+test_unit_weighting_and_nonresponse (test_portfolio.PilotChecks.test_unit_weighting_and_nonresponse) ... ok
+test_catalog_alignment (test_study_kits.StudyKits.test_catalog_alignment) ... ok
+test_formulas_survive_markdown (test_study_kits.StudyKits.test_formulas_survive_markdown) ... ok
+test_optional_teaching_materials (test_study_kits.StudyKits.test_optional_teaching_materials) ... ok
+test_pack_contents_and_links (test_study_kits.StudyKits.test_pack_contents_and_links) ... ok
+test_practice_sets_contain_only_prompts_inputs_and_blank_records (test_study_kits.StudyKits.test_practice_sets_contain_only_prompts_inputs_and_blank_records) ... ok
+test_word_volume (test_study_kits.StudyKits.test_word_volume) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.375s
+
+OK
+
+Checking projects/HA-01
+test_daily_conservation_and_staffed_limits (test_flow.FlowTests.test_daily_conservation_and_staffed_limits) ... ok
+test_empty_and_invalid_capacity (test_flow.FlowTests.test_empty_and_invalid_capacity) ... ok
+test_inclusive_close_and_final_turnover (test_flow.FlowTests.test_inclusive_close_and_final_turnover) ... ok
+test_interval_uses_paired_day_differences (test_flow.FlowTests.test_interval_uses_paired_day_differences) ... ok
+test_overtaking_and_cleaning (test_flow.FlowTests.test_overtaking_and_cleaning) ... ok
+test_pairing_and_surge (test_flow.FlowTests.test_pairing_and_surge) ... ok
+test_reference_csvs_and_effect_direction (test_flow.FlowTests.test_reference_csvs_and_effect_direction) ... ok
+test_wait_boundary_and_pair_order (test_flow.FlowTests.test_wait_boundary_and_pair_order) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.727s
+
+OK
+
+Checking projects/HF-01
+test_calculator_has_same_reference_inputs (test_budget.BudgetTests.test_calculator_has_same_reference_inputs) ... ok
+test_cap_and_no_double_counting (test_budget.BudgetTests.test_cap_and_no_double_counting) ... ok
+test_grid_completeness_and_counts (test_budget.BudgetTests.test_grid_completeness_and_counts) ... ok
+test_grid_independent_valuation (test_budget.BudgetTests.test_grid_independent_valuation) ... ok
+test_grid_unreachable (test_budget.BudgetTests.test_grid_unreachable) ... ok
+test_reject_invalid_inputs (test_budget.BudgetTests.test_reject_invalid_inputs) ... ok
+test_reproduce_committed_tables (test_budget.BudgetTests.test_reproduce_committed_tables) ... ok
+test_subscription_by_hand (test_budget.BudgetTests.test_subscription_by_hand) ... ok
+test_threshold_and_unreachable_case (test_budget.BudgetTests.test_threshold_and_unreachable_case) ... ok
+test_winners_and_limits (test_budget.BudgetTests.test_winners_and_limits) ... ok
+test_zero_discount_equal_budgets_and_tie (test_budget.BudgetTests.test_zero_discount_equal_budgets_and_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.035s
+
+OK
+
+Checking projects/HW-01
+test_alternative_population (test_workforce.Workforce.test_alternative_population) ... ok
+test_bad_input (test_workforce.Workforce.test_bad_input) ... ok
+test_checked_in_results (test_workforce.Workforce.test_checked_in_results) ... ok
+test_counting_with_unequal_sizes (test_workforce.Workforce.test_counting_with_unequal_sizes) ... ok
+test_distinct_denominators (test_workforce.Workforce.test_distinct_denominators) ... ok
+test_grid_matches_direct_enumeration (test_workforce.Workforce.test_grid_matches_direct_enumeration) ... ok
+test_mix_grid (test_workforce.Workforce.test_mix_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.040s
+
+OK
+
+Checking projects/HQ-05
+test_boundaries (test_quality.Quality.test_boundaries) ... ok
+test_invalid_audit (test_quality.Quality.test_invalid_audit) ... ok
+test_missing_differs_from_zero (test_quality.Quality.test_missing_differs_from_zero) ... ok
+test_omit_updates_reference_week (test_quality.Quality.test_omit_updates_reference_week) ... ok
+test_saved_outputs (test_quality.Quality.test_saved_outputs) ... ok
+test_stress_grids (test_quality.Quality.test_stress_grids) ... ok
+test_weight_by_forms (test_quality.Quality.test_weight_by_forms) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.010s
+
+OK
+
+Checking projects/DH-01
+test_factorial_design_and_mechanism (test_review.ReviewTests.test_factorial_design_and_mechanism) ... ok
+test_invalid_inputs (test_review.ReviewTests.test_invalid_inputs) ... ok
+test_lost_keys_and_zero_threshold_boundary (test_review.ReviewTests.test_lost_keys_and_zero_threshold_boundary) ... ok
+test_partial_batch_and_work (test_review.ReviewTests.test_partial_batch_and_work) ... ok
+test_queue_and_equal_deadline (test_review.ReviewTests.test_queue_and_equal_deadline) ... ok
+test_rebuild (test_review.ReviewTests.test_rebuild) ... ok
+test_rotation_preserves_losses (test_review.ReviewTests.test_rotation_preserves_losses) ... ok
+test_short_example_matches_original (test_review.ReviewTests.test_short_example_matches_original) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.548s
+
+OK
+
+Checking projects/PH-01
+test_bad_coordinates_and_counts (test_access.AccessTests.test_bad_coordinates_and_counts) ... ok
+test_geographic_reconciliation (test_access.AccessTests.test_geographic_reconciliation) ... ok
+test_inclusive_threshold (test_access.AccessTests.test_inclusive_threshold) ... ok
+test_monotonicity_and_denominators (test_access.AccessTests.test_monotonicity_and_denominators) ... ok
+test_percentage_margin_and_fallback (test_access.AccessTests.test_percentage_margin_and_fallback) ... ok
+test_reconcile_and_reweight (test_access.AccessTests.test_reconcile_and_reweight) ... ok
+test_saved_csvs (test_access.AccessTests.test_saved_csvs) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.011s
+
+OK
+
+Checking projects/AI-01
+test_all_files_and_seeded_input (test_forecast.Forecast.test_all_files_and_seeded_input) ... ok
+test_complete_panel (test_forecast.Forecast.test_complete_panel) ... ok
+test_constant_and_tied_days (test_forecast.Forecast.test_constant_and_tied_days) ... ok
+test_first_prediction_by_hand (test_forecast.Forecast.test_first_prediction_by_hand) ... ok
+test_future_change_cannot_reach_past (test_forecast.Forecast.test_future_change_cannot_reach_past) ... ok
+test_invalid_dates_or_counts (test_forecast.Forecast.test_invalid_dates_or_counts) ... ok
+test_zero_aggregate_and_sign (test_forecast.Forecast.test_zero_aggregate_and_sign) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.140s
+
+OK
+
+Checking projects/HW-02
+test_cash_and_arrival_conservation (test_staffing.Staffing.test_cash_and_arrival_conservation) ... ok
+test_coverage_does_not_count_the_same_backlog_twice (test_staffing.Staffing.test_coverage_does_not_count_the_same_backlog_twice) ... ok
+test_deferrals_after_close (test_staffing.Staffing.test_deferrals_after_close) ... ok
+test_missing_or_duplicate_hours (test_staffing.Staffing.test_missing_or_duplicate_hours) ... ok
+test_repeated_start_and_invalid_budget (test_staffing.Staffing.test_repeated_start_and_invalid_budget) ... ok
+test_seed_and_saved_files (test_staffing.Staffing.test_seed_and_saved_files) ... ok
+test_separate_role_capacity (test_staffing.Staffing.test_separate_role_capacity) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.025s
+
+OK
+
+Checking projects/SC-01
+test_insufficient_budget (test_inventory.InventoryTests.test_insufficient_budget) ... ok
+test_matching_and_mass_balance (test_inventory.InventoryTests.test_matching_and_mass_balance) ... ok
+test_one_receipt_beyond_horizon (test_inventory.InventoryTests.test_one_receipt_beyond_horizon) ... ok
+test_pairing (test_inventory.InventoryTests.test_pairing) ... ok
+test_policy_decisions (test_inventory.InventoryTests.test_policy_decisions) ... ok
+test_reject_odd_lot (test_inventory.InventoryTests.test_reject_odd_lot) ... ok
+test_reproduction (test_inventory.InventoryTests.test_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.178s
+
+OK
+
+Checking projects/HI-05
+test_ambiguous_quantities_and_bad_counts (test_exchange.ExchangeTests.test_ambiguous_quantities_and_bad_counts) ... ok
+test_cross_matrix (test_exchange.ExchangeTests.test_cross_matrix) ... ok
+test_independent_literal_fixture (test_exchange.ExchangeTests.test_independent_literal_fixture) ... ok
+test_midnight_and_offsets (test_exchange.ExchangeTests.test_midnight_and_offsets) ... ok
+test_mutations (test_exchange.ExchangeTests.test_mutations) ... ok
+test_parse_boundaries (test_exchange.ExchangeTests.test_parse_boundaries) ... ok
+test_reproduction (test_exchange.ExchangeTests.test_reproduction) ... ok
+test_source_rejection (test_exchange.ExchangeTests.test_source_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.098s
+
+OK
+
+Checking projects/CP-02
+test_base_choices (test_investment.InvestmentTests.test_base_choices) ... ok
+test_distance (test_investment.InvestmentTests.test_distance) ... ok
+test_inclusive_reach_and_deduplication (test_investment.InvestmentTests.test_inclusive_reach_and_deduplication) ... ok
+test_invalid_partner (test_investment.InvestmentTests.test_invalid_partner) ... ok
+test_inventory_and_hours (test_investment.InvestmentTests.test_inventory_and_hours) ... ok
+test_ph01_compatibility (test_investment.InvestmentTests.test_ph01_compatibility) ... ok
+test_reproduction (test_investment.InvestmentTests.test_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.013s
+
+OK
+
+Checking projects/EX-01
+test_all_days_and_reconciliation (test_twin.Hospital.test_all_days_and_reconciliation) ... ok
+test_count_defects_and_bad_capacity (test_twin.Hospital.test_count_defects_and_bad_capacity) ... ok
+test_decision_boundary_and_cap (test_twin.Hospital.test_decision_boundary_and_cap) ... ok
+test_enough_workers_reproduce_parallel_flow (test_twin.Hospital.test_enough_workers_reproduce_parallel_flow) ... ok
+test_new_duration_and_different_days (test_twin.Hospital.test_new_duration_and_different_days) ... ok
+test_parallel_conflict (test_twin.Hospital.test_parallel_conflict) ... ok
+test_rebuild (test_twin.Hospital.test_rebuild) ... ok
+test_tied_departures_and_final_reset (test_twin.Hospital.test_tied_departures_and_final_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.601s
+
+OK
+
+Checking projects/WR-01
+test_frame_jump (test_features.MotionTests.test_frame_jump) ... ok
+test_geometry (test_features.MotionTests.test_geometry) ... ok
+test_ignore_nonconsecutive_pairs (test_features.MotionTests.test_ignore_nonconsecutive_pairs) ... ok
+test_invariance (test_features.MotionTests.test_invariance) ... ok
+test_mask_validation (test_features.MotionTests.test_mask_validation) ... ok
+test_notebook (test_features.MotionTests.test_notebook) ... ok
+test_reproducibility (test_features.MotionTests.test_reproducibility) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.550s
+
+OK
+
+Checking projects/HI-03
+test_all_faults (test_quality.QualityTest.test_all_faults) ... ok
+test_bytes (test_quality.QualityTest.test_bytes) ... ok
+test_corrupt_source (test_quality.QualityTest.test_corrupt_source) ... ok
+test_direction_and_denominators (test_quality.QualityTest.test_direction_and_denominators) ... ok
+test_empty_and_colliding_faults (test_quality.QualityTest.test_empty_and_colliding_faults) ... ok
+test_repeat_can_mask_a_gap (test_quality.QualityTest.test_repeat_can_mask_a_gap) ... ok
+test_valid_code_wrong_meaning (test_quality.QualityTest.test_valid_code_wrong_meaning) ... ok
+test_zero_time_and_units (test_quality.QualityTest.test_zero_time_and_units) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK
+
+Checking projects/PH-02
+test_arithmetic_overlap (test_atlas.AtlasTests.test_arithmetic_overlap) ... ok
+test_byte_reproduction (test_atlas.AtlasTests.test_byte_reproduction) ... ok
+test_denominator_and_exclusions (test_atlas.AtlasTests.test_denominator_and_exclusions) ... ok
+test_first_tract_and_weighting (test_atlas.AtlasTests.test_first_tract_and_weighting) ... ok
+test_invalid_inputs (test_atlas.AtlasTests.test_invalid_inputs) ... ok
+test_margin_branches (test_atlas.AtlasTests.test_margin_branches) ... ok
+test_release (test_atlas.AtlasTests.test_release) ... ok
+test_three_screens (test_atlas.AtlasTests.test_three_screens) ... ok
+test_ties_and_lists (test_atlas.AtlasTests.test_ties_and_lists) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.017s
+
+OK
+
+Checking projects/OR-01
+test_block_and_no_phantom_turnover (test_schedule.Replay.test_block_and_no_phantom_turnover) ... ok
+test_boundaries_and_final_cleanup (test_schedule.Replay.test_boundaries_and_final_cleanup) ... ok
+test_grid_and_reproduction (test_schedule.Replay.test_grid_and_reproduction) ... ok
+test_reject_gap (test_schedule.Replay.test_reject_gap) ... ok
+test_rotation_and_paired_ratio (test_schedule.Replay.test_rotation_and_paired_ratio) ... ok
+test_source (test_schedule.Replay.test_source) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.078s
+
+OK
+
+Checking projects/VC-01
+test_bounds (test_payments.Ledger.test_bounds) ... ok
+test_lag_and_reconciliation (test_payments.Ledger.test_lag_and_reconciliation) ... ok
+test_reproduction (test_payments.Ledger.test_reproduction) ... ok
+test_signed_repayment (test_payments.Ledger.test_signed_repayment) ... ok
+test_simple_annual_book (test_payments.Ledger.test_simple_annual_book) ... ok
+test_workbook (test_payments.Ledger.test_workbook) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK
+
+Checking projects/RA-02
+test_every_assignment (test_grants.Office.test_every_assignment) ... ok
+test_fixed_choice_exposure (test_grants.Office.test_fixed_choice_exposure) ... ok
+test_independent_backtracking (test_grants.Office.test_independent_backtracking) ... ok
+test_indivisible_jobs_and_deadlines (test_grants.Office.test_indivisible_jobs_and_deadlines) ... ok
+test_invalid_inputs (test_grants.Office.test_invalid_inputs) ... ok
+test_priority_count_and_rank (test_grants.Office.test_priority_count_and_rank) ... ok
+test_rebuild (test_grants.Office.test_rebuild) ... ok
+test_workbook_snapshot_matches_schedule (test_grants.Office.test_workbook_snapshot_matches_schedule) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.051s
+
+OK

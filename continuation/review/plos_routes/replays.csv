@@ -1,0 +1,17 @@
+candidate,arm,outside_declared,staged,expected,written,byte_equal,outcome,first_missing_path,largest_target_bytes
+A01,followup_only,9,5,8,0,0,missing_declared_path,../../../projects/EX-01/assumptions.json,73097
+A01,all_declared,9,14,8,8,8,exact,,73097
+B03,followup_only,6,5,7,0,0,missing_declared_path,../../../projects/HI-03/clean.csv,299637
+B03,all_declared,6,11,7,7,7,exact,,299637
+C01,followup_only,7,7,8,0,0,missing_declared_path,../../../projects/WR-01/generate.py,58341
+C01,all_declared,7,14,8,8,8,exact,,58341
+C02,followup_only,9,4,7,0,0,missing_declared_path,../../movement/protocol.md,247720
+C02,all_declared,9,13,7,7,7,exact,,247720
+C05,followup_only,13,4,6,0,0,missing_declared_path,../../movement/WR-05/inputs/labels.csv,258314
+C05,all_declared,13,17,6,6,6,exact,,258314
+D01,followup_only,7,4,4,0,0,missing_declared_path,../../community/tracts.csv,202362
+D01,all_declared,7,11,4,4,4,exact,,202362
+G17,followup_only,3,3,4,4,4,exact,,63334
+G17,all_declared,3,6,4,4,4,exact,,63334
+G20,followup_only,0,6,3,3,3,exact,,301
+G20,all_declared,0,6,3,3,3,exact,,301

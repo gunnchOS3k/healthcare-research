@@ -1,0 +1,3 @@
+No spare rooms initially. Placement at 1905 means 465 minutes after midnight. At nine early requests the first extra boarder appears with standard coverage at either distance. At 300 m late waits rise from 110 to 980 total minutes. Earlier idle rooms postpone departures, so protection can worsen late delays. At 16 early requests late waits fall while the early group bears more delay.
+
+One point each for reconciling census, first divergence, shift constraints and both groups. Retry missing items. Defend a rule when one group benefits at the other’s expense. Could a threshold found on a nested grid transfer to another arrival pattern?

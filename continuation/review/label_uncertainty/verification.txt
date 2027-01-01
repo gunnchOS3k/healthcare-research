@@ -1,0 +1,27 @@
+Fri Jan  1 18:41:13 UTC 2027
+Python 3.14.7
+design.md: OK
+time.txt: OK
+../../forecast/protocol.md: OK
+../../forecast/AI-02/inputs/events.csv: OK
+../../forecast/results/AI-02.csv: OK
+../../forecast/results/calibration.csv: OK
+../arrival_audit/design.md: OK
+../arrival_audit/results/AI-02.csv: OK
+../arrival_audit/results/weights.csv: OK
+../arrival_audit/results/calibration.csv: OK
+../arrival_audit/results/fits.csv: OK
+{'controls': 6, 'comparison': 244, 'checks': 1506, 'precision': 28}
+Three private practice files checked.
+test_blind_practice (test_study.Study.test_blind_practice) ... ok
+test_byte_rebuild (test_study.Study.test_byte_rebuild) ... ok
+test_complete_brier_and_nesting (test_study.Study.test_complete_brier_and_nesting) ... ok
+test_exact_tiny_adversaries (test_study.Study.test_exact_tiny_adversaries) ... ok
+test_misleading_subsets_and_invalid_counts (test_study.Study.test_misleading_subsets_and_invalid_counts) ... ok
+test_preservation_and_embargo (test_study.Study.test_preservation_and_embargo) ... ok
+test_zero_width_thresholds (test_study.Study.test_zero_width_thresholds) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.736s
+
+OK

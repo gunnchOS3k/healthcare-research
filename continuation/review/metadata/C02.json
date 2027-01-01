@@ -1,0 +1,7 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:finger AND TITLE_ABS:wearable AND TITLE_ABS:tremor AND TITLE_ABS:inertial AND TITLE_ABS:sensor",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Afinger+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Atremor+AND+TITLE_ABS%3Ainertial+AND+TITLE_ABS%3Asensor&format=json&pageSize=6&resultType=core",
+ "total": 0,
+ "records": [],
+ "utc": "2026-12-27T19:38:24.274533+00:00"
+}

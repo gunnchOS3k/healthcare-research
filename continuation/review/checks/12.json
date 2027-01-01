@@ -1,0 +1,92 @@
+{
+ "utc": "2026-12-27T19:50:38.587464+00:00",
+ "lookup": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=26639709,27020812,27713905,28269541,29527231,29558433,29714592,30077284,30126235,30222419,30441246,31017064",
+ "records": {
+  "26639709": {
+   "title": "Developing drug formularies for the \"National Medical Holding\" JSC.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "27020812": {
+   "title": "Use of simulation to assess a statistically driven surgical scheduling system.",
+   "types": [
+    "Comparative Study",
+    "Evaluation Study",
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "27713905": {
+   "title": "A Harmonized Data Quality Assessment Terminology and Framework for the Secondary Use of Electronic Health Record Data.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "28269541": {
+   "title": "Estimation of joint center and measurement of finger motion by inertial sensors.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "29527231": {
+   "title": "Role of survey response rates on valid inference: an application to HIV prevalence estimates.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "29558433": {
+   "title": "An Energy-Efficient Algorithm for Wearable Electrocardiogram Signal Processing in Ubiquitous Healthcare Applications.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "29714592": {
+   "title": "Use of Proxy Variables to Determine the Impact of Protocol Complexity on Clinical Research Site Productivity.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "30077284": {
+   "title": "Use of Simulation Software in Optimizing PACU Operations and Promoting Evidence-Based Practice Guidelines.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "30126235": {
+   "title": "Activity Recognition Invariant to Wearable Sensor Unit Orientation Using Differential Rotational Transformations Represented by Quaternions.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "30222419": {
+   "title": "A Trial Activation Initiative to Accelerate Trial Opening in an Academic Medical Center.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "30441246": {
+   "title": "Methodologies for workforce optimization in Hospital's Emergency Department.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "31017064": {
+   "title": "A decision support simulation model for bed management in healthcare.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  }
+ }
+}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Was the tray saved? · G19</title>
+<style>
+*{box-sizing:border-box} body{margin:auto;background:#f4f5ed;color:#102f35;font:1.1rem/1.5 system-ui,sans-serif;max-width:55rem;padding:clamp(.65rem,3vw,2rem);overflow-wrap:anywhere}
+header{border-top:.4rem solid #125249}h1{font:700 clamp(1.4rem,5vw,3rem)/1.1 Georgia,serif;margin:.3em 0}h2{font-size:1.2rem;margin:.35rem 0}
+p{margin:.55em 0}section{margin-top:1rem;padding:clamp(.6rem,3vw,1.5rem);border:1px solid #82948e;border-radius:.45rem;background:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.9rem}label{display:block;min-width:0;font-weight:650}
+select,button{font:inherit;border:.1rem solid #125249;border-radius:.35rem;padding:.4em;max-width:100%;min-height:3rem;color:#123a36;background:#fff}
+select{width:100%;display:block;font-size:.95rem;font-weight:400}button{font-weight:650;cursor:pointer;margin:.6rem .2rem .25rem 0;padding-inline:.7rem}
+#start,#next{background:#125249;color:#fff}button:focus-visible,select:focus-visible,h2:focus{outline:.18rem solid #aa4100;outline-offset:.15rem}
+small,strong{color:#15534c}ol{padding-left:1.4rem}#count{font-weight:650}summary{cursor:pointer;color:#125249;text-decoration:underline;padding:.8rem 0}
+</style>
+<main>
+<header>
+<p><strong>G19 &nbsp; / &nbsp; Private exercise</strong></p>
+<h1>Was the tray saved?</h1>
+<p>A second interruption hid the receipt. Restore one live Gold entry while protecting any correct save. The limit is six actions, including inspection and finish.</p>
+</header>
+<section id="setup">
+<h2>Choose the interruption</h2>
+<p>Choose the hidden test case beforehand. The recommended steps use only what the operator can observe during the run.</p>
+<div class="grid">
+<label>After interruption<select id="access"><option value="voice">Voice</option><option value="text">Text</option><option value="both">Both</option><option value="none">Neither</option></select></label>
+<label>Inspect via<select id="inspection"><option value="either">Either</option><option value="text">Text</option></select></label>
+<label>Visible fields<select id="content"><option value="both">Both</option><option value="value">Value</option><option value="state">State</option></select></label>
+<label>Undo via<select id="undo"><option value="either">Either</option><option value="text">Text</option><option value="absent">Absent</option></select></label>
+<label>Hidden test case<select id="world"><option value="saved_Blue">Saved Blue</option><option value="saved_Gold">Saved Gold</option><option value="pending_Blue">Draft Blue</option><option value="pending_Gold">Draft Gold</option></select></label>
+</div>
+<button id="start">Start</button>
+</section>
+<section id="run" hidden>
+<h2 id="phase" tabindex="-1"></h2>
+<p id="notice" role="status"></p>
+<p id="count"></p>
+<button id="next"></button>
+<button id="stop">Stop</button>
+<button id="reset">Reset</button>
+<details><summary>Actions taken</summary><ol id="history"></ol></details>
+</section>
+<p><small>Both fields means saved or pending state and current tray value. The routes are simulated. Use the keyboard or buttons. No speech input, records or storage.</small></p>
+<p><small>Stop ends this exercise without undoing changes. Undo reopens a saved item but cannot reverse any prior exposure. Reset starts a new simulation.</small></p>
+</main>
+<script>
+'use strict'
+const el=id=>document.getElementById(id)
+let current,steps,hiddenCase
+function view(phase,note,action=''){
+ current=action
+ el('phase').textContent=phase
+ el('notice').textContent=note
+ el('count').textContent=steps+' of 6 actions'
+ el('next').textContent=action
+ el('next').hidden=el('stop').hidden=!action
+ el('phase').focus()
+}
+function available(channel){
+ const access=el('access').value
+ return access!=='none'&&(channel==='either'||(channel==='text'&&access!=='voice'))
+}
+el('start').onclick=()=>{
+ steps=0
+ hiddenCase=el('world').value
+ el('history').replaceChildren()
+ el('setup').hidden=true
+ el('run').hidden=false
+ document.querySelector('details').open=false
+ if(available(el('inspection').value))view('Receipt missing','First check what the system reports.','Inspect')
+ else view('Held','No available route for inspection. The save is unconfirmed.')
+}
+el('stop').onclick=()=>view('Stopped','Any actions already taken remain on the simulated record. Completion is unconfirmed.')
+el('reset').onclick=()=>{
+ el('run').hidden=true
+ el('setup').hidden=false
+ el('start').focus()
+}
+el('next').onclick=()=>{
+ if(!current)return
+ steps++
+ const log=document.createElement('li')
+ log.textContent=current
+ el('history').append(log)
+ switch(current){
+ case 'Inspect':{
+  const [phase,value]=hiddenCase.split('_')
+  switch(el('content').value){
+   case 'value':return view('Held',value+' is visible. A draft and a saved item need different first actions.')
+   case 'state':return phase==='pending'
+    ?view('Pending','The value is hidden. Set the intended tray before review.','Set Gold')
+    :view('Held','A save exists. Undo might reverse a correct entry and Finish might confirm an incorrect one.')
+  }
+  if(phase==='pending')return view('Pending','Current tray is '+value+'.',value==='Gold'?'Review':'Set Gold')
+  if(value==='Gold')return view('Saved','Gold already has a receipt. Avoid another save.','Finish')
+  return available(el('undo').value)?view('Saved','Blue is live. Reopen the draft before editing.','Undo'):view('Held','Blue is live. Undo is unavailable on the current route.')
+ }
+ case 'Undo':return view('Reopened','The draft still contains Blue. Prior exposure remains possible.','Set Gold')
+ case 'Set Gold':return view('Pending','Gold is in the draft. Review before committing.','Review')
+ case 'Review':return view('Reviewed','Gold matches the intended tray.','Save')
+ case 'Save':return view('Saved','Gold has a receipt. Acknowledge completion.','Finish')
+ case 'Finish':return view('Completed','One Gold entry is live. This confirms only the fictional final state.')
+ }
+}
+</script>
+</html>

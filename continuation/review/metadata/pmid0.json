@@ -1,0 +1,137 @@
+{
+ "query": "SRC:MED AND (EXT_ID:10406748 OR EXT_ID:12772938 OR EXT_ID:18581824 OR EXT_ID:19307381 OR EXT_ID:21209437 OR EXT_ID:24269034)",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A10406748+OR+EXT_ID%3A12772938+OR+EXT_ID%3A18581824+OR+EXT_ID%3A19307381+OR+EXT_ID%3A21209437+OR+EXT_ID%3A24269034%29&format=json&pageSize=6&resultType=core",
+ "total": 6,
+ "records": [
+  {
+   "pmid": "24269034",
+   "doi": "10.1016/j.amjsurg.2013.04.003",
+   "pmcid": null,
+   "title": "Timeliness and quality of surgical discharge summaries after the implementation of an electronic format.",
+   "authorString": "Reinke CE, Kelz RR, Baillie CA, Norris A, Schmidt S, Wingate N, Myers JS.",
+   "pubYear": "2014",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "American journal of surgery",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "21209437",
+   "doi": "10.1377/hlthaff.2010.0980",
+   "pmcid": null,
+   "title": "Private-payer innovation in Massachusetts: the 'alternative quality contract'.",
+   "authorString": "Chernew ME, Mechanic RE, Landon BE, Safran DG.",
+   "pubYear": "2011",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Health affairs (Project Hope)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "19307381",
+   "doi": "10.1136/emj.2007.051656",
+   "pmcid": null,
+   "title": "Predicting patient arrivals to an accident and emergency department.",
+   "authorString": "Au-Yeung SW, Harder U, McCoy EJ, Knottenbelt WJ.",
+   "pubYear": "2009",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Emergency medicine journal : EMJ",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "18581824",
+   "doi": "10.1007/s10729-008-9066-7",
+   "pmcid": null,
+   "title": "Optimal inventory policy within hospital space constraints.",
+   "authorString": "Little J, Coughlan B.",
+   "pubYear": "2008",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Health care management science",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "12772938",
+   "doi": null,
+   "pmcid": null,
+   "title": "Sources of error in delayed payment of physician claims.",
+   "authorString": "Lundeen JM, Souba WW, Hollenbeak CS.",
+   "pubYear": "2003",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Family medicine",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "10406748",
+   "doi": "10.1136/bmj.319.7203.155",
+   "pmcid": "PMC28163",
+   "title": "Dynamics of bed use in accommodating emergency admissions: stochastic simulation model.",
+   "authorString": "Bagust A, Place M, Posnett JW.",
+   "pubYear": "1999",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "MED",
+      "id": "10885911",
+      "reference": "BMJ. 2000 May 13;320(7245):1336.",
+      "type": "Comment in",
+      "orderIn": 1
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "BMJ (Clinical research ed.)",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:06.482644+00:00"
+}

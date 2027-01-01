@@ -1,0 +1,15 @@
+reading,count,display_percent,printed_or_assumed_base,rule,at_base,numerators_at_base,possible_denominators_up_to_102,at_directories,at_all_tools
+wait_or_new,43,44,101,nearest,43,44,97 98,43,42
+wait_or_new,43,44,101,floor,42,45,96 97,42,42
+disjoint_categories_only,40,44,101,nearest,40,44,90 91,40,39
+disjoint_categories_only,40,44,101,floor,39,45,89 90,39,39
+composite_approximate,45,44,101,nearest,45,44,102,45,44
+composite_approximate,45,44,101,floor,44,45,101 102,44,44
+silent_about_updates,30,30,102,nearest,29,31,99 100 101,30,29
+silent_about_updates,30,30,102,floor,29,31,97 98 99 100,29,29
+link_issue,13,17,77,nearest,17,13,75 76 77 78,13,13
+link_issue,13,17,77,floor,16,none,73 74 75 76,12,12
+language_full,19,19,101,nearest,19,19,98 99 100 101 102,19,19
+language_full,19,19,101,floor,18,20,96 97 98 99 100,18,18
+language_within,19,19,31,nearest,61,6,98 99 100 101 102,19,19
+language_within,19,19,31,floor,61,6,96 97 98 99 100,18,18

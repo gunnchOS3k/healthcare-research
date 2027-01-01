@@ -1,0 +1,31 @@
+{
+ "url": "https://api.crossref.org/works/10.17226/26894",
+ "record": {
+  "DOI": "10.17226/26894",
+  "title": [
+   "Foundational Research Gaps and Future Directions for Digital Twins"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     28
+    ]
+   ]
+  },
+  "update-to": null,
+  "updated-by": null,
+  "relation": {
+   "is-basis-for": [
+    {
+     "id-type": "doi",
+     "id": "10.52843/cassyni.1xjflq",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "license": null
+ },
+ "utc": "2026-12-27T19:38:30.047898+00:00"
+}

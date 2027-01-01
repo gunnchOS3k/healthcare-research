@@ -1,0 +1,1 @@
+Split each field list into distinct labels. Build the chosen view before applying any global removal. Keep task requirements unchanged. For each task subtract visible labels from required labels to get gaps and subtract required labels from visible labels to get excess. Include blocked tasks in both exposure totals. Count affected roles once even if multiple tasks fail.

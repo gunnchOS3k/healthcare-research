@@ -1,0 +1,6 @@
+control,cases,unchanged_reading,sign_reversals,category_reversals,undefined,ordered_bytes,outcome_bag,pair_values,full_map
+unchanged,120,120,0,0,0,120,120,120,120
+reorder,120,120,0,0,0,0,120,120,120
+swap,120,0,115,5,0,0,120,0,0
+duplicate,120,0,0,0,120,0,0,0,0
+drop other,120,120,0,0,0,0,0,120,0

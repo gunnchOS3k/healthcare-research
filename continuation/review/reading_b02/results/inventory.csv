@@ -1,0 +1,103 @@
+series,stream,trial,disposition,fields,differences
+original,visits,clean,equivalent,14,0
+extended,visits,duration bound,held,0,
+extended,visits,April 31,held,0,
+additional,visits,subject type,held,0,
+additional,visits,zero fractions,equivalent,14,0
+additional,visits,shift both,changed,14,2
+original,visits,reverse,equivalent,14,0
+original,visits,drop active,held,0,
+original,visits,drop class,held,0,
+original,visits,broken subject,held,0,
+original,visits,duplicate URL,held,0,
+original,visits,wrong unit,held,0,
+original,visits,bad elapsed time,held,0,
+original,visits,missing offset,held,0,
+original,visits,flipped active,changed,14,1
+original,visits,reassigned patient,changed,14,1
+original,A,clean,equivalent,36,0
+extended,A,<,held,0,
+extended,A,<=,held,0,
+extended,A,>,held,0,
+extended,A,>=,held,0,
+extended,A,metadata,held,0,
+extended,A,extra extension,equivalent,36,0
+extended,A,zero fraction,equivalent,36,0
+extended,A,half second,held,0,
+extended,A,converted,held,0,
+extended,A,two effective types,held,0,
+extended,A,two component types,held,0,
+extended,A,component absence,held,0,
+extended,A,modifier,held,0,
+extended,A,other logger,held,0,
+additional,A,+14:00,equivalent,36,0
+additional,A,+14:01,held,0,
+additional,A,undeclared,held,0,
+additional,A,type conflict,held,0,
+additional,A,nested modifier,held,0,
+additional,A,subject,held,0,
+additional,A,origin shift,held,0,
+additional,A,paired drop,changed,36,2
+original,A,reverse entries,equivalent,36,0
+original,A,reverse components,equivalent,36,0
+original,A,drop missing minute,held,0,
+original,A,duplicate entry,held,0,
+original,A,zero to absent,held,0,
+original,A,absent to zero,held,0,
+original,A,both value and reason,held,0,
+original,A,wrong UCUM code,held,0,
+original,A,wrong UCUM system,held,0,
+original,A,missing offset,held,0,
+original,A,inclusive end too late,held,0,
+original,A,wrong device,held,0,
+original,A,orphan target,held,0,
+original,A,wrong agent,held,0,
+original,A,late provenance,held,0,
+original,A,duplicate component,held,0,
+original,A,overcount,held,0,
+original,A,plausible speed edit,changed,36,1
+original,A,plausible count edit,changed,36,1
+original,B,clean,equivalent,36,0
+extended,B,<,held,0,
+extended,B,<=,held,0,
+extended,B,>,held,0,
+extended,B,>=,held,0,
+extended,B,metadata,held,0,
+extended,B,extra extension,equivalent,36,0
+extended,B,zero fraction,equivalent,36,0
+extended,B,half second,held,0,
+extended,B,converted,held,0,
+extended,B,two effective types,held,0,
+extended,B,two component types,held,0,
+extended,B,component absence,held,0,
+extended,B,modifier,held,0,
+extended,B,other logger,held,0,
+additional,B,+14:00,equivalent,36,0
+additional,B,+14:01,held,0,
+additional,B,undeclared,held,0,
+additional,B,type conflict,held,0,
+additional,B,nested modifier,held,0,
+additional,B,subject,held,0,
+additional,B,origin shift,held,0,
+additional,B,paired drop,changed,36,2
+original,B,reverse entries,equivalent,36,0
+original,B,reverse components,equivalent,36,0
+original,B,drop missing minute,held,0,
+original,B,duplicate entry,held,0,
+original,B,zero to absent,held,0,
+original,B,absent to zero,held,0,
+original,B,both value and reason,held,0,
+original,B,wrong UCUM code,held,0,
+original,B,wrong UCUM system,held,0,
+original,B,missing offset,held,0,
+original,B,inclusive end too late,held,0,
+original,B,wrong device,held,0,
+original,B,orphan target,held,0,
+original,B,wrong agent,held,0,
+original,B,late provenance,held,0,
+original,B,duplicate component,held,0,
+original,B,overcount,held,0,
+original,B,plausible speed edit,changed,36,1
+original,B,plausible count edit,changed,36,1
+lexical,A,repeated field,held,0,
+lexical,A,rounded decimal,held,0,

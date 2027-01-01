@@ -1,0 +1,9 @@
+test_allowlist_and_no_design_or_labels (test_masked.BlindAudit.test_allowlist_and_no_design_or_labels) ... ok
+test_assessor_key_with_independent_run_and_event_matching (test_masked.BlindAudit.test_assessor_key_with_independent_run_and_event_matching) ... ok
+test_byte_rebuild_and_original_integrity (test_masked.BlindAudit.test_byte_rebuild_and_original_integrity) ... ok
+test_identify_by_numeric_values_only (test_masked.BlindAudit.test_identify_by_numeric_values_only) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.146s
+
+OK

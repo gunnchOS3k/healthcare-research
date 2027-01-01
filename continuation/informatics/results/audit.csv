@@ -1,0 +1,22 @@
+project,stream,trial,outcome,field
+HI-01,report,imported,3/4,unverified flags
+HI-01,report,linked,3/4,disputes s2 s4
+HI-01,report,duplicate,hold,duplicate visit
+HI-01,report,orphan,hold,unknown visit
+HI-01,report,no bookings,hold,no denominator
+HI-04,v1,dual,complete,6 entries + 0 checks
+HI-04,v1,prefill,complete,3 entries + 0 checks
+HI-04,v1,confirm,complete,3 entries + 1 checks
+HI-04,v1,identity absent,hold,missing ID
+HI-04,v2,dual,language discrepancy,6 entries + 0 checks
+HI-04,v2,prefill,complete,3 entries + 0 checks
+HI-04,v2,confirm,complete,3 entries + 1 checks
+HI-04,v2,identity absent,hold,missing ID
+HI-04,v3,dual,complete,6 entries + 0 checks
+HI-04,v3,prefill,complete,3 entries + 0 checks
+HI-04,v3,confirm,complete,3 entries + 1 checks
+HI-04,v3,identity absent,hold,missing ID
+HI-04,v4,dual,complete,5 entries + 0 checks
+HI-04,v4,prefill,language discrepancy,2 entries + 0 checks
+HI-04,v4,confirm,complete,3 entries + 1 checks
+HI-04,v4,identity absent,hold,missing ID

@@ -1,0 +1,3 @@
+# Independent day · simulated
+
+Use visits.csv only. Arrival, service at desk and stay in bay are minutes after opening or elapsed durations. Run this ordered file with two desks and six bays, three and six, then two and seven. At each stage serve the next person when a server is available. Sort by actual readiness at each stage, breaking ties by ID. After leaving, allow ten minutes before reuse of a bay. Sum both waits per visit. Report mean, percent over 60 and those still present after 600. Compare the two additions at the same USD 600 daily contract price. Show one audit trail and one limitation. Input values are rounded to six decimals. Retain that precision until reporting.

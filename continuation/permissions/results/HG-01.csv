@@ -1,0 +1,25 @@
+setting,tasks_possible,roles_blocked,excess_exposures,observed_fields
+existing omit none,8,0,15,34
+existing omit language,6,2,9,26
+existing omit reason,6,1,13,30
+existing omit slot,0,4,15,26
+existing omit token,5,2,12,28
+existing omit type,4,3,11,26
+reduced omit none,3,4,0,14
+reduced omit language,3,4,0,14
+reduced omit reason,3,4,0,12
+reduced omit slot,0,4,0,6
+reduced omit token,2,4,0,12
+reduced omit type,2,4,0,12
+union omit none,8,0,5,24
+union omit language,6,2,3,20
+union omit reason,6,1,5,22
+union omit slot,0,4,5,16
+union omit token,5,2,4,20
+union omit type,4,3,3,18
+task omit none,8,0,0,19
+task omit language,6,2,0,17
+task omit reason,6,1,0,17
+task omit slot,0,4,0,11
+task omit token,5,2,0,16
+task omit type,4,3,0,15

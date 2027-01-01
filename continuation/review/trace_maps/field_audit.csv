@@ -1,0 +1,53 @@
+visit,trial,rule,outcome,reason,typed,checks,correction,final
+v1,original,dual,complete,,6,0,0,English
+v1,original,prefill,complete,,3,0,0,English
+v1,original,confirm,complete,,3,1,0,English
+v1,identity absent,dual,hold,missing ID,,,,
+v1,identity absent,prefill,hold,missing ID,,,,
+v1,identity absent,confirm,hold,missing ID,,,,
+v1,wrong person,dual,hold,identity conflict,,,,
+v1,wrong person,prefill,hold,identity conflict,,,,
+v1,wrong person,confirm,hold,identity conflict,,,,
+v1,wrong route,dual,hold,route conflict,,,,
+v1,wrong route,prefill,hold,route conflict,,,,
+v1,wrong route,confirm,hold,route conflict,,,,
+v1,unconfirmed,confirm,hold,no confirmation,,,,
+v2,original,dual,language discrepancy,,6,0,0,English
+v2,original,prefill,complete,,3,0,0,Spanish
+v2,original,confirm,complete,,3,1,0,Spanish
+v2,identity absent,dual,hold,missing ID,,,,
+v2,identity absent,prefill,hold,missing ID,,,,
+v2,identity absent,confirm,hold,missing ID,,,,
+v2,wrong person,dual,hold,identity conflict,,,,
+v2,wrong person,prefill,hold,identity conflict,,,,
+v2,wrong person,confirm,hold,identity conflict,,,,
+v2,wrong route,dual,hold,route conflict,,,,
+v2,wrong route,prefill,hold,route conflict,,,,
+v2,wrong route,confirm,hold,route conflict,,,,
+v2,unconfirmed,confirm,hold,no confirmation,,,,
+v3,original,dual,complete,,6,0,0,English
+v3,original,prefill,complete,,3,0,0,English
+v3,original,confirm,complete,,3,1,0,English
+v3,identity absent,dual,hold,missing ID,,,,
+v3,identity absent,prefill,hold,missing ID,,,,
+v3,identity absent,confirm,hold,missing ID,,,,
+v3,wrong person,dual,hold,identity conflict,,,,
+v3,wrong person,prefill,hold,identity conflict,,,,
+v3,wrong person,confirm,hold,identity conflict,,,,
+v3,wrong route,dual,hold,route conflict,,,,
+v3,wrong route,prefill,hold,route conflict,,,,
+v3,wrong route,confirm,hold,route conflict,,,,
+v3,unconfirmed,confirm,hold,no confirmation,,,,
+v4,original,dual,complete,,5,0,0,Arabic
+v4,original,prefill,language discrepancy,,2,0,0,
+v4,original,confirm,complete,,3,1,1,Arabic
+v4,identity absent,dual,hold,missing ID,,,,
+v4,identity absent,prefill,hold,missing ID,,,,
+v4,identity absent,confirm,hold,missing ID,,,,
+v4,wrong person,dual,hold,identity conflict,,,,
+v4,wrong person,prefill,hold,identity conflict,,,,
+v4,wrong person,confirm,hold,identity conflict,,,,
+v4,wrong route,dual,hold,route conflict,,,,
+v4,wrong route,prefill,hold,route conflict,,,,
+v4,wrong route,confirm,hold,route conflict,,,,
+v4,unconfirmed,confirm,hold,no confirmation,,,,

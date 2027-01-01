@@ -1,0 +1,3 @@
+Match fictional briefs against the register by period and area. Any scheduled, late or scope discrepancy is a defect. Require review for a registered late share of 20% or more, otherwise monitor. Score each faulty brief once. Priority comes from the register independently.
+
+Read first responses from cards.csv. Compare no second reader to peer or specialist on all or high-priority briefs only. Route the first 3 or up to 12 eligible IDs in order, including prior holds. A single hold flags a row. Count escaped high-priority and total faulty rows, holds of correct rows, second reads and four additional minutes per second read. Give one counterexample to relying on agreement.

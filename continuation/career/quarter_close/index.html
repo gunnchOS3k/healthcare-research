@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-7et6Pf+O02gZ0qIqsjPdjj0hVradfyykXmyGbYXhMZs='; script-src 'sha256-uS0W5jd0SwOvS3GWfs1b9hSO2fyIICg5xNHDB4Z/30g='; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Quarter close · Private research office simulation</title>
+<style>:root{--ink:#142e3b;--quiet:#465f6b;--paper:#f5f5ef;--line:#cbd6d6;--green:#00634f;--mint:#e1f4eb;--honey:#fbeccd;--warn:#743b00;--nav:#123644;--error:#962825;--sky:#e7f1fa}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:5rem}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1200px,93%);margin:auto}
+.bar{background:var(--nav);color:white;position:sticky;top:0;z-index:4}
+.top,.brand,.head,.nextline,header,.report,.presets,.datepair,.rowtop{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.top{min-height:3.4rem}
+.brand,.flag{font-size:.95rem;font-weight:650}
+.brand svg{color:#9ee6cb}
+.flag{color:#c1f3de;font-size:.85rem}
+.brand{gap:.45rem}
+.skip{position:fixed;left:.5rem;top:-9rem;background:white;padding:.8rem;z-index:10}
+.skip:focus{top:.5rem}
+p{margin:.4rem 0 .7rem}
+h1,h2,h3,h4,legend{margin:0;line-height:1.15;letter-spacing:-.025em}
+h1,h2{font-family:Georgia,serif;font-weight:500}
+h1{font-size:clamp(2.25rem,4.5vw,3.8rem)}
+h2{font-size:clamp(1.9rem,3vw,2.6rem)}
+h3{font-size:1.4rem}
+h4,legend{font-size:1.02rem;font-weight:700}
+a,.plain{color:var(--green);text-underline-offset:.19rem;font-weight:650}
+.eyebrow{font-size:.76rem;letter-spacing:.105em;font-weight:750;text-transform:uppercase;color:var(--green);margin:0 0 .38rem}
+.small,.head p,.session,footer{font-size:.91rem;color:var(--quiet)}
+header{padding:1.65rem 0 1rem;align-items:flex-start}
+.question{font-size:1.11rem;margin-bottom:0}
+.session{text-align:right;max-width:16rem}
+.session span{display:block}
+.slide{display:block}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;font-size:.96rem;line-height:1.25;padding:.65rem 1rem;border:1px solid transparent;font-weight:700;background:white;border-radius:9px}
+button:disabled{cursor:default}
+.plain{background:none;padding:.45rem;text-decoration:underline}
+.minor{color:var(--green);border-color:#78a599}
+.minor:disabled{color:var(--quiet);border-color:var(--line);background:#eef0f2}
+.minor:hover:enabled{background:var(--mint)}
+.primary{background:var(--green);color:white}
+.primary:hover{background:#004b3e}
+.destructive{background:var(--error);color:white}
+:focus-visible{outline:3px solid #b55907;outline-offset:3px}
+h2:focus,h3:focus{outline:3px solid var(--green);outline-offset:3px}
+#steps,.columns,.fields,.dates,#choices{display:grid;gap:.75rem}
+#steps,#choices{grid-template-columns:repeat(4,minmax(0,1fr))}
+#steps button{border:1px solid var(--line);display:flex;align-items:center;gap:.7rem;justify-content:flex-start;text-align:left}
+#steps button:enabled:hover{border-color:var(--green)}
+#steps button[aria-current]{background:var(--nav);color:white;border-color:var(--nav)}
+#steps button:disabled{background:#edeee9;color:#53616b}
+#steps b{display:grid;place-items:center;border:1px solid;border-radius:50%;width:1.8rem;height:1.8rem;flex:none}
+#steps small{display:block;font-weight:500;font-size:.8rem;margin-top:.15rem}
+#navHint{margin:.55rem 0 0}
+.report{padding:1.45rem 0 1rem}
+.report>div{max-width:40rem}
+#lead{margin-bottom:0}
+.dates{grid-template-columns:1fr 1fr;margin:0;flex-shrink:0;gap:.55rem}
+.dates div{padding:.85rem 1.15rem;border-radius:12px;min-width:9rem}
+.cut{background:var(--sky);border:1px solid #c0d6e6}
+.received{background:var(--honey);border:1px solid #e7ca91;color:#613805}
+dt{font-weight:600;font-size:.89rem}
+dd{margin:0;font-size:1.37rem;font-weight:750}
+.callout{background:#edf4ef;border-left:4px solid var(--green);padding:.8rem 1rem;margin:0 0 1rem}
+.columns{grid-template-columns:minmax(0,1.43fr) minmax(0,1fr);align-items:start;gap:1.2rem}
+.panel{padding:1.4rem;background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 3px 6px #00000005;min-width:0}
+.head p{margin:.25rem 0 .85rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem;text-align:right}
+th,td{border-bottom:1px solid var(--line);padding:.65rem .42rem}
+thead th{font-size:.83rem;vertical-align:bottom;background:#f1f5f5;line-height:1.35}
+th:first-child{text-align:left}
+tbody th{color:var(--green)}
+tbody tr:hover{background:#f6faf8}
+#cards{display:none}
+.account{padding:.65rem 0;border-top:1px solid var(--line)}
+.account dl{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin:.5rem 0}
+.account dt{font-size:.82rem;color:var(--quiet)}
+.account dd{font-size:1.03rem}
+.rules{background:#f4f7f7;border-radius:12px;margin-top:1.15rem;padding:1rem}
+ol{margin:.5rem 0 0;padding-left:1.28rem}
+ol li{padding-left:.16rem;margin-top:.35rem;font-size:.95rem}
+li::marker{color:var(--green);font-weight:700}
+details{margin-top:.8rem;border-top:1px solid var(--line)}
+summary{padding-top:.8rem;min-height:44px;cursor:pointer;color:var(--green);font-weight:700}
+ul{list-style:none;padding:0;margin:0}
+#events li,.line{border-top:1px solid #e1e6e6;padding:.8rem 0}
+#events li p,.line p{margin:.2rem 0;font-size:.92rem}
+.rowtop{font-weight:700;flex-wrap:wrap}
+.datepair{justify-content:flex-start;flex-wrap:wrap;margin-top:.4rem;font-size:.82rem}
+.datepair span{padding:.14rem .42rem;border-radius:5px}
+.fields{grid-template-columns:1fr 1fr;gap:.85rem}
+label{font-size:.94rem;font-weight:650;display:block}
+input[type=text]{display:block;width:100%;min-width:0;border:1px solid #78919b;border-radius:8px;padding:.54rem .7rem;background:#fff;min-height:46px;margin-top:.25rem;font-size:1.05rem}
+input[aria-invalid=true]{border:2px solid var(--error)}
+.arithmetic{background:var(--sky);border-radius:12px;padding:.85rem 1rem;margin:.95rem 0}
+.arithmetic p{margin:0 0 .4rem}
+#estimate{font-weight:650}
+fieldset{padding:0;min-width:0;border:0;margin:1.2rem 0 .9rem}
+legend{padding:0}
+.choice{display:flex;align-items:center;gap:.7rem;padding:.55rem .65rem;min-height:46px;border:1px solid var(--line);border-radius:9px;margin-top:.5rem;cursor:pointer;font-weight:550}
+.choice:has(input:checked){border-color:var(--green);background:var(--mint)}
+input[type=radio]{accent-color:var(--green);width:1.2rem;height:1.2rem;flex:none;margin:0}
+.error,#fatal{color:var(--error);font-weight:650}
+#check{width:100%}
+#review,#recap{margin-top:1.25rem}
+.feedback{border-top:5px solid var(--green)}
+#corrections{margin:.85rem 0}
+#corrections p,.reviewLine{padding:.6rem .75rem;border-radius:8px;font-size:.94rem}
+.pass{color:#104c3d;background:var(--mint)}
+.hold{color:var(--warn);background:var(--honey)}
+#history p{font-size:.93rem}
+.presets{justify-content:flex-start;flex-wrap:wrap;margin:.8rem 0}
+.presets button{padding:.52rem .66rem}
+#compare:not(:empty){padding:1rem;border-radius:10px}
+#compare p{margin-bottom:0}
+.nextline{padding:.75rem 0}
+#choices{margin:1rem 0}
+#choices p{margin:.25rem 0}
+footer{margin:1.8rem 0 1rem;padding:1rem 0;border-top:1px solid var(--line)}
+@media(max-width:1080px){
+.columns{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:.85rem}
+.panel{padding:1rem}
+#steps button{padding:.55rem;gap:.4rem}
+table{font-size:.89rem}td,th{padding:.55rem .25rem}thead th{font-size:.79rem}
+}
+@media(max-width:960px){
+.columns{grid-template-columns:100%}
+.report{align-items:flex-start}.dates div{min-width:7.6rem;padding:.7rem}
+#steps,#choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+.session{max-width:11rem}
+}
+@media(max-width:650px){
+.wide{display:none}
+header,.report{display:block}
+header{padding:1rem 0 .75rem}
+.session{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;max-width:none;text-align:left;margin-top:.45rem}
+.session span{width:75%}
+#confirm{width:100%;padding:.75rem;background:white;border-radius:10px}
+#steps{gap:.45rem}
+#steps button{font-size:.86rem}
+#steps b{font-size:.83rem;width:1.45rem;height:1.45rem}
+.report{padding:.8rem 0}
+.dates{margin-top:.75rem}
+#table{display:none}
+#cards{display:block}
+.head{align-items:flex-start}
+#choices{grid-template-columns:100%}
+.nextline{display:block}
+.nextline button{width:100%}
+.top{min-height:3rem}
+.flag,.brand{font-size:.82rem}
+.wrap{width:94%}
+}
+@media(max-width:390px){
+.brand svg{display:none}
+#steps button{padding:.45rem;gap:.35rem}
+.panel{padding:.87rem}
+.fields{grid-template-columns:100%}
+.head{display:block}.head a{display:inline-block;padding-bottom:.6rem}
+.dates div{min-width:0}
+.eyebrow{font-size:.7rem}
+}
+@media(forced-colors:active){#steps button[aria-current],.choice:has(input:checked){outline:2px solid Highlight}}
+
+#reference{margin:0 0 1rem}
+#quick{padding:.5rem .8rem;border-radius:10px;background:#f4f7f7}
+#quick p{margin:.4rem 0;font-size:.92rem}
+#quick strong{font-weight:650}
+</style>
+</head>
+<body>
+<a class="skip" href="#report">Skip to report</a>
+<div class="bar"><div class="wrap top">
+<span class="brand"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18M9 9v12M12 15l2 2 4-5"/></svg>Research office</span>
+<span class="flag">Private simulation<span class="wide"> &nbsp; · &nbsp; Offline</span></span>
+</div></div>
+<main class="wrap">
+<header>
+<div>
+<p class="eyebrow">RA-02 &nbsp; / &nbsp; Administrative rehearsal</p>
+<h1>Quarter close</h1>
+<p class="question">Can the office forward a <strong>$2,500 archive request</strong> for a separate funding decision?</p>
+</div>
+<div class="session">
+<span>Practice only. Reloading clears your work.</span>
+<button class="plain" id="restart" type="button" aria-expanded="false" aria-controls="confirm">Restart</button>
+<div id="confirm" hidden><p>Clear all four reports and attempts?</p>
+<button type="button" id="keep" class="minor">Keep work</button>
+<button type="button" id="clear" class="destructive">Clear all</button></div>
+</div>
+</header>
+<noscript>This local rehearsal requires JavaScript. The separate research office packet works on paper.</noscript>
+<div id="fatal" role="alert" hidden>The case totals could not be verified. Stop here and rebuild from the original case.</div>
+<div id="app" hidden>
+<nav aria-label="Reports in order">
+<div id="steps"></div>
+<p class="small" id="navHint">Check a recommendation to open the next report. You can revisit any completed report.</p>
+</nav>
+<section class="report" aria-labelledby="report">
+<div>
+<p class="eyebrow" id="round"></p>
+<h2 tabindex="-1" id="report"></h2>
+<p id="lead"></p>
+</div>
+<dl class="dates">
+<div class="cut"><dt>Period ends</dt><dd id="period"></dd></div>
+<div class="received"><dt>Records in by</dt><dd id="known"></dd></div>
+</dl>
+</section>
+<p id="prior" class="callout" hidden></p>
+<div class="columns">
+<section class="panel records" aria-labelledby="accounts">
+<div class="head">
+<div><h3 id="accounts">Project accounts</h3><p>Cumulative amounts in whole USD</p></div>
+<a class="small" href="#worksheet">Go to entry</a>
+</div>
+<div id="table"></div>
+<div id="cards"></div>
+<div class="rules">
+<h4>How to check the request</h4>
+<ol>
+<li>Start at the <strong>$130,000 internal ceiling</strong>. Subtract local posted expenses, open reservations and pending additions. The result is headroom. Tentative returns free nothing.</li>
+<li>Compare each controller amount with local posted expense. Add the absolute differences. Any mismatch requires controller review first.</li>
+<li>With reconciled accounts, hold for funding if the full request exceeds headroom. Otherwise forward for consideration. No funds are committed.</li>
+</ol>
+</div>
+<details id="news" open>
+<summary id="newTitle">New records</summary>
+<p class="small">These records are already reflected where applicable. Do not add them to the balances again. Count each event once, using its effective day and receipt day.</p>
+<ul id="events"></ul>
+</details>
+<details id="sourceDetail">
+<summary>Check how each account was built</summary>
+<p class="small">Posted equals invoices less credits. Open equals opening reservation plus final additions less final releases and invoices. A credit does not reopen an order. Final changes replace estimates.</p>
+<div id="lines"></div>
+</details>
+</section>
+<section class="panel entry" aria-labelledby="worksheet">
+<h3 id="worksheet" tabindex="-1">Your recommendation</h3>
+<p id="guide" class="small">Whole dollars only, including zero. Commas are optional. Enter calculations only. No personal information.</p>
+<details id="reference">
+<summary>Keep account figures beside the form</summary>
+<p class="small">Read each line in B, C, E, G order. For differences, compare the first two lines project by project.</p>
+<div id="quick"></div>
+</details>
+<form autocomplete="off" id="work" novalidate>
+<div id="fields" class="fields"></div>
+<div class="arithmetic">
+<p class="small">Headroom from your first three entries</p>
+<p id="estimate">Enter posted, open and pending.</p>
+<button class="minor" id="copy" type="button" disabled>Use this subtotal</button>
+</div>
+<div id="answerField"></div>
+<fieldset aria-describedby="problem">
+<legend>What should happen to the $2,500 request?</legend>
+<label class="choice"><input type="radio" name="route" value="forward">Forward for a separate decision</label>
+<label class="choice"><input type="radio" name="route" value="review">Hold for controller review</label>
+<label class="choice"><input type="radio" name="route" value="funds">Hold for funding or repricing</label>
+</fieldset>
+<p id="problem" class="error" role="alert" hidden></p>
+<button type="submit" id="check" class="primary">Check recommendation</button>
+</form>
+</section>
+</div>
+<section id="review" hidden aria-labelledby="feedback">
+<div class="columns">
+<section class="panel feedback">
+<p class="eyebrow" id="attemptNo"></p>
+<h3 id="feedback" tabindex="-1"></h3>
+<p id="verdict"></p>
+<p id="why"></p>
+<div id="corrections"></div>
+<div id="history"></div>
+<button class="minor" type="button" id="retry">Try again with a blank form</button>
+</section>
+<section class="panel experiment" aria-labelledby="trial">
+<p class="eyebrow">Change one assumption</p>
+<h3 id="trial">Test a different request</h3>
+<p class="small">Use the same verified accounts. This comparison leaves your checked $2,500 answer intact.</p>
+<label for="size">Request in USD · $1 to $130,000</label>
+<input id="size" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="12" aria-describedby="sizeError">
+<p id="sizeError" class="error" role="alert" hidden></p>
+<div class="presets">
+<button type="button" class="minor" id="limit">At headroom</button>
+<button type="button" class="minor" id="over">$1 above</button>
+<button type="button" class="minor" id="original">Original</button>
+</div>
+<div id="compare" role="status" aria-atomic="true"></div>
+</section>
+</div>
+<div class="nextline">
+<p class="small" id="nextHint"></p>
+<button id="next" class="primary" type="button">Next report</button>
+</div>
+</section>
+<section id="recap" class="panel" hidden>
+<h3 id="summary" tabindex="-1">Defend the four decisions</h3>
+<p>Each row preserves your first check. Later edits and request tests do not replace it.</p>
+<div id="choices"></div>
+<p class="callout" id="defense"></p>
+<p>Explain the offsetting project differences. Then defend the first quarter close using only documents received by day 90. What changed by day 96?</p>
+</section>
+</div>
+<footer><strong>Private teaching case · Fictional records</strong><br>No live grants, spend authority or personal data. No network or saved attempt history. Evidence comes from the four frozen RA-02 research office reports.</footer>
+</main>
+<script>"use strict";
+(() => {
+const data = {"limit":130000,"quote":2500,"stages":[{"answer":{"gap":0,"headroom":1200,"open":57000,"pending":1800,"posted":70000,"route":"funds"},"lines":[{"credits":0,"difference":0,"expansions":0,"exposure":35000,"id":"B","invoice_total":28800,"note":"Account export","open":6200,"opening":35000,"pending_add":0,"pending_return":0,"posted":28800,"releases":0,"statement":28800},{"credits":0,"difference":0,"expansions":0,"exposure":33000,"id":"C","invoice_total":21000,"note":"Account export","open":12000,"opening":33000,"pending_add":1800,"pending_return":0,"posted":21000,"releases":0,"statement":21000},{"credits":0,"difference":0,"expansions":0,"exposure":39000,"id":"E","invoice_total":3200,"note":"Account export","open":35800,"opening":39000,"pending_add":0,"pending_return":0,"posted":3200,"releases":0,"statement":3200},{"credits":0,"difference":0,"expansions":0,"exposure":20000,"id":"G","invoice_total":17000,"note":"Account export","open":3000,"opening":20000,"pending_add":0,"pending_return":2700,"posted":17000,"releases":0,"statement":17000}],"news":[{"dollars":"28800","effective":"12","event":"B01","feed":"F01","id":"B","kind":"invoice","received":"13","ref":"","source_note":"Startup configuration"},{"dollars":"17000","effective":"19","event":"G01","feed":"F02","id":"G","kind":"invoice","received":"19","ref":"","source_note":"Survey setup"},{"dollars":"21000","effective":"44","event":"C01","feed":"F03","id":"C","kind":"invoice","received":"46","ref":"","source_note":"Interface preparation"},{"dollars":"3200","effective":"65","event":"E01","feed":"F04","id":"E","kind":"invoice","received":"67","ref":"","source_note":"Activation"},{"dollars":"1800","effective":"68","event":"C02","feed":"F05","id":"C","kind":"estimate_add","received":"68","ref":"","source_note":"Conversion quote under review"},{"dollars":"2700","effective":"69","event":"G02","feed":"F06","id":"G","kind":"estimate_release","received":"70","ref":"","source_note":"Draft order close"}],"received":71,"report":71},{"answer":{"gap":2800,"headroom":4100,"open":39600,"pending":0,"posted":86300,"route":"review"},"lines":[{"credits":0,"difference":1400,"expansions":0,"exposure":35000,"id":"B","invoice_total":28800,"note":"Includes posting tagged C04","open":6200,"opening":35000,"pending_add":0,"pending_return":0,"posted":28800,"releases":0,"statement":30200},{"credits":0,"difference":-1400,"expansions":1600,"exposure":34600,"id":"C","invoice_total":22400,"note":"No additional entries","open":12200,"opening":33000,"pending_add":0,"pending_return":0,"posted":22400,"releases":0,"statement":21000},{"credits":0,"difference":0,"expansions":0,"exposure":39000,"id":"E","invoice_total":18100,"note":"Account export","open":20900,"opening":39000,"pending_add":0,"pending_return":0,"posted":18100,"releases":0,"statement":18100},{"credits":0,"difference":0,"expansions":0,"exposure":17300,"id":"G","invoice_total":17000,"note":"Account export","open":300,"opening":20000,"pending_add":0,"pending_return":0,"posted":17000,"releases":2700,"statement":17000}],"news":[{"dollars":"2700","effective":"70","event":"G03","feed":"F07","id":"G","kind":"release","received":"75","ref":"G02","source_note":"Final order close"},{"dollars":"14900","effective":"72","event":"E02","feed":"F08","id":"E","kind":"invoice","received":"76","ref":"","source_note":"Installation"},{"dollars":"1600","effective":"73","event":"C03","feed":"F09","id":"C","kind":"expand","received":"77","ref":"C02","source_note":"Final conversion price"},{"dollars":"1400","effective":"79","event":"C04","feed":"F10","id":"C","kind":"invoice","received":"80","ref":"","source_note":"Conversion work on C"},{"dollars":"1400","effective":"79","event":"C04","feed":"F11","id":"C","kind":"invoice","received":"80","ref":"","source_note":"Conversion work on C"}],"received":81,"report":81},{"answer":{"gap":0,"headroom":2900,"open":24400,"pending":2100,"posted":100600,"route":"forward"},"lines":[{"credits":900,"difference":0,"expansions":0,"exposure":34100,"id":"B","invoice_total":33600,"note":"Tag C04 moved to C","open":1400,"opening":35000,"pending_add":0,"pending_return":0,"posted":32700,"releases":0,"statement":32700},{"credits":0,"difference":0,"expansions":1600,"exposure":34600,"id":"C","invoice_total":32800,"note":"Includes posting tagged C04","open":1800,"opening":33000,"pending_add":0,"pending_return":0,"posted":32800,"releases":0,"statement":32800},{"credits":0,"difference":0,"expansions":0,"exposure":39000,"id":"E","invoice_total":18100,"note":"Account export","open":20900,"opening":39000,"pending_add":2100,"pending_return":0,"posted":18100,"releases":0,"statement":18100},{"credits":0,"difference":0,"expansions":0,"exposure":17300,"id":"G","invoice_total":17000,"note":"Account export","open":300,"opening":20000,"pending_add":0,"pending_return":0,"posted":17000,"releases":2700,"statement":17000}],"news":[{"dollars":"4800","effective":"83","event":"B03","feed":"F12","id":"B","kind":"invoice","received":"85","ref":"","source_note":"Final configuration"},{"dollars":"2100","effective":"84","event":"E03","feed":"F13","id":"E","kind":"estimate_add","received":"86","ref":"","source_note":"Vendor change estimate"},{"dollars":"900","effective":"82","event":"B02","feed":"F14","id":"B","kind":"credit","received":"89","ref":"B01","source_note":"Partial price adjustment"},{"dollars":"10400","effective":"88","event":"C05","feed":"F15","id":"C","kind":"invoice","received":"90","ref":"","source_note":"Testing documentation"}],"received":90,"report":90},{"answer":{"gap":0,"headroom":1200,"open":11800,"pending":0,"posted":117000,"route":"funds"},"lines":[{"credits":900,"difference":0,"expansions":0,"exposure":34100,"id":"B","invoice_total":33600,"note":"Reissued period statement","open":1400,"opening":35000,"pending_add":0,"pending_return":0,"posted":32700,"releases":0,"statement":32700},{"credits":0,"difference":0,"expansions":1600,"exposure":34600,"id":"C","invoice_total":32800,"note":"Reissued period statement","open":1800,"opening":33000,"pending_add":0,"pending_return":0,"posted":32800,"releases":0,"statement":32800},{"credits":0,"difference":0,"expansions":3800,"exposure":42800,"id":"E","invoice_total":34500,"note":"Reissued period statement","open":8300,"opening":39000,"pending_add":0,"pending_return":0,"posted":34500,"releases":0,"statement":34500},{"credits":0,"difference":0,"expansions":0,"exposure":17300,"id":"G","invoice_total":17000,"note":"Reissued period statement","open":300,"opening":20000,"pending_add":0,"pending_return":0,"posted":17000,"releases":2700,"statement":17000}],"news":[{"dollars":"16400","effective":"89","event":"E05","feed":"F16","id":"E","kind":"invoice","received":"93","ref":"","source_note":"Configuration support"},{"dollars":"3800","effective":"88","event":"E04","feed":"F17","id":"E","kind":"expand","received":"94","ref":"E03","source_note":"Final change including access setup"},{"dollars":"1800","effective":"92","event":"B04","feed":"F18","id":"B","kind":"credit","received":"95","ref":"B03","source_note":"Next period adjustment"}],"received":96,"report":90}]};
+const get = id => document.getElementById(id);
+const fmt = new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});
+const money = n => fmt.format(n);
+const fieldNames = {
+  posted:"Local posted", open:"Open reservations", pending:"Pending additions",
+  gap:"Absolute differences", headroom:"Your headroom"
+};
+const titles = ["First review","Second review","Quarter close","Revised close"];
+const descriptions = [
+  "Four grants have started. A proposed release still awaits its final document. Use only evidence received by today.",
+  "The controller has issued another cumulative statement. Compare project by project and check for repeated records.",
+  "Use the information available at the end of day 90. A vendor estimate is still open. Consider what price would change your answer.",
+  "Keep day 90 as the period end. Rebuild that same close with documents received through day 96. Your earlier recommendation stays on record."
+];
+const explanations = [
+  "C02 protects $1,800. G02 is only a proposed $2,700 release. Using it now would exaggerate the available balance.",
+  "The controller shows $1,400 too much on B and $1,400 too little on C. Those differences cancel in the total. F10 and F11 carry the same C04 invoice. Ask for a corrected statement before referral.",
+  "The new statement puts C04 on C. The B02 credit frees $900. E03 is a $2,100 estimate. Above a final E price of $2,500 the original request would no longer fit.",
+  "E04 replaces $2,100 with $3,800 for the prior period. E05 moves $16,400 from open to posted. B04 belongs to day 92, outside the quarter. Escalate any shortfall on an already binding commitment."
+];
+const routes = {review:"Hold for controller review",funds:"Hold for funding or repricing",forward:"Forward for a separate decision"};
+const kinds = {estimate_add:"Pending addition",estimate_release:"Tentative return",invoice:"Invoice",
+  credit:"Credit",expand:"Final addition",release:"Final release"};
+const columns = {posted:"Local posted",statement:"Controller posted",open:"Open reservations",
+  pending_add:"Pending additions",pending_return:"Tentative returns"};
+function element(tag,text,style) {
+  const x=document.createElement(tag);
+  if(text!==undefined)x.textContent=text;
+  if(style)x.className=style;
+  return x;
+}
+function set(id,text){get(id).textContent=text}
+function focusAt(id) {
+  const target=get(id);
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:"start"});
+}
+function route(answer,amount){
+  return answer.gap ? "review" : (amount>answer.headroom ? "funds" : "forward");
+}
+function calculate(stage){
+  const a={posted:0,open:0,pending:0,gap:0};
+  if(stage.lines.map(x=>x.id).join("")!=="BCEG")throw Error("Incomplete accounts");
+  for(const r of stage.lines){
+    const posted=r.invoice_total-r.credits;
+    const left=r.opening+r.expansions-r.releases-r.invoice_total;
+    if(posted!==r.posted || left!==r.open || posted+left!==r.exposure ||
+       r.statement-posted!==r.difference)throw Error("Account mismatch");
+    a.posted+=posted;
+    a.open+=left;
+    a.pending+=r.pending_add;
+    a.gap+=Math.abs(r.statement-posted);
+  }
+  a.headroom=data.limit-a.posted-a.open-a.pending;
+  a.route=route(a,data.quote);
+  if(!Object.keys(a).every(k=>a[k]===stage.answer[k]))throw Error("Frozen totals differ");
+  return a;
+}
+let solutions;
+try {
+  if(data.stages.length!==4 || data.limit!==130000 || data.quote!==2500)throw Error("Case mismatch");
+  solutions=data.stages.map(calculate);
+}catch(e){get("fatal").hidden=false;return}
+const initial = () => data.stages.map(()=>({attempts:[],draft:{},request:String(data.quote)}));
+let memory=initial(), current=0;
+const numeric=Object.keys(fieldNames);
+function parseMoney(value,minimum,maximum){
+  const raw=value.trim();
+  if(!/^-?\$?(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(raw))return null;
+  if(minimum>=0&&raw.startsWith("-"))return null;
+  const n=Number(raw.replace(/[$,]/g,""));
+  return Number.isSafeInteger(n)&&n>=minimum&&n<=maximum?n:null;
+}
+function readValue(name){
+  return parseMoney(get(name).value,name==="headroom"?-2*data.limit:0,
+                    name==="gap"?2*data.limit:data.limit);
+}
+function updateSubtotal() {
+  const parts=["posted","open","pending"].map(readValue);
+  const ready=!parts.includes(null);
+  const estimate=ready ? data.limit-parts[0]-parts[1]-parts[2] : null;
+  set("estimate",ready ? [data.limit,...parts].map(money).join(" − ")+" = "+money(estimate)
+                        : "Enter posted, open and pending.");
+  get("copy").disabled=!ready;
+  return estimate;
+}
+function clearProblem(){
+  get("problem").hidden=true;
+  set("problem","");
+  get("work").querySelectorAll("[aria-invalid]").forEach(x=>x.removeAttribute("aria-invalid"));
+}
+function collect(){
+  const draft={};
+  numeric.forEach(k=>draft[k]=get(k).value);
+  draft.route=get("work").elements.route.value;
+  memory[current].draft=draft;
+  memory[current].request=get("size").value;
+}
+function populate(){
+  const record=memory[current];
+  for(const k of numeric)get(k).value=record.draft[k]||"";
+  get("work").elements.route.forEach(r=>r.checked=r.value===record.draft.route);
+  get("size").value=record.request;
+  updateSubtotal();
+  clearProblem();
+}
+function fail(input,reason){
+  set("problem",reason);
+  get("problem").hidden=false;
+  input.setAttribute("aria-invalid","true");
+  input.focus();
+}
+function steps(){
+  const nav=get("steps");
+  nav.replaceChildren();
+  titles.forEach((label,i)=>{
+    const lock=i!==0&&!memory[i-1].attempts.length;
+    const b=element("button");
+    b.type="button";
+    b.id="step"+i;
+    b.disabled=lock;
+    const number=element("b",String(i+1));
+    const status=lock?"Locked":memory[i].attempts.length?"Checked":i===current?"In progress":"Available";
+    const body=element("span",label);
+    body.append(element("small",status));
+    b.append(number,body);
+    if(i===current)b.setAttribute("aria-current","step");
+    b.addEventListener("click",()=>go(i));
+    nav.append(b);
+  });
+}
+function accounts(stage){
+  const table=element("table");
+  table.setAttribute("aria-label","Project balances in whole dollars");
+  const row=table.createTHead().insertRow();
+  for(const title of ["ID",...Object.values(columns)]){
+    const th=element("th",title); th.scope="col"; row.append(th);
+  }
+  const body=table.createTBody();
+  get("cards").replaceChildren();
+  get("lines").replaceChildren();
+  for(const line of stage.lines){
+    const tr=body.insertRow();
+    const id=element("th",line.id); id.scope="row"; tr.append(id);
+    const card=element("section",undefined,"account");
+    const dl=element("dl");
+    card.append(element("h4","Project "+line.id),dl);
+    for(const [field,label] of Object.entries(columns)){
+      tr.insertCell().textContent=money(line[field]);
+      const group=element("div");
+      group.append(element("dt",label),element("dd",money(line[field])));
+      dl.append(group);
+    }
+    get("cards").append(card);
+    const trace=element("section",undefined,"line");
+    trace.append(element("h4","Project "+line.id),
+      element("p","Opening "+money(line.opening)+" · Invoices "+money(line.invoice_total)+
+              " · Credits "+money(line.credits)+" · Additions "+money(line.expansions)+
+              " · Returns "+money(line.releases)),
+      element("p","Controller note — "+line.note+".","small"));
+    get("lines").append(trace);
+  }
+  get("table").replaceChildren(table);
+  get("quick").replaceChildren();
+  for(const [name, title] of Object.entries(columns)){
+    const row=element("p");
+    row.append(element("strong",title),element("br"),
+               document.createTextNode(stage.lines.map(r=>money(r[name])).join(" · ")));
+    get("quick").append(row);
+  }
+  set("newTitle","New records ("+stage.news.length+")");
+  get("events").replaceChildren();
+  for(const r of stage.news){
+    const line=element("li"), heading=element("div",undefined,"rowtop"), dates=element("div",undefined,"datepair");
+    heading.append(element("span",r.feed+" · "+r.event+" · "+kinds[r.kind]),
+                   element("span",money(Number(r.dollars))));
+    dates.append(element("span","Effective day "+r.effective,"cut"),
+                 element("span","Received day "+r.received,"received"));
+    line.append(heading,element("p",r.source_note+(r.ref?" · Refers to "+r.ref:"")),dates);
+    get("events").append(line);
+  }
+}
+function trial(){
+  const amount=parseMoney(get("size").value,1,data.limit);
+  const box=get("compare");
+  box.replaceChildren();
+  box.className="";
+  get("sizeError").hidden=amount!==null;
+  get("size").setAttribute("aria-invalid",String(amount===null));
+  if(amount===null){
+    set("sizeError","Enter a whole dollar amount from $1 to $130,000.");
+    return;
+  }
+  const a=solutions[current], action=route(a,amount), left=a.headroom-amount;
+  const explanation=a.gap ? "A project discrepancy blocks referral at every request size."
+    : "The referral limit is "+money(a.headroom)+". One dollar more requires a funding hold.";
+  box.className=action==="forward"?"pass":"hold";
+  box.append(element("strong",routes[action]),element("p",money(a.headroom)+" − "+money(amount)+" = "+
+             money(left)+(left<0?" · Shortfall":" · Remaining")),element("p",explanation));
+}
+function attemptText(attempt){
+  return "Posted "+money(attempt.posted)+" · Open "+money(attempt.open)+" · Pending "+
+    money(attempt.pending)+" · Differences "+money(attempt.gap)+" · Headroom "+
+    money(attempt.headroom)+". "+routes[attempt.route]+".";
+}
+function feedback(){
+  const history=memory[current].attempts;
+  get("review").hidden=!history.length;
+  if(!history.length){
+    for(const id of ["history","corrections","compare","attemptNo","feedback","why","verdict"])get(id).replaceChildren();
+    return;
+  }
+  const a=solutions[current], last=history[history.length-1];
+  const amountMatches=numeric.filter(k=>last[k]===a[k]).length;
+  set("attemptNo","Report "+(current+1)+" · Last checked attempt "+history.length);
+  set("feedback",last.route===a.route?"Recommendation matches":"Reconsider your recommendation");
+  set("verdict",routes[a.route]+". "+money(a.headroom)+" available before the request. "+
+    money(Math.abs(a.headroom-data.quote))+(a.headroom<data.quote?" short.":" remaining."));
+  set("why",explanations[current]);
+  const rows=get("corrections");
+  rows.replaceChildren(element("strong",amountMatches+" of 5 calculations match"));
+  for(const key of numeric){
+    const ok=last[key]===a[key];
+    rows.append(element("p",fieldNames[key]+" · "+(ok?"Matches "+money(a[key]):
+                "Entered "+money(last[key])+" · Expected "+money(a[key])),ok?"pass":"hold"));
+  }
+  const old=get("history");
+  old.replaceChildren(element("h4","Your first check"),element("p",attemptText(history[0])));
+  if(history.length>1)old.append(element("h4","Your last check"),element("p",attemptText(last)));
+  set("next",current===3?"Compare four decisions":"Next report →");
+  set("nextHint",current===3?"Your first choices remain available for review.":
+    "Your first check stays on this page when you move ahead.");
+  trial();
+}
+function recap(){
+  const section=get("recap");
+  section.hidden=current!==3||!memory.every(x=>x.attempts.length);
+  get("choices").replaceChildren();
+  set("defense","");
+  if(section.hidden)return;
+  memory.forEach((m,i)=>{
+    const first=m.attempts[0], ref=solutions[i], view=data.stages[i];
+    const ok=first.route===ref.route && numeric.every(k=>first[k]===ref[k]);
+    const item=element("section",undefined,"reviewLine "+(ok?"pass":"hold"));
+    item.append(element("h4",titles[i]),element("p","Period "+view.report+" · Known "+view.received),
+      element("p","First answer · "+money(first.headroom)+" · "+routes[first.route]),
+      element("p","Verified · "+money(ref.headroom)+" · "+routes[ref.route]),
+      element("strong",ok?"All checks match":"Review your first check"));
+    get("choices").append(item);
+  });
+  set("defense","The same period changes from "+money(solutions[2].headroom-data.quote)+
+    " remaining to a "+money(data.quote-solutions[3].headroom)+
+    " shortfall if the request had become binding. No actual commitment was made.");
+}
+function display(){
+  const s=data.stages[current];
+  set("report",titles[current]);
+  set("round","Report "+(current+1)+" of 4");
+  set("period","Day "+s.report);
+  set("known","Day "+s.received);
+  set("lead",descriptions[current]);
+  get("prior").hidden=!current;
+  if(current){
+    const prior=memory[current-1].attempts[0], prev=data.stages[current-1];
+    set("prior","Your first check with records through day "+prev.received+" · "+
+      money(prior.headroom)+" headroom · "+routes[prior.route]+".");
+  }else set("prior","");
+  steps();
+  accounts(s);
+  get("news").open=true;
+  get("sourceDetail").open=false;
+  get("reference").open=false;
+  populate();
+  feedback();
+  recap();
+}
+function go(i){
+  if(i<0||i>3||(i&&!memory[i-1].attempts.length))return;
+  collect();
+  current=i;
+  display();
+  focusAt("report");
+}
+function check(event){
+  event.preventDefault();
+  clearProblem();
+  const response={};
+  for(const k of numeric){
+    const v=readValue(k);
+    if(v===null){
+      const limits=k==="gap"?"0 to 260,000":k==="headroom"?"−260,000 to 130,000":"0 to 130,000";
+      return fail(get(k),"Check "+fieldNames[k].toLowerCase()+". Enter whole dollars from "+limits+".");
+    }
+    response[k]=v;
+  }
+  response.route=get("work").elements.route.value;
+  if(!Object.hasOwn(routes,response.route))return fail(get("work").elements.route[0],"Choose one recommendation.");
+  collect();
+  memory[current].attempts.push(Object.freeze(response));
+  steps();
+  feedback();
+  recap();
+  focusAt("feedback");
+}
+function restartPrompt(show){
+  get("confirm").hidden=!show;
+  get("restart").setAttribute("aria-expanded",String(show));
+}
+function reset(){
+  memory=initial();
+  current=0;
+  restartPrompt(false);
+  display();
+}
+for(const k of numeric){
+  const container=element("div"), input=element("input");
+  input.type="text";
+  input.id=k;
+  input.maxLength=12;
+  input.autocomplete="off";
+  input.spellcheck=false;
+  input.inputMode=k==="headroom"?"text":"numeric";
+  input.setAttribute("aria-describedby","guide problem");
+  const label=element("label",fieldNames[k]); label.htmlFor=k;
+  container.append(label,input);
+  get(k==="headroom"?"answerField":"fields").append(container);
+}
+get("work").addEventListener("submit",check);
+get("work").addEventListener("input",()=>{clearProblem();updateSubtotal()});
+get("copy").addEventListener("click",()=>{
+  const total=updateSubtotal();
+  if(total!==null){get("headroom").value=String(total);clearProblem();get("headroom").focus()}
+});
+get("size").addEventListener("input",trial);
+for(const [id,delta] of [["limit",0],["over",1],["original",null]]){
+  get(id).addEventListener("click",()=>{
+    get("size").value=String(delta===null?data.quote:solutions[current].headroom+delta);
+    trial();
+  });
+}
+get("retry").addEventListener("click",()=>{
+  memory[current].draft={};
+  memory[current].request=get("size").value;
+  populate();
+  focusAt("posted");
+});
+get("next").addEventListener("click",()=>current<3?go(current+1):focusAt("summary"));
+get("restart").addEventListener("click",()=>{restartPrompt(true);get("keep").focus()});
+get("keep").addEventListener("click",()=>{restartPrompt(false);get("restart").focus()});
+get("clear").addEventListener("click",()=>{reset();focusAt("report")});
+window.addEventListener("pagehide",reset);
+window.addEventListener("pageshow",event=>{if(event.persisted)reset()});
+reset();
+get("app").hidden=false;
+})();
+</script>
+</body>
+</html>

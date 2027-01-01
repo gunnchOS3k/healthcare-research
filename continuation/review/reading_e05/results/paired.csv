@@ -1,0 +1,5 @@
+verifiers,notice_min,pairs,initial_timely,delayed_timely,gains,losses,changed_cleared,stale_cleared,exceptions_differ,extra_work_start_now,extra_work_delayed
+1,4,24,21,0,0,21,3,1,0,12,96
+1,8,24,21,0,0,21,3,1,0,12,192
+2,4,24,13,24,11,0,11,3,0,44,0
+2,8,24,13,24,11,0,11,3,0,44,0

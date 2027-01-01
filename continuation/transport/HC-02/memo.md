@@ -1,0 +1,1 @@
+After 30 minutes offline, rate 20 clears midday in 30 minutes. Shift change needs 70 minutes with a five-item restart penalty. A temporary waiver saves one block in this model. Verify correction quality, queue age and coverage for other duties before treating a faster pace as feasible.

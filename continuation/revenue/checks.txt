@@ -1,0 +1,10 @@
+test_contracts (test_revenue.Audit.test_contracts) ... ok
+test_denials (test_revenue.Audit.test_denials) ... ok
+test_gain (test_revenue.Audit.test_gain) ... ok
+test_replay (test_revenue.Audit.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.030s
+
+OK
+exit 0

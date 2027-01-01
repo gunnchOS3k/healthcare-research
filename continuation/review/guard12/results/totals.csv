@@ -1,0 +1,6 @@
+series,cases,prior_gap,d1_gap,guard_gap,matches,source_differences,holds
+original,51,0,0,0,8,6,37
+extended,30,13,0,0,4,0,26
+additional,19,14,11,0,3,3,13
+lexical,2,2,2,0,0,0,2
+all,102,29,13,0,15,9,78

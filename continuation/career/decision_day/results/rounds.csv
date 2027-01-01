@@ -1,0 +1,5 @@
+opening_line,cart_min,P_due,price_usd,schedule,analyst_min,effective_line,intake,train_wait_min,train_expense_usd,train_advance,workforce_branch,proposal_net_usd,workforce_funded,approved,check_wait_min,check_expense_usd,check_advance,check_late,check_passed
+4403,30,15,16000,D@0 R@10,20,4506,relief,8.08398438,6165.84375000,4506,restart,-2800,0,1,6.39648438,6173.96875000,4506,0,1
+4787,30,15,16000,P@5,10,4787,cart,42.28906250,6380.06250000,4787,reuse,2800,1,2,39.60351562,6360.81250000,4787,0,1
+4787,35,15,16000,D@0,10,4787,relief,8.08398438,6165.84375000,4506,restart,-2800,0,1,6.39648438,6173.96875000,4506,0,1
+4787,35,20,16000,D@0 P@10,20,4787,relief,8.08398438,6165.84375000,4506,reuse,2800,1,2,6.39648438,6173.96875000,4506,0,1

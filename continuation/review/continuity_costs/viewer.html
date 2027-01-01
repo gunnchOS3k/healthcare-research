@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Service continuity • private planning desk</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f8f6f0;color:#183747;max-width:1070px;padding:clamp(14px,4vw,44px);font:17px/1.5 -apple-system,sans-serif;overflow-wrap:anywhere}
+header{border-top:5px solid #164e5d;padding-top:16px;letter-spacing:2px;font-size:.82rem;font-weight:bold}h1{font:normal clamp(2rem,6vw,3.3rem)/1.07 Georgia;margin:.65em 0}
+h2{font-size:1.1rem}button,select{font:inherit;color:#143b49;border:1px solid #65808a;padding:9px;border-radius:5px;max-width:100%;background:white}select{display:block;width:100%}
+button{background:#174d5c;color:white;cursor:pointer}a{color:#115d61;text-underline-offset:4px}nav,#controls,#totals{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+label{min-width:0;flex:1 1 130px;font-size:.94rem}nav label{flex-basis:250px}#controls{margin:24px 0}#totals div{padding:12px 16px;background:white;flex:1 1 150px;border-bottom:3px solid #9fc8bd}
+strong{display:block;font:2rem Georgia;color:#0a564e}article{background:#fff;border:1px solid #c4d1cd;border-radius:6px;padding:12px 18px}
+#records{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+p{max-width:76ch}.track{height:11px;background:#e9ede8;margin:6px 0 16px}.bar{height:100%;background:#127169}
+.small{font-size:.95rem;color:#3a5963}article h2{margin-top:0}footer{margin-top:28px;border-top:1px solid #9cb7b7;padding-top:14px}
+:focus-visible{outline:3px solid #a43e16;outline-offset:2px}@media print{article{break-inside:avoid}button,footer{display:none}}
+</style>
+<header>OPERATIONS &nbsp; / &nbsp; FICTIONAL CASES</header>
+<h1 id="title">Continuity planning</h1>
+<nav><label>Decision<select id="decision"></select></label><button id="reset">Worked setting</button><a id="csv" download>All settings ↓</a></nav>
+<p id="guide"></p><div id="controls"></div><div role="status" id="totals"></div>
+<p class="small" id="note"></p><div id="records"></div>
+<footer><a href="Practice.zip" download>Practice inputs</a> · <a href="learn.md">Reconstruction</a> · <a href="README.md">Study notes</a> · <a href="../../labs/index.html">Study room</a></footer>
+<script>
+const cases=DATA_HERE,$=id=>document.getElementById(id)
+function node(parent,tag,text){let e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+function option(p,v,t){let e=node(p,'option',t);e.value=v}
+let selected=[],state
+function update(){
+ let key=selected.map(e=>e.value).join('|'),r=state.data[key],area=$('records'),tot=$('totals')
+ area.replaceChildren();tot.replaceChildren()
+ if(!r){tot.textContent='This combination is unavailable. Return to the worked setting.';return}
+ for(let [name,value] of r.totals)node(node(tot,'div',name),'strong',value)
+ for(let [title,details,lines] of r.items){
+   let box=node(area,'article','');node(box,'h2',title)
+   for(let [label,num,max] of lines){
+      node(box,'div',label+' · '+num)
+      let t=node(box,'div','');t.className='track';let bar=node(t,'div','');bar.className='bar';bar.style.width=(100*num/max)+'%'
+   }
+   node(box,'div',details).className='small'
+ }
+}
+function open(){
+ state=cases[$('decision').value];$('title').textContent=state.title;$('note').textContent=state.note;$('guide').textContent=state.guide
+ $('csv').href='results/'+$('decision').value+'.csv'
+ $('controls').replaceChildren()
+ selected=state.controls.map(([title,choices],i)=>{
+  let s=node(node($('controls'),'label',title),'select','')
+  for(let x of choices)option(s,x,x)
+  s.value=state.start[i];s.onchange=update;return s
+ });update()
+}
+for(let [k,c] of Object.entries(cases))option($('decision'),k,k+' · '+c.short)
+$('decision').onchange=$('reset').onclick=open;open()
+</script></html>

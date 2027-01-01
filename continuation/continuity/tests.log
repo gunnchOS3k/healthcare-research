@@ -1,0 +1,9 @@
+test_clean (test_continuity.Drills.test_clean) ... ok
+test_reversal (test_continuity.Drills.test_reversal) ... ok
+test_skip (test_continuity.Drills.test_skip) ... ok
+test_timing (test_continuity.Drills.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK

@@ -1,0 +1,5 @@
+setting,blocked_bed_days,above_limit_bed_days,free_bed_days,requests,admitted,unplaced,gap_days,all_unplaced
+12-0,160,0,174,225,155,70,26,91
+12-6,180,0,167,225,149,76,26,97
+15-0,40,0,231,225,188,37,15,41
+15-6,90,2,211,225,172,53,17,57

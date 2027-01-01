@@ -1,0 +1,13 @@
+threshold,window_ms,representation,detected_codes,mixed,undetected_intended,max_correct_zero_idle,min_missed_zero_idle,best_total_errors,min_external_checks
+0.45,350,relative,11,3,3,64,56,56,173
+0.45,350,absolute_index,42,4,3,65,55,11,64
+0.45,500,relative,19,5,3,65,55,24,166
+0.45,500,absolute_index,60,4,3,90,30,10,34
+0.45,700,relative,19,5,3,65,55,24,166
+0.45,700,absolute_index,60,4,3,90,30,10,34
+0.75,350,relative,8,4,60,31,89,88,147
+0.75,350,absolute_index,42,3,60,34,86,68,37
+0.75,500,relative,15,6,60,33,87,77,144
+0.75,500,absolute_index,58,5,60,43,77,67,28
+0.75,700,relative,18,5,60,34,86,76,106
+0.75,700,absolute_index,61,3,60,45,75,65,21

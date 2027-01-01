@@ -1,0 +1,5 @@
+site,slot,revision,action
+A,09,1,R
+B,09,1,R
+A,10,1,R
+A,09,2,C

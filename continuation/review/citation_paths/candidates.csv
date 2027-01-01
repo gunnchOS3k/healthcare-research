@@ -1,0 +1,51 @@
+candidate,seed,distance,seed_signal,distinct_med,unresolved,separate_search,to_read,priority,correction_checks,assessment,status
+A01,42460593,near,no flag found here,0,0,1,3,41637066 42069545 42528795,0,inspect title and methods,hold
+A02,18387699,adjacent,no flag found here,139,0,0,6,16460378 17228213 17391809 24912662 27704323 31817530,1,inspect title and methods,hold
+A03,38856785,distant,no flag found here,22,0,0,1,26242590,0,inspect title and methods,hold
+A04,43192180,adjacent,no flag found here,0,0,1,3,42132119 42877076 42978658,0,inspect title and methods,hold
+A05,38265848,adjacent,no flag found here,29,0,0,3,18091445 24623194 26473506,0,inspect title and methods,hold
+A06,43202030,near,no flag found here,60,0,0,3,40338636 41955240 42732411,0,inspect title and methods,hold
+A07,42131597,distant,no flag found here,32,0,0,2,36901496 37417598,0,inspect title and methods,hold
+B01,42074830,adjacent,no flag found here,23,0,0,3,35813536 40088311 41729926,0,inspect title and methods,hold
+B02,43016812,near,no flag found here,33,0,0,3,35103230 38153779 42208539,0,inspect title and methods,hold
+B03,41915671,near,no flag found here,43,0,0,3,31632685 37819273 38475061,0,inspect title and methods,hold
+B04,42906928,adjacent,no flag found here,0,0,1,3,42878516 42880210 43001826,0,inspect title and methods,hold
+B05,42987178,adjacent,no flag found here,0,0,1,0,,0,broaden or inspect misses,hold
+C01,41492532,adjacent,no flag found here,4,0,1,3,38083286 40363379 42627849,0,inspect title and methods,hold
+C02,42829400,distant,no flag found here,33,0,1,3,41668775 42387488 42817567,0,inspect title and methods,hold
+C03,36264782,distant,no flag found here,58,0,0,6,29795772 33024831 34263711 39109662 41269857 42341326,0,inspect title and methods,hold
+C04,43233514,adjacent,no flag found here,0,0,1,0,,0,broaden or inspect misses,hold
+C05,42978333,adjacent,no flag found here,34,47,0,3,15857898 29320232 36245349,0,inspect title and methods,hold
+D01,34125071,near,no flag found here,45,0,0,5,32639914 32744601 38180762 40315438 40700972,0,inspect title and methods,hold
+D02,41048154,near,no flag found here,40,0,0,3,27859257 37498602 39584208,0,inspect title and methods,hold
+D03,39584574,near,no flag found here,23,0,0,4,34106079 35646379 38236625 42508000,0,inspect title and methods,hold
+D04,42751138,adjacent,no flag found here,14,0,0,4,33106751 34991540 40799256 42924092,0,inspect title and methods,hold
+E01,42828042,distant,no flag found here,132,0,0,3,38890529 40594214 40665167,0,inspect title and methods,hold
+E02,29558433,near,no flag found here,49,0,1,1,28368837,0,inspect title and methods,hold
+E03,31108511,unavailable,other version or comment link,28,0,0,2,31108509 33798406,0,inspect title and methods,hold
+E04,41797528,near,no flag found here,13,72,0,1,34435965,0,inspect title and methods,hold
+E05,41135583,near,no flag found here,45,0,0,3,37406674 39164867 39394125,0,inspect title and methods,hold
+F01,42766331,adjacent,no flag found here,12,0,0,2,29331656 35255894,0,inspect title and methods,hold
+F02,42456601,near,no flag found here,27,9,0,3,39969880 40314951 41100159,0,inspect title and methods,hold
+F03,42175282,distant,no flag found here,0,0,1,3,24200753 30623778 40380535,0,inspect title and methods,hold
+F04,40369547,adjacent,no flag found here,19,0,0,1,35288697,0,inspect title and methods,hold
+G01,41570085,adjacent,no flag found here,0,0,1,3,42241002 42339634 42856770,0,inspect title and methods,hold
+G02,31017064,near,no flag found here,28,28,0,4,17186773 19789019 22698645 33325325,0,inspect title and methods,hold
+G03,30441246,near,no flag found here,3,12,1,0,,0,broaden or inspect misses,hold
+G04,34460182,near,no flag found here,1,0,1,3,40828114 40895647 42227016,0,inspect title and methods,hold
+G05,35340826,near,no flag found here,15,0,0,3,36532864 39890977 39935008,0,inspect title and methods,hold
+G06,40200466,adjacent,no flag found here,0,0,1,3,33732912 37750687 39385184,0,inspect title and methods,hold
+G07,42374561,adjacent,no flag found here,27,0,0,3,32293425 39548662 41104811,0,inspect title and methods,hold
+G08,42644762,near,no flag found here,20,1,0,3,32129530 32739670 35855092,0,inspect title and methods,hold
+G09,41528769,near,no flag found here,37,0,0,3,28543829 34167375 36650529,0,inspect title and methods,hold
+G10,42153367,near,no flag found here,39,20,0,3,27334386 32093761 34711356,0,inspect title and methods,hold
+G11,42891126,adjacent,no flag found here,38,0,0,3,40413038 41682150 41713854,1,inspect title and methods,hold
+G12,26639709,distant,no flag found here,0,2,1,3,37353055 42207662 42512695,0,inspect title and methods,hold
+G13,40959662,near,no flag found here,14,0,0,3,23942924 27006354 32936710,0,inspect title and methods,hold
+G14,35617593,near,no flag found here,90,7,0,6,15647669 18157000 22854376 37643236 41839363 41935316,1,inspect title and methods,hold
+G15,42684304,near,no flag found here,28,0,0,3,21262921 27314262 36451262,0,inspect title and methods,hold
+G16,42712035,adjacent,no flag found here,36,5,0,3,32936584 35648257 42703270,0,inspect title and methods,hold
+G17,40636942,distant,no flag found here,67,0,0,4,35036823 38968472 38981819 42840802,0,inspect title and methods,hold
+G18,41477957,distant,no flag found here,7,3,1,3,41716645 41781036 42082412,1,inspect title and methods,hold
+G19,42995698,near,no flag found here,39,0,0,3,39657021 39969880 42213439,0,inspect title and methods,hold
+G20,15774236,exclude,no flag found here,18,0,1,1,41134558,0,inspect title and methods,hold

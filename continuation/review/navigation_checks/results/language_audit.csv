@@ -1,0 +1,1081 @@
+language,repair,contacts,policy,step,gap,session,status
+english,Original,0,single,1,0,0,local
+english,Original,0,single,2,0,0,local
+english,Original,0,single,3,0,0,local
+english,Original,0,single,4,0,0,local
+english,Original,0,single,5,0,0,local
+english,Original,0,run,1,0,0,local
+english,Original,0,run,2,0,0,local
+english,Original,0,run,3,0,0,local
+english,Original,0,run,4,0,0,local
+english,Original,0,run,5,0,0,local
+english,Original,0,bridge,1,0,0,local
+english,Original,0,bridge,2,0,0,local
+english,Original,0,bridge,3,0,0,local
+english,Original,0,bridge,4,0,0,local
+english,Original,0,bridge,5,0,0,local
+english,Original,1,single,1,0,0,local
+english,Original,1,single,2,0,0,local
+english,Original,1,single,3,0,0,local
+english,Original,1,single,4,0,0,local
+english,Original,1,single,5,0,0,local
+english,Original,1,run,1,0,0,local
+english,Original,1,run,2,0,0,local
+english,Original,1,run,3,0,0,local
+english,Original,1,run,4,0,0,local
+english,Original,1,run,5,0,0,local
+english,Original,1,bridge,1,0,0,local
+english,Original,1,bridge,2,0,0,local
+english,Original,1,bridge,3,0,0,local
+english,Original,1,bridge,4,0,0,local
+english,Original,1,bridge,5,0,0,local
+english,Original,2,single,1,0,0,local
+english,Original,2,single,2,0,0,local
+english,Original,2,single,3,0,0,local
+english,Original,2,single,4,0,0,local
+english,Original,2,single,5,0,0,local
+english,Original,2,run,1,0,0,local
+english,Original,2,run,2,0,0,local
+english,Original,2,run,3,0,0,local
+english,Original,2,run,4,0,0,local
+english,Original,2,run,5,0,0,local
+english,Original,2,bridge,1,0,0,local
+english,Original,2,bridge,2,0,0,local
+english,Original,2,bridge,3,0,0,local
+english,Original,2,bridge,4,0,0,local
+english,Original,2,bridge,5,0,0,local
+english,Step 1,0,single,1,0,0,local
+english,Step 1,0,single,2,0,0,local
+english,Step 1,0,single,3,0,0,local
+english,Step 1,0,single,4,0,0,local
+english,Step 1,0,single,5,0,0,local
+english,Step 1,0,run,1,0,0,local
+english,Step 1,0,run,2,0,0,local
+english,Step 1,0,run,3,0,0,local
+english,Step 1,0,run,4,0,0,local
+english,Step 1,0,run,5,0,0,local
+english,Step 1,0,bridge,1,0,0,local
+english,Step 1,0,bridge,2,0,0,local
+english,Step 1,0,bridge,3,0,0,local
+english,Step 1,0,bridge,4,0,0,local
+english,Step 1,0,bridge,5,0,0,local
+english,Step 1,1,single,1,0,0,local
+english,Step 1,1,single,2,0,0,local
+english,Step 1,1,single,3,0,0,local
+english,Step 1,1,single,4,0,0,local
+english,Step 1,1,single,5,0,0,local
+english,Step 1,1,run,1,0,0,local
+english,Step 1,1,run,2,0,0,local
+english,Step 1,1,run,3,0,0,local
+english,Step 1,1,run,4,0,0,local
+english,Step 1,1,run,5,0,0,local
+english,Step 1,1,bridge,1,0,0,local
+english,Step 1,1,bridge,2,0,0,local
+english,Step 1,1,bridge,3,0,0,local
+english,Step 1,1,bridge,4,0,0,local
+english,Step 1,1,bridge,5,0,0,local
+english,Step 1,2,single,1,0,0,local
+english,Step 1,2,single,2,0,0,local
+english,Step 1,2,single,3,0,0,local
+english,Step 1,2,single,4,0,0,local
+english,Step 1,2,single,5,0,0,local
+english,Step 1,2,run,1,0,0,local
+english,Step 1,2,run,2,0,0,local
+english,Step 1,2,run,3,0,0,local
+english,Step 1,2,run,4,0,0,local
+english,Step 1,2,run,5,0,0,local
+english,Step 1,2,bridge,1,0,0,local
+english,Step 1,2,bridge,2,0,0,local
+english,Step 1,2,bridge,3,0,0,local
+english,Step 1,2,bridge,4,0,0,local
+english,Step 1,2,bridge,5,0,0,local
+english,Step 2,0,single,1,0,0,local
+english,Step 2,0,single,2,0,0,local
+english,Step 2,0,single,3,0,0,local
+english,Step 2,0,single,4,0,0,local
+english,Step 2,0,single,5,0,0,local
+english,Step 2,0,run,1,0,0,local
+english,Step 2,0,run,2,0,0,local
+english,Step 2,0,run,3,0,0,local
+english,Step 2,0,run,4,0,0,local
+english,Step 2,0,run,5,0,0,local
+english,Step 2,0,bridge,1,0,0,local
+english,Step 2,0,bridge,2,0,0,local
+english,Step 2,0,bridge,3,0,0,local
+english,Step 2,0,bridge,4,0,0,local
+english,Step 2,0,bridge,5,0,0,local
+english,Step 2,1,single,1,0,0,local
+english,Step 2,1,single,2,0,0,local
+english,Step 2,1,single,3,0,0,local
+english,Step 2,1,single,4,0,0,local
+english,Step 2,1,single,5,0,0,local
+english,Step 2,1,run,1,0,0,local
+english,Step 2,1,run,2,0,0,local
+english,Step 2,1,run,3,0,0,local
+english,Step 2,1,run,4,0,0,local
+english,Step 2,1,run,5,0,0,local
+english,Step 2,1,bridge,1,0,0,local
+english,Step 2,1,bridge,2,0,0,local
+english,Step 2,1,bridge,3,0,0,local
+english,Step 2,1,bridge,4,0,0,local
+english,Step 2,1,bridge,5,0,0,local
+english,Step 2,2,single,1,0,0,local
+english,Step 2,2,single,2,0,0,local
+english,Step 2,2,single,3,0,0,local
+english,Step 2,2,single,4,0,0,local
+english,Step 2,2,single,5,0,0,local
+english,Step 2,2,run,1,0,0,local
+english,Step 2,2,run,2,0,0,local
+english,Step 2,2,run,3,0,0,local
+english,Step 2,2,run,4,0,0,local
+english,Step 2,2,run,5,0,0,local
+english,Step 2,2,bridge,1,0,0,local
+english,Step 2,2,bridge,2,0,0,local
+english,Step 2,2,bridge,3,0,0,local
+english,Step 2,2,bridge,4,0,0,local
+english,Step 2,2,bridge,5,0,0,local
+english,Step 3,0,single,1,0,0,local
+english,Step 3,0,single,2,0,0,local
+english,Step 3,0,single,3,0,0,local
+english,Step 3,0,single,4,0,0,local
+english,Step 3,0,single,5,0,0,local
+english,Step 3,0,run,1,0,0,local
+english,Step 3,0,run,2,0,0,local
+english,Step 3,0,run,3,0,0,local
+english,Step 3,0,run,4,0,0,local
+english,Step 3,0,run,5,0,0,local
+english,Step 3,0,bridge,1,0,0,local
+english,Step 3,0,bridge,2,0,0,local
+english,Step 3,0,bridge,3,0,0,local
+english,Step 3,0,bridge,4,0,0,local
+english,Step 3,0,bridge,5,0,0,local
+english,Step 3,1,single,1,0,0,local
+english,Step 3,1,single,2,0,0,local
+english,Step 3,1,single,3,0,0,local
+english,Step 3,1,single,4,0,0,local
+english,Step 3,1,single,5,0,0,local
+english,Step 3,1,run,1,0,0,local
+english,Step 3,1,run,2,0,0,local
+english,Step 3,1,run,3,0,0,local
+english,Step 3,1,run,4,0,0,local
+english,Step 3,1,run,5,0,0,local
+english,Step 3,1,bridge,1,0,0,local
+english,Step 3,1,bridge,2,0,0,local
+english,Step 3,1,bridge,3,0,0,local
+english,Step 3,1,bridge,4,0,0,local
+english,Step 3,1,bridge,5,0,0,local
+english,Step 3,2,single,1,0,0,local
+english,Step 3,2,single,2,0,0,local
+english,Step 3,2,single,3,0,0,local
+english,Step 3,2,single,4,0,0,local
+english,Step 3,2,single,5,0,0,local
+english,Step 3,2,run,1,0,0,local
+english,Step 3,2,run,2,0,0,local
+english,Step 3,2,run,3,0,0,local
+english,Step 3,2,run,4,0,0,local
+english,Step 3,2,run,5,0,0,local
+english,Step 3,2,bridge,1,0,0,local
+english,Step 3,2,bridge,2,0,0,local
+english,Step 3,2,bridge,3,0,0,local
+english,Step 3,2,bridge,4,0,0,local
+english,Step 3,2,bridge,5,0,0,local
+english,Step 4,0,single,1,0,0,local
+english,Step 4,0,single,2,0,0,local
+english,Step 4,0,single,3,0,0,local
+english,Step 4,0,single,4,0,0,local
+english,Step 4,0,single,5,0,0,local
+english,Step 4,0,run,1,0,0,local
+english,Step 4,0,run,2,0,0,local
+english,Step 4,0,run,3,0,0,local
+english,Step 4,0,run,4,0,0,local
+english,Step 4,0,run,5,0,0,local
+english,Step 4,0,bridge,1,0,0,local
+english,Step 4,0,bridge,2,0,0,local
+english,Step 4,0,bridge,3,0,0,local
+english,Step 4,0,bridge,4,0,0,local
+english,Step 4,0,bridge,5,0,0,local
+english,Step 4,1,single,1,0,0,local
+english,Step 4,1,single,2,0,0,local
+english,Step 4,1,single,3,0,0,local
+english,Step 4,1,single,4,0,0,local
+english,Step 4,1,single,5,0,0,local
+english,Step 4,1,run,1,0,0,local
+english,Step 4,1,run,2,0,0,local
+english,Step 4,1,run,3,0,0,local
+english,Step 4,1,run,4,0,0,local
+english,Step 4,1,run,5,0,0,local
+english,Step 4,1,bridge,1,0,0,local
+english,Step 4,1,bridge,2,0,0,local
+english,Step 4,1,bridge,3,0,0,local
+english,Step 4,1,bridge,4,0,0,local
+english,Step 4,1,bridge,5,0,0,local
+english,Step 4,2,single,1,0,0,local
+english,Step 4,2,single,2,0,0,local
+english,Step 4,2,single,3,0,0,local
+english,Step 4,2,single,4,0,0,local
+english,Step 4,2,single,5,0,0,local
+english,Step 4,2,run,1,0,0,local
+english,Step 4,2,run,2,0,0,local
+english,Step 4,2,run,3,0,0,local
+english,Step 4,2,run,4,0,0,local
+english,Step 4,2,run,5,0,0,local
+english,Step 4,2,bridge,1,0,0,local
+english,Step 4,2,bridge,2,0,0,local
+english,Step 4,2,bridge,3,0,0,local
+english,Step 4,2,bridge,4,0,0,local
+english,Step 4,2,bridge,5,0,0,local
+english,Step 5,0,single,1,0,0,local
+english,Step 5,0,single,2,0,0,local
+english,Step 5,0,single,3,0,0,local
+english,Step 5,0,single,4,0,0,local
+english,Step 5,0,single,5,0,0,local
+english,Step 5,0,run,1,0,0,local
+english,Step 5,0,run,2,0,0,local
+english,Step 5,0,run,3,0,0,local
+english,Step 5,0,run,4,0,0,local
+english,Step 5,0,run,5,0,0,local
+english,Step 5,0,bridge,1,0,0,local
+english,Step 5,0,bridge,2,0,0,local
+english,Step 5,0,bridge,3,0,0,local
+english,Step 5,0,bridge,4,0,0,local
+english,Step 5,0,bridge,5,0,0,local
+english,Step 5,1,single,1,0,0,local
+english,Step 5,1,single,2,0,0,local
+english,Step 5,1,single,3,0,0,local
+english,Step 5,1,single,4,0,0,local
+english,Step 5,1,single,5,0,0,local
+english,Step 5,1,run,1,0,0,local
+english,Step 5,1,run,2,0,0,local
+english,Step 5,1,run,3,0,0,local
+english,Step 5,1,run,4,0,0,local
+english,Step 5,1,run,5,0,0,local
+english,Step 5,1,bridge,1,0,0,local
+english,Step 5,1,bridge,2,0,0,local
+english,Step 5,1,bridge,3,0,0,local
+english,Step 5,1,bridge,4,0,0,local
+english,Step 5,1,bridge,5,0,0,local
+english,Step 5,2,single,1,0,0,local
+english,Step 5,2,single,2,0,0,local
+english,Step 5,2,single,3,0,0,local
+english,Step 5,2,single,4,0,0,local
+english,Step 5,2,single,5,0,0,local
+english,Step 5,2,run,1,0,0,local
+english,Step 5,2,run,2,0,0,local
+english,Step 5,2,run,3,0,0,local
+english,Step 5,2,run,4,0,0,local
+english,Step 5,2,run,5,0,0,local
+english,Step 5,2,bridge,1,0,0,local
+english,Step 5,2,bridge,2,0,0,local
+english,Step 5,2,bridge,3,0,0,local
+english,Step 5,2,bridge,4,0,0,local
+english,Step 5,2,bridge,5,0,0,local
+english,Scheduling,0,single,1,0,0,local
+english,Scheduling,0,single,2,0,0,local
+english,Scheduling,0,single,3,0,0,local
+english,Scheduling,0,single,4,0,0,local
+english,Scheduling,0,single,5,0,0,local
+english,Scheduling,0,run,1,0,0,local
+english,Scheduling,0,run,2,0,0,local
+english,Scheduling,0,run,3,0,0,local
+english,Scheduling,0,run,4,0,0,local
+english,Scheduling,0,run,5,0,0,local
+english,Scheduling,0,bridge,1,0,0,local
+english,Scheduling,0,bridge,2,0,0,local
+english,Scheduling,0,bridge,3,0,0,local
+english,Scheduling,0,bridge,4,0,0,local
+english,Scheduling,0,bridge,5,0,0,local
+english,Scheduling,1,single,1,0,0,local
+english,Scheduling,1,single,2,0,0,local
+english,Scheduling,1,single,3,0,0,local
+english,Scheduling,1,single,4,0,0,local
+english,Scheduling,1,single,5,0,0,local
+english,Scheduling,1,run,1,0,0,local
+english,Scheduling,1,run,2,0,0,local
+english,Scheduling,1,run,3,0,0,local
+english,Scheduling,1,run,4,0,0,local
+english,Scheduling,1,run,5,0,0,local
+english,Scheduling,1,bridge,1,0,0,local
+english,Scheduling,1,bridge,2,0,0,local
+english,Scheduling,1,bridge,3,0,0,local
+english,Scheduling,1,bridge,4,0,0,local
+english,Scheduling,1,bridge,5,0,0,local
+english,Scheduling,2,single,1,0,0,local
+english,Scheduling,2,single,2,0,0,local
+english,Scheduling,2,single,3,0,0,local
+english,Scheduling,2,single,4,0,0,local
+english,Scheduling,2,single,5,0,0,local
+english,Scheduling,2,run,1,0,0,local
+english,Scheduling,2,run,2,0,0,local
+english,Scheduling,2,run,3,0,0,local
+english,Scheduling,2,run,4,0,0,local
+english,Scheduling,2,run,5,0,0,local
+english,Scheduling,2,bridge,1,0,0,local
+english,Scheduling,2,bridge,2,0,0,local
+english,Scheduling,2,bridge,3,0,0,local
+english,Scheduling,2,bridge,4,0,0,local
+english,Scheduling,2,bridge,5,0,0,local
+english,All,0,single,1,0,0,local
+english,All,0,single,2,0,0,local
+english,All,0,single,3,0,0,local
+english,All,0,single,4,0,0,local
+english,All,0,single,5,0,0,local
+english,All,0,run,1,0,0,local
+english,All,0,run,2,0,0,local
+english,All,0,run,3,0,0,local
+english,All,0,run,4,0,0,local
+english,All,0,run,5,0,0,local
+english,All,0,bridge,1,0,0,local
+english,All,0,bridge,2,0,0,local
+english,All,0,bridge,3,0,0,local
+english,All,0,bridge,4,0,0,local
+english,All,0,bridge,5,0,0,local
+english,All,1,single,1,0,0,local
+english,All,1,single,2,0,0,local
+english,All,1,single,3,0,0,local
+english,All,1,single,4,0,0,local
+english,All,1,single,5,0,0,local
+english,All,1,run,1,0,0,local
+english,All,1,run,2,0,0,local
+english,All,1,run,3,0,0,local
+english,All,1,run,4,0,0,local
+english,All,1,run,5,0,0,local
+english,All,1,bridge,1,0,0,local
+english,All,1,bridge,2,0,0,local
+english,All,1,bridge,3,0,0,local
+english,All,1,bridge,4,0,0,local
+english,All,1,bridge,5,0,0,local
+english,All,2,single,1,0,0,local
+english,All,2,single,2,0,0,local
+english,All,2,single,3,0,0,local
+english,All,2,single,4,0,0,local
+english,All,2,single,5,0,0,local
+english,All,2,run,1,0,0,local
+english,All,2,run,2,0,0,local
+english,All,2,run,3,0,0,local
+english,All,2,run,4,0,0,local
+english,All,2,run,5,0,0,local
+english,All,2,bridge,1,0,0,local
+english,All,2,bridge,2,0,0,local
+english,All,2,bridge,3,0,0,local
+english,All,2,bridge,4,0,0,local
+english,All,2,bridge,5,0,0,local
+spanish,Original,0,single,1,0,0,local
+spanish,Original,0,single,2,1,1,stop
+spanish,Original,0,single,3,0,0,unreached
+spanish,Original,0,single,4,1,2,unreached
+spanish,Original,0,single,5,0,0,unreached
+spanish,Original,0,run,1,0,0,local
+spanish,Original,0,run,2,1,1,stop
+spanish,Original,0,run,3,0,0,unreached
+spanish,Original,0,run,4,1,2,unreached
+spanish,Original,0,run,5,0,0,unreached
+spanish,Original,0,bridge,1,0,0,local
+spanish,Original,0,bridge,2,1,1,stop
+spanish,Original,0,bridge,3,0,0,unreached
+spanish,Original,0,bridge,4,1,1,unreached
+spanish,Original,0,bridge,5,0,0,unreached
+spanish,Original,1,single,1,0,0,local
+spanish,Original,1,single,2,1,1,assisted
+spanish,Original,1,single,3,0,0,local
+spanish,Original,1,single,4,1,2,stop
+spanish,Original,1,single,5,0,0,unreached
+spanish,Original,1,run,1,0,0,local
+spanish,Original,1,run,2,1,1,assisted
+spanish,Original,1,run,3,0,0,local
+spanish,Original,1,run,4,1,2,stop
+spanish,Original,1,run,5,0,0,unreached
+spanish,Original,1,bridge,1,0,0,local
+spanish,Original,1,bridge,2,1,1,assisted
+spanish,Original,1,bridge,3,0,0,local
+spanish,Original,1,bridge,4,1,1,assisted
+spanish,Original,1,bridge,5,0,0,local
+spanish,Original,2,single,1,0,0,local
+spanish,Original,2,single,2,1,1,assisted
+spanish,Original,2,single,3,0,0,local
+spanish,Original,2,single,4,1,2,assisted
+spanish,Original,2,single,5,0,0,local
+spanish,Original,2,run,1,0,0,local
+spanish,Original,2,run,2,1,1,assisted
+spanish,Original,2,run,3,0,0,local
+spanish,Original,2,run,4,1,2,assisted
+spanish,Original,2,run,5,0,0,local
+spanish,Original,2,bridge,1,0,0,local
+spanish,Original,2,bridge,2,1,1,assisted
+spanish,Original,2,bridge,3,0,0,local
+spanish,Original,2,bridge,4,1,1,assisted
+spanish,Original,2,bridge,5,0,0,local
+spanish,Step 1,0,single,1,0,0,local
+spanish,Step 1,0,single,2,1,1,stop
+spanish,Step 1,0,single,3,0,0,unreached
+spanish,Step 1,0,single,4,1,2,unreached
+spanish,Step 1,0,single,5,0,0,unreached
+spanish,Step 1,0,run,1,0,0,local
+spanish,Step 1,0,run,2,1,1,stop
+spanish,Step 1,0,run,3,0,0,unreached
+spanish,Step 1,0,run,4,1,2,unreached
+spanish,Step 1,0,run,5,0,0,unreached
+spanish,Step 1,0,bridge,1,0,0,local
+spanish,Step 1,0,bridge,2,1,1,stop
+spanish,Step 1,0,bridge,3,0,0,unreached
+spanish,Step 1,0,bridge,4,1,1,unreached
+spanish,Step 1,0,bridge,5,0,0,unreached
+spanish,Step 1,1,single,1,0,0,local
+spanish,Step 1,1,single,2,1,1,assisted
+spanish,Step 1,1,single,3,0,0,local
+spanish,Step 1,1,single,4,1,2,stop
+spanish,Step 1,1,single,5,0,0,unreached
+spanish,Step 1,1,run,1,0,0,local
+spanish,Step 1,1,run,2,1,1,assisted
+spanish,Step 1,1,run,3,0,0,local
+spanish,Step 1,1,run,4,1,2,stop
+spanish,Step 1,1,run,5,0,0,unreached
+spanish,Step 1,1,bridge,1,0,0,local
+spanish,Step 1,1,bridge,2,1,1,assisted
+spanish,Step 1,1,bridge,3,0,0,local
+spanish,Step 1,1,bridge,4,1,1,assisted
+spanish,Step 1,1,bridge,5,0,0,local
+spanish,Step 1,2,single,1,0,0,local
+spanish,Step 1,2,single,2,1,1,assisted
+spanish,Step 1,2,single,3,0,0,local
+spanish,Step 1,2,single,4,1,2,assisted
+spanish,Step 1,2,single,5,0,0,local
+spanish,Step 1,2,run,1,0,0,local
+spanish,Step 1,2,run,2,1,1,assisted
+spanish,Step 1,2,run,3,0,0,local
+spanish,Step 1,2,run,4,1,2,assisted
+spanish,Step 1,2,run,5,0,0,local
+spanish,Step 1,2,bridge,1,0,0,local
+spanish,Step 1,2,bridge,2,1,1,assisted
+spanish,Step 1,2,bridge,3,0,0,local
+spanish,Step 1,2,bridge,4,1,1,assisted
+spanish,Step 1,2,bridge,5,0,0,local
+spanish,Step 2,0,single,1,0,0,local
+spanish,Step 2,0,single,2,0,0,local
+spanish,Step 2,0,single,3,0,0,local
+spanish,Step 2,0,single,4,1,1,stop
+spanish,Step 2,0,single,5,0,0,unreached
+spanish,Step 2,0,run,1,0,0,local
+spanish,Step 2,0,run,2,0,0,local
+spanish,Step 2,0,run,3,0,0,local
+spanish,Step 2,0,run,4,1,1,stop
+spanish,Step 2,0,run,5,0,0,unreached
+spanish,Step 2,0,bridge,1,0,0,local
+spanish,Step 2,0,bridge,2,0,0,local
+spanish,Step 2,0,bridge,3,0,0,local
+spanish,Step 2,0,bridge,4,1,1,stop
+spanish,Step 2,0,bridge,5,0,0,unreached
+spanish,Step 2,1,single,1,0,0,local
+spanish,Step 2,1,single,2,0,0,local
+spanish,Step 2,1,single,3,0,0,local
+spanish,Step 2,1,single,4,1,1,assisted
+spanish,Step 2,1,single,5,0,0,local
+spanish,Step 2,1,run,1,0,0,local
+spanish,Step 2,1,run,2,0,0,local
+spanish,Step 2,1,run,3,0,0,local
+spanish,Step 2,1,run,4,1,1,assisted
+spanish,Step 2,1,run,5,0,0,local
+spanish,Step 2,1,bridge,1,0,0,local
+spanish,Step 2,1,bridge,2,0,0,local
+spanish,Step 2,1,bridge,3,0,0,local
+spanish,Step 2,1,bridge,4,1,1,assisted
+spanish,Step 2,1,bridge,5,0,0,local
+spanish,Step 2,2,single,1,0,0,local
+spanish,Step 2,2,single,2,0,0,local
+spanish,Step 2,2,single,3,0,0,local
+spanish,Step 2,2,single,4,1,1,assisted
+spanish,Step 2,2,single,5,0,0,local
+spanish,Step 2,2,run,1,0,0,local
+spanish,Step 2,2,run,2,0,0,local
+spanish,Step 2,2,run,3,0,0,local
+spanish,Step 2,2,run,4,1,1,assisted
+spanish,Step 2,2,run,5,0,0,local
+spanish,Step 2,2,bridge,1,0,0,local
+spanish,Step 2,2,bridge,2,0,0,local
+spanish,Step 2,2,bridge,3,0,0,local
+spanish,Step 2,2,bridge,4,1,1,assisted
+spanish,Step 2,2,bridge,5,0,0,local
+spanish,Step 3,0,single,1,0,0,local
+spanish,Step 3,0,single,2,1,1,stop
+spanish,Step 3,0,single,3,0,0,unreached
+spanish,Step 3,0,single,4,1,2,unreached
+spanish,Step 3,0,single,5,0,0,unreached
+spanish,Step 3,0,run,1,0,0,local
+spanish,Step 3,0,run,2,1,1,stop
+spanish,Step 3,0,run,3,0,0,unreached
+spanish,Step 3,0,run,4,1,2,unreached
+spanish,Step 3,0,run,5,0,0,unreached
+spanish,Step 3,0,bridge,1,0,0,local
+spanish,Step 3,0,bridge,2,1,1,stop
+spanish,Step 3,0,bridge,3,0,0,unreached
+spanish,Step 3,0,bridge,4,1,1,unreached
+spanish,Step 3,0,bridge,5,0,0,unreached
+spanish,Step 3,1,single,1,0,0,local
+spanish,Step 3,1,single,2,1,1,assisted
+spanish,Step 3,1,single,3,0,0,local
+spanish,Step 3,1,single,4,1,2,stop
+spanish,Step 3,1,single,5,0,0,unreached
+spanish,Step 3,1,run,1,0,0,local
+spanish,Step 3,1,run,2,1,1,assisted
+spanish,Step 3,1,run,3,0,0,local
+spanish,Step 3,1,run,4,1,2,stop
+spanish,Step 3,1,run,5,0,0,unreached
+spanish,Step 3,1,bridge,1,0,0,local
+spanish,Step 3,1,bridge,2,1,1,assisted
+spanish,Step 3,1,bridge,3,0,0,local
+spanish,Step 3,1,bridge,4,1,1,assisted
+spanish,Step 3,1,bridge,5,0,0,local
+spanish,Step 3,2,single,1,0,0,local
+spanish,Step 3,2,single,2,1,1,assisted
+spanish,Step 3,2,single,3,0,0,local
+spanish,Step 3,2,single,4,1,2,assisted
+spanish,Step 3,2,single,5,0,0,local
+spanish,Step 3,2,run,1,0,0,local
+spanish,Step 3,2,run,2,1,1,assisted
+spanish,Step 3,2,run,3,0,0,local
+spanish,Step 3,2,run,4,1,2,assisted
+spanish,Step 3,2,run,5,0,0,local
+spanish,Step 3,2,bridge,1,0,0,local
+spanish,Step 3,2,bridge,2,1,1,assisted
+spanish,Step 3,2,bridge,3,0,0,local
+spanish,Step 3,2,bridge,4,1,1,assisted
+spanish,Step 3,2,bridge,5,0,0,local
+spanish,Step 4,0,single,1,0,0,local
+spanish,Step 4,0,single,2,1,1,stop
+spanish,Step 4,0,single,3,0,0,unreached
+spanish,Step 4,0,single,4,0,0,unreached
+spanish,Step 4,0,single,5,0,0,unreached
+spanish,Step 4,0,run,1,0,0,local
+spanish,Step 4,0,run,2,1,1,stop
+spanish,Step 4,0,run,3,0,0,unreached
+spanish,Step 4,0,run,4,0,0,unreached
+spanish,Step 4,0,run,5,0,0,unreached
+spanish,Step 4,0,bridge,1,0,0,local
+spanish,Step 4,0,bridge,2,1,1,stop
+spanish,Step 4,0,bridge,3,0,0,unreached
+spanish,Step 4,0,bridge,4,0,0,unreached
+spanish,Step 4,0,bridge,5,0,0,unreached
+spanish,Step 4,1,single,1,0,0,local
+spanish,Step 4,1,single,2,1,1,assisted
+spanish,Step 4,1,single,3,0,0,local
+spanish,Step 4,1,single,4,0,0,local
+spanish,Step 4,1,single,5,0,0,local
+spanish,Step 4,1,run,1,0,0,local
+spanish,Step 4,1,run,2,1,1,assisted
+spanish,Step 4,1,run,3,0,0,local
+spanish,Step 4,1,run,4,0,0,local
+spanish,Step 4,1,run,5,0,0,local
+spanish,Step 4,1,bridge,1,0,0,local
+spanish,Step 4,1,bridge,2,1,1,assisted
+spanish,Step 4,1,bridge,3,0,0,local
+spanish,Step 4,1,bridge,4,0,0,local
+spanish,Step 4,1,bridge,5,0,0,local
+spanish,Step 4,2,single,1,0,0,local
+spanish,Step 4,2,single,2,1,1,assisted
+spanish,Step 4,2,single,3,0,0,local
+spanish,Step 4,2,single,4,0,0,local
+spanish,Step 4,2,single,5,0,0,local
+spanish,Step 4,2,run,1,0,0,local
+spanish,Step 4,2,run,2,1,1,assisted
+spanish,Step 4,2,run,3,0,0,local
+spanish,Step 4,2,run,4,0,0,local
+spanish,Step 4,2,run,5,0,0,local
+spanish,Step 4,2,bridge,1,0,0,local
+spanish,Step 4,2,bridge,2,1,1,assisted
+spanish,Step 4,2,bridge,3,0,0,local
+spanish,Step 4,2,bridge,4,0,0,local
+spanish,Step 4,2,bridge,5,0,0,local
+spanish,Step 5,0,single,1,0,0,local
+spanish,Step 5,0,single,2,1,1,stop
+spanish,Step 5,0,single,3,0,0,unreached
+spanish,Step 5,0,single,4,1,2,unreached
+spanish,Step 5,0,single,5,0,0,unreached
+spanish,Step 5,0,run,1,0,0,local
+spanish,Step 5,0,run,2,1,1,stop
+spanish,Step 5,0,run,3,0,0,unreached
+spanish,Step 5,0,run,4,1,2,unreached
+spanish,Step 5,0,run,5,0,0,unreached
+spanish,Step 5,0,bridge,1,0,0,local
+spanish,Step 5,0,bridge,2,1,1,stop
+spanish,Step 5,0,bridge,3,0,0,unreached
+spanish,Step 5,0,bridge,4,1,1,unreached
+spanish,Step 5,0,bridge,5,0,0,unreached
+spanish,Step 5,1,single,1,0,0,local
+spanish,Step 5,1,single,2,1,1,assisted
+spanish,Step 5,1,single,3,0,0,local
+spanish,Step 5,1,single,4,1,2,stop
+spanish,Step 5,1,single,5,0,0,unreached
+spanish,Step 5,1,run,1,0,0,local
+spanish,Step 5,1,run,2,1,1,assisted
+spanish,Step 5,1,run,3,0,0,local
+spanish,Step 5,1,run,4,1,2,stop
+spanish,Step 5,1,run,5,0,0,unreached
+spanish,Step 5,1,bridge,1,0,0,local
+spanish,Step 5,1,bridge,2,1,1,assisted
+spanish,Step 5,1,bridge,3,0,0,local
+spanish,Step 5,1,bridge,4,1,1,assisted
+spanish,Step 5,1,bridge,5,0,0,local
+spanish,Step 5,2,single,1,0,0,local
+spanish,Step 5,2,single,2,1,1,assisted
+spanish,Step 5,2,single,3,0,0,local
+spanish,Step 5,2,single,4,1,2,assisted
+spanish,Step 5,2,single,5,0,0,local
+spanish,Step 5,2,run,1,0,0,local
+spanish,Step 5,2,run,2,1,1,assisted
+spanish,Step 5,2,run,3,0,0,local
+spanish,Step 5,2,run,4,1,2,assisted
+spanish,Step 5,2,run,5,0,0,local
+spanish,Step 5,2,bridge,1,0,0,local
+spanish,Step 5,2,bridge,2,1,1,assisted
+spanish,Step 5,2,bridge,3,0,0,local
+spanish,Step 5,2,bridge,4,1,1,assisted
+spanish,Step 5,2,bridge,5,0,0,local
+spanish,Scheduling,0,single,1,0,0,local
+spanish,Scheduling,0,single,2,0,0,local
+spanish,Scheduling,0,single,3,0,0,local
+spanish,Scheduling,0,single,4,1,1,stop
+spanish,Scheduling,0,single,5,0,0,unreached
+spanish,Scheduling,0,run,1,0,0,local
+spanish,Scheduling,0,run,2,0,0,local
+spanish,Scheduling,0,run,3,0,0,local
+spanish,Scheduling,0,run,4,1,1,stop
+spanish,Scheduling,0,run,5,0,0,unreached
+spanish,Scheduling,0,bridge,1,0,0,local
+spanish,Scheduling,0,bridge,2,0,0,local
+spanish,Scheduling,0,bridge,3,0,0,local
+spanish,Scheduling,0,bridge,4,1,1,stop
+spanish,Scheduling,0,bridge,5,0,0,unreached
+spanish,Scheduling,1,single,1,0,0,local
+spanish,Scheduling,1,single,2,0,0,local
+spanish,Scheduling,1,single,3,0,0,local
+spanish,Scheduling,1,single,4,1,1,assisted
+spanish,Scheduling,1,single,5,0,0,local
+spanish,Scheduling,1,run,1,0,0,local
+spanish,Scheduling,1,run,2,0,0,local
+spanish,Scheduling,1,run,3,0,0,local
+spanish,Scheduling,1,run,4,1,1,assisted
+spanish,Scheduling,1,run,5,0,0,local
+spanish,Scheduling,1,bridge,1,0,0,local
+spanish,Scheduling,1,bridge,2,0,0,local
+spanish,Scheduling,1,bridge,3,0,0,local
+spanish,Scheduling,1,bridge,4,1,1,assisted
+spanish,Scheduling,1,bridge,5,0,0,local
+spanish,Scheduling,2,single,1,0,0,local
+spanish,Scheduling,2,single,2,0,0,local
+spanish,Scheduling,2,single,3,0,0,local
+spanish,Scheduling,2,single,4,1,1,assisted
+spanish,Scheduling,2,single,5,0,0,local
+spanish,Scheduling,2,run,1,0,0,local
+spanish,Scheduling,2,run,2,0,0,local
+spanish,Scheduling,2,run,3,0,0,local
+spanish,Scheduling,2,run,4,1,1,assisted
+spanish,Scheduling,2,run,5,0,0,local
+spanish,Scheduling,2,bridge,1,0,0,local
+spanish,Scheduling,2,bridge,2,0,0,local
+spanish,Scheduling,2,bridge,3,0,0,local
+spanish,Scheduling,2,bridge,4,1,1,assisted
+spanish,Scheduling,2,bridge,5,0,0,local
+spanish,All,0,single,1,0,0,local
+spanish,All,0,single,2,0,0,local
+spanish,All,0,single,3,0,0,local
+spanish,All,0,single,4,0,0,local
+spanish,All,0,single,5,0,0,local
+spanish,All,0,run,1,0,0,local
+spanish,All,0,run,2,0,0,local
+spanish,All,0,run,3,0,0,local
+spanish,All,0,run,4,0,0,local
+spanish,All,0,run,5,0,0,local
+spanish,All,0,bridge,1,0,0,local
+spanish,All,0,bridge,2,0,0,local
+spanish,All,0,bridge,3,0,0,local
+spanish,All,0,bridge,4,0,0,local
+spanish,All,0,bridge,5,0,0,local
+spanish,All,1,single,1,0,0,local
+spanish,All,1,single,2,0,0,local
+spanish,All,1,single,3,0,0,local
+spanish,All,1,single,4,0,0,local
+spanish,All,1,single,5,0,0,local
+spanish,All,1,run,1,0,0,local
+spanish,All,1,run,2,0,0,local
+spanish,All,1,run,3,0,0,local
+spanish,All,1,run,4,0,0,local
+spanish,All,1,run,5,0,0,local
+spanish,All,1,bridge,1,0,0,local
+spanish,All,1,bridge,2,0,0,local
+spanish,All,1,bridge,3,0,0,local
+spanish,All,1,bridge,4,0,0,local
+spanish,All,1,bridge,5,0,0,local
+spanish,All,2,single,1,0,0,local
+spanish,All,2,single,2,0,0,local
+spanish,All,2,single,3,0,0,local
+spanish,All,2,single,4,0,0,local
+spanish,All,2,single,5,0,0,local
+spanish,All,2,run,1,0,0,local
+spanish,All,2,run,2,0,0,local
+spanish,All,2,run,3,0,0,local
+spanish,All,2,run,4,0,0,local
+spanish,All,2,run,5,0,0,local
+spanish,All,2,bridge,1,0,0,local
+spanish,All,2,bridge,2,0,0,local
+spanish,All,2,bridge,3,0,0,local
+spanish,All,2,bridge,4,0,0,local
+spanish,All,2,bridge,5,0,0,local
+arabic,Original,0,single,1,1,1,stop
+arabic,Original,0,single,2,1,2,unreached
+arabic,Original,0,single,3,1,3,unreached
+arabic,Original,0,single,4,0,0,unreached
+arabic,Original,0,single,5,1,4,unreached
+arabic,Original,0,run,1,1,1,stop
+arabic,Original,0,run,2,1,1,unreached
+arabic,Original,0,run,3,1,1,unreached
+arabic,Original,0,run,4,0,0,unreached
+arabic,Original,0,run,5,1,2,unreached
+arabic,Original,0,bridge,1,1,1,stop
+arabic,Original,0,bridge,2,1,1,unreached
+arabic,Original,0,bridge,3,1,1,unreached
+arabic,Original,0,bridge,4,0,0,unreached
+arabic,Original,0,bridge,5,1,1,unreached
+arabic,Original,1,single,1,1,1,assisted
+arabic,Original,1,single,2,1,2,stop
+arabic,Original,1,single,3,1,3,unreached
+arabic,Original,1,single,4,0,0,unreached
+arabic,Original,1,single,5,1,4,unreached
+arabic,Original,1,run,1,1,1,assisted
+arabic,Original,1,run,2,1,1,assisted
+arabic,Original,1,run,3,1,1,assisted
+arabic,Original,1,run,4,0,0,local
+arabic,Original,1,run,5,1,2,stop
+arabic,Original,1,bridge,1,1,1,assisted
+arabic,Original,1,bridge,2,1,1,assisted
+arabic,Original,1,bridge,3,1,1,assisted
+arabic,Original,1,bridge,4,0,0,local
+arabic,Original,1,bridge,5,1,1,assisted
+arabic,Original,2,single,1,1,1,assisted
+arabic,Original,2,single,2,1,2,assisted
+arabic,Original,2,single,3,1,3,stop
+arabic,Original,2,single,4,0,0,unreached
+arabic,Original,2,single,5,1,4,unreached
+arabic,Original,2,run,1,1,1,assisted
+arabic,Original,2,run,2,1,1,assisted
+arabic,Original,2,run,3,1,1,assisted
+arabic,Original,2,run,4,0,0,local
+arabic,Original,2,run,5,1,2,assisted
+arabic,Original,2,bridge,1,1,1,assisted
+arabic,Original,2,bridge,2,1,1,assisted
+arabic,Original,2,bridge,3,1,1,assisted
+arabic,Original,2,bridge,4,0,0,local
+arabic,Original,2,bridge,5,1,1,assisted
+arabic,Step 1,0,single,1,0,0,local
+arabic,Step 1,0,single,2,1,1,stop
+arabic,Step 1,0,single,3,1,2,unreached
+arabic,Step 1,0,single,4,0,0,unreached
+arabic,Step 1,0,single,5,1,3,unreached
+arabic,Step 1,0,run,1,0,0,local
+arabic,Step 1,0,run,2,1,1,stop
+arabic,Step 1,0,run,3,1,1,unreached
+arabic,Step 1,0,run,4,0,0,unreached
+arabic,Step 1,0,run,5,1,2,unreached
+arabic,Step 1,0,bridge,1,0,0,local
+arabic,Step 1,0,bridge,2,1,1,stop
+arabic,Step 1,0,bridge,3,1,1,unreached
+arabic,Step 1,0,bridge,4,0,0,unreached
+arabic,Step 1,0,bridge,5,1,1,unreached
+arabic,Step 1,1,single,1,0,0,local
+arabic,Step 1,1,single,2,1,1,assisted
+arabic,Step 1,1,single,3,1,2,stop
+arabic,Step 1,1,single,4,0,0,unreached
+arabic,Step 1,1,single,5,1,3,unreached
+arabic,Step 1,1,run,1,0,0,local
+arabic,Step 1,1,run,2,1,1,assisted
+arabic,Step 1,1,run,3,1,1,assisted
+arabic,Step 1,1,run,4,0,0,local
+arabic,Step 1,1,run,5,1,2,stop
+arabic,Step 1,1,bridge,1,0,0,local
+arabic,Step 1,1,bridge,2,1,1,assisted
+arabic,Step 1,1,bridge,3,1,1,assisted
+arabic,Step 1,1,bridge,4,0,0,local
+arabic,Step 1,1,bridge,5,1,1,assisted
+arabic,Step 1,2,single,1,0,0,local
+arabic,Step 1,2,single,2,1,1,assisted
+arabic,Step 1,2,single,3,1,2,assisted
+arabic,Step 1,2,single,4,0,0,local
+arabic,Step 1,2,single,5,1,3,stop
+arabic,Step 1,2,run,1,0,0,local
+arabic,Step 1,2,run,2,1,1,assisted
+arabic,Step 1,2,run,3,1,1,assisted
+arabic,Step 1,2,run,4,0,0,local
+arabic,Step 1,2,run,5,1,2,assisted
+arabic,Step 1,2,bridge,1,0,0,local
+arabic,Step 1,2,bridge,2,1,1,assisted
+arabic,Step 1,2,bridge,3,1,1,assisted
+arabic,Step 1,2,bridge,4,0,0,local
+arabic,Step 1,2,bridge,5,1,1,assisted
+arabic,Step 2,0,single,1,1,1,stop
+arabic,Step 2,0,single,2,0,0,unreached
+arabic,Step 2,0,single,3,1,2,unreached
+arabic,Step 2,0,single,4,0,0,unreached
+arabic,Step 2,0,single,5,1,3,unreached
+arabic,Step 2,0,run,1,1,1,stop
+arabic,Step 2,0,run,2,0,0,unreached
+arabic,Step 2,0,run,3,1,2,unreached
+arabic,Step 2,0,run,4,0,0,unreached
+arabic,Step 2,0,run,5,1,3,unreached
+arabic,Step 2,0,bridge,1,1,1,stop
+arabic,Step 2,0,bridge,2,0,0,unreached
+arabic,Step 2,0,bridge,3,1,1,unreached
+arabic,Step 2,0,bridge,4,0,0,unreached
+arabic,Step 2,0,bridge,5,1,1,unreached
+arabic,Step 2,1,single,1,1,1,assisted
+arabic,Step 2,1,single,2,0,0,local
+arabic,Step 2,1,single,3,1,2,stop
+arabic,Step 2,1,single,4,0,0,unreached
+arabic,Step 2,1,single,5,1,3,unreached
+arabic,Step 2,1,run,1,1,1,assisted
+arabic,Step 2,1,run,2,0,0,local
+arabic,Step 2,1,run,3,1,2,stop
+arabic,Step 2,1,run,4,0,0,unreached
+arabic,Step 2,1,run,5,1,3,unreached
+arabic,Step 2,1,bridge,1,1,1,assisted
+arabic,Step 2,1,bridge,2,0,0,local
+arabic,Step 2,1,bridge,3,1,1,assisted
+arabic,Step 2,1,bridge,4,0,0,local
+arabic,Step 2,1,bridge,5,1,1,assisted
+arabic,Step 2,2,single,1,1,1,assisted
+arabic,Step 2,2,single,2,0,0,local
+arabic,Step 2,2,single,3,1,2,assisted
+arabic,Step 2,2,single,4,0,0,local
+arabic,Step 2,2,single,5,1,3,stop
+arabic,Step 2,2,run,1,1,1,assisted
+arabic,Step 2,2,run,2,0,0,local
+arabic,Step 2,2,run,3,1,2,assisted
+arabic,Step 2,2,run,4,0,0,local
+arabic,Step 2,2,run,5,1,3,stop
+arabic,Step 2,2,bridge,1,1,1,assisted
+arabic,Step 2,2,bridge,2,0,0,local
+arabic,Step 2,2,bridge,3,1,1,assisted
+arabic,Step 2,2,bridge,4,0,0,local
+arabic,Step 2,2,bridge,5,1,1,assisted
+arabic,Step 3,0,single,1,1,1,stop
+arabic,Step 3,0,single,2,1,2,unreached
+arabic,Step 3,0,single,3,0,0,unreached
+arabic,Step 3,0,single,4,0,0,unreached
+arabic,Step 3,0,single,5,1,3,unreached
+arabic,Step 3,0,run,1,1,1,stop
+arabic,Step 3,0,run,2,1,1,unreached
+arabic,Step 3,0,run,3,0,0,unreached
+arabic,Step 3,0,run,4,0,0,unreached
+arabic,Step 3,0,run,5,1,2,unreached
+arabic,Step 3,0,bridge,1,1,1,stop
+arabic,Step 3,0,bridge,2,1,1,unreached
+arabic,Step 3,0,bridge,3,0,0,unreached
+arabic,Step 3,0,bridge,4,0,0,unreached
+arabic,Step 3,0,bridge,5,1,2,unreached
+arabic,Step 3,1,single,1,1,1,assisted
+arabic,Step 3,1,single,2,1,2,stop
+arabic,Step 3,1,single,3,0,0,unreached
+arabic,Step 3,1,single,4,0,0,unreached
+arabic,Step 3,1,single,5,1,3,unreached
+arabic,Step 3,1,run,1,1,1,assisted
+arabic,Step 3,1,run,2,1,1,assisted
+arabic,Step 3,1,run,3,0,0,local
+arabic,Step 3,1,run,4,0,0,local
+arabic,Step 3,1,run,5,1,2,stop
+arabic,Step 3,1,bridge,1,1,1,assisted
+arabic,Step 3,1,bridge,2,1,1,assisted
+arabic,Step 3,1,bridge,3,0,0,local
+arabic,Step 3,1,bridge,4,0,0,local
+arabic,Step 3,1,bridge,5,1,2,stop
+arabic,Step 3,2,single,1,1,1,assisted
+arabic,Step 3,2,single,2,1,2,assisted
+arabic,Step 3,2,single,3,0,0,local
+arabic,Step 3,2,single,4,0,0,local
+arabic,Step 3,2,single,5,1,3,stop
+arabic,Step 3,2,run,1,1,1,assisted
+arabic,Step 3,2,run,2,1,1,assisted
+arabic,Step 3,2,run,3,0,0,local
+arabic,Step 3,2,run,4,0,0,local
+arabic,Step 3,2,run,5,1,2,assisted
+arabic,Step 3,2,bridge,1,1,1,assisted
+arabic,Step 3,2,bridge,2,1,1,assisted
+arabic,Step 3,2,bridge,3,0,0,local
+arabic,Step 3,2,bridge,4,0,0,local
+arabic,Step 3,2,bridge,5,1,2,assisted
+arabic,Step 4,0,single,1,1,1,stop
+arabic,Step 4,0,single,2,1,2,unreached
+arabic,Step 4,0,single,3,1,3,unreached
+arabic,Step 4,0,single,4,0,0,unreached
+arabic,Step 4,0,single,5,1,4,unreached
+arabic,Step 4,0,run,1,1,1,stop
+arabic,Step 4,0,run,2,1,1,unreached
+arabic,Step 4,0,run,3,1,1,unreached
+arabic,Step 4,0,run,4,0,0,unreached
+arabic,Step 4,0,run,5,1,2,unreached
+arabic,Step 4,0,bridge,1,1,1,stop
+arabic,Step 4,0,bridge,2,1,1,unreached
+arabic,Step 4,0,bridge,3,1,1,unreached
+arabic,Step 4,0,bridge,4,0,0,unreached
+arabic,Step 4,0,bridge,5,1,1,unreached
+arabic,Step 4,1,single,1,1,1,assisted
+arabic,Step 4,1,single,2,1,2,stop
+arabic,Step 4,1,single,3,1,3,unreached
+arabic,Step 4,1,single,4,0,0,unreached
+arabic,Step 4,1,single,5,1,4,unreached
+arabic,Step 4,1,run,1,1,1,assisted
+arabic,Step 4,1,run,2,1,1,assisted
+arabic,Step 4,1,run,3,1,1,assisted
+arabic,Step 4,1,run,4,0,0,local
+arabic,Step 4,1,run,5,1,2,stop
+arabic,Step 4,1,bridge,1,1,1,assisted
+arabic,Step 4,1,bridge,2,1,1,assisted
+arabic,Step 4,1,bridge,3,1,1,assisted
+arabic,Step 4,1,bridge,4,0,0,local
+arabic,Step 4,1,bridge,5,1,1,assisted
+arabic,Step 4,2,single,1,1,1,assisted
+arabic,Step 4,2,single,2,1,2,assisted
+arabic,Step 4,2,single,3,1,3,stop
+arabic,Step 4,2,single,4,0,0,unreached
+arabic,Step 4,2,single,5,1,4,unreached
+arabic,Step 4,2,run,1,1,1,assisted
+arabic,Step 4,2,run,2,1,1,assisted
+arabic,Step 4,2,run,3,1,1,assisted
+arabic,Step 4,2,run,4,0,0,local
+arabic,Step 4,2,run,5,1,2,assisted
+arabic,Step 4,2,bridge,1,1,1,assisted
+arabic,Step 4,2,bridge,2,1,1,assisted
+arabic,Step 4,2,bridge,3,1,1,assisted
+arabic,Step 4,2,bridge,4,0,0,local
+arabic,Step 4,2,bridge,5,1,1,assisted
+arabic,Step 5,0,single,1,1,1,stop
+arabic,Step 5,0,single,2,1,2,unreached
+arabic,Step 5,0,single,3,1,3,unreached
+arabic,Step 5,0,single,4,0,0,unreached
+arabic,Step 5,0,single,5,0,0,unreached
+arabic,Step 5,0,run,1,1,1,stop
+arabic,Step 5,0,run,2,1,1,unreached
+arabic,Step 5,0,run,3,1,1,unreached
+arabic,Step 5,0,run,4,0,0,unreached
+arabic,Step 5,0,run,5,0,0,unreached
+arabic,Step 5,0,bridge,1,1,1,stop
+arabic,Step 5,0,bridge,2,1,1,unreached
+arabic,Step 5,0,bridge,3,1,1,unreached
+arabic,Step 5,0,bridge,4,0,0,unreached
+arabic,Step 5,0,bridge,5,0,0,unreached
+arabic,Step 5,1,single,1,1,1,assisted
+arabic,Step 5,1,single,2,1,2,stop
+arabic,Step 5,1,single,3,1,3,unreached
+arabic,Step 5,1,single,4,0,0,unreached
+arabic,Step 5,1,single,5,0,0,unreached
+arabic,Step 5,1,run,1,1,1,assisted
+arabic,Step 5,1,run,2,1,1,assisted
+arabic,Step 5,1,run,3,1,1,assisted
+arabic,Step 5,1,run,4,0,0,local
+arabic,Step 5,1,run,5,0,0,local
+arabic,Step 5,1,bridge,1,1,1,assisted
+arabic,Step 5,1,bridge,2,1,1,assisted
+arabic,Step 5,1,bridge,3,1,1,assisted
+arabic,Step 5,1,bridge,4,0,0,local
+arabic,Step 5,1,bridge,5,0,0,local
+arabic,Step 5,2,single,1,1,1,assisted
+arabic,Step 5,2,single,2,1,2,assisted
+arabic,Step 5,2,single,3,1,3,stop
+arabic,Step 5,2,single,4,0,0,unreached
+arabic,Step 5,2,single,5,0,0,unreached
+arabic,Step 5,2,run,1,1,1,assisted
+arabic,Step 5,2,run,2,1,1,assisted
+arabic,Step 5,2,run,3,1,1,assisted
+arabic,Step 5,2,run,4,0,0,local
+arabic,Step 5,2,run,5,0,0,local
+arabic,Step 5,2,bridge,1,1,1,assisted
+arabic,Step 5,2,bridge,2,1,1,assisted
+arabic,Step 5,2,bridge,3,1,1,assisted
+arabic,Step 5,2,bridge,4,0,0,local
+arabic,Step 5,2,bridge,5,0,0,local
+arabic,Scheduling,0,single,1,1,1,stop
+arabic,Scheduling,0,single,2,0,0,unreached
+arabic,Scheduling,0,single,3,0,0,unreached
+arabic,Scheduling,0,single,4,0,0,unreached
+arabic,Scheduling,0,single,5,1,2,unreached
+arabic,Scheduling,0,run,1,1,1,stop
+arabic,Scheduling,0,run,2,0,0,unreached
+arabic,Scheduling,0,run,3,0,0,unreached
+arabic,Scheduling,0,run,4,0,0,unreached
+arabic,Scheduling,0,run,5,1,2,unreached
+arabic,Scheduling,0,bridge,1,1,1,stop
+arabic,Scheduling,0,bridge,2,0,0,unreached
+arabic,Scheduling,0,bridge,3,0,0,unreached
+arabic,Scheduling,0,bridge,4,0,0,unreached
+arabic,Scheduling,0,bridge,5,1,2,unreached
+arabic,Scheduling,1,single,1,1,1,assisted
+arabic,Scheduling,1,single,2,0,0,local
+arabic,Scheduling,1,single,3,0,0,local
+arabic,Scheduling,1,single,4,0,0,local
+arabic,Scheduling,1,single,5,1,2,stop
+arabic,Scheduling,1,run,1,1,1,assisted
+arabic,Scheduling,1,run,2,0,0,local
+arabic,Scheduling,1,run,3,0,0,local
+arabic,Scheduling,1,run,4,0,0,local
+arabic,Scheduling,1,run,5,1,2,stop
+arabic,Scheduling,1,bridge,1,1,1,assisted
+arabic,Scheduling,1,bridge,2,0,0,local
+arabic,Scheduling,1,bridge,3,0,0,local
+arabic,Scheduling,1,bridge,4,0,0,local
+arabic,Scheduling,1,bridge,5,1,2,stop
+arabic,Scheduling,2,single,1,1,1,assisted
+arabic,Scheduling,2,single,2,0,0,local
+arabic,Scheduling,2,single,3,0,0,local
+arabic,Scheduling,2,single,4,0,0,local
+arabic,Scheduling,2,single,5,1,2,assisted
+arabic,Scheduling,2,run,1,1,1,assisted
+arabic,Scheduling,2,run,2,0,0,local
+arabic,Scheduling,2,run,3,0,0,local
+arabic,Scheduling,2,run,4,0,0,local
+arabic,Scheduling,2,run,5,1,2,assisted
+arabic,Scheduling,2,bridge,1,1,1,assisted
+arabic,Scheduling,2,bridge,2,0,0,local
+arabic,Scheduling,2,bridge,3,0,0,local
+arabic,Scheduling,2,bridge,4,0,0,local
+arabic,Scheduling,2,bridge,5,1,2,assisted
+arabic,All,0,single,1,0,0,local
+arabic,All,0,single,2,0,0,local
+arabic,All,0,single,3,0,0,local
+arabic,All,0,single,4,0,0,local
+arabic,All,0,single,5,0,0,local
+arabic,All,0,run,1,0,0,local
+arabic,All,0,run,2,0,0,local
+arabic,All,0,run,3,0,0,local
+arabic,All,0,run,4,0,0,local
+arabic,All,0,run,5,0,0,local
+arabic,All,0,bridge,1,0,0,local
+arabic,All,0,bridge,2,0,0,local
+arabic,All,0,bridge,3,0,0,local
+arabic,All,0,bridge,4,0,0,local
+arabic,All,0,bridge,5,0,0,local
+arabic,All,1,single,1,0,0,local
+arabic,All,1,single,2,0,0,local
+arabic,All,1,single,3,0,0,local
+arabic,All,1,single,4,0,0,local
+arabic,All,1,single,5,0,0,local
+arabic,All,1,run,1,0,0,local
+arabic,All,1,run,2,0,0,local
+arabic,All,1,run,3,0,0,local
+arabic,All,1,run,4,0,0,local
+arabic,All,1,run,5,0,0,local
+arabic,All,1,bridge,1,0,0,local
+arabic,All,1,bridge,2,0,0,local
+arabic,All,1,bridge,3,0,0,local
+arabic,All,1,bridge,4,0,0,local
+arabic,All,1,bridge,5,0,0,local
+arabic,All,2,single,1,0,0,local
+arabic,All,2,single,2,0,0,local
+arabic,All,2,single,3,0,0,local
+arabic,All,2,single,4,0,0,local
+arabic,All,2,single,5,0,0,local
+arabic,All,2,run,1,0,0,local
+arabic,All,2,run,2,0,0,local
+arabic,All,2,run,3,0,0,local
+arabic,All,2,run,4,0,0,local
+arabic,All,2,run,5,0,0,local
+arabic,All,2,bridge,1,0,0,local
+arabic,All,2,bridge,2,0,0,local
+arabic,All,2,bridge,3,0,0,local
+arabic,All,2,bridge,4,0,0,local
+arabic,All,2,bridge,5,0,0,local

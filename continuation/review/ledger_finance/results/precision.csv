@@ -1,0 +1,3 @@
+project,inventory_line,md_line,source,field,csv_lines,reported,calculation,unrounded,cents,status
+HF-01,111,86,projects/HF-01/results/decisions.csv,npv_usd,4 minus 3,12248.48,subtract stored table cells,12248.48,12248.48,human rounding decision
+HF-01,111,86,projects/HF-01/results/decisions.csv,npv_usd,4 minus 3,12248.48,subtract before rounding,12248.4867538780260331465847685941165509864,12248.49,human rounding decision

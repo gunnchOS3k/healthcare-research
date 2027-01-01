@@ -1,0 +1,12 @@
+edcd04a89e86186162ad229fc94c1cb4a7e6a8dd55d792109a3399add7862580  design.md
+4c314252a6e902be574b353de3a09a3e463401efb86b86556f0dccfe64d2e97f  ../../energy/FS-04/inputs/lighting.csv
+7c037a146664dc417d6000a091d20ef3be838aa46858383fb0eac908ddf4425e  ../../energy/FS-04/challenge.md
+f9e8264ef9b1b861cf32b13412806b9770d356c6931ed6bba2b43b59828017d2  ../../energy/run.py
+54415b98a7e2b5e3fb9827c8cbac002fc047f8301e42b868f3651d323eedd390  ../../energy/results/FS-04.csv
+6b06e629b8187e2281701d8fa59b4b9fb90cf65f5b46170b46b850103307a49c  ../../energy/results/FS-04-trace.csv
+54415b98a7e2b5e3fb9827c8cbac002fc047f8301e42b868f3651d323eedd390  ../../labs/FS-04/comparison.csv
+6002ccb9f2fbe5e6324d9de016de883002947503d20853ac6d9cd066cce31653  ../continuity_costs/design.md
+a3356ef1c392efde931e103c6cf83b2d85c9be722c5480169986ffd6331987f1  ../continuity_costs/run.py
+57f932de43ace2ea67d8435c4a29cee693d9d37fb388f5392f0c739c9fe60b5b  ../continuity_costs/results/projects.csv
+9363dff7b5cdcac65feeb761bb3971c8793cef65ae9ff988620a087e92bcef03  ../continuity_costs/results/paths.csv
+afcd80ee07fee91b6793c558c1a4250200d0fad30c6c1936604295f7f5a5ded6  ../continuity_costs/results/FS-04.csv

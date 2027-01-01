@@ -1,0 +1,5 @@
+# Follow-up • how much delay depends on the word reserve?
+
+After the first comparison, compare the same four-unit floor with three exact return rules at the same purchase times, one quarter rounded down at the second desk, in the original 1,024 designated seasons. The first holds the balance for the next day. The second returns remaining units to waiting requests only on day 60. The third returns them every day. A request may wait only on a return day, only for units that were in stock but withheld, and only until that afternoon closes. At return, record a delayed success or failure. Compare both the increase in morning misses and the change in afternoon misses with immediate four-unit protection. Test whether all of the first 56 additional unfilled units are recoverable on the final day and whether tomorrow's afternoon service changes under everyday release. Keep zero and the original full same-day policy as references.
+
+This local exploratory check uses the same simulated observations. It is not an independent validation. Preserve the three original files and their six tests.

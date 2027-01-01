@@ -1,0 +1,42 @@
+# Evidence notes and targeted comparison
+
+Private D02 and D01 boundary review, 1 January 2027 UTC. This is a targeted methods comparison. No personal data, contacts or route directions. This work uses public count estimates and an early retained timetable, with hypothetical timing stresses kept separate.
+
+## Source checks
+
+- The [city overview](https://michigancityin.gov/city-departments/transit/transit-triangle/) describes weekday service, groups Swanson Center under La Porte and links the [commuter sheet](https://michigancityin.gov/wp-content/uploads/2025/07/Transit-Triangle-Commuter-Sheet.png). Visual inspection confirmed all four retained mall departure, intermediate Swanson and opposite-direction Swanson timepoints. Only those twelve time facts are used. The graphic labels the stop 7002 W 400 N in Michigan City. Neither an effective calendar date nor a timed return to the mall was established. The overview mentions other service, so the four paired rows are a narrow test frame, not the complete network.
+- [Swanson Center’s walk-in page](https://www.swansoncenter.org/access-center/) identifies the Michigan City site at 7224 W 400 N. Tuesday and Thursday are 09:00–14:00, Wednesday 09:00–17:00. It describes registration order, roughly two hours for the visit and possible deferred intake. A separate La Porte address and Monday window cannot fix the Michigan City pairing. The discrepancy with the stop remains open. Similar names and street numbers establish no path, safety, entrance, direction, availability or duration. A pedestrian connection cannot be assumed valid from this evidence.
+- The earlier [acquisition record](../../extensions/people/README.md) carries the posted image digest. This pass visually rechecked the displayed source. It did not fetch the binary to compare the hash. The [earlier timing screen](../transport_bound/README.md) asked about preselected fixed appointments. Walk-in registration warrants a different timing test.
+- [Census B08201](https://api.census.gov/data/2024/acs/acs5/groups/B08201.html) lines 001 and 002 give households and those without a vehicle. [B28001](https://api.census.gov/data/2024/acs/acs5/groups/B28001.html) line 011 gives households without a computer, [B28002](https://api.census.gov/data/2024/acs/acs5/groups/B28002.html) line 004 gives broadband subscribers and [B28003](https://api.census.gov/data/2024/acs/acs5/groups/B28003.html) line 004 gives households with a computer and broadband. Use [retained ACS 2020–24 definitions and acquisition checks](../access/robust/methods.md) and the [regional reconciliation](../../community/README.md). No re-download of national files is claimed. The population of the travel exercise cannot be inferred from these denominators.
+
+## Full-text comparison
+
+| Primary work | Feature examined in the full text | What it rules out as a new claim |
+| --- | --- | --- |
+| Kang J-Y, Farkhad BF, Chan M-pS, Michels A, Albarracin D, Wang S. [Spatial accessibility to HIV testing, treatment, and prevention services in Illinois and Chicago, USA](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0270404). PLOS ONE 17(7), e0270404 (2022). DOI 10.1371/journal.pone.0270404. | Methods on road and public transportation networks and catchments. Chicago transit uses GTFS stops and paths, a constant speed assumption, distance decay and population-specific service supply. The regional study addresses access to actual service categories. | Comparing transit and driving or weighting local populations is established. A one-stop calculation cannot replace Chicago network analysis. No conversion from those HIV service estimates to the present intake setting. |
+| Metaxatos P, Sriraj PS, Shet SD, Shah K. [Deficiencies in Public Transit Accessibility of Healthcare Facilities in Chicago](https://rosap.ntl.bts.gov/view/dot/56603/dot_56603_DS1.pdf#page=18). CUTR-NCTR-RR-2020-06 (2020). [US DOT record and DOI](https://rosap.ntl.bts.gov/view/dot/56603). | Report PDF pages 18–19 cover frequency, time of day and geographical coverage. The availability index uses a five-minute waiting assumption and Wednesday GTFS frequencies. See also the weighted travel components in the methods and data appendices. | Wait assumptions and time-specific availability are established. Its index is distinct from deciding whether all possible release times at one site admit a return. A transit index is not an observed patient trip. |
+| Stentzel U, Piegsa J, Fredrich D, Hoffmann W, van den Berg N. [Accessibility of general practitioners and selected specialist physicians by car and by public transport in a rural region of Germany](https://link.springer.com/article/10.1186/s12913-016-1839-y). BMC Health Services Research 16, 587 (2016). DOI 10.1186/s12913-016-1839-y. | Public transport methods, Table 3 and discussion. A fixed Tuesday appointment, alternative stops, pedestrian constraints, waiting and transfer times enter an outward and return model. The authors discuss sensitivity to walking assumptions and time of day. | Including return connections and footpaths is established. Their fixed appointment and German timetable cannot calibrate an Indiana walk-in queue or transfer time. |
+
+**Local contextual lead only.** Bielski M, Zych A, Yahng L, Clark A, Blackburn J. [Health Ratings and Unmet Transportation Needs in Indiana’s Aged and Disabled Home and Community-Based Services Waiver Program](https://pubmed.ncbi.nlm.nih.gov/41048154/), online 2025, DOI 10.1080/08959420.2025.2568439. The PubMed abstract concerns survey-reported unmet transportation need. The [publisher page](https://www.tandfonline.com/doi/full/10.1080/08959420.2025.2568439) was unavailable and the [PMC record](https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/) returned an access challenge. No full-text credit. The person-level endpoint cannot be inferred from a schedule.
+
+**Remaining novelty question.** The narrow test concerns an extra return time chosen before uncertain walk-in completion, with either a fixed or a flexible ride choice afterward. None of the three inspected methods provides local validation or establishes that this timing decision is new. Search demand-responsive transit, robust timetabling and clinical appointment synchronization separately before making any novelty claim. No systematic coverage, independent second screening, correction audit or citation-chain completion is implied. Keep D02 distinct from D01 outreach and G09 investment. No separate paper is justified by geographic reuse alone.
+
+## Search record
+
+Public web searches on 1 January 2027 UTC. Selection favored full methods with a Chicago healthcare endpoint or a scheduled return. No date or language filters. Discovery queries are recorded verbatim below. Relevant official and publisher pages were opened directly. The broad uncertainty search produced adjacent routing and survey leads, not verified close comparators. Other regional and international studies remain to screen.
+
+```text
+"Swanson" "7002" "7224" Michigan City Indiana Access Center bus stop Transit Triangle
+site:michigancityin.gov "Swanson" "400" transit triangle
+site:swansoncenter.org "7002" Michigan City Swanson "7224" healthcare
+Chicago public transit access healthcare round trip appointment clinic schedule walking Chicago GTFS full study
+Chicago access health care public transit driving Chicago Cook County hospital bus travel study travel times vehicle availability PMC
+"Chicago" accessibility healthcare "public transit" GTFS clinics access DOI PMC
+"round trip" healthcare accessibility public transit appointment schedules return journey hospital public transport study rural full text time geopgraphy
+public transport hospital access "return journey" appointment timetables rural transit healthcare article spatial access full text
+"Accessibility of general practitioners and selected specialist physicians" public transport PMC appointment rural germany
+healthcare accessibility "return trip" clinic public transport wait travel time hospital appointment timetable hospital PMC transit
+"return" "uncertain" outpatient appointments non-emergency medical transportation return trip scheduling uncertain service duration hospital robust optimization full text
+"return" non emergency medical transportation outpatient appointments uncertainty "ready" time scheduling hospital bus shuttle uncertain duration optimization
+"Health Ratings and Unmet Transportation Needs in Indiana" full text transportation waiver publication
+```

@@ -1,0 +1,23 @@
+# B02 · Venue checks and AI work record
+
+Reviewed 1 January 2027 for a private methodological exercise. This is a research governance record. No manuscript, cover letter or contributor declaration has been created or revised here.
+
+## JAMIA Open
+
+The journal requires substantial contributions, points to ICMJE, uses CRediT and confirms each proposed author's role. AI cannot qualify as an author. Its local instructions include coding and data processing among disclosable uses and ask for disclosure in the cover letter and Methods or Acknowledgements. An Application Note requires an accessible code repository. Private analysis has no release authority. Research and Applications would still require a research contribution and credible evaluation. [JAMIA Open general instructions](https://academic.oup.com/jamiaopen/pages/General_Instructions)
+
+The central policy distinguishes language cleanup from AI-generated or revised code and analysis. For substantive work, document tool name and version, tasks, author direction and review. Plan for cover letter and acknowledgements plus methods for integral use, updated at revision. The journal's specific guidance takes precedence. Confirm any prior drafting history before selecting text for consideration. Do not represent simulated material as human-generated observations. [Oxford policy on AI use and disclosure](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors)
+
+## JMIR Medical Informatics
+
+The journal favors applied research with measurable effects and interoperability in real environments. This local exercise establishes neither. The journal links to the publisher's author AI policy. Its instructions call for authors' ORCIDs by publication and for disclosure of related work. [Scope](https://medinform.jmir.org/about-journal/focus-and-scope) [Author instructions](https://medinform.jmir.org/author-information/instructions-for-authors) [AI policy gateway](https://medinform.jmir.org/publishing-policies/ai-principles-and-data-protection)
+
+The publisher requires a dedicated AI declaration at submission and resubmission, separate from Acknowledgments. Record the tool and specific scientific and preparation tasks. The policy asks for complete original prompts, responses and transcripts on file, and preparation conversations as a multimedia appendix. It also calls for generated passages to be visibly identified. The history of the earlier work, completeness of records, rights and privacy are unresolved. Do not share personal correspondence or private prompts. Hold this route until humans resolve eligibility. [JMIR generative AI policy](https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation)
+
+Each author must satisfy all four ICMJE conditions, including substantive intellectual work, drafting or critical revision, approval of the exact version and accountability. Contributors who fall short need appropriate recognition. The publisher also expects each author to sign the publication form upon acceptance. AI cannot be an author. [JMIR authorship criteria](https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria)
+
+## Private AI activity and unresolved decisions
+
+- Proposed order only, pending human confirmation of every criterion, is Jordan A. McGee followed by Edmund Gunn, Jr. No contributions, permissions, dates of approval or account identifiers are inferred.
+- On 1 January 2027 Codex using GPT-6 examined earlier local evidence, screened public primary sources, designed interventions, wrote the new receiver, fixture generation, comparisons, tests and teaching notes, and ran the local checks. The precise product build and complete historical tool record still need confirmation. The materials in this directory are AI-assisted, including design, selection and interpretation. Repeated code checks cannot stand in for author verification.
+- A person must review every source, design, line of code, interpretation, actual contribution, conflict, data and code right, prior public version and overlap with B01, B03, E03, F01 and G18. Obtain independent adjudication and external replication evidence before evaluating scientific readiness. No reviewer, presenter, site or participant has been engaged. No submission, repository distribution, payment or editorial contact is authorized.

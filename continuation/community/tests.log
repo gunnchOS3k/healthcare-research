@@ -1,0 +1,12 @@
+test_audit (test_community.Checks.test_audit) ... ok
+test_denominator_crosscheck (test_community.Checks.test_denominator_crosscheck) ... ok
+test_direct_rank (test_community.Checks.test_direct_rank) ... ok
+test_gap_stress (test_community.Checks.test_gap_stress) ... ok
+test_money_free_sdr (test_community.Checks.test_money_free_sdr) ... ok
+test_replay (test_community.Checks.test_replay) ... ok
+test_serial_clock (test_community.Checks.test_serial_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.056s
+
+OK

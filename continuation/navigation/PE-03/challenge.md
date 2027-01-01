@@ -1,0 +1,1 @@
+Use the missing flags in labels.csv. English is complete. Compare existing gaps to repairing steps 2 and 3, step 4, or all. Try no assistance, one assisted step at the first gap and unrestricted English switching. Track gaps, consecutive unaided steps, assisted steps used and final progress. The supplied strings are practice content, with no certified translation or consent.

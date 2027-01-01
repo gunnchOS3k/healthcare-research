@@ -1,0 +1,11 @@
+brief,period,area,field,expected,recorded,effect
+D01,M01,East,late,18,81,changes implied action
+D01,M01,East,rule,monitor,review,wrong action
+D03,M02,East,scope,partial,missing,context lost
+D04,M02,West,scheduled,98,89,count only
+D06,M03,West,rule,review,monitor,wrong action
+D07,M04,East,scope,partial,missing,context lost
+D08,M04,West,late,19,9,changes implied action
+D08,M04,West,rule,review,monitor,wrong action
+D09,M05,East,scope,pilot,complete,context lost
+D11,M06,East,rule,monitor,review,wrong action

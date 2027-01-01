@@ -1,0 +1,14 @@
+test_direct_two_week_enumeration (test_arrival.Audit.test_direct_two_week_enumeration) ... ok
+test_embargo (test_arrival.Audit.test_embargo) ... ok
+test_leakage_and_calibration (test_arrival.Audit.test_leakage_and_calibration) ... ok
+test_package (test_arrival.Audit.test_package) ... ok
+test_reconstruction (test_arrival.Audit.test_reconstruction) ... ok
+test_slot_boundaries (test_arrival.Audit.test_slot_boundaries) ... ok
+test_slot_clock (test_arrival.Audit.test_slot_clock) ... ok
+test_visuals (test_arrival.Audit.test_visuals) ... ok
+test_weekly_origins_and_bounds (test_arrival.Audit.test_weekly_origins_and_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.589s
+
+OK

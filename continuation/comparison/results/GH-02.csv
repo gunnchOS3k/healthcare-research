@@ -1,0 +1,19 @@
+setting,provider_net_cost,payer_extra,margin
+case share 0 cap 0,105,0,-105
+case share 0 cap 30,105.0,0.0,-105.0
+case share 0 cap 150,105.0,0.0,-105.0
+case share 50 cap 0,105,0,-105
+case share 50 cap 30,55.0,50.0,-55.0
+case share 50 cap 150,25.0,80.0,-25.0
+case share 100 cap 0,105,0,-105
+case share 100 cap 30,45.0,60.0,-45.0
+case share 100 cap 150,-55.0,160.0,55.0
+portfolio share 0 cap 0,105,0,-105
+portfolio share 0 cap 30,105.0,0.0,-105.0
+portfolio share 0 cap 150,105.0,0.0,-105.0
+portfolio share 50 cap 0,105,0,-105
+portfolio share 50 cap 30,75,30,-75
+portfolio share 50 cap 150,52.5,52.5,-52.5
+portfolio share 100 cap 0,105,0,-105
+portfolio share 100 cap 30,75,30,-75
+portfolio share 100 cap 150,0.0,105.0,0.0

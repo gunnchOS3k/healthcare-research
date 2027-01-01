@@ -1,0 +1,7 @@
+{
+ "url": "https://hl7.org/fhir/R4/codesystem-data-absent-reason.html",
+ "bytes": 20910,
+ "sha256": "c25ef0c10ee6350972663ccf6950b67e0f5d9c5e2190d1cb99ba572bf75f5af8",
+ "landing_title": "Codesystem-data-absent-reason - FHIR v4.0.1",
+ "utc": "2026-12-27T19:38:28.420669+00:00"
+}

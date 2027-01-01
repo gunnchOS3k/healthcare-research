@@ -1,0 +1,8 @@
+id,site,date,basis,locator,scope,url
+VH,VHA,2026-10-22,updated,Veterans Health Administration / Record Amendments,entry,https://department.va.gov/privacy/privacy-act-requests/
+HC,Helsinki,2026-09-01,updated,Request rectification of your personal data,entry,https://www.hel.fi/en/health-and-social-services/data-and-the-rights-of-the-client/requesting-client-data
+HCfi,Helsinki,2026-09-01,updated,Pyydä korjausta omiin tietoihin,translation,https://www.hel.fi/fi/sosiaali-ja-terveyspalvelut/asiakkaan-tiedot-ja-oikeudet/asiakastietojen-pyytaminen
+VD,VHA,2023-07-24,directive,VHA 1605.01 section 8.a.1 and 8.a.3 and 8.a.6-9,process,https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=11388
+KP,Finland,2026-12-02,updated,Errors in the health information displayed in MyKanta,context,https://www.kanta.fi/en/appointments-and-diagnoses
+KPfi,Finland,2026-12-02,updated,OmaKanta entries and errors,translation,https://www.kanta.fi/kaynnit-ja-diagnoosit
+KU,Finland,2025-03-13,updated,Correction of incorrect data and display problems,process,https://www.kanta.fi/en/professionals/correction-of-incorrect-data

@@ -1,0 +1,7 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:ambient AND TITLE_ABS:documentation AND TITLE_ABS:workload AND TITLE_ABS:usability AND TITLE_ABS:hospital",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aambient+AND+TITLE_ABS%3Adocumentation+AND+TITLE_ABS%3Aworkload+AND+TITLE_ABS%3Ausability+AND+TITLE_ABS%3Ahospital&format=json&pageSize=6&resultType=core",
+ "total": 0,
+ "records": [],
+ "utc": "2026-12-27T19:39:05.471008+00:00"
+}

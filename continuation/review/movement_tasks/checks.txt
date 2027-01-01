@@ -1,0 +1,12 @@
+test_attempt_totals (test_movement_tasks.Movement.test_attempt_totals) ... ok
+test_blind_kit (test_movement_tasks.Movement.test_blind_kit) ... ok
+test_controls_and_bytes (test_movement_tasks.Movement.test_controls_and_bytes) ... ok
+test_direct_projections (test_movement_tasks.Movement.test_direct_projections) ... ok
+test_inclusive_and_broken_runs (test_movement_tasks.Movement.test_inclusive_and_broken_runs) ... ok
+test_masked_runs (test_movement_tasks.Movement.test_masked_runs) ... ok
+test_prototype_engine_and_buttons (test_movement_tasks.Movement.test_prototype_engine_and_buttons) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.382s
+
+OK

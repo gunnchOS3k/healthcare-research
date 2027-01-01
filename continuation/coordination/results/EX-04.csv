@@ -1,0 +1,13 @@
+setting,supported,missing,incompatible_passes,screen_complete
+v1 stage 1 naive,4,2,0,0
+v1 stage 1 versioned,4,2,0,0
+v1 stage 2 naive,6,0,0,1
+v1 stage 2 versioned,6,0,0,1
+v1 stage 3 naive,6,0,0,1
+v1 stage 3 versioned,6,0,0,1
+v2 stage 1 naive,4,2,3,0
+v2 stage 1 versioned,1,5,0,0
+v2 stage 2 naive,6,0,5,1
+v2 stage 2 versioned,1,5,0,0
+v2 stage 3 naive,6,0,1,1
+v2 stage 3 versioned,5,1,0,0

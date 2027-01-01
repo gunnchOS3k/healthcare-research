@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 505" font-family="sans-serif">
+<title>Testing a corridor closure with the connector or bridge already closed</title>
+<rect width="1040" height="505" fill="#f3f6fa"/>
+<text x="28" y="40" fill="#14374f" font-size="27" text-anchor="start">Can a journey to D still be made?</text>
+<text x="28" y="69" fill="#14374f" font-size="17" text-anchor="start">North layout · ordinary volume · C–D interrupted in both panels · edge labels in metres</text>
+<rect x="25" y="95" width="480" height="334" rx="14" fill="white"/>
+<text x="45" y="130" fill="#14374f" font-size="21" text-anchor="start">Planned work on B–F</text>
+<path d="M76 184L202 184" stroke="#8fa1b3" stroke-width="3" />
+<text x="139" y="176" fill="#14374f" font-size="16" text-anchor="middle">20</text>
+<path d="M202 184L328 184" stroke="#8fa1b3" stroke-width="3" />
+<text x="265" y="176" fill="#14374f" font-size="16" text-anchor="middle">30</text>
+<path d="M328 184L454 184" stroke="#ae302e" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="391" y="176" fill="#ae302e" font-size="16" text-anchor="middle">×</text>
+<path d="M76 318L202 318" stroke="#00756b" stroke-width="6" />
+<text x="139" y="310" fill="#14374f" font-size="16" text-anchor="middle">30</text>
+<path d="M202 318L328 318" stroke="#00756b" stroke-width="6" />
+<text x="265" y="310" fill="#14374f" font-size="16" text-anchor="middle">25</text>
+<path d="M328 318L454 318" stroke="#00756b" stroke-width="6" />
+<text x="391" y="310" fill="#14374f" font-size="16" text-anchor="middle">30</text>
+<path d="M76 184L76 318" stroke="#00756b" stroke-width="6" />
+<text x="95" y="256" fill="#14374f" font-size="16" text-anchor="middle">30</text>
+<path d="M202 184L202 318" stroke="#ae302e" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="221" y="256" fill="#ae302e" font-size="16" text-anchor="middle">×</text>
+<path d="M454 184L454 318" stroke="#00756b" stroke-width="6" />
+<text x="473" y="256" fill="#14374f" font-size="16" text-anchor="middle">40</text>
+<circle cx="76" cy="184" r="17" fill="#14374f"/>
+<text x="76" y="190" fill="white" font-size="16" text-anchor="middle">A</text>
+<circle cx="202" cy="184" r="17" fill="#14374f"/>
+<text x="202" y="190" fill="white" font-size="16" text-anchor="middle">B</text>
+<circle cx="328" cy="184" r="17" fill="#14374f"/>
+<text x="328" y="190" fill="white" font-size="16" text-anchor="middle">C</text>
+<circle cx="454" cy="184" r="17" fill="#14374f"/>
+<text x="454" y="190" fill="white" font-size="16" text-anchor="middle">D</text>
+<circle cx="76" cy="318" r="17" fill="#14374f"/>
+<text x="76" y="324" fill="white" font-size="16" text-anchor="middle">E</text>
+<circle cx="202" cy="318" r="17" fill="#14374f"/>
+<text x="202" y="324" fill="white" font-size="16" text-anchor="middle">F</text>
+<circle cx="328" cy="318" r="17" fill="#14374f"/>
+<text x="328" y="324" fill="white" font-size="16" text-anchor="middle">G</text>
+<circle cx="454" cy="318" r="17" fill="#14374f"/>
+<text x="454" y="324" fill="white" font-size="16" text-anchor="middle">H</text>
+<text x="43" y="379" fill="#14374f" font-size="19" text-anchor="start">A to D   AEFGHD   ·   155 m</text>
+<text x="43" y="405" fill="#14374f" font-size="16" text-anchor="start">0 of 375 daily journeys disconnected</text>
+<rect x="535" y="95" width="480" height="334" rx="14" fill="white"/>
+<text x="555" y="130" fill="#14374f" font-size="21" text-anchor="start">Planned work on D–H</text>
+<path d="M586 184L712 184" stroke="#8fa1b3" stroke-width="3" />
+<text x="649" y="176" fill="#14374f" font-size="16" text-anchor="middle">20</text>
+<path d="M712 184L838 184" stroke="#8fa1b3" stroke-width="3" />
+<text x="775" y="176" fill="#14374f" font-size="16" text-anchor="middle">30</text>
+<path d="M838 184L964 184" stroke="#ae302e" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="901" y="176" fill="#ae302e" font-size="16" text-anchor="middle">×</text>
+<path d="M586 318L712 318" stroke="#8fa1b3" stroke-width="3" />
+<text x="649" y="310" fill="#14374f" font-size="16" text-anchor="middle">30</text>
+<path d="M712 318L838 318" stroke="#8fa1b3" stroke-width="3" />
+<text x="775" y="310" fill="#14374f" font-size="16" text-anchor="middle">25</text>
+<path d="M838 318L964 318" stroke="#8fa1b3" stroke-width="3" />
+<text x="901" y="310" fill="#14374f" font-size="16" text-anchor="middle">30</text>
+<path d="M586 184L586 318" stroke="#8fa1b3" stroke-width="3" />
+<text x="605" y="256" fill="#14374f" font-size="16" text-anchor="middle">30</text>
+<path d="M712 184L712 318" stroke="#8fa1b3" stroke-width="3" />
+<text x="731" y="256" fill="#14374f" font-size="16" text-anchor="middle">15</text>
+<path d="M964 184L964 318" stroke="#ae302e" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="983" y="256" fill="#ae302e" font-size="16" text-anchor="middle">×</text>
+<circle cx="586" cy="184" r="17" fill="#14374f"/>
+<text x="586" y="190" fill="white" font-size="16" text-anchor="middle">A</text>
+<circle cx="712" cy="184" r="17" fill="#14374f"/>
+<text x="712" y="190" fill="white" font-size="16" text-anchor="middle">B</text>
+<circle cx="838" cy="184" r="17" fill="#14374f"/>
+<text x="838" y="190" fill="white" font-size="16" text-anchor="middle">C</text>
+<circle cx="964" cy="184" r="17" fill="#14374f"/>
+<text x="964" y="190" fill="white" font-size="16" text-anchor="middle">D</text>
+<circle cx="586" cy="318" r="17" fill="#14374f"/>
+<text x="586" y="324" fill="white" font-size="16" text-anchor="middle">E</text>
+<circle cx="712" cy="318" r="17" fill="#14374f"/>
+<text x="712" y="324" fill="white" font-size="16" text-anchor="middle">F</text>
+<circle cx="838" cy="318" r="17" fill="#14374f"/>
+<text x="838" y="324" fill="white" font-size="16" text-anchor="middle">G</text>
+<circle cx="964" cy="318" r="17" fill="#14374f"/>
+<text x="964" y="324" fill="white" font-size="16" text-anchor="middle">H</text>
+<text x="553" y="379" fill="#14374f" font-size="19" text-anchor="start">A to D   unavailable</text>
+<text x="553" y="405" fill="#14374f" font-size="16" text-anchor="start">115 of 375 daily journeys disconnected</text>
+<text x="28" y="467" fill="#14374f" font-size="16" text-anchor="start">Green shows a shortest A–D path. Dashed red means closed. Stairs excluded. Fictional topology, drawn without scale.</text>
+</svg>

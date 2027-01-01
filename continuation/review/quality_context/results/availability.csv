@@ -1,0 +1,5 @@
+code,meaning,facilities,visible_scores,visible_denominators,minimum_visible,maximum_visible,visible_below_25,integer_score_tokens,agency_unavailable,lower_unavailable,upper_unavailable
+blank,unflagged,84,84,84,26,1935,0,12,84,84,84
+1,small,17,0,0,,,0,0,17,17,17
+5,unavailable,7,0,0,,,0,0,7,7,7
+29,partial,6,6,6,72,491,0,0,6,6,6

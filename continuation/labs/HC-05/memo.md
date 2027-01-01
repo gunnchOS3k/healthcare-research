@@ -1,0 +1,1 @@
+At 120 bytes/s and 1200 bytes, summaries retain four aggregate reports with two seconds to drain. Raw retains two and needs 7.5 seconds. Trace review requires raw data, so test larger buffers where that need applies and stratify loss by reporting volume.

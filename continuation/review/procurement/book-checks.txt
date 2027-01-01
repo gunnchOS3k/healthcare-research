@@ -1,0 +1,97 @@
+{"kind":"table","sheet":"Bids","address":"B25:D27","rows":3,"cols":3,"values":[["Delivery weight","Leader","Score"],["Equal to price","B",92.78424896981598],["Double price","C",94.16282642089094]]}
+{"kind":"notice","message":"Cell search matched 0 entries."}
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: [temporary]/Bid-comparison.xlsx.inspect.ndjson
+Scenario [ 12, 0.85, 0, 0 ] => [ 'B', 'C' ]
+Scenario [ 12, 0.85, 0, 1 ] => [ 'B', 'B' ]
+Scenario [ 12, 0.85, 1, 0 ] => [ 'A', 'C' ]
+Scenario [ 12, 1, 0, 0 ] => [ 'No eligible', 'No eligible' ]
+Scenario [ 12, 0, 0, 0 ] => [ 'B', 'C' ]
+Scenario [ 12, 0.85, null, 0 ] => [ 'Check inputs', 'Check inputs' ]
+Scenario [ 12, 0.85, 0, 1.1 ] => [ 'Check inputs', 'Check inputs' ]
+Scenario [ 6, 0.85, 0, 0 ] => [ 'Check inputs', 'Check inputs' ]
+Scenario [ 3, 0.85, 0, 0 ] => [ 'B', 'C' ]
+Verified all 108 choices, including rates, available scores and leaders
+Scenario [ 12, 0.85, 0, 0 ] => [ 'B', 'C' ]
+Updated defaults
+{
+  "workbook": "[temporary]/Bid-comparison.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 2,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 2,
+    "cells": 368,
+    "ordinaryTableRows": 15
+  },
+  "titleRanges": {
+    "Bids!B2:I2": {
+      "expectedColumns": 8,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Deliveries!B2:H2": {
+      "expectedColumns": 7,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "Bids": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Deliveries": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {
+    "Deliveries!C8:H43": 216,
+    "Bids!C14:I16": 21,
+    "Bids!C20:I22": 21,
+    "Bids!D26:D27": 2
+  },
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [
+    "Bids!B13:I13",
+    "Bids!B19:I19",
+    "Bids!B25:D25",
+    "Deliveries!B7:H7"
+  ],
+  "centerValues": {
+    "Bids!C26:C27": 2
+  },
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "Bids": {
+      "bodySizePt": 10,
+      "checkedCells": 57
+    },
+    "Deliveries": {
+      "bodySizePt": 10,
+      "checkedCells": 216
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
+Business rule reviewed for Bids!C10: All four scoring inputs must be present
+Business rule reviewed for Bids!C26:C27: A ranking needs valid inputs and an eligible bid
+Formula checks passed (0 declared Active Selection ranges).

@@ -1,0 +1,34 @@
+Fri Jan  1 17:45:40 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+../../../projects/HF-01/inputs.json: OK
+../../../projects/HF-01/results/grid.csv: OK
+../../finance/HF-01/inputs.json: OK
+../../finance/results/HF-01.csv: OK
+../finance/results/board.csv: OK
+../finance/realization/design.md: OK
+../finance/realization/results/calendar.csv: OK
+../finance/realization/results/annual.csv: OK
+../finance/realization/results/values.csv: OK
+../finance/realization/results/choices.csv: OK
+../finance/benchmarks/results/blocks.csv: OK
+README.md: OK
+learn.md: OK
+answers.md: OK
+run_a05.py: OK
+test_contract_threshold.py: OK
+frozen.txt: OK
+inputs.sha256: OK
+results/limits.csv: OK
+results/witnesses.csv: OK
+test_all_pairwise_bounds_and_joint_witnesses (test_contract_threshold.TestContractThreshold.test_all_pairwise_bounds_and_joint_witnesses) ... ok
+test_full_key_space (test_contract_threshold.TestContractThreshold.test_full_key_space) ... ok
+test_rebuild_all_controls_and_files (test_contract_threshold.TestContractThreshold.test_rebuild_all_controls_and_files) ... ok
+test_tie_rule_and_all_zero_exposure (test_contract_threshold.TestContractThreshold.test_tie_rule_and_all_zero_exposure) ... ok
+test_worked_case (test_contract_threshold.TestContractThreshold.test_worked_case) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.187s
+
+OK

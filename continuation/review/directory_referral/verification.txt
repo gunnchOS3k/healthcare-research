@@ -1,0 +1,35 @@
+Fri Jan  1 10:55:07 UTC 2027
+Python 3.14.7
+design.md: OK
+../../community/directory.csv: OK
+../../community/codes.csv: OK
+../../community/routing.csv: OK
+../../community/referrals.csv: OK
+../../community/protocol.md: OK
+../../community/run.py: OK
+../../community/results/PH-03.csv: OK
+../../community/results/CP-04.csv: OK
+../../community/results/trace.csv: OK
+../../labs/PH-03/comparison.csv: OK
+../../labs/CP-04/comparison.csv: OK
+../dossiers/D03.md: OK
+../dossiers/G16.md: OK
+Matched 12 dated coding comparisons, 6 hypothetical routing summaries, 60 traces and two lab copies
+Matched directory.csv 128 data rows
+Matched comparison.csv 160 data rows
+Matched dispatch.csv 640 data rows
+Verified directory scenarios 128
+Verified dispatch batches, cutoff summaries and event rows 80 160 640
+test_age_and_missing (test_study.StudyTests.test_age_and_missing) ... ok
+test_capacity_and_priority (test_study.StudyTests.test_capacity_and_priority) ... ok
+test_date_mask_and_expiry (test_study.StudyTests.test_date_mask_and_expiry) ... ok
+test_independent_minute_enumeration (test_study.StudyTests.test_independent_minute_enumeration) ... ok
+test_new_directory_bytes (test_study.StudyTests.test_new_directory_bytes) ... ok
+test_reuse_and_regions (test_study.StudyTests.test_reuse_and_regions) ... ok
+test_send_reply_and_completion_boundary (test_study.StudyTests.test_send_reply_and_completion_boundary) ... ok
+test_two_cases_share_one_role (test_study.StudyTests.test_two_cases_share_one_role) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.029s
+
+OK

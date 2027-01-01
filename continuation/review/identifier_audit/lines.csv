@@ -1,0 +1,76 @@
+inventory,candidate,document,line,category,scope,prior_detail,expressions,agrees,disagrees,event_unclear,context,keys,source,human
+2,A01,A01,1,heading,document locator,1,1,0,0,0,1,,,open
+28,A01,A01,77,references,publication fields,6,4,2,0,0,2,EX01NASEM2024,https://api.crossref.org/works/10.17226/26894,open
+29,A01,A01,79,references,publication fields,11,7,5,0,0,2,EX01Monks2019,https://api.crossref.org/works/10.1080/17477778.2018.1442155,open
+30,A02,A02,1,heading,document locator,1,1,0,0,0,1,,,open
+56,A02,A02,76,references,publication fields,8,5,4,0,0,1,HA01Bagust1999,https://pubmed.ncbi.nlm.nih.gov/10406748/,open
+57,A02,A02,77,references,publication fields,9,6,5,0,0,1,HA01Monks2019,https://api.crossref.org/works/10.1080/17477778.2018.1442155,open
+58,A02,A02,78,references,publication fields,7,6,5,0,0,1,HA01Best2014,https://pubmed.ncbi.nlm.nih.gov/24953788/,open
+59,A04,A04,1,heading,document locator,0,1,0,0,0,1,,,open
+78,A04,A04,64,references,publication fields,0,5,3,0,0,2,HW01DallOra2015,https://pubmed.ncbi.nlm.nih.gov/26359284/,open
+79,A04,A04,65,references,"agency, standard or product locator",0,4,0,0,0,4,HW01WellBQ2024,,open
+80,A04,A04,66,references,publication fields,0,6,5,0,0,1,HW01Marino2018,https://pubmed.ncbi.nlm.nih.gov/29527231/,open
+81,A05,A05,1,heading,document locator,1,1,0,0,0,1,,,open
+116,A05,A05,100,references,publication fields,8,6,5,0,0,1,HF01Ajmi2022,https://pubmed.ncbi.nlm.nih.gov/35673158/,open
+117,A05,A05,101,references,publication fields,9,6,5,0,0,1,HF01Sullivan2014,https://pubmed.ncbi.nlm.nih.gov/24438712/,open
+118,A05,A05,102,references,"agency, standard or product locator",5,4,0,0,0,4,HF01Treasury2026,,open
+119,B02,B02,1,heading,document locator,0,1,0,0,0,1,,,open
+146,B02,B02,107,references,"agency, standard or product locator",0,6,0,0,0,6,HI05Obs,,open
+147,B02,B02,108,references,"agency, standard or product locator",0,5,0,0,0,5,HI05Absent,,open
+148,B02,B02,109,references,"agency, standard or product locator",0,5,0,0,0,5,HI05Bundle,,open
+149,B02,B02,110,references,"agency, standard or product locator",0,5,0,0,0,5,HI05Prov,,open
+150,B02,B02,111,references,"agency, standard or product locator",0,5,0,0,0,5,HI05Period,,open
+151,B02,B02,112,references,"agency, standard or product locator",0,2,0,0,0,2,HI05UCUM,,open
+152,B03,B03,1,heading,document locator,0,1,0,0,0,1,,,open
+171,B03,B03,84,references,publication fields,0,7,6,0,0,1,HI03Kahn2016,https://pubmed.ncbi.nlm.nih.gov/27713905/,open
+172,B03,B03,85,references,publication fields,0,7,6,0,0,1,HI03Biagetti2025,https://pubmed.ncbi.nlm.nih.gov/39943395/,open
+173,B05,B05,1,heading,document locator,0,1,0,0,0,1,,,open
+192,B05,B05,71,references,publication fields,0,6,5,0,0,1,AI01AuYeung2009,https://pubmed.ncbi.nlm.nih.gov/19307381/,open
+193,B05,B05,72,references,publication fields,0,6,3,1,1,1,AI01Munia2026,https://pubmed.ncbi.nlm.nih.gov/41726443/,open
+194,C01,C01,1,heading,document locator,0,1,0,0,0,1,,,open
+216,C01,C01,88,references,publication fields,0,5,4,0,0,1,WR01Kitano2016,https://pubmed.ncbi.nlm.nih.gov/28269541/,open
+217,C01,C01,89,references,publication fields,0,7,6,0,0,1,WR01Yurtman2018,https://pubmed.ncbi.nlm.nih.gov/30126235/,open
+218,C01,C01,90,references,publication fields,0,7,6,0,0,1,WR01Kapphahn2022,https://pubmed.ncbi.nlm.nih.gov/39449992/,open
+219,D01,D01,1,heading,document locator,1,1,0,0,0,1,,,open
+243,D01,D01,98,references,publication fields,5,4,3,0,0,1,PH02Mougey2023,https://pubmed.ncbi.nlm.nih.gov/37079871/,open
+244,D01,D01,99,references,publication fields,3,3,2,0,0,1,PH02Bhavsar2022,https://pubmed.ncbi.nlm.nih.gov/35692853/,open
+245,D01,D01,100,references,"agency, standard or product locator",7,4,0,0,0,4,PH02B28001,,open
+246,D01,D01,101,references,"agency, standard or product locator",7,4,0,0,0,4,PH02B28002,,open
+247,D01,D01,102,references,"agency, standard or product locator",6,3,0,0,0,3,PH01Gaz2024,,open
+248,D01,D01,103,references,"agency, standard or product locator",6,4,0,0,0,4,PH02Margins2024,,open
+249,D02,D02,1,heading,document locator,1,1,0,0,0,1,,,open
+272,D02,D02,76,references,publication fields,8,6,5,0,0,1,PH01Wolfe2020,https://pubmed.ncbi.nlm.nih.gov/32298170/,open
+273,D02,D02,77,references,publication fields,9,6,5,0,0,1,PH01Eberhart2015,https://pubmed.ncbi.nlm.nih.gov/25239262/,open
+274,D02,D02,78,references,"agency, standard or product locator",6,4,0,0,0,4,PH01Summary PH01B08201,,open
+275,D02,D02,79,references,"agency, standard or product locator",3,3,0,0,0,3,PH01Gaz2024,,open
+276,D02,D02,80,references,"agency, standard or product locator",6,4,0,0,0,4,PH01Tests2024,,open
+277,F01,F01,1,heading,document locator,0,1,0,0,0,1,,,open
+306,F01,F01,96,references,publication fields,0,6,5,0,0,1,DH01Leenen2023,https://pubmed.ncbi.nlm.nih.gov/37140977/,open
+307,F01,F01,97,references,"agency, standard or product locator",0,3,0,0,0,3,DH01BMI270,,open
+308,F01,F01,98,references,"agency, standard or product locator",0,5,0,0,0,5,DH01FHIRR4,,open
+309,G01,G01,1,heading,document locator,1,1,0,0,0,1,,,open
+334,G01,G01,84,references,publication fields,6,4,3,0,0,1,SC01Carter2025,https://pubmed.ncbi.nlm.nih.gov/39989918/,open
+335,G01,G01,85,references,publication fields,8,4,3,0,0,1,SC01Little2008,https://pubmed.ncbi.nlm.nih.gov/18581824/,open
+336,G01,G01,86,references,publication fields,4,3,2,0,0,1,SC01Tomlin2006,https://api.crossref.org/works/10.1287/mnsc.1060.0515,open
+337,G03,G03,1,heading,document locator,1,1,0,0,0,1,,,open
+361,G03,G03,79,references,publication fields,10,7,6,0,0,1,HW02Assad2019,https://pubmed.ncbi.nlm.nih.gov/32284849/,open
+362,G03,G03,80,references,publication fields,10,7,6,0,0,1,HW02Steaban2024,https://pubmed.ncbi.nlm.nih.gov/41476903/,open
+363,G04,G04,1,heading,document locator,1,1,0,0,0,1,,,open
+392,G04,G04,98,references,publication fields,9,7,6,0,0,1,VC01Chernew2011,https://pubmed.ncbi.nlm.nih.gov/21209437/,open
+393,G04,G04,100,references,publication fields,7,6,5,0,0,1,VC01Lundeen2003,https://pubmed.ncbi.nlm.nih.gov/12772938/,open
+394,G05,G05,1,heading,document locator,1,1,0,0,0,1,,,open
+419,G05,G05,97,references,publication fields,10,7,6,0,0,1,OR01Kougias2016,https://pubmed.ncbi.nlm.nih.gov/27020812/,open
+420,G05,G05,99,references,publication fields,10,7,6,0,0,1,OR01Criddle2018,https://pubmed.ncbi.nlm.nih.gov/30077284/,open
+421,G09,G09,1,heading,document locator,1,1,0,0,0,1,,,open
+439,G09,G09,74,references,publication fields,5,4,3,0,0,1,CP02Salami2023,https://pubmed.ncbi.nlm.nih.gov/36926284/,open
+440,G09,G09,75,references,publication fields,5,4,3,0,0,1,CP02Rauch2026,https://pubmed.ncbi.nlm.nih.gov/41780434/,open
+441,G09,G09,76,references,"agency, standard or product locator",7,4,0,0,0,4,CP02ACS2024,,open
+442,G09,G09,77,references,"agency, standard or product locator",6,3,0,0,0,3,PH01Gaz2024,,open
+443,G13,G13,1,heading,document locator,1,1,0,0,0,1,,,open
+465,G13,G13,79,references,publication fields,9,7,6,0,0,1,RA02Morin2019,https://pubmed.ncbi.nlm.nih.gov/29714592/,open
+466,G13,G13,81,references,publication fields,9,7,6,0,0,1,RA02Choi2015,https://pubmed.ncbi.nlm.nih.gov/30222419/,open
+467,G20,QI01,1,heading,document locator,0,1,0,0,0,1,,,open
+486,G20,QI01,62,heading,document locator,0,1,0,0,0,1,,,open
+489,G20,QI01,72,references,publication fields,0,6,5,0,0,1,HQ05Reinke2014,https://pubmed.ncbi.nlm.nih.gov/24269034/,open
+490,G20,QI01,73,references,"agency, standard or product locator",0,1,0,0,0,1,HQ05IHI,,open
+491,G20,QI01,74,references,publication fields,0,7,5,0,0,2,HQ05SQUIRE2016,https://pubmed.ncbi.nlm.nih.gov/26385723/,open

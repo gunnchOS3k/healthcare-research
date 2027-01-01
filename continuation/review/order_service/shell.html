@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>The reorder decision · SC-01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f2ec;color:#1e3231;font:16px/1.52 system-ui,-apple-system,sans-serif}
+main{margin:auto;max-width:1120px;padding:clamp(12px,3vw,40px)}
+header{display:flex;justify-content:space-between;border-top:4px solid #153e3d;border-bottom:1px solid #a6b8ac;gap:8px;padding:13px 0;flex-wrap:wrap}
+header,.overline{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:720}
+h1,h2,.number{font-family:Georgia,serif;font-weight:normal;line-height:1.12;margin:12px 0}
+h1{font-size:clamp(36px,5.1vw,58px);margin-top:28px}h2{font-size:clamp(25px,3vw,33px)}
+h3{font-size:18px;margin:.75em 0 .25em}
+p{max-width:80ch;margin:.35em 0 .8em}.quiet,small{color:#445d59;font-size:14px}
+form,.sets,nav{display:flex;flex-wrap:wrap;align-items:end;gap:12px}
+form{margin:22px 0 12px}label{display:grid;gap:4px;min-width:0;flex:1 1 134px;font-size:14px;font-weight:630}
+button,select{border:1px solid #89a19c;min-height:44px;border-radius:6px;background:white;color:#193430;padding:9px 12px;font:inherit;font-size:15px;cursor:pointer}
+button{background:#184846;color:white}button.alt{background:#fbfbf8;color:#19403d}
+button:hover{box-shadow:inset 0 0 0 1px #91b5a5}
+:focus-visible{outline:3px solid #ae521a;outline-offset:3px}select:disabled{color:#5f6967;background:#e1e3dd}
+article,details{border-radius:10px;background:#fff;border:1px solid #d9ded5;padding:clamp(13px,2.6vw,28px);margin:15px 0;min-width:0}
+article{font-variant-numeric:tabular-nums}
+a{color:#06594f;text-underline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.grid section{background:#edf5f1;border-top:4px solid #146964;padding:17px;min-width:0}
+.grid section:last-child{background:#f4f1e6;border-color:#936b2a}
+.grid .number{font-size:clamp(24px,3vw,35px);color:#183c39}
+.grid strong{color:#134844}
+.bad{color:#903317;font-weight:650}
+.copy{padding:5px 0 6px;display:block;font-size:14px}
+.explain{border-left:4px solid #b45725;padding:1px 14px;margin:16px 0}
+.plot{min-height:268px;width:100%}.plot svg{display:block;max-width:100%}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0 0;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:right}
+th{font-weight:620}td,th{padding:10px 7px;border-bottom:1px solid #dce4de}
+th:first-child{text-align:left}thead{background:#eaf0ee}td.good{font-weight:680;color:#075346}td.low{color:#933214}
+caption{text-align:left;padding:10px 0;font-size:14px}
+summary{cursor:pointer;font-weight:650}details p{margin-top:14px}footer{padding-top:14px}nav{margin:16px 0}
+[hidden]{display:none!important}
+@media(max-width:800px){
+ .grid{grid-template-columns:1fr;gap:13px}
+ label{flex-basis:41%}
+ table,tbody{display:block}thead{position:absolute;clip:rect(0,0,0,0);height:1px;width:1px;overflow:hidden}
+ tr{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #94ada3;margin:12px 0}
+ tr th{grid-column:1/-1;padding:8px;background:#edf4ef}td{text-align:left;padding:6px}
+ td:before{display:block;content:attr(data-title);font-size:12px;font-weight:500;color:#405953}
+ caption{display:block}td:last-child{grid-column:1/-1}#view{width:100%}
+}
+@media(max-width:390px){label{flex-basis:100%}.copy{font-size:13px}.sets button{flex:1 1 105px}}
+@media print{body{background:white}article{break-inside:avoid}button,nav{display:none}.plot svg{max-height:280px}header{padding:0}*{print-color-adjust:exact}}
+</style></head>
+<body><main>
+<header><span>SC-01 &nbsp; / &nbsp; Replenishment</span><span>Private · Simulated inventory</span></header>
+<h1>What does a fill target promise?</h1>
+<p>A warehouse reviews one item every evening. Compare one supplier with a half-and-half order. A high share of requests filled across a set of trials can hide individual seasons with shortages.</p>
+<form id="controls">
+<label>Evidence<select id="view"><option value="fresh">New calendars</option><option value="original">Original study</option></select></label>
+<label>Purchase cap<select id="cap"><option value="11000">$11,000</option><option value="12000" selected>$12,000</option><option value="13000">$13,000</option></select></label>
+<label>Units per lot<select id="lot"><option>20</option><option selected>40</option><option>60</option></select></label>
+<label>B copies A<select id="copy"><option value="0">0%</option><option value="50">50%</option><option value="100">100%</option></select></label>
+<label>Delay persists<select id="stay"><option value="0">0%</option><option value="75">75%</option></select></label>
+<label>Season fill target<select id="goal"><option value="95">95%</option><option value="98" selected>98%</option><option value="99">99%</option></select></label>
+<button type="reset">Reset</button>
+</form>
+<div class="sets"><button type="button" class="alt" id="baseline">Original 100 seasons</button><button type="button" class="alt" id="joint">Shared delays</button><button type="button" class="alt" id="slow">Persistent delays</button></div>
+<p id="clock" class="quiet"></p>
+<article>
+<div class="overline" id="tag"></div><h2 id="headline"></h2>
+<div class="grid" id="choice" aria-live="polite"></div>
+<div class="explain" id="difference"></div>
+<p id="limit" class="quiet"></p>
+</article>
+<article>
+<div class="overline" id="basis"></div>
+<h2>Reorder policy chart</h2>
+<label style="max-width:390px">Measure<select id="measure"><option value="pass">Seasons meeting the fill target</option><option value="fill">Pooled fill</option><option value="holding">Mean holding cost</option><option value="days">Mean shortage days</option><option value="spend">Mean purchases committed</option></select></label>
+<div class="legend"><span style="color:#06635e">● &nbsp;Single supplier</span><span style="color:#9a451c">◆ &nbsp;Split purchase</span><span id="guide">– – &nbsp;Service requirement</span></div>
+<div class="plot" id="plot"></div>
+<p class="quiet" id="distance"></p>
+<p>Each marker is one tested trigger in units. Order at or below the trigger. Connecting lines guide the eye. Values between triggers were not simulated.</p>
+<table><caption id="caption"></caption><thead><tr><th scope="col">Source · point</th><th scope="col">Pooled fill</th><th scope="col">Seasons passing</th><th scope="col">5th percentile</th><th scope="col">Shortage days</th><th scope="col">Holding</th><th scope="col">Purchases</th><th scope="col">Blocked days</th></tr></thead><tbody id="rows"></tbody></table>
+</article>
+<details><summary>How the rules work</summary>
+<p>Begin with 100 units. Receive deliveries each morning, serve demand of 12 to 28 units and lose any unfilled requests. Holding costs four cents per unit left overnight. Count remaining stock plus all outstanding orders when deciding on one whole lot. Place orders through day 58 of 60 and pay the commitment immediately. A costs $10 per unit and B costs $11. The purchase cap excludes holding charges. No partial orders are allowed.</p>
+<p>Orders usually take two days. A late shipment takes six. Each supplier’s potential delay probability is 25% on a fresh daily draw. The copying control specifies the probability that B takes A’s delay label instead of a separate draw. Persistence carries yesterday’s pair of labels into today. It applies even if no order was placed. Orders already committed retain their promised date.</p>
+<p>Pooled fill divides served units by requested units across the entire set. Seasons passing counts the percentage of 60-day trials meeting the selected fill target. The fifth percentile is the nearest-rank lower tail of season fill. A blocked day means the reorder rule called for a lot but the remaining budget could not cover it. A blocked day need not be a shortage day.</p>
+<p>The original study evaluates options on 100 calendars. New calendars select the lowest mean holding cost on 512 seasons, breaking ties by shortage days, purchases, trigger and source name. The second rule also requires 90% of seasons to meet the target. Choices are fixed before 1,024 further calendars are scored. Selection and scoring use separate streams. The lower confidence limit concerns simulated season success only. Comparing two selected options reuses each new path, so the error calculation uses paired differences.</p>
+</details>
+<footer><p><strong>Private teaching material.</strong> All supply data and costs are fictional. Real service goals, lead times, correlated disruptions, spoilage, emergency access and contract terms would require separate evidence.</p>
+<nav><a href="learn.md">Rebuild the decision</a><a href="README.md">Method and results</a><a href="results/grid.csv" download>Selection data</a><a href="results/scores.csv" download>Fresh scores</a><a href="results/primary.csv" download>Primary paths</a></nav></footer>
+</main>
+<script>
+const db=/*EMBED*/, $=x=>document.getElementById(x), $n=x=>+$(x).value
+const fmt=(n,d=2)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}), dollars=n=>'$'+fmt(n),pct=n=>fmt(n)+'%'
+const nameOf=k=>k==='none'?'No eligible option':(k.startsWith('split')?'Split':'Single')+' · '+k.split('-')[1]+' units'
+const add=(el,t,txt,c='')=>{let v=document.createElement(t);v.textContent=txt;v.className=c;el.append(v);return v}
+let current=[]
+function plot(){
+ const elem=$('plot'),W=Math.max(elem.clientWidth,210),H=266,L=W<380?64:72,R=W-15,T=19,B=212
+ const metric=$('measure').value, t=$n('goal')
+ const measure=r=>metric==='pass'?100*r['pass'+t]/r.n:r[metric]
+ const target=metric==='pass'?90:metric==='fill'?t:null
+ const unit=z=>metric==='holding'||metric==='spend'?'$'+fmt(z,0):fmt(z,metric==='days'?1:0)+(target===null?'':'%')
+ const high=target!==null?100:Math.max(...current.map(measure))*1.1||1
+ const X=i=>L+i*(R-L)/4,Y=v=>B-(B-T)*v/high
+ const node=(tag,attr,txt)=>{let el=document.createElementNS('http://www.w3.org/2000/svg',tag);for(let [k,v] of Object.entries(attr))el.setAttribute(k,v);if(txt!==undefined)el.textContent=txt;return el}
+ elem.replaceChildren()
+ const svg=node('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':$('measure').selectedOptions[0].text+' by trigger. Exact values in the table below.'});elem.append(svg)
+ const label=(x,y,s,anchor='middle')=>svg.append(node('text',{x,y,'text-anchor':anchor,'font-size':12,fill:'#334e4d'},s))
+ for(let j=0;j<=4;j++){let v=high*j/4;svg.append(node('line',{x1:L,x2:R,y1:Y(v),y2:Y(v),stroke:'#dce5df'}));label(L-8,Y(v)+4,unit(v),'end')}
+ for(let j=0;j<=4;j++)label(X(j),B+20,30+20*j)
+ label((L+R)/2,H-6,'Reorder point in units')
+ $('guide').hidden=target===null
+ if(target!==null)svg.append(node('line',{x1:L,x2:R,y1:Y(target),y2:Y(target),stroke:'#4c4b47','stroke-dasharray':'6 5','stroke-width':1.6}))
+ for(let [source,color] of [['single','#06635e'],['split','#ad4d1e']]){
+  let coords=current.filter(r=>r.policy.startsWith(source)).map((r,i)=>[X(i),Y(measure(r)),measure(r)])
+  svg.append(node('polyline',{points:coords.map(r=>r.slice(0,2).join(',')).join(' '),fill:'none',stroke:color,'stroke-width':2.5,'stroke-dasharray':source==='split'?'6 3':'none'}))
+  for(let [x,y,v] of coords){
+   let n=source==='single'?node('circle',{cx:x,cy:y,r:5.5,fill:color}):node('polygon',{points:[x,y-5,x+5,y,x,y+5,x-5,y].join(' '),fill:color,stroke:'white','stroke-width':1})
+   n.append(node('title',{},source+' · '+fmt(v)));svg.append(n)
+  }
+ }
+ $('distance').textContent=(target===null?'':'The dashed guide is '+target+'%. ')+ 'Overlapping markers may hide a tie or a small gap. The table uses unrounded values to classify each option.'
+}
+function render(){
+ let old=$('view').value==='original'
+ if(old){$('lot').value='40';$('stay').value='0';if($n('copy')===50)$('copy').value='0'}
+ $('lot').disabled=$('stay').disabled=old;$('copy').options[1].disabled=old
+ const t=$n('goal'),cap=$n('cap'),c=$n('copy'),h=$n('stay'),lot=$n('lot')
+ const cfg=r=>r.cap===cap&&r.copy_pct===c, match=r=>cfg(r)&&r.persist_pct===h&&r.lot===lot,which=r=>match(r)&&r.target===t
+ current=(old?db.historical:db.grid).filter(match)
+ const parent=$('choice');parent.replaceChildren()
+ $('clock').textContent=old?'Original prices and 40-unit orders. Choose 0% or 100% copying. There is no day-to-day carryover.':'On a fresh day, B copies A’s delay label with the probability shown. Persistence carries both labels forward from yesterday.'
+ $('tag').textContent=old?'Historical results · 100 shared calendars':'Selected on 512 seasons · Scored on 1,024 fresh seasons'
+ $('headline').textContent=old?'Two objectives, one fill target':'How did the selected policies perform?'
+ $('basis').textContent=old?'Original 100 seasons':'Selection sample only · 512 seasons'
+ const pick=old?db.old.find(r=>cfg(r)&&r.target===t):db.selection.find(which)
+ const score=db.scores.filter(which)
+ for(let key of old?['holding','days']:['pooled','both']){
+   const box=add(parent,'section','')
+   add(box,'strong',({holding:'Lowest holding cost',days:'Fewest shortage days',pooled:'Pooled fill only',both:'Pooled fill + 90% of seasons'})[key])
+   add(box,'div',nameOf(pick[key]),'number')
+   if(pick[key]==='none'){add(box,'p','No listed rule met the selection requirements. No replacement was picked.');continue}
+   let v=old?current.find(r=>r.policy===pick[key]):score.find(r=>r.rule===key)
+   add(box,'p',pct(v.fill)+' pooled fill · '+fmt(v.days)+' shortage days per season')
+   add(box,'p',v['pass'+t]+' / '+fmt(v.n,0)+' seasons reached '+t+'% ('+pct(100*v['pass'+t]/v.n)+')')
+   add(box,'p',dollars(v.holding)+' holding · '+dollars(v.spend)+' committed per season')
+   if(!old){
+    add(box,'span','Season pass rate lower limit '+pct(v.lower_pct)+(v.bound_ok?' · at least 90%':' · below 90%'),'copy')
+    if(!v.pooled_ok)add(box,'b','Pooled target missed on fresh calendars.','bad')
+    else if(!v.pass_ok)add(box,'b','Fewer than nine in ten fresh seasons met the target.','bad')
+    else if(!v.bound_ok)add(box,'b','Observed rate meets 90%. The lower limit does not.','bad')
+   }
+ }
+ const dif=$('difference');dif.replaceChildren()
+ if(old){add(dif,'p','Both options require pooled fill of at least '+t+'%. The season pass rate is an additional diagnostic. It did not determine the original selections.')}
+ else{
+  let d=db.contrasts.find(which)
+  if(!d)add(dif,'p','There is no paired comparison because at least one selection rule had no eligible policy.')
+  else if(d.pooled===d.both)add(dif,'p','Both rules selected the same policy. The identical scores come from the same calendars.')
+  else add(dif,'p','With the extra requirement, '+d.gain+' seasons changed from fail to pass and '+d.loss+' from pass to fail. Change in pass rate '+fmt(d.pass_pp)+' percentage points (paired simulation standard error '+fmt(d.se_pass_pp)+'). Mean holding changed by '+dollars(d.holding_usd)+' and purchases by '+dollars(d.spend_usd)+'.')
+ }
+ const primary=cap===12000&&lot===40&&t===98
+ $('limit').textContent=old?'These 100 seasons were also used for selection. There is no separate test set here.':(primary?'The primary family uses one-sided binomial limits adjusted for 12 planned choices at 95% simultaneous confidence.':'These exploratory one-sided 95% binomial limits apply to individual choices only.')+' A lower limit below 90% cannot alone show the true simulated rate is below 90%. Inputs are assumed.'
+ $('rows').replaceChildren()
+ $('caption').textContent='Each row covers '+current[0].n+' seasons. Holding and purchase figures are mean dollars per season. Blocked days are means per season.'
+ for(let r of current){
+   const tr=add($('rows'),'tr','');add(tr,'th',nameOf(r.policy)).scope='row'
+   let s=100*r['pass'+t]/r.n
+   let data=[pct(r.fill),pct(s),pct(r.p05),fmt(r.days),dollars(r.holding),dollars(r.spend),fmt(r.blocked)]
+   data.forEach((v,i)=>{let td=add(tr,'td',v,i===0?r.fill>=t?'good':'low':i===1?s>=90?'good':'low':'');td.dataset.title=document.querySelectorAll('thead th')[i+1].textContent})
+ }
+ plot()
+}
+function preset(type,copy,persist){$('controls').reset();$('view').value=type;$('copy').value=String(copy);$('stay').value=String(persist);render()}
+$('controls').onreset=()=>setTimeout(render,0)
+$('baseline').onclick=()=>preset('original',0,0);$('joint').onclick=()=>preset('fresh',100,0);$('slow').onclick=()=>preset('fresh',50,75)
+document.addEventListener('change',render);window.addEventListener('resize',plot);render()
+</script></body></html>

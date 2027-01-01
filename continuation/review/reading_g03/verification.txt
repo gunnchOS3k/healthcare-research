@@ -1,0 +1,35 @@
+Fri Jan  1 16:04:56 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+../relief_roster/design.md: OK
+../relief_roster/results/choices.csv: OK
+../relief_roster/results/daily.csv: OK
+../relief_roster/results/groups.csv: OK
+../relief_roster/results/totals.csv: OK
+../../../projects/HW-02/arrivals.csv: OK
+README.md: OK
+sources.md: OK
+search.md: OK
+shift.py: OK
+test_g03.py: OK
+inputs.sha256: OK
+frozen.txt: OK
+results/comparison.csv: OK
+results/controls.csv: OK
+results/daily.csv: OK
+results/external.csv: OK
+results/groups.csv: OK
+results/totals.csv: OK
+test_contrasts (test_g03.G03.test_contrasts) ... ok
+test_denominators (test_g03.G03.test_denominators) ... ok
+test_finish_boundary_and_bypass (test_g03.G03.test_finish_boundary_and_bypass) ... ok
+test_minute_calendar (test_g03.G03.test_minute_calendar) ... ok
+test_replay (test_g03.G03.test_replay) ... ok
+test_rollups (test_g03.G03.test_rollups) ... ok
+test_same_length_and_controls (test_g03.G03.test_same_length_and_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.815s
+
+OK

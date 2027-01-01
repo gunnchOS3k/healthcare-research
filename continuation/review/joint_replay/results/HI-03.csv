@@ -1,0 +1,37 @@
+rule_a,rule_b,review_fraction,false_fraction,evidence,faulty,clean,total,review_max_allowed,shared_false_max_allowed,shared_misses_max_allowed,min_review,max_review,min_shared_miss,max_shared_miss,min_shared_false,max_shared_false,separately_possible,joint,review_actual,shared_miss_actual,shared_false_actual,matched
+rows,strict,1/8,1/3,pooled,192,144,336,42,48,0,260,260,0,0,0,0,0,forced fail,260,0,0,fail
+rows,strict,1/8,1/4,pooled,192,144,336,42,36,0,260,260,0,0,0,0,0,forced fail,260,0,0,fail
+rows,strict,1/3,1/3,pooled,192,144,336,112,48,0,260,260,0,0,0,0,0,forced fail,260,0,0,fail
+rows,strict,1/8,1/3,by variant,192,144,336,42,48,0,260,260,0,0,0,0,0,forced fail,260,0,0,fail
+rows,strict,1/8,1/4,by variant,192,144,336,42,36,0,260,260,0,0,0,0,0,forced fail,260,0,0,fail
+rows,strict,1/3,1/3,by variant,192,144,336,112,48,0,260,260,0,0,0,0,0,forced fail,260,0,0,fail
+rows,reconcile,1/8,1/3,pooled,192,144,336,42,48,0,240,240,0,0,0,0,0,forced fail,240,0,0,fail
+rows,reconcile,1/8,1/4,pooled,192,144,336,42,36,0,240,240,0,0,0,0,0,forced fail,240,0,0,fail
+rows,reconcile,1/3,1/3,pooled,192,144,336,112,48,0,240,240,0,0,0,0,0,forced fail,240,0,0,fail
+rows,reconcile,1/8,1/3,by variant,192,144,336,42,48,0,240,240,0,0,0,0,0,forced fail,240,0,0,fail
+rows,reconcile,1/8,1/4,by variant,192,144,336,42,36,0,240,240,0,0,0,0,0,forced fail,240,0,0,fail
+rows,reconcile,1/3,1/3,by variant,192,144,336,112,48,0,240,240,0,0,0,0,0,forced fail,240,0,0,fail
+rows,expanded,1/8,1/3,pooled,192,144,336,42,48,0,144,144,48,48,0,0,0,forced fail,144,48,0,fail
+rows,expanded,1/8,1/4,pooled,192,144,336,42,36,0,144,144,48,48,0,0,0,forced fail,144,48,0,fail
+rows,expanded,1/3,1/3,pooled,192,144,336,112,48,0,144,144,48,48,0,0,0,forced fail,144,48,0,fail
+rows,expanded,1/8,1/3,by variant,192,144,336,42,48,0,144,144,48,48,0,0,0,forced fail,144,48,0,fail
+rows,expanded,1/8,1/4,by variant,192,144,336,42,36,0,144,144,48,48,0,0,0,forced fail,144,48,0,fail
+rows,expanded,1/3,1/3,by variant,192,144,336,112,48,0,144,144,48,48,0,0,0,forced fail,144,48,0,fail
+strict,reconcile,1/8,1/3,pooled,192,144,336,42,48,0,20,116,0,0,0,48,1,unresolved,20,0,48,pass
+strict,reconcile,1/8,1/4,pooled,192,144,336,42,36,0,20,116,0,0,0,48,1,forced fail,20,0,48,fail
+strict,reconcile,1/3,1/3,pooled,192,144,336,112,48,0,20,116,0,0,0,48,1,unresolved,20,0,48,pass
+strict,reconcile,1/8,1/3,by variant,192,144,336,42,48,0,20,20,0,0,48,48,1,forced pass,20,0,48,pass
+strict,reconcile,1/8,1/4,by variant,192,144,336,42,36,0,20,20,0,0,48,48,0,forced fail,20,0,48,fail
+strict,reconcile,1/3,1/3,by variant,192,144,336,112,48,0,20,20,0,0,48,48,1,forced pass,20,0,48,pass
+strict,expanded,1/8,1/3,pooled,192,144,336,42,48,0,116,116,0,0,0,0,0,forced fail,116,0,0,fail
+strict,expanded,1/8,1/4,pooled,192,144,336,42,36,0,116,116,0,0,0,0,0,forced fail,116,0,0,fail
+strict,expanded,1/3,1/3,pooled,192,144,336,112,48,0,116,116,0,0,0,0,0,forced fail,116,0,0,fail
+strict,expanded,1/8,1/3,by variant,192,144,336,42,48,0,116,116,0,0,0,0,0,forced fail,116,0,0,fail
+strict,expanded,1/8,1/4,by variant,192,144,336,42,36,0,116,116,0,0,0,0,0,forced fail,116,0,0,fail
+strict,expanded,1/3,1/3,by variant,192,144,336,112,48,0,116,116,0,0,0,0,0,forced fail,116,0,0,fail
+reconcile,expanded,1/8,1/3,pooled,192,144,336,42,48,0,96,96,0,0,0,0,0,forced fail,96,0,0,fail
+reconcile,expanded,1/8,1/4,pooled,192,144,336,42,36,0,96,96,0,0,0,0,0,forced fail,96,0,0,fail
+reconcile,expanded,1/3,1/3,pooled,192,144,336,112,48,0,96,96,0,0,0,0,1,forced pass,96,0,0,pass
+reconcile,expanded,1/8,1/3,by variant,192,144,336,42,48,0,96,96,0,0,0,0,0,forced fail,96,0,0,fail
+reconcile,expanded,1/8,1/4,by variant,192,144,336,42,36,0,96,96,0,0,0,0,0,forced fail,96,0,0,fail
+reconcile,expanded,1/3,1/3,by variant,192,144,336,112,48,0,96,96,0,0,0,0,1,forced pass,96,0,0,pass

@@ -1,0 +1,12 @@
+test_all_source_ledgers_and_review_allowance (test_compare.Compare.test_all_source_ledgers_and_review_allowance) ... ok
+test_byte_rebuild (test_compare.Compare.test_byte_rebuild) ... ok
+test_concrete_witness_pairs (test_compare.Compare.test_concrete_witness_pairs) ... ok
+test_cost_and_projection_monotonicity (test_compare.Compare.test_cost_and_projection_monotonicity) ... ok
+test_legacy_event_controls (test_compare.Compare.test_legacy_event_controls) ... ok
+test_legacy_visits_and_separate_recovery_controls (test_compare.Compare.test_legacy_visits_and_separate_recovery_controls) ... ok
+test_literal_arrivals_and_early_shortcut (test_compare.Compare.test_literal_arrivals_and_early_shortcut) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.728s
+
+OK

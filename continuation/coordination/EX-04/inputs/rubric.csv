@@ -1,0 +1,7 @@
+gate,evidence,required_role,version_bound
+G1,repeatability,Engineering,yes
+G2,comparison,Methods,yes
+G3,harms review,Independent,yes
+G4,accessibility,Design,yes
+G5,privacy assessment,Privacy,no
+G6,monitoring and stop,Operations,yes

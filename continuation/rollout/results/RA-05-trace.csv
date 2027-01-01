@@ -1,0 +1,97 @@
+setting,gate,topic,record,review_day,result,steward,age,gap,passed
+updates 0 day 15 valid 30d,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+updates 0 day 15 valid 30d,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+updates 0 day 15 valid 30d,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+updates 0 day 15 valid 30d,G4,resource estimate,Cost01,7,verified,Finance,8,,1
+updates 0 day 15 valid 30d,G5,accessibility,Access01,10,failed,Design,5,failed,0
+updates 0 day 15 valid 30d,G6,stop procedure,Hold01,15,verified,Operations,0,,1
+updates 0 day 15 valid 60d,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+updates 0 day 15 valid 60d,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+updates 0 day 15 valid 60d,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+updates 0 day 15 valid 60d,G4,resource estimate,Cost01,7,verified,Finance,8,,1
+updates 0 day 15 valid 60d,G5,accessibility,Access01,10,failed,Design,5,failed,0
+updates 0 day 15 valid 60d,G6,stop procedure,Hold01,15,verified,Operations,0,,1
+updates 0 day 25 valid 30d,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+updates 0 day 25 valid 30d,G2,usage rights,,0,pending,ResearchOffice,25,no record / pending,0
+updates 0 day 25 valid 30d,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+updates 0 day 25 valid 30d,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+updates 0 day 25 valid 30d,G5,accessibility,Access01,10,failed,Design,15,failed,0
+updates 0 day 25 valid 30d,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+updates 0 day 25 valid 60d,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+updates 0 day 25 valid 60d,G2,usage rights,,0,pending,ResearchOffice,25,no record / pending,0
+updates 0 day 25 valid 60d,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+updates 0 day 25 valid 60d,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+updates 0 day 25 valid 60d,G5,accessibility,Access01,10,failed,Design,15,failed,0
+updates 0 day 25 valid 60d,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+updates 0 day 45 valid 30d,G1,technical replay,Rebuild01,0,verified,Engineering,45,stale,0
+updates 0 day 45 valid 30d,G2,usage rights,,0,pending,ResearchOffice,45,no record / pending / stale,0
+updates 0 day 45 valid 30d,G3,independent oversight,Observer01,5,verified,Methods,40,stale,0
+updates 0 day 45 valid 30d,G4,resource estimate,Cost01,7,verified,Finance,38,stale,0
+updates 0 day 45 valid 30d,G5,accessibility,Access01,10,failed,Design,35,failed / stale,0
+updates 0 day 45 valid 30d,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+updates 0 day 45 valid 60d,G1,technical replay,Rebuild01,0,verified,Engineering,45,,1
+updates 0 day 45 valid 60d,G2,usage rights,,0,pending,ResearchOffice,45,no record / pending,0
+updates 0 day 45 valid 60d,G3,independent oversight,Observer01,5,verified,Methods,40,,1
+updates 0 day 45 valid 60d,G4,resource estimate,Cost01,7,verified,Finance,38,,1
+updates 0 day 45 valid 60d,G5,accessibility,Access01,10,failed,Design,35,failed,0
+updates 0 day 45 valid 60d,G6,stop procedure,Hold01,15,verified,Operations,30,,1
+updates 0 day 55 valid 30d,G1,technical replay,Rebuild01,0,verified,Engineering,55,stale,0
+updates 0 day 55 valid 30d,G2,usage rights,,0,pending,ResearchOffice,55,no record / pending / stale,0
+updates 0 day 55 valid 30d,G3,independent oversight,Observer01,5,verified,Methods,50,stale,0
+updates 0 day 55 valid 30d,G4,resource estimate,Cost01,7,verified,Finance,48,stale,0
+updates 0 day 55 valid 30d,G5,accessibility,Access01,10,failed,Design,45,failed / stale,0
+updates 0 day 55 valid 30d,G6,stop procedure,Hold01,15,verified,Operations,40,stale,0
+updates 0 day 55 valid 60d,G1,technical replay,Rebuild01,0,verified,Engineering,55,,1
+updates 0 day 55 valid 60d,G2,usage rights,,0,pending,ResearchOffice,55,no record / pending,0
+updates 0 day 55 valid 60d,G3,independent oversight,Observer01,5,verified,Methods,50,,1
+updates 0 day 55 valid 60d,G4,resource estimate,Cost01,7,verified,Finance,48,,1
+updates 0 day 55 valid 60d,G5,accessibility,Access01,10,failed,Design,45,failed,0
+updates 0 day 55 valid 60d,G6,stop procedure,Hold01,15,verified,Operations,40,,1
+updates 1 day 15 valid 30d,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+updates 1 day 15 valid 30d,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+updates 1 day 15 valid 30d,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+updates 1 day 15 valid 30d,G4,resource estimate,Cost01,7,verified,Finance,8,,1
+updates 1 day 15 valid 30d,G5,accessibility,Access01,10,failed,Design,5,failed,0
+updates 1 day 15 valid 30d,G6,stop procedure,Hold01,15,verified,Operations,0,,1
+updates 1 day 15 valid 60d,G1,technical replay,Rebuild01,0,verified,Engineering,15,,1
+updates 1 day 15 valid 60d,G2,usage rights,,0,pending,ResearchOffice,15,no record / pending,0
+updates 1 day 15 valid 60d,G3,independent oversight,Observer01,5,verified,Methods,10,,1
+updates 1 day 15 valid 60d,G4,resource estimate,Cost01,7,verified,Finance,8,,1
+updates 1 day 15 valid 60d,G5,accessibility,Access01,10,failed,Design,5,failed,0
+updates 1 day 15 valid 60d,G6,stop procedure,Hold01,15,verified,Operations,0,,1
+updates 1 day 25 valid 30d,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+updates 1 day 25 valid 30d,G2,usage rights,Scope02,20,verified,ResearchOffice,5,,1
+updates 1 day 25 valid 30d,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+updates 1 day 25 valid 30d,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+updates 1 day 25 valid 30d,G5,accessibility,Access02,25,verified,Design,0,,1
+updates 1 day 25 valid 30d,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+updates 1 day 25 valid 60d,G1,technical replay,Rebuild01,0,verified,Engineering,25,,1
+updates 1 day 25 valid 60d,G2,usage rights,Scope02,20,verified,ResearchOffice,5,,1
+updates 1 day 25 valid 60d,G3,independent oversight,Observer01,5,verified,Methods,20,,1
+updates 1 day 25 valid 60d,G4,resource estimate,Cost01,7,verified,Finance,18,,1
+updates 1 day 25 valid 60d,G5,accessibility,Access02,25,verified,Design,0,,1
+updates 1 day 25 valid 60d,G6,stop procedure,Hold01,15,verified,Operations,10,,1
+updates 1 day 45 valid 30d,G1,technical replay,Rebuild02,45,verified,Engineering,0,,1
+updates 1 day 45 valid 30d,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+updates 1 day 45 valid 30d,G3,independent oversight,Observer02,45,verified,Methods,0,,1
+updates 1 day 45 valid 30d,G4,resource estimate,Cost02,45,verified,Finance,0,,1
+updates 1 day 45 valid 30d,G5,accessibility,Access02,25,verified,Design,20,,1
+updates 1 day 45 valid 30d,G6,stop procedure,Hold02,45,verified,Operations,0,,1
+updates 1 day 45 valid 60d,G1,technical replay,Rebuild02,45,verified,Engineering,0,,1
+updates 1 day 45 valid 60d,G2,usage rights,Scope02,20,verified,ResearchOffice,25,,1
+updates 1 day 45 valid 60d,G3,independent oversight,Observer02,45,verified,Methods,0,,1
+updates 1 day 45 valid 60d,G4,resource estimate,Cost02,45,verified,Finance,0,,1
+updates 1 day 45 valid 60d,G5,accessibility,Access02,25,verified,Design,20,,1
+updates 1 day 45 valid 60d,G6,stop procedure,Hold02,45,verified,Operations,0,,1
+updates 1 day 55 valid 30d,G1,technical replay,Rebuild02,45,verified,Engineering,10,,1
+updates 1 day 55 valid 30d,G2,usage rights,Scope02,20,verified,ResearchOffice,35,stale,0
+updates 1 day 55 valid 30d,G3,independent oversight,Observer02,45,verified,Methods,10,,1
+updates 1 day 55 valid 30d,G4,resource estimate,Cost02,45,verified,Finance,10,,1
+updates 1 day 55 valid 30d,G5,accessibility,Access02,25,verified,Design,30,,1
+updates 1 day 55 valid 30d,G6,stop procedure,Hold02,45,verified,Operations,10,,1
+updates 1 day 55 valid 60d,G1,technical replay,Rebuild02,45,verified,Engineering,10,,1
+updates 1 day 55 valid 60d,G2,usage rights,Scope02,20,verified,ResearchOffice,35,,1
+updates 1 day 55 valid 60d,G3,independent oversight,Observer02,45,verified,Methods,10,,1
+updates 1 day 55 valid 60d,G4,resource estimate,Cost02,45,verified,Finance,10,,1
+updates 1 day 55 valid 60d,G5,accessibility,Access02,25,verified,Design,30,,1
+updates 1 day 55 valid 60d,G6,stop procedure,Hold02,45,verified,Operations,10,,1

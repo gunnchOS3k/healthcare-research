@@ -1,0 +1,13 @@
+bid,control,promise,artifact,review,age_days
+A,privacy,yes,AP,verified,90
+A,support,yes,AS,verified,10
+A,exit,yes,AX,verified,50
+B,privacy,yes,BP,verified,15
+B,support,yes,BS,verified,45
+B,exit,yes,BX,verified,30
+C,privacy,yes,,absent,0
+C,support,yes,CS,verified,12
+C,exit,yes,CX,verified,7
+D,privacy,yes,DP,verified,24
+D,support,yes,DS,pending,11
+D,exit,no,,absent,0

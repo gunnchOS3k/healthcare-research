@@ -1,0 +1,138 @@
+{
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A41570085+OR+EXT_ID%3A31017064+OR+EXT_ID%3A30441246+OR+EXT_ID%3A34460182+OR+EXT_ID%3A35340826+OR+EXT_ID%3A40200466+OR+EXT_ID%3A42374561+OR+EXT_ID%3A42644762+OR+EXT_ID%3A41528769%29&format=json&pageSize=20&resultType=core",
+ "utc": "2026-12-27T20:20:40.795997+00:00",
+ "records": {
+  "G01": {
+   "pmid": "41570085",
+   "title": "Development of an acuity scoring system to proactively address drug shortages and increase supply chain resiliency.",
+   "pmcid": null,
+   "doi": "10.1093/ajhp/zxag017",
+   "characters": 1596,
+   "description_digest": "5b90349d06f7620798c339464d6bff59414dc0149c1f93ca337bff33f451b3cd",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G02": {
+   "pmid": "31017064",
+   "title": "A decision support simulation model for bed management in healthcare.",
+   "pmcid": null,
+   "doi": "10.1108/ijhcqa-10-2017-0186",
+   "characters": 1888,
+   "description_digest": "d7d4f05bb05b370b863aa91d026fb371172eb5e13591f7e9a019f2bdfb2d7510",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G03": {
+   "pmid": "30441246",
+   "title": "Methodologies for workforce optimization in Hospital's Emergency Department.",
+   "pmcid": null,
+   "doi": "10.1109/embc.2018.8513391",
+   "characters": 935,
+   "description_digest": "34db805a98b0070fc7bf4da14b5e2cc8b47e2f4d02ed94cb54bce8d61ffd9e85",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G04": {
+   "pmid": "34460182",
+   "title": "Modeling financial outcomes and quantifying risk in episode-based payment models.",
+   "pmcid": null,
+   "doi": "10.37765/ajmc.2021.88729",
+   "characters": 1844,
+   "description_digest": "ba1373063c2190c2d3f6a15a535c17890561139e3749fcbfd1c0845968af9a41",
+   "types": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S.",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G05": {
+   "pmid": "35340826",
+   "title": "Surgical scheduling by Fuzzy model considering inpatient beds shortage under uncertain surgery durations.",
+   "pmcid": "PMC8939402",
+   "doi": "10.1007/s10479-022-04645-z",
+   "characters": 2003,
+   "description_digest": "7b91698186452aa5d715bd9dc593323d8c4361e8688570068d36be5ca908d11d",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G06": {
+   "pmid": "40200466",
+   "title": "Business Process Mining in Healthcare with State-of-the-Art Open Source Tools.",
+   "pmcid": null,
+   "doi": "10.3233/shti250069",
+   "characters": 837,
+   "description_digest": "ef8e7b30e30ef12702031a18e9952b32c1e95400a0814d1b0579d6dcfeb907d3",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G07": {
+   "pmid": "42374561",
+   "title": "Toward maternal health equity in Iran: nationwide analysis of spatial and resource distribution in primary healthcare.",
+   "pmcid": "PMC13584368",
+   "doi": "10.1186/s13690-026-02001-2",
+   "characters": 2082,
+   "description_digest": "02b83eb11bd5db61993e3dfd5dd36a77f0a918b9c3622d66c87cf8832c969ea5",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G08": {
+   "pmid": "42644762",
+   "title": "A transmural allied healthcare pathway (TULIP): a multi-methods process evaluation.",
+   "pmcid": null,
+   "doi": "10.1097/xeb.0000000000000648",
+   "characters": 1881,
+   "description_digest": "1c524d25338b09605c8ea6dbe1d5b99cc0e8faad2c0386806995a882793a7ed4",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G09": {
+   "pmid": "41528769",
+   "title": "A Systematized Review of Prioritization Methods Utilized in Community Health Needs Assessments Among Nonprofit Hospital Systems in the US.",
+   "pmcid": "PMC12998767",
+   "doi": "10.1097/phh.0000000000002279",
+   "characters": 2323,
+   "description_digest": "9c2ed052a0412977e5d69452163d954fcb01d3aafbcdd886a930f88871a3be28",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Systematic Review",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  }
+ }
+}

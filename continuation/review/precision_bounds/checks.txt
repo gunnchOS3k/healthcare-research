@@ -1,0 +1,26 @@
+Fri Jan  1 18:02:45 UTC 2027
+Python 3.14.7
+design.md: OK
+source.md: OK
+routes.md: OK
+acc.csv: OK
+../signal_reference/inputs/coefficients.csv: OK
+../signal_reference/inputs/credit.txt: OK
+../signal_reference/targets.csv: OK
+../signal_reference/results/benchmark.csv: OK
+../signal_reference/factors.py: OK
+../signal_reference/design.md: OK
+test_all_64_vertices_per_matrix (test_precision.Assessment.test_all_64_vertices_per_matrix) ... ok
+test_byte_rebuild (test_precision.Assessment.test_byte_rebuild) ... ok
+test_complete_summary (test_precision.Assessment.test_complete_summary) ... ok
+test_edge_negative_crossing_and_incompatible_shifts (test_precision.Assessment.test_edge_negative_crossing_and_incompatible_shifts) ... ok
+test_grid_sweep_on_original_coefficients (test_precision.Assessment.test_grid_sweep_on_original_coefficients) ... ok
+test_lone_gyro_edge_needs_mixed_ties (test_precision.Assessment.test_lone_gyro_edge_needs_mixed_ties) ... ok
+test_signed_axes_units_and_historical_tolerance (test_precision.Assessment.test_signed_axes_units_and_historical_tolerance) ... ok
+test_six_place_predictions_against_decimal (test_precision.Assessment.test_six_place_predictions_against_decimal) ... ok
+test_witness_reconstructs_same_six_inputs_and_four_targets (test_precision.Assessment.test_witness_reconstructs_same_six_inputs_and_four_targets) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.271s
+
+OK

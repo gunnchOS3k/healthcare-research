@@ -1,0 +1,819 @@
+rule,log,histories,actual,compared,base,count,loss,speed,count+speed
+labels,labels,504,base count loss speed,base count loss speed,hold,hold,hold,hold,differ
+bucket,b111,6,count loss speed,count loss speed,differ,hold,hold,hold,differ
+bucket,b112,18,count loss speed,count loss speed,differ,hold,hold,hold,differ
+bucket,b113,18,count loss,count loss,differ,hold,hold,differ,differ
+bucket,b121,18,count loss speed,count loss speed,differ,hold,hold,hold,differ
+bucket,b122,18,loss speed,loss speed,differ,differ,hold,hold,differ
+bucket,b123,27,count loss,count loss,differ,hold,hold,differ,differ
+bucket,b131,18,count speed,count speed,differ,hold,differ,hold,differ
+bucket,b132,27,count speed,count speed,differ,hold,differ,hold,differ
+bucket,b133,18,count,count,differ,agree,differ,differ,differ
+bucket,b211,18,count loss speed,count loss speed,differ,hold,hold,hold,differ
+bucket,b212,18,count speed,count speed,differ,hold,differ,hold,differ
+bucket,b213,27,count loss,count loss,differ,hold,hold,differ,differ
+bucket,b221,18,count loss,count loss,differ,hold,hold,differ,differ
+bucket,b222,6,count loss speed,count loss speed,differ,hold,hold,hold,differ
+bucket,b223,18,count loss,count loss,differ,hold,hold,differ,differ
+bucket,b231,27,count speed,count speed,differ,hold,differ,hold,differ
+bucket,b232,18,count speed,count speed,differ,hold,differ,hold,differ
+bucket,b233,18,base count,base count,hold,hold,differ,differ,differ
+bucket,b311,18,loss speed,loss speed,differ,differ,hold,hold,differ
+bucket,b312,27,loss speed,loss speed,differ,differ,hold,hold,differ
+bucket,b313,18,loss,loss,differ,differ,agree,differ,differ
+bucket,b321,27,loss speed,loss speed,differ,differ,hold,hold,differ
+bucket,b322,18,loss speed,loss speed,differ,differ,hold,hold,differ
+bucket,b323,18,base loss,base loss,hold,differ,hold,differ,differ
+bucket,b331,18,speed,speed,differ,differ,differ,agree,differ
+bucket,b332,18,base speed,base speed,hold,differ,differ,hold,differ
+bucket,b333,6,base,base,agree,differ,differ,differ,differ
+order,b111 o123,1,speed,speed,differ,differ,differ,agree,differ
+order,b111 o132,1,loss,loss,differ,differ,agree,differ,differ
+order,b111 o213,1,speed,speed,differ,differ,differ,agree,differ
+order,b111 o231,1,count,count,differ,agree,differ,differ,differ
+order,b111 o312,1,loss,loss,differ,differ,agree,differ,differ
+order,b111 o321,1,count,count,differ,agree,differ,differ,differ
+order,b112 o123,9,loss speed,loss speed,differ,differ,hold,hold,differ
+order,b112 o213,9,count speed,count speed,differ,hold,differ,hold,differ
+order,b113 o123,9,loss,loss,differ,differ,agree,differ,differ
+order,b113 o213,9,count,count,differ,agree,differ,differ,differ
+order,b121 o132,9,loss speed,loss speed,differ,differ,hold,hold,differ
+order,b121 o312,9,count loss,count loss,differ,hold,hold,differ,differ
+order,b122 o123,9,loss speed,loss speed,differ,differ,hold,hold,differ
+order,b122 o132,9,loss speed,loss speed,differ,differ,hold,hold,differ
+order,b123 o123,27,count loss,count loss,differ,hold,hold,differ,differ
+order,b131 o132,9,speed,speed,differ,differ,differ,agree,differ
+order,b131 o312,9,count,count,differ,agree,differ,differ,differ
+order,b132 o132,27,count speed,count speed,differ,hold,differ,hold,differ
+order,b133 o123,9,count,count,differ,agree,differ,differ,differ
+order,b133 o132,9,count,count,differ,agree,differ,differ,differ
+order,b211 o231,9,count speed,count speed,differ,hold,differ,hold,differ
+order,b211 o321,9,count loss,count loss,differ,hold,hold,differ,differ
+order,b212 o213,9,count speed,count speed,differ,hold,differ,hold,differ
+order,b212 o231,9,count speed,count speed,differ,hold,differ,hold,differ
+order,b213 o213,27,count loss,count loss,differ,hold,hold,differ,differ
+order,b221 o312,9,count loss,count loss,differ,hold,hold,differ,differ
+order,b221 o321,9,count loss,count loss,differ,hold,hold,differ,differ
+order,b222 o123,1,loss,loss,differ,differ,agree,differ,differ
+order,b222 o132,1,speed,speed,differ,differ,differ,agree,differ
+order,b222 o213,1,count,count,differ,agree,differ,differ,differ
+order,b222 o231,1,speed,speed,differ,differ,differ,agree,differ
+order,b222 o312,1,count,count,differ,agree,differ,differ,differ
+order,b222 o321,1,loss,loss,differ,differ,agree,differ,differ
+order,b223 o123,9,count loss,count loss,differ,hold,hold,differ,differ
+order,b223 o213,9,count loss,count loss,differ,hold,hold,differ,differ
+order,b231 o312,27,count speed,count speed,differ,hold,differ,hold,differ
+order,b232 o132,9,count speed,count speed,differ,hold,differ,hold,differ
+order,b232 o312,9,count speed,count speed,differ,hold,differ,hold,differ
+order,b233 o123,9,base count,base count,hold,hold,differ,differ,differ
+order,b233 o132,9,base count,base count,hold,hold,differ,differ,differ
+order,b311 o231,9,speed,speed,differ,differ,differ,agree,differ
+order,b311 o321,9,loss,loss,differ,differ,agree,differ,differ
+order,b312 o231,27,loss speed,loss speed,differ,differ,hold,hold,differ
+order,b313 o213,9,loss,loss,differ,differ,agree,differ,differ
+order,b313 o231,9,loss,loss,differ,differ,agree,differ,differ
+order,b321 o321,27,loss speed,loss speed,differ,differ,hold,hold,differ
+order,b322 o231,9,loss speed,loss speed,differ,differ,hold,hold,differ
+order,b322 o321,9,loss speed,loss speed,differ,differ,hold,hold,differ
+order,b323 o213,9,base loss,base loss,hold,differ,hold,differ,differ
+order,b323 o231,9,base loss,base loss,hold,differ,hold,differ,differ
+order,b331 o312,9,speed,speed,differ,differ,differ,agree,differ
+order,b331 o321,9,speed,speed,differ,differ,differ,agree,differ
+order,b332 o312,9,base speed,base speed,hold,differ,differ,hold,differ
+order,b332 o321,9,base speed,base speed,hold,differ,differ,hold,differ
+order,b333 o123,1,base,base,agree,differ,differ,differ,differ
+order,b333 o132,1,base,base,agree,differ,differ,differ,differ
+order,b333 o213,1,base,base,agree,differ,differ,differ,differ
+order,b333 o231,1,base,base,agree,differ,differ,differ,differ
+order,b333 o312,1,base,base,agree,differ,differ,differ,differ
+order,b333 o321,1,base,base,agree,differ,differ,differ,differ
+boundary,b111 f111,6,count loss speed,count loss speed,differ,hold,hold,hold,differ
+boundary,b112 f110,6,count loss,count loss,differ,hold,hold,differ,differ
+boundary,b112 f111,12,speed,speed,differ,differ,differ,agree,differ
+boundary,b113 f110,18,count loss,count loss,differ,hold,hold,differ,differ
+boundary,b121 f101,6,count speed,count speed,differ,hold,differ,hold,differ
+boundary,b121 f111,12,loss,loss,differ,differ,agree,differ,differ
+boundary,b122 f101,6,speed,speed,differ,differ,differ,agree,differ
+boundary,b122 f110,6,loss,loss,differ,differ,agree,differ,differ
+boundary,b122 f111,6,loss speed,loss speed,differ,differ,hold,hold,differ
+boundary,b123 f100,9,count,count,differ,agree,differ,differ,differ
+boundary,b123 f110,18,loss,loss,differ,differ,agree,differ,differ
+boundary,b131 f101,18,count speed,count speed,differ,hold,differ,hold,differ
+boundary,b132 f100,9,count,count,differ,agree,differ,differ,differ
+boundary,b132 f101,18,speed,speed,differ,differ,differ,agree,differ
+boundary,b133 f100,18,count,count,differ,agree,differ,differ,differ
+boundary,b211 f011,6,loss speed,loss speed,differ,differ,hold,hold,differ
+boundary,b211 f111,12,count,count,differ,agree,differ,differ,differ
+boundary,b212 f011,6,speed,speed,differ,differ,differ,agree,differ
+boundary,b212 f110,6,count,count,differ,agree,differ,differ,differ
+boundary,b212 f111,6,count speed,count speed,differ,hold,differ,hold,differ
+boundary,b213 f010,9,loss,loss,differ,differ,agree,differ,differ
+boundary,b213 f110,18,count,count,differ,agree,differ,differ,differ
+boundary,b221 f011,6,loss,loss,differ,differ,agree,differ,differ
+boundary,b221 f101,6,count,count,differ,agree,differ,differ,differ
+boundary,b221 f111,6,count loss,count loss,differ,hold,hold,differ,differ
+boundary,b222 f011,2,loss speed,loss speed,differ,differ,hold,hold,differ
+boundary,b222 f101,2,count speed,count speed,differ,hold,differ,hold,differ
+boundary,b222 f110,2,count loss,count loss,differ,hold,hold,differ,differ
+boundary,b223 f010,6,loss,loss,differ,differ,agree,differ,differ
+boundary,b223 f100,6,count,count,differ,agree,differ,differ,differ
+boundary,b223 f110,6,count loss,count loss,differ,hold,hold,differ,differ
+boundary,b231 f001,9,speed,speed,differ,differ,differ,agree,differ
+boundary,b231 f101,18,count,count,differ,agree,differ,differ,differ
+boundary,b232 f001,6,speed,speed,differ,differ,differ,agree,differ
+boundary,b232 f100,6,count,count,differ,agree,differ,differ,differ
+boundary,b232 f101,6,count speed,count speed,differ,hold,differ,hold,differ
+boundary,b233 f000,6,base,base,agree,differ,differ,differ,differ
+boundary,b233 f100,12,count,count,differ,agree,differ,differ,differ
+boundary,b311 f011,18,loss speed,loss speed,differ,differ,hold,hold,differ
+boundary,b312 f010,9,loss,loss,differ,differ,agree,differ,differ
+boundary,b312 f011,18,speed,speed,differ,differ,differ,agree,differ
+boundary,b313 f010,18,loss,loss,differ,differ,agree,differ,differ
+boundary,b321 f001,9,speed,speed,differ,differ,differ,agree,differ
+boundary,b321 f011,18,loss,loss,differ,differ,agree,differ,differ
+boundary,b322 f001,6,speed,speed,differ,differ,differ,agree,differ
+boundary,b322 f010,6,loss,loss,differ,differ,agree,differ,differ
+boundary,b322 f011,6,loss speed,loss speed,differ,differ,hold,hold,differ
+boundary,b323 f000,6,base,base,agree,differ,differ,differ,differ
+boundary,b323 f010,12,loss,loss,differ,differ,agree,differ,differ
+boundary,b331 f001,18,speed,speed,differ,differ,differ,agree,differ
+boundary,b332 f000,6,base,base,agree,differ,differ,differ,differ
+boundary,b332 f001,12,speed,speed,differ,differ,differ,agree,differ
+boundary,b333 f000,6,base,base,agree,differ,differ,differ,differ
+both,b111 o123 f111,1,speed,speed,differ,differ,differ,agree,differ
+both,b111 o132 f111,1,loss,loss,differ,differ,agree,differ,differ
+both,b111 o213 f111,1,speed,speed,differ,differ,differ,agree,differ
+both,b111 o231 f111,1,count,count,differ,agree,differ,differ,differ
+both,b111 o312 f111,1,loss,loss,differ,differ,agree,differ,differ
+both,b111 o321 f111,1,count,count,differ,agree,differ,differ,differ
+both,b112 o123 f110,3,loss,loss,differ,differ,agree,differ,differ
+both,b112 o123 f111,6,speed,speed,differ,differ,differ,agree,differ
+both,b112 o213 f110,3,count,count,differ,agree,differ,differ,differ
+both,b112 o213 f111,6,speed,speed,differ,differ,differ,agree,differ
+both,b113 o123 f110,9,loss,loss,differ,differ,agree,differ,differ
+both,b113 o213 f110,9,count,count,differ,agree,differ,differ,differ
+both,b121 o132 f101,3,speed,speed,differ,differ,differ,agree,differ
+both,b121 o132 f111,6,loss,loss,differ,differ,agree,differ,differ
+both,b121 o312 f101,3,count,count,differ,agree,differ,differ,differ
+both,b121 o312 f111,6,loss,loss,differ,differ,agree,differ,differ
+both,b122 o123 f110,6,loss,loss,differ,differ,agree,differ,differ
+both,b122 o123 f111,3,speed,speed,differ,differ,differ,agree,differ
+both,b122 o132 f101,6,speed,speed,differ,differ,differ,agree,differ
+both,b122 o132 f111,3,loss,loss,differ,differ,agree,differ,differ
+both,b123 o123 f100,9,count,count,differ,agree,differ,differ,differ
+both,b123 o123 f110,18,loss,loss,differ,differ,agree,differ,differ
+both,b131 o132 f101,9,speed,speed,differ,differ,differ,agree,differ
+both,b131 o312 f101,9,count,count,differ,agree,differ,differ,differ
+both,b132 o132 f100,9,count,count,differ,agree,differ,differ,differ
+both,b132 o132 f101,18,speed,speed,differ,differ,differ,agree,differ
+both,b133 o123 f100,9,count,count,differ,agree,differ,differ,differ
+both,b133 o132 f100,9,count,count,differ,agree,differ,differ,differ
+both,b211 o231 f011,3,speed,speed,differ,differ,differ,agree,differ
+both,b211 o231 f111,6,count,count,differ,agree,differ,differ,differ
+both,b211 o321 f011,3,loss,loss,differ,differ,agree,differ,differ
+both,b211 o321 f111,6,count,count,differ,agree,differ,differ,differ
+both,b212 o213 f110,6,count,count,differ,agree,differ,differ,differ
+both,b212 o213 f111,3,speed,speed,differ,differ,differ,agree,differ
+both,b212 o231 f011,6,speed,speed,differ,differ,differ,agree,differ
+both,b212 o231 f111,3,count,count,differ,agree,differ,differ,differ
+both,b213 o213 f010,9,loss,loss,differ,differ,agree,differ,differ
+both,b213 o213 f110,18,count,count,differ,agree,differ,differ,differ
+both,b221 o312 f101,6,count,count,differ,agree,differ,differ,differ
+both,b221 o312 f111,3,loss,loss,differ,differ,agree,differ,differ
+both,b221 o321 f011,6,loss,loss,differ,differ,agree,differ,differ
+both,b221 o321 f111,3,count,count,differ,agree,differ,differ,differ
+both,b222 o123 f110,1,loss,loss,differ,differ,agree,differ,differ
+both,b222 o132 f101,1,speed,speed,differ,differ,differ,agree,differ
+both,b222 o213 f110,1,count,count,differ,agree,differ,differ,differ
+both,b222 o231 f011,1,speed,speed,differ,differ,differ,agree,differ
+both,b222 o312 f101,1,count,count,differ,agree,differ,differ,differ
+both,b222 o321 f011,1,loss,loss,differ,differ,agree,differ,differ
+both,b223 o123 f100,6,count,count,differ,agree,differ,differ,differ
+both,b223 o123 f110,3,loss,loss,differ,differ,agree,differ,differ
+both,b223 o213 f010,6,loss,loss,differ,differ,agree,differ,differ
+both,b223 o213 f110,3,count,count,differ,agree,differ,differ,differ
+both,b231 o312 f001,9,speed,speed,differ,differ,differ,agree,differ
+both,b231 o312 f101,18,count,count,differ,agree,differ,differ,differ
+both,b232 o132 f100,6,count,count,differ,agree,differ,differ,differ
+both,b232 o132 f101,3,speed,speed,differ,differ,differ,agree,differ
+both,b232 o312 f001,6,speed,speed,differ,differ,differ,agree,differ
+both,b232 o312 f101,3,count,count,differ,agree,differ,differ,differ
+both,b233 o123 f000,3,base,base,agree,differ,differ,differ,differ
+both,b233 o123 f100,6,count,count,differ,agree,differ,differ,differ
+both,b233 o132 f000,3,base,base,agree,differ,differ,differ,differ
+both,b233 o132 f100,6,count,count,differ,agree,differ,differ,differ
+both,b311 o231 f011,9,speed,speed,differ,differ,differ,agree,differ
+both,b311 o321 f011,9,loss,loss,differ,differ,agree,differ,differ
+both,b312 o231 f010,9,loss,loss,differ,differ,agree,differ,differ
+both,b312 o231 f011,18,speed,speed,differ,differ,differ,agree,differ
+both,b313 o213 f010,9,loss,loss,differ,differ,agree,differ,differ
+both,b313 o231 f010,9,loss,loss,differ,differ,agree,differ,differ
+both,b321 o321 f001,9,speed,speed,differ,differ,differ,agree,differ
+both,b321 o321 f011,18,loss,loss,differ,differ,agree,differ,differ
+both,b322 o231 f010,6,loss,loss,differ,differ,agree,differ,differ
+both,b322 o231 f011,3,speed,speed,differ,differ,differ,agree,differ
+both,b322 o321 f001,6,speed,speed,differ,differ,differ,agree,differ
+both,b322 o321 f011,3,loss,loss,differ,differ,agree,differ,differ
+both,b323 o213 f000,3,base,base,agree,differ,differ,differ,differ
+both,b323 o213 f010,6,loss,loss,differ,differ,agree,differ,differ
+both,b323 o231 f000,3,base,base,agree,differ,differ,differ,differ
+both,b323 o231 f010,6,loss,loss,differ,differ,agree,differ,differ
+both,b331 o312 f001,9,speed,speed,differ,differ,differ,agree,differ
+both,b331 o321 f001,9,speed,speed,differ,differ,differ,agree,differ
+both,b332 o312 f000,3,base,base,agree,differ,differ,differ,differ
+both,b332 o312 f001,6,speed,speed,differ,differ,differ,agree,differ
+both,b332 o321 f000,3,base,base,agree,differ,differ,differ,differ
+both,b332 o321 f001,6,speed,speed,differ,differ,differ,agree,differ
+both,b333 o123 f000,1,base,base,agree,differ,differ,differ,differ
+both,b333 o132 f000,1,base,base,agree,differ,differ,differ,differ
+both,b333 o213 f000,1,base,base,agree,differ,differ,differ,differ
+both,b333 o231 f000,1,base,base,agree,differ,differ,differ,differ
+both,b333 o312 f000,1,base,base,agree,differ,differ,differ,differ
+both,b333 o321 f000,1,base,base,agree,differ,differ,differ,differ
+exact,times 1 2 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 2 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 2 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 2 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 2 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 2 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 2 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 3 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 3 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 3 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 3 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 3 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 3 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 3 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 4 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 4 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 4 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 4 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 4 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 4 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 4 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 5 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 5 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 5 4,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 5 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 5 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 5 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 5 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 1 6 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 6 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 6 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 6 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 6 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 6 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 6 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 7 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 7 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 7 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 7 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 7 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 7 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 7 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 8 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 8 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 8 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 8 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 8 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 8 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 8 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 9 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 9 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 9 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 9 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 1 9 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 9 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 1 9 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 1 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 1 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 1 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 1 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 1 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 1 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 1 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 3 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 3 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 3 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 3 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 3 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 3 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 3 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 4 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 4 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 4 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 4 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 4 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 4 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 4 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 5 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 5 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 5 4,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 5 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 5 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 5 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 5 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 2 6 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 6 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 6 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 6 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 6 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 6 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 6 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 7 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 7 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 7 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 7 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 7 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 7 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 7 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 8 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 8 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 8 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 8 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 8 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 8 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 8 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 9 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 9 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 9 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 9 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 2 9 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 9 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 2 9 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 1 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 1 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 1 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 1 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 1 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 1 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 1 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 2 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 2 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 2 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 2 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 2 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 2 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 2 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 4 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 4 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 4 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 4 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 4 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 4 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 4 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 5 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 5 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 5 4,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 5 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 5 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 5 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 5 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 3 6 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 6 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 6 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 6 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 6 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 6 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 6 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 7 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 7 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 7 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 7 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 7 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 7 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 7 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 8 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 8 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 8 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 8 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 8 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 8 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 8 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 9 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 9 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 9 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 9 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 3 9 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 9 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 3 9 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 1 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 1 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 1 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 4 1 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 1 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 1 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 1 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 2 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 2 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 2 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 4 2 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 2 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 2 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 2 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 3 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 3 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 3 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 4 3 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 3 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 3 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 3 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 5 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 4 5 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 4 5 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 4 5 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 4 5 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 4 5 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 4 5 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 4 6 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 6 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 6 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 6 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 4 6 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 6 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 6 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 7 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 7 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 7 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 7 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 4 7 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 7 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 7 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 8 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 8 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 8 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 8 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 4 8 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 8 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 8 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 9 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 9 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 9 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 9 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 4 9 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 9 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 4 9 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 1 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 1 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 1 4,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 1 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 1 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 1 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 1 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 2 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 2 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 2 4,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 2 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 2 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 2 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 2 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 3 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 3 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 3 4,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 3 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 3 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 3 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 3 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 4 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 4 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 4 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 4 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 4 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 4 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 4 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 6 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 6 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 6 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 6 4,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 6 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 6 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 6 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 7 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 7 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 7 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 7 4,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 7 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 7 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 7 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 8 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 8 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 8 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 8 4,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 8 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 8 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 8 9,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 9 1,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 9 2,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 9 3,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 9 4,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 9 6,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 9 7,1,count,count,differ,agree,differ,differ,differ
+exact,times 5 9 8,1,count,count,differ,agree,differ,differ,differ
+exact,times 6 1 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 1 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 1 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 1 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 1 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 1 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 1 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 2 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 2 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 2 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 2 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 2 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 2 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 2 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 3 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 3 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 3 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 3 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 3 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 3 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 3 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 4 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 4 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 4 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 4 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 4 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 4 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 4 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 5 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 5 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 5 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 5 4,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 5 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 5 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 5 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 6 7 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 7 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 7 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 7 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 7 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 7 8,1,base,base,agree,differ,differ,differ,differ
+exact,times 6 7 9,1,base,base,agree,differ,differ,differ,differ
+exact,times 6 8 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 8 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 8 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 8 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 8 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 8 7,1,base,base,agree,differ,differ,differ,differ
+exact,times 6 8 9,1,base,base,agree,differ,differ,differ,differ
+exact,times 6 9 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 9 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 9 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 9 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 9 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 6 9 7,1,base,base,agree,differ,differ,differ,differ
+exact,times 6 9 8,1,base,base,agree,differ,differ,differ,differ
+exact,times 7 1 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 1 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 1 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 1 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 1 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 1 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 1 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 2 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 2 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 2 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 2 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 2 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 2 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 2 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 3 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 3 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 3 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 3 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 3 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 3 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 3 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 4 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 4 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 4 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 4 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 4 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 4 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 4 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 5 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 5 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 5 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 5 4,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 5 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 5 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 5 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 7 6 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 6 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 6 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 6 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 6 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 6 8,1,base,base,agree,differ,differ,differ,differ
+exact,times 7 6 9,1,base,base,agree,differ,differ,differ,differ
+exact,times 7 8 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 8 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 8 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 8 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 8 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 8 6,1,base,base,agree,differ,differ,differ,differ
+exact,times 7 8 9,1,base,base,agree,differ,differ,differ,differ
+exact,times 7 9 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 9 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 9 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 9 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 9 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 7 9 6,1,base,base,agree,differ,differ,differ,differ
+exact,times 7 9 8,1,base,base,agree,differ,differ,differ,differ
+exact,times 8 1 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 1 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 1 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 1 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 1 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 1 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 1 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 2 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 2 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 2 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 2 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 2 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 2 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 2 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 3 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 3 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 3 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 3 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 3 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 3 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 3 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 4 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 4 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 4 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 4 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 4 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 4 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 4 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 5 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 5 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 5 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 5 4,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 5 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 5 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 5 9,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 8 6 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 6 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 6 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 6 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 6 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 6 7,1,base,base,agree,differ,differ,differ,differ
+exact,times 8 6 9,1,base,base,agree,differ,differ,differ,differ
+exact,times 8 7 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 7 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 7 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 7 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 7 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 7 6,1,base,base,agree,differ,differ,differ,differ
+exact,times 8 7 9,1,base,base,agree,differ,differ,differ,differ
+exact,times 8 9 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 9 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 9 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 9 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 9 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 8 9 6,1,base,base,agree,differ,differ,differ,differ
+exact,times 8 9 7,1,base,base,agree,differ,differ,differ,differ
+exact,times 9 1 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 1 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 1 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 1 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 1 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 1 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 1 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 2 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 2 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 2 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 2 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 2 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 2 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 2 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 3 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 3 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 3 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 3 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 3 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 3 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 3 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 4 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 4 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 4 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 4 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 4 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 4 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 4 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 5 1,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 5 2,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 5 3,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 5 4,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 5 6,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 5 7,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 5 8,1,loss,loss,differ,differ,agree,differ,differ
+exact,times 9 6 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 6 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 6 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 6 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 6 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 6 7,1,base,base,agree,differ,differ,differ,differ
+exact,times 9 6 8,1,base,base,agree,differ,differ,differ,differ
+exact,times 9 7 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 7 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 7 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 7 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 7 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 7 6,1,base,base,agree,differ,differ,differ,differ
+exact,times 9 7 8,1,base,base,agree,differ,differ,differ,differ
+exact,times 9 8 1,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 8 2,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 8 3,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 8 4,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 8 5,1,speed,speed,differ,differ,differ,agree,differ
+exact,times 9 8 6,1,base,base,agree,differ,differ,differ,differ
+exact,times 9 8 7,1,base,base,agree,differ,differ,differ,differ
+reference,b111 A8,2,loss,loss,differ,differ,agree,differ,differ
+reference,b111 K3,2,count,count,differ,agree,differ,differ,differ
+reference,b111 Z1,2,speed,speed,differ,differ,differ,agree,differ
+reference,b112 A8,3,loss,loss,differ,differ,agree,differ,differ
+reference,b112 K3,3,count,count,differ,agree,differ,differ,differ
+reference,b112 Z1,12,speed,speed,differ,differ,differ,agree,differ
+reference,b113 A8,9,loss,loss,differ,differ,agree,differ,differ
+reference,b113 K3,9,count,count,differ,agree,differ,differ,differ
+reference,b121 A8,12,loss,loss,differ,differ,agree,differ,differ
+reference,b121 K3,3,count,count,differ,agree,differ,differ,differ
+reference,b121 Z1,3,speed,speed,differ,differ,differ,agree,differ
+reference,b122 A8,9,loss,loss,differ,differ,agree,differ,differ
+reference,b122 Z1,9,speed,speed,differ,differ,differ,agree,differ
+reference,b123 A8,18,loss,loss,differ,differ,agree,differ,differ
+reference,b123 K3,9,count,count,differ,agree,differ,differ,differ
+reference,b131 K3,9,count,count,differ,agree,differ,differ,differ
+reference,b131 Z1,9,speed,speed,differ,differ,differ,agree,differ
+reference,b132 K3,9,count,count,differ,agree,differ,differ,differ
+reference,b132 Z1,18,speed,speed,differ,differ,differ,agree,differ
+reference,b133 K3,18,count,count,differ,agree,differ,differ,differ
+reference,b211 A8,3,loss,loss,differ,differ,agree,differ,differ
+reference,b211 K3,12,count,count,differ,agree,differ,differ,differ
+reference,b211 Z1,3,speed,speed,differ,differ,differ,agree,differ
+reference,b212 K3,9,count,count,differ,agree,differ,differ,differ
+reference,b212 Z1,9,speed,speed,differ,differ,differ,agree,differ
+reference,b213 A8,9,loss,loss,differ,differ,agree,differ,differ
+reference,b213 K3,18,count,count,differ,agree,differ,differ,differ
+reference,b221 A8,9,loss,loss,differ,differ,agree,differ,differ
+reference,b221 K3,9,count,count,differ,agree,differ,differ,differ
+reference,b222 A8,2,loss,loss,differ,differ,agree,differ,differ
+reference,b222 K3,2,count,count,differ,agree,differ,differ,differ
+reference,b222 Z1,2,speed,speed,differ,differ,differ,agree,differ
+reference,b223 A8,9,loss,loss,differ,differ,agree,differ,differ
+reference,b223 K3,9,count,count,differ,agree,differ,differ,differ
+reference,b231 K3,18,count,count,differ,agree,differ,differ,differ
+reference,b231 Z1,9,speed,speed,differ,differ,differ,agree,differ
+reference,b232 K3,9,count,count,differ,agree,differ,differ,differ
+reference,b232 Z1,9,speed,speed,differ,differ,differ,agree,differ
+reference,b233 K3,12,count,count,differ,agree,differ,differ,differ
+reference,b233 R4,6,base,base,agree,differ,differ,differ,differ
+reference,b311 A8,9,loss,loss,differ,differ,agree,differ,differ
+reference,b311 Z1,9,speed,speed,differ,differ,differ,agree,differ
+reference,b312 A8,9,loss,loss,differ,differ,agree,differ,differ
+reference,b312 Z1,18,speed,speed,differ,differ,differ,agree,differ
+reference,b313 A8,18,loss,loss,differ,differ,agree,differ,differ
+reference,b321 A8,18,loss,loss,differ,differ,agree,differ,differ
+reference,b321 Z1,9,speed,speed,differ,differ,differ,agree,differ
+reference,b322 A8,9,loss,loss,differ,differ,agree,differ,differ
+reference,b322 Z1,9,speed,speed,differ,differ,differ,agree,differ
+reference,b323 A8,12,loss,loss,differ,differ,agree,differ,differ
+reference,b323 R4,6,base,base,agree,differ,differ,differ,differ
+reference,b331 Z1,18,speed,speed,differ,differ,differ,agree,differ
+reference,b332 R4,6,base,base,agree,differ,differ,differ,differ
+reference,b332 Z1,12,speed,speed,differ,differ,differ,agree,differ
+reference,b333 R4,6,base,base,agree,differ,differ,differ,differ
+last_label,labels,504,base count loss speed,speed,differ,differ,differ,agree,differ
+early_stamp,b111,6,count loss speed,speed,differ,differ,differ,agree,differ
+early_stamp,b112,18,count loss speed,speed,differ,differ,differ,agree,differ
+early_stamp,b113,18,count loss,count,differ,agree,differ,differ,differ
+early_stamp,b121,18,count loss speed,loss,differ,differ,agree,differ,differ
+early_stamp,b122,18,loss speed,speed,differ,differ,differ,agree,differ
+early_stamp,b123,27,count loss,loss,differ,differ,agree,differ,differ
+early_stamp,b131,18,count speed,speed,differ,differ,differ,agree,differ
+early_stamp,b132,27,count speed,speed,differ,differ,differ,agree,differ
+early_stamp,b133,18,count,count,differ,agree,differ,differ,differ
+early_stamp,b211,18,count loss speed,count,differ,agree,differ,differ,differ
+early_stamp,b212,18,count speed,speed,differ,differ,differ,agree,differ
+early_stamp,b213,27,count loss,count,differ,agree,differ,differ,differ
+early_stamp,b221,18,count loss,count,differ,agree,differ,differ,differ
+early_stamp,b222,6,count loss speed,speed,differ,differ,differ,agree,differ
+early_stamp,b223,18,count loss,count,differ,agree,differ,differ,differ
+early_stamp,b231,27,count speed,count,differ,agree,differ,differ,differ
+early_stamp,b232,18,count speed,speed,differ,differ,differ,agree,differ
+early_stamp,b233,18,base count,count,differ,agree,differ,differ,differ
+early_stamp,b311,18,loss speed,speed,differ,differ,differ,agree,differ
+early_stamp,b312,27,loss speed,speed,differ,differ,differ,agree,differ
+early_stamp,b313,18,loss,loss,differ,differ,agree,differ,differ
+early_stamp,b321,27,loss speed,loss,differ,differ,agree,differ,differ
+early_stamp,b322,18,loss speed,speed,differ,differ,differ,agree,differ
+early_stamp,b323,18,base loss,loss,differ,differ,agree,differ,differ
+early_stamp,b331,18,speed,speed,differ,differ,differ,agree,differ
+early_stamp,b332,18,base speed,speed,differ,differ,differ,agree,differ
+early_stamp,b333,6,base,base,agree,differ,differ,differ,differ

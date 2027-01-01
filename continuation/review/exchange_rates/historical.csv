@@ -1,0 +1,5 @@
+code,country,survey,year,action,content,partner,boundary,frame,specialties,recruitment,percent,study_n
+CAN,Canada,CMWF-PCP,2015,ability-to-exchange,clinical-summary,doctor,other-practice,primary-care,GP-family,online-mail,19,2284
+AUS,Australia,CMWF-PCP,2015,ability-to-exchange,clinical-summary,doctor,other-practice,primary-care,GP-family,phone-then-online-mail,34,747
+NZ,New Zealand,CMWF-PCP,2015,ability-to-exchange,clinical-summary,doctor,other-practice,primary-care,GP-family,phone-then-online-mail,75,503
+US,United States,CMWF-PCP,2015,ability-to-exchange,clinical-summary,doctor,other-practice,primary-care,GP-family-internal-pediatrics,online-mail,42,1001

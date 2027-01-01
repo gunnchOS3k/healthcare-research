@@ -1,0 +1,4 @@
+metric,numerator,denominator,exact,percent
+all_scoped_items,4,8,1/2,50.00
+any_scoped_item,8,8,1,100.00
+items_pooled,49,63,7/9,77.78

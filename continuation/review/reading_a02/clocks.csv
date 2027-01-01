@@ -1,0 +1,4 @@
+pmid,months,positions_per_day,days_implied,check_against_365,sites_times_positions
+18387699,12,144,365,52560,52560
+19716629,12,144,365,52560,210240
+19716629,10,144,306,,44064

@@ -1,0 +1,536 @@
+{
+  "utc": "2026-12-27T20:41:50.232050+00:00",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "node": "v24.9.0",
+  "commands": [
+    [
+      "",
+      "python3 -B continuation/inputs/handoff/checks/verify.py .",
+      0,
+      0
+    ],
+    [
+      "",
+      "python3 -B continuation/inputs/handoff/checks/recheck.py .",
+      0,
+      0
+    ],
+    [
+      "",
+      "python3 -B scripts/check.py",
+      0,
+      156
+    ],
+    [
+      "continuation/operations",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/finance",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/informatics",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/community",
+      "python3 -B -m unittest discover -v",
+      0,
+      7
+    ],
+    [
+      "continuation/extensions/ops",
+      "python3 -B -m unittest discover -v",
+      0,
+      6
+    ],
+    [
+      "continuation/extensions/tech",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/extensions/people",
+      "python3 -B -m unittest discover -v",
+      0,
+      6
+    ],
+    [
+      "continuation/benchmark",
+      "python3 -B -m unittest discover -v",
+      0,
+      3
+    ],
+    [
+      "continuation/center",
+      "python3 -B -m unittest discover -v",
+      0,
+      3
+    ],
+    [
+      "continuation/review/finance",
+      "python3 -B -m unittest discover -v",
+      0,
+      3
+    ],
+    [
+      "continuation/review/access/envelope",
+      "python3 -B -m unittest discover -v",
+      0,
+      3
+    ],
+    [
+      "continuation/review/flow",
+      "python3 -B -m unittest discover -v",
+      0,
+      3
+    ],
+    [
+      "continuation/review/adoption",
+      "python3 -B -m unittest discover -v",
+      0,
+      2
+    ],
+    [
+      "continuation/review/community",
+      "python3 -B -m unittest discover -v",
+      0,
+      6
+    ],
+    [
+      "continuation/review/independent",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/review/guard12",
+      "python3 -B -m unittest discover -v",
+      0,
+      6
+    ],
+    [
+      "continuation/review/reconstruction",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/review/finance/thresholds",
+      "python3 -B -m unittest discover -v",
+      0,
+      6
+    ],
+    [
+      "continuation/center/feedback",
+      "python3 -B -m unittest discover -v",
+      0,
+      3
+    ],
+    [
+      "continuation/growth",
+      "python3 -B -m unittest discover -v",
+      0,
+      3
+    ],
+    [
+      "continuation/transfers",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/accessflow",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/queues",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/escalation",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/outcomes",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/revenue",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/contracts",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/planning",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/researchoffice",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/readiness",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/rollout",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/forecast",
+      "python3 -B -m unittest discover -v",
+      0,
+      3
+    ],
+    [
+      "continuation/oversight",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/outreach",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/navigation",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/populations",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/coordination",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/movement",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/permissions",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/comparison",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/transport",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/choices",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/ergonomics",
+      "python3 -B -m unittest discover -v",
+      0,
+      3
+    ],
+    [
+      "continuation/continuity",
+      "python3 -B -m unittest discover -v",
+      0,
+      4
+    ],
+    [
+      "continuation/supplies",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/energy",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/training",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/facility",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/preparedness",
+      "python3 -B -m unittest discover -v",
+      0,
+      5
+    ],
+    [
+      "continuation/catalog",
+      "python3 -B check.py",
+      0,
+      0
+    ],
+    [
+      "continuation/learning",
+      "python3 -B practice.py",
+      0,
+      0
+    ],
+    [
+      "continuation/learning",
+      "python3 -B instructions.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review/tables",
+      "python3 -B reconcile.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review/access",
+      "python3 -B check.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review/exchange",
+      "python3 -B verify11.py",
+      0,
+      0
+    ],
+    [
+      "continuation/career",
+      "python3 -B verify.py",
+      0,
+      0
+    ],
+    [
+      "continuation/",
+      "python3 -B model_check.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review/policy_access",
+      "python3 -B check.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review/policy_devices",
+      "python3 -B check.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review/policy_management",
+      "python3 -B check.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review/policy_systems",
+      "python3 -B check.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review/policy_cambridge",
+      "python3 -B check.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review/policy_informatics",
+      "python3 -B check.py",
+      0,
+      0
+    ],
+    [
+      "continuation/review",
+      "python3 -B crosscheck.py",
+      0,
+      0
+    ],
+    [
+      "",
+      "python3 -B continuation/audit/rebuild_applied.py",
+      0,
+      0
+    ],
+    [
+      "continuation",
+      "python3 -B assemble.py <new-temporary-path>",
+      0,
+      0
+    ],
+    [
+      "clean copy of HA-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of HF-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of HW-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of HQ-05",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of DH-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of PH-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of AI-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of HW-02",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of SC-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of HI-05",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of CP-02",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of EX-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of WR-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of HI-03",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of PH-02",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of OR-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of VC-01",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ],
+    [
+      "clean copy of RA-02",
+      "python3 -B run.py --output rerun",
+      0,
+      0
+    ]
+  ],
+  "frozen_files": 310,
+  "applied_clean_rerun": "120 projects | 102 applied | 18 reference extensions | 40 groups | {'identical': 255}",
+  "project_settings": 4940,
+  "total_unittests": 366,
+  "byte_identical_studio_files": 722,
+  "byte_identical_original_results": 74
+}

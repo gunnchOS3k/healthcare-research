@@ -1,0 +1,127 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:finger AND TITLE_ABS:inertial AND TITLE_ABS:sensor",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Afinger+AND+TITLE_ABS%3Ainertial+AND+TITLE_ABS%3Asensor&format=json&pageSize=6&resultType=core",
+ "total": 51,
+ "records": [
+  {
+   "pmid": "42955775",
+   "doi": "10.1109/tbme.2026.3748379",
+   "pmcid": null,
+   "title": "A Finger Worn Ring for On-Demand Measurement of Absolute Blood Pressure.",
+   "authorString": "Momin MA, Wang S, Jazini M, Freithaler M, Hashemkhani S, Hoover GE, Li Y, Lee I, Xiong F, Mukkamala R.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "IEEE transactions on bio-medical engineering",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41492532",
+   "doi": "10.1016/j.mex.2025.103609",
+   "pmcid": "PMC12765117",
+   "title": "A hybrid approach for real-time hand tracking using fiducial markers and inertial sensors.",
+   "authorString": "Bidwe R, Deokar S, Parkhi Y, Vyas T, Jestin N, Kumar U, Budhia S, Jeswani A.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "MethodsX",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42590572",
+   "doi": "10.3390/s26154795",
+   "pmcid": "PMC13469233",
+   "title": "A Low-Cost, Accurate, and Easily-Worn E-Skin and IMU Hand Kinematic Measurement System.",
+   "authorString": "Oppenheim T, Schlegel H, Xie PY, Khokhar Z, Khanna P.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41810801",
+   "doi": "10.1002/smtd.202501650",
+   "pmcid": null,
+   "title": "Bioinspired Data Driven Interface Regulated Wearable 3D Motion Communicator for Human Finger Electronics.",
+   "authorString": "Wang Q, Xiang Z, Qi B, Zhang G, Guo H, Xiao C, Zhou X, Yang Z, Deng X, Li G, Lubineau G, Kolaric I, Tai Y.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Small methods",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41800903",
+   "doi": "10.1021/acs.analchem.5c07662",
+   "pmcid": null,
+   "title": "SPR-Amplified TiO&lt;sub&gt;2&lt;/sub&gt;-NanoMXene Heterojunction for Ultrasensitive Contactless Human Activity Recognition.",
+   "authorString": "Wang Y, Li C, Qi S, Chen X, Yang J, Chen Z, Hong X, Luo J, Fu YQ, Zhang J, Li X, Tao R, Chen Y.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Analytical chemistry",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41228788",
+   "doi": "10.3390/s25216565",
+   "pmcid": "PMC12608356",
+   "title": "The Task Dependency of Spontaneous Rhythmic Performance in Movements Beyond Established Biomechanical Models: An Inertial Sensor-Based Study.",
+   "authorString": "Emmanouil A, Paderi F, Boudolos K, Rousanoglou E.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:49.410369+00:00"
+}

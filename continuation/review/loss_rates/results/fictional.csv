@@ -1,0 +1,11 @@
+rule,unit,missing_or_failed,denominator,percentage
+oldest,initial_positions,576,1728,33.33333333
+oldest,retry_attempts,144,276,52.17391304
+oldest,all_attempts,720,2004,35.92814371
+oldest,positions_after_retry,444,1728,25.69444444
+oldest,incomplete_reports,225,432,52.08333333
+certified,initial_positions,576,1728,33.33333333
+certified,retry_attempts,69,126,54.76190476
+certified,all_attempts,645,1854,34.78964401
+certified,positions_after_retry,519,1728,30.03472222
+certified,incomplete_reports,222,432,51.38888889

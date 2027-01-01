@@ -1,0 +1,34 @@
+Fri Jan  1 16:33:22 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+../../../projects/RA-02/proposals.csv: OK
+../../../projects/RA-02/limits.json: OK
+../../../projects/RA-02/results/feasible.csv: OK
+../../../projects/RA-02/results/decisions.csv: OK
+../../extensions/ops/design.md: OK
+../../extensions/ops/results/RA-02.csv: OK
+../grant_calendar/design.md: OK
+../grant_calendar/results/decisions.csv: OK
+../grant_calendar/results/commitments.csv: OK
+README.md: OK
+sources.md: OK
+inspect_g13.py: OK
+test_reading_g13.py: OK
+inputs.sha256: OK
+frozen.txt: OK
+results/acg.csv: OK
+results/comparison.csv: OK
+results/controls.csv: OK
+results/intervals.csv: OK
+results/limits.csv: OK
+results/witness.csv: OK
+test_four_forecasts_per_saved_policy (test_reading_g13.G13Checks.test_four_forecasts_per_saved_policy) ... ok
+test_frozen_and_byte_rebuild (test_reading_g13.G13Checks.test_frozen_and_byte_rebuild) ... ok
+test_independent_thresholds_and_choices (test_reading_g13.G13Checks.test_independent_thresholds_and_choices) ... ok
+test_summary_and_counterexample (test_reading_g13.G13Checks.test_summary_and_counterexample) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.210s
+
+OK

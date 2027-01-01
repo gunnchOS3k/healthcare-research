@@ -1,0 +1,21 @@
+Fri Jan  1 18:48:51 UTC 2027
+Python 3.14.7
+design.md: OK
+figures.csv: OK
+time.txt: OK
+../reading_e02/design.md: OK
+../reading_e02/results/examples.csv: OK
+../reading_e02/results/metrics.csv: OK
+../reading_e02/results/pairs.csv: OK
+{'contrasts': 4, 'definitions': 4, 'witnesses': 22, 'batches': 40, 'fictional': 10}
+test_batch_filter (test_loss_rates.Rates.test_batch_filter) ... ok
+test_direct_search (test_loss_rates.Rates.test_direct_search) ... ok
+test_figures_and_endpoints (test_loss_rates.Rates.test_figures_and_endpoints) ... ok
+test_independent_frame_replay (test_loss_rates.Rates.test_independent_frame_replay) ... ok
+test_no_common_factor (test_loss_rates.Rates.test_no_common_factor) ... ok
+test_reproduction (test_loss_rates.Rates.test_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.285s
+
+OK

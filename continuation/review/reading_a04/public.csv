@@ -1,0 +1,17 @@
+source,group,period,measure,value,unit,location
+Rhodes,physicians,2021Q3,invited,348,people,Methods participants
+Rhodes,physicians,2021Q3,responded,207,people,Results response rates
+Rhodes,physicians,2021Q3,nonresponse,141,people,Results response rates
+Rhodes,physicians,2021Q3,reported_response,59.5,percent,Results response rates
+Rhodes,advanced_practitioners,2021Q3,invited,143,people,Methods participants
+Rhodes,advanced_practitioners,2021Q3,responded,83,people,Results response rates
+Rhodes,advanced_practitioners,2021Q3,nonresponse,60,people,Results response rates
+Rhodes,advanced_practitioners,2021Q3,reported_response,58,percent,Results response rates
+BLS,health_care_and_social_assistance,2025-10,separations,690,thousands,Table 3
+BLS,health_care_and_social_assistance,2025-10,quits,443,thousands,Table 4
+BLS,health_care_and_social_assistance,2025-10,layoffs_discharges,206,thousands,Table 5
+BLS,health_care_and_social_assistance,2025-10,other,41,thousands,Table 6
+BLS,health_care_and_social_assistance,2025-11p,separations,624,thousands,Table 3
+BLS,health_care_and_social_assistance,2025-11p,quits,447,thousands,Table 4
+BLS,health_care_and_social_assistance,2025-11p,layoffs_discharges,154,thousands,Table 5
+BLS,health_care_and_social_assistance,2025-11p,other,23,thousands,Table 6

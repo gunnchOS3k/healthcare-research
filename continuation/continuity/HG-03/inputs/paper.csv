@@ -1,0 +1,9 @@
+ticket,slot,base,request
+1,A,1,move
+2,B,1,cancel
+3,B,1,cancel
+4,C,1,move
+5,D,1,move
+6,D,1,cancel
+7,E,2,move
+8,F,1,cancel

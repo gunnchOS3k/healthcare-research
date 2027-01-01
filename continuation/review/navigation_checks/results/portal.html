@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'">
+<title>Change a practice visit · Offline navigation workshop</title><style>
+*{box-sizing:border-box}
+:root{font:110%/1.55 system-ui,-apple-system,sans-serif;color:#163541;background:#eef4f2}
+body{margin:0;overflow-wrap:anywhere}
+main,header,footer{width:min(100%,48rem);margin:auto;padding:0 clamp(.65rem,3vw,1.6rem)}
+header{padding-top:1rem}
+.skip{position:absolute;left:.5rem;top:-20rem;padding:.6rem;background:white;z-index:3}
+.skip:focus{top:.5rem}
+a{color:#005c54;text-decoration-thickness:.1em;text-underline-offset:.16em}
+header strong{display:block;letter-spacing:.08em;font-size:.8rem;color:#315d65}
+nav{display:flex;flex-wrap:wrap;gap:.35rem;margin:.6rem 0 1rem}
+nav a{padding:.55em .85em;border:1px solid #9ebbb8;background:white;border-radius:.45rem;text-decoration:none}
+nav a[aria-current]{background:#173745;color:white;font-weight:650}
+h1{font-size:1.7rem;line-height:1.18;margin:0 0 .35em}
+h2{font-size:1.21rem;margin:.5rem 0 .45rem}
+p{margin:.55rem 0 1rem}
+section{border-radius:.85rem;background:white;border:1px solid #cedcd9;padding:clamp(.7rem,3vw,1.5rem)}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font-size:1.16rem;font-weight:680;margin-bottom:.5rem;padding:0}
+label{display:block;margin:.55rem 0 .25rem;font-weight:600}
+select,button{font:inherit;min-height:2.65rem;max-width:100%;padding:.5rem .65rem;border:1px solid #446d77;border-radius:.45rem}
+select{width:100%;background:white;color:#163541}
+button{display:block;margin:.75rem 0 .25rem;background:#006055;color:white;font-weight:650;cursor:pointer;text-align:start;overflow-wrap:anywhere}
+.secondary{background:white;color:#154555}
+button:disabled{color:#365962;background:#dfe8e7;cursor:default}
+.radio{display:flex;align-items:center;gap:.5rem;border:1px solid #b7cccc;padding:.6em .7em;border-radius:.5rem;cursor:pointer}
+.radio:has(:checked){background:#dbf4ed;border:2px solid #006055}
+.radio:has(:disabled){background:#ebedec;color:#435353}
+input{width:1.25rem;height:1.25rem;flex-shrink:0;accent-color:#006055}
+:focus-visible{outline:.2rem solid #a1430b;outline-offset:.16rem;box-shadow:0 0 0 .15rem white}
+[tabindex="-1"]:focus{outline:.16rem dashed #8c4717;outline-offset:.12rem}
+[hidden]{display:none!important}
+#status:not(:empty),.warn{border-left:.28rem solid #996118;background:#fff2d7;padding:.65rem .85rem;margin:.8rem 0}
+.tip{background:#e3f5f0;border-left:.28rem solid #006358;padding:.7rem .9rem;margin:.65rem 0}
+#word{font-size:1.32rem;font-weight:650}
+small,footer{font-size:.91rem}
+footer{padding-top:1rem;padding-bottom:1.4rem;color:#345662}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.5rem}
+details{margin:.8rem 0}
+summary{cursor:pointer;color:#075950;font-weight:600}
+</style></head>
+<body><a class="skip" href="#task">Skip to exercise</a>
+<header><strong>OFFLINE WORKSHOP · PRACTICE ONLY</strong><nav aria-label="Exercises"><a href="booking.html">1 · Booking</a><a href="guide.html">2 · Guide</a><a href="portal.html" aria-current="page">3 · Reschedule</a></nav></header>
+<main id="task" tabindex="-1"><h1>Change a practice visit</h1><p>Move the Tuesday 09:00 visit. Test what happens when a time disappears. Only an explicit choice can finish this exercise.</p>
+<noscript>This exercise needs JavaScript. Use the accompanying written guide if scripts are disabled.</noscript>
+<section aria-label="Practice controls">
+<div role="status" aria-live="polite" aria-atomic="true" id="status"></div><fieldset id="setup"><legend>Practice interruption</legend><div><label for="loss">Which time disappears?</label><select id="loss"><option value="none">Neither</option><option value="chosen">Chosen time</option><option value="other">Other time</option><option value="both">Both times</option></select></div><div><label for="moment">When should it happen?</label><select id="moment"><option value="review">Before review</option><option value="confirm">At confirmation</option></select></div><div><label for="retry">If a different time remains</label><select id="retry"><option value="1">Let me choose again</option><option value="0">Stop this attempt</option></select></div><p id="settings"></p><button id="start">Change Tuesday 09:00 visit</button></fieldset><fieldset hidden id="choose"><legend>Choose an available time</legend>
+    <p id="notice"></p><label class="radio" for="slot0"><input type="radio" name="slot" id="slot0" value="Thursday 14:00" aria-describedby="status"><span>Thursday 14:00<span id="lost0"></span></span></label><label class="radio" for="slot1"><input type="radio" name="slot" id="slot1" value="Friday 10:00" aria-describedby="status"><span>Friday 10:00<span id="lost1"></span></span></label>
+    <button id="review">Review selected time</button></fieldset>
+    <fieldset hidden id="check"><legend>Review your practice choice</legend>
+    <p class="tip" id="summary"></p>
+    <button id="back" class="secondary">Return to time choices</button>
+    <button id="confirm" aria-describedby="summary">Confirm practice change</button></fieldset>
+    <div id="end" hidden><h2 id="result" tabindex="-1"></h2></div>
+<button type="button" class="secondary" id="reset">Reset exercise</button>
+</section></main><footer>No accounts, personal details, service requests or stored answers. All dates and times are fictional. Keyboard paths still need review with people who use assistive technology.</footer>
+<script>
+const by=id=>document.getElementById(id);
+const say=text=>by('status').textContent=text;
+const focusOn=id=>by(id).focus();
+const change=true;
+const slots=[by('slot0'),by('slot1')];
+const selected=()=>slots.find(s=>s.checked&&!s.disabled);
+let applied=false;
+function describe(){
+ if(change)by('settings').textContent=['loss','moment','retry'].map(k=>by(k).selectedOptions[0].textContent).join(' · ');
+}
+if(change)for(const node of document.querySelectorAll('select'))node.onchange=describe;
+function display(panel){
+ for(const id of ['setup','choose','check','end']) by(id).hidden=id!==panel;
+}
+function selectTime(message){
+ display('choose');
+ const picked=selected();
+ by('notice').textContent=message;
+ const first=picked||slots.find(s=>!s.disabled);
+ say(message);first.focus();
+}
+function finish(message){
+ display('end');say('');
+ by('result').textContent=message+' Nothing booked.';
+ focusOn('result');
+}
+function apply(point){
+ if(!change||applied||point!==by('moment').value)return false;
+ applied=true;
+ const picked=selected(),loss=by('loss').value;
+ for(const [i,radio] of slots.entries()){
+   const gone=loss==='both'||(loss==='chosen'&&radio===picked)||(loss==='other'&&radio!==picked);
+   radio.disabled=gone;
+   if(gone)radio.checked=false;
+   by('lost'+i).textContent=gone?' · Unavailable':'';
+ }
+ if(selected())return false;
+ if(slots.every(s=>s.disabled)){finish('No times remain. Practice stopped.');return true}
+ if(by('retry').value==='0'){finish('The chosen time is unavailable. Practice stopped.');return true}
+ selectTime('Your previous choice is unavailable. Choose a different time and review it again.');
+ return true;
+}
+by('start').onclick=()=>{
+ if(!change&&!by('location').value){
+   say('Choose a practice location before opening the schedule.');
+   by('location').setAttribute('aria-invalid','true');focusOn('location');return;
+ }
+ if(!change)by('location').removeAttribute('aria-invalid');
+ selectTime(change?'Original visit · Tuesday 09:00':'Practice location · Select one time.');
+};
+by('review').onclick=()=>{
+ if(!selected()){say('Choose an available time before reviewing.');slots.find(s=>!s.disabled).focus();return}
+ if(apply('review'))return;
+ const t=selected().value;
+ by('summary').textContent=(change?'Move Tuesday 09:00 to ':'Practice location · ')+t+'.';
+ by('confirm').textContent=(change?'Confirm practice change to ':'Submit practice request for ')+t;
+ display('check');say('Review your choice. '+by('summary').textContent);focusOn('back');
+};
+by('back').onclick=()=>selectTime('Check or change the time before reviewing again.');
+by('confirm').onclick=()=>{
+ if(apply('confirm'))return;
+ if(selected())finish('Practice complete. '+selected().value+' selected.');
+};
+function reset(publish){
+ for(const [i,s] of slots.entries()){s.checked=false;s.disabled=false;by('lost'+i).textContent=''}
+ for(const picker of document.querySelectorAll('select'))picker.selectedIndex=0;
+ if(!change){
+   by('location').removeAttribute('aria-invalid');
+   by('location').setAttribute('aria-describedby','status');
+ }
+ applied=false;describe();display('setup');say(publish?'Exercise reset.':'');
+ by('notice').textContent=by('summary').textContent=by('result').textContent='';
+ if(publish)focusOn(change?'loss':'location');
+}
+by('reset').onclick=()=>reset(true);reset(false);
+
+</script></body></html>

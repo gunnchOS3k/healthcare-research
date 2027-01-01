@@ -1,0 +1,12 @@
+test_chains (test_transfers.Pilot.test_chains) ... ok
+test_clean (test_transfers.Pilot.test_clean) ... ok
+test_cost (test_transfers.Pilot.test_cost) ... ok
+test_evidence (test_transfers.Pilot.test_evidence) ... ok
+test_extra_boundary_after_run (test_transfers.Pilot.test_extra_boundary_after_run) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.010s
+
+OK
+HQ-04 5 settings 80 audit rows
+DH-02 60 settings 240 audit rows

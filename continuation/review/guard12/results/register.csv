@@ -1,0 +1,39 @@
+series,stream,trial,target,v11,d1,v12,prior_gap,d1_gap,guard_gap,decoded_agree,v11_note,v12_note
+extended,visits,April 31,reject,match,reject,reject,1,0,0,NA,,calendar
+additional,visits,subject type,reject,match,match,reject,1,1,0,True,,reference fields
+additional,visits,zero fractions,match,reject,match,match,1,0,0,True,timestamp,
+additional,visits,shift both,mismatch,mismatch,mismatch,mismatch,0,0,0,True,,
+original,visits,flipped active,mismatch,mismatch,mismatch,mismatch,0,0,0,True,,
+original,visits,reassigned patient,mismatch,mismatch,mismatch,mismatch,0,0,0,True,,
+extended,A,extra extension,match,reject,match,match,1,0,0,True,qualified quantity requires review,
+extended,A,zero fraction,match,reject,match,match,1,0,0,True,timestamp,
+extended,A,two effective types,reject,match,reject,reject,1,0,0,NA,,observation fields
+extended,A,two component types,reject,match,reject,reject,1,0,0,NA,,component fields
+extended,A,component absence,reject,match,reject,reject,1,0,0,NA,,component fields
+extended,A,modifier,reject,match,reject,reject,1,0,0,NA,,observation fields
+additional,A,+14:01,reject,match,match,reject,1,1,0,True,,whole seconds and offset
+additional,A,undeclared,reject,match,match,reject,1,1,0,True,,unknown extension
+additional,A,type conflict,reject,match,match,reject,1,1,0,True,,reference fields
+additional,A,nested modifier,reject,match,reject,reject,1,0,0,NA,,supplemental quantity fields
+additional,A,subject,reject,match,match,reject,1,1,0,True,,observation fields
+additional,A,origin shift,reject,match,match,reject,1,1,0,True,,untrusted session
+additional,A,paired drop,mismatch,mismatch,mismatch,mismatch,0,0,0,True,,
+original,A,plausible speed edit,mismatch,mismatch,mismatch,mismatch,0,0,0,True,,
+original,A,plausible count edit,mismatch,mismatch,mismatch,mismatch,0,0,0,True,,
+extended,B,extra extension,match,reject,match,match,1,0,0,True,qualified quantity requires review,
+extended,B,zero fraction,match,reject,match,match,1,0,0,True,timestamp,
+extended,B,two effective types,reject,match,reject,reject,1,0,0,NA,,observation fields
+extended,B,two component types,reject,match,reject,reject,1,0,0,NA,,component fields
+extended,B,component absence,reject,match,reject,reject,1,0,0,NA,,component fields
+extended,B,modifier,reject,match,reject,reject,1,0,0,NA,,observation fields
+additional,B,+14:01,reject,match,match,reject,1,1,0,True,,whole seconds and offset
+additional,B,undeclared,reject,match,match,reject,1,1,0,True,,unknown extension
+additional,B,type conflict,reject,match,match,reject,1,1,0,True,,reference fields
+additional,B,nested modifier,reject,match,reject,reject,1,0,0,NA,,supplemental quantity fields
+additional,B,subject,reject,match,match,reject,1,1,0,True,,observation fields
+additional,B,origin shift,reject,match,match,reject,1,1,0,True,,untrusted session
+additional,B,paired drop,mismatch,mismatch,mismatch,mismatch,0,0,0,True,,
+original,B,plausible speed edit,mismatch,mismatch,mismatch,mismatch,0,0,0,True,,
+original,B,plausible count edit,mismatch,mismatch,mismatch,mismatch,0,0,0,True,,
+lexical,A,repeated field,reject,match,match,reject,1,1,0,True,,batch held: duplicate key in batch
+lexical,A,rounded decimal,reject,match,match,reject,1,1,0,True,,decimal loss

@@ -1,0 +1,25 @@
+setting,incomplete_tasks,missing_lessons,missing_drills,minutes,exam_only
+desk baseline,2,1,2,0,1
+analyst baseline,2,1,2,0,1
+union baseline,3,2,3,0,2
+desk Export,1,1,1,8,1
+analyst Export,1,1,1,8,1
+union Export,2,2,2,8,2
+desk Assurance,2,1,2,10,1
+analyst Assurance,1,0,1,10,0
+union Assurance,2,1,2,10,1
+desk Assurance+Export,1,1,1,18,1
+analyst Assurance+Export,0,0,0,18,0
+union Assurance+Export,1,1,1,18,1
+desk Correction,1,0,1,12,0
+analyst Correction,2,1,2,12,1
+union Correction,2,1,2,12,1
+desk Correction+Export,0,0,0,20,0
+analyst Correction+Export,1,1,1,20,1
+union Correction+Export,1,1,1,20,1
+desk Correction+Assurance,1,0,1,22,0
+analyst Correction+Assurance,1,0,1,22,0
+union Correction+Assurance,1,0,1,22,0
+desk Correction+Assurance+Export,0,0,0,30,0
+analyst Correction+Assurance+Export,0,0,0,30,0
+union Correction+Assurance+Export,0,0,0,30,0

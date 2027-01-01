@@ -1,0 +1,22 @@
+Fri Jan  1 18:30:21 UTC 2027
+Python 3.14.7
+routes.md: OK
+printed.json: OK
+available.csv: OK
+design.md: OK
+time.txt: OK
+../reading_g15/checks.json: OK
+{'partition': 269, 'permutations': 6, 'missing': 6, 'whole': 1, 'models': 4, 'feasible': 598}
+test_attainability_union_small_sets (test_chicago.CheckBounds.test_attainability_union_small_sets) ... ok
+test_learner_case (test_chicago.CheckBounds.test_learner_case) ... ok
+test_local_reproduction (test_chicago.CheckBounds.test_local_reproduction) ... ok
+test_model_scan (test_chicago.CheckBounds.test_model_scan) ... ok
+test_partition_by_enumeration (test_chicago.CheckBounds.test_partition_by_enumeration) ... ok
+test_rate_ceiling_needs_no_model_size (test_chicago.CheckBounds.test_rate_ceiling_needs_no_model_size) ... ok
+test_source_margins (test_chicago.CheckBounds.test_source_margins) ... ok
+test_whole_and_rounding (test_chicago.CheckBounds.test_whole_and_rounding) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.631s
+
+OK

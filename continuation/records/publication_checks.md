@@ -1,0 +1,14 @@
+# Publication file checks • 1 January 2027 UTC
+
+A candidate can appear twice because it has both a primary and a fallback option. The first pass covers 63 of 100 proposed placements. All remain on hold. Use the linked reviews for the exact evidence, journal URLs, article-type assumptions, current access limits and the reproduction instructions. This is internal inventory and testing. None of the study texts was revised.
+
+| Where to look | What the file checks established | What remains |
+| --- | --- | --- |
+| [Health Systems and Journal of Simulation](../review/systems_routes/README.md) · 28 | The named code and data links allowed 34 of 37 historical tables to be recreated. Locating the G05 program and input in the project directory recovered three more. | The seven Health Systems teaching texts still name the contributors. Reconcile anonymization, full journal instructions and eligibility of technical work. |
+| [JAMIA Open and Health Affairs Scholar](../review/clinical_routes/README.md) · 18 | Seven historical texts. All four JAMIA abstract counts exceed the limit **if** submitted as Application Notes. Five tables in the Scholar set appear before the discussion. | Select the correct article category independently. Review earlier versions of D02 and F01 and the human research question before considering files. |
+| [PLOS ONE](../review/plos_routes/README.md) · 8 | Six of eight programs stopped in isolation. Supplying their dependencies reproduced all 47 target files byte for byte, compared with seven in the isolated condition. | Retain the dependency map for private replication. Establish rights and the basis for a data availability statement before assembling any external materials. |
+| [JMIR and Preventing Chronic Disease](../review/alternate_routes/README.md) · 9 | Three texts have different abstract headings from the proposed formats. Twenty-five relative links work locally. The D02 source check compares geography membership as well as household counts. | Determine chronic disease fit and the relevant date rule. Review separately how the underlying data were produced and whether shared studies support distinct research questions. |
+
+Counts from different checks can include the same files and candidates. Never sum them as independent demonstrations of validation. Use the [decision worksheets](../review/packets/index.html) to separate scientific adequacy, overlap, author contributions and publisher compliance. The proposed order is Jordan A. McGee then Edmund Gunn, Jr. A named person must determine their own contribution, review the evidence, accept accountability and approve a final version personally. A technical check cannot provide that decision.
+
+[Register at intake](../review/venue_status.csv) · [Project and author review](human.md) · [Test receipt for this pass](../audit/20270101-r36.json)

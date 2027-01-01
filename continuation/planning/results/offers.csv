@@ -1,0 +1,17 @@
+end_hour,plan,usd,net,priority,River,Hill,Park,gross,existing,partner_repeats
+21,None,0,0,0,0,0,0,0,0,0
+21,Bridge,210,5,5,0,2,3,5,0,0
+21,East,300,5,4,1,4,0,8,3,0
+21,West,240,3,3,0,0,3,6,3,0
+21,Bridge+East,510,8,7,1,4,3,13,3,2
+21,Bridge+West,450,6,6,0,2,4,11,3,2
+21,East+West,540,8,7,1,4,3,14,3,3
+21,Bridge+East+West,750,9,8,1,4,4,19,3,7
+20,None,0,0,0,0,0,0,0,0,0
+20,Bridge,210,4,4,0,1,3,4,0,0
+20,East,300,3,3,0,3,0,6,3,0
+20,West,240,2,2,0,0,2,5,3,0
+20,Bridge+East,510,6,6,0,3,3,10,3,1
+20,Bridge+West,450,4,4,0,1,3,9,3,2
+20,East+West,540,5,5,0,3,2,11,3,3
+20,Bridge+East+West,750,6,6,0,3,3,15,3,6

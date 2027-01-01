@@ -1,0 +1,7 @@
+a,b,common_projects,before,after,assignment_paths,additional_paths,matched_result_tables
+D01,D02,PH-01,digital|households.csv|sizes.csv|vehicle,digital,1,0,0
+D01,G09,PH-01,digital|households.csv|sizes.csv|vehicle,digital,1,0,0
+D01,G15,PH-02,digital|replicates.csv,,0,0,0
+D02,G09,CP-01|PH-01,digital|households.csv|sizes.csv|vehicle,,0,0,0
+D02,G15,,digital,digital,1,1,0
+G09,G15,,digital,digital,1,1,0

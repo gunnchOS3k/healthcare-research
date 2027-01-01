@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Community investment scorecard · CP-02</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f34;--deep:#123d43;--jade:#056555;--wine:#89334b;--gold:#c48222;--muted:#425c60;--paper:#f4f4ee;--rule:#c9d6d2;--light:#e2f1ea;--warn:#882f1b;--warm:#fce7db}
+body{background:var(--paper);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+header{background:var(--deep);color:white;border-bottom:5px solid #d5a254}
+main,header>div,footer{width:min(1100px,94%);margin:auto}
+header>div{padding:1.65rem 0}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2rem,4vw,3.25rem);margin:.45rem 0 .65rem}
+h2{font-size:clamp(1.55rem,3vw,2rem);margin:0 0 .7rem}
+h3{font-size:1.1rem}p{max-width:80ch}p+p{margin-top:.6rem}
+.tag{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:750}
+header .tag{color:#f2d6aa}
+main{display:grid;gap:1rem;padding:1rem 0}
+section,details{border:1px solid var(--rule);border-radius:14px;background:white;padding:clamp(.9rem,2.1vw,1.55rem);min-width:0}
+section>p,article>p,.sub,footer,details{color:var(--muted)}
+.controls,.pair,.metrics,.thirds,.choices,.rates{display:grid;gap:1rem}
+.controls{grid-template-columns:1fr 1fr 1fr 1.1fr 1.1fr}
+label{display:block;font-weight:650;min-width:0}
+button,select,summary{font:inherit;cursor:pointer;min-height:46px;line-height:1.4}
+select,button{color:var(--ink);border:1px solid #648587;border-radius:8px;background:white;padding:.65rem .7rem}
+select{width:100%;margin-top:.25rem}
+button{background:#edf4f0;font-weight:650;color:var(--deep)}
+button.primary{background:var(--deep);color:white}
+button:hover{box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid #8e5215;outline-offset:4px}
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin:.9rem 0}
+.sub,.hint{font-size:.93rem}
+#notice:not(:empty){color:var(--warn);font-weight:700;padding:.5rem 0}
+#summary{color:var(--ink);font-weight:650;max-width:none}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1rem;gap:.9rem}
+article{border-radius:10px;padding:1rem;border:1px solid var(--rule);border-top:5px solid var(--jade)}
+article+article{border-top-color:var(--wine)}
+article h3{font-size:1.35rem;overflow-wrap:anywhere}
+article .flag{padding:.25rem .55rem;background:var(--light);border-radius:6px;color:var(--jade);font-weight:750;font-size:.93rem;display:inline-block;margin:.25rem 0}
+article .over,.over{background:var(--warm);color:var(--warn)}
+.big{display:block;font-weight:750;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;color:var(--ink);margin-top:.6rem}
+dl{margin:.9rem 0 0}
+dl div{display:grid;grid-template-columns:1.5fr minmax(0,1fr);gap:.35rem;padding:.5rem 0;border-top:1px solid #dce4e0;align-items:baseline}
+dt{font-size:.95rem;color:var(--muted)}dd{margin:0;text-align:right;font-weight:700;overflow-wrap:anywhere}
+.counties{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;margin-top:.45rem}
+.counties span{font-size:.89rem}.counties strong{display:block;font-size:1.03rem}
+.lane{height:6px;display:block;border-radius:6px;background:#dce4e0;overflow:hidden;margin:.35rem 0}
+.lane i{display:block;background:var(--deep);height:100%}
+.counties-title{font-size:.9rem;font-weight:700;margin-top:1rem}
+.band{display:flex;overflow:hidden;border-radius:5px;height:19px;background:#e6ece8;margin:1.2rem 0 .7rem}
+.band i:nth-child(1),.thirds div:nth-child(1):before{background:var(--jade)}
+.band i:nth-child(2),.thirds div:nth-child(2):before{background:repeating-linear-gradient(135deg,#f4ce84 0 5px,#91622a 5px 8px)}
+.band i:nth-child(3),.thirds div:nth-child(3):before{background:var(--wine)}
+.thirds{grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+.thirds div:before{content:"";display:inline-block;margin-right:.4rem;width:.78rem;height:.78rem;border-radius:2px}
+.thirds strong,.metrics strong{display:block;font-size:clamp(1.2rem,2.7vw,1.75rem);font-weight:720}
+.callout{padding:.9rem 1rem;border-radius:8px;margin-top:1rem;background:var(--light);color:var(--ink);max-width:none}
+.callout.over{background:var(--warm);color:var(--warn)}
+.rates{grid-template-columns:minmax(12rem,1fr) 3fr;align-items:end;margin:1rem 0}
+.metrics{grid-template-columns:1fr 1fr;gap:.8rem}
+.metrics>div{background:#f2f5f1;border-radius:8px;padding:1rem}
+summary{font-weight:700;color:var(--ink);padding:.4rem 0}
+details[open]>summary{margin-bottom:.5rem}
+footer{padding:.5rem 0 2rem}
+noscript{display:block;color:var(--warn);padding:1rem}
+.skip{position:absolute;left:-9999px;background:white;color:var(--ink);padding:1rem}
+.skip:focus{left:.5rem;top:.5rem}
+@media(max-width:860px){.controls{grid-template-columns:repeat(6,1fr)}.controls label{grid-column:span 2}.controls label:nth-last-child(-n+2){grid-column:span 3}}
+@media(max-width:675px){.pair,.metrics,.rates{grid-template-columns:1fr}.rates{gap:.6rem}.controls{gap:.7rem}.actions button{flex:1 1 40%}article{padding:.85rem}.controls label{grid-column:span 3}.controls label:nth-child(3){grid-column:span 6}.thirds{font-size:.9rem}.thirds div:before{display:block;margin-bottom:.25rem}}
+@media(max-width:370px){section{padding:.7rem}.thirds{font-size:.85rem}.counties{gap:.25rem}.counties strong{font-size:.95rem}.counties span{font-size:.8rem}.actions button{font-size:.94rem}.controls select{padding:.65rem .35rem}article{padding:.65rem}}
+@media print{body{background:white;color:black}header{background:white;color:black}header .tag{color:black}.actions,.skip{display:none}section,article,details{break-inside:avoid}main{display:block}section{margin:.6rem 0}.pair{grid-template-columns:1fr 1fr}}
+</style></head>
+<body>
+<a href="#comparison" class="skip">Skip to the comparison</a>
+<header><div>
+<div class="tag">CP-02 &nbsp; / &nbsp; Private practice</div>
+<h1>Community investment scorecard</h1>
+<p>Compare two fictional outreach portfolios. See how counting the same households twice changes the value of a plan.</p>
+</div></header>
+<noscript>Enable local JavaScript to work through this comparison.</noscript>
+<main>
+<section aria-labelledby="choose">
+<h2 id="choose">Set the comparison</h2>
+<div class="controls">
+<label>Window<select id="window"><option value="day">Day</option><option value="evening">Evening</option></select></label>
+<label>Trip limit<select id="cut"><option value="20">20 min</option><option value="30" selected>30 min</option><option value="45">45 min</option></select></label>
+<label>Budget per option<select id="budget"><option value="60000">$60,000</option><option value="90000" selected>$90,000</option><option value="120000">$120,000</option></select></label>
+<label>First plan<select id="first"></select></label>
+<label>Second plan<select id="second"></select></label>
+</div>
+<div class="actions">
+<button type="button" id="swap">Swap plans</button>
+<button type="button" id="equity">County comparison</button>
+<button type="button" id="closure">Evening example</button>
+<button type="button" id="reset" class="primary">Reset example</button>
+</div>
+<p id="sites" class="sub"></p><p id="notice" role="alert"></p>
+</section>
+<section id="comparison" tabindex="-1" aria-labelledby="comp">
+<h2 id="comp">Reach and cost</h2>
+<p id="summary" role="status" aria-atomic="true"></p>
+<p id="baseline"></p>
+<div class="pair"><article id="left"></article><article id="right"></article></div>
+<p id="within" class="callout"></p>
+</section>
+<section aria-labelledby="cross">
+<h2 id="cross">Where do the two plans overlap?</h2>
+<p>Each segment counts additional households without a vehicle. A household covered by existing sites is excluded from all three segments.</p>
+<div class="band" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="thirds">
+<div>First only<strong id="onlyA"></strong></div>
+<div>Both plans<strong id="both"></strong></div>
+<div>Second only<strong id="onlyB"></strong></div>
+</div>
+<p id="pool" class="callout"></p>
+<p id="equation" class="hint"></p>
+</section>
+<section aria-labelledby="whatif">
+<h2 id="whatif">How many might be the same households?</h2>
+<p>This exercise assumes each alternative attracts a chosen fraction of its additional no-vehicle households. Which households participate is unknown.</p>
+<div class="rates">
+<label>Assumed rate<select id="rate"></select></label>
+<p id="participants"></p>
+</div>
+<div class="metrics" role="status" aria-atomic="true">
+<div>Possible participants in both<strong id="shared"></strong></div>
+<div>Possible participants unique to the second<strong id="extra"></strong></div>
+</div>
+<p class="callout" id="explain"></p>
+<p class="hint">These are conditional bounds across alternatives. Actual use, capacity and unmet need remain unknown. No participation rate has been observed.</p>
+</section>
+<details><summary>How to read the estimates</summary>
+<p>The source covers Lake, Porter and LaPorte counties in Indiana. The 2020–2024 American Community Survey B08201 and 2024 Census Gazetteer supply household estimates and representative tract points. Five of 206 tracts have zero estimated households. The other 201 represent 307,402 households, including 18,435 with no available vehicle.</p>
+<p>Approximate distance uses 83 km per longitude degree and 111 per latitude degree. Multiply straight-line distance by 1.25, travel at 24 km/h and add 10 minutes of waiting. Include the boundary. Actual journeys, hours and physical access are unverified.</p>
+<p>A costs $55,000, B $40,000, C and D $35,000 each, and E $30,000. Treat each price as a one-period commitment in fictional USD. All reference sites have zero additional cost. There is no service capacity limit, cost uncertainty or provision for enrollment. The budget tests arithmetic feasibility only.</p>
+<p>Each county percentage counts households without a vehicle inside existing or new modeled reach divided by all no-vehicle households in that county. Denominators are 14,036 in Lake, 2,320 in Porter and 2,079 in LaPorte. The smallest percentage is the county floor. Survey uncertainty is outside this classroom comparison.</p>
+<p>The participation exercise rounds down each plan’s assumed count. For the fewest repeats, use households outside the shared territory first and separate the rest as far as possible. For the most repeats, align the two groups as far as possible inside the shared territory. Either arrangement may be unrealistic. The comparison allows different participation under the two alternatives even if the sites coincide.</p>
+</details>
+</main>
+<footer class="sub">CP-02 · Historical model · Private learning only. Choices stay on this page until reload. No real allocation, service relationship or impact is implied.</footer>
+<script>
+@@ENGINE@@
+const data=@@INPUTS@@;
+@@VIEW@@
+</script></body></html>

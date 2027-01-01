@@ -1,0 +1,28 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:assistive AND TITLE_ABS:gesture AND TITLE_ABS:recognition AND TITLE_ABS:disability AND TITLE_ABS:wearable",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aassistive+AND+TITLE_ABS%3Agesture+AND+TITLE_ABS%3Arecognition+AND+TITLE_ABS%3Adisability+AND+TITLE_ABS%3Awearable&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "32009926",
+   "doi": "10.3389/fnbot.2019.00114",
+   "pmcid": "PMC6978746",
+   "title": "A Piezoresistive Array Armband With Reduced Number of Sensors for Hand Gesture Recognition.",
+   "authorString": "Esposito D, Andreozzi E, Gargiulo GD, Fratini A, D'Addio G, Naik GR, Bifulco P.",
+   "pubYear": "2019",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in neurorobotics",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:26.421469+00:00"
+}

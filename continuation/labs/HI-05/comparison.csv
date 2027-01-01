@@ -1,0 +1,41 @@
+stream,trial,outcome,field,schema,parser,after_parser,after_field,expected
+A,clean,match,all mapped fields,pass,pass,match,all mapped fields,match
+A,reverse entries,match,all mapped fields,pass,pass,match,all mapped fields,match
+A,reverse components,match,all mapped fields,pass,pass,match,all mapped fields,match
+A,drop missing minute,reject,inventory,pass,pass,reject,inventory,reject
+A,duplicate entry,reject,duplicate reference,pass,pass,reject,duplicate reference,reject
+A,zero to absent,reject,measured without quantity,pass,pass,reject,measured without quantity,reject
+A,absent to zero,reject,missing with value,pass,pass,reject,missing with value,reject
+A,both value and reason,reject,missing with value,pass,pass,reject,missing with value,reject
+A,wrong UCUM code,reject,units,pass,pass,reject,units,reject
+A,wrong UCUM system,reject,units,pass,pass,reject,units,reject
+A,missing offset,reject,timestamp,reject,pass,reject,timestamp,reject
+A,inclusive end too late,reject,window,pass,pass,reject,window,reject
+A,wrong device,reject,device or measurement,pass,pass,reject,device or measurement,reject
+A,orphan target,reject,target count,pass,pass,reject,target count,reject
+A,wrong agent,reject,agent,pass,pass,reject,agent,reject
+A,late provenance,reject,recorded,pass,pass,reject,recorded,reject
+A,duplicate component,reject,components,pass,pass,reject,components,reject
+A,overcount,reject,counts,pass,pass,reject,counts,reject
+A,plausible speed edit,mismatch,2.speed,pass,pass,mismatch,2.speed,mismatch
+A,plausible count edit,mismatch,2.received,pass,pass,mismatch,2.received,mismatch
+B,clean,match,all mapped fields,pass,pass,match,all mapped fields,match
+B,reverse entries,match,all mapped fields,pass,pass,match,all mapped fields,match
+B,reverse components,match,all mapped fields,pass,pass,match,all mapped fields,match
+B,drop missing minute,reject,inventory,pass,pass,reject,inventory,reject
+B,duplicate entry,reject,duplicate reference,pass,pass,reject,duplicate reference,reject
+B,zero to absent,reject,measured without quantity,pass,pass,reject,measured without quantity,reject
+B,absent to zero,reject,missing with value,pass,pass,reject,missing with value,reject
+B,both value and reason,reject,missing with value,pass,pass,reject,missing with value,reject
+B,wrong UCUM code,reject,units,pass,pass,reject,units,reject
+B,wrong UCUM system,reject,units,pass,pass,reject,units,reject
+B,missing offset,reject,timestamp,reject,pass,reject,timestamp,reject
+B,inclusive end too late,reject,window,pass,pass,reject,window,reject
+B,wrong device,reject,device or measurement,pass,pass,reject,device or measurement,reject
+B,orphan target,reject,target count,pass,pass,reject,target count,reject
+B,wrong agent,reject,agent,pass,pass,reject,agent,reject
+B,late provenance,reject,recorded,pass,pass,reject,recorded,reject
+B,duplicate component,reject,components,pass,pass,reject,components,reject
+B,overcount,reject,counts,pass,pass,reject,counts,reject
+B,plausible speed edit,mismatch,2.speed,pass,pass,mismatch,2.speed,mismatch
+B,plausible count edit,mismatch,2.received,pass,pass,mismatch,2.received,mismatch

@@ -1,0 +1,7 @@
+gate,topic,record,review_day,result,steward
+G1,technical replay,Rebuild01,0,verified,Engineering
+G2,usage rights,,0,pending,ResearchOffice
+G3,independent oversight,Observer01,5,verified,Methods
+G4,resource estimate,Cost01,7,verified,Finance
+G5,accessibility,Access01,10,failed,Design
+G6,stop procedure,Hold01,15,verified,Operations

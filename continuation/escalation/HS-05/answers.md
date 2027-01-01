@@ -1,0 +1,3 @@
+S5 week three breaks the run. Weeks four to six then qualify at six. S8 week three has zero volume and is an exception. S4's volume doubled alongside additional staffing. Count spike flags it but the rate never exceeds 11. Rate either with three weeks detects all five simulated episodes with 11 review items and two data exceptions. Reducing persistence to two weeks raises workload to 15 items while summed first-review lag falls from ten to six weeks.
+
+Score one point each for exception handling, distinct review counts, correct delay denominator and a reason to keep both views. Repeat any failed item.

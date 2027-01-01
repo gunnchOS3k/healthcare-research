@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 438" font-family="sans-serif" fill="#103644"><title>Bay minus desk · mean waiting minutes (Demand factor / shape / stay factor)</title>
+<text x="14" y="28" font-size="18">Bay minus desk · mean waiting minutes</text><text x="14" y="52">Demand factor / shape / stay factor</text>
+<text x="14" y="78">1 / uniform / 1</text>
+<rect x="354.1020077755984" y="65" width="88.8979922244016" height="13" fill="#ab4526"/>
+<text x="637" y="78">-11.04</text>
+<text x="14" y="107">1 / uniform / 0.8</text>
+<rect x="443" y="94" width="0.6098088669963562" height="13" fill="#007568"/>
+<text x="637" y="107">0.08</text>
+<text x="14" y="136">1 / uniform / 0.5</text>
+<rect x="443" y="123" width="77.9090786779359" height="13" fill="#007568"/>
+<text x="637" y="136">9.67</text>
+<text x="14" y="165">1 / mixture / 1</text>
+<rect x="361.3849462996889" y="152" width="81.61505370031108" height="13" fill="#ab4526"/>
+<text x="637" y="165">-10.13</text>
+<text x="14" y="194">1 / mixture / 0.8</text>
+<rect x="443" y="181" width="3.6766600682875543" height="13" fill="#007568"/>
+<text x="637" y="194">0.46</text>
+<text x="14" y="223">1 / mixture / 0.5</text>
+<rect x="443" y="210" width="76.01540150277292" height="13" fill="#007568"/>
+<text x="637" y="223">9.44</text>
+<text x="14" y="252">1.25 / uniform / 1</text>
+<rect x="257.0" y="239" width="186.0" height="13" fill="#ab4526"/>
+<text x="637" y="252">-23.09</text>
+<text x="14" y="281">1.25 / uniform / 0.8</text>
+<rect x="413.0481825805848" y="268" width="29.95181741941521" height="13" fill="#ab4526"/>
+<text x="637" y="281">-3.72</text>
+<text x="14" y="310">1.25 / uniform / 0.5</text>
+<rect x="443" y="297" width="178.84941715469054" height="13" fill="#007568"/>
+<text x="637" y="310">22.21</text>
+<text x="14" y="339">1.25 / mixture / 1</text>
+<rect x="277.0490016931735" y="326" width="165.9509983068265" height="13" fill="#ab4526"/>
+<text x="637" y="339">-20.60</text>
+<text x="14" y="368">1.25 / mixture / 0.8</text>
+<rect x="421.22461446469083" y="355" width="21.77538553530916" height="13" fill="#ab4526"/>
+<text x="637" y="368">-2.70</text>
+<text x="14" y="397">1.25 / mixture / 0.5</text>
+<rect x="443" y="384" width="173.29611128207168" height="13" fill="#007568"/>
+<text x="637" y="397">21.52</text>
+</svg>

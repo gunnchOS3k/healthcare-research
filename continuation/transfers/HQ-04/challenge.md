@@ -1,0 +1,4 @@
+# Two administrative transfers | Independent rebuild
+Use register.csv as the fictional authority. Trace each case A to B to C using events.csv. Fill form.csv independently. Audit five fields at each leg. Task, language code, deadline and single designated receiver role must match the register. Acknowledgment cannot precede the event. Confirmation is acknowledgment plus review time and must arrive by the registered deadline and, on the first leg, by transfer to C. Ties qualify.
+
+Compare free acceptance, requiring all five fields nonblank and verifying every field. Free and required use zero review minutes. Test verified with 0, 5 and 15 extra minutes per event, even on held chains. Clear only when both legs pass that policy. Count accepted chains failing full verification under the same time cost, missing fields, invalid legs and lost eligibility from delay. Identify where responsibility becomes uncertain. Do not infer task completion.

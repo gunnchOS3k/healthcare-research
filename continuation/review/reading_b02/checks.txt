@@ -1,0 +1,43 @@
+Fri Jan  1 16:48:40 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+../guard12/audit12.py: OK
+../guard12/receiver12.py: OK
+../guard12/results/paired.csv: OK
+../independent/decoder.py: OK
+../independent/compare.py: OK
+../exchange/receiver11.py: OK
+../../informatics/run.py: OK
+../../informatics/HI-02/inputs/visits.csv: OK
+../../informatics/HI-02/inputs/people.csv: OK
+../../informatics/HI-05/inputs/session.json: OK
+../../informatics/HI-05/inputs/windows.csv: OK
+../../informatics/results/visits.json: OK
+../../../projects/HI-05/session.json: OK
+../../../projects/HI-05/windows.csv: OK
+../../../projects/HI-05/run.py: OK
+../../../projects/HI-05/results/bundle-A.json: OK
+../../../projects/HI-05/results/bundle-B.json: OK
+../../../projects/HI-05/results/mutations.csv: OK
+../../../projects/HI-05/results/roundtrip.csv: OK
+../source_match/results/cases.csv: OK
+../source_match/results/fields.csv: OK
+../source_match/results/changes.csv: OK
+../receiver_trial/results/history.csv: OK
+../field_review/results/inventory.csv: OK
+../numeric_review/tables.csv: OK
+../numeric_review/abstracts.csv: OK
+../ledger_methods/checks.csv: OK
+test_all_possible_worlds_without_replay (test_replay.Check.test_all_possible_worlds_without_replay) ... ok
+test_denominators (test_replay.Check.test_denominators) ... ok
+test_held_inputs_are_not_false_agreements (test_replay.Check.test_held_inputs_are_not_false_agreements) ... ok
+test_historical_partition_and_nine (test_replay.Check.test_historical_partition_and_nine) ... ok
+test_locators (test_replay.Check.test_locators) ... ok
+test_rebuild (test_replay.Check.test_rebuild) ... ok
+test_summary_independent_counts (test_replay.Check.test_summary_independent_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.291s
+
+OK

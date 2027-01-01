@@ -1,0 +1,31 @@
+Fri Jan  1 17:43:45 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+../access/robust/tract_counts.csv: OK
+../access/robust/tables/frames.csv: OK
+../access/robust/tables/bounds.csv: OK
+../access/contact_limits/stress/endpoints.csv: OK
+../access/contact_limits/stress/risk.csv: OK
+../access/contact_limits/results/replay.csv: OK
+../access/contact_limits/design.md: OK
+../access/contact_limits/stress-design.md: OK
+../reading_d01/results/frame.csv: OK
+../reading_d01/results/decisions.csv: OK
+../reading_d01/results/summary.csv: OK
+Independent aggregate intervals 453
+NW point 42 threshold pairs after individual bounds, no strict improvement on 6181978725441160/557594329481091
+NW fixed 252 threshold pairs after individual bounds, no strict improvement on 16111736910081878363399/328256849604325439343
+Marion point 110 threshold pairs after individual bounds, no strict improvement on 328336491733300/23409010820517
+Marion fixed 150 threshold pairs after individual bounds, no strict improvement on 13591238352000586087942196808005004133496485/241237082848847154045672392359826335014843
+test_alternate_intervals_and_prior_controls (test_compare.Verification.test_alternate_intervals_and_prior_controls) ... ok
+test_bounds_and_ties (test_compare.Verification.test_bounds_and_ties) ... ok
+test_independent_full_search (test_compare.Verification.test_independent_full_search) ... ok
+test_rebuild (test_compare.Verification.test_rebuild) ... ok
+test_subset_oracle (test_compare.Verification.test_subset_oracle) ... ok
+test_tiny_integer_check (test_compare.Verification.test_tiny_integer_check) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.815s
+
+OK

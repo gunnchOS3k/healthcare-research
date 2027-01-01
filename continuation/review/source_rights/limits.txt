@@ -1,0 +1,120 @@
+HA-01 Recreate the rounded first day only. Its clock differs from the historical visit list and cannot estimate a facility queue.
+HF-01 Verify that canceled hours reduce paid costs before treating minutes released as savings.
+HW-01 Keep cohort exit counts separate from respondent exhaustion. There is no within-person link.
+HQ-05 A phase boundary and invalid completions can change process rates without showing an intervention effect.
+DH-01 The window stream also occurs in HI-05. Reuse cannot confirm device accuracy or staffing need.
+PH-01 Never attach tract demand to the separate timetable or infer walkable connections from stop names.
+AI-01 Calendar shocks are generated. Reserve a genuinely unseen local series before forecasting service use.
+HW-02 Generated role demand does not validate productivity, shift safety or workforce policy.
+SC-01 Demand and lead-time assumptions cannot justify depletion or orders for actual stock.
+HI-05 The motion windows match DH-01. Session metadata and decoder agreement cannot establish original truth.
+CP-02 Only origins are survey estimates. Never describe proposed site hours, prices or coverage as observed.
+EX-01 The initial usual stream reuses the historical HA-01 day. Shared draws cannot validate integration independently.
+WR-01 Transformations of a modeled lever cannot validate human motion labels or sensor placement.
+HI-03 Injected missing positions and clean reference are jointly known only in the exercise.
+PH-02 Preserve shared household denominators. Separate device and subscription margins cannot identify common households.
+OR-01 Generated lists cannot determine case mix, emergency demand or feasible room turnaround.
+VC-01 Payment terms and collections are scenarios. Validate allowed amounts separately from receipt dates.
+RA-02 Fictional reviewer hours and budget ceilings cannot evidence a sponsor decision or approval.
+HA-03 The opening discharges come from HA-04. Do not add their effects to FS-02 as independent savings.
+HA-04 The same eight clearances feed HA-03 and the FS-02 derivation. No independent replication.
+FS-02 Both release columns derive from HA-04 at different distances. They are paired, not new observations.
+HF-02 Separate budget release from productive time. Require a paid-block test before using the payoff date.
+HI-02 Visit rows match HI-01. No real identities, live exchange test or validation of a production profile follows.
+CP-01 Align geography and household totals before combining marginal estimates. Weights are preferences.
+HW-03 Hypothetical exit reasons and hiring lags cannot identify retention effects.
+HQ-04 Review the event register separately from forms. A missing handoff field cannot prove a task was skipped.
+HS-02 The scripted weekly substitutions do not establish observed attendance or unmet demand.
+DH-02 A scored bid and assumed evidence do not establish vendor capability or permission to purchase.
+PH-03 Five URLs identify the audit frame. No page snapshots or frozen coder results travel with it.
+CP-04 No referral may be routed from the fictional lookup. No link to the PH-03 organizations is given.
+HA-02 Simulated arrival priorities are administrative groups. No patient selection or triage inference.
+HA-05 Department comparisons depend on fictional activity and exposure. No league table.
+OR-02 Scripted turnaround stages cannot establish laboratory performance or thresholds.
+OR-03 Generated absence draws cannot predict attendance of a named person.
+PE-02 Constructed journey timestamps support event ordering only. Do not infer reported experience.
+HI-04 Mock forms establish transition rules only. Verify actual handoff responsibilities separately.
+HQ-01 Keep both agency windows distinct and suppressed cells missing. No patient counts from scores or facility ranking.
+HQ-02 A reporting queue cannot estimate adverse event incidence or individual fault.
+HQ-03 The constructed cohort is unrelated to the CMS panel. No provider-level effect follows.
+PE-01 Missing fictional survey responses do not identify the experience of nonrespondents.
+PE-04 Verify resolution separately from reply time. The mock log cannot establish satisfaction.
+HS-05 A backlog ratio needs its activity denominator. No unit funding or accountability decision follows.
+HF-03 Synthetic denial outcomes cannot estimate recoverable real claims.
+HF-04 A booking count cannot establish clinical effectiveness or available budget.
+VC-02 Network membership does not establish observed payments or accountable outcomes.
+VC-03 Repair delays cannot establish payer policy or help adjudicate a request.
+VC-04 Contract losses are hypothetical. No legal obligation or pricing authority follows.
+VC-05 Modeled participation and prices cannot establish prevention effects.
+HF-05 District service floors are assumptions. Do not use them to deny service.
+HS-01 Phase feasibility depends on hypothetical resources. No site plan has been assessed.
+HS-04 Partner availability and calendar capacity require separate verification.
+RA-01 Simulated startup steps cannot establish enrollment eligibility or readiness.
+RA-03 Budgeted quarter hours cannot prove worker availability or protected teaching time.
+RA-04 Document status cannot establish approval to conduct research.
+HS-03 A team readiness score cannot support deployment or performance review.
+HW-04 A scenario roster cannot establish individual resistance or training completion.
+DH-03 Weekly simulated signals are workload units. No monitoring advice or detection claims.
+DH-04 A network readiness flag cannot establish digital adoption by an individual.
+DH-05 Example features and change requests are not validated product requirements.
+RA-05 An evidence dossier cannot establish ownership, invention priority or commercial readiness.
+HI-01 Visit rows match HI-02. Reconciliation cannot validate actual identity or encounter data.
+AI-02 Simulated events cannot validate predictions of individual readmissions.
+AI-03 Generated service areas cannot establish fairness across observed populations.
+AI-04 Briefs and register also appear in AI-05. No independent model or user evaluation follows.
+AI-05 The AI-04 register is shared. Review cards do not establish human agreement or AI safety.
+HG-05 Review logs and decisions cannot confer authority to process records.
+PH-04 Constructed districts cannot establish deprivation or individual eligibility.
+PH-05 Workflow steps cannot establish accessibility without evaluation by users.
+PE-03 Invented labels cannot establish translation accuracy or language access.
+PE-05 Portal controls cannot validate accessibility for actual users.
+CP-03 Fictional referrals cannot establish school participation, consent or demand.
+HE-05 Task completion cannot establish learner understanding or behavior change.
+SP-01 Travel assumptions do not describe available services or actual appointment access.
+SP-02 Generated service slots cannot establish pediatric capacity or staffing need.
+SP-03 Task deadlines are hypothetical and cannot direct care coordination.
+SP-04 Designed schedules cannot establish long-term care workload standards.
+SP-05 Family scheduling windows cannot stand in for observed preferences.
+EX-04 A checklist run cannot validate a product, outcome or treatment.
+WR-02 Programmed labels are construction targets. No symptom classification.
+WR-03 Synthetic repetitions cannot establish recovery or prescribe exercises.
+WR-04 Artificial gestures cannot establish assistive performance for a user.
+WR-05 Modeled repetition counts cannot establish safe work limits.
+HW-05 Generated workloads cannot show injury risk or validate ergonomics.
+EX-03 Simulated entries cannot measure workplace privacy or actual time savings.
+HG-01 A role matrix cannot authorize access or identify valid credentials.
+HG-02 Illustrative motion data do not validate a system or justify record retention.
+HG-04 No supplier has provided or certified these evidence files.
+HP-02 The claim checklist is fictional. FDA context does not classify the example product.
+HP-03 Mock appeal outcomes cannot establish procedural fairness or authorize decisions.
+HP-05 A status timeline cannot establish valid consent or data ownership.
+HC-01 Delivery records are illustrative. No measured connectivity or availability assurance.
+HC-02 A backlog during a modeled interruption cannot establish live staffing needs.
+HC-03 Simulated message collisions do not prove a service can operate safely.
+HC-04 No field coverage or actual satellite performance was measured.
+HC-05 The report queue cannot establish availability during real outages.
+HG-03 Paper and restored records are fictional. No incident or recovery certification follows.
+GH-01 Separate service financing from fictional scheduling. Do not import VA duties into the Part B exercise.
+GH-02 A payment illustration is not an observed national tariff.
+GH-03 Preserve the absent Canadian item. Artificial matches cannot estimate national exchange.
+GH-04 Threshold rules are partial. Missing trip dates and exceptions prevent adjudication.
+HP-01 A completed checklist cannot establish lawful message delivery or transfer a rule across countries.
+HP-04 Fictional payment losses and service volumes cannot support real reimbursement.
+SC-02 Generated order histories cannot identify actual pharmaceutical shortages.
+SC-03 Assumed service costs cannot certify equipment life or safety.
+SC-04 Generated bid events do not represent actual offers.
+SC-05 Package scenarios cannot verify supplier sustainability claims.
+FS-01 Edges and trip counts do not certify a building plan or safe routes.
+FS-05 Generated repair draws cannot estimate actual failure or maintenance intervals.
+EX-02 Modeled service capacity cannot certify resilience at a facility.
+EX-05 Scenario shocks cannot justify emergency allocation or site readiness.
+FS-03 Illustrative order groups cannot determine nutritional needs.
+FS-04 Lighting assumptions cannot establish site energy savings or compliance.
+CP-05 The area exercise cannot direct emergency distribution.
+OR-04 Fictional calls and travel times cannot guide dispatch.
+OR-05 Requests do not establish actual availability or transfer eligibility.
+GH-05 No country is attached to the cohorts. Keep registration, job exit and employer departure distinct.
+HE-01 Task flags are not employee skill assessments.
+HE-02 Attendance discrepancies are manufactured. Do not infer real learner performance.
+HE-03 A simulated support request cannot establish onboarding competence.
+HE-04 The instructional scripts and separate coding key cannot establish human grading reliability.

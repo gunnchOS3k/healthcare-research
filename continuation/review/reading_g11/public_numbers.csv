@@ -1,0 +1,17 @@
+record,quantity,value,unit
+DOE2017,same,138500,kWh_per_year
+DOE2017,reduced,69000,kWh_per_year
+DOE2017,tunable,82000,kWh_per_year
+DOE2017,fixed_watts,24,W
+DOE2017,tunable_watts,32,W
+DOE2017,same_count,34,fixtures
+DOE2017,reduced_count,17,fixtures
+DOE2017,hours,15.5,h_per_day
+DOE2017,same_pct,-41,percent
+DOE2017,reduced_pct,19,percent
+BJS2022,set_wash,15.8,gCO2e_per_instrument
+BJS2022,set_steam,36.6,gCO2e_per_instrument
+BJS2022,set_sum,52.4,gCO2e_per_instrument
+BJS2022,single_wash,59.8,gCO2e_per_instrument
+BJS2022,single_steam,85.6,gCO2e_per_instrument
+BJS2022,single_sum,145.4,gCO2e_per_instrument

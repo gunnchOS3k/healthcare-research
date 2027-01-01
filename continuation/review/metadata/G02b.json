@@ -1,0 +1,107 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:bed AND TITLE_ABS:turnover AND TITLE_ABS:simulation",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Abed+AND+TITLE_ABS%3Aturnover+AND+TITLE_ABS%3Asimulation&format=json&pageSize=6&resultType=core",
+ "total": 5,
+ "records": [
+  {
+   "pmid": "42983719",
+   "doi": "10.1186/s12911-026-03758-w",
+   "pmcid": "PMC13732918",
+   "title": "Reinforcement learning-based decision support for admission-time inpatient bed allocation.",
+   "authorString": "Kim T, Son M, Rismanchian F, Lee S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC medical informatics and decision making",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42727260",
+   "doi": "10.1016/j.ijnurstu.2026.105685",
+   "pmcid": null,
+   "title": "Forecasting nursing workforce requirements in tertiary general hospitals under population aging and changing healthcare utilization: A system dynamics simulation.",
+   "authorString": "Jung S, Yun EK.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "International journal of nursing studies",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "31017064",
+   "doi": "10.1108/ijhcqa-10-2017-0186",
+   "pmcid": null,
+   "title": "A decision support simulation model for bed management in healthcare.",
+   "authorString": "Cudney EA, Baru RA, Guardiola I, Materla T, Cahill W, Phillips R, Mutter B, Warner D, Masek C.",
+   "pubYear": "2019",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "International journal of health care quality assurance",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "22698645",
+   "doi": "10.1016/j.ijmedinf.2012.05.006",
+   "pmcid": null,
+   "title": "Improving hospital bed utilisation through simulation and optimisation: with application to a 40% increase in patient volume in a Norwegian General Hospital.",
+   "authorString": "Holm LB, Lurås H, Dahl FA.",
+   "pubYear": "2013",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "International journal of medical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "9416095",
+   "doi": null,
+   "pmcid": null,
+   "title": "Cost-effectiveness of clustered unit vs. unclustered nurse floating.",
+   "authorString": "McHugh ML.",
+   "pubYear": "1997",
+   "pubTypeList": {
+    "pubType": [
+     "Comparative Study",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Nursing economic$",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:59.985619+00:00"
+}

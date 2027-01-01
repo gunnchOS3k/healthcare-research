@@ -1,0 +1,29 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:Finland AND TITLE_ABS:United AND TITLE_ABS:States AND TITLE_ABS:health AND TITLE_ABS:information AND TITLE_ABS:exchange",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3AFinland+AND+TITLE_ABS%3AUnited+AND+TITLE_ABS%3AStates+AND+TITLE_ABS%3Ahealth+AND+TITLE_ABS%3Ainformation+AND+TITLE_ABS%3Aexchange&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "33207386",
+   "doi": "10.1055/s-0040-1715796",
+   "pmcid": "PMC7728164",
+   "title": "International Comparison of Six Basic eHealth Indicators Across 14 Countries: An eHealth Benchmarking Study.",
+   "authorString": "Ammenwerth E, Duftschmid G, Al-Hamdan Z, Bawadi H, Cheung NT, Cho KH, Goldfarb G, Gülkesen KH, Harel N, Kimura M, Kırca Ö, Kondoh H, Koch S, Lewy H, Mize D, Palojoki S, Park HA, Pearce C, de Quirós FGB, Saranto K, Seidel C, Vimarlund V, Were MC, Westbrook J, Wong CP, Haux R, Lehmann CU.",
+   "pubYear": "2020",
+   "pubTypeList": {
+    "pubType": [
+     "Comparative Study",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Methods of information in medicine",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:42.444881+00:00"
+}

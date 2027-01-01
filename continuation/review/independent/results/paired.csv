@@ -1,0 +1,82 @@
+series,stream,trial,target,d1,wrapper,rows_equal,d1_note,wrapper_note
+original,visits,clean,match,match,match,True,,
+extended,visits,duration bound,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,visits,April 31,reject,reject,match,unavailable,day 31 must be in range 1..30 for month 4 in year 2026,
+original,visits,reverse,match,match,match,True,,
+original,visits,drop active,reject,reject,reject,unavailable,'active',active
+original,visits,drop class,reject,reject,reject,unavailable,'class',class
+original,visits,broken subject,reject,reject,reject,unavailable,'https://example.org/fhir/Patient/other',subject
+original,visits,duplicate URL,reject,reject,reject,unavailable,unique canonical id,duplicate reference
+original,visits,wrong unit,reject,reject,reject,unavailable,local unit,unit
+original,visits,bad elapsed time,reject,reject,reject,unavailable,elapsed,duration
+original,visits,missing offset,reject,reject,reject,unavailable,whole-second instant,timestamp
+original,visits,flipped active,mismatch,mismatch,mismatch,True,,
+original,visits,reassigned patient,mismatch,mismatch,mismatch,True,,
+original,A,clean,match,match,match,True,,
+extended,A,<,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,A,<=,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,A,>,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,A,>=,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,A,metadata,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,A,extra extension,match,match,reject,unavailable,,qualified quantity requires review
+extended,A,zero fraction,match,match,reject,unavailable,,timestamp
+extended,A,half second,reject,reject,reject,unavailable,whole-second instant,timestamp
+extended,A,converted,reject,reject,reject,unavailable,local unit,units
+extended,A,two effective types,reject,reject,match,unavailable,ambiguous or missing effective,
+extended,A,two component types,reject,reject,match,unavailable,ambiguous or missing value,
+extended,A,component absence,reject,reject,match,unavailable,component conflict,
+extended,A,modifier,reject,reject,match,unavailable,modifier needs review,
+extended,A,other logger,reject,reject,reject,unavailable,logger,device or measurement
+original,A,reverse entries,match,match,match,True,,
+original,A,reverse components,match,match,match,True,,
+original,A,drop missing minute,reject,reject,reject,unavailable,inventory,inventory
+original,A,duplicate entry,reject,reject,reject,unavailable,unique canonical id,duplicate reference
+original,A,zero to absent,reject,reject,reject,unavailable,ambiguous or missing value,measured without quantity
+original,A,absent to zero,reject,reject,reject,unavailable,ambiguous or missing value,missing with value
+original,A,both value and reason,reject,reject,reject,unavailable,ambiguous or missing value,missing with value
+original,A,wrong UCUM code,reject,reject,reject,unavailable,local unit,units
+original,A,wrong UCUM system,reject,reject,reject,unavailable,local unit,units
+original,A,missing offset,reject,reject,reject,unavailable,whole-second instant,timestamp
+original,A,inclusive end too late,reject,reject,reject,unavailable,period,window
+original,A,wrong device,reject,reject,reject,unavailable,logger,device or measurement
+original,A,orphan target,reject,reject,reject,unavailable,lineage,target count
+original,A,wrong agent,reject,reject,reject,unavailable,origin,agent
+original,A,late provenance,reject,reject,reject,unavailable,origin,recorded
+original,A,duplicate component,reject,reject,reject,unavailable,component conflict,components
+original,A,overcount,reject,reject,reject,unavailable,packet range,counts
+original,A,plausible speed edit,mismatch,mismatch,mismatch,True,,
+original,A,plausible count edit,mismatch,mismatch,mismatch,True,,
+original,B,clean,match,match,match,True,,
+extended,B,<,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,B,<=,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,B,>,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,B,>=,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,B,metadata,reject,reject,reject,unavailable,bound,qualified quantity requires review
+extended,B,extra extension,match,match,reject,unavailable,,qualified quantity requires review
+extended,B,zero fraction,match,match,reject,unavailable,,timestamp
+extended,B,half second,reject,reject,reject,unavailable,whole-second instant,timestamp
+extended,B,converted,reject,reject,reject,unavailable,local unit,units
+extended,B,two effective types,reject,reject,match,unavailable,ambiguous or missing effective,
+extended,B,two component types,reject,reject,match,unavailable,ambiguous or missing value,
+extended,B,component absence,reject,reject,match,unavailable,component conflict,
+extended,B,modifier,reject,reject,match,unavailable,modifier needs review,
+extended,B,other logger,reject,reject,reject,unavailable,logger,device or measurement
+original,B,reverse entries,match,match,match,True,,
+original,B,reverse components,match,match,match,True,,
+original,B,drop missing minute,reject,reject,reject,unavailable,inventory,inventory
+original,B,duplicate entry,reject,reject,reject,unavailable,unique canonical id,duplicate reference
+original,B,zero to absent,reject,reject,reject,unavailable,ambiguous or missing value,measured without quantity
+original,B,absent to zero,reject,reject,reject,unavailable,ambiguous or missing value,missing with value
+original,B,both value and reason,reject,reject,reject,unavailable,ambiguous or missing value,missing with value
+original,B,wrong UCUM code,reject,reject,reject,unavailable,local unit,units
+original,B,wrong UCUM system,reject,reject,reject,unavailable,local unit,units
+original,B,missing offset,reject,reject,reject,unavailable,whole-second instant,timestamp
+original,B,inclusive end too late,reject,reject,reject,unavailable,period,window
+original,B,wrong device,reject,reject,reject,unavailable,logger,device or measurement
+original,B,orphan target,reject,reject,reject,unavailable,lineage,target count
+original,B,wrong agent,reject,reject,reject,unavailable,origin,agent
+original,B,late provenance,reject,reject,reject,unavailable,origin,recorded
+original,B,duplicate component,reject,reject,reject,unavailable,component conflict,components
+original,B,overcount,reject,reject,reject,unavailable,packet range,counts
+original,B,plausible speed edit,mismatch,mismatch,mismatch,True,,
+original,B,plausible count edit,mismatch,mismatch,mismatch,True,,

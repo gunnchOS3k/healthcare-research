@@ -1,0 +1,1 @@
+Count mismatches on the full metadata set even when only the year determines admission. Record a missing percentage separately from those differences. A numeric zero is present. Mark false alignment only if the current rule admits the comparison and at least one metadata field differs.

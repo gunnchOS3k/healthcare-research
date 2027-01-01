@@ -1,0 +1,5 @@
+visit,intake_id,intake_language,intake_route,desk_id,desk_language,desk_route,confirmed_language
+v1,sim-a,English,phone,sim-a,English,phone,English
+v2,sim-b,Spanish,mail,sim-b,English,mail,Spanish
+v3,sim-a,English,phone,sim-a,English,phone,English
+v4,sim-c,,mail,sim-c,Arabic,mail,Arabic

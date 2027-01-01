@@ -1,0 +1,13 @@
+# When a clean room still looks occupied
+
+Private model comparison for A01 and G02. No use in patient placement. The administrative team tests two fictional rules. A physical turnover event can free a room on its own, or an office transaction can hold that room until someone posts the event. That delay changes subsequent arrivals' placements, generating different future cleanup work and office demand.
+
+## Decision evidence
+At nine early and four later requests with ordinary office hours, teaching enabled and no outage, the immediate model records 1,365 total queue minutes. Requiring a posting raises this to 7,770 and leaves seven waiting at midnight. The 6,405 additional minutes include 3,340 for the four later requests. The delay triggers a third paid day. The bridge at 30-day collection rises from $173 to $1,086. More audits are eventually finished in the longer run, so compare the 48-hour measures before attributing any benefit to the slower rule.
+
+The extra day is a modeling convention, not a hospital cost estimate. In the 16-early, academic, standard-hours run both approaches use three days. The posting requirement lowers spending by $8 solely because one fewer file is audited. It also increases waiting by 14,130 minutes. Cost alone would rank missed work favorably.
+
+## Reproduce and challenge
+Run `python3 -B -m unittest -v` here. Produce a new result tree with `python3 -B run.py /tmp/ward-feedback`. Compare [scenarios](results/scenarios.csv) and [paired differences](results/differences.csv). Each setting encodes early count, release policy, academic indicator, extra hours and outage minutes. Times are absolute minutes since midnight on the arrival day. Join [episodes](results/episodes.csv) and [office activity](results/office.csv) on setting and visit. The release column governs reuse. For the immediate control every placement, cleanup and first 48 hours of office actions must match version one. Turnover and office time are costed once. Every posted visit returns $100 after 30 days. Charges precede all receipts in this design.
+
+The [design](design.md) uses a six-day safety guard, full paid days, daily breaks, one dedicated terminal and sequential shifts. One standard route, no protected rooms and two fixed streams restrict generalizability. Do not assume that release should ever bypass a necessary clearance. Investigate the timing and ownership of administrative status updates using authorized aggregate evidence before designing a controlled pilot. A credible next comparison is an independently verified automatic update following documented clearance, with outage fallback and an auditable exception queue.

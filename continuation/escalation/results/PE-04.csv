@@ -1,0 +1,22 @@
+setting,late_cases,late_A,recovered,new_misses,excess_min,longest_min,redirected,staff_min
+unit A starts 0 transfer 0,3,3,0,0,80,100,0,455
+central A starts 0 transfer 0,0,0,3,0,0,85,6,455
+rescue A starts 0 transfer 0,0,0,3,0,0,85,3,455
+central A starts 0 transfer 15,0,0,3,0,0,100,3,500
+rescue A starts 0 transfer 15,0,0,3,0,0,100,3,500
+central A starts 0 transfer 30,4,1,2,3,60,115,2,515
+rescue A starts 0 transfer 30,4,1,2,3,60,115,2,515
+unit A starts 60 transfer 0,7,7,0,0,420,160,0,455
+central A starts 60 transfer 0,4,2,5,2,50,120,6,455
+rescue A starts 60 transfer 0,4,2,5,2,50,120,6,455
+central A starts 60 transfer 15,9,5,2,4,245,135,4,515
+rescue A starts 60 transfer 15,9,5,2,4,245,135,4,515
+central A starts 60 transfer 30,9,5,2,4,255,115,1,485
+rescue A starts 60 transfer 30,9,5,2,4,255,115,1,485
+unit A starts 120 transfer 0,7,7,0,0,840,220,0,455
+central A starts 120 transfer 0,10,6,1,4,290,150,8,455
+rescue A starts 120 transfer 0,10,6,1,4,290,150,8,455
+central A starts 120 transfer 15,11,6,1,5,560,160,4,515
+rescue A starts 120 transfer 15,11,6,1,5,560,160,4,515
+central A starts 120 transfer 30,12,7,0,5,820,190,3,545
+rescue A starts 120 transfer 30,12,7,0,5,820,190,3,545

@@ -1,0 +1,9 @@
+4d6559b0bac7ca3413820eb56149707d2ec7143ed922f0f9be38139f6a441b80  design.md
+bf37f7d2bbc0bd14bd3578a9d986c2c3b6e177f5b9328d2ec4d293e98ecd79b9  ../../transfers/DH-02/challenge.md
+aed52ee79f9fe8590512ba75f15e3db7e424f5baee1ca426a18592457778ff8c  ../../transfers/DH-02/inputs/bids.csv
+80cd86d4200c91509699954cb16c3422a1e5d2f090d44506515266d779078271  ../../transfers/DH-02/inputs/evidence.csv
+1592601d4fd1997c61bbe32baaab65171b447ef4428d099fc15d0a45de155506  ../../transfers/results/DH-02.csv
+c6bea92f6d0099f3083918c41c8ffc876e1256c76c5d4bd5a17109ea45d2ba88  ../../transfers/results/bid-audit.csv
+79dbd26e2f2f51e170ef02346d65594acbb9af9b80ee16fb642deb651a2f316d  ../service_commitment/design.md
+e2d67124d1bb7fb74de9e63dc410be08d53865edc3c99862c49891fb6d9042f8  ../service_commitment/results/DH-02.csv
+5452cd40de31180f3552cf324a9b5fac134c3dbc25f98d69a655a8f52735faf4  ../service_commitment/results/vendor_ledger.csv

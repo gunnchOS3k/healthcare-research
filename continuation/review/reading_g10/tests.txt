@@ -1,0 +1,11 @@
+test_all_foresight_bounds (test_inventory.EqualInventory.test_all_foresight_bounds) ... ok
+test_byte_rebuild (test_inventory.EqualInventory.test_byte_rebuild) ... ok
+test_item_queues_and_every_action (test_inventory.EqualInventory.test_item_queues_and_every_action) ... ok
+test_paired_changes_and_recovery_reversal (test_inventory.EqualInventory.test_paired_changes_and_recovery_reversal) ... ok
+test_source_and_control_receipts (test_inventory.EqualInventory.test_source_and_control_receipts) ... ok
+test_table3_rounded_means (test_inventory.EqualInventory.test_table3_rounded_means) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.219s
+
+OK

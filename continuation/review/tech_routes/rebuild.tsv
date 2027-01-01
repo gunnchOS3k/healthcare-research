@@ -1,0 +1,6 @@
+candidate	folder_only	first_missing	external_files	hash_only_external	staged_files	staged_bytes	output_files	output_rows
+E01	missing file	permissions/HG-02/inputs/motion.csv	8	3	18	64391	7	3502
+E02	missing file	transport/HC-01/challenge.md	8	3	11	164747	7	13306
+E03	missing file	transport/HC-03/inputs/changes.csv	8	6	11	48631	5	398
+E04	missing file	continuity/HC-04/challenge.md	8	4	11	69351	7	5979
+E05	missing file	inputs/handoff/control/papers_50.csv	11	8	16	596539	4	159

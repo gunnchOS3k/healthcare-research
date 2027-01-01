@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Who covers the evening? • Medical center</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:1rem/1.47 system-ui,sans-serif;background:#f8f7f2;color:#16343f}main{max-width:72rem;margin:auto;padding:clamp(.8rem,3vw,2.6rem)}header{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}header strong{margin-right:auto;font-size:.8rem;text-transform:uppercase;letter-spacing:.12em}h1{font:normal clamp(2rem,5.6vw,3.8rem)/1.03 Georgia,serif;margin:1.15rem 0 .65rem}h2{font:normal 1.55rem/1.2 Georgia,serif;margin:.5rem 0}p{margin:.6rem 0;max-width:79ch}a{color:#116158}button,select{font:inherit;border-radius:.38rem;min-width:0;max-width:100%;background:white;border:1px solid #749692;color:inherit;min-height:2.75rem;cursor:pointer}select{display:block;padding:.42rem;width:100%;margin-top:.35rem}button{padding:.45rem .8rem}button:hover{box-shadow:0 0 0 2px #42746b}*:focus-visible{outline:3px solid #b35b16;outline-offset:2px}
+.controls,.scores{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));margin:1.3rem 0;align-items:end}.scores{background:#123e47;color:#fff;border-radius:.8rem;padding:1rem 1.2rem;align-items:start;line-height:1.4}.scores b{display:block;font-size:1.6rem;font-weight:600;line-height:1.4}.scores span{font-size:.92rem;color:#e1f1ee}.wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:start;margin-top:1.5rem}article{position:sticky;top:1rem;background:#fff;border:1px solid #d0ddd7;border-radius:.7rem;padding:1.2rem}.row{display:grid;grid-template-columns:1.9rem repeat(3,minmax(0,1fr));align-items:center;gap:.42rem;margin-bottom:.42rem;text-align:center}#days button{font-size:.92rem;padding:.33rem .12rem;line-height:1.3;font-weight:600;color:#153a38;border:1px solid transparent}#days button[aria-pressed="true"]{border:2px solid #113e46;box-shadow:0 0 0 1px white inset}#days button span{display:inline-block;font-size:.87rem;font-weight:400}.reserve{background:#ffdfbd}.move{background:#b5dcd2}.free{background:#e2e9e9}#badge{font-weight:bold;color:#1d655f}#detail p{max-width:42ch}#directions{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap;margin:.6rem 0}.kicker{font-size:.9rem;color:#3b5b5b}summary{cursor:pointer;font-weight:600}details{margin-top:1rem}footer{margin:1.6rem 0;border-top:1px solid #9aacac;padding-top:.8rem}#notice{padding:.8rem 1rem;background:#efeae0;border-left:4px solid #956024}#hint{display:none}
+@media(max-width:49rem){.wrap{display:flex;flex-direction:column;gap:1rem}.calendar,article{width:100%}article{position:static;order:-1}.row{gap:.24rem;grid-template-columns:1.6rem repeat(3,minmax(0,1fr))}body{overflow-wrap:anywhere}#hint{display:block}.scores{grid-template-columns:repeat(2,minmax(0,1fr));padding:.9rem}.controls{margin:.8rem 0}#days button{min-height:3rem}}
+@media print{button,select{color:#111}body{background:white}.scores{color:black;background:white;border:1px solid}.scores span{color:#111}.wrap{display:grid;grid-template-columns:1fr 1fr;gap:1rem}article{position:static}#days button{min-height:1.65rem}#directions,.controls button,header a,footer{display:none}main{padding:0;font-size:10pt}}
+</style>
+<main><header><strong>Medical center &nbsp; / &nbsp; staffing exercise</strong><a href="../shared_shift/index.html">Original roster</a><a href="Practice.zip">First attempt</a><a href="detail.csv" download>Data</a></header>
+<h1>Who covers the evening?</h1>
+<p>One worker misses one of 39 paid evenings. Select a date and compare the cost of a substitute with the wait created by moving a later shift. This fictional calendar keeps all 64 research requests due by quarter end and allows 11 request-weeks of total delay.</p>
+<div class="controls"><label>Original roster<select id="calendar"><option value="20-11">20 ward shifts</option><option value="39-10" selected>22 ward shifts</option></select></label>
+<label>Can a later shift move?<select id="rule"><option value="fixed">No</option><option value="later" selected>Any later date</option><option value="next_week">From next week</option></select></label>
+<label>Mean wait increase allowed<select id="margin"><option value="1.5">1.5 min · primary</option><option value="4">4 min · additional</option><option value="5" selected>5 min · additional</option><option value="6">6 min · additional</option><option value="8">8 min · additional</option></select></label>
+<label>Reserve fee per date<select id="fee"><option value="0">$0</option><option value="25" selected>$25</option><option value="50">$50</option></select></label></div>
+<div class="scores" aria-live="polite"><div><span>Reserve a substitute</span><b id="reserved"></b></div><div><span>Move a later shift</span><b id="moves"></b></div><div><span>Highest total payroll</span><b id="cost"></b></div><div><span>Dates over target on retest</span><b id="miss"></b></div></div>
+<p id="price"></p><p id="notice"></p><button id="reset">Reset example</button>
+<div class="wrap"><section class="calendar"><h2>Thirteen weeks</h2><p class="kicker">Date numbers run from 1 to 39. Each button shows the response if the worker misses that evening. Keep means no replacement or later change.</p>
+<div class="row"><b>Wk</b><b>Mon</b><b>Tue</b><b>Wed</b></div><div id="days"></div></section>
+<article id="panel" tabindex="-1"><div id="directions"><button id="prev">Earlier</button><button id="next">Later</button><a id="hint" href="#days">All dates</a></div>
+<div id="detail" aria-live="polite"><div id="badge"></div><h2 id="date"></h2><p id="change"></p><p id="why"></p><p id="research"></p><h2>Retest on 128 quarters</h2><p id="retest"></p><p id="exceed"></p></div>
+<details><summary>How the decision works</summary><p>Appointments, teaching and research keep the previous roster assumptions. Staff have only one role per evening. A missing ward shift cannot be restored later. A missing academic shift can sometimes be covered by moving another evening. The alternatives were selected using 64 earlier quarters. The retest uses different simulated arrivals, with no changes to the original choice.</p><p>Wait is the change in the average across all 468 new requests, measured against the same roster with every shift present. The interval uses 1.96 standard errors across paired quarters. An acceptable mean can conceal a missed target in a particular quarter. No probabilities of absence or claims about real hospitals are assumed.</p></details></article></div>
+<footer><a href="memo.md">Committee memo</a> · <a href="README.md">Methods and results</a> · <a href="answers.md">Separate answers</a></footer></main>
+<script>
+const data=/*ROSTERS*/,by=id=>document.getElementById(id),write=(id,s)=>by(id).textContent=s,money=n=>'$'+n.toLocaleString('en-US'),mins=n=>Number(n).toFixed(2)
+let current=6,group=[]
+const dateText=i=>'Week '+Math.ceil(i/3)+' · '+['Monday','Tuesday','Wednesday'][(i-1)%3]
+const controls=[]
+for(let i=1;i<=13;i++){
+ const r=document.createElement('div');r.className='row';const w=document.createElement('b');w.textContent=i;r.append(w)
+ for(let j=1;j<=3;j++){
+  const id=(i-1)*3+j,b=document.createElement('button');b.id='d'+id;b.onclick=()=>{select(id);if(matchMedia('(max-width:49rem)').matches){by('panel').focus();by('panel').scrollIntoView({block:'start'})}}
+  r.append(b);controls.push(b)
+ }
+ by('days').append(r)
+}
+function select(i){
+ current=i
+ let row=group[i-1],book=row.standby==='1'
+ controls.forEach((b,j)=>b.setAttribute('aria-pressed',String(j+1===i)))
+ by('prev').disabled=i===1;by('next').disabled=i===39
+ write('date',dateText(i))
+ write('badge','Date '+i+' / '+(row.original==='A'?'Academic office':'Ward desk'))
+ write('change',book?'Call the substitute for this evening. The original calendar is restored.':row.move?'Move the ward assignment on date '+row.move+' ('+dateText(+row.move)+') to the academic office.':'Leave this shift uncovered. Keep all other dates as planned.')
+ write('why',row.reason==='office'?'Without backup, no permitted plan satisfies all office obligations.':'The best available plan without backup adds '+mins(row.best_without_backup)+' minutes per request in training.')
+ write('research','The chosen response leaves '+row.delay+' request-weeks of delay. Each request waiting one week counts once.')
+ write('retest','The chosen response adds '+mins(row.mean_min)+' minutes per request on average. The simulation interval runs from '+mins(row.low)+' to '+mins(row.high)+' minutes.')
+ write('exceed',row.over_quarters+' of 128 quarters exceed the chosen limit for this date.')
+}
+function refresh(){
+ const ok=r=>r.name===by('calendar').value&&r.rule===by('rule').value&&r.margin===by('margin').value
+ const c=data.summary.find(ok),n=+c.standby,fee=+by('fee').value
+ group=data.detail.filter(ok)
+ write('reserved',n+' / 39');write('moves',c.retimed);write('miss',c.mean_over_dates+' / 39')
+ write('cost',money(7488+n*fee+(n?240:0)))
+ write('price','The original $7,488 plus '+money(n*fee)+' in fees reserves coverage. Calling a substitute costs another $240 once. Reserving every date would cost up to '+money(7488+fee*39+240)+'.')
+ write('notice',(+c.mean_over_dates?'Check the exceptions. ':'')+'The largest retest mean increase is '+mins(c.worst_mean)+' minutes. Up to '+c.max_over_quarters+' of 128 quarters exceed the limit for a single date.')
+ group.forEach((r,i)=>{
+  const b=controls[i],action=r.standby==='1'?'Reserve':r.move?'Move':'Keep'
+  b.className=action==='Reserve'?'reserve':r.move?'move':'free';b.textContent=(i+1)+' '+action
+  b.setAttribute('aria-label','Date '+(i+1)+' '+dateText(i+1)+' '+action)
+ })
+ select(current)
+}
+by('prev').onclick=()=>select(current-1);by('next').onclick=()=>select(current+1)
+by('reset').onclick=()=>{for(const [k,v] of Object.entries({calendar:'39-10',rule:'later',margin:'5',fee:'25'}))by(k).value=v;current=6;refresh()}
+document.querySelectorAll('select').forEach(x=>x.onchange=refresh)
+refresh()
+</script></html>

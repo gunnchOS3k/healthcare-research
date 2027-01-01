@@ -1,0 +1,13 @@
+test_alignment_by_residue_intersection (test_reading_b01.Verify.test_alignment_by_residue_intersection) ... ok
+test_all_three_state_words_length_eight (test_reading_b01.Verify.test_all_three_state_words_length_eight) ... ok
+test_conflicts_are_real (test_reading_b01.Verify.test_conflicts_are_real) ... ok
+test_practice (test_reading_b01.Verify.test_practice) ... ok
+test_primary_and_expert_denominator (test_reading_b01.Verify.test_primary_and_expert_denominator) ... ok
+test_raw_answer_and_payload (test_reading_b01.Verify.test_raw_answer_and_payload) ... ok
+test_reader_guardrails (test_reading_b01.Verify.test_reader_guardrails) ... ok
+test_rebuild (test_reading_b01.Verify.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.037s
+
+OK

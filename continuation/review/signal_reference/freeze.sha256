@@ -1,0 +1,12 @@
+9c01d02630747d4b6e2e5398ea9e933e638607ce42c0fa0c3fefc8d4d186d480  design.md
+9a4a37b1d3a4267e0d8703ab6e84a8d97eee4def21bc9f65717f3bc6fdd0408f  inputs/coefficients.csv
+fbab1d8027f8f219cbcaaf5e5c0a64256e0f1c14830057a9519c7d604ad7a3d5  inputs/credit.txt
+2eca7547f54d04a2305b0c5d50ebd205327d329651e793ec814196261bd55881  targets.csv
+a7df795a4fdebc611888f10ee693cf88552c3cd82cff4bb77702942467943274  ../../../projects/WR-01/traces.csv
+1d89ff047a3cc06f9aef4d2ac67bf676ece917048ede33cda78e16587203171a  ../../../projects/WR-01/rotations.csv
+b674ffb188446d348a6a180cb36e13156811290d85c939db4df0c5ff692bad11  ../../../projects/WR-01/masks.csv
+270506be9ebebde66becb8123838c5f5b20ed6b0bcdae0aeba6e0fefcb67625c  ../../../projects/WR-01/results/features.csv
+f70ff471698619b9950ecdeb92f5db02eaf424fedc0706fcb49f3ba2aa49a565  ../signal_gaps/results/WR_controls.csv
+cad945bc1ef1a9b7d2a2a06669b280a1911971d6f987a47b04c127e22560ea1e  ../signal_gaps/results/WR_summary.csv
+efb3ea8f65b5b5b7dfc1b0efd3747ea8ac7cc0da6b3c275d581118e6cf07256a  ../movement_tasks/results/WR-02.csv
+c0cab1e836f5572d6351b7ad4a11d53ca24a698195356c29a1e8c8cbddff6870  ../decisions/questions.csv

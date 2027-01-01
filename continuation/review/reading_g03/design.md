@@ -1,0 +1,21 @@
+# HW-02 | Can a task cross a break?
+
+**Timestamped local pre-analysis design.** Earlier results and the external aggregate values were visible before this exploratory challenge. No registration or independent sample. All local workloads are fictional. This study changes whether already scheduled positions can complete work in pieces. It does not design a shared crew or a pay policy.
+
+## Fixed comparison
+
+Use the [existing relief templates](../relief_roster/results/choices.csv), the two separate seven-day periods, two arrival patterns and two duration modes in the [relief roster design](../relief_roster/design.md). Reproduce the 672 daily, 96 group and 24 total control rows from original arrivals without the earlier implementation. No refitting, new coverage, cross-role substitution, overtime or transfer between departments. Keep the middle template as a secondary reference. Retain the simulated RN and PCT hourly amounts of 40 and 20. There is no wage inference.
+
+Use the original paid core position for 720 minutes with one paid 30-minute break, plus one 240-minute RN relief block or two 240-minute PCT relief blocks per role and department. Starts are one-based hours. Breaks cover the first half-hour at the specified hour. Additional positions are uninterrupted. Arrivals occur on each hour, with two extra per role per department during hours 11 and 12 in the late pattern. New task durations are 10, 15, 20 minutes cyclically, reset daily within department and role, or fixed at 15. Queue in arrival order then ordinal. Carry unfinished work within but never between seven-day periods. Each department and role has an independent queue. Count unfinished tasks at every hour end, including the final boundary. Sum these counts as deferred task-hours. This outcome includes partially worked tasks but excludes within-hour delays and closed time. Terminal unfinished minutes are a separate balance.
+
+## Dispatch
+
+1. Split control. Every five minutes assign the oldest distinct unfinished tasks to the available positions, one each. A task can resume later with a different same-role position, including after closing.
+2. Whole task. Start the oldest waiting job only if one free position has a continuous interval long enough before a break, end of block or daily close. Assign the fitting position with the least remaining span, then lowest position index, core first. Stop assigning until the next five-minute boundary if no free position fits the head job. A job can finish exactly at the boundary. No job can continue through a break or into a new shift. An idle position may wait. Count paid idle minutes while a queue is waiting separately. Ongoing tasks count at hour boundaries if unfinished.
+3. Earliest fit. Use the same uninterrupted rule but take the oldest waiting job that fits any free position. Count dispatches that bypass an earlier job. Durations are treated as known in advance for both whole-task rules. Neither rule predicts future arrivals. This is a sensitivity to a dispatch choice, with no claim of optimality or appropriateness for care.
+
+Keep hourly work, paid and break minutes balanced. Demand equals completed work plus outstanding work in minutes, and arrivals equal completed tasks plus residual tasks. A paid break does not reduce pay. Compare the template with RN relief starting in hour 5 (group) minus hour 6 (aggregate). The primary contrast is the second period under the late wave and cycling service, testing whether requiring whole tasks preserves the sign of that contrast in total deferrals and affects terminal minutes. Report both contrasts under the two new dispatch rules, grouped burdens, any bypass and idle-with-queue minutes. Confirm the two whole rules coincide with identical durations. Retain all settings without probabilities.
+
+## External arithmetic
+
+From Liao, Chu and Ho (2022), §4.2, separately compare the printed percentages at Queue 2 and the overall stay to absolute differences divided by measured, predicted and larger time. Treat their values as displayed. Test two-decimal input rounding sensitivity. Apply no local calibration. Independently check the local simulation through interval reservations and end-time counts, preserve source digests, and verify byte reproduction in a temporary directory. Internal checks do not establish human validation.

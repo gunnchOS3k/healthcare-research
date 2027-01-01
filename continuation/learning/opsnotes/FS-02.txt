@@ -1,0 +1,5 @@
+Reconstruction details
+
+The two departure columns already account for transport. Use one column at a time with each shift pair and cleaning duration. Maintain one next-free minute per crew. For each crew take the earliest of its daily shifts that can fit an entire job after departure and after its previously assigned work. A finish exactly at shift end is valid. An evening shift starting at 17:00 ends at 01:00 next day. Break equal starts in favor of the first crew.
+
+Measure elapsed time through the end of cleaning, including delays. Compare the readiness cutoff against minute 1080 of the initial day. Also sum busy crew minutes using cleaning durations alone.

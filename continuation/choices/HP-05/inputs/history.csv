@@ -1,0 +1,9 @@
+person,minute,choice
+A,0,allow
+A,12,withdraw
+B,0,decline
+C,3,allow
+C,12,withdraw
+C,22,allow
+D,10,decline
+D,20,allow

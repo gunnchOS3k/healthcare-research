@@ -1,0 +1,15 @@
+case,parent,field,replacement,group
+a,2,wording,COUNTS MOVEMENTS EXACTLY,format
+b,5,wording,Detects  disorder X,format
+c,2,wording,Counts movements exactly.,format
+d,3,wording,"Counts movements exactly,",format
+e,5,wording,Prevents disorder X,meaning
+f,9,wording,Detects disorder X,meaning
+g,2,wording,Does not count movements exactly,meaning
+h,8,wording,Does not prevent disorder X,meaning
+i,1,wording,Counts movements exactly,meaning
+j,4,wording,Detects disorder X,meaning
+k,2,audience,team,transfer
+l,6,audience,self,transfer
+m,3,component,ring hardware,transfer
+n,8,edition,B,transfer

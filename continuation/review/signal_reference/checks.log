@@ -1,0 +1,14 @@
+test_angular_rate_as_angle_derivative (test_signal_reference.Checks.test_angular_rate_as_angle_derivative) ... ok
+test_decimal_witness_for_largest_linear_residual (test_signal_reference.Checks.test_decimal_witness_for_largest_linear_residual) ... ok
+test_earlier_reference_replay (test_signal_reference.Checks.test_earlier_reference_replay) ... ok
+test_every_peak_and_no_hidden_rows (test_signal_reference.Checks.test_every_peak_and_no_hidden_rows) ... ok
+test_full_decomposition_and_alternates (test_signal_reference.Checks.test_full_decomposition_and_alternates) ... ok
+test_independent_gram_polar_and_inverse (test_signal_reference.Checks.test_independent_gram_polar_and_inverse) ... ok
+test_indistinguishable_worlds (test_signal_reference.Checks.test_indistinguishable_worlds) ... ok
+test_kit_and_bytes (test_signal_reference.Checks.test_kit_and_bytes) ... ok
+test_singular_limits_and_rotation_invariance (test_signal_reference.Checks.test_singular_limits_and_rotation_invariance) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.402s
+
+OK

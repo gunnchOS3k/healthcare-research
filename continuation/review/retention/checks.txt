@@ -1,0 +1,14 @@
+test_contract_intervals (test_limits.Inventory.test_contract_intervals) ... ok
+test_display_by_intersections (test_limits.Inventory.test_display_by_intersections) ... ok
+test_figures (test_limits.Inventory.test_figures) ... ok
+test_indivisible (test_limits.Inventory.test_indivisible) ... ok
+test_inputs_only (test_limits.Inventory.test_inputs_only) ... ok
+test_invalid (test_limits.Inventory.test_invalid) ... ok
+test_open_boundary (test_limits.Inventory.test_open_boundary) ... ok
+test_packet_bytes_and_retention (test_limits.Inventory.test_packet_bytes_and_retention) ... ok
+test_rebuild (test_limits.Inventory.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.058s
+
+OK

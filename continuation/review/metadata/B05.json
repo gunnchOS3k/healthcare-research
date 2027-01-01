@@ -1,0 +1,7 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:healthcare AND TITLE_ABS:demand AND TITLE_ABS:forecasting AND TITLE_ABS:equity AND TITLE_ABS:bias",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahealthcare+AND+TITLE_ABS%3Ademand+AND+TITLE_ABS%3Aforecasting+AND+TITLE_ABS%3Aequity+AND+TITLE_ABS%3Abias&format=json&pageSize=6&resultType=core",
+ "total": 0,
+ "records": [],
+ "utc": "2026-12-27T19:38:22.087339+00:00"
+}

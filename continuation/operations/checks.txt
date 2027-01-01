@@ -1,0 +1,10 @@
+test_coupled (test_run.Rebuild.test_coupled) ... ok
+test_fresh (test_run.Rebuild.test_fresh) ... ok
+test_second_queue (test_run.Rebuild.test_second_queue) ... ok
+test_turnover (test_run.Rebuild.test_turnover) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.483s
+
+OK
+exit 0

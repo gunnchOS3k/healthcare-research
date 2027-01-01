@@ -1,0 +1,5 @@
+{
+ "dc":{"patients":22752, "active":14503, "assigned":22536},
+ "chicago":{"patients":40852, "active":13982, "inactive":26870, "no_information":9435, "remaining_inactive":17435, "early":8165, "late":5817, "text_missing_pct":23},
+ "email":{"randomized":5009,"intervention":3340,"standard":1669,"invalid":404,"bounced":186,"remaining":2750}
+}

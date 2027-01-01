@@ -1,0 +1,108 @@
+{
+ "utc": "2026-12-27T19:50:37.533709+00:00",
+ "lookup": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=10406748,12772938,15774236,18387699,18581824,19307381,21209437,24269034,24438712,25239262,26359284,26385723",
+ "records": {
+  "10406748": {
+   "title": "Dynamics of bed use in accommodating emergency admissions: stochastic simulation model.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": [
+    [
+     "CommentIn",
+     "10885911"
+    ]
+   ]
+  },
+  "12772938": {
+   "title": "Sources of error in delayed payment of physician claims.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "15774236": {
+   "title": "Cervical screening programmes: can automation help? Evidence from systematic reviews, an economic analysis and a simulation modelling exercise applied to the UK.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "links": []
+  },
+  "18387699": {
+   "title": "Forecasting emergency department crowding: a discrete event simulation.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Validation Study"
+   ],
+   "links": []
+  },
+  "18581824": {
+   "title": "Optimal inventory policy within hospital space constraints.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "19307381": {
+   "title": "Predicting patient arrivals to an accident and emergency department.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "21209437": {
+   "title": "Private-payer innovation in Massachusetts: the 'alternative quality contract'.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "24269034": {
+   "title": "Timeliness and quality of surgical discharge summaries after the implementation of an electronic format.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "24438712": {
+   "title": "Budget impact analysis-principles of good practice: report of the ISPOR 2012 Budget Impact Analysis Good Practice II Task Force.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "25239262": {
+   "title": "Comparison of geographic methods to assess travel patterns of persons diagnosed with HIV in Philadelphia: how close is close enough?",
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "26359284": {
+   "title": "Association of 12 h shifts and nurses' job satisfaction, burnout and intention to leave: findings from a cross-sectional study of 12 European countries.",
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "26385723": {
+   "title": "SQUIRE 2.0-Standards for Quality Improvement Reporting Excellence-Revised Publication Guidelines from a Detailed Consensus Process.",
+   "types": [
+    "Consensus Statement",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  }
+ }
+}

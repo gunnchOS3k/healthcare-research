@@ -1,0 +1,11 @@
+test_all_rules_and_aggregates (test_reports.Recovery.test_all_rules_and_aggregates) ... ok
+test_byte_rebuild (test_reports.Recovery.test_byte_rebuild) ... ok
+test_exhaustive_last_action_ceilings (test_reports.Recovery.test_exhaustive_last_action_ceilings) ... ok
+test_history (test_reports.Recovery.test_history) ... ok
+test_observation_consistency (test_reports.Recovery.test_observation_consistency) ... ok
+test_two_witnesses_and_failures (test_reports.Recovery.test_two_witnesses_and_failures) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.958s
+
+OK

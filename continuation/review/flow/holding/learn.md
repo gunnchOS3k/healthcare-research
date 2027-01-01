@@ -1,0 +1,11 @@
+# A desk, a bay and nowhere to wait
+
+1. **Explore.** Draw a desk, one waiting chair and a bay. Move a paper token through them. Mark the point at which the desk can serve someone else. Repeat after removing the chair.
+2. **Explain.** Three requests arrive together in ID order. Use one desk, one bay, five minutes of intake, twenty minutes of bay time and ten minutes to reset. Predict when the third request begins intake with zero and with unlimited waiting places.
+3. **Reproduce.** Read the day-one trace at zero places. For each row subtract arrival from start and intake completion from entry. Add these two waits. Count the fraction strictly over 60. Keep the same visitors for both contracts. Check against the daily rows only after saving your work.
+4. **Rebuild with guidance.** Keep four lists for arrival order, ongoing desk work, blocked visitors and people released from desks awaiting bays. At each event time process completions and resets, give waiting visitors priority over blocked arrivals, move eligible blocked visitors to seats and refill free desks. Preserve ties by ID. A reset uses the bay even though the visitor has departed.
+5. **Rebuild independently.** Begin in an empty directory with the [design](design.md) and [earlier arrival protocol](../validation/design.md). Use the new seeds. Attempt the primary case without using the supplied code. Save your first discrepant day, count arrivals and departures, then compare the event clocks against the stored trace.
+6. **Extend.** Compare zero with unlimited places on each day before computing the average change. Try a different capacity and explain how averaging all individual waits weights busy days differently. Never round waits before counting a threshold.
+7. **Defend.** A manager says the bay must win whenever fewer people wait over an hour. Respond using the sign, the three-minute screen and a second outcome. Name an earlier study of blocking and the local measurement needed to challenge a central assumption.
+
+If a wait appears twice, check whether holding time has been added to the full intake-to-bay interval. If counts disagree at minute 600, distinguish departure from reset. If event order disagrees at ties, state the tie rule before changing your code.

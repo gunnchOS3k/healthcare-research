@@ -1,0 +1,13 @@
+minutes,outage,feed,feasible,shifts_for_empty_day21
+5,2,intact,1,0
+5,2,unmatched,0,
+5,2,reconciled,1,0
+5,4,intact,1,1
+5,4,unmatched,0,
+5,4,reconciled,1,2
+6,2,intact,1,4
+6,2,unmatched,0,
+6,2,reconciled,1,5
+6,4,intact,0,
+6,4,unmatched,0,
+6,4,reconciled,0,

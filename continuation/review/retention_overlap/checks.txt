@@ -1,0 +1,12 @@
+test_prior_grids (test_historical.EarlierHW01.test_prior_grids) ... ok
+test_all_cash_rows_from_baseline_changes (test_overlap.Checks.test_all_cash_rows_from_baseline_changes) ... ok
+test_anchors (test_overlap.Checks.test_anchors) ... ok
+test_boundaries (test_overlap.Checks.test_boundaries) ... ok
+test_cross_product_and_signs (test_overlap.Checks.test_cross_product_and_signs) ... ok
+test_item_bounds_and_failure (test_overlap.Checks.test_item_bounds_and_failure) ... ok
+test_regeneration_and_packet (test_overlap.Checks.test_regeneration_and_packet) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.965s
+
+OK

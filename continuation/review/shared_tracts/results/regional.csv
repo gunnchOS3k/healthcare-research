@@ -1,0 +1,15 @@
+rule_a,rule_b,same,loose_low,loose_high,paired_low,paired_high,possible_totals,first_reversal,last_reversal,reversal_totals
+original,equal,7,-855,1593,117,621,10138,,,0
+original,regional,8,-934,1563,134,495,10138,,,0
+original,counts,4,-2836,213,-2042,-581,10138,,,0
+X_count,equal,3,-93,2584,500,1991,10138,,,0
+X_count,regional,3,-172,2554,421,1961,10138,,,0
+X_count,counts,5,-2074,1204,-1072,202,10138,471,9736,9266
+X_share,equal,7,-771,1766,201,794,10138,,,0
+X_share,regional,8,-850,1736,218,668,10138,,,0
+X_share,counts,4,-2752,386,-1958,-408,10138,,,0
+minimax,equal,2,-95,2451,315,2041,10138,,,0
+minimax,regional,2,-174,2421,236,2011,10138,,,0
+minimax,counts,5,-2076,1071,-1074,69,10138,604,9734,9131
+equal,regional,9,-1152,1043,-126,17,10138,80,10106,10027
+X_count,minimax,9,-1471,1606,-50,185,10138,134,10134,10001

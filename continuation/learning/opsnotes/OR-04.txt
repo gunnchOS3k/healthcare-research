@@ -1,0 +1,5 @@
+Reconstruction details
+
+Both vehicles start available at minute zero. Keep each at its assigned base between calls. Use numeric call identifiers for simultaneous requests. Compare the later of call minute and each vehicle’s return minute first. Only if these departure times tie compare drive minutes, then vehicle position in the listed pair. Reserve the chosen vehicle immediately even if it cannot leave yet.
+
+Multiply driving minutes in both directions only. Stop duration does not change. Count queue time only through departure and response time only through arrival. Use the pooled sorted response at position ceiling of 0.90 times the call count, starting at one. Report zone means to four decimal places.

@@ -1,0 +1,5 @@
+mode,method,overlap,denominator_B_over_A_above,denominator_B_over_A_below,converted_B_per_received_low_pct,converted_B_per_received_high_pct,converted_overlaps_A
+nearest,ETPC,0,1.46604527,1.47263017,3.89070698,3.90150138,0
+nearest,constant_TPC,1,0.99652174,1.00349040,2.94950327,2.96010296,0
+truncate,ETPC,0,1.46542553,1.47200000,3.89610390,3.90689942,0
+truncate,constant_TPC,1,0.99652778,1.00348432,2.95480284,2.96540362,0

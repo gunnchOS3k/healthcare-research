@@ -1,0 +1,481 @@
+fallback,stagger,workers_per_desk,rule,case,leg,task,item,sent,due,primary_at,requested,desk,worker,started,reply,dispatch,owner,accepted,state,needs_reconciliation,service_minutes
+30,0,1,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,0,1,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,55,85,served,Desk2,85,on time,0,30
+30,0,1,fifo,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+30,0,1,fifo,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+30,0,1,fifo,T3,unit_to_facility,J5,records,0,75,70,30,Desk1,,,,primary before start,F2,70,on time,0,0
+30,0,1,fifo,T3,facility_to_home,J6,call,0,120,150,30,Desk2,1,85,130,served,Desk2,130,late,1,45
+30,0,1,fifo,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,1,55,115,served,Desk1,115,late,0,60
+30,0,1,fifo,T4,facility_to_home,J8,call,0,90,,30,,,,,no backup named,,,open,0,0
+30,0,1,fifo,T5,unit_to_facility,J9,records,0,90,,20,Desk1,1,115,170,served,Desk1,170,late,0,55
+30,0,1,fifo,T5,facility_to_home,J10,records,0,60,60,30,Desk2,,,,primary before start,H1,60,on time,0,0
+30,0,1,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,0,1,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,55,85,served,Desk2,85,on time,0,30
+30,0,1,feasible_due,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+30,0,1,feasible_due,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+30,0,1,feasible_due,T3,unit_to_facility,J5,records,0,75,70,30,Desk1,,,,primary before start,F2,70,on time,0,0
+30,0,1,feasible_due,T3,facility_to_home,J6,call,0,120,150,30,Desk2,1,85,130,served,Desk2,130,late,1,45
+30,0,1,feasible_due,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,1,55,115,served,Desk1,115,late,0,60
+30,0,1,feasible_due,T4,facility_to_home,J8,call,0,90,,30,,,,,no backup named,,,open,0,0
+30,0,1,feasible_due,T5,unit_to_facility,J9,records,0,90,,20,Desk1,1,115,170,served,Desk1,170,late,0,55
+30,0,1,feasible_due,T5,facility_to_home,J10,records,0,60,60,30,Desk2,,,,primary before start,H1,60,on time,0,0
+30,0,2,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,0,2,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,2,30,60,served,Desk2,60,on time,0,30
+30,0,2,fifo,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+30,0,2,fifo,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+30,0,2,fifo,T3,unit_to_facility,J5,records,0,75,70,30,Desk1,,,,primary before start,F2,70,on time,0,0
+30,0,2,fifo,T3,facility_to_home,J6,call,0,120,150,30,Desk2,1,55,100,served,Desk2,100,on time,1,45
+30,0,2,fifo,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+30,0,2,fifo,T4,facility_to_home,J8,call,0,90,,30,,,,,no backup named,,,open,0,0
+30,0,2,fifo,T5,unit_to_facility,J9,records,0,90,,20,Desk1,1,55,110,served,Desk1,110,late,0,55
+30,0,2,fifo,T5,facility_to_home,J10,records,0,60,60,30,Desk2,,,,primary before start,H1,60,on time,0,0
+30,0,2,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,0,2,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,2,50,80,served,Desk2,80,on time,0,30
+30,0,2,feasible_due,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+30,0,2,feasible_due,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+30,0,2,feasible_due,T3,unit_to_facility,J5,records,0,75,70,30,Desk1,1,55,95,served,F2,70,on time,1,40
+30,0,2,feasible_due,T3,facility_to_home,J6,call,0,120,150,30,Desk2,1,55,100,served,Desk2,100,on time,1,45
+30,0,2,feasible_due,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+30,0,2,feasible_due,T4,facility_to_home,J8,call,0,90,,30,,,,,no backup named,,,open,0,0
+30,0,2,feasible_due,T5,unit_to_facility,J9,records,0,90,,20,Desk1,2,75,130,served,Desk1,130,late,0,55
+30,0,2,feasible_due,T5,facility_to_home,J10,records,0,60,60,30,Desk2,2,30,50,served,Desk2,50,on time,1,20
+30,0,3,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,0,3,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,2,30,60,served,Desk2,60,on time,0,30
+30,0,3,fifo,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+30,0,3,fifo,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+30,0,3,fifo,T3,unit_to_facility,J5,records,0,75,70,30,Desk1,1,55,95,served,F2,70,on time,1,40
+30,0,3,fifo,T3,facility_to_home,J6,call,0,120,150,30,Desk2,3,30,75,served,Desk2,75,on time,1,45
+30,0,3,fifo,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+30,0,3,fifo,T4,facility_to_home,J8,call,0,90,,30,,,,,no backup named,,,open,0,0
+30,0,3,fifo,T5,unit_to_facility,J9,records,0,90,,20,Desk1,3,20,75,served,Desk1,75,on time,0,55
+30,0,3,fifo,T5,facility_to_home,J10,records,0,60,60,30,Desk2,1,55,75,served,H1,60,on time,1,20
+30,0,3,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,0,3,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,3,30,60,served,Desk2,60,on time,0,30
+30,0,3,feasible_due,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+30,0,3,feasible_due,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+30,0,3,feasible_due,T3,unit_to_facility,J5,records,0,75,70,30,Desk1,1,55,95,served,F2,70,on time,1,40
+30,0,3,feasible_due,T3,facility_to_home,J6,call,0,120,150,30,Desk2,2,50,95,served,Desk2,95,on time,1,45
+30,0,3,feasible_due,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+30,0,3,feasible_due,T4,facility_to_home,J8,call,0,90,,30,,,,,no backup named,,,open,0,0
+30,0,3,feasible_due,T5,unit_to_facility,J9,records,0,90,,20,Desk1,3,20,75,served,Desk1,75,on time,0,55
+30,0,3,feasible_due,T5,facility_to_home,J10,records,0,60,60,30,Desk2,2,30,50,served,Desk2,50,on time,1,20
+30,0,4,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,0,4,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,2,30,60,served,Desk2,60,on time,0,30
+30,0,4,fifo,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+30,0,4,fifo,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+30,0,4,fifo,T3,unit_to_facility,J5,records,0,75,70,30,Desk1,4,30,70,served,F2,70,on time,1,40
+30,0,4,fifo,T3,facility_to_home,J6,call,0,120,150,30,Desk2,3,30,75,served,Desk2,75,on time,1,45
+30,0,4,fifo,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+30,0,4,fifo,T4,facility_to_home,J8,call,0,90,,30,,,,,no backup named,,,open,0,0
+30,0,4,fifo,T5,unit_to_facility,J9,records,0,90,,20,Desk1,3,20,75,served,Desk1,75,on time,0,55
+30,0,4,fifo,T5,facility_to_home,J10,records,0,60,60,30,Desk2,4,30,50,served,Desk2,50,on time,1,20
+30,0,4,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,0,4,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,3,30,60,served,Desk2,60,on time,0,30
+30,0,4,feasible_due,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+30,0,4,feasible_due,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+30,0,4,feasible_due,T3,unit_to_facility,J5,records,0,75,70,30,Desk1,4,30,70,served,F2,70,on time,1,40
+30,0,4,feasible_due,T3,facility_to_home,J6,call,0,120,150,30,Desk2,4,30,75,served,Desk2,75,on time,1,45
+30,0,4,feasible_due,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+30,0,4,feasible_due,T4,facility_to_home,J8,call,0,90,,30,,,,,no backup named,,,open,0,0
+30,0,4,feasible_due,T5,unit_to_facility,J9,records,0,90,,20,Desk1,3,20,75,served,Desk1,75,on time,0,55
+30,0,4,feasible_due,T5,facility_to_home,J10,records,0,60,60,30,Desk2,2,30,50,served,Desk2,50,on time,1,20
+30,15,1,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,15,1,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,15,1,fifo,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+30,15,1,fifo,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,60,95,served,Desk2,95,on time,0,35
+30,15,1,fifo,T3,unit_to_facility,J5,records,30,105,100,60,Desk1,1,70,110,served,F2,100,on time,1,40
+30,15,1,fifo,T3,facility_to_home,J6,call,30,150,180,60,Desk2,1,95,140,served,Desk2,140,on time,1,45
+30,15,1,fifo,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,1,110,170,served,Desk1,170,late,0,60
+30,15,1,fifo,T4,facility_to_home,J8,call,45,135,,75,,,,,no backup named,,,open,0,0
+30,15,1,fifo,T5,unit_to_facility,J9,records,60,150,,80,Desk1,1,170,225,served,Desk1,225,late,0,55
+30,15,1,fifo,T5,facility_to_home,J10,records,60,120,120,90,Desk2,,,,primary before start,H1,120,on time,0,0
+30,15,1,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,15,1,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,15,1,feasible_due,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+30,15,1,feasible_due,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,60,95,served,Desk2,95,on time,0,35
+30,15,1,feasible_due,T3,unit_to_facility,J5,records,30,105,100,60,Desk1,,,,primary before start,F2,100,on time,0,0
+30,15,1,feasible_due,T3,facility_to_home,J6,call,30,150,180,60,Desk2,1,115,160,served,Desk2,160,late,1,45
+30,15,1,feasible_due,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,1,70,130,served,Desk1,130,late,0,60
+30,15,1,feasible_due,T4,facility_to_home,J8,call,45,135,,75,,,,,no backup named,,,open,0,0
+30,15,1,feasible_due,T5,unit_to_facility,J9,records,60,150,,80,Desk1,1,130,185,served,Desk1,185,late,0,55
+30,15,1,feasible_due,T5,facility_to_home,J10,records,60,120,120,90,Desk2,1,95,115,served,Desk2,115,on time,1,20
+30,15,2,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,15,2,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,15,2,fifo,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+30,15,2,fifo,T2,facility_to_home,J4,records,15,105,,35,Desk2,2,35,70,served,Desk2,70,on time,0,35
+30,15,2,fifo,T3,unit_to_facility,J5,records,30,105,100,60,Desk1,2,60,100,served,F2,100,on time,1,40
+30,15,2,fifo,T3,facility_to_home,J6,call,30,150,180,60,Desk2,1,60,105,served,Desk2,105,on time,1,45
+30,15,2,fifo,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,1,70,130,served,Desk1,130,late,0,60
+30,15,2,fifo,T4,facility_to_home,J8,call,45,135,,75,,,,,no backup named,,,open,0,0
+30,15,2,fifo,T5,unit_to_facility,J9,records,60,150,,80,Desk1,2,100,155,served,Desk1,155,late,0,55
+30,15,2,fifo,T5,facility_to_home,J10,records,60,120,120,90,Desk2,2,90,110,served,Desk2,110,on time,1,20
+30,15,2,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,15,2,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,15,2,feasible_due,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+30,15,2,feasible_due,T2,facility_to_home,J4,records,15,105,,35,Desk2,2,35,70,served,Desk2,70,on time,0,35
+30,15,2,feasible_due,T3,unit_to_facility,J5,records,30,105,100,60,Desk1,2,60,100,served,F2,100,on time,1,40
+30,15,2,feasible_due,T3,facility_to_home,J6,call,30,150,180,60,Desk2,1,60,105,served,Desk2,105,on time,1,45
+30,15,2,feasible_due,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,1,70,130,served,Desk1,130,late,0,60
+30,15,2,feasible_due,T4,facility_to_home,J8,call,45,135,,75,,,,,no backup named,,,open,0,0
+30,15,2,feasible_due,T5,unit_to_facility,J9,records,60,150,,80,Desk1,2,100,155,served,Desk1,155,late,0,55
+30,15,2,feasible_due,T5,facility_to_home,J10,records,60,120,120,90,Desk2,2,90,110,served,Desk2,110,on time,1,20
+30,15,3,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,15,3,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,15,3,fifo,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+30,15,3,fifo,T2,facility_to_home,J4,records,15,105,,35,Desk2,2,35,70,served,Desk2,70,on time,0,35
+30,15,3,fifo,T3,unit_to_facility,J5,records,30,105,100,60,Desk1,2,60,100,served,F2,100,on time,1,40
+30,15,3,fifo,T3,facility_to_home,J6,call,30,150,180,60,Desk2,3,60,105,served,Desk2,105,on time,1,45
+30,15,3,fifo,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,3,60,120,served,Desk1,120,late,0,60
+30,15,3,fifo,T4,facility_to_home,J8,call,45,135,,75,,,,,no backup named,,,open,0,0
+30,15,3,fifo,T5,unit_to_facility,J9,records,60,150,,80,Desk1,1,80,135,served,Desk1,135,on time,0,55
+30,15,3,fifo,T5,facility_to_home,J10,records,60,120,120,90,Desk2,1,90,110,served,Desk2,110,on time,1,20
+30,15,3,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,15,3,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,15,3,feasible_due,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+30,15,3,feasible_due,T2,facility_to_home,J4,records,15,105,,35,Desk2,2,35,70,served,Desk2,70,on time,0,35
+30,15,3,feasible_due,T3,unit_to_facility,J5,records,30,105,100,60,Desk1,2,60,100,served,F2,100,on time,1,40
+30,15,3,feasible_due,T3,facility_to_home,J6,call,30,150,180,60,Desk2,3,60,105,served,Desk2,105,on time,1,45
+30,15,3,feasible_due,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,3,60,120,served,Desk1,120,late,0,60
+30,15,3,feasible_due,T4,facility_to_home,J8,call,45,135,,75,,,,,no backup named,,,open,0,0
+30,15,3,feasible_due,T5,unit_to_facility,J9,records,60,150,,80,Desk1,1,80,135,served,Desk1,135,on time,0,55
+30,15,3,feasible_due,T5,facility_to_home,J10,records,60,120,120,90,Desk2,1,90,110,served,Desk2,110,on time,1,20
+30,15,4,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,15,4,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,15,4,fifo,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+30,15,4,fifo,T2,facility_to_home,J4,records,15,105,,35,Desk2,2,35,70,served,Desk2,70,on time,0,35
+30,15,4,fifo,T3,unit_to_facility,J5,records,30,105,100,60,Desk1,2,60,100,served,F2,100,on time,1,40
+30,15,4,fifo,T3,facility_to_home,J6,call,30,150,180,60,Desk2,3,60,105,served,Desk2,105,on time,1,45
+30,15,4,fifo,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,3,60,120,served,Desk1,120,late,0,60
+30,15,4,fifo,T4,facility_to_home,J8,call,45,135,,75,,,,,no backup named,,,open,0,0
+30,15,4,fifo,T5,unit_to_facility,J9,records,60,150,,80,Desk1,4,80,135,served,Desk1,135,on time,0,55
+30,15,4,fifo,T5,facility_to_home,J10,records,60,120,120,90,Desk2,4,90,110,served,Desk2,110,on time,1,20
+30,15,4,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,15,4,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,15,4,feasible_due,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+30,15,4,feasible_due,T2,facility_to_home,J4,records,15,105,,35,Desk2,2,35,70,served,Desk2,70,on time,0,35
+30,15,4,feasible_due,T3,unit_to_facility,J5,records,30,105,100,60,Desk1,2,60,100,served,F2,100,on time,1,40
+30,15,4,feasible_due,T3,facility_to_home,J6,call,30,150,180,60,Desk2,3,60,105,served,Desk2,105,on time,1,45
+30,15,4,feasible_due,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,3,60,120,served,Desk1,120,late,0,60
+30,15,4,feasible_due,T4,facility_to_home,J8,call,45,135,,75,,,,,no backup named,,,open,0,0
+30,15,4,feasible_due,T5,unit_to_facility,J9,records,60,150,,80,Desk1,4,80,135,served,Desk1,135,on time,0,55
+30,15,4,feasible_due,T5,facility_to_home,J10,records,60,120,120,90,Desk2,4,90,110,served,Desk2,110,on time,1,20
+30,30,1,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,30,1,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,30,1,fifo,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+30,30,1,fifo,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,60,95,served,Desk2,95,on time,0,35
+30,30,1,fifo,T3,unit_to_facility,J5,records,60,135,130,90,Desk1,1,90,130,served,F2,130,on time,1,40
+30,30,1,fifo,T3,facility_to_home,J6,call,60,180,210,90,Desk2,1,95,140,served,Desk2,140,on time,1,45
+30,30,1,fifo,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,1,130,190,served,Desk1,190,late,0,60
+30,30,1,fifo,T4,facility_to_home,J8,call,90,180,,120,,,,,no backup named,,,open,0,0
+30,30,1,fifo,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,190,245,served,Desk1,245,late,0,55
+30,30,1,fifo,T5,facility_to_home,J10,records,120,180,180,150,Desk2,1,150,170,served,Desk2,170,on time,1,20
+30,30,1,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,30,1,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,30,1,feasible_due,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+30,30,1,feasible_due,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,60,95,served,Desk2,95,on time,0,35
+30,30,1,feasible_due,T3,unit_to_facility,J5,records,60,135,130,90,Desk1,1,90,130,served,F2,130,on time,1,40
+30,30,1,feasible_due,T3,facility_to_home,J6,call,60,180,210,90,Desk2,1,95,140,served,Desk2,140,on time,1,45
+30,30,1,feasible_due,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,1,130,190,served,Desk1,190,late,0,60
+30,30,1,feasible_due,T4,facility_to_home,J8,call,90,180,,120,,,,,no backup named,,,open,0,0
+30,30,1,feasible_due,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,190,245,served,Desk1,245,late,0,55
+30,30,1,feasible_due,T5,facility_to_home,J10,records,120,180,180,150,Desk2,1,150,170,served,Desk2,170,on time,1,20
+30,30,2,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,30,2,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,30,2,fifo,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+30,30,2,fifo,T2,facility_to_home,J4,records,30,120,,50,Desk2,2,50,85,served,Desk2,85,on time,0,35
+30,30,2,fifo,T3,unit_to_facility,J5,records,60,135,130,90,Desk1,2,90,130,served,F2,130,on time,1,40
+30,30,2,fifo,T3,facility_to_home,J6,call,60,180,210,90,Desk2,1,90,135,served,Desk2,135,on time,1,45
+30,30,2,fifo,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,1,105,165,served,Desk1,165,late,0,60
+30,30,2,fifo,T4,facility_to_home,J8,call,90,180,,120,,,,,no backup named,,,open,0,0
+30,30,2,fifo,T5,unit_to_facility,J9,records,120,210,,140,Desk1,2,140,195,served,Desk1,195,on time,0,55
+30,30,2,fifo,T5,facility_to_home,J10,records,120,180,180,150,Desk2,2,150,170,served,Desk2,170,on time,1,20
+30,30,2,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,30,2,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,30,2,feasible_due,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+30,30,2,feasible_due,T2,facility_to_home,J4,records,30,120,,50,Desk2,2,50,85,served,Desk2,85,on time,0,35
+30,30,2,feasible_due,T3,unit_to_facility,J5,records,60,135,130,90,Desk1,2,90,130,served,F2,130,on time,1,40
+30,30,2,feasible_due,T3,facility_to_home,J6,call,60,180,210,90,Desk2,1,90,135,served,Desk2,135,on time,1,45
+30,30,2,feasible_due,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,1,105,165,served,Desk1,165,late,0,60
+30,30,2,feasible_due,T4,facility_to_home,J8,call,90,180,,120,,,,,no backup named,,,open,0,0
+30,30,2,feasible_due,T5,unit_to_facility,J9,records,120,210,,140,Desk1,2,140,195,served,Desk1,195,on time,0,55
+30,30,2,feasible_due,T5,facility_to_home,J10,records,120,180,180,150,Desk2,2,150,170,served,Desk2,170,on time,1,20
+30,30,3,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,30,3,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,30,3,fifo,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+30,30,3,fifo,T2,facility_to_home,J4,records,30,120,,50,Desk2,2,50,85,served,Desk2,85,on time,0,35
+30,30,3,fifo,T3,unit_to_facility,J5,records,60,135,130,90,Desk1,2,90,130,served,F2,130,on time,1,40
+30,30,3,fifo,T3,facility_to_home,J6,call,60,180,210,90,Desk2,3,90,135,served,Desk2,135,on time,1,45
+30,30,3,fifo,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,3,105,165,served,Desk1,165,late,0,60
+30,30,3,fifo,T4,facility_to_home,J8,call,90,180,,120,,,,,no backup named,,,open,0,0
+30,30,3,fifo,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,140,195,served,Desk1,195,on time,0,55
+30,30,3,fifo,T5,facility_to_home,J10,records,120,180,180,150,Desk2,1,150,170,served,Desk2,170,on time,1,20
+30,30,3,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,30,3,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,30,3,feasible_due,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+30,30,3,feasible_due,T2,facility_to_home,J4,records,30,120,,50,Desk2,2,50,85,served,Desk2,85,on time,0,35
+30,30,3,feasible_due,T3,unit_to_facility,J5,records,60,135,130,90,Desk1,2,90,130,served,F2,130,on time,1,40
+30,30,3,feasible_due,T3,facility_to_home,J6,call,60,180,210,90,Desk2,3,90,135,served,Desk2,135,on time,1,45
+30,30,3,feasible_due,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,3,105,165,served,Desk1,165,late,0,60
+30,30,3,feasible_due,T4,facility_to_home,J8,call,90,180,,120,,,,,no backup named,,,open,0,0
+30,30,3,feasible_due,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,140,195,served,Desk1,195,on time,0,55
+30,30,3,feasible_due,T5,facility_to_home,J10,records,120,180,180,150,Desk2,1,150,170,served,Desk2,170,on time,1,20
+30,30,4,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,30,4,fifo,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,30,4,fifo,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+30,30,4,fifo,T2,facility_to_home,J4,records,30,120,,50,Desk2,2,50,85,served,Desk2,85,on time,0,35
+30,30,4,fifo,T3,unit_to_facility,J5,records,60,135,130,90,Desk1,2,90,130,served,F2,130,on time,1,40
+30,30,4,fifo,T3,facility_to_home,J6,call,60,180,210,90,Desk2,3,90,135,served,Desk2,135,on time,1,45
+30,30,4,fifo,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,3,105,165,served,Desk1,165,late,0,60
+30,30,4,fifo,T4,facility_to_home,J8,call,90,180,,120,,,,,no backup named,,,open,0,0
+30,30,4,fifo,T5,unit_to_facility,J9,records,120,210,,140,Desk1,4,140,195,served,Desk1,195,on time,0,55
+30,30,4,fifo,T5,facility_to_home,J10,records,120,180,180,150,Desk2,4,150,170,served,Desk2,170,on time,1,20
+30,30,4,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+30,30,4,feasible_due,T1,facility_to_home,J2,call,0,120,,30,Desk2,1,30,60,served,Desk2,60,on time,0,30
+30,30,4,feasible_due,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+30,30,4,feasible_due,T2,facility_to_home,J4,records,30,120,,50,Desk2,2,50,85,served,Desk2,85,on time,0,35
+30,30,4,feasible_due,T3,unit_to_facility,J5,records,60,135,130,90,Desk1,2,90,130,served,F2,130,on time,1,40
+30,30,4,feasible_due,T3,facility_to_home,J6,call,60,180,210,90,Desk2,3,90,135,served,Desk2,135,on time,1,45
+30,30,4,feasible_due,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,3,105,165,served,Desk1,165,late,0,60
+30,30,4,feasible_due,T4,facility_to_home,J8,call,90,180,,120,,,,,no backup named,,,open,0,0
+30,30,4,feasible_due,T5,unit_to_facility,J9,records,120,210,,140,Desk1,4,140,195,served,Desk1,195,on time,0,55
+30,30,4,feasible_due,T5,facility_to_home,J10,records,120,180,180,150,Desk2,4,150,170,served,Desk2,170,on time,1,20
+60,0,1,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,0,1,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,1,60,90,served,Desk2,90,on time,0,30
+60,0,1,fifo,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+60,0,1,fifo,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+60,0,1,fifo,T3,unit_to_facility,J5,records,0,75,70,60,Desk1,,,,primary before start,F2,70,on time,0,0
+60,0,1,fifo,T3,facility_to_home,J6,call,0,120,150,60,Desk2,1,90,135,served,Desk2,135,late,1,45
+60,0,1,fifo,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,1,55,115,served,Desk1,115,late,0,60
+60,0,1,fifo,T4,facility_to_home,J8,call,0,90,,60,,,,,no backup named,,,open,0,0
+60,0,1,fifo,T5,unit_to_facility,J9,records,0,90,,20,Desk1,1,115,170,served,Desk1,170,late,0,55
+60,0,1,fifo,T5,facility_to_home,J10,records,0,60,60,,Desk2,,,,not requested,H1,60,on time,0,0
+60,0,1,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,0,1,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,1,60,90,served,Desk2,90,on time,0,30
+60,0,1,feasible_due,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+60,0,1,feasible_due,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+60,0,1,feasible_due,T3,unit_to_facility,J5,records,0,75,70,60,Desk1,,,,primary before start,F2,70,on time,0,0
+60,0,1,feasible_due,T3,facility_to_home,J6,call,0,120,150,60,Desk2,1,90,135,served,Desk2,135,late,1,45
+60,0,1,feasible_due,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,1,55,115,served,Desk1,115,late,0,60
+60,0,1,feasible_due,T4,facility_to_home,J8,call,0,90,,60,,,,,no backup named,,,open,0,0
+60,0,1,feasible_due,T5,unit_to_facility,J9,records,0,90,,20,Desk1,1,115,170,served,Desk1,170,late,0,55
+60,0,1,feasible_due,T5,facility_to_home,J10,records,0,60,60,,Desk2,,,,not requested,H1,60,on time,0,0
+60,0,2,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,0,2,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,0,2,fifo,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+60,0,2,fifo,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+60,0,2,fifo,T3,unit_to_facility,J5,records,0,75,70,60,Desk1,,,,primary before start,F2,70,on time,0,0
+60,0,2,fifo,T3,facility_to_home,J6,call,0,120,150,60,Desk2,1,60,105,served,Desk2,105,on time,1,45
+60,0,2,fifo,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+60,0,2,fifo,T4,facility_to_home,J8,call,0,90,,60,,,,,no backup named,,,open,0,0
+60,0,2,fifo,T5,unit_to_facility,J9,records,0,90,,20,Desk1,1,55,110,served,Desk1,110,late,0,55
+60,0,2,fifo,T5,facility_to_home,J10,records,0,60,60,,Desk2,,,,not requested,H1,60,on time,0,0
+60,0,2,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,0,2,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,0,2,feasible_due,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+60,0,2,feasible_due,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+60,0,2,feasible_due,T3,unit_to_facility,J5,records,0,75,70,60,Desk1,,,,primary before start,F2,70,on time,0,0
+60,0,2,feasible_due,T3,facility_to_home,J6,call,0,120,150,60,Desk2,1,60,105,served,Desk2,105,on time,1,45
+60,0,2,feasible_due,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+60,0,2,feasible_due,T4,facility_to_home,J8,call,0,90,,60,,,,,no backup named,,,open,0,0
+60,0,2,feasible_due,T5,unit_to_facility,J9,records,0,90,,20,Desk1,1,55,110,served,Desk1,110,late,0,55
+60,0,2,feasible_due,T5,facility_to_home,J10,records,0,60,60,,Desk2,,,,not requested,H1,60,on time,0,0
+60,0,3,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,0,3,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,0,3,fifo,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+60,0,3,fifo,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+60,0,3,fifo,T3,unit_to_facility,J5,records,0,75,70,60,Desk1,1,60,100,served,F2,70,on time,1,40
+60,0,3,fifo,T3,facility_to_home,J6,call,0,120,150,60,Desk2,3,60,105,served,Desk2,105,on time,1,45
+60,0,3,fifo,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+60,0,3,fifo,T4,facility_to_home,J8,call,0,90,,60,,,,,no backup named,,,open,0,0
+60,0,3,fifo,T5,unit_to_facility,J9,records,0,90,,20,Desk1,3,20,75,served,Desk1,75,on time,0,55
+60,0,3,fifo,T5,facility_to_home,J10,records,0,60,60,,Desk2,,,,not requested,H1,60,on time,0,0
+60,0,3,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,0,3,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,0,3,feasible_due,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+60,0,3,feasible_due,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+60,0,3,feasible_due,T3,unit_to_facility,J5,records,0,75,70,60,Desk1,1,60,100,served,F2,70,on time,1,40
+60,0,3,feasible_due,T3,facility_to_home,J6,call,0,120,150,60,Desk2,3,60,105,served,Desk2,105,on time,1,45
+60,0,3,feasible_due,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+60,0,3,feasible_due,T4,facility_to_home,J8,call,0,90,,60,,,,,no backup named,,,open,0,0
+60,0,3,feasible_due,T5,unit_to_facility,J9,records,0,90,,20,Desk1,3,20,75,served,Desk1,75,on time,0,55
+60,0,3,feasible_due,T5,facility_to_home,J10,records,0,60,60,,Desk2,,,,not requested,H1,60,on time,0,0
+60,0,4,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,0,4,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,0,4,fifo,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+60,0,4,fifo,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+60,0,4,fifo,T3,unit_to_facility,J5,records,0,75,70,60,Desk1,4,60,100,served,F2,70,on time,1,40
+60,0,4,fifo,T3,facility_to_home,J6,call,0,120,150,60,Desk2,3,60,105,served,Desk2,105,on time,1,45
+60,0,4,fifo,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+60,0,4,fifo,T4,facility_to_home,J8,call,0,90,,60,,,,,no backup named,,,open,0,0
+60,0,4,fifo,T5,unit_to_facility,J9,records,0,90,,20,Desk1,3,20,75,served,Desk1,75,on time,0,55
+60,0,4,fifo,T5,facility_to_home,J10,records,0,60,60,,Desk2,,,,not requested,H1,60,on time,0,0
+60,0,4,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,0,4,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,0,4,feasible_due,T2,unit_to_facility,J3,ride,0,60,,10,Desk1,1,10,55,served,Desk1,55,on time,0,45
+60,0,4,feasible_due,T2,facility_to_home,J4,records,0,90,,20,Desk2,1,20,55,served,Desk2,55,on time,0,35
+60,0,4,feasible_due,T3,unit_to_facility,J5,records,0,75,70,60,Desk1,4,60,100,served,F2,70,on time,1,40
+60,0,4,feasible_due,T3,facility_to_home,J6,call,0,120,150,60,Desk2,3,60,105,served,Desk2,105,on time,1,45
+60,0,4,feasible_due,T4,unit_to_facility,J7,ride,0,45,,15,Desk1,2,15,75,served,Desk1,75,late,0,60
+60,0,4,feasible_due,T4,facility_to_home,J8,call,0,90,,60,,,,,no backup named,,,open,0,0
+60,0,4,feasible_due,T5,unit_to_facility,J9,records,0,90,,20,Desk1,3,20,75,served,Desk1,75,on time,0,55
+60,0,4,feasible_due,T5,facility_to_home,J10,records,0,60,60,,Desk2,,,,not requested,H1,60,on time,0,0
+60,15,1,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,15,1,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,1,70,100,served,Desk2,100,on time,0,30
+60,15,1,fifo,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+60,15,1,fifo,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,35,70,served,Desk2,70,on time,0,35
+60,15,1,fifo,T3,unit_to_facility,J5,records,30,105,100,90,Desk1,,,,primary before start,F2,100,on time,0,0
+60,15,1,fifo,T3,facility_to_home,J6,call,30,150,180,90,Desk2,1,100,145,served,Desk2,145,on time,1,45
+60,15,1,fifo,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,1,70,130,served,Desk1,130,late,0,60
+60,15,1,fifo,T4,facility_to_home,J8,call,45,135,,105,,,,,no backup named,,,open,0,0
+60,15,1,fifo,T5,unit_to_facility,J9,records,60,150,,80,Desk1,1,130,185,served,Desk1,185,late,0,55
+60,15,1,fifo,T5,facility_to_home,J10,records,60,120,120,,Desk2,,,,not requested,H1,120,on time,0,0
+60,15,1,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,15,1,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,1,70,100,served,Desk2,100,on time,0,30
+60,15,1,feasible_due,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+60,15,1,feasible_due,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,35,70,served,Desk2,70,on time,0,35
+60,15,1,feasible_due,T3,unit_to_facility,J5,records,30,105,100,90,Desk1,,,,primary before start,F2,100,on time,0,0
+60,15,1,feasible_due,T3,facility_to_home,J6,call,30,150,180,90,Desk2,1,100,145,served,Desk2,145,on time,1,45
+60,15,1,feasible_due,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,1,70,130,served,Desk1,130,late,0,60
+60,15,1,feasible_due,T4,facility_to_home,J8,call,45,135,,105,,,,,no backup named,,,open,0,0
+60,15,1,feasible_due,T5,unit_to_facility,J9,records,60,150,,80,Desk1,1,130,185,served,Desk1,185,late,0,55
+60,15,1,feasible_due,T5,facility_to_home,J10,records,60,120,120,,Desk2,,,,not requested,H1,120,on time,0,0
+60,15,2,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,15,2,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,15,2,fifo,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+60,15,2,fifo,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,35,70,served,Desk2,70,on time,0,35
+60,15,2,fifo,T3,unit_to_facility,J5,records,30,105,100,90,Desk1,,,,primary before start,F2,100,on time,0,0
+60,15,2,fifo,T3,facility_to_home,J6,call,30,150,180,90,Desk2,1,90,135,served,Desk2,135,on time,1,45
+60,15,2,fifo,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,2,60,120,served,Desk1,120,late,0,60
+60,15,2,fifo,T4,facility_to_home,J8,call,45,135,,105,,,,,no backup named,,,open,0,0
+60,15,2,fifo,T5,unit_to_facility,J9,records,60,150,,80,Desk1,1,80,135,served,Desk1,135,on time,0,55
+60,15,2,fifo,T5,facility_to_home,J10,records,60,120,120,,Desk2,,,,not requested,H1,120,on time,0,0
+60,15,2,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,15,2,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,15,2,feasible_due,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+60,15,2,feasible_due,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,35,70,served,Desk2,70,on time,0,35
+60,15,2,feasible_due,T3,unit_to_facility,J5,records,30,105,100,90,Desk1,,,,primary before start,F2,100,on time,0,0
+60,15,2,feasible_due,T3,facility_to_home,J6,call,30,150,180,90,Desk2,1,90,135,served,Desk2,135,on time,1,45
+60,15,2,feasible_due,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,2,60,120,served,Desk1,120,late,0,60
+60,15,2,feasible_due,T4,facility_to_home,J8,call,45,135,,105,,,,,no backup named,,,open,0,0
+60,15,2,feasible_due,T5,unit_to_facility,J9,records,60,150,,80,Desk1,1,80,135,served,Desk1,135,on time,0,55
+60,15,2,feasible_due,T5,facility_to_home,J10,records,60,120,120,,Desk2,,,,not requested,H1,120,on time,0,0
+60,15,3,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,15,3,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,15,3,fifo,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+60,15,3,fifo,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,35,70,served,Desk2,70,on time,0,35
+60,15,3,fifo,T3,unit_to_facility,J5,records,30,105,100,90,Desk1,1,90,130,served,F2,100,on time,1,40
+60,15,3,fifo,T3,facility_to_home,J6,call,30,150,180,90,Desk2,3,90,135,served,Desk2,135,on time,1,45
+60,15,3,fifo,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,2,60,120,served,Desk1,120,late,0,60
+60,15,3,fifo,T4,facility_to_home,J8,call,45,135,,105,,,,,no backup named,,,open,0,0
+60,15,3,fifo,T5,unit_to_facility,J9,records,60,150,,80,Desk1,3,80,135,served,Desk1,135,on time,0,55
+60,15,3,fifo,T5,facility_to_home,J10,records,60,120,120,,Desk2,,,,not requested,H1,120,on time,0,0
+60,15,3,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,15,3,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,15,3,feasible_due,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+60,15,3,feasible_due,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,35,70,served,Desk2,70,on time,0,35
+60,15,3,feasible_due,T3,unit_to_facility,J5,records,30,105,100,90,Desk1,1,90,130,served,F2,100,on time,1,40
+60,15,3,feasible_due,T3,facility_to_home,J6,call,30,150,180,90,Desk2,3,90,135,served,Desk2,135,on time,1,45
+60,15,3,feasible_due,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,2,60,120,served,Desk1,120,late,0,60
+60,15,3,feasible_due,T4,facility_to_home,J8,call,45,135,,105,,,,,no backup named,,,open,0,0
+60,15,3,feasible_due,T5,unit_to_facility,J9,records,60,150,,80,Desk1,3,80,135,served,Desk1,135,on time,0,55
+60,15,3,feasible_due,T5,facility_to_home,J10,records,60,120,120,,Desk2,,,,not requested,H1,120,on time,0,0
+60,15,4,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,15,4,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,15,4,fifo,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+60,15,4,fifo,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,35,70,served,Desk2,70,on time,0,35
+60,15,4,fifo,T3,unit_to_facility,J5,records,30,105,100,90,Desk1,4,90,130,served,F2,100,on time,1,40
+60,15,4,fifo,T3,facility_to_home,J6,call,30,150,180,90,Desk2,3,90,135,served,Desk2,135,on time,1,45
+60,15,4,fifo,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,2,60,120,served,Desk1,120,late,0,60
+60,15,4,fifo,T4,facility_to_home,J8,call,45,135,,105,,,,,no backup named,,,open,0,0
+60,15,4,fifo,T5,unit_to_facility,J9,records,60,150,,80,Desk1,3,80,135,served,Desk1,135,on time,0,55
+60,15,4,fifo,T5,facility_to_home,J10,records,60,120,120,,Desk2,,,,not requested,H1,120,on time,0,0
+60,15,4,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,15,4,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,15,4,feasible_due,T2,unit_to_facility,J3,ride,15,75,,25,Desk1,1,25,70,served,Desk1,70,on time,0,45
+60,15,4,feasible_due,T2,facility_to_home,J4,records,15,105,,35,Desk2,1,35,70,served,Desk2,70,on time,0,35
+60,15,4,feasible_due,T3,unit_to_facility,J5,records,30,105,100,90,Desk1,4,90,130,served,F2,100,on time,1,40
+60,15,4,feasible_due,T3,facility_to_home,J6,call,30,150,180,90,Desk2,3,90,135,served,Desk2,135,on time,1,45
+60,15,4,feasible_due,T4,unit_to_facility,J7,ride,45,90,,60,Desk1,2,60,120,served,Desk1,120,late,0,60
+60,15,4,feasible_due,T4,facility_to_home,J8,call,45,135,,105,,,,,no backup named,,,open,0,0
+60,15,4,feasible_due,T5,unit_to_facility,J9,records,60,150,,80,Desk1,3,80,135,served,Desk1,135,on time,0,55
+60,15,4,feasible_due,T5,facility_to_home,J10,records,60,120,120,,Desk2,,,,not requested,H1,120,on time,0,0
+60,30,1,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,30,1,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,1,85,115,served,Desk2,115,on time,0,30
+60,30,1,fifo,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+60,30,1,fifo,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,50,85,served,Desk2,85,on time,0,35
+60,30,1,fifo,T3,unit_to_facility,J5,records,60,135,130,120,Desk1,,,,primary before start,F2,130,on time,0,0
+60,30,1,fifo,T3,facility_to_home,J6,call,60,180,210,120,Desk2,1,120,165,served,Desk2,165,on time,1,45
+60,30,1,fifo,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,1,105,165,served,Desk1,165,late,0,60
+60,30,1,fifo,T4,facility_to_home,J8,call,90,180,,150,,,,,no backup named,,,open,0,0
+60,30,1,fifo,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,165,220,served,Desk1,220,late,0,55
+60,30,1,fifo,T5,facility_to_home,J10,records,120,180,180,,Desk2,,,,not requested,H1,180,on time,0,0
+60,30,1,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,30,1,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,1,85,115,served,Desk2,115,on time,0,30
+60,30,1,feasible_due,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+60,30,1,feasible_due,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,50,85,served,Desk2,85,on time,0,35
+60,30,1,feasible_due,T3,unit_to_facility,J5,records,60,135,130,120,Desk1,,,,primary before start,F2,130,on time,0,0
+60,30,1,feasible_due,T3,facility_to_home,J6,call,60,180,210,120,Desk2,1,120,165,served,Desk2,165,on time,1,45
+60,30,1,feasible_due,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,1,105,165,served,Desk1,165,late,0,60
+60,30,1,feasible_due,T4,facility_to_home,J8,call,90,180,,150,,,,,no backup named,,,open,0,0
+60,30,1,feasible_due,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,165,220,served,Desk1,220,late,0,55
+60,30,1,feasible_due,T5,facility_to_home,J10,records,120,180,180,,Desk2,,,,not requested,H1,180,on time,0,0
+60,30,2,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,30,2,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,30,2,fifo,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+60,30,2,fifo,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,50,85,served,Desk2,85,on time,0,35
+60,30,2,fifo,T3,unit_to_facility,J5,records,60,135,130,120,Desk1,1,120,160,served,F2,130,on time,1,40
+60,30,2,fifo,T3,facility_to_home,J6,call,60,180,210,120,Desk2,1,120,165,served,Desk2,165,on time,1,45
+60,30,2,fifo,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,2,105,165,served,Desk1,165,late,0,60
+60,30,2,fifo,T4,facility_to_home,J8,call,90,180,,150,,,,,no backup named,,,open,0,0
+60,30,2,fifo,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,160,215,served,Desk1,215,late,0,55
+60,30,2,fifo,T5,facility_to_home,J10,records,120,180,180,,Desk2,,,,not requested,H1,180,on time,0,0
+60,30,2,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,30,2,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,30,2,feasible_due,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+60,30,2,feasible_due,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,50,85,served,Desk2,85,on time,0,35
+60,30,2,feasible_due,T3,unit_to_facility,J5,records,60,135,130,120,Desk1,1,120,160,served,F2,130,on time,1,40
+60,30,2,feasible_due,T3,facility_to_home,J6,call,60,180,210,120,Desk2,1,120,165,served,Desk2,165,on time,1,45
+60,30,2,feasible_due,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,2,105,165,served,Desk1,165,late,0,60
+60,30,2,feasible_due,T4,facility_to_home,J8,call,90,180,,150,,,,,no backup named,,,open,0,0
+60,30,2,feasible_due,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,160,215,served,Desk1,215,late,0,55
+60,30,2,feasible_due,T5,facility_to_home,J10,records,120,180,180,,Desk2,,,,not requested,H1,180,on time,0,0
+60,30,3,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,30,3,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,30,3,fifo,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+60,30,3,fifo,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,50,85,served,Desk2,85,on time,0,35
+60,30,3,fifo,T3,unit_to_facility,J5,records,60,135,130,120,Desk1,3,120,160,served,F2,130,on time,1,40
+60,30,3,fifo,T3,facility_to_home,J6,call,60,180,210,120,Desk2,3,120,165,served,Desk2,165,on time,1,45
+60,30,3,fifo,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,2,105,165,served,Desk1,165,late,0,60
+60,30,3,fifo,T4,facility_to_home,J8,call,90,180,,150,,,,,no backup named,,,open,0,0
+60,30,3,fifo,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,140,195,served,Desk1,195,on time,0,55
+60,30,3,fifo,T5,facility_to_home,J10,records,120,180,180,,Desk2,,,,not requested,H1,180,on time,0,0
+60,30,3,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,30,3,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,30,3,feasible_due,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+60,30,3,feasible_due,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,50,85,served,Desk2,85,on time,0,35
+60,30,3,feasible_due,T3,unit_to_facility,J5,records,60,135,130,120,Desk1,3,120,160,served,F2,130,on time,1,40
+60,30,3,feasible_due,T3,facility_to_home,J6,call,60,180,210,120,Desk2,3,120,165,served,Desk2,165,on time,1,45
+60,30,3,feasible_due,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,2,105,165,served,Desk1,165,late,0,60
+60,30,3,feasible_due,T4,facility_to_home,J8,call,90,180,,150,,,,,no backup named,,,open,0,0
+60,30,3,feasible_due,T5,unit_to_facility,J9,records,120,210,,140,Desk1,1,140,195,served,Desk1,195,on time,0,55
+60,30,3,feasible_due,T5,facility_to_home,J10,records,120,180,180,,Desk2,,,,not requested,H1,180,on time,0,0
+60,30,4,fifo,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,30,4,fifo,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,30,4,fifo,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+60,30,4,fifo,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,50,85,served,Desk2,85,on time,0,35
+60,30,4,fifo,T3,unit_to_facility,J5,records,60,135,130,120,Desk1,3,120,160,served,F2,130,on time,1,40
+60,30,4,fifo,T3,facility_to_home,J6,call,60,180,210,120,Desk2,3,120,165,served,Desk2,165,on time,1,45
+60,30,4,fifo,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,2,105,165,served,Desk1,165,late,0,60
+60,30,4,fifo,T4,facility_to_home,J8,call,90,180,,150,,,,,no backup named,,,open,0,0
+60,30,4,fifo,T5,unit_to_facility,J9,records,120,210,,140,Desk1,4,140,195,served,Desk1,195,on time,0,55
+60,30,4,fifo,T5,facility_to_home,J10,records,120,180,180,,Desk2,,,,not requested,H1,180,on time,0,0
+60,30,4,feasible_due,T1,unit_to_facility,J1,ride,0,90,20,,Desk1,,,,not requested,F1,20,on time,0,0
+60,30,4,feasible_due,T1,facility_to_home,J2,call,0,120,,60,Desk2,2,60,90,served,Desk2,90,on time,0,30
+60,30,4,feasible_due,T2,unit_to_facility,J3,ride,30,90,,40,Desk1,1,40,85,served,Desk1,85,on time,0,45
+60,30,4,feasible_due,T2,facility_to_home,J4,records,30,120,,50,Desk2,1,50,85,served,Desk2,85,on time,0,35
+60,30,4,feasible_due,T3,unit_to_facility,J5,records,60,135,130,120,Desk1,3,120,160,served,F2,130,on time,1,40
+60,30,4,feasible_due,T3,facility_to_home,J6,call,60,180,210,120,Desk2,3,120,165,served,Desk2,165,on time,1,45
+60,30,4,feasible_due,T4,unit_to_facility,J7,ride,90,135,,105,Desk1,2,105,165,served,Desk1,165,late,0,60
+60,30,4,feasible_due,T4,facility_to_home,J8,call,90,180,,150,,,,,no backup named,,,open,0,0
+60,30,4,feasible_due,T5,unit_to_facility,J9,records,120,210,,140,Desk1,4,140,195,served,Desk1,195,on time,0,55
+60,30,4,feasible_due,T5,facility_to_home,J10,records,120,180,180,,Desk2,,,,not requested,H1,180,on time,0,0

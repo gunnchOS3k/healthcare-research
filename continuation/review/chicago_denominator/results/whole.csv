@@ -1,0 +1,2 @@
+base,all_active_retained,target_pct,inactive_to_exclude_low,inactive_to_exclude_high,retained_low,retained_high,additional_beyond_missing_low,additional_beyond_missing_high
+40852,13982,46,10123,10783,30069,30729,688,1348

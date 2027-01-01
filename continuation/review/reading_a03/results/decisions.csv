@@ -1,0 +1,409 @@
+teach,risk,style,floor,minA,minB,minC,status,weekly_slots,quarter_slots,A,B,C,share,weekly_usd,service_h,lambda_low,lambda_high,supported,placements_ok,relief
+0,none,flat,0,0,0,0,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,none,flat,1/8,1,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,none,flat,1/6,2,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,none,flat,1/5,2,2,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,none,flat,1/4,2,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,none,flat,1/3,3,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,none,flat,3/8,3,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,none,flat,2/5,4,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,none,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+0,none,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+0,none,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+0,none,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+0,none,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+0,none,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+0,none,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+0,none,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+0,none,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+0,none,pooled,0,0,0,0,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,16 16 16 16 16 16 12 12 28 28 28 28 28
+0,none,pooled,1/8,1,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,16 16 16 16 16 16 12 12 28 28 28 28 28
+0,none,pooled,1/6,2,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,16 16 16 16 16 16 12 12 28 28 28 28 28
+0,none,pooled,1/5,2,2,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,16 16 16 16 16 16 12 12 28 28 28 28 28
+0,none,pooled,1/4,2,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,16 16 16 16 16 16 12 12 28 28 28 28 28
+0,none,pooled,1/3,3,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,,16 16 16 16 16 16 12 12 28 28 28 28 28
+0,none,pooled,3/8,3,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,,16 16 16 16 16 16 12 12 28 28 28 28 28
+0,none,pooled,2/5,4,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,,16 16 16 16 16 16 12 12 28 28 28 28 28
+0,none,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+0,none,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+0,none,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+0,none,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+0,none,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+0,none,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+0,none,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+0,none,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+0,none,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+0,fixed,flat,0,0,0,0,ok,11,143,7,2,2,1/3,1400,16,0,15,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,fixed,flat,1/8,1,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,fixed,flat,1/6,2,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,fixed,flat,1/5,2,2,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,fixed,flat,1/4,2,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,fixed,flat,1/3,3,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,fixed,flat,3/8,3,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,fixed,flat,2/5,4,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,fixed,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+0,fixed,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+0,fixed,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+0,fixed,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+0,fixed,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+0,fixed,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+0,fixed,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+0,fixed,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+0,fixed,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+0,fixed,pooled,0,0,0,0,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,12 12 12 20 12 12 12 28 28 28 28 28 28
+0,fixed,pooled,1/8,1,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,12 12 12 20 12 12 12 28 28 28 28 28 28
+0,fixed,pooled,1/6,2,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,12 12 12 20 12 12 12 28 28 28 28 28 28
+0,fixed,pooled,1/5,2,2,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,12 12 12 20 12 12 12 28 28 28 28 28 28
+0,fixed,pooled,1/4,2,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,12 12 12 20 12 12 12 28 28 28 28 28 28
+0,fixed,pooled,1/3,3,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,12 12 12 20 12 12 12 28 28 28 28 28 28
+0,fixed,pooled,3/8,3,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,286,12 12 12 20 12 12 12 28 28 28 28 28 28
+0,fixed,pooled,2/5,4,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,286,12 12 12 20 12 12 12 28 28 28 28 28 28
+0,fixed,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+0,fixed,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+0,fixed,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+0,fixed,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+0,fixed,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+0,fixed,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+0,fixed,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+0,fixed,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+0,fixed,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+0,any3,flat,0,0,0,0,ok,11,143,8,3,0,0,1400,14,0,5,1,286,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,any3,flat,1/8,1,1,1,ok,10,130,7,2,1,1/5,1250,14,5,15/2,1,286,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,any3,flat,1/6,2,1,1,ok,10,130,7,2,1,1/5,1250,14,5,15/2,1,286,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,any3,flat,1/5,2,2,1,ok,10,130,7,2,1,1/5,1250,14,5,15/2,1,286,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,any3,flat,1/4,2,2,2,ok,9,117,5,2,2,1/3,1200,14,15/2,24,1,286,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,any3,flat,1/3,3,2,2,ok,9,117,5,2,2,1/3,1200,14,15/2,24,1,286,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,any3,flat,3/8,3,3,2,ok,8,104,3,3,2,3/8,1200,14,24,open,1,286,20 20 20 20 20 20 20 20 20 20 20 20 20
+0,any3,flat,2/5,4,3,2,research,,,,,,,,,,,,,
+0,any3,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+0,any3,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+0,any3,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+0,any3,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+0,any3,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+0,any3,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+0,any3,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+0,any3,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+0,any3,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+0,any3,pooled,0,0,0,0,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,16 16 12 20 12 12 12 20 28 28 28 28 28
+0,any3,pooled,1/8,1,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,16 16 12 20 12 12 12 20 28 28 28 28 28
+0,any3,pooled,1/6,2,1,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,16 16 12 20 12 12 12 20 28 28 28 28 28
+0,any3,pooled,1/5,2,2,1,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,16 16 12 20 12 12 12 20 28 28 28 28 28
+0,any3,pooled,1/4,2,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,16 16 12 20 12 12 12 20 28 28 28 28 28
+0,any3,pooled,1/3,3,2,2,ok,11,143,7,2,2,1/3,1400,16,0,15,1,286,16 16 12 20 12 12 12 20 28 28 28 28 28
+0,any3,pooled,3/8,3,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,286,16 16 12 20 12 12 12 20 28 28 28 28 28
+0,any3,pooled,2/5,4,3,2,ok,10,130,5,3,2,2/5,1400,16,15,open,1,286,16 16 12 20 12 12 12 20 28 28 28 28 28
+0,any3,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+0,any3,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+0,any3,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+0,any3,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+0,any3,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+0,any3,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+0,any3,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+0,any3,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+0,any3,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+8,none,flat,0,0,0,0,ok,11,143,8,3,0,0,1400,14,0,5,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,none,flat,1/8,1,1,1,ok,10,130,7,2,1,1/5,1250,14,5,15/2,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,none,flat,1/6,2,1,1,ok,10,130,7,2,1,1/5,1250,14,5,15/2,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,none,flat,1/5,2,2,1,ok,10,130,7,2,1,1/5,1250,14,5,15/2,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,none,flat,1/4,2,2,2,ok,9,117,5,2,2,1/3,1200,14,15/2,24,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,none,flat,1/3,3,2,2,ok,9,117,5,2,2,1/3,1200,14,15/2,24,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,none,flat,3/8,3,3,2,ok,8,104,3,3,2,3/8,1200,14,24,open,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,none,flat,2/5,4,3,2,research,,,,,,,,,,,,,
+8,none,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+8,none,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+8,none,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+8,none,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+8,none,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+8,none,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+8,none,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+8,none,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+8,none,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+8,none,pooled,0,0,0,0,ok,11,143,8,2,1,1/5,1350,15,0,15/2,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+8,none,pooled,1/8,1,1,1,ok,11,143,8,2,1,1/5,1350,15,0,15/2,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+8,none,pooled,1/6,2,1,1,ok,11,143,8,2,1,1/5,1350,15,0,15/2,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+8,none,pooled,1/5,2,2,1,ok,11,143,8,2,1,1/5,1350,15,0,15/2,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+8,none,pooled,1/4,2,2,2,ok,10,130,6,2,2,1/3,1300,15,15/2,15,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+8,none,pooled,1/3,3,2,2,ok,10,130,6,2,2,1/3,1300,15,15/2,15,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+8,none,pooled,3/8,3,3,2,ok,9,117,4,3,2,2/5,1300,15,15,open,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+8,none,pooled,2/5,4,3,2,ok,9,117,4,3,2,2/5,1300,15,15,open,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+8,none,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+8,none,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+8,none,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+8,none,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+8,none,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+8,none,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+8,none,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+8,none,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+8,none,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+8,fixed,flat,0,0,0,0,ok,8,104,8,0,0,0,800,8,0,18,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,fixed,flat,1/8,1,1,1,ok,5,65,3,1,1,1/6,650,8,18,open,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,fixed,flat,1/6,2,1,1,ok,5,65,3,1,1,1/6,650,8,18,open,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,fixed,flat,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+8,fixed,flat,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+8,fixed,flat,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+8,fixed,flat,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+8,fixed,flat,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+8,fixed,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+8,fixed,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+8,fixed,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+8,fixed,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+8,fixed,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+8,fixed,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+8,fixed,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+8,fixed,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+8,fixed,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+8,fixed,pooled,0,0,0,0,ok,10,130,8,2,0,0,1200,12,0,6,1,220,8 8 4 24 4 16 28 28 28 28 28 28 28
+8,fixed,pooled,1/8,1,1,1,ok,9,117,7,1,1,1/6,1050,12,6,12,1,220,8 8 4 24 4 16 28 28 28 28 28 28 28
+8,fixed,pooled,1/6,2,1,1,ok,9,117,7,1,1,1/6,1050,12,6,12,1,220,8 8 4 24 4 16 28 28 28 28 28 28 28
+8,fixed,pooled,1/5,2,2,1,ok,8,104,5,2,1,1/5,1050,12,30,15/2,0,220,8 8 4 24 4 16 28 28 28 28 28 28 28
+8,fixed,pooled,1/4,2,2,2,ok,7,91,3,2,2,1/3,1000,12,12,open,1,220,8 8 4 24 4 16 28 28 28 28 28 28 28
+8,fixed,pooled,1/3,3,2,2,ok,7,91,3,2,2,1/3,1000,12,12,open,1,220,8 8 4 24 4 16 28 28 28 28 28 28 28
+8,fixed,pooled,3/8,3,3,2,research_pool,,,,,,,,,,,,,
+8,fixed,pooled,2/5,4,3,2,research_pool,,,,,,,,,,,,,
+8,fixed,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+8,fixed,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+8,fixed,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+8,fixed,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+8,fixed,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+8,fixed,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+8,fixed,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+8,fixed,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+8,fixed,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+8,any3,flat,0,0,0,0,ok,6,78,6,0,0,0,600,6,0,24,1,286,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,any3,flat,1/8,1,1,1,ok,3,39,1,1,1,1/8,450,6,24,open,1,286,20 20 20 20 20 20 20 20 20 20 20 20 20
+8,any3,flat,1/6,2,1,1,research,,,,,,,,,,,,,
+8,any3,flat,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+8,any3,flat,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+8,any3,flat,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+8,any3,flat,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+8,any3,flat,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+8,any3,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+8,any3,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+8,any3,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+8,any3,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+8,any3,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+8,any3,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+8,any3,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+8,any3,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+8,any3,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+8,any3,pooled,0,0,0,0,ok,10,130,8,2,0,0,1200,12,0,6,1,286,8 8 12 24 4 8 28 28 28 28 28 28 28
+8,any3,pooled,1/8,1,1,1,ok,9,117,7,1,1,1/6,1050,12,6,12,1,286,8 8 12 24 4 8 28 28 28 28 28 28 28
+8,any3,pooled,1/6,2,1,1,ok,9,117,7,1,1,1/6,1050,12,6,12,1,286,8 8 12 24 4 8 28 28 28 28 28 28 28
+8,any3,pooled,1/5,2,2,1,ok,8,104,5,2,1,1/5,1050,12,30,15/2,0,286,8 8 12 24 4 8 28 28 28 28 28 28 28
+8,any3,pooled,1/4,2,2,2,ok,7,91,3,2,2,1/3,1000,12,12,open,1,286,8 8 12 24 4 8 28 28 28 28 28 28 28
+8,any3,pooled,1/3,3,2,2,ok,7,91,3,2,2,1/3,1000,12,12,open,1,286,8 8 12 24 4 8 28 28 28 28 28 28 28
+8,any3,pooled,3/8,3,3,2,research_pool,,,,,,,,,,,,,
+8,any3,pooled,2/5,4,3,2,suffix_cap,,,,,,,,,,,,,
+8,any3,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+8,any3,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+8,any3,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+8,any3,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+8,any3,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+8,any3,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+8,any3,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+8,any3,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+8,any3,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+16,none,flat,0,0,0,0,ok,6,78,6,0,0,0,600,6,0,24,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+16,none,flat,1/8,1,1,1,ok,3,39,1,1,1,1/8,450,6,24,open,1,,20 20 20 20 20 20 20 20 20 20 20 20 20
+16,none,flat,1/6,2,1,1,research,,,,,,,,,,,,,
+16,none,flat,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+16,none,flat,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+16,none,flat,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+16,none,flat,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+16,none,flat,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+16,none,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+16,none,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+16,none,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+16,none,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+16,none,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+16,none,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+16,none,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+16,none,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+16,none,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+16,none,pooled,0,0,0,0,ok,7,91,7,0,0,0,700,7,0,18,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+16,none,pooled,1/8,1,1,1,ok,4,52,2,1,1,1/6,550,7,18,open,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+16,none,pooled,1/6,2,1,1,ok,4,52,2,1,1,1/6,550,7,18,open,1,,0 0 8 20 8 28 28 28 28 28 28 28 28
+16,none,pooled,1/5,2,2,1,research_pool,,,,,,,,,,,,,
+16,none,pooled,1/4,2,2,2,research_pool,,,,,,,,,,,,,
+16,none,pooled,1/3,3,2,2,research_pool,,,,,,,,,,,,,
+16,none,pooled,3/8,3,3,2,research_pool,,,,,,,,,,,,,
+16,none,pooled,2/5,4,3,2,suffix_cap,,,,,,,,,,,,,
+16,none,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+16,none,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+16,none,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+16,none,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+16,none,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+16,none,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+16,none,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+16,none,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+16,none,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+16,fixed,flat,0,0,0,0,ok,0,0,0,0,0,0,0,0,0,open,1,285,20 20 20 20 20 20 20 20 20 20 20 20 20
+16,fixed,flat,1/8,1,1,1,weekly_hours,,,,,,,,,,,,,
+16,fixed,flat,1/6,2,1,1,weekly_hours,,,,,,,,,,,,,
+16,fixed,flat,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+16,fixed,flat,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+16,fixed,flat,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+16,fixed,flat,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+16,fixed,flat,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+16,fixed,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+16,fixed,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+16,fixed,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+16,fixed,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+16,fixed,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+16,fixed,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+16,fixed,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+16,fixed,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+16,fixed,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+16,fixed,pooled,0,0,0,0,ok,4,52,4,0,0,0,400,4,0,open,1,220,8 8 4 24 4 16 28 28 28 28 28 28 28
+16,fixed,pooled,1/8,1,1,1,research_pool,,,,,,,,,,,,,
+16,fixed,pooled,1/6,2,1,1,research_pool,,,,,,,,,,,,,
+16,fixed,pooled,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+16,fixed,pooled,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+16,fixed,pooled,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+16,fixed,pooled,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+16,fixed,pooled,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+16,fixed,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+16,fixed,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+16,fixed,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+16,fixed,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+16,fixed,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+16,fixed,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+16,fixed,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+16,fixed,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+16,fixed,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+16,any3,flat,0,0,0,0,research,,,,,,,,,,,,,
+16,any3,flat,1/8,1,1,1,weekly_hours,,,,,,,,,,,,,
+16,any3,flat,1/6,2,1,1,weekly_hours,,,,,,,,,,,,,
+16,any3,flat,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+16,any3,flat,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+16,any3,flat,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+16,any3,flat,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+16,any3,flat,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+16,any3,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+16,any3,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+16,any3,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+16,any3,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+16,any3,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+16,any3,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+16,any3,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+16,any3,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+16,any3,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+16,any3,pooled,0,0,0,0,ok,4,52,4,0,0,0,400,4,0,open,1,286,8 8 12 24 4 8 28 28 28 28 28 28 28
+16,any3,pooled,1/8,1,1,1,research_pool,,,,,,,,,,,,,
+16,any3,pooled,1/6,2,1,1,suffix_cap,,,,,,,,,,,,,
+16,any3,pooled,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+16,any3,pooled,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+16,any3,pooled,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+16,any3,pooled,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+16,any3,pooled,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+16,any3,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+16,any3,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+16,any3,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+16,any3,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+16,any3,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+16,any3,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+16,any3,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+16,any3,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+16,any3,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+24,none,flat,0,0,0,0,research,,,,,,,,,,,,,
+24,none,flat,1/8,1,1,1,weekly_hours,,,,,,,,,,,,,
+24,none,flat,1/6,2,1,1,weekly_hours,,,,,,,,,,,,,
+24,none,flat,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+24,none,flat,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+24,none,flat,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+24,none,flat,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+24,none,flat,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+24,none,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+24,none,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+24,none,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+24,none,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+24,none,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+24,none,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+24,none,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+24,none,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+24,none,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+24,none,pooled,0,0,0,0,research_pool,,,,,,,,,,,,,
+24,none,pooled,1/8,1,1,1,research_pool,,,,,,,,,,,,,
+24,none,pooled,1/6,2,1,1,suffix_cap,,,,,,,,,,,,,
+24,none,pooled,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+24,none,pooled,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+24,none,pooled,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+24,none,pooled,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+24,none,pooled,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+24,none,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+24,none,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+24,none,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+24,none,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+24,none,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+24,none,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+24,none,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+24,none,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+24,none,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+24,fixed,flat,0,0,0,0,weekly_hours,,,,,,,,,,,,,
+24,fixed,flat,1/8,1,1,1,weekly_hours,,,,,,,,,,,,,
+24,fixed,flat,1/6,2,1,1,weekly_hours,,,,,,,,,,,,,
+24,fixed,flat,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+24,fixed,flat,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+24,fixed,flat,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+24,fixed,flat,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+24,fixed,flat,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+24,fixed,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+24,fixed,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+24,fixed,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+24,fixed,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+24,fixed,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+24,fixed,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+24,fixed,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+24,fixed,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+24,fixed,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+24,fixed,pooled,0,0,0,0,research_pool,,,,,,,,,,,,,
+24,fixed,pooled,1/8,1,1,1,weekly_hours,,,,,,,,,,,,,
+24,fixed,pooled,1/6,2,1,1,weekly_hours,,,,,,,,,,,,,
+24,fixed,pooled,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+24,fixed,pooled,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+24,fixed,pooled,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+24,fixed,pooled,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+24,fixed,pooled,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+24,fixed,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+24,fixed,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+24,fixed,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+24,fixed,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+24,fixed,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+24,fixed,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+24,fixed,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+24,fixed,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+24,fixed,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+24,any3,flat,0,0,0,0,weekly_hours,,,,,,,,,,,,,
+24,any3,flat,1/8,1,1,1,weekly_hours,,,,,,,,,,,,,
+24,any3,flat,1/6,2,1,1,weekly_hours,,,,,,,,,,,,,
+24,any3,flat,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+24,any3,flat,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+24,any3,flat,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+24,any3,flat,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+24,any3,flat,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+24,any3,flat,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+24,any3,flat,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+24,any3,flat,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+24,any3,flat,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+24,any3,flat,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+24,any3,flat,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+24,any3,flat,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+24,any3,flat,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+24,any3,flat,1,8,6,5,time_ceiling,,,,,,,,,,,,,
+24,any3,pooled,0,0,0,0,suffix_cap,,,,,,,,,,,,,
+24,any3,pooled,1/8,1,1,1,weekly_hours,,,,,,,,,,,,,
+24,any3,pooled,1/6,2,1,1,weekly_hours,,,,,,,,,,,,,
+24,any3,pooled,1/5,2,2,1,weekly_hours,,,,,,,,,,,,,
+24,any3,pooled,1/4,2,2,2,weekly_hours,,,,,,,,,,,,,
+24,any3,pooled,1/3,3,2,2,weekly_hours,,,,,,,,,,,,,
+24,any3,pooled,3/8,3,3,2,weekly_hours,,,,,,,,,,,,,
+24,any3,pooled,2/5,4,3,2,weekly_hours,,,,,,,,,,,,,
+24,any3,pooled,1/2,4,3,3,time_ceiling,,,,,,,,,,,,,
+24,any3,pooled,3/5,5,4,3,time_ceiling,,,,,,,,,,,,,
+24,any3,pooled,5/8,5,4,4,time_ceiling,,,,,,,,,,,,,
+24,any3,pooled,2/3,6,4,4,time_ceiling,,,,,,,,,,,,,
+24,any3,pooled,3/4,6,5,4,time_ceiling,,,,,,,,,,,,,
+24,any3,pooled,4/5,7,5,4,time_ceiling,,,,,,,,,,,,,
+24,any3,pooled,5/6,7,5,5,time_ceiling,,,,,,,,,,,,,
+24,any3,pooled,7/8,7,6,5,time_ceiling,,,,,,,,,,,,,
+24,any3,pooled,1,8,6,5,time_ceiling,,,,,,,,,,,,,

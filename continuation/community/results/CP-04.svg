@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 326" role="img" font-family="sans-serif" fill="#14364a"><title>CP-04 · Simulated handoffs on time (out of ten)</title><rect width="100%" height="100%" fill="#f7faf9"/>
+<text x="20" y="34" font-size="21">CP-04 · Simulated handoffs on time (out of ten)</text>
+<text x="20" y="76" font-size="14">Primary only, 480 minutes</text><rect x="442" y="62" width="120.00" height="16" fill="#007562"/><text x="570.00" y="76" font-size="14">4</text>
+<text x="20" y="112" font-size="14">Fallback, 30 days, 480 minutes</text><rect x="442" y="98" width="210.00" height="16" fill="#007562"/><text x="660.00" y="112" font-size="14">7</text>
+<text x="20" y="148" font-size="14">Fallback, 90 days, 480 minutes</text><rect x="442" y="134" width="210.00" height="16" fill="#007562"/><text x="660.00" y="148" font-size="14">7</text>
+<text x="20" y="184" font-size="14">Primary only, 120 minutes</text><rect x="442" y="170" width="60.00" height="16" fill="#007562"/><text x="510.00" y="184" font-size="14">2</text>
+<text x="20" y="220" font-size="14">Fallback, 30 days, 120 minutes</text><rect x="442" y="206" width="90.00" height="16" fill="#007562"/><text x="540.00" y="220" font-size="14">3</text>
+<text x="20" y="256" font-size="14">Fallback, 90 days, 120 minutes</text><rect x="442" y="242" width="60.00" height="16" fill="#007562"/><text x="510.00" y="256" font-size="14">2</text>
+</svg>

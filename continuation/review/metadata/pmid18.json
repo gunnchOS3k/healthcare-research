@@ -1,0 +1,138 @@
+{
+ "query": "SRC:MED AND (EXT_ID:32284849 OR EXT_ID:32298170 OR EXT_ID:35673158 OR EXT_ID:35692853 OR EXT_ID:36926284 OR EXT_ID:37079871)",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A32284849+OR+EXT_ID%3A32298170+OR+EXT_ID%3A35673158+OR+EXT_ID%3A35692853+OR+EXT_ID%3A36926284+OR+EXT_ID%3A37079871%29&format=json&pageSize=6&resultType=core",
+ "total": 6,
+ "records": [
+  {
+   "pmid": "37079871",
+   "doi": "10.1097/mpg.0000000000003797",
+   "pmcid": "PMC10412077",
+   "title": "Equity and Inclusion in Pediatric Gastroenterology Telehealth: A Study of Demographic, Socioeconomic, and Digital Disparities.",
+   "authorString": "Mougey EB, Judy WC, Venkatesh RD, Berg E, Lee JA, Rosen JM, Li BUK, Koster A, Maiden K, Gao Z, Franciosi JP.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "MED",
+      "id": "37346014",
+      "reference": "J Pediatr Gastroenterol Nutr. 2023 Sep 1;77(3):315. doi: 10.1097/MPG.0000000000003869",
+      "type": "Comment in",
+      "orderIn": 1
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of pediatric gastroenterology and nutrition",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "36926284",
+   "doi": "10.3389/ijph.2023.1605015",
+   "pmcid": "PMC10011119",
+   "title": "A Two-Stage Optimization Approach for Healthcare Facility Location- Allocation Problems With Service Delivering Based on Genetic Algorithm.",
+   "authorString": "Salami A, Afshar-Nadjafi B, Amiri M.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "International journal of public health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "35673158",
+   "doi": "10.3233/shti220219",
+   "pmcid": null,
+   "title": "Impact of the Automation of Inpatient Bed Management to Reduce the Emergency Service Waiting Time.",
+   "authorString": "Ajmi F, Ajmi F, Ben Othman S, Zgaya H, Smith G, Renard JM, Hammadi S.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Studies in health technology and informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "35692853",
+   "doi": null,
+   "pmcid": "PMC9123527",
+   "title": "Rural Access and Usage of Patient Portals: A 2019 Health Information National Trends Survey Analysis.",
+   "authorString": "Bhavsar GP, Robertson AS, Pena D.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Perspectives in health information management",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "32298170",
+   "doi": "10.2105/ajph.2020.305579",
+   "pmcid": null,
+   "title": "Transportation Barriers to Health Care in the United States: Findings From the National Health Interview Survey, 1997-2017.",
+   "authorString": "Wolfe MK, McDonald NC, Holmes GM.",
+   "pubYear": "2020",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "American journal of public health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "32284849",
+   "doi": "10.1080/20476965.2019.1680260",
+   "pmcid": "PMC7144231",
+   "title": "Improving emergency department resource planning: a multiple case study.",
+   "authorString": "Bouzon Nagem Assad D, Spiegel T.",
+   "pubYear": "2020",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article",
+     "Case Reports",
+     "case-report"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Health systems (Basingstoke, England)",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:09.895406+00:00"
+}

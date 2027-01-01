@@ -1,0 +1,7 @@
+file,rows,mismatches
+forecast/results/AI-02.csv,8,0
+forecast/results/calibration.csv,20,0
+review/arrival_audit/results/AI-02.csv,40,0
+review/arrival_audit/results/calibration.csv,112,0
+review/arrival_audit/results/fits.csv,280,0
+review/arrival_audit/results/weights.csv,672,0

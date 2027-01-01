@@ -1,0 +1,66 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:digital AND TITLE_ABS:twin AND TITLE_ABS:bed AND TITLE_ABS:capacity",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Adigital+AND+TITLE_ABS%3Atwin+AND+TITLE_ABS%3Abed+AND+TITLE_ABS%3Acapacity&format=json&pageSize=6&resultType=core",
+ "total": 3,
+ "records": [
+  {
+   "pmid": "42460593",
+   "doi": "10.3233/shti260965",
+   "pmcid": null,
+   "title": "Digital Twins for Decision Making: Combining Ambulance and ED Facility Resources.",
+   "authorString": "Tan D, Cespedes M, Hassanzadeh H, Riahi V, Khanna S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Studies in health technology and informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42069545",
+   "doi": "10.1186/s12911-026-03523-z",
+   "pmcid": "PMC13285456",
+   "title": "Optimized explainable AI and digital twin for patient flow improvement in ICU during respiratory epidemics.",
+   "authorString": "Ortiz-Barrios M, Arias-Fonseca S, Celani de Souza HJ, Torres-Avila JF, Maldonado-Olea A, Ángel-Gaviria IJ, Parodi-Camano TA, Ayala Ruiz O, Sarao-Cruz LDJ, Sánchez-Bolívar MM.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC medical informatics and decision making",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42390681",
+   "doi": "10.1007/s11739-026-04450-7",
+   "pmcid": null,
+   "title": "Managing emergency department overcrowding: analysis through a dynamic simulation model of the impact of organizational variables on emergency department processes.",
+   "authorString": "Boverio R, Bellini R, Algostino L, Leccese M, Lazzarini I, Zanelli C, Bernini L, Corona M, Alpe V.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Internal and emergency medicine",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:08.926451+00:00"
+}

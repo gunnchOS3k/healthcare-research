@@ -1,0 +1,7 @@
+a,b,shared_projects,input,result,assignment_only,byte_identical
+D01,D02,1,1,0,1,1
+D01,G09,1,1,0,1,1
+D01,G15,1,0,0,0,0
+D02,G09,2,0,0,0,0
+D02,G15,0,1,0,1,1
+G09,G15,0,1,0,1,1

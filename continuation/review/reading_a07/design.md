@@ -1,0 +1,11 @@
+# A07 • When a decision is already made
+
+Private pre-run design • 1 January 2027 UTC. The original [registration prompt](../../training/HE-04/inputs/case.md) is known. Use only fictional policies with the same demand and response format. Replace prose scoring with an identical three-entry decision record in both conditions, first commitment, day-one action, day-two action. No students or judgments measured.
+
+Two days each have 40 daytime and 14 evening requests with capacity 40 and 8. Each reassignment costs five day slots. It gains four evening slots on day two if funded. On day one the gain can be 0 through 4, including the original updated value of 3. Funding for day two can disappear. No repeats or carryover of unmet demand. Keep daytime and evening denials separate.
+
+Before learning the two updates, pick one of three offers. Protect bars day-one reassignment. Commit forces day-one reassignment. Reserve pays a nonrefundable daytime cost of zero, one or two slots, then allows either action. Under linked eligibility, only commit and reserve keep day two open if funded. As a control let everybody use day two if funded. Original case does not specify these contracts. The single-stage comparator sees both updates first and chooses from the identical contracts.
+
+Use evening weights 1, 5/4, 3/2, 5/3, 2, 5/2 and 3 relative to one daytime denial. Minimize total weighted denials. Break action ties toward fewer moves then earlier-day protection. Keep all tied initial choices. For each commitment minimize over remaining decisions, subtract the single-stage best for that state and preserve day and evening counts. Before the update choose commitments minimizing worst regret over all funding and gain pairs. No probability weights. Sensitivity restricts gain to 3 or 4. Check each weight, linkage rule and deposit by independent enumeration and dominance identities.
+
+Primary setting, weight two, reserve costs one daytime slot, linked eligibility, full gain uncertainty. Compare the worst regret and chosen contract with the narrow range. Then resolve gain three and canceled funding in both. Holding every other datum constant, compare eligibility regimes and the same record completed retrospectively. No decision agreement or optimality label certifies learning.

@@ -1,0 +1,64 @@
+{
+  "rows": {
+    "1": {
+      "expected": 60,
+      "received": 60,
+      "speed": 0
+    },
+    "10": {
+      "expected": 60,
+      "received": 60,
+      "speed": 0
+    },
+    "11": {
+      "expected": 60,
+      "received": 59,
+      "speed": 16.4
+    },
+    "12": {
+      "expected": 60,
+      "received": 55,
+      "speed": 14
+    },
+    "2": {
+      "expected": 60,
+      "received": 59,
+      "speed": 14.2
+    },
+    "3": {
+      "expected": 60,
+      "received": 57,
+      "speed": 18
+    },
+    "4": {
+      "expected": 60,
+      "received": 40,
+      "speed": 11.7
+    },
+    "5": {
+      "expected": 60,
+      "received": 60,
+      "speed": 9
+    },
+    "6": {
+      "expected": 60,
+      "received": 60,
+      "speed": 7.5
+    },
+    "7": {
+      "expected": 60,
+      "received": 0,
+      "speed": null
+    },
+    "8": {
+      "expected": 60,
+      "received": 55,
+      "speed": 10.6
+    },
+    "9": {
+      "expected": 60,
+      "received": 60,
+      "speed": 5
+    }
+  }
+}

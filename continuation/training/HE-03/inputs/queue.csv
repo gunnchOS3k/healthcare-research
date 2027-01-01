@@ -1,0 +1,15 @@
+ticket,shift,topic
+01,day,login
+02,day,login
+03,day,booking
+04,day,export
+05,day,booking
+06,day,permission
+07,day,login
+08,day,booking
+09,night,export
+10,night,login
+11,night,export
+12,night,permission
+13,night,booking
+14,night,login

@@ -1,0 +1,103 @@
+series,stream,trial,status,source_rows,observed_rows,compared_fields,changed_fields,note,recurring_rows,missing_rows,extra_rows,missing_fields,extra_fields,prior,disagreement
+original,visits,clean,equivalent,5,5,14,0,mapped fields agree,0,,,,,match,0
+extended,visits,duration bound,held,5,,0,0,point quantity fields,0,,,,,reject,0
+extended,visits,April 31,held,5,,0,0,calendar,0,,,,,reject,0
+additional,visits,subject type,held,5,,0,0,reference fields,0,,,,,reject,0
+additional,visits,zero fractions,equivalent,5,5,14,0,mapped fields agree,0,,,,,match,0
+additional,visits,shift both,changed,5,5,14,2,mapped values differ,0,,,,,mismatch,0
+original,visits,reverse,equivalent,5,5,14,0,mapped fields agree,0,,,,,match,0
+original,visits,drop active,held,5,,0,0,patient fields,0,,,,,reject,0
+original,visits,drop class,held,5,,0,0,encounter fields,0,,,,,reject,0
+original,visits,broken subject,held,5,,0,0,subject,0,,,,,reject,0
+original,visits,duplicate URL,held,5,,0,0,duplicate reference,0,,,,,reject,0
+original,visits,wrong unit,held,5,,0,0,unit,0,,,,,reject,0
+original,visits,bad elapsed time,held,5,,0,0,duration,0,,,,,reject,0
+original,visits,missing offset,held,5,,0,0,whole seconds and offset,0,,,,,reject,0
+original,visits,flipped active,changed,5,5,14,1,mapped values differ,0,,,,,mismatch,0
+original,visits,reassigned patient,changed,5,5,14,1,mapped values differ,0,,,,,mismatch,0
+original,A,clean,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+extended,A,<,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,A,<=,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,A,>,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,A,>=,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,A,metadata,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,A,extra extension,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+extended,A,zero fraction,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+extended,A,half second,held,12,,0,0,whole seconds and offset,1,,,,,reject,0
+extended,A,converted,held,12,,0,0,units,1,,,,,reject,0
+extended,A,two effective types,held,12,,0,0,observation fields,1,,,,,reject,0
+extended,A,two component types,held,12,,0,0,component fields,1,,,,,reject,0
+extended,A,component absence,held,12,,0,0,component fields,1,,,,,reject,0
+extended,A,modifier,held,12,,0,0,observation fields,1,,,,,reject,0
+extended,A,other logger,held,12,,0,0,device or measurement,1,,,,,reject,0
+additional,A,+14:00,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+additional,A,+14:01,held,12,,0,0,whole seconds and offset,1,,,,,reject,0
+additional,A,undeclared,held,12,,0,0,unknown extension,1,,,,,reject,0
+additional,A,type conflict,held,12,,0,0,reference fields,1,,,,,reject,0
+additional,A,nested modifier,held,12,,0,0,supplemental quantity fields,1,,,,,reject,0
+additional,A,subject,held,12,,0,0,observation fields,1,,,,,reject,0
+additional,A,origin shift,held,12,,0,0,untrusted session,1,,,,,reject,0
+additional,A,paired drop,changed,12,12,36,2,mapped values differ,1,,,,,mismatch,0
+original,A,reverse entries,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+original,A,reverse components,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+original,A,drop missing minute,held,12,,0,0,inventory,1,,,,,reject,0
+original,A,duplicate entry,held,12,,0,0,duplicate reference,1,,,,,reject,0
+original,A,zero to absent,held,12,,0,0,measured without quantity,1,,,,,reject,0
+original,A,absent to zero,held,12,,0,0,missing with value,1,,,,,reject,0
+original,A,both value and reason,held,12,,0,0,observation fields,1,,,,,reject,0
+original,A,wrong UCUM code,held,12,,0,0,units,1,,,,,reject,0
+original,A,wrong UCUM system,held,12,,0,0,units,1,,,,,reject,0
+original,A,missing offset,held,12,,0,0,whole seconds and offset,1,,,,,reject,0
+original,A,inclusive end too late,held,12,,0,0,window,1,,,,,reject,0
+original,A,wrong device,held,12,,0,0,device or measurement,1,,,,,reject,0
+original,A,orphan target,held,12,,0,0,target count,1,,,,,reject,0
+original,A,wrong agent,held,12,,0,0,agent,1,,,,,reject,0
+original,A,late provenance,held,12,,0,0,recorded,1,,,,,reject,0
+original,A,duplicate component,held,12,,0,0,components,1,,,,,reject,0
+original,A,overcount,held,12,,0,0,counts,1,,,,,reject,0
+original,A,plausible speed edit,changed,12,12,36,1,mapped values differ,1,,,,,mismatch,0
+original,A,plausible count edit,changed,12,12,36,1,mapped values differ,1,,,,,mismatch,0
+original,B,clean,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+extended,B,<,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,B,<=,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,B,>,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,B,>=,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,B,metadata,held,12,,0,0,point quantity fields,1,,,,,reject,0
+extended,B,extra extension,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+extended,B,zero fraction,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+extended,B,half second,held,12,,0,0,whole seconds and offset,1,,,,,reject,0
+extended,B,converted,held,12,,0,0,units,1,,,,,reject,0
+extended,B,two effective types,held,12,,0,0,observation fields,1,,,,,reject,0
+extended,B,two component types,held,12,,0,0,component fields,1,,,,,reject,0
+extended,B,component absence,held,12,,0,0,component fields,1,,,,,reject,0
+extended,B,modifier,held,12,,0,0,observation fields,1,,,,,reject,0
+extended,B,other logger,held,12,,0,0,device or measurement,1,,,,,reject,0
+additional,B,+14:00,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+additional,B,+14:01,held,12,,0,0,whole seconds and offset,1,,,,,reject,0
+additional,B,undeclared,held,12,,0,0,unknown extension,1,,,,,reject,0
+additional,B,type conflict,held,12,,0,0,reference fields,1,,,,,reject,0
+additional,B,nested modifier,held,12,,0,0,supplemental quantity fields,1,,,,,reject,0
+additional,B,subject,held,12,,0,0,observation fields,1,,,,,reject,0
+additional,B,origin shift,held,12,,0,0,untrusted session,1,,,,,reject,0
+additional,B,paired drop,changed,12,12,36,2,mapped values differ,1,,,,,mismatch,0
+original,B,reverse entries,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+original,B,reverse components,equivalent,12,12,36,0,mapped fields agree,1,,,,,match,0
+original,B,drop missing minute,held,12,,0,0,inventory,1,,,,,reject,0
+original,B,duplicate entry,held,12,,0,0,duplicate reference,1,,,,,reject,0
+original,B,zero to absent,held,12,,0,0,measured without quantity,1,,,,,reject,0
+original,B,absent to zero,held,12,,0,0,missing with value,1,,,,,reject,0
+original,B,both value and reason,held,12,,0,0,observation fields,1,,,,,reject,0
+original,B,wrong UCUM code,held,12,,0,0,units,1,,,,,reject,0
+original,B,wrong UCUM system,held,12,,0,0,units,1,,,,,reject,0
+original,B,missing offset,held,12,,0,0,whole seconds and offset,1,,,,,reject,0
+original,B,inclusive end too late,held,12,,0,0,window,1,,,,,reject,0
+original,B,wrong device,held,12,,0,0,device or measurement,1,,,,,reject,0
+original,B,orphan target,held,12,,0,0,target count,1,,,,,reject,0
+original,B,wrong agent,held,12,,0,0,agent,1,,,,,reject,0
+original,B,late provenance,held,12,,0,0,recorded,1,,,,,reject,0
+original,B,duplicate component,held,12,,0,0,components,1,,,,,reject,0
+original,B,overcount,held,12,,0,0,counts,1,,,,,reject,0
+original,B,plausible speed edit,changed,12,12,36,1,mapped values differ,1,,,,,mismatch,0
+original,B,plausible count edit,changed,12,12,36,1,mapped values differ,1,,,,,mismatch,0
+lexical,A,repeated field,held,12,,0,0,batch held: duplicate key in batch,1,,,,,reject,0
+lexical,A,rounded decimal,held,12,,0,0,decimal loss,1,,,,,reject,0

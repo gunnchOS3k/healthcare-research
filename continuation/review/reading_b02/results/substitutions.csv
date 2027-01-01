@@ -1,0 +1,13 @@
+series,stream,trial,row,field,source_locator,wire_pointer,before,after
+additional,visits,shift both,Encounter/v2,end,continuation/informatics/HI-02/inputs/visits.csv#L3,/entry/3/resource/period/end,1777718700,1777718760
+additional,visits,shift both,Encounter/v2,start,continuation/informatics/HI-02/inputs/visits.csv#L3,/entry/3/resource/period/start,1777716900,1777716960
+original,visits,flipped active,Patient/sim-b,active,continuation/informatics/HI-02/inputs/people.csv#L3,/entry/1/resource/active,false,true
+original,visits,reassigned patient,Encounter/v1,patient,continuation/informatics/HI-02/inputs/visits.csv#L2,/entry/2/resource/subject/reference,"""sim-a""","""sim-b"""
+additional,A,paired drop,2,received,projects/HI-05/windows.csv#L3,/entry/2/resource/component/1/valueInteger,59,0
+additional,A,paired drop,2,speed,projects/HI-05/windows.csv#L3,/entry/2/resource/dataAbsentReason/coding/0/code,14.2,null
+original,A,plausible speed edit,2,speed,projects/HI-05/windows.csv#L3,/entry/2/resource/valueQuantity/value,14.2,14.3
+original,A,plausible count edit,2,received,projects/HI-05/windows.csv#L3,/entry/2/resource/component/1/valueInteger,59,58
+additional,B,paired drop,2,received,projects/HI-05/windows.csv#L3,/entry/12/resource/component/0/valueInteger,59,0
+additional,B,paired drop,2,speed,projects/HI-05/windows.csv#L3,/entry/12/resource/dataAbsentReason/coding/0/code,14.2,null
+original,B,plausible speed edit,2,speed,projects/HI-05/windows.csv#L3,/entry/12/resource/valueQuantity/value,14.2,14.3
+original,B,plausible count edit,2,received,projects/HI-05/windows.csv#L3,/entry/12/resource/component/0/valueInteger,59,58

@@ -1,0 +1,97 @@
+setting,brief,source_gap,build_gap,owner_gap,action_gap,passes,passes_with_gap
+complete stage 1,D01,0,0,0,0,1,0
+complete stage 1,D02,0,0,0,0,1,0
+complete stage 1,D03,1,0,0,0,0,0
+complete stage 1,D04,0,0,1,0,1,1
+complete stage 1,D05,0,1,0,0,1,1
+complete stage 1,D06,0,0,0,1,1,1
+complete stage 1,D07,0,0,0,1,1,1
+complete stage 1,D08,0,0,0,0,1,0
+complete stage 1,D09,1,0,0,0,0,0
+complete stage 1,D10,0,0,0,0,1,0
+complete stage 1,D11,0,1,0,0,1,1
+complete stage 1,D12,0,0,0,0,1,0
+complete stage 2,D01,0,0,0,0,1,0
+complete stage 2,D02,0,0,0,0,1,0
+complete stage 2,D03,1,0,0,0,0,0
+complete stage 2,D04,0,0,1,0,1,1
+complete stage 2,D05,0,1,0,0,0,0
+complete stage 2,D06,0,0,0,1,1,1
+complete stage 2,D07,0,0,0,1,1,1
+complete stage 2,D08,0,0,0,0,1,0
+complete stage 2,D09,1,0,0,0,0,0
+complete stage 2,D10,0,0,0,0,1,0
+complete stage 2,D11,0,1,0,0,0,0
+complete stage 2,D12,0,0,0,0,1,0
+complete stage 3,D01,0,0,0,0,1,0
+complete stage 3,D02,0,0,0,0,1,0
+complete stage 3,D03,1,0,0,0,0,0
+complete stage 3,D04,0,0,1,0,0,0
+complete stage 3,D05,0,1,0,0,0,0
+complete stage 3,D06,0,0,0,1,1,1
+complete stage 3,D07,0,0,0,1,1,1
+complete stage 3,D08,0,0,0,0,1,0
+complete stage 3,D09,1,0,0,0,0,0
+complete stage 3,D10,0,0,0,0,1,0
+complete stage 3,D11,0,1,0,0,0,0
+complete stage 3,D12,0,0,0,0,1,0
+complete stage 4,D01,0,0,0,0,1,0
+complete stage 4,D02,0,0,0,0,1,0
+complete stage 4,D03,1,0,0,0,0,0
+complete stage 4,D04,0,0,1,0,0,0
+complete stage 4,D05,0,1,0,0,0,0
+complete stage 4,D06,0,0,0,1,0,0
+complete stage 4,D07,0,0,0,1,0,0
+complete stage 4,D08,0,0,0,0,1,0
+complete stage 4,D09,1,0,0,0,0,0
+complete stage 4,D10,0,0,0,0,1,0
+complete stage 4,D11,0,1,0,0,0,0
+complete stage 4,D12,0,0,0,0,1,0
+M04 offline stage 1,D01,0,0,0,0,1,0
+M04 offline stage 1,D02,0,0,0,0,1,0
+M04 offline stage 1,D03,1,0,0,0,0,0
+M04 offline stage 1,D04,0,0,1,0,1,1
+M04 offline stage 1,D05,0,1,0,0,1,1
+M04 offline stage 1,D06,0,0,0,1,1,1
+M04 offline stage 1,D07,1,1,0,1,0,0
+M04 offline stage 1,D08,1,1,0,0,0,0
+M04 offline stage 1,D09,1,0,0,0,0,0
+M04 offline stage 1,D10,0,0,0,0,1,0
+M04 offline stage 1,D11,0,1,0,0,1,1
+M04 offline stage 1,D12,0,0,0,0,1,0
+M04 offline stage 2,D01,0,0,0,0,1,0
+M04 offline stage 2,D02,0,0,0,0,1,0
+M04 offline stage 2,D03,1,0,0,0,0,0
+M04 offline stage 2,D04,0,0,1,0,1,1
+M04 offline stage 2,D05,0,1,0,0,0,0
+M04 offline stage 2,D06,0,0,0,1,1,1
+M04 offline stage 2,D07,1,1,0,1,0,0
+M04 offline stage 2,D08,1,1,0,0,0,0
+M04 offline stage 2,D09,1,0,0,0,0,0
+M04 offline stage 2,D10,0,0,0,0,1,0
+M04 offline stage 2,D11,0,1,0,0,0,0
+M04 offline stage 2,D12,0,0,0,0,1,0
+M04 offline stage 3,D01,0,0,0,0,1,0
+M04 offline stage 3,D02,0,0,0,0,1,0
+M04 offline stage 3,D03,1,0,0,0,0,0
+M04 offline stage 3,D04,0,0,1,0,0,0
+M04 offline stage 3,D05,0,1,0,0,0,0
+M04 offline stage 3,D06,0,0,0,1,1,1
+M04 offline stage 3,D07,1,1,0,1,0,0
+M04 offline stage 3,D08,1,1,0,0,0,0
+M04 offline stage 3,D09,1,0,0,0,0,0
+M04 offline stage 3,D10,0,0,0,0,1,0
+M04 offline stage 3,D11,0,1,0,0,0,0
+M04 offline stage 3,D12,0,0,0,0,1,0
+M04 offline stage 4,D01,0,0,0,0,1,0
+M04 offline stage 4,D02,0,0,0,0,1,0
+M04 offline stage 4,D03,1,0,0,0,0,0
+M04 offline stage 4,D04,0,0,1,0,0,0
+M04 offline stage 4,D05,0,1,0,0,0,0
+M04 offline stage 4,D06,0,0,0,1,0,0
+M04 offline stage 4,D07,1,1,0,1,0,0
+M04 offline stage 4,D08,1,1,0,0,0,0
+M04 offline stage 4,D09,1,0,0,0,0,0
+M04 offline stage 4,D10,0,0,0,0,1,0
+M04 offline stage 4,D11,0,1,0,0,0,0
+M04 offline stage 4,D12,0,0,0,0,1,0

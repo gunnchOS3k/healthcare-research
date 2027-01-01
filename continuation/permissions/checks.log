@@ -1,0 +1,12 @@
+test_documents (test_governance.Checks.test_documents) ... ok
+test_duties (test_governance.Checks.test_duties) ... ok
+test_export (test_governance.Checks.test_export) ... ok
+test_payload (test_governance.Checks.test_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK
+HG-01 24 192
+HG-02 15 130
+HG-04 36 216

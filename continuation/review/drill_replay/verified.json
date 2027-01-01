@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2027-01-01T18:03Z",
+  "command": "node replay.cjs",
+  "exit_code": 0,
+  "node": "24.9.0",
+  "playwright": "1.62.1",
+  "python": "3.14.7",
+  "viewport": [1366, 860],
+  "result": {
+    "chrome": "159.0.8154.113",
+    "expected": 120,
+    "checked": 120,
+    "arithmetic": 115,
+    "category": 5,
+    "responses": 2016,
+    "codes": 276,
+    "roundedInputsDiffer": ["AI-01", "WR-01", "AI-02", "AI-03"],
+    "observations": [],
+    "forbidden": [],
+    "errors": []
+  }
+}

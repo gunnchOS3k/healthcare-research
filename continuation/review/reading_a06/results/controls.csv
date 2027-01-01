@@ -1,0 +1,14 @@
+file,matched_rows
+../../readiness/results/HS-03.csv,54
+../../labs/HS-03/comparison.csv,54
+../../readiness/results/scores.csv,162
+../../readiness/results/HW-04.csv,48
+../../labs/HW-04/comparison.csv,48
+../../readiness/results/coverage.csv,432
+../../readiness/results/DH-04.csv,72
+../../labs/DH-04/comparison.csv,72
+../../readiness/results/combined.csv,32
+../launch_support/results/remediation.csv,48
+../launch_support/results/scorecard.csv,144
+../launch_support/results/timeline.csv,288
+../launch_support/results/profiles.csv,12

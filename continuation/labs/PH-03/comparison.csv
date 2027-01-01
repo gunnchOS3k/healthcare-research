@@ -1,0 +1,13 @@
+setting,pages,missing_hours,missing_language,missing_group,complete,detail
+Strict all pages,5,4,5,2,0,Unclear counts as missing
+Strict without R,4,3,4,1,0,Unclear counts as missing
+Strict without S,4,4,4,1,0,Unclear counts as missing
+Strict without U,4,3,4,2,0,Unclear counts as missing
+Strict without N,4,3,4,2,0,Unclear counts as missing
+Strict without P,4,3,4,2,0,Unclear counts as missing
+Generous all pages,5,3,5,0,0,Unclear counts as present
+Generous without R,4,3,4,0,0,Unclear counts as present
+Generous without S,4,3,4,0,0,Unclear counts as present
+Generous without U,4,2,4,0,0,Unclear counts as present
+Generous without N,4,2,4,0,0,Unclear counts as present
+Generous without P,4,2,4,0,0,Unclear counts as present

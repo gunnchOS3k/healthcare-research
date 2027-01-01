@@ -1,0 +1,7 @@
+Reconstruction details
+
+Treat monthly benchmark and service amounts as totals. Apply the stress per member only to service costs. Positive savings below the threshold earn no award. Above or exactly at the threshold apply the share to all savings. For a loss use a negative settlement at the stated loss rate.
+
+Maximum cost covered equals all earned member fees plus signed settlement. Retain a negative ceiling as a warning that no nonnegative cost is covered. Net value subtracts total coordination costs. For minimum nonnegative savings start at zero if fees cover costs alone. Otherwise compare the qualifying threshold with the amount needed to cover the residual cost at the award share and use the larger.
+
+Carry cash through month 15. Charge the annual cost divided by twelve and rounded down in each of the first eleven months, with the remaining cost in December. Include both cash just after charges and month-end cash when finding the minimum. In each month combine prior-month fees and any settlement in one posting after charges. Unpaid net equals final cash less December closing cash and can be negative.

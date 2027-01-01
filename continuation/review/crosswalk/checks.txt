@@ -1,0 +1,12 @@
+test_counterexample (test_crosswalk.Checks.test_counterexample) ... ok
+test_hold_masks (test_crosswalk.Checks.test_hold_masks) ... ok
+test_invalid (test_crosswalk.Checks.test_invalid) ... ok
+test_kit (test_crosswalk.Checks.test_kit) ... ok
+test_orders (test_crosswalk.Checks.test_orders) ... ok
+test_rebuild (test_crosswalk.Checks.test_rebuild) ... ok
+test_sources (test_crosswalk.Checks.test_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.082s
+
+OK

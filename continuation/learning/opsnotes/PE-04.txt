@@ -1,0 +1,5 @@
+Reconstruction details
+
+Use the local-only policy once per start time because it never incurs transfer work. Cross transfer minutes with each routing alternative. Add those minutes to active service on the receiving desk only, holding the original due minute fixed. An alternative that is faster may still finish late.
+
+Report late cases attributed to A by original unit. For each matched replay take the baseline late IDs absent from the new late set as recovered and the new late IDs absent from the baseline set as newly late. Sum only positive minutes beyond due. The longest response runs from opening to completion.

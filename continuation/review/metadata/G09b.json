@@ -1,0 +1,128 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:community AND TITLE_ABS:benefit AND TITLE_ABS:needs AND TITLE_ABS:assessment AND TITLE_ABS:hospital",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Acommunity+AND+TITLE_ABS%3Abenefit+AND+TITLE_ABS%3Aneeds+AND+TITLE_ABS%3Aassessment+AND+TITLE_ABS%3Ahospital&format=json&pageSize=6&resultType=core",
+ "total": 75,
+ "records": [
+  {
+   "pmid": "43100213",
+   "doi": "10.1080/00981389.2026.2768917",
+   "pmcid": null,
+   "title": "Family-centered care in action: understanding social work practice in community-based organizations serving families of children receiving hospital care.",
+   "authorString": "Crocetto J, Stark M, Barcia C, Fanning E, Rivera-Marquez A, Franck LS, Ross AM, Lisanti AJ.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Social work in health care",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41528769",
+   "doi": "10.1097/phh.0000000000002279",
+   "pmcid": "PMC12998767",
+   "title": "A Systematized Review of Prioritization Methods Utilized in Community Health Needs Assessments Among Nonprofit Hospital Systems in the US.",
+   "authorString": "Blocker K, Baskam R, Adams GB.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Systematic Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of public health management and practice : JPHMP",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41499118",
+   "doi": "10.1001/jamanetworkopen.2025.51513",
+   "pmcid": "PMC12780923",
+   "title": "National Compliance With Community Input on Nonprofit Hospital Community Benefit Activities.",
+   "authorString": "Burns A, Kim B, Cronin C, He H, Santos T.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JAMA network open",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42466598",
+   "doi": "10.1177/17474930261472686",
+   "pmcid": null,
+   "title": "Recovery-focused community support to avoid readmissions and improve participation after stroke: A multicenter randomized controlled trial.",
+   "authorString": "Cadilhac DA, Cameron J, Kilkenny MF, Andrew NE, Brancatisano O, Cloud GC, Kneebone I, Thrift AG, Hackett M, Grimley R, Middleton S, Drummond A, Olaiya M, Thijs V, Ma H, Khanna R, Ghia D, Tastula K, Lannin NA.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "International journal of stroke : official journal of the International Stroke Society",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42413522",
+   "doi": "10.1016/s2215-0366(26)00165-3",
+   "pmcid": null,
+   "title": "Return on investment of enhanced primary youth mental health services in a large Canadian urban centre: a retrospective cohort study.",
+   "authorString": "Shah JL, Thanh NX, Surood S, Poudel S, Urichuk L, D'Andrea G, Latimer E, Andersson N, Boksa P, Joober R, Lal S, Iyer SN, Malla A, Jacobs P, ACCESS Open Minds.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The lancet. Psychiatry",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41331808",
+   "doi": "10.1186/s12913-025-13827-x",
+   "pmcid": "PMC12781300",
+   "title": "Patient demographics, diagnoses, and care needs in a Norwegian Community Virtual Ward versus Skilled Nursing Facility: a longitudinal comparative cohort study.",
+   "authorString": "Jones ES, Herholdt-Lomholdt SM, Norlyk A, Odeh F.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Comparative Study",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC health services research",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:44:03.341260+00:00"
+}

@@ -1,0 +1,126 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:artificial AND TITLE_ABS:intelligence AND TITLE_ABS:governance AND TITLE_ABS:oversight",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Aartificial+AND+TITLE_ABS%3Aintelligence+AND+TITLE_ABS%3Agovernance+AND+TITLE_ABS%3Aoversight&format=json&pageSize=6&resultType=core",
+ "total": 33,
+ "records": [
+  {
+   "pmid": "42906928",
+   "doi": "10.1071/ah26110",
+   "pmcid": null,
+   "title": "Governing artificial intelligence in Australian healthcare organisations - a qualitative study of staff perspectives.",
+   "authorString": "Freeman S, Wang A, Saraf S, Potts E, Magrabi F.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Australian health review : a publication of the Australian Hospital Association",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43001826",
+   "doi": "10.3928/19382359-20260826-05",
+   "pmcid": null,
+   "title": "Artificial Intelligence in Pediatric Hospital Medicine: Governance, Ethics, Education, Research, and the Future Workforce.",
+   "authorString": "Sahai S, Ball AL, Suresh S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Pediatric annals",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43105105",
+   "doi": "10.3389/fgene.2026.1996700",
+   "pmcid": "PMC13812653",
+   "title": "Governing genomic AI in the era of agentic systems.",
+   "authorString": "Qu HQ, Hakonarson H.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in genetics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43001824",
+   "doi": "10.3928/19382359-20260826-03",
+   "pmcid": null,
+   "title": "Artificial Intelligence in Pediatric Hospital Medicine: Foundations, Clinical Applications, and Emerging Case Uses.",
+   "authorString": "Sahai S, Ball AL, Suresh S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Pediatric annals",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42949827",
+   "doi": "10.1002/nop2.70939",
+   "pmcid": "PMC13716079",
+   "title": "Mental Health and Addiction Care Professionals' Views on Artificial Intelligence Integration in Oman: A Descriptive Qualitative Study.",
+   "authorString": "Al-Abri KR, Al Saadi AA, Al Rashdi AY, Al Nasseri JM, Al Mashaykhi AK, Al Maqbali AO, Alharrasi SS.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "methods-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Nursing open",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41669936",
+   "doi": "10.1097/aco.0000000000001615",
+   "pmcid": "PMC12931847",
+   "title": "Artificial intelligence in trauma care: applications, ethical challenges, and pathways toward responsible integration.",
+   "authorString": "Bignami EG, Berdini M, Bellini V.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Current opinion in anaesthesiology",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:21.173094+00:00"
+}

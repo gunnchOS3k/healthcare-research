@@ -1,0 +1,71 @@
+{
+ "utc": "2026-12-27T19:50:44.314056+00:00",
+ "lookup": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=42891126,42906928,42978333,42987178,42995698,43016812,43192180,43202030,43233514",
+ "records": {
+  "42891126": {
+   "title": "Greener Surgery, Greener Hospital: Organizational Strategies for Carbon Footprint Reduction in Anesthesia and Perioperative Departments.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "links": []
+  },
+  "42906928": {
+   "title": "Governing artificial intelligence in Australian healthcare organisations - a qualitative study of staff perspectives.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42978333": {
+   "title": "Artificial intelligence in occupational ergonomics: A bibliometric analysis.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42987178": {
+   "title": "Capturing Heterogeneous Patient Needs in Hospitals: A Machine Learning Approach to Predict Staffing Needs.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42995698": {
+   "title": "AI Scribe in Specialized Rehabilitation: Usability Study of Perceived Usability and Usefulness Among Physicians and Psychologists.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "43016812": {
+   "title": "An interoperable and reusable research environment for digital medicine.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "43192180": {
+   "title": "The Relationship Between Nurses' Exposure to Toxic Leadership Behaviors and Job Satisfaction, Burnout, and Turnover Intentions.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "43202030": {
+   "title": "Implementing Hospital-Level Digital Transformation: A Scoping Review Using the i-PARIHS Framework.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "links": []
+  },
+  "43233514": {
+   "title": "Impact of Electrode Size and Location on Electromyography and Myoelectric Control at the Wrist.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  }
+ }
+}

@@ -1,0 +1,7 @@
+measure,reference,published_pct,calculated_pct,min_pct,max_pct,compatible
+queue_2,measured,20.4,25.64103,25.48043,25.80185,0
+queue_2,predicted,20.4,20.40816,20.30630,20.50992,1
+queue_2,larger,20.4,20.40816,20.30630,20.50992,1
+stay,measured,51.55,51.55483,51.54378,51.56587,1
+stay,predicted,51.55,106.41892,106.37187,106.46598,0
+stay,larger,51.55,51.55483,51.54378,51.56587,1

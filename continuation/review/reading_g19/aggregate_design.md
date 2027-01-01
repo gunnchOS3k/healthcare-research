@@ -1,0 +1,7 @@
+# G19 • Secondary evidence check, v1
+
+1 January 2027 UTC. Specified separately after the private fixture run and seeing published summaries, before computing the following bounds. No changes to the locked fixture design.
+
+For [VoiceAlign](https://a11y.ist.psu.edu/downloads/IUI_2026__VoiceAlign.pdf#page=12), transcribe the two reported means and SDs of commands per correction task (4.92, 0.51 vs 3.67, 0.48) and command failure percentages (26.90, 5.48 vs 13.70, 5.05) from §6.3, Figure 7. The formative and summative studies used 16 and 12 participants (§§4 and 6). Use the displayed numbers only. Calculate the absolute difference in the native unit and the relative decrease against the first mean.
+
+Check compatibility with the printed independent-samples t statistics 6.56 and 6.526, conditional on equal-variance analysis with one summary observation per participant and the stated group sizes. Form conservative envelopes for the t statistic by allowing each of the two means and SDs to vary independently by ±0.005 in the units printed. Independently check all 16 corners. Flag non-overlap with the rounding interval of the published statistic. Intersecting intervals establish only rounding compatibility under those assumptions. They cannot establish the actual procedure, validate source data or imply a causal effect. No new test of significance, transfer to Gold/Blue actions, or merging of studies.

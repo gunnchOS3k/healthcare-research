@@ -1,0 +1,25 @@
+setting,saved_h,wait_h,shifted_B_h,transfers,longest_h
+block 0 trip 1 local,0,36,0,0,8
+block 0 trip 1 simultaneous,12,24,8,2,4
+block 0 trip 1 single,12,24,8,2,4
+block 0 trip 2 local,0,36,0,0,8
+block 0 trip 2 simultaneous,7,29,9,1,5
+block 0 trip 2 single,7,29,9,1,5
+block 0 trip 4 local,0,36,0,0,8
+block 0 trip 4 simultaneous,-6,42,15,1,6
+block 0 trip 4 single,-6,42,15,1,6
+block 0 trip 7 local,0,36,0,0,8
+block 0 trip 7 simultaneous,-4,40,7,1,7
+block 0 trip 7 single,-4,40,7,1,7
+block 4 trip 1 local,0,42,0,0,8
+block 4 trip 1 simultaneous,4,38,6,1,6
+block 4 trip 1 single,4,38,6,1,6
+block 4 trip 2 local,0,42,0,0,8
+block 4 trip 2 simultaneous,4,38,6,1,6
+block 4 trip 2 single,4,38,6,1,6
+block 4 trip 4 local,0,42,0,0,8
+block 4 trip 4 simultaneous,0,42,9,1,6
+block 4 trip 4 single,0,42,9,1,6
+block 4 trip 7 local,0,42,0,0,8
+block 4 trip 7 simultaneous,-2,44,5,1,7
+block 4 trip 7 single,-2,44,5,1,7

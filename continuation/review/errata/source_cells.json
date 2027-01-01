@@ -1,0 +1,24 @@
+{
+  "A02": {
+    "source": "PMC7340359 Results first paragraph and Table 1 column headers",
+    "weeks": 8, "interval_minutes": 10, "possible": 8064, "observed": 7948, "off": 5599,
+    "on": 2349, "observed_pct": 98.6, "diversion_pct": 30, "episodes": 37, "mean_hours": "11.7"
+  },
+  "G11": {
+    "source": "PMID 41713854 English Results and German Other abstract, volume and mass",
+    "english": {"litres": ["39.48", "-4.11", "<0.01"], "kilograms": ["15.44", "-2.59", "=0.01"]},
+    "german": {"kilograms": ["15.44", "-4.11", "<0.01"], "litres": ["39.48", "-2.59", "=0.01"]}
+  },
+  "G14": {
+    "source": "PMID 22854376 Abstract Results and PMC3509207 Table 4 last row, urinary then surgical",
+    "abstract_total": 6239, "abstract_high_millions": 68,
+    "urinary": {"events": 4006, "low_usd": 3000661, "high_usd": 3333178},
+    "surgical": {"events": 2233, "low_usd": 24755692, "high_usd": 65742026}
+  },
+  "G18": {
+    "source": "PMC13155890 Tables 1 to 3 and CMAJ E876. Counts from Table 3 HDR only",
+    "survey_jurisdictions": 13, "table_2": 6, "table_3_atlantic": 4, "table_3_territories": 3,
+    "NB_HDR": {"all_medications": "yes", "specialist": "no", "primary_care": "no"},
+    "all_medications_yes": 3, "all_medications_no": 2, "all_medications_dash": 2
+  }
+}

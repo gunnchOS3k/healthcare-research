@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HF-02 · Can timing change the decision?</title>
+<style>
+*{box-sizing:border-box}body{color:#123840;background:#f3f4ee;font:16px/1.48 system-ui,sans-serif;margin:0}main{max-width:1050px;margin:auto;padding:25px}a{color:#105b60}header,nav,.legend,.scale,.split{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{border-bottom:1px solid #98aaa5;padding-bottom:14px}header strong{letter-spacing:.12em;font-size:.78rem}h1,h2{font-family:Georgia,serif;line-height:1.14;font-weight:500;margin:16px 0 9px}h1{font-size:clamp(2rem,5vw,3.2rem)}p{max-width:80ch;margin:10px 0}form{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:24px 0}button,select{color:inherit;border:1px solid #88a39f;border-radius:.3rem;background:white;padding:10px;font-size:1rem;cursor:pointer}button{font-weight:600}select{width:100%;display:block;margin-top:5px}button:hover{background:#e7f6f1}label,small{font-size:.85rem;font-weight:600}section{background:white;padding:24px 28px;border-radius:.55rem;border-top:4px solid #1d6663}h2{margin-top:0;font-size:1.6rem}.scale{margin-top:18px;font-size:.8rem;color:#48616a}.legend{justify-content:start;font-size:.88rem}.legend i{display:inline-block;width:16px;height:12px;vertical-align:middle;margin-right:5px}.band{height:17px;background:#e8e9e3;position:relative;border-radius:4px;margin:9px 0 12px}.band span,.band b{display:block;position:absolute;height:100%}.certain{background:#237068}.partial{background:repeating-linear-gradient(125deg,#f3c894,#f3c894 4px,#c98436 4px,#c98436 6px)}.band b{height:29px;top:-6px;background:#142939;width:3px;transform:translateX(-1px)}.result{padding:12px 0 13px;border-bottom:1px solid #dae3e2}.num{font-weight:650;font-variant-numeric:tabular-nums}.details{font-size:.92rem;color:#38575d}.summary{padding:13px 0 0;font-size:1.05rem;max-width:none}details,nav{margin:20px 0}summary{cursor:pointer;color:#16565c}button:focus-visible,select:focus-visible{outline:3px solid #bf7319;outline-offset:2px}@media(max-width:760px){form{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:15px}section{padding:16px}.split{gap:5px}.legend{gap:7px}}@media print{button,nav,header{display:none}body{background:white}section{border:0;padding:10px}main{padding:0}}
+</style>
+<main><header><strong>HF-02 &nbsp; / &nbsp; FICTIONAL CONTRACT</strong><a href="../../labs/index.html#HF-02">Study room</a></header>
+<h1>Can timing change the decision?</h1>
+<p>Compare the same three-year scheduling offer when payroll opportunities expire at different times. Conversion is the share of released hours that could reduce pay before applying the overtime ceiling.</p>
+<form id="choices"></form>
+<section><div class="split"><h2>Conversion needed to break even</h2><button id="reset">Reset example</button></div>
+<div class="legend"><span><i style="background:#e8e9e3"></i>No calendars</span><span><i class="partial"></i>Some calendars</span><span><i class="certain"></i>All calendars</span><span>┃ Selected conversion</span></div>
+<div class="scale"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+<div id="out" aria-live="polite"></div>
+<p class="summary" id="summary"></p></section>
+<details><summary>How to read the bars and cash values</summary>
+<p>Each bar shows which conversion rates can recover the offer cost. The first boundary is the easiest calendar. The second is the most demanding. A threshold gives zero net value at the exact crossing. Counts below each bar require strictly positive value. Displayed percentages are rounded.</p>
+<p>Four months have four times as much paid overtime as each remaining month. We test all 495 placements of those months, repeated annually. They are possible arrangements, with no assigned probabilities. The annual benchmark can even use overtime from before launch. It is a relaxed upper limit. Check the actual payroll rules separately.</p>
+<p>Net present value includes setup, training and fees. All example costs fit the fictional purchase and operating limits. The annual operating limit has no first-year slack. A result here does not establish purchasing authority or actual savings.</p></details>
+<nav><a href="results/comparisons.csv" download>Download 432 comparisons</a><a href="results/thresholds.csv" download>Exact thresholds</a><a href="learn.md">Rebuild by hand</a><a href="README.md">Evidence and limits</a></nav></main>
+<script>
+const data=/*DATA*/,get=k=>document.getElementById(k);
+const inputs=['uptake','delay_months','downtime','paid_pool_h','conversion'],labels=['Uptake','Launch delay','Downtime','Overtime hours / yr','Conversion'],defaults=['0.80','12','0.00','1000','0.55'];
+const perc=v=>Math.round(100*Number(v))+'%',money=v=>Number(v).toLocaleString('en-US',{style:'currency',currency:'USD'}),endpoint=v=>v==='unreachable'?'unreachable':(100*Number(v)).toFixed(2)+'%';
+function el(tag,parent,txt,cls){const b=document.createElement(tag);if(cls)b.className=cls;if(txt!==undefined)b.textContent=txt;parent.append(b);return b}
+inputs.forEach((field,i)=>{
+ const label=el('label',get('choices'),labels[i]),control=el('select',label);control.id=field;
+ for(let v of new Set(data.map(r=>r[field])))el('option',control,i===1?v+' mo':i===3?Number(v).toLocaleString('en-US'):perc(v)).value=v;
+ control.onchange=draw;
+})
+function draw(){
+ const rows=data.filter(r=>inputs.every(k=>r[k]===get(k).value))
+ const out=get('out');out.replaceChildren();
+ if(rows.length!==3){get('summary').textContent='Select all five inputs. No estimate is available.';return}
+ for(const r of rows){
+  const block=el('div',out,undefined,'result');block.dataset.rule=r.window;
+  const title=el('div',block,undefined,'split');el('strong',title,({annual:'Annual pool',quarter:'Quarterly expiry',month:'Monthly expiry'})[r.window])
+  const prices=money(r.lowest_usd)+(r.lowest_usd===r.highest_usd?'':' to '+money(r.highest_usd));el('span',title,prices,'num')
+  const track=el('div',block,undefined,'band');track.setAttribute('aria-hidden','true')
+  const x=v=>v==='unreachable'?100:100*Number(v),a=x(r.any_threshold),b=x(r.every_threshold)
+  for(const [cls,left,right] of [['partial',a,b],['certain',b,100]]){
+   const seg=el('span',track,undefined,cls);seg.style.left=left+'%';seg.style.width=(right-left)+'%'
+  }
+  el('b',track).style.left=x(r.conversion)+'%';
+  const detail=el('div',block,undefined,'details')
+  const intro=r.any_threshold===r.every_threshold?(r.any_threshold==='unreachable'?'Break-even unreachable':'Break-even at '+endpoint(r.any_threshold)):('Easiest '+endpoint(r.any_threshold)+' · hardest '+endpoint(r.every_threshold))
+  el('span',detail,intro);el('span',detail,' · '+r.positive_calendars+' of 495 positive','count')
+ }
+ let a=rows[0],b=rows[2];get('summary').textContent=(a.decision_coverage==='none'?'Even annual pooling gives no positive case.':b.decision_coverage==='all'?'All tested calendars remain positive even with monthly expiry.':'Annual pooling alone cannot establish a positive return under monthly expiry.')+' Evaluate the same offer at '+perc(a.conversion)+' conversion before changing any other input.'
+}
+function reset(){inputs.forEach((k,i)=>get(k).value=defaults[i]);draw()}
+get('reset').onclick=reset;get('choices').onsubmit=e=>e.preventDefault();reset()
+</script></html>

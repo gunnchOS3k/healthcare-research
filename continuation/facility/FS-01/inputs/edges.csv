@@ -1,0 +1,11 @@
+from,to,type,North,East
+A,B,corridor,20,40
+B,C,corridor,30,15
+C,D,corridor,40,20
+E,F,corridor,30,30
+F,G,corridor,25,15
+G,H,corridor,30,25
+A,E,corridor,30,55
+B,F,bridge,15,20
+C,G,stairs,10,5
+D,H,connector,40,20

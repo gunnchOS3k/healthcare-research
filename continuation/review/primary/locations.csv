@@ -1,0 +1,982 @@
+candidate,file,line,label,address
+A01,review/reading_a01/README.md,9,Tan conference article,https://journals.sagepub.com/doi/10.3233/SHTI260965
+A01,review/reading_a01/routes.md,7,society's scope,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+A01,review/reading_a01/routes.md,7,Journal instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+A01,review/reading_a01/routes.md,7,journal details,https://www.tandfonline.com/journals/thss20/about-this-journal
+A01,review/reading_a01/routes.md,9,Taylor & Francis AI policy,https://taylorandfrancis.com/our-policies/ai-policy/
+A01,review/reading_a01/routes.md,9,use-case table,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+A01,review/reading_a01/routes.md,9,Co-author criteria,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+A01,review/reading_a01/routes.md,13,"Ethical publishing, AI tools and disclosures",https://journals.plos.org/plosone/s/ethical-publishing-practice
+A01,review/reading_a01/routes.md,13,Authorship,https://journals.plos.org/plosone/s/authorship
+A01,review/reading_a01/routes.md,13,contribution requirements,https://journals.plos.org/plosone/s/submission-guidelines
+A01,review/reading_a01/routes.md,13,criteria,https://journals.plos.org/plosone/s/criteria-for-publication
+A01,review/reading_a01/sources.md,7,PMID 42460593,https://pubmed.ncbi.nlm.nih.gov/42460593/
+A01,review/reading_a01/sources.md,7,"publisher HTML, DOI 10.3233/SHTI260965",https://journals.sagepub.com/doi/10.3233/SHTI260965
+A01,review/reading_a01/sources.md,7,"proceedings PDF, printed p. 58",https://journals.sagepub.com/doi/pdf/10.3233/SHTI339#page=68
+A01,review/reading_a01/sources.md,7,CC BY-NC 4.0,https://creativecommons.org/licenses/by-nc/4.0/
+A01,review/reading_a01/sources.md,18,PMID 36377221,https://pubmed.ncbi.nlm.nih.gov/36377221/
+A01,review/reading_a01/sources.md,18,Wiley DOI 10.1111/1742-6723.14135,https://onlinelibrary.wiley.com/doi/10.1111/1742-6723.14135
+A01,review/reading_a01/sources.md,18,Griffith repository PDF,https://research-repository.griffith.edu.au/server/api/core/bitstreams/37ea5d96-e40a-4138-9019-77104f413c9c/content#page=5
+A01,review/reading_a01/sources.md,24,PMID 34095533,https://pubmed.ncbi.nlm.nih.gov/34095533/
+A01,review/reading_a01/sources.md,24,"journal HTML, DOI 10.23889/ijpds.v4i1.1104",https://ijpds.org/article/view/1104
+A01,review/reading_a01/sources.md,24,journal PDF pp. 6–7,https://ijpds.org/article/download/1104/2906#page=7
+A01,review/reading_a01/sources.md,24,indexed PMC PDF cover,https://pmc.ncbi.nlm.nih.gov/articles/PMC8142959/pdf/#page=1
+A01,review/reading_a01/sources.md,24,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+A01,review/reading_a01/sources.md,33,PMID 42069545,https://pubmed.ncbi.nlm.nih.gov/42069545/
+A01,review/reading_a01/sources.md,33,PMID 42390681,https://pubmed.ncbi.nlm.nih.gov/42390681/
+A02,review/reading_a02/README.md,32,Hoot and colleagues,https://pubmed.ncbi.nlm.nih.gov/18387699/
+A02,review/reading_a02/README.md,32,multicenter study,https://pubmed.ncbi.nlm.nih.gov/19716629/
+A02,review/reading_a02/README.md,32,Gokalp study,https://purehost.bath.ac.uk/ws/portalfiles/portal/227014119/Gokalp_IJIETAP_Proofread_combined_clean.pdf
+A02,review/reading_a02/sources.md,3,Taylor & Francis AI policy,https://taylorandfrancis.com/our-policies/ai-policy/
+A02,review/reading_a02/sources.md,3,authorship requirements,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+A02,review/reading_a02/sources.md,3,Journal of Simulation instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=tjsm20&page=instructions
+A02,review/reading_a02/sources.md,3,Health Systems instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+A02,review/reading_a02/sources.md,7,peer-reviewed author version at Bath,https://purehost.bath.ac.uk/ws/portalfiles/portal/227014119/Gokalp_IJIETAP_Proofread_combined_clean.pdf
+A02,review/reading_a02/sources.md,7,published identifier,https://doi.org/10.23055/ijietap.2021.28.1.6365
+A02,review/reading_a02/sources.md,16,PMID 18387699,https://pubmed.ncbi.nlm.nih.gov/18387699/
+A02,review/reading_a02/sources.md,16,DOI,https://doi.org/10.1016/j.annemergmed.2007.12.011
+A02,review/reading_a02/sources.md,16,PMC page,https://pmc.ncbi.nlm.nih.gov/articles/PMC7252622/
+A02,review/reading_a02/sources.md,17,PMID 19716629,https://pubmed.ncbi.nlm.nih.gov/19716629/
+A02,review/reading_a02/sources.md,17,DOI,https://doi.org/10.1016/j.annemergmed.2009.06.006
+A02,review/reading_a02/sources.md,17,PMC record,https://pmc.ncbi.nlm.nih.gov/articles/PMC2800127/
+A02,review/reading_a02/sources.md,33,prospective evaluation,https://pubmed.ncbi.nlm.nih.gov/19261948/
+A02,review/reading_a02/sources.md,33,flexible partition model,https://pmc.ncbi.nlm.nih.gov/articles/PMC4252573/
+A02,review/reading_a02/sources.md,33,shift optimization study,https://pubmed.ncbi.nlm.nih.gov/25270574/
+A03,review/reading_a03/design.md,7,"Boresta et al., Appendix A Table 8",https://link.springer.com/content/pdf/10.1007/s10729-024-09678-3.pdf
+A03,review/reading_a03/routes.md,5,Society scope and author information,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+A03,review/reading_a03/routes.md,5,title instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+A03,review/reading_a03/routes.md,5,journal details,https://www.tandfonline.com/journals/thss20/about-this-journal
+A03,review/reading_a03/routes.md,7,Taylor & Francis policy,https://taylorandfrancis.com/our-policies/ai-policy/
+A03,review/reading_a03/routes.md,7,author guidance,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+A03,review/reading_a03/routes.md,7,Authorship criteria,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+A03,review/reading_a03/routes.md,9,Submission guidance,https://journals.sagepub.com/author-instructions/mpp
+A03,review/reading_a03/routes.md,9,Society journal policies,https://www.journals.smdm.org/journal-policies/
+A03,review/reading_a03/routes.md,9,Sage AI rules,https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
+A03,review/reading_a03/routes.md,11,Both journals' authorship and AI section,https://www.journals.smdm.org/manuscript-types/
+A03,review/reading_a03/routes.md,11,Sage authorship criteria,https://www.sagepub.com/journals/publication-ethics-policies/authorship-guidelines
+A03,review/reading_a03/routes.md,11,submission mechanics,https://www.journals.smdm.org/manuscript-submission/
+A03,review/reading_a03/sources.md,7,Publisher full text,https://link.springer.com/content/pdf/10.1007/s10729-024-09678-3.pdf
+A03,review/reading_a03/sources.md,7,DOI 10.1007/s10729-024-09678-3,https://doi.org/10.1007/s10729-024-09678-3
+A03,review/reading_a03/sources.md,7,PMID 38856785,https://pubmed.ncbi.nlm.nih.gov/38856785/
+A03,review/reading_a03/sources.md,9,Appendix A Table 8,https://link.springer.com/content/pdf/10.1007/s10729-024-09678-3.pdf#page=18
+A03,review/reading_a03/sources.md,12,PubMed record 26335775,https://pubmed.ncbi.nlm.nih.gov/26335775/
+A03,review/reading_a03/sources.md,12,PMC access,https://pmc.ncbi.nlm.nih.gov/articles/PMC4623849/
+A03,review/reading_a03/sources.md,14,"Author preprint, arXiv 1909.09875 v2, 9 August 2022",https://arxiv.org/abs/1909.09875v2
+A03,review/reading_a03/sources.md,14,"full text §2, p. 6",https://arxiv.org/pdf/1909.09875#page=6
+A03,review/reading_a03/sources.md,20,MDM Policy & Practice article types,https://www.journals.smdm.org/manuscript-types/
+A03,review/reading_a03/sources.md,20,November 2026 society AI section,https://www.journals.smdm.org/journal-policies/
+A04,review/reading_a04/routes.md,5,journal's instructions,https://onlinelibrary.wiley.com/page/journal/14756773/homepage/author-guidelines
+A04,review/reading_a04/routes.md,5,Wiley publishing ethics,https://authors.wiley.com/ethics-guidelines/index.html
+A04,review/reading_a04/routes.md,7,publisher title record,https://www.wolterskluwer.com/en/solutions/ovid/journal-of-healthcare-management-14035
+A04,review/reading_a04/routes.md,7,instructions,https://journals.lww.com/jhmonline/pages/informationforauthors.aspx
+A04,review/reading_a04/routes.md,7,journal homepage,https://journals.lww.com/jhmonline/pages/default.aspx
+A04,review/reading_a04/routes.md,7,society page,https://www.ache.org/learning-center/publications/journals/journal-of-healthcare-management
+A04,review/reading_a04/routes.md,7,Lippincott publisher ethics,https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing
+A04,review/reading_a04/sources.md,7,PubMed 43192180,https://pubmed.ncbi.nlm.nih.gov/43192180/
+A04,review/reading_a04/sources.md,7,DOI 10.1097/NNA.0000000000001808,https://doi.org/10.1097/NNA.0000000000001808
+A04,review/reading_a04/sources.md,9,PubMed 40902096,https://pubmed.ncbi.nlm.nih.gov/40902096/
+A04,review/reading_a04/sources.md,9,PMC12533773,https://pmc.ncbi.nlm.nih.gov/articles/PMC12533773/
+A04,review/reading_a04/sources.md,9,DOI 10.1097/JHM-D-24-00166,https://doi.org/10.1097/JHM-D-24-00166
+A04,review/reading_a04/sources.md,9,Table 1 on PDF page 8,https://pmc.ncbi.nlm.nih.gov/articles/PMC12533773/pdf/#page=8
+A04,review/reading_a04/sources.md,9,author's earlier listing,https://freeman.scholars.harvard.edu/publication/whos-not-talking-nonresponse-bias-healthcare-employee-surveys-journal-healthcare
+A04,review/reading_a04/sources.md,15,PubMed 10621015,https://pubmed.ncbi.nlm.nih.gov/10621015/
+A04,review/reading_a04/sources.md,17,"US Bureau of Labor Statistics, JOLTS definitions, Separations",https://www.bls.gov/jlt/jltdef.htm
+A04,review/reading_a04/sources.md,19,archived 7 January 2026 release,https://www.bls.gov/news.release/archives/jolts_01072026.htm
+A04,review/reading_a04/sources.md,23,Kim and Bae,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472764/
+A04,review/reading_a04/sources.md,23,New nurse coaching,https://pubmed.ncbi.nlm.nih.gov/43165724/
+A04,review/reading_a04/sources.md,23,Wage discrepancy,https://pubmed.ncbi.nlm.nih.gov/42978658/
+A04,review/reading_a04/sources.md,23,organizational environment,https://pubmed.ncbi.nlm.nih.gov/42867114/
+A04,review/reading_a04/sources.md,23,emergency resignation intention,https://pubmed.ncbi.nlm.nih.gov/42337982/
+A05,review/reading_a05/design.md,16,Modi et al.,https://medinform.jmir.org/2024/1/e52524/
+A05,review/reading_a05/design.md,17,Sheffield case,https://www.sheffieldpartnership.nhs.uk/sites/default/files/2021-12/02%20EO%20Public%20BOD%20Dec%202021%20-%20Electronic%20Patient%20Record%20-%20FBC.pdf
+A05,review/reading_a05/design.md,18,Sheffield financial report,https://www.sheffieldpartnership.nhs.uk/sites/default/files/2026-05/13%20Public%20BoD%20May%202026%20Financial%20Performance%20Report.pdf
+A05,review/reading_a05/learn.md,10,public board presentation,https://www.sheffieldpartnership.nhs.uk/sites/default/files/2021-12/02%20EO%20Public%20BOD%20Dec%202021%20-%20Electronic%20Patient%20Record%20-%20FBC.pdf#page=4
+A05,review/reading_a05/routes.md,7,SMDM policies,https://www.journals.smdm.org/journal-policies/
+A05,review/reading_a05/routes.md,8,Title and authorship rules,https://www.journals.smdm.org/manuscript-types/
+A05,review/reading_a05/routes.md,8,Submission endpoint,https://www.journals.smdm.org/manuscript-submission/
+A05,review/reading_a05/routes.md,9,Sage AI policy,https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
+A05,review/reading_a05/routes.md,9,authorship guidelines,https://www.sagepub.com/journals/publication-ethics-policies/authorship-guidelines
+A05,review/reading_a05/routes.md,15,Wolters Kluwer title record,https://www.wolterskluwer.com/solutions/ovid/journal-of-healthcare-management-14035
+A05,review/reading_a05/routes.md,15,title instructions,https://journals.lww.com/jhmonline/pages/informationforauthors.aspx
+A05,review/reading_a05/routes.md,17,Lippincott ethics guidance,https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing
+A05,review/reading_a05/sources.md,7,Publisher HTML,https://medinform.jmir.org/2024/1/e52524/
+A05,review/reading_a05/sources.md,7,publisher PDF,https://medinform.jmir.org/2024/1/e52524/PDF
+A05,review/reading_a05/sources.md,7,PMID 38265848,https://pubmed.ncbi.nlm.nih.gov/38265848/
+A05,review/reading_a05/sources.md,17,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+A05,review/reading_a05/sources.md,21,"EPR business case summary, 22 December 2021",https://www.sheffieldpartnership.nhs.uk/sites/default/files/2021-12/02%20EO%20Public%20BOD%20Dec%202021%20-%20Electronic%20Patient%20Record%20-%20FBC.pdf
+A05,review/reading_a05/sources.md,23,PDF pp. 3–5,https://www.sheffieldpartnership.nhs.uk/sites/default/files/2021-12/02%20EO%20Public%20BOD%20Dec%202021%20-%20Electronic%20Patient%20Record%20-%20FBC.pdf#page=4
+A05,review/reading_a05/sources.md,25,PDF p. 8,https://www.sheffieldpartnership.nhs.uk/sites/default/files/2021-12/02%20EO%20Public%20BOD%20Dec%202021%20-%20Electronic%20Patient%20Record%20-%20FBC.pdf#page=8
+A05,review/reading_a05/sources.md,26,PDF p. 7,https://www.sheffieldpartnership.nhs.uk/sites/default/files/2021-12/02%20EO%20Public%20BOD%20Dec%202021%20-%20Electronic%20Patient%20Record%20-%20FBC.pdf#page=7
+A05,review/reading_a05/sources.md,30,"Unconfirmed board minutes, 22 December 2021",https://www.sheffieldpartnership.nhs.uk/sites/default/files/2022-01/3%20-%20Public%20BOD%2026%2001%202022%20-%20Minutes%20Public%20EO%20BoD%2022%2012%202021.pdf#page=2
+A05,review/reading_a05/sources.md,31,"Transformation portfolio report, 26 July 2023",https://www.sheffieldpartnership.nhs.uk/sites/default/files/2023-07/12%20Public%20BoD%20July%202023%20-%20Transformation%20Portfolio%20Report.pdf#page=2
+A05,review/reading_a05/sources.md,32,"Rio programme report, May 2025",https://www.sheffieldpartnership.nhs.uk/sites/default/files/2025-05/14b%20Public%20Board%20of%20Directors%20Rio%20programme%20update.pdf
+A05,review/reading_a05/sources.md,33,May 2026 financial performance report,https://www.sheffieldpartnership.nhs.uk/sites/default/files/2026-05/13%20Public%20BoD%20May%202026%20Financial%20Performance%20Report.pdf#page=21
+A06,review/reading_a06/routes.md,7,Publisher title record,https://www.wolterskluwer.com/en/solutions/ovid/journal-of-healthcare-management-14035
+A06,review/reading_a06/routes.md,7,journal instructions,https://journals.lww.com/jhmonline/pages/informationforauthors.aspx
+A06,review/reading_a06/routes.md,7,society page,https://www.ache.org/learning-center/publications/journals/journal-of-healthcare-management
+A06,review/reading_a06/routes.md,9,Lippincott publishing ethics,https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing
+A06,review/reading_a06/routes.md,13,OR Society scope,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+A06,review/reading_a06/routes.md,13,title record,https://www.tandfonline.com/action/journalInformation?journalCode=thss20&show=instructions
+A06,review/reading_a06/routes.md,13,instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+A06,review/reading_a06/routes.md,15,Taylor & Francis AI policy,https://taylorandfrancis.com/our-policies/ai-policy/
+A06,review/reading_a06/routes.md,15,permitted uses,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+A06,review/reading_a06/routes.md,15,Authorship rules,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+A06,review/reading_a06/sources.md,7,DOI 10.2147/JHL.S656141,https://doi.org/10.2147/JHL.S656141
+A06,review/reading_a06/sources.md,7,PubMed 43202030,https://pubmed.ncbi.nlm.nih.gov/43202030/
+A06,review/reading_a06/sources.md,7,PMC13876231 PDF,https://pmc.ncbi.nlm.nih.gov/articles/PMC13876231/pdf/
+A06,review/reading_a06/sources.md,7,CC BY-NC 4.0,https://creativecommons.org/licenses/by-nc/4.0/
+A06,review/reading_a06/sources.md,15,Publisher and full article,https://link.springer.com/article/10.1007/s10916-026-02438-6
+A06,review/reading_a06/sources.md,15,PubMed 42474575,https://pubmed.ncbi.nlm.nih.gov/42474575/
+A06,review/reading_a06/sources.md,15,PMC13385418,https://pmc.ncbi.nlm.nih.gov/articles/PMC13385418/
+A06,review/reading_a06/sources.md,15,CC BY-NC-ND 4.0,https://creativecommons.org/licenses/by-nc-nd/4.0/
+A06,review/reading_a06/sources.md,21,DOI,https://doi.org/10.1186/s12911-015-0154-6
+A06,review/reading_a06/sources.md,21,PubMed 25889076,https://pubmed.ncbi.nlm.nih.gov/25889076/
+A06,review/reading_a06/sources.md,21,PMC4407776 PDF,https://pmc.ncbi.nlm.nih.gov/articles/PMC4407776/pdf/
+A06,review/reading_a06/sources.md,21,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+A06,review/reading_a06/sources.md,27,DOI,https://doi.org/10.1186/s12911-016-0406-0
+A06,review/reading_a06/sources.md,27,PubMed 28061781,https://pubmed.ncbi.nlm.nih.gov/28061781/
+A06,review/reading_a06/sources.md,27,full PMC5219748,https://pmc.ncbi.nlm.nih.gov/articles/PMC5219748/
+A06,review/reading_a06/sources.md,27,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+A06,review/reading_a06/sources.md,33,42756091,https://pubmed.ncbi.nlm.nih.gov/42756091/
+A06,review/reading_a06/sources.md,33,42464248,https://pubmed.ncbi.nlm.nih.gov/42464248/
+A06,review/reading_a06/sources.md,33,41437349,https://pubmed.ncbi.nlm.nih.gov/41437349/
+A06,review/reading_a06/sources.md,33,42617200,https://pubmed.ncbi.nlm.nih.gov/42617200/
+A07,review/reading_a07/routes.md,5,current AUPHA journal page,https://www.aupha.org/journal-of-health-administration-education/
+A07,review/reading_a07/routes.md,5,publishing page,https://network.aupha.org/auphamainbs3/publications/journalofhealthadministrationeducation/publishingguidelines
+A07,review/reading_a07/routes.md,7,Journal of Healthcare Management instructions,https://journals.lww.com/jhmonline/pages/informationforauthors.aspx
+A07,review/reading_a07/routes.md,7,Lippincott author ethics,https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing
+A07,review/reading_a07/routes.md,9,PLOS ONE author criteria,https://journals.plos.org/plosone/s/authorship
+A07,review/reading_a07/routes.md,9,Ethical publishing guidance,https://journals.plos.org/plosone/s/ethical-publishing-practice
+A07,review/reading_a07/sources.md,5,Published nontechnical skills umbrella review,https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1791714/full
+A07,review/reading_a07/sources.md,6,Management team simulation,https://pmc.ncbi.nlm.nih.gov/articles/PMC8936880/
+A07,review/reading_a07/sources.md,7,Patient flow simulator,https://pmc.ncbi.nlm.nih.gov/articles/PMC6312944/
+B01,review/reading_b01/routes.md,5,journal instructions,https://academic.oup.com/jamiaopen/pages/General_Instructions
+B01,review/reading_b01/routes.md,7,Oxford policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+B01,review/reading_b01/routes.md,9,Title scope,https://formative.jmir.org/about-journal/focus-and-scope
+B01,review/reading_b01/routes.md,9,Author instructions,https://formative.jmir.org/author-information/instructions-for-authors
+B01,review/reading_b01/routes.md,9,publisher authorship rules,https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria
+B01,review/reading_b01/routes.md,11,JMIR AI policy,https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
+B01,review/reading_b01/sources.md,7,Publisher article,https://www.mdpi.com/2077-0383/15/8/3009
+B01,review/reading_b01/sources.md,7,PMID 42074830,https://pubmed.ncbi.nlm.nih.gov/42074830/
+B01,review/reading_b01/sources.md,13,"Publisher article, DOI 10.1186/1479-5868-11-34",https://link.springer.com/article/10.1186/1479-5868-11-34
+B01,review/reading_b01/sources.md,13,PMID 24612726,https://pubmed.ncbi.nlm.nih.gov/24612726/
+B01,review/reading_b01/sources.md,26,A second PLOS study,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0316176
+B02,review/reading_b02/routes.md,7,General Instructions,https://academic.oup.com/jamiaopen/pages/General_Instructions
+B02,review/reading_b02/routes.md,8,Author AI policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+B02,review/reading_b02/routes.md,9,Scope,https://medinform.jmir.org/about-journal/focus-and-scope
+B02,review/reading_b02/routes.md,9,instructions,https://medinform.jmir.org/author-information/instructions-for-authors
+B02,review/reading_b02/routes.md,9,Authorship criteria,https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria
+B02,review/reading_b02/routes.md,10,AI policy,https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
+B02,review/reading_b02/routes.md,10,editorial,https://www.jmir.org/2023/1/e51584
+B02,review/reading_b02/sources.md,9,Publisher full text,https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1943167/full
+B02,review/reading_b02/sources.md,9,PMID 43016812,https://pubmed.ncbi.nlm.nih.gov/43016812/
+B02,review/reading_b02/sources.md,10,Publisher full text,https://medinform.jmir.org/2025/1/e68171
+B02,review/reading_b02/sources.md,10,PMID 40737605,https://pubmed.ncbi.nlm.nih.gov/40737605/
+B02,review/reading_b02/sources.md,11,Publisher full text,https://doi.org/10.1093/jamiaopen/ooae032
+B02,review/reading_b02/sources.md,11,PMID 38660616,https://pubmed.ncbi.nlm.nih.gov/38660616/
+B02,review/reading_b02/sources.md,17,Resource §2.26.3.7,https://hl7.org/fhir/R4/resource.html#Meta
+B02,review/reading_b02/sources.md,17,References,https://hl7.org/fhir/R4/references.html
+B02,review/reading_b02/sources.md,18,Provenance,https://hl7.org/fhir/R4/provenance.html
+B02,review/reading_b02/sources.md,19,Observation,https://hl7.org/fhir/R4/observation.html
+B02,review/reading_b02/sources.md,23,D4L Collect,https://pubmed.ncbi.nlm.nih.gov/43152808/
+B02,review/reading_b02/sources.md,23,federated learning,https://pubmed.ncbi.nlm.nih.gov/40567682/
+B02,review/reading_b02/sources.md,23,a triage platform,https://pubmed.ncbi.nlm.nih.gov/41018348/
+B02,review/reading_b02/sources.md,23,ontology integration,https://pubmed.ncbi.nlm.nih.gov/31013678/
+B02,review/reading_b02/sources.md,25,PMID 39904102,https://pubmed.ncbi.nlm.nih.gov/39904102/
+B02,review/reading_b02/sources.md,25,PMID 42923490,https://pubmed.ncbi.nlm.nih.gov/42923490/
+B02,review/reading_b02/sources.md,25,PMID 42752471,https://pubmed.ncbi.nlm.nih.gov/42752471/
+B02,review/reading_b02/sources.md,25,"Garza et al., PMID 39176635",https://pubmed.ncbi.nlm.nih.gov/39176635/
+B03,review/reading_b03/design.md,7,Mobley et al.,https://mhealth.jmir.org/2026/1/e81123
+B03,review/reading_b03/routes.md,7,journal instructions,https://academic.oup.com/jamiaopen/pages/General_Instructions
+B03,review/reading_b03/routes.md,7,ICMJE condition,https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+B03,review/reading_b03/routes.md,9,OUP AI policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+B03,review/reading_b03/routes.md,13,Ethical publishing practice,https://journals.plos.org/plosone/s/ethical-publishing-practice
+B03,review/reading_b03/routes.md,13,Authorship,https://journals.plos.org/plosone/s/authorship
+B03,review/reading_b03/routes.md,13,Publication criteria,https://journals.plos.org/plosone/s/criteria-for-publication
+B03,review/reading_b03/routes.md,13,submission checklist,https://journals.plos.org/plosone/s/submission-guidelines
+B03,review/reading_b03/sources.md,7,Determining a Likely Mechanism of Missingness in Repeated Measures Sleep Data From Wearable Fitness Trackers: Longitudinal Analysis,https://mhealth.jmir.org/2026/1/e81123
+B03,review/reading_b03/sources.md,7,DOI 10.2196/81123,https://doi.org/10.2196/81123
+B03,review/reading_b03/sources.md,7,PMID 41915671,https://pubmed.ncbi.nlm.nih.gov/41915671/
+B03,review/reading_b03/sources.md,7,PMC13037767,https://pmc.ncbi.nlm.nih.gov/articles/PMC13037767/
+B03,review/reading_b03/sources.md,7,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+B03,review/reading_b03/sources.md,19,Simulation of data degradation in continuous activity and heart-rate monitoring,https://cardio.jmir.org/2023/1/e40524
+B03,review/reading_b03/sources.md,19,DOI 10.2196/40524,https://doi.org/10.2196/40524
+B03,review/reading_b03/sources.md,19,PMID 37133921,https://pubmed.ncbi.nlm.nih.gov/37133921/
+B03,review/reading_b03/sources.md,19,PMC10193221,https://pmc.ncbi.nlm.nih.gov/articles/PMC10193221/
+B03,review/reading_b03/sources.md,19,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+B03,review/reading_b03/sources.md,23,Smartwatch missing-data study,https://formative.jmir.org/2025/1/e53645
+B03,review/reading_b03/sources.md,23,DOI 10.2196/53645,https://doi.org/10.2196/53645
+B03,review/reading_b03/sources.md,23,PMID 39993288,https://pubmed.ncbi.nlm.nih.gov/39993288/
+B03,review/reading_b03/sources.md,23,PMC11894354,https://pmc.ncbi.nlm.nih.gov/articles/PMC11894354/
+B03,review/reading_b03/sources.md,23,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+B03,review/reading_b03/sources.md,29,41644756,https://pubmed.ncbi.nlm.nih.gov/41644756/
+B03,review/reading_b03/sources.md,29,42702296,https://pubmed.ncbi.nlm.nih.gov/42702296/
+B03,review/reading_b03/sources.md,29,42882326,https://pubmed.ncbi.nlm.nih.gov/42882326/
+B03,review/reading_b03/sources.md,29,39037970,https://pubmed.ncbi.nlm.nih.gov/39037970/
+B03,review/reading_b03/sources.md,31,accelerometry nonwear simulation,https://pmc.ncbi.nlm.nih.gov/articles/PMC11501082/
+B04,review/reading_b04/routes.md,5,journal instructions,https://academic.oup.com/jamiaopen/pages/General_Instructions
+B04,review/reading_b04/routes.md,5,Oxford University Press,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+B04,review/reading_b04/routes.md,7,Scope,https://medinform.jmir.org/about-journal/focus-and-scope
+B04,review/reading_b04/routes.md,7,instructions,https://medinform.jmir.org/author-information/instructions-for-authors
+B04,review/reading_b04/routes.md,7,Authorship,https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria
+B04,review/reading_b04/routes.md,7,AI policy,https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
+B04,review/reading_b04/sources.md,7,Publisher,https://doi.org/10.1071/AH26110
+B04,review/reading_b04/sources.md,7,PubMed 42906928,https://pubmed.ncbi.nlm.nih.gov/42906928/
+B04,review/reading_b04/sources.md,23,"Publisher full text, 19 October 2026",https://metascience.jmir.org/2026/1/e105947/
+B04,review/reading_b04/sources.md,23,DOI 10.2196/105947,https://doi.org/10.2196/105947
+B04,review/reading_b04/sources.md,23,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+B04,review/reading_b04/sources.md,31,Publisher full text,https://ai.jmir.org/2026/1/e94568
+B04,review/reading_b04/sources.md,31,PubMed 43170784,https://pubmed.ncbi.nlm.nih.gov/43170784/
+B04,review/reading_b04/sources.md,31,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+B04,review/reading_b04/sources.md,35,pediatric governance,https://pubmed.ncbi.nlm.nih.gov/43001826/
+B04,review/reading_b04/sources.md,35,genomics,https://pubmed.ncbi.nlm.nih.gov/43105105/
+B04,review/reading_b04/sources.md,35,pediatric applications,https://pubmed.ncbi.nlm.nih.gov/43001824/
+B04,review/reading_b04/sources.md,35,professional attitudes,https://pubmed.ncbi.nlm.nih.gov/42949827/
+B04,review/reading_b04/sources.md,35,trauma care,https://pubmed.ncbi.nlm.nih.gov/41669936/
+B05,review/reading_b05/routes.md,7,JAMIA Open general instructions,https://academic.oup.com/jamiaopen/pages/General_Instructions
+B05,review/reading_b05/routes.md,8,Oxford AI disclosure policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+B05,review/reading_b05/routes.md,9,"Health Systems, OR Society",https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+B05,review/reading_b05/routes.md,9,instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+B05,review/reading_b05/routes.md,9,listing,https://www.tandfonline.com/action/journalInformation?journalCode=thss20&show=instructions
+B05,review/reading_b05/routes.md,9,details,https://www.tandfonline.com/journals/thss20/about-this-journal
+B05,review/reading_b05/routes.md,10,Taylor & Francis AI rules,https://taylorandfrancis.com/our-policies/ai-policy/
+B05,review/reading_b05/routes.md,10,task matrix,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+B05,review/reading_b05/routes.md,10,authorship,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+B05,review/reading_b05/sources.md,7,"Hutfluss et al., PubMed 42987178",https://pubmed.ncbi.nlm.nih.gov/42987178/
+B05,review/reading_b05/sources.md,7,10.1097/MLR.0000000000002393,https://doi.org/10.1097/MLR.0000000000002393
+B05,review/reading_b05/sources.md,7,Technical University of Denmark institutional record,https://orbit.dtu.dk/en/publications/capturing-heterogeneous-patient-needs-in-hospitals-a-machine-lear/
+B05,review/reading_b05/sources.md,14,"Saville, Monks, Griffiths and Ball, PubMed 32217698",https://pubmed.ncbi.nlm.nih.gov/32217698/
+B05,review/reading_b05/sources.md,14,"BMJ Quality & Safety 30(1), 7–16",https://qualitysafety.bmj.com/content/30/1/7
+B05,review/reading_b05/sources.md,14,Archived article,https://pmc.ncbi.nlm.nih.gov/articles/PMC7788209/
+B05,review/reading_b05/sources.md,23,"a comment, PMID 32719164",https://pubmed.ncbi.nlm.nih.gov/32719164/
+C01,review/reading_c01/design.md,6,Chiominto et al.,https://www.mdpi.com/1424-8220/25/7/2120
+C01,review/reading_c01/routes.md,5,journal's publishing ethics,https://www.cambridge.org/core/journals/wearable-technologies/information/journal-policies/publishing-ethics
+C01,review/reading_c01/routes.md,5,Preparing your materials,https://www.cambridge.org/core/journals/wearable-technologies/information/author-instructions/preparing-your-materials
+C01,review/reading_c01/routes.md,5,Article instructions,https://www.cambridge.org/core/journals/wearable-technologies/information/author-instructions
+C01,review/reading_c01/routes.md,7,Authorship,https://journals.plos.org/plosone/s/authorship
+C01,review/reading_c01/routes.md,7,Ethical publishing practice,https://journals.plos.org/plosone/s/ethical-publishing-practice
+C01,review/reading_c01/routes.md,7,Publication criteria,https://journals.plos.org/plosone/s/criteria-for-publication
+C01,review/reading_c01/sources.md,7,Publisher text,https://www.mdpi.com/1424-8220/25/7/2120
+C01,review/reading_c01/sources.md,7,PMID 40218631,https://pubmed.ncbi.nlm.nih.gov/40218631/
+C01,review/reading_c01/sources.md,7,Article versions,https://www.mdpi.com/1424-8220/25/7/2120/notes
+C01,review/reading_c01/sources.md,22,"MIT Dynamics lecture on alternative coordinates, p. 6",https://ocw.mit.edu/courses/16-07-dynamics-fall-2009/57081b546fff23e6b88dbac0ab859c7d_MIT16_07F09_Lec05.pdf#page=6
+C01,review/reading_c01/sources.md,26,PubMed 41492532,https://pubmed.ncbi.nlm.nih.gov/41492532/
+C01,review/reading_c01/sources.md,26,"indexed text and Figure 8, PDF p. 13",https://pmc.ncbi.nlm.nih.gov/articles/PMC12765117/pdf/#page=13
+C01,review/reading_c01/sources.md,26,publisher,https://doi.org/10.1016/j.mex.2025.103609
+C01,review/reading_c01/sources.md,27,Publisher text,https://www.mdpi.com/1424-8220/26/15/4795
+C01,review/reading_c01/sources.md,27,PMID 42590572,https://pubmed.ncbi.nlm.nih.gov/42590572/
+C01,review/reading_c01/sources.md,29,pressure ring,https://pubmed.ncbi.nlm.nih.gov/42955775/
+C01,review/reading_c01/sources.md,29,interface,https://pubmed.ncbi.nlm.nih.gov/41810801/
+C01,review/reading_c01/sources.md,29,contactless activity study,https://pubmed.ncbi.nlm.nih.gov/41800903/
+C01,review/reading_c01/sources.md,29,rhythmic task paper,https://pubmed.ncbi.nlm.nih.gov/41228788/
+C02,review/reading_c02/README.md,28,least-squares method,https://arxiv.org/pdf/0901.2573#page=2
+C02,review/reading_c02/routes.md,5,Cambridge instructions,https://www.cambridge.org/core/journals/wearable-technologies/information/author-instructions/preparing-your-materials
+C02,review/reading_c02/routes.md,5,publishing ethics,https://www.cambridge.org/core/journals/wearable-technologies/information/journal-policies/publishing-ethics
+C02,review/reading_c02/routes.md,7,Ethical publishing practice,https://journals.plos.org/plosone/s/ethical-publishing-practice
+C02,review/reading_c02/routes.md,7,authorship,https://journals.plos.org/plosone/s/authorship
+C02,review/reading_c02/routes.md,7,publication criteria,https://journals.plos.org/plosone/s/criteria-for-publication
+C02,review/reading_c02/sources.md,7,Publisher version,https://link.springer.com/article/10.1007/s00702-026-03302-0
+C02,review/reading_c02/sources.md,7,PMID 42829400,https://pubmed.ncbi.nlm.nih.gov/42829400/
+C02,review/reading_c02/sources.md,9,Journal DOI 10.1051/0004-6361:200811296,https://doi.org/10.1051/0004-6361:200811296
+C02,review/reading_c02/sources.md,9,author version and metadata,https://arxiv.org/abs/0901.2573
+C02,review/reading_c02/sources.md,9,full author PDF,https://arxiv.org/pdf/0901.2573#page=2
+C02,review/reading_c02/sources.md,13,PMID 19414274,https://pubmed.ncbi.nlm.nih.gov/19414274/
+C02,review/reading_c02/sources.md,13,publisher 10.1016/j.jmr.2009.04.006,https://www.sciencedirect.com/science/article/abs/pii/S1090780709001037
+C02,review/reading_c02/sources.md,13,PMC3108246,https://pmc.ncbi.nlm.nih.gov/articles/PMC3108246/
+C02,review/reading_c02/sources.md,15,PMID 41346268,https://pubmed.ncbi.nlm.nih.gov/41346268/
+C02,review/reading_c02/sources.md,15,publisher 10.1021/acs.analchem.5c03754,https://pubs.acs.org/doi/10.1021/acs.analchem.5c03754
+C02,review/reading_c02/sources.md,15,PMC12713607,https://pmc.ncbi.nlm.nih.gov/articles/PMC12713607/
+C02,review/reading_c02/sources.md,23,Gaussian channel capacity,https://ieeexplore.ieee.org/abstract/document/6484980
+C02,review/reading_c02/sources.md,23,seismic sampling,https://pmc.ncbi.nlm.nih.gov/articles/PMC10708780/
+C03,review/reading_c03/sources.md,9,journal preparation instructions,https://www.cambridge.org/core/journals/wearable-technologies/information/author-instructions/preparing-your-materials
+C03,review/reading_c03/sources.md,9,publisher’s authorship criteria,https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals
+C03,review/reading_c03/sources.md,10,scope,https://formative.jmir.org/about-journal/focus-and-scope
+C03,review/reading_c03/sources.md,10,author instructions,https://formative.jmir.org/author-information/instructions-for-authors
+C03,review/reading_c03/sources.md,10,four author criteria,https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria
+C03,review/reading_c03/sources.md,10,JMIR’s AI policy,https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
+C03,review/reading_c03/sources.md,16,Mitigation of Data Packet Loss in Bluetooth Low Energy-Based Wearable Healthcare Ecosystem,https://www.mdpi.com/2079-6374/11/10/350
+C03,review/reading_c03/sources.md,16,PMID 34677306,https://pubmed.ncbi.nlm.nih.gov/34677306/
+C03,review/reading_c03/sources.md,17,Automatic Identification of Upper Extremity Rehabilitation Exercise Type and Dose Using Body-Worn Sensors and Machine Learning,https://karger.com/dib/article/5/2/158/819701/Automatic-Identification-of-Upper-Extremity
+C03,review/reading_c03/sources.md,17,DOI 10.1159/000516619,https://doi.org/10.1159/000516619
+C03,review/reading_c03/sources.md,17,full text PMC8339513,https://pmc.ncbi.nlm.nih.gov/articles/PMC8339513/
+C03,review/reading_c03/sources.md,18,Envisioning the use of in-situ arm movement data in stroke rehabilitation,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0274142
+C03,review/reading_c03/sources.md,18,PMID 36264782,https://pubmed.ncbi.nlm.nih.gov/36264782/
+C03,review/reading_c03/sources.md,26,version-history page,https://www.mdpi.com/2079-6374/11/10/350/notes
+C03,review/reading_c03/sources.md,28,Wearable channel synchronization,https://pmc.ncbi.nlm.nih.gov/articles/PMC10007376/
+C03,review/reading_c03/sources.md,28,activity nonwear simulations,https://pmc.ncbi.nlm.nih.gov/articles/PMC11501082/
+C04,review/reading_c04/routes.md,5,2026 call,https://assets26.sigaccess.org/call_for_papers.html
+C04,review/reading_c04/routes.md,5,technical paper guidance,https://assets26.sigaccess.org/technical_papers.html
+C04,review/reading_c04/routes.md,5,ACM authorship,https://www.acm.org/publications/policies/new-acm-policy-on-authorship
+C04,review/reading_c04/routes.md,5,FAQ,https://www.acm.org/publications/policies/frequently-asked-questions
+C04,review/reading_c04/routes.md,5,Transactions on Accessible Computing title guidance,https://dl.acm.org/journal/taccess/author-guidelines
+C04,review/reading_c04/routes.md,7,JMIR Human Factors,https://humanfactors.jmir.org/about-journal/focus-and-scope
+C04,review/reading_c04/routes.md,7,Title instructions,https://humanfactors.jmir.org/author-information/instructions-for-authors
+C04,review/reading_c04/routes.md,7,publisher's authorship page,https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria
+C04,review/reading_c04/routes.md,9,JMIR AI rules,https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
+C04,review/reading_c04/routes.md,11,Journal description,https://www.cambridge.org/core/journals/wearable-technologies
+C04,review/reading_c04/routes.md,11,preparation instructions,https://www.cambridge.org/core/journals/wearable-technologies/information/author-instructions/preparing-your-materials
+C04,review/reading_c04/routes.md,11,Cambridge journal authorship,https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals
+C04,review/reading_c04/sources.md,7,"Twist ’n’ Knock, Graphics Interface 2016",https://graphicsinterface.org/wp-content/uploads/gi2016-24.pdf#page=4
+C04,review/reading_c04/sources.md,17,"MobileHCI 2012, pp. 147–150, DOI 10.1145/2371574.2371598",https://www.ruizlab.org/publications/a-recognition-safety-net-bi-level-threshold-recognition-for-mobile-motion-gestures/
+C04,review/reading_c04/sources.md,17,author copy,https://www.ruizlab.org/wp-content/uploads/2023/06/A-recognition-safety-net-bi-level-threshold-recognition-for-mobile-motion-gestures.pdf#page=3
+C04,review/reading_c04/sources.md,21,"IOP article, DOI 10.1088/1741-2552/aed2e0",https://iopscience.iop.org/article/10.1088/1741-2552/aed2e0
+C04,review/reading_c04/sources.md,21,journal listing,https://iopscience.iop.org/journal/1741-2552/acceptedmanuscripts/1
+C04,review/reading_c04/sources.md,21,PMID 43233514,https://pubmed.ncbi.nlm.nih.gov/43233514/
+C04,review/reading_c04/sources.md,23,"Motion Actuation, 2.5.4",https://www.w3.org/WAI/WCAG22/Understanding/motion-actuation.html
+C04,review/reading_c04/sources.md,23,"Keyboard, 2.1.1",https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html
+C05,review/reading_c05/routes.md,5,Cambridge preparation instructions,https://www.cambridge.org/core/journals/wearable-technologies/information/author-instructions/preparing-your-materials
+C05,review/reading_c05/routes.md,5,ethics,https://www.cambridge.org/core/journals/wearable-technologies/information/journal-policies/publishing-ethics
+C05,review/reading_c05/routes.md,6,Ethical publishing,https://journals.plos.org/plosone/s/ethical-publishing-practice
+C05,review/reading_c05/routes.md,6,authorship,https://journals.plos.org/plosone/s/authorship
+C05,review/reading_c05/routes.md,6,Submission instructions,https://journals.plos.org/plosone/s/submission-guidelines
+C05,review/reading_c05/sources.md,9,PMID 42978333,https://pubmed.ncbi.nlm.nih.gov/42978333/
+C05,review/reading_c05/sources.md,9,publisher,https://journals.sagepub.com/doi/10.1177/10519815261493101
+C05,review/reading_c05/sources.md,10,Publisher full text,https://www.mdpi.com/1424-8220/20/6/1643
+C05,review/reading_c05/sources.md,10,PMC7146320,https://pmc.ncbi.nlm.nih.gov/articles/PMC7146320/
+C05,review/reading_c05/sources.md,11,Publisher full text,https://www.mdpi.com/1660-4601/17/3/1073/
+C05,review/reading_c05/sources.md,11,PMID 32046262,https://pubmed.ncbi.nlm.nih.gov/32046262/
+C05,review/reading_c05/sources.md,12,PMID 26995031,https://pubmed.ncbi.nlm.nih.gov/26995031/
+C05,review/reading_c05/sources.md,12,DOI 10.1016/j.apergo.2016.01.011,https://doi.org/10.1016/j.apergo.2016.01.011
+C05,review/reading_c05/sources.md,16,Sensors version list,https://www.mdpi.com/1424-8220/20/6/1643/notes
+C05,review/reading_c05/sources.md,16,IJERPH list,https://www.mdpi.com/1660-4601/17/3/1073/notes
+C05,review/reading_c05/sources.md,20,perceived acceptability of rotations,https://www.sciencedirect.com/science/article/pii/S0003687015000873
+C05,review/reading_c05/sources.md,20,clinical activity recognition,https://www.mdpi.com/1424-8220/21/9/3245
+D01,review/reading_d01/sources.md,5,Health Affairs Scholar instructions,https://academic.oup.com/healthaffairsscholar/pages/general-instructions
+D01,review/reading_d01/sources.md,5,Oxford policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+D01,review/reading_d01/sources.md,5,PLOS ONE policy,https://journals.plos.org/plosone/s/ethical-publishing-practice
+D01,review/reading_d01/sources.md,5,authorship criteria,https://journals.plos.org/plosone/s/authorship
+D01,review/reading_d01/sources.md,7,PubMed author list,https://pubmed.ncbi.nlm.nih.gov/34125071/
+D01,review/reading_d01/sources.md,7,full journal article deposited in PMC,https://pmc.ncbi.nlm.nih.gov/articles/PMC8240798/
+D01,review/reading_d01/sources.md,9,DOI and full title,https://doi.org/10.2196/26242
+D01,review/reading_d01/sources.md,11,Census 2020–24 variance documentation,https://www2.census.gov/programs-surveys/acs/replicate_estimates/2024/documentation/5-year/2020-2024_Variance_Replicate_Table_Documentation.pdf
+D02,review/reading_d02/README.md,11,*Health Ratings and Unmet Transportation Needs in Indiana’s Aged and Disabled Home and Community-Based Services Waiver Program*,https://doi.org/10.1080/08959420.2025.2568439
+D02,review/reading_d02/README.md,11,indexed publisher record,https://www.tandfonline.com/doi/full/10.1080/08959420.2025.2568439
+D02,review/reading_d02/README.md,11,PubMed 41048154,https://pubmed.ncbi.nlm.nih.gov/41048154/
+D02,review/reading_d02/README.md,13,PMC article,https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/
+D02,review/reading_d02/README.md,19,"PMC, Methods → CAHPS Survey and Data",https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/
+D02,review/reading_d02/README.md,20,"PMC, Methods → Dependent Variables",https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/
+D02,review/reading_d02/README.md,21,"PMC, Methods → Independent Variables and Statistical Analysis",https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/
+D02,review/reading_d02/README.md,25,abstract,https://pubmed.ncbi.nlm.nih.gov/41048154/
+D02,review/reading_d02/README.md,25,"PMC Results opening paragraph and Table 1, overall and year rows",https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/
+D02,review/reading_d02/README.md,26,"Table 1, primary availability block",https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/
+D02,review/reading_d02/README.md,27,Table 1 composite cells,https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/
+D02,review/reading_d02/README.md,43,"OR Spectrum 47, 565–604",https://link.springer.com/article/10.1007/s00291-024-00788-6
+D02,review/reading_d02/README.md,43,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+D02,review/reading_d02/README.md,44,"Transportation Research Part E 128, 30–51",https://doi.org/10.1016/j.tre.2019.05.016
+D02,review/reading_d02/README.md,44,university record,https://research.utwente.nl/en/publications/robust-timetable-optimization-for-bus-lines-subject-to-resource-a/
+D02,review/reading_d02/README.md,44,"institutional manuscript, PDF pp. 1–2 and 12",https://ris.utwente.nl/ws/portalfiles/portal/118418865/main.pdf#page=12
+D02,review/reading_d02/README.md,44,CC BY-NC-ND 4.0,https://creativecommons.org/licenses/by-nc-nd/4.0/
+D02,review/reading_d02/design.md,5,PubMed abstract,https://pubmed.ncbi.nlm.nih.gov/41048154/
+D02,review/reading_d02/design.md,5,primary article in PMC,https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/
+D02,review/reading_d02/routes.md,7,"Health Affairs Scholar, Publication and Research Ethics → Authorship, related work and preprints",https://academic.oup.com/healthaffairsscholar/pages/general-instructions
+D02,review/reading_d02/routes.md,7,"OUP, Ethics → Authorship",https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ethics
+D02,review/reading_d02/routes.md,8,"Oxford Journals AI policy, disclosure sections, updated 13 July 2026",https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+D02,review/reading_d02/routes.md,9,"Preventing Chronic Disease, Editorial Policy → Authorship, assistive technologies, duplicate publication",https://www.cdc.gov/pcd/about_the_journal/editorial_policy.htm
+D02,review/reading_d02/routes.md,9,"article types, Original Research",https://www.cdc.gov/pcd/for_authors/types_of_articles.htm
+D02,review/reading_d02/routes.md,10,"CDC scientific-work guidance, disclosure and accountability",https://www.cdc.gov/si/resources/considerations-for-generative-si-use-in-scientific-work.html
+D02,review/reading_d02/search.md,7,PubMed 41048154,https://pubmed.ncbi.nlm.nih.gov/41048154/
+D02,review/reading_d02/search.md,7,PMC link,https://pmc.ncbi.nlm.nih.gov/articles/PMC13386445/
+D02,review/reading_d02/search.md,7,publisher article,https://www.tandfonline.com/doi/full/10.1080/08959420.2025.2568439
+D02,review/reading_d02/search.md,8,university program booklet,https://scholarworks.indianapolis.iu.edu//bitstreams/afe4a692-cf30-4632-a3ac-a7a37bd52446/download
+D02,review/reading_d02/search.md,8,secondary visualization,https://visualize.jove.com/41048154-health-ratings-and-unmet-transportation-needs-in-indianas-aged-and-disabled-home-and-community-based-services-waiver-program
+D02,review/reading_d02/search.md,11,Adelhütte et al.,https://link.springer.com/article/10.1007/s00291-024-00788-6
+D02,review/reading_d02/search.md,11,Dispatch handbook,https://rosap.ntl.bts.gov/view/dot/36506/dot_36506_DS1.pdf
+D02,review/reading_d02/search.md,11,general NEMT guide,https://www.nationalacademies.org/read/29548/chapter/5
+D02,review/reading_d02/search.md,12,Gkiotsalitis and Alesiani manuscript,https://ris.utwente.nl/ws/portalfiles/portal/118418865/main.pdf
+D02,review/reading_d02/search.md,12,Individual booking instructions,https://rtamobility.com/wp-content/docs/2023/07/Sun-Shuttle-ADA-Policies-Frequently-Asked-Questions.pdf
+D02,review/reading_d02/search.md,12,Rail stop planning,https://www.sciencedirect.com/science/article/pii/S0191261518310592
+D03,review/reading_d03/README.md,24,New York's published report,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf#page=18
+D03,review/reading_d03/README.md,40,Table 6,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf#page=25
+D03,review/reading_d03/README.md,40,Table 14,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf#page=36
+D03,review/reading_d03/README.md,41,Australian navigation lead,https://publichealth.jmir.org/2024/1/e60079
+D03,review/reading_d03/README.md,41,California study,https://www.ajmc.com/view/provider-directory-inaccuracy-and-timely-access-for-mental-health-care
+D03,review/reading_d03/design.md,8,NY Office of the Attorney General report,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf
+D03,review/reading_d03/lead_check.md,3,publisher Results,https://publichealth.jmir.org/2024/1/e60079
+D03,review/reading_d03/routes.md,5,Title instructions,https://academic.oup.com/jamiaopen/pages/general_instructions
+D03,review/reading_d03/routes.md,5,OUP AI policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+D03,review/reading_d03/routes.md,6,CDC editorial policy,https://www.cdc.gov/pcd/about_the_journal/editorial_policy.htm
+D03,review/reading_d03/routes.md,6,article fit,https://www.cdc.gov/pcd/for_authors/types_of_articles.htm
+D03,review/reading_d03/sources.md,7,Publisher full text,https://publichealth.jmir.org/2024/1/e60079
+D03,review/reading_d03/sources.md,7,DOI,https://doi.org/10.2196/60079
+D03,review/reading_d03/sources.md,7,PubMed 39584574,https://pubmed.ncbi.nlm.nih.gov/39584574/
+D03,review/reading_d03/sources.md,7,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+D03,review/reading_d03/sources.md,16,Publisher main text,https://www.ajmc.com/view/provider-directory-inaccuracy-and-timely-access-for-mental-health-care
+D03,review/reading_d03/sources.md,16,PubMed 36811984,https://pubmed.ncbi.nlm.nih.gov/36811984/
+D03,review/reading_d03/sources.md,16,DOI,https://doi.org/10.37765/ajmc.2023.89318
+D03,review/reading_d03/sources.md,20,Primary report,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf
+D03,review/reading_d03/sources.md,20,official release 7 December 2023,https://ag.ny.gov/press-release/2023/attorney-general-james-uncovers-major-problems-accessing-mental-health-care
+D03,review/reading_d03/sources.md,22,Page 18,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf#page=18
+D03,review/reading_d03/sources.md,24,Tables 1–13,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf#page=20
+D03,review/reading_d03/sources.md,24,Table 14,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf#page=36
+D03,review/reading_d03/sources.md,25,p. 25,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf#page=25
+D03,review/reading_d03/sources.md,25,p. 36,https://ag.ny.gov/sites/default/files/reports/mental-health-report_0.pdf#page=36
+D03,review/reading_d03/sources.md,29,commercial plans study,https://jamanetwork.com/journals/jama-health-forum/fullarticle/2855163
+D03,review/reading_d03/sources.md,29,older CMS review,https://www.cms.gov/medicare/health-plans/managedcaremarketing/downloads/oy2_provider_directory_industry_report_11-21-2018.pdf
+D03,review/reading_d03/sources.md,29,PMC11292564,https://pmc.ncbi.nlm.nih.gov/articles/PMC11292564/
+D04,review/reading_d04/routes.md,5,"JAMIA Open, authorship and disclosures",https://academic.oup.com/jamiaopen/pages/General_Instructions
+D04,review/reading_d04/routes.md,5,Oxford policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+D04,review/reading_d04/routes.md,6,JMIR Formative Research instructions,https://formative.jmir.org/author-information/instructions-for-authors
+D04,review/reading_d04/routes.md,6,scope,https://formative.jmir.org/about-journal/focus-and-scope
+D04,review/reading_d04/routes.md,6,Authorship,https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria
+D04,review/reading_d04/routes.md,6,AI policy,https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
+D04,review/reading_d04/sources.md,3,Touchett et al. perspective,https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1923565/full
+D04,review/reading_d04/sources.md,5,qualitative study of young adults with blindness,https://www.jmir.org/2025/1/e79587/
+D04,review/reading_d04/sources.md,7,W3C technique ARIA21,https://www.w3.org/WAI/WCAG22/Techniques/aria/ARIA21
+D04,review/reading_d04/sources.md,7,W3C understanding of status messages,https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html
+E01,review/reading_e01/README.md,39,"Pielka et al., Table 5",https://www.mdpi.com/1424-8220/22/24/9866
+E01,review/reading_e01/design.md,8,"Tables 2 and 5, §§4.1 and 4.3.2",https://www.mdpi.com/1424-8220/22/24/9866
+E01,review/reading_e01/routes.md,7,IEEE Internet of Things Journal,https://ieee-iotj.org/guidelines-for-authors/
+E01,review/reading_e01/routes.md,7,journal guide,https://ieee-iotj.org/wp-content/uploads/2025/07/IoT-Journal-Guidelines-for-Authors.pdf
+E01,review/reading_e01/routes.md,8,IEEE Access,https://ieeeaccess.ieee.org/authors/submission-guidelines/
+E01,review/reading_e01/routes.md,9,IEEE ethical requirements,https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/ethical-requirements/
+E01,review/reading_e01/routes.md,10,IEEE submission policy,https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/
+E01,review/reading_e01/sources.md,7,Publisher full text,https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1948186/full
+E01,review/reading_e01/sources.md,7,registered PMID 42828042,https://pubmed.ncbi.nlm.nih.gov/42828042/
+E01,review/reading_e01/sources.md,8,Full publisher HTML,https://www.mdpi.com/1424-8220/22/24/9866
+E01,review/reading_e01/sources.md,8,DOI,https://doi.org/10.3390/s22249866
+E01,review/reading_e01/sources.md,9,version history,https://www.mdpi.com/1424-8220/22/24/9866/notes
+E01,review/reading_e01/sources.md,10,Android Health Connect synchronization documentation,https://developer.android.com/health-and-fitness/health-connect/sync-data
+E01,review/reading_e01/sources.md,11,UK Biobank participant notice,https://www.ukbiobank.ac.uk/taking-part/our-agreement-with-you/participant-privacy-notice/
+E01,review/reading_e01/sources.md,15,"Dong et al., Science Advances, 10.1126/sciadv.aeh9625",https://doi.org/10.1126/sciadv.aeh9625
+E01,review/reading_e01/sources.md,15,PMC,https://pmc.ncbi.nlm.nih.gov/articles/PMC13488879/
+E02,review/reading_e02/routes.md,7,IEEE ethical requirements,https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/ethical-requirements/
+E02,review/reading_e02/routes.md,8,IEEE submissions and peer review,https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/
+E02,review/reading_e02/routes.md,9,IEEE Internet of Things Journal,https://ieee-iotj.org/guidelines-for-authors/
+E02,review/reading_e02/routes.md,9,guide pp. 1–2,https://ieee-iotj.org/wp-content/uploads/2025/07/IoT-Journal-Guidelines-for-Authors.pdf
+E02,review/reading_e02/routes.md,10,IEEE Access,https://ieeeaccess.ieee.org/authors/submission-guidelines/
+E02,review/reading_e02/sources.md,7,PubMed 29558433,https://pubmed.ncbi.nlm.nih.gov/29558433/
+E02,review/reading_e02/sources.md,7,10.3390/s18030923,https://www.mdpi.com/1424-8220/18/3/923
+E02,review/reading_e02/sources.md,7,PMC5876517,https://pmc.ncbi.nlm.nih.gov/articles/PMC5876517/
+E02,review/reading_e02/sources.md,14,PubMed 34677306,https://pubmed.ncbi.nlm.nih.gov/34677306/
+E02,review/reading_e02/sources.md,14,10.3390/bios11100350,https://www.mdpi.com/2079-6374/11/10/350
+E02,review/reading_e02/sources.md,14,version history,https://www.mdpi.com/2079-6374/11/10/350/notes
+E02,review/reading_e02/sources.md,21,"fog framework, PMID 34884048",https://pubmed.ncbi.nlm.nih.gov/34884048/
+E02,review/reading_e02/sources.md,21,"optical link, PMID 26609417",https://pubmed.ncbi.nlm.nih.gov/26609417/
+E02,review/reading_e02/sources.md,23,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+E03,review/reading_e03/README.md,9,2019 editorial lead,https://pubmed.ncbi.nlm.nih.gov/31108511/
+E03,review/reading_e03/README.md,9,"REDCap’s implementation, Figure 5",https://pmc.ncbi.nlm.nih.gov/articles/PMC8435658/pdf/#page=6
+E03,review/reading_e03/README.md,9,ConnEDCt,https://www.jmir.org/2020/8/e18580/
+E03,review/reading_e03/README.md,9,"Bayou, Figure 3",https://pages.cs.wisc.edu/~ra/Classes/739-sp20/papers/terry95managing.pdf#page=4
+E03,review/reading_e03/routes.md,7,"IEEE Access checklist, items 2–5",https://ieeeaccess.ieee.org/authors/submission-guidelines/
+E03,review/reading_e03/routes.md,8,IEEE Internet of Things Journal author guidelines,https://ieee-iotj.org/guidelines-for-authors/
+E03,review/reading_e03/routes.md,8,"companion guide, pp. 1–2",https://ieee-iotj.org/wp-content/uploads/2025/07/IoT-Journal-Guidelines-for-Authors.pdf#page=2
+E03,review/reading_e03/routes.md,9,"IEEE submission policies → AI-generated content, prior publication and electronic posting",https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/
+E03,review/reading_e03/routes.md,10,IEEE ethical requirements → Definition of Authorship,https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/ethical-requirements/
+E03,review/reading_e03/sources.md,7,PubMed 31108511,https://pubmed.ncbi.nlm.nih.gov/31108511/
+E03,review/reading_e03/sources.md,9,"REDCap Mobile Application paper, Figure 5 and caption on p. 6",https://pmc.ncbi.nlm.nih.gov/articles/PMC8435658/pdf/#page=6
+E03,review/reading_e03/sources.md,9,"JAMIA Open 4(3), ooab078, July 2021 issue",https://academic.oup.com/jamiaopen/issue/4/3
+E03,review/reading_e03/sources.md,9,"indexed article date 13 September 2021, PMID 34527889",https://pubmed.ncbi.nlm.nih.gov/34527889/
+E03,review/reading_e03/sources.md,9,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+E03,review/reading_e03/sources.md,11,"ConnEDCt, publisher full text",https://www.jmir.org/2020/8/e18580/
+E03,review/reading_e03/sources.md,11,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+E03,review/reading_e03/sources.md,13,Meeting-room scheduling example and Figure 3,https://pages.cs.wisc.edu/~ra/Classes/739-sp20/papers/terry95managing.pdf#page=4
+E03,review/reading_e03/sources.md,13,ACM SIGOPS record,https://www.sigops.org/2017/hof/
+E03,review/reading_e03/sources.md,13,10.1145/224057.224070,https://doi.org/10.1145/224057.224070
+E03,review/reading_e03/sources.md,22,institutional user guide,https://kb.wisc.edu/smph/informatics/120725
+E04,review/reading_e04/routes.md,7,IEEE ethical requirements,https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/ethical-requirements/
+E04,review/reading_e04/routes.md,8,IEEE submission and peer review policy,https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/
+E04,review/reading_e04/routes.md,9,IEEE Internet of Things Journal,https://ieee-iotj.org/guidelines-for-authors/
+E04,review/reading_e04/routes.md,9,title guide pp. 1–2,https://ieee-iotj.org/wp-content/uploads/2025/07/IoT-Journal-Guidelines-for-Authors.pdf
+E04,review/reading_e04/routes.md,10,IEEE Access,https://ieeeaccess.ieee.org/authors/submission-guidelines/
+E04,review/reading_e04/sources.md,9,10.1177/15305627251409990,https://journals.sagepub.com/doi/10.1177/15305627251409990
+E04,review/reading_e04/sources.md,9,PMID 41797528,https://pubmed.ncbi.nlm.nih.gov/41797528/
+E04,review/reading_e04/sources.md,10,PMID 28488929,https://pubmed.ncbi.nlm.nih.gov/28488929/
+E04,review/reading_e04/sources.md,11,PMID 34889718,https://pubmed.ncbi.nlm.nih.gov/34889718/
+E04,review/reading_e04/sources.md,11,PMC full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC8667913/
+E04,review/reading_e04/sources.md,11,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+E04,review/reading_e04/sources.md,12,report 30,https://www.accc.gov.au/system/files/measuring-broadband-australia-report-30-september-2025.pdf#page=6
+E04,review/reading_e04/sources.md,12,Appendix p. 19,https://www.accc.gov.au/system/files/measuring-broadband-australia-report-30-appendix-tables-september-2025.pdf#page=19
+E04,review/reading_e04/sources.md,12,p. 22,https://www.accc.gov.au/system/files/measuring-broadband-australia-report-30-appendix-tables-september-2025.pdf#page=22
+E04,review/reading_e04/sources.md,12,p. 23,https://www.accc.gov.au/system/files/measuring-broadband-australia-report-30-appendix-tables-september-2025.pdf#page=23
+E04,review/reading_e04/sources.md,19,publisher,https://journals.sagepub.com/doi/10.1177/15305627251409990
+E04,review/reading_e04/sources.md,19,regulator archive,https://www.accc.gov.au/by-industry/telecommunications-and-internet/telecommunications-monitoring/measuring-broadband-australia-program/previous-performance-reports
+E05,review/reading_e05/README.md,9,indexed abstract,https://pubmed.ncbi.nlm.nih.gov/41135583/
+E05,review/reading_e05/README.md,9,"implementation report, pp. 517–519",https://pmc.ncbi.nlm.nih.gov/articles/PMC10322225/pdf/#page=6
+E05,review/reading_e05/README.md,9,Irish registry abstract,https://pubmed.ncbi.nlm.nih.gov/37036406/
+E05,review/reading_e05/README.md,15,Fang abstract,https://pubmed.ncbi.nlm.nih.gov/41135583/#abstract
+E05,review/reading_e05/routes.md,5,society's scope,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+E05,review/reading_e05/routes.md,5,instructions for thss20,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+E05,review/reading_e05/routes.md,5,journal details,https://www.tandfonline.com/journals/thss20/about-this-journal
+E05,review/reading_e05/routes.md,6,AI policy,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+E05,review/reading_e05/routes.md,6,co-author criteria,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+E05,review/reading_e05/routes.md,7,Submission Checklist 2–6 and 8–9,https://ieeeaccess.ieee.org/authors/submission-guidelines/
+E05,review/reading_e05/routes.md,7,IEEE AI and prior publication rules,https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/
+E05,review/reading_e05/routes.md,7,IEEE authorship and corresponding-author criteria,https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/ethical-requirements/
+E05,review/reading_e05/sources.md,7,PMID 41135583,https://pubmed.ncbi.nlm.nih.gov/41135583/
+E05,review/reading_e05/sources.md,7,DOI 10.1055/a-2701-5819,https://doi.org/10.1055/a-2701-5819
+E05,review/reading_e05/sources.md,7,PMC12552068,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552068/
+E05,review/reading_e05/sources.md,10,Thieme HTML,https://www.thieme-connect.com/products/ejournals/html/10.1055/a-2701-5819
+E05,review/reading_e05/sources.md,15,PMID 37406674,https://pubmed.ncbi.nlm.nih.gov/37406674/
+E05,review/reading_e05/sources.md,15,DOI 10.1055/s-0043-1768995,https://doi.org/10.1055/s-0043-1768995
+E05,review/reading_e05/sources.md,15,PMC10322225 main article PDF,https://pmc.ncbi.nlm.nih.gov/articles/PMC10322225/pdf/#page=6
+E05,review/reading_e05/sources.md,17,CC BY-NC-ND 4.0,https://creativecommons.org/licenses/by-nc-nd/4.0/
+E05,review/reading_e05/sources.md,28,PMID 37036406,https://pubmed.ncbi.nlm.nih.gov/37036406/
+E05,review/reading_e05/sources.md,28,DOI 10.1097/CORR.0000000000002643,https://doi.org/10.1097/CORR.0000000000002643
+E05,review/reading_e05/sources.md,28,PMC10427069,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427069/
+E05,review/reading_e05/sources.md,35,"Larsen et al., PMID 31291677",https://pubmed.ncbi.nlm.nih.gov/31291677/
+E05,review/reading_e05/sources.md,35,PMC Table 3 search extract,https://pmc.ncbi.nlm.nih.gov/articles/PMC6620179/
+E05,review/reading_e05/sources.md,35,PMID 42094748,https://pubmed.ncbi.nlm.nih.gov/42094748/
+E05,review/reading_e05/sources.md,35,PMID 41461791,https://pubmed.ncbi.nlm.nih.gov/41461791/
+E05,review/reading_e05/sources.md,36,PMID 37310990,https://pubmed.ncbi.nlm.nih.gov/37310990/
+F01,review/reading_f01/routes.md,5,JAMIA Open,https://academic.oup.com/jamiaopen/pages/General_Instructions
+F01,review/reading_f01/routes.md,5,Oxford policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+F01,review/reading_f01/routes.md,5,JMIR Formative Research,https://formative.jmir.org/author-information/instructions-for-authors
+F01,review/reading_f01/routes.md,5,human authorship conditions,https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria
+F01,review/reading_f01/routes.md,5,separate disclosure,https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
+F01,review/reading_f01/sources.md,3,registered primary report by Culhane and colleagues,https://formative.jmir.org/2026/1/e88466/
+F02,review/reading_f02/routes.md,7,"Society journal policy, Use of AI",https://www.journals.smdm.org/journal-policies/
+F02,review/reading_f02/routes.md,7,Sage AI policy,https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
+F02,review/reading_f02/routes.md,8,MDM authorship and AI sections,https://www.journals.smdm.org/manuscript-types/
+F02,review/reading_f02/routes.md,8,Sage authorship guidelines,https://www.sagepub.com/journals/publication-ethics-policies/authorship-guidelines/
+F02,review/reading_f02/routes.md,8,Submission details,https://www.journals.smdm.org/manuscript-submission/
+F02,review/reading_f02/routes.md,12,Society scope,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+F02,review/reading_f02/routes.md,12,Instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+F02,review/reading_f02/routes.md,12,journal information,https://www.tandfonline.com/action/journalInformation?journalCode=thss20&show=instructions
+F02,review/reading_f02/routes.md,13,Taylor & Francis AI guidance,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+F02,review/reading_f02/routes.md,13,Authorship,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+F02,review/reading_f02/search.md,22,JAMA Health Forum commentary,https://jamanetwork.com/journals/jama-health-forum/fullarticle/2843726
+F02,review/reading_f02/search.md,22,Spanish outpatient study,https://pubmed.ncbi.nlm.nih.gov/42518737/
+F02,review/reading_f02/search.md,23,Pediatric note-editing record,https://pubmed.ncbi.nlm.nih.gov/42893659/
+F02,review/reading_f02/search.md,23,additional stepped trial,https://pubmed.ncbi.nlm.nih.gov/41625485/
+F02,review/reading_f02/search.md,23,General practice comparator,https://www.nature.com/articles/s41746-026-02454-3
+F02,review/reading_f02/sources.md,7,Deployment of an ambient AI scribe in emergency care,https://www.sciencedirect.com/science/article/pii/S1386505626003242
+F02,review/reading_f02/sources.md,7,DOI 10.1016/j.ijmedinf.2026.106584,https://doi.org/10.1016/j.ijmedinf.2026.106584
+F02,review/reading_f02/sources.md,7,PMID 42456601,https://pubmed.ncbi.nlm.nih.gov/42456601/
+F02,review/reading_f02/sources.md,7,License linked by publisher,https://creativecommons.org/licenses/by-nc-nd/4.0/
+F02,review/reading_f02/sources.md,15,Ambient AI Scribe Implementation in an Ambulatory Setting in a Single Medical Group,https://medinform.jmir.org/2026/1/e84104
+F02,review/reading_f02/sources.md,15,DOI 10.2196/84104,https://doi.org/10.2196/84104
+F02,review/reading_f02/sources.md,15,PMID 42337645,https://pubmed.ncbi.nlm.nih.gov/42337645/
+F02,review/reading_f02/sources.md,15,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+F02,review/reading_f02/sources.md,32,Ambient AI Scribes in Clinical Practice,https://pubmed.ncbi.nlm.nih.gov/41497288/
+F02,review/reading_f02/sources.md,32,DOI 10.1056/AIoa2501000,https://www.nejm.org/doi/full/10.1056/AIoa2501000
+F02,review/reading_f02/sources.md,32,PMC12768499,https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/
+F03,review/reading_f03/README.md,11,VHA amendment section,https://department.va.gov/privacy/privacy-act-requests/
+F03,review/reading_f03/README.md,11,City of Helsinki own-data section,https://www.hel.fi/en/health-and-social-services/data-and-the-rights-of-the-client/requesting-client-data
+F03,review/reading_f03/README.md,36,Lam et al.,https://pmc.ncbi.nlm.nih.gov/articles/PMC7973482/
+F03,review/reading_f03/README.md,36,"Kujala et al., Table 2",https://www.jmir.org/2022/6/e37438/
+F03,review/reading_f03/routes.md,5,Cambridge instructions,https://www.cambridge.org/core/journals/health-economics-policy-and-law/information/author-instructions/preparing-your-materials
+F03,review/reading_f03/routes.md,5,publishing ethics,https://www.cambridge.org/core/journals/health-economics-policy-and-law/information/journal-policies/publishing-ethics
+F03,review/reading_f03/routes.md,7,OUP general instructions,https://academic.oup.com/healthaffairsscholar/pages/general-instructions
+F03,review/reading_f03/sources.md,3,Oxford's publisher guidance,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+F03,review/reading_f03/sources.md,11,VA privacy office,https://department.va.gov/privacy/privacy-act-requests/
+F03,review/reading_f03/sources.md,12,City of Helsinki,https://www.hel.fi/en/health-and-social-services/data-and-the-rights-of-the-client/requesting-client-data
+F03,review/reading_f03/sources.md,12,Finnish version,https://www.hel.fi/fi/sosiaali-ja-terveyspalvelut/asiakkaan-tiedot-ja-oikeudet/asiakastietojen-pyytaminen
+F03,review/reading_f03/sources.md,13,VHA Directive 1605.01,https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=11388#page=29
+F03,review/reading_f03/sources.md,13,Current catalogue,https://www.va.gov/VHAPUBLICATIONS/publications.cfm?Mode=CURRENT&order=asc&orderby=pub_Number&pub=1
+F03,review/reading_f03/sources.md,14,Kanta guidance on visit information,https://www.kanta.fi/en/appointments-and-diagnoses
+F03,review/reading_f03/sources.md,14,Finnish version,https://www.kanta.fi/kaynnit-ja-diagnoosit
+F03,review/reading_f03/sources.md,15,Kanta professional guidance,https://www.kanta.fi/en/professionals/correction-of-incorrect-data
+F03,review/reading_f03/sources.md,17,two-page print form,https://www.hel.fi/static/liitteet-2019/Kaupunginkanslia/Tietopyyntolomakkeet/henkilotietojen_korjausvaatimus_engl_06_2021.pdf
+F03,review/reading_f03/sources.md,17,eight-page city form,https://www.hel.fi/static/liitteet-2019/Kaupunginkanslia/Tietopyyntolomakkeet/henkilotietojen_korjausvaatimus_eng_09_2022.pdf
+F03,review/reading_f03/sources.md,17,Columbia VA's records office,https://www.va.gov/columbia-south-carolina-health-care/medical-records-office/
+F03,review/reading_f03/sources.md,17,Birmingham's page,https://www.va.gov/birmingham-health-care/programs/privacyfoia/
+F03,review/reading_f03/sources.md,23,PMID 42175282,https://pubmed.ncbi.nlm.nih.gov/42175282/
+F03,review/reading_f03/sources.md,23,DOI 10.3233/SHTI260613,https://doi.org/10.3233/SHTI260613
+F03,review/reading_f03/sources.md,24,Full article,https://pmc.ncbi.nlm.nih.gov/articles/PMC7973482/
+F03,review/reading_f03/sources.md,24,DOI 10.1093/jamia/ocaa293,https://doi.org/10.1093/jamia/ocaa293
+F03,review/reading_f03/sources.md,25,Full article,https://www.jmir.org/2022/6/e37438/
+F03,review/reading_f03/sources.md,25,DOI 10.2196/37438,https://doi.org/10.2196/37438
+F03,review/reading_f03/sources.md,27,"Bell et al., ambulatory note errors",https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2766834
+F04,review/reading_f04/routes.md,3,Health Affairs Scholar,https://academic.oup.com/healthaffairsscholar/pages/general-instructions
+F04,review/reading_f04/routes.md,3,OUP policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+F04,review/reading_f04/routes.md,5,Health Systems,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+F04,review/reading_f04/routes.md,5,Publisher rules,https://taylorandfrancis.com/our-policies/ai-policy/
+F04,review/reading_f04/routes.md,5,use table,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+F04,review/reading_f04/routes.md,5,authorship,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+F04,review/reading_f04/sources.md,5,"Publisher protocol, DOI 10.1186/s12961-025-01338-4",https://link.springer.com/article/10.1186/s12961-025-01338-4
+F04,review/reading_f04/sources.md,6,"Victron Inverter, technical specifications",https://www.victronenergy.com/upload/documents/Datasheet-Inverter-1200VA-5000VA-EN.pdf#page=2
+F04,review/reading_f04/sources.md,7,"Victron Inverter Smart, specifications",https://www.victronenergy.com/upload/documents/Datasheet-Inverter-Smart-1600VA-5000VA-EN-.pdf#page=2
+G01,review/reading_g01/routes.md,5,Journal of Simulation scope,https://www.theorsociety.com/ORS/ORS/Publications/Journals/jos.aspx
+G01,review/reading_g01/routes.md,5,Health Systems scope,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G01,review/reading_g01/routes.md,5,first,https://www.tandfonline.com/action/authorSubmission?journalCode=tjsm20&page=instructions
+G01,review/reading_g01/routes.md,5,second,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G01,review/reading_g01/routes.md,6,Publisher AI policy,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G01,review/reading_g01/routes.md,6,Authorship,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G01,review/reading_g01/sources.md,5,"Canedo et al., indexed purpose and summary",https://pubmed.ncbi.nlm.nih.gov/41570085/
+G01,review/reading_g01/sources.md,6,"Melchiors, Dekker and Kleijn, 1998 working paper, abstract and introduction",https://repub.eur.nl/pub/1538/feweco19981203113150.pdf#page=1
+G02,review/reading_g02/README.md,67,Cudney et al.,https://pubmed.ncbi.nlm.nih.gov/31017064/
+G02,review/reading_g02/README.md,67,Chartier et al.,https://bmjopenquality.bmj.com/content/5/1/u206156.w2532
+G02,review/reading_g02/README.md,67,Hosteins et al.,https://doi.org/10.1016/j.orhc.2023.100408
+G02,review/reading_g02/routes.md,7,"Health Systems, OR Society scope",https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G02,review/reading_g02/routes.md,7,Publisher scope,https://www.tandfonline.com/journals/thss20
+G02,review/reading_g02/routes.md,7,Current author instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G02,review/reading_g02/routes.md,7,title information,https://www.tandfonline.com/journals/thss20/about-this-journal
+G02,review/reading_g02/routes.md,8,"Journal of Simulation, OR Society scope",https://www.theorsociety.com/ORS/ORS/Publications/Journals/jos.aspx
+G02,review/reading_g02/routes.md,8,Current author instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=tjsm20&page=instructions
+G02,review/reading_g02/routes.md,8,title information,https://www.tandfonline.com/journals/tjsm20/about-this-journal
+G02,review/reading_g02/routes.md,10,Taylor & Francis guidance on AI use,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G02,review/reading_g02/routes.md,10,The publisher policy,https://taylorandfrancis.com/our-policies/ai-policy/
+G02,review/reading_g02/routes.md,12,Authorship policy,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G02,review/reading_g02/sources.md,7,PubMed 31017064,https://pubmed.ncbi.nlm.nih.gov/31017064/
+G02,review/reading_g02/sources.md,7,"Emerald, Design/methodology/approach and Findings",https://www.emerald.com/ijhcqa/article-abstract/32/2/499/132888/A-decision-support-simulation-model-for-bed?redirectedFrom=fulltext
+G02,review/reading_g02/sources.md,7,Institutional record,https://scholarsmine.mst.edu/engman_syseng_facwork/724/
+G02,review/reading_g02/sources.md,15,PubMed 27752312,https://pubmed.ncbi.nlm.nih.gov/27752312/
+G02,review/reading_g02/sources.md,15,"BMJ Quality Improvement Reports 5(1), Baseline measurement",https://bmjopenquality.bmj.com/content/5/1/u206156.w2532
+G02,review/reading_g02/sources.md,15,"PDF pp. 2–3, Figures 1 and 2",https://bmjopenquality.bmj.com/content/5/1/u206156.w2532.full.pdf#page=3
+G02,review/reading_g02/sources.md,15,CC BY-NC 2.0,https://creativecommons.org/licenses/by-nc/2.0/
+G02,review/reading_g02/sources.md,23,DTU-hosted version of record,https://backend.orbit.dtu.dk/ws/files/338405451/1-s2.0-S2211692323000310-main.pdf
+G02,review/reading_g02/sources.md,23,10.1016/j.orhc.2023.100408,https://doi.org/10.1016/j.orhc.2023.100408
+G02,review/reading_g02/sources.md,23,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+G02,review/reading_g02/sources.md,25,"Figure 2 and the operating description, article pp. 3–4",https://backend.orbit.dtu.dk/ws/files/338405451/1-s2.0-S2211692323000310-main.pdf#page=5
+G02,review/reading_g02/sources.md,26,"Table 3 and accompanying validation discussion, article pp. 8–9",https://backend.orbit.dtu.dk/ws/files/338405451/1-s2.0-S2211692323000310-main.pdf#page=10
+G02,review/reading_g02/sources.md,35,master’s thesis,https://scholarsmine.mst.edu/masters_theses/7460/
+G03,review/reading_g03/routes.md,7,"Society page, Scope",https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G03,review/reading_g03/routes.md,7,Author instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G03,review/reading_g03/routes.md,7,publisher information,https://www.tandfonline.com/action/journalInformation?journalCode=thss20&show=instructions
+G03,review/reading_g03/routes.md,8,"Society page, Scope",https://www.theorsociety.com/ORS/ORS/Publications/Journals/jos.aspx
+G03,review/reading_g03/routes.md,8,Author instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=tjsm20&page=instructions
+G03,review/reading_g03/routes.md,8,publisher information,https://www.tandfonline.com/action/journalInformation?journalCode=tjsm20&show=instructions
+G03,review/reading_g03/routes.md,10,Taylor & Francis AI guidance,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G03,review/reading_g03/routes.md,10,Authorship requirements,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G03,review/reading_g03/search.md,3,PMID 30441246,https://pubmed.ncbi.nlm.nih.gov/30441246/
+G03,review/reading_g03/search.md,36,average demand study,https://pmc.ncbi.nlm.nih.gov/articles/PMC7788209/
+G03,review/reading_g03/search.md,36,Intensive care demand,https://bmjopen.bmj.com/content/16/12/e120785
+G03,review/reading_g03/search.md,36,older ED lead,https://ieeexplore.ieee.org/document/8513391
+G03,review/reading_g03/search.md,36,ACE unit article,https://pmc.ncbi.nlm.nih.gov/articles/PMC12303744/
+G03,review/reading_g03/sources.md,7,PMID 30441246,https://pubmed.ncbi.nlm.nih.gov/30441246/
+G03,review/reading_g03/sources.md,7,DOI 10.1109/EMBC.2018.8513391,https://doi.org/10.1109/EMBC.2018.8513391
+G03,review/reading_g03/sources.md,7,IEEE record,https://ieeexplore.ieee.org/document/8513391
+G03,review/reading_g03/sources.md,8,PMID 30853121,https://pubmed.ncbi.nlm.nih.gov/30853121/
+G03,review/reading_g03/sources.md,8,DOI 10.1016/j.jen.2019.01.013,https://doi.org/10.1016/j.jen.2019.01.013
+G03,review/reading_g03/sources.md,8,Journal full text,https://www.jenonline.org/article/S0099-1767(18)30342-8/fulltext
+G03,review/reading_g03/sources.md,9,PMID 25270574,https://pubmed.ncbi.nlm.nih.gov/25270574/
+G03,review/reading_g03/sources.md,9,DOI 10.1007/s10729-014-9300-4,https://link.springer.com/article/10.1007/s10729-014-9300-4
+G03,review/reading_g03/sources.md,10,PMID 34417076,https://pubmed.ncbi.nlm.nih.gov/34417076/
+G03,review/reading_g03/sources.md,10,DOI 10.1016/j.jemermed.2021.03.031,https://doi.org/10.1016/j.jemermed.2021.03.031
+G03,review/reading_g03/sources.md,11,PMID 40344534,https://pubmed.ncbi.nlm.nih.gov/40344534/
+G03,review/reading_g03/sources.md,11,DOI 10.1111/jgs.19507,https://onlinelibrary.wiley.com/doi/full/10.1111/jgs.19507
+G03,review/reading_g03/sources.md,11,PMC12303744,https://pmc.ncbi.nlm.nih.gov/articles/PMC12303744/
+G03,review/reading_g03/sources.md,12,"Healthcare 10(5), 820 (2022)",https://www.mdpi.com/2227-9032/10/5/820
+G03,review/reading_g03/sources.md,12,DOI 10.3390/healthcare10050820,https://doi.org/10.3390/healthcare10050820
+G03,review/reading_g03/sources.md,12,PMID 35627957,https://pubmed.ncbi.nlm.nih.gov/35627957/
+G03,review/reading_g03/sources.md,13,Operating suite lunch scheduling,https://www.sciencedirect.com/science/article/pii/S2211692316300091
+G03,review/reading_g03/sources.md,13,DOI 10.1016/j.orhc.2016.07.001,https://doi.org/10.1016/j.orhc.2016.07.001
+G03,review/reading_g03/sources.md,17,Liao et al. §4.2,https://www.mdpi.com/2227-9032/10/5/820
+G03,review/reading_g03/sources.md,30,publisher history,https://www.mdpi.com/2227-9032/10/5/820/notes
+G03,review/reading_g03/sources.md,30,article footer,https://www.mdpi.com/2227-9032/10/5/820
+G03,review/reading_g03/sources.md,30,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+G04,review/reading_g04/routes.md,5,Journal AI policy,https://www.journals.smdm.org/journal-policies/
+G04,review/reading_g04/routes.md,5,Sage publisher policy,https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
+G04,review/reading_g04/routes.md,5,Title-specific authorship,https://www.journals.smdm.org/manuscript-types/
+G04,review/reading_g04/routes.md,5,Sage authorship,https://www.sagepub.com/journals/publication-ethics-policies/authorship-guidelines/
+G04,review/reading_g04/routes.md,7,Journal instructions,https://onlinelibrary.wiley.com/page/journal/14756773/homepage/author-guidelines
+G04,review/reading_g04/routes.md,7,Wiley ethics,https://authors.wiley.com/ethics-guidelines/index.html
+G04,review/reading_g04/sources.md,7,Modeling Financial Outcomes and Quantifying Risk in Episode-Based Payment Models,https://www.ajmc.com/view/modeling-financial-outcomes-and-quantifying-risk-in-episode-based-payment-models
+G04,review/reading_g04/sources.md,7,DOI 10.37765/ajmc.2021.88729,https://doi.org/10.37765/ajmc.2021.88729
+G04,review/reading_g04/sources.md,7,PMID 34460182,https://pubmed.ncbi.nlm.nih.gov/34460182/
+G04,review/reading_g04/sources.md,15,"BPCI Advanced final evaluation technical report, August 2026",https://www.cms.gov/priorities/innovation/data-and-reports/2026/bpci-adv-ar7#page=18
+G04,review/reading_g04/sources.md,28,official appendices,https://www.cms.gov/priorities/innovation/data-and-reports/2026/bpci-adv-ar7-app#page=104
+G04,review/reading_g04/sources.md,32,"Appendix C, pp. C-49–50, parts c and d",https://www.cms.gov/priorities/innovation/data-and-reports/2026/bpci-adv-ar7-app#page=66
+G04,review/reading_g04/sources.md,33,"Appendix J, p. J-2, preamble and Exhibit J.1",https://www.cms.gov/priorities/innovation/data-and-reports/2026/bpci-adv-ar7-app#page=110
+G04,review/reading_g04/sources.md,34,"Historical participation agreement, p. 83, B",https://www.cms.gov/priorities/innovation/files/x/bpciadvanced-participation-agreement.pdf#page=83
+G05,review/reading_g05/README.md,7,PubMed record,https://pubmed.ncbi.nlm.nih.gov/35340826/
+G05,review/reading_g05/README.md,7,publisher identity and abstract,https://link.springer.com/article/10.1007/s10479-022-04645-z
+G05,review/reading_g05/README.md,7,PMC full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC8939402/
+G05,review/reading_g05/README.md,18,Table 4,https://pmc.ncbi.nlm.nih.gov/articles/PMC8939402/
+G05,review/reading_g05/README.md,20,"PMC main article, Table 4, last two rows",https://pmc.ncbi.nlm.nih.gov/articles/PMC8939402/
+G05,review/reading_g05/README.md,24,"Introduction, p. 1601",https://informs-sim.org/wsc08papers/196.pdf#page=1
+G05,review/reading_g05/README.md,24,"Section 3, p. 1603, Figures 1–2",https://informs-sim.org/wsc08papers/196.pdf#page=3
+G05,review/reading_g05/README.md,24,"Sections 5–6, pp. 1605–1607",https://informs-sim.org/wsc08papers/196.pdf#page=5
+G05,review/reading_g05/routes.md,7,society scope,https://www.theorsociety.com/ORS/ORS/Publications/Journals/jos.aspx
+G05,review/reading_g05/routes.md,7,author instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=tjsm20&page=instructions
+G05,review/reading_g05/routes.md,7,journal information,https://www.tandfonline.com/action/journalInformation?journalCode=tjsm20&show=instructions
+G05,review/reading_g05/routes.md,8,society scope,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G05,review/reading_g05/routes.md,8,author instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G05,review/reading_g05/routes.md,8,journal information,https://www.tandfonline.com/action/journalInformation?journalCode=thss20&show=instructions
+G05,review/reading_g05/routes.md,12,Taylor & Francis AI guidance,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G05,review/reading_g05/routes.md,14,Publisher authorship policy,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G05,review/reading_g05/search.md,10,PMC8939402,https://pmc.ncbi.nlm.nih.gov/articles/PMC8939402/
+G05,review/reading_g05/search.md,10,PMID 35340826,https://pubmed.ncbi.nlm.nih.gov/35340826/
+G05,review/reading_g05/search.md,10,Springer,https://link.springer.com/article/10.1007/s10479-022-04645-z
+G05,review/reading_g05/search.md,10,separate PMC table page,https://pmc.ncbi.nlm.nih.gov/articles/PMC8939402/table/Tab4/
+G05,review/reading_g05/search.md,10,publisher table page,https://link.springer.com/article/10.1007/s10479-022-04645-z/tables/4
+G05,review/reading_g05/search.md,29,Conference full text,https://informs-sim.org/wsc08papers/196.pdf#page=3
+G05,review/reading_g05/search.md,29,program,https://informs-sim.org/wsc08papers/abstracts08/HC.htm
+G05,review/reading_g05/search.md,30,"Author bibliography, item 4 at retrieval",https://public.websites.umich.edu/siqian/publications.html
+G05,review/reading_g05/search.md,30,article,https://doi.org/10.1016/j.cor.2025.107368
+G05,review/reading_g05/search.md,30,publisher landing page,https://www.sciencedirect.com/science/article/pii/S0305054825003971
+G05,review/reading_g05/search.md,32,Augsburg,https://pmc.ncbi.nlm.nih.gov/articles/PMC7992985/
+G05,review/reading_g05/search.md,34,PMC13562213,https://pmc.ncbi.nlm.nih.gov/articles/PMC13562213/
+G05,review/reading_g05/search.md,41,PMC article,https://pmc.ncbi.nlm.nih.gov/articles/PMC8939402/
+G05,review/reading_g05/search.md,41,NLM collection description,https://pmc.ncbi.nlm.nih.gov/about/covid-19/
+G05,review/reading_g05/search.md,41,"FAQ, publisher table, Springer Nature row",https://pmc.ncbi.nlm.nih.gov/about/covid-19-faq/
+G06,review/reading_g06/routes.md,5,Health Systems,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G06,review/reading_g06/routes.md,5,Journal of Simulation,https://www.theorsociety.com/ORS/ORS/Publications/Journals/jos.aspx
+G06,review/reading_g06/routes.md,5,Health Systems,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G06,review/reading_g06/routes.md,5,simulation,https://www.tandfonline.com/action/authorSubmission?journalCode=tjsm20&page=instructions
+G06,review/reading_g06/routes.md,5,publisher AI policy,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G06,review/reading_g06/routes.md,5,Authorship,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G06,review/reading_g06/sources.md,3,"University-hosted paper, Methods and Figures 1–2",https://arbor.bfh.ch/server/api/core/bitstreams/16a6af8a-cb2b-415c-a453-85c6269c2a70/content
+G06,review/reading_g06/sources.md,4,"Van der Aalst and Santos, 2021 preprint, abstract",https://arxiv.org/abs/2107.03937
+G07,review/reading_g07/routes.md,5,OR Society scope,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G07,review/reading_g07/routes.md,5,Exact publisher instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G07,review/reading_g07/routes.md,5,Taylor & Francis AI guidance,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G07,review/reading_g07/routes.md,5,Publisher author eligibility,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G07,review/reading_g07/routes.md,7,Author instructions,https://academic.oup.com/healthaffairsscholar/pages/general-instructions
+G07,review/reading_g07/routes.md,7,OUP AI policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+G07,review/reading_g07/sources.md,7,Publisher text and DOI 10.1186/s13690-026-02001-2,https://link.springer.com/article/10.1186/s13690-026-02001-2
+G07,review/reading_g07/sources.md,7,PubMed 42374561,https://pubmed.ncbi.nlm.nih.gov/42374561/
+G07,review/reading_g07/sources.md,7,CC BY-NC-ND 4.0,https://creativecommons.org/licenses/by-nc-nd/4.0/
+G07,review/reading_g07/sources.md,14,Primary full text and DOI 10.1186/s12913-020-05222-5,https://link.springer.com/article/10.1186/s12913-020-05222-5
+G07,review/reading_g07/sources.md,16,CDC full article,https://www.cdc.gov/pcd/issues/2026/26_0064.htm
+G07,review/reading_g07/sources.md,16,DOI,https://doi.org/10.5888/pcd23.260064
+G07,review/reading_g07/sources.md,16,PubMed 42623299,https://pubmed.ncbi.nlm.nih.gov/42623299/
+G07,review/reading_g07/sources.md,18,Publisher abstract,https://publications.aap.org/hospitalpediatrics/article/doi/10.1542/hpeds.2026-009598/211726/Multicenter-Analysis-of-Children-s-Hospital
+G07,review/reading_g07/sources.md,18,DOI,https://doi.org/10.1542/hpeds.2026-009598
+G07,review/reading_g07/sources.md,18,PubMed 43160326,https://pubmed.ncbi.nlm.nih.gov/43160326/
+G08,review/reading_g08/routes.md,7,OR Society,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G08,review/reading_g08/routes.md,7,instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G08,review/reading_g08/routes.md,7,title details,https://www.tandfonline.com/journals/thss20/about-this-journal
+G08,review/reading_g08/routes.md,9,AI policy,https://taylorandfrancis.com/our-policies/ai-policy/
+G08,review/reading_g08/routes.md,9,permitted uses,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G08,review/reading_g08/routes.md,9,Authorship rules,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G08,review/reading_g08/routes.md,13,Journal author guidelines,https://onlinelibrary.wiley.com/page/journal/14756773/homepage/author-guidelines
+G08,review/reading_g08/routes.md,13,Wiley ethics and AI guidance,https://authors.wiley.com/ethics-guidelines/index.html
+G08,review/reading_g08/routes.md,13,ICMJE criteria,https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+G08,review/reading_g08/sources.md,7,PubMed 42644762,https://pubmed.ncbi.nlm.nih.gov/42644762/
+G08,review/reading_g08/sources.md,7,DOI 10.1097/XEB.0000000000000648,https://doi.org/10.1097/XEB.0000000000000648
+G08,review/reading_g08/sources.md,11,Ovid,https://www.ovid.com/10.1097/XEB.0000000000000648
+G08,review/reading_g08/sources.md,11,VU,https://research.vu.nl/en/publications/a-transmural-allied-healthcare-pathway-tulip-a-multi-methods-proc/
+G08,review/reading_g08/sources.md,11,Amsterdam UMC,https://pure.amsterdamumc.nl/en/publications/a-transmural-allied-healthcare-pathway-tulip-a-multi-methods-proc-2/
+G08,review/reading_g08/sources.md,15,DOI 10.1007/s11606-018-4393-y,https://doi.org/10.1007/s11606-018-4393-y
+G08,review/reading_g08/sources.md,15,PubMed 29532297,https://pubmed.ncbi.nlm.nih.gov/29532297/
+G08,review/reading_g08/sources.md,15,full PMC article,https://pmc.ncbi.nlm.nih.gov/articles/PMC6025668/
+G08,review/reading_g08/sources.md,24,DOI 10.17294/2330-0698.2125,https://doi.org/10.17294/2330-0698.2125
+G08,review/reading_g08/sources.md,24,PubMed 42004804,https://pubmed.ncbi.nlm.nih.gov/42004804/
+G08,review/reading_g08/sources.md,24,journal abstract,https://institutionalrepository.aah.org/jpcrr/vol13/iss1/3/
+G08,review/reading_g08/sources.md,24,PMC13086442,https://pmc.ncbi.nlm.nih.gov/articles/PMC13086442/
+G08,review/reading_g08/sources.md,26,journal access policy,https://institutionalrepository.aah.org/jpcrr/about.html
+G08,review/reading_g08/sources.md,34,41598685,https://pubmed.ncbi.nlm.nih.gov/41598685/
+G08,review/reading_g08/sources.md,34,42719118,https://pubmed.ncbi.nlm.nih.gov/42719118/
+G08,review/reading_g08/sources.md,34,42040048,https://pubmed.ncbi.nlm.nih.gov/42040048/
+G08,review/reading_g08/sources.md,34,41650837,https://pubmed.ncbi.nlm.nih.gov/41650837/
+G08,review/reading_g08/sources.md,36,commentary,https://pubmed.ncbi.nlm.nih.gov/29667087/
+G09,review/reading_g09/amendments.md,5,"Census documentation, p. 3",https://www2.census.gov/programs-surveys/acs/replicate_estimates/2024/documentation/5-year/2020-2024_Variance_Replicate_Table_Documentation.pdf
+G09,review/reading_g09/routes.md,5,Health Affairs Scholar,https://academic.oup.com/healthaffairsscholar/pages/general-instructions
+G09,review/reading_g09/routes.md,5,Oxford policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+G09,review/reading_g09/routes.md,6,MDM Policy & Practice,https://www.journals.smdm.org/journal-policies/
+G09,review/reading_g09/routes.md,6,Authorship,https://www.journals.smdm.org/manuscript-types/
+G09,review/reading_g09/routes.md,6,Sage authorship,https://www.sagepub.com/journals/publication-ethics-policies/authorship-guidelines
+G09,review/reading_g09/routes.md,6,AI rules,https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
+G09,review/reading_g09/sources.md,7,"Full text, Figure 1 and limitations",https://pmc.ncbi.nlm.nih.gov/articles/PMC12998767/pdf/#page=4
+G09,review/reading_g09/sources.md,13,original household table B08201,https://api.census.gov/data/2024/acs/acs5/groups/B08201.html
+G09,review/reading_g09/sources.md,14,2024 tract-level variance release,https://www2.census.gov/programs-surveys/acs/replicate_estimates/2024/data/5-year/140/
+G09,review/reading_g09/sources.md,14,Indiana B25044 ZIP,https://www2.census.gov/programs-surveys/acs/replicate_estimates/2024/data/5-year/140/B25044_18.csv.zip
+G09,review/reading_g09/sources.md,14,Variable definitions,https://api.census.gov/data/2024/acs/acs5/groups/B25044.html
+G09,review/reading_g09/sources.md,15,Census methodology pp. 3–4,https://www2.census.gov/programs-surveys/acs/replicate_estimates/2024/documentation/5-year/2020-2024_Variance_Replicate_Table_Documentation.pdf
+G10,review/reading_g10/routes.md,7,"Health Systems, OR Society",https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G10,review/reading_g10/routes.md,7,direct instruction link,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G10,review/reading_g10/routes.md,7,title detail,https://www.tandfonline.com/journals/thss20/about-this-journal
+G10,review/reading_g10/routes.md,7,publisher listing,https://www.tandfonline.com/action/journalInformation?journalCode=thss20&show=instructions
+G10,review/reading_g10/routes.md,8,"Journal of Simulation, OR Society",https://www.theorsociety.com/ORS/ORS/Publications/Journals/jos.aspx
+G10,review/reading_g10/routes.md,8,direct instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=tjsm20&page=instructions
+G10,review/reading_g10/routes.md,8,title detail,https://www.tandfonline.com/journals/tjsm20/about-this-journal
+G10,review/reading_g10/routes.md,8,alternate publisher listing,https://www.tandfonline.com/action/journalInformation?journalCode=tjsm20&show=instructions
+G10,review/reading_g10/routes.md,9,Taylor & Francis AI policy,https://taylorandfrancis.com/our-policies/ai-policy/
+G10,review/reading_g10/routes.md,9,author guidance,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G10,review/reading_g10/routes.md,10,Taylor & Francis article authorship,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G10,review/reading_g10/sources.md,7,selected PubMed item 42153367,https://pubmed.ncbi.nlm.nih.gov/42153367/
+G10,review/reading_g10/sources.md,7,Cambridge version,https://www.cambridge.org/core/journals/disaster-medicine-and-public-health-preparedness/article/abs/hospital-medical-surge-capacity-assessment-and-planning-tools-for-disaster-response-a-systematic-review-and-metaanalysis/6740BFA94E847DF6FFFABF9470A896FF
+G10,review/reading_g10/sources.md,9,PMID 38406181,https://pubmed.ncbi.nlm.nih.gov/38406181/
+G10,review/reading_g10/sources.md,9,Wiley full text,https://onlinelibrary.wiley.com/doi/full/10.1002/nav.22117
+G10,review/reading_g10/sources.md,14,PMID 33295626,https://pubmed.ncbi.nlm.nih.gov/33295626/
+G10,review/reading_g10/sources.md,14,PMC article,https://pmc.ncbi.nlm.nih.gov/articles/PMC7799039/
+G10,review/reading_g10/sources.md,18,"Kara and Şahin, PMID 41353121",https://pubmed.ncbi.nlm.nih.gov/41353121/
+G11,review/reading_g11/README.md,37,US DOE lighting report,https://www.energy.gov/sites/prod/files/2017/08/f36/2017_gateway_swedish-tuning-led_0.pdf#page=21
+G11,review/reading_g11/routes.md,5,OR Society scope,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G11,review/reading_g11/routes.md,5,specific instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G11,review/reading_g11/routes.md,5,journal information,https://www.tandfonline.com/action/journalInformation?journalCode=thss20&show=instructions
+G11,review/reading_g11/routes.md,7,Taylor & Francis AI policy,https://taylorandfrancis.com/our-policies/ai-policy/
+G11,review/reading_g11/routes.md,7,activity matrix,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G11,review/reading_g11/routes.md,7,Authorship criteria,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G11,review/reading_g11/routes.md,9,Publisher record,https://www.wolterskluwer.com/en/solutions/ovid/journal-of-healthcare-management-14035
+G11,review/reading_g11/routes.md,9,ACHE Journals,https://www.ache.org/Publishing/Periodicals
+G11,review/reading_g11/routes.md,9,Journal instructions,https://journals.lww.com/jhmonline/pages/informationforauthors.aspx
+G11,review/reading_g11/routes.md,11,Lippincott ethics and AI requirements,https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing
+G11,review/reading_g11/sources.md,7,live PubMed entry,https://pubmed.ncbi.nlm.nih.gov/42891126/
+G11,review/reading_g11/sources.md,7,PMC13673323,https://pmc.ncbi.nlm.nih.gov/articles/PMC13673323/
+G11,review/reading_g11/sources.md,7,DOI 10.7759/cureus.116338,https://doi.org/10.7759/cureus.116338
+G11,review/reading_g11/sources.md,13,PubMed 34849606,https://pubmed.ncbi.nlm.nih.gov/34849606/
+G11,review/reading_g11/sources.md,13,PMC full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC10364739/
+G11,review/reading_g11/sources.md,13,DOI 10.1093/bjs/znab406,https://doi.org/10.1093/bjs/znab406
+G11,review/reading_g11/sources.md,17,"US Department of Energy GATEWAY report on Swedish Hospital lighting, August 2017",https://www.energy.gov/sites/prod/files/2017/08/f36/2017_gateway_swedish-tuning-led_0.pdf#page=21
+G11,review/reading_g11/sources.md,17,DOE record copy,https://www.energy.gov/documents/2017gatewayswedish-tuning-ledpdf-1
+G11,review/reading_g11/sources.md,28,Publisher highlights and abstract,https://www.sciencedirect.com/science/article/abs/pii/S0306261916305396
+G11,review/reading_g11/sources.md,28,DOI 10.1016/j.apenergy.2016.04.078,https://doi.org/10.1016/j.apenergy.2016.04.078
+G11,review/reading_g11/sources.md,28,author university list RI43,https://www.docenti.unina.it/webdocenti-be/allegati/contenuti/1485201#page=8
+G11,review/reading_g11/sources.md,34,ward behavior change,https://www.mdpi.com/1996-1073/14/20/6523
+G11,review/reading_g11/sources.md,34,a tray optimization review,https://pmc.ncbi.nlm.nih.gov/articles/PMC12084675/
+G12,review/reading_g12/learn.md,31,Figure 7 on p. 31,https://www.nao.org.uk/wp-content/uploads/2026/12/digital-patient-records-and-nhs-productivity.pdf#page=33
+G12,review/reading_g12/sources.md,7,Wolters Kluwer listing,https://www.wolterskluwer.com/en/solutions/ovid/journal-of-healthcare-management-14035
+G12,review/reading_g12/sources.md,7,journal’s author instructions,https://journals.lww.com/jhmonline/pages/informationforauthors.aspx
+G12,review/reading_g12/sources.md,7,Lippincott’s ethics guidance,https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing
+G12,review/reading_g12/sources.md,9,society’s AI rules,https://www.journals.smdm.org/journal-policies/
+G12,review/reading_g12/sources.md,9,joint journal authorship instructions,https://www.journals.smdm.org/manuscript-types/
+G12,review/reading_g12/sources.md,9,publisher policy,https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
+G12,review/reading_g12/sources.md,15,Digital patient records and NHS productivity,https://www.nao.org.uk/reports/digital-patient-records-and-nhs-productivity/
+G12,review/reading_g12/sources.md,15,"Official report, printed pp. 30–32, paragraphs 2.14–2.18 and Figure 7",https://www.nao.org.uk/wp-content/uploads/2026/12/digital-patient-records-and-nhs-productivity.pdf#page=32
+G12,review/reading_g12/sources.md,17,UK Parliament answer to written question 65991,https://questions-statements.parliament.uk/written-questions/detail/2025-07-08/65991/
+G12,review/reading_g12/sources.md,17,"Digital, Data and Technology Playbook",https://www.gov.uk/government/publications/the-digital-data-and-technology-playbook/the-digital-data-and-technology-playbook-html
+G12,review/reading_g12/sources.md,19,Conduct a DTAC assessment,https://digital.nhs.uk/services/digital-technology-assessment-criteria-dtac/conduct-a-dtac-assessment
+G12,review/reading_g12/sources.md,19,How DTAC works,https://digital.nhs.uk/services/digital-technology-assessment-criteria-dtac/how-dtac-works
+G12,review/reading_g12/sources.md,21,Value based procurement national standard guidance for medical technology,https://www.gov.uk/government/publications/value-based-procurement-for-medical-technology/value-based-procurement-national-standard-guidance-for-medical-technology
+G12,review/reading_g12/sources.md,25,Developing drug formularies for the “National Medical Holding” JSC,https://journals.sagepub.com/doi/10.3233/JRS-150686
+G12,review/reading_g12/sources.md,25,PMID 26639709,https://pubmed.ncbi.nlm.nih.gov/26639709/
+G13,review/reading_g13/routes.md,7,OR Society scope,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G13,review/reading_g13/routes.md,7,publisher overview,https://www.tandfonline.com/action/journalInformation?journalCode=thss20&show=instructions
+G13,review/reading_g13/routes.md,7,submission instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G13,review/reading_g13/routes.md,9,Taylor & Francis AI policy,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G13,review/reading_g13/routes.md,9,Authorship requirements,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G13,review/reading_g13/routes.md,13,Wolters Kluwer,https://www.wolterskluwer.com/en/solutions/ovid/journal-of-healthcare-management-14035
+G13,review/reading_g13/routes.md,13,ACHE,https://www.ache.org/Publishing/Periodicals
+G13,review/reading_g13/routes.md,13,Specific author instructions,https://journals.lww.com/jhmonline/pages/informationforauthors.aspx
+G13,review/reading_g13/routes.md,15,Lippincott publication ethics,https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing
+G13,review/reading_g13/sources.md,7,PubMed 40959662,https://pubmed.ncbi.nlm.nih.gov/40959662/
+G13,review/reading_g13/sources.md,7,DOI,https://doi.org/10.1016/j.conctc.2025.101485
+G13,review/reading_g13/sources.md,9,publisher's indexed methods passage,https://www.sciencedirect.com/science/article/pii/S2451865425000596
+G13,review/reading_g13/sources.md,11,PMC page,https://pmc.ncbi.nlm.nih.gov/articles/PMC12434995/
+G13,review/reading_g13/sources.md,15,"Publisher main text, DOI 10.1200/OP.24.00164",https://ascopubs.org/doi/10.1200/OP.24.00164
+G13,review/reading_g13/sources.md,19,"Publisher preview, DOI 10.1016/j.ejor.2010.04.032",https://www.sciencedirect.com/science/article/abs/pii/S0377221710003516
+G13,review/reading_g13/sources.md,25,PMC5872813,https://pmc.ncbi.nlm.nih.gov/articles/PMC5872813/
+G13,review/reading_g13/sources.md,25,Trials 10.1186/s13063-020-4079-8,https://doi.org/10.1186/s13063-020-4079-8
+G13,review/reading_g13/sources.md,25,"Choi et al., PMID 30222419",https://pubmed.ncbi.nlm.nih.gov/30222419/
+G14,review/reading_g14/routes.md,7,author guidelines,https://onlinelibrary.wiley.com/page/journal/14756773/homepage/author-guidelines
+G14,review/reading_g14/routes.md,7,Wiley ethics guidance,https://authors.wiley.com/ethics-guidelines/index.html
+G14,review/reading_g14/routes.md,11,publisher record,https://www.wolterskluwer.com/en/solutions/ovid/journal-of-healthcare-management-14035
+G14,review/reading_g14/routes.md,11,journal instructions,https://journals.lww.com/jhmonline/pages/informationforauthors.aspx
+G14,review/reading_g14/routes.md,11,journal home,https://journals.lww.com/jhmonline/pages/default.aspx
+G14,review/reading_g14/routes.md,11,society page,https://www.ache.org/learning-center/publications/journals/journal-of-healthcare-management
+G14,review/reading_g14/routes.md,13,Lippincott ethics guidance,https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing
+G14,review/reading_g14/routes.md,15,ICMJE conditions,https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+G14,review/reading_g14/sources.md,7,PubMed 35617593,https://pubmed.ncbi.nlm.nih.gov/35617593/
+G14,review/reading_g14/sources.md,7,DOI 10.1097/PTS.0000000000000920,https://doi.org/10.1097/PTS.0000000000000920
+G14,review/reading_g14/sources.md,7,public legislative copy,https://legislature.vermont.gov/Documents/2022/WorkGroups/House%20Health%20Care/Health%20Care%20Workforce/W~Elizabeth%20Deutsch~Study-%20Muir%20et%20al.%20%282021%29.%20Evaluating%20the%20Costs%20of%20Nurse%20Burnout-Attributed%20Turnover-%20A%20Markov%20Modeling%20Approach.%20Journal%20of%20Patient%20Safety.%20~2-9-2022.pdf
+G14,review/reading_g14/sources.md,21,PubMed 43192180,https://pubmed.ncbi.nlm.nih.gov/43192180/
+G14,review/reading_g14/sources.md,21,DOI 10.1097/NNA.0000000000001808,https://doi.org/10.1097/NNA.0000000000001808
+G14,review/reading_g14/sources.md,27,Publisher and DOI 10.5271/sjweh.3969,https://www.sjweh.fi/article/3969
+G14,review/reading_g14/sources.md,27,"PMID 34052852, full PMC8504546",https://pmc.ncbi.nlm.nih.gov/articles/PMC8504546/
+G14,review/reading_g14/sources.md,34,Publisher,https://www.sciencedirect.com/science/article/pii/S0029655426000175
+G14,review/reading_g14/sources.md,34,DOI 10.1016/j.outlook.2026.102694,https://doi.org/10.1016/j.outlook.2026.102694
+G14,review/reading_g14/sources.md,34,PMID 41680014,https://pubmed.ncbi.nlm.nih.gov/41680014/
+G14,review/reading_g14/sources.md,34,PMC13183457,https://pmc.ncbi.nlm.nih.gov/articles/PMC13183457/
+G14,review/reading_g14/sources.md,42,"Volk, Hultquist and Struwe, PMID 41325049",https://pubmed.ncbi.nlm.nih.gov/41325049/
+G14,review/reading_g14/sources.md,42,DOI,https://doi.org/10.1097/NNA.0000000000001661
+G14,review/reading_g14/sources.md,43,"Cho, Bretthauer and Schoenfelder, PMID 38019329",https://pubmed.ncbi.nlm.nih.gov/38019329/
+G14,review/reading_g14/sources.md,43,DOI,https://doi.org/10.1007/s10729-023-09659-y
+G14,review/reading_g14/sources.md,44,42233956,https://pubmed.ncbi.nlm.nih.gov/42233956/
+G14,review/reading_g14/sources.md,44,15241077,https://pubmed.ncbi.nlm.nih.gov/15241077/
+G15,review/reading_g15/README.md,9,"published DC neurology data, Tables 1–4",https://www.jmir.org/2026/1/e98695/
+G15,review/reading_g15/README.md,22,"Chicago, Table 1",https://www.mdpi.com/2227-9032/12/15/1505
+G15,review/reading_g15/README.md,23,randomized email study,https://doi.org/10.1093/jamiaopen/ooag064
+G15,review/reading_g15/design.md,5,DC lead,https://www.jmir.org/2026/1/e98695/
+G15,review/reading_g15/design.md,7,Chicago comparator,https://pmc.ncbi.nlm.nih.gov/articles/PMC11311389/
+G15,review/reading_g15/design.md,7,email trial,https://doi.org/10.1093/jamiaopen/ooag064
+G15,review/reading_g15/routes.md,5,Health Affairs Scholar instructions,https://academic.oup.com/healthaffairsscholar/pages/general-instructions
+G15,review/reading_g15/routes.md,5,Oxford journals policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+G15,review/reading_g15/routes.md,6,JMIR Medical Informatics,https://medinform.jmir.org/author-information/instructions-for-authors
+G15,review/reading_g15/routes.md,6,JMIR authorship standard,https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria
+G15,review/reading_g15/routes.md,6,generative AI disclosure policy,https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
+G15,review/reading_g15/sources.md,7,"Study Design, Measures, Geographic Assignment and Tables 1, 2 and 4",https://www.jmir.org/2026/1/e98695/
+G15,review/reading_g15/sources.md,11,PMC Methods §§2.3.4–6 and Results,https://pmc.ncbi.nlm.nih.gov/articles/PMC11311389/
+G15,review/reading_g15/sources.md,11,Publisher Table 1 and Results,https://www.mdpi.com/2227-9032/12/15/1505
+G15,review/reading_g15/sources.md,15,"Brietzke and colleagues, JAMIA Open, Study sample, Intervention conditions, Analysis and Figure 2",https://doi.org/10.1093/jamiaopen/ooag064
+G15,review/reading_g15/sources.md,19,small prenatal interview study,https://formative.jmir.org/2018/1/e6/
+G16,review/reading_g16/practice_check.md,3,"Ramelson et al., Table 4",https://doi.org/10.1093/jamia/ocy004
+G16,review/reading_g16/routes.md,5,Instructions,https://academic.oup.com/jamiaopen/pages/general_instructions
+G16,review/reading_g16/routes.md,5,Oxford AI policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+G16,review/reading_g16/routes.md,7,OR Society,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G16,review/reading_g16/routes.md,7,indexed publisher overview,https://www.tandfonline.com/action/journalInformation?journalCode=thss20&show=instructions
+G16,review/reading_g16/routes.md,7,Full title guidelines,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G16,review/reading_g16/routes.md,7,Taylor & Francis AI policy,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G16,review/reading_g16/routes.md,7,Publisher authorship criteria,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G16,review/reading_g16/sources.md,7,Publisher full text,https://www.cambridge.org/core/journals/canadian-journal-on-aging-la-revue-canadienne-du-vieillissement/article/mental-health-care-navigation-program-for-older-adults-scope-of-practice-and-patient-outcomes/93D17C1B66502C7873DEF4BD44495DF8
+G16,review/reading_g16/sources.md,7,DOI,https://doi.org/10.1017/S0714980826100816
+G16,review/reading_g16/sources.md,7,PubMed 42712035,https://pubmed.ncbi.nlm.nih.gov/42712035/
+G16,review/reading_g16/sources.md,7,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+G16,review/reading_g16/sources.md,15,Publisher text and Table 4,https://academic.oup.com/jamia/article-pdf/25/6/715/24969603/ocy004.pdf
+G16,review/reading_g16/sources.md,15,DOI,https://doi.org/10.1093/jamia/ocy004
+G16,review/reading_g16/sources.md,15,archived record,https://pmc.ncbi.nlm.nih.gov/articles/PMC7647022/
+G16,review/reading_g16/sources.md,15,PubMed 29471355,https://pubmed.ncbi.nlm.nih.gov/29471355/
+G16,review/reading_g16/sources.md,19,Publisher report,https://www.annfammed.org/content/annalsfm/16/4/346.full.pdf
+G16,review/reading_g16/sources.md,19,DOI,https://doi.org/10.1370/afm.2263
+G16,review/reading_g16/sources.md,19,PubMed 29987084,https://pubmed.ncbi.nlm.nih.gov/29987084/
+G16,review/reading_g16/sources.md,21,"CMS Quality ID 374, 2026 specification",https://qpp.cms.gov/docs/QPP_quality_measure_specifications/CQM-Measures/2026_Measure_374_MIPSCQM.pdf#page=3
+G16,review/reading_g16/sources.md,27,pediatric handoff report,https://pubmed.ncbi.nlm.nih.gov/37061906/
+G17,review/reading_g17/sources.md,5,"Augeard and colleagues, indexed abstract",https://pubmed.ncbi.nlm.nih.gov/40636942/
+G17,review/reading_g17/sources.md,5,full-text link,https://pmc.ncbi.nlm.nih.gov/articles/PMC12239774/
+G17,review/reading_g17/sources.md,6,Teamwork evaluation in simulation,https://pmc.ncbi.nlm.nih.gov/articles/PMC8936887/
+G17,review/reading_g17/sources.md,7,Administrative management simulation,https://pmc.ncbi.nlm.nih.gov/articles/PMC8936880/
+G18,review/reading_g18/routes.md,5,"JAMIA Open, authorship and disclosure",https://academic.oup.com/jamiaopen/pages/General_Instructions
+G18,review/reading_g18/routes.md,5,Oxford policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+G18,review/reading_g18/routes.md,6,Health Systems,https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx
+G18,review/reading_g18/routes.md,6,title instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions
+G18,review/reading_g18/routes.md,6,publisher policy,https://taylorandfrancis.com/our-policies/ai-policy/
+G18,review/reading_g18/routes.md,6,use table,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G18,review/reading_g18/routes.md,6,authorship criteria,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G18,review/reading_g18/sources.md,5,"Schmidt et al., publisher abstract",https://www.sciencedirect.com/science/article/pii/S1473050225002447
+G18,review/reading_g18/sources.md,5,university record,https://www.fh-dortmund.de/publikationen/fis.import.pub.de.10254.php?loc=en-US
+G18,review/reading_g18/sources.md,6,CDC NHSN Hospital Bed Capacity Project instruction book,https://www.cdc.gov/nhsn/bed-capacity/Connectivity-Initiative_Hospital-Bed-Capacity-Project-Instruction-Book.pdf
+G18,review/reading_g18/sources.md,7,Interhospital resource coordination study,https://pmc.ncbi.nlm.nih.gov/articles/PMC8940726/
+G19,review/reading_g19/aggregate_design.md,5,VoiceAlign,https://a11y.ist.psu.edu/downloads/IUI_2026__VoiceAlign.pdf#page=12
+G19,review/reading_g19/routes.md,5,ACM ASSETS call,https://assets26.sigaccess.org/call_for_papers.html
+G19,review/reading_g19/routes.md,5,technical paper track,https://assets26.sigaccess.org/technical_papers.html
+G19,review/reading_g19/routes.md,5,ACM authorship policy,https://www.acm.org/publications/policies/new-acm-policy-on-authorship
+G19,review/reading_g19/routes.md,5,FAQ,https://www.acm.org/publications/policies/frequently-asked-questions
+G19,review/reading_g19/routes.md,7,JMIR Human Factors scope,https://humanfactors.jmir.org/about-journal/focus-and-scope
+G19,review/reading_g19/routes.md,7,Title instructions,https://humanfactors.jmir.org/author-information/instructions-for-authors
+G19,review/reading_g19/routes.md,9,JMIR AI policy,https://support.jmir.org/hc/en-us/articles/13387268671771-JMIR-Publications-Editorial-Policy-on-the-use-of-generative-AI-during-manuscript-preparation
+G19,review/reading_g19/routes.md,10,JMIR authorship,https://support.jmir.org/hc/en-us/articles/115004439228-Who-should-be-listed-as-an-author-and-who-should-sign-the-publication-form-authorship-criteria
+G19,review/reading_g19/routes.md,12,JAMIA Open,https://academic.oup.com/jamiaopen/pages/General_Instructions
+G19,review/reading_g19/routes.md,12,OUP policy,https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors
+G19,review/reading_g19/sources.md,7,PubMed 42995698,https://pubmed.ncbi.nlm.nih.gov/42995698/
+G19,review/reading_g19/sources.md,7,journal DOI 10.2196/90442,https://rehab.jmir.org/2026/1/e90442
+G19,review/reading_g19/sources.md,8,DOI 10.1145/3742413.3789167,https://doi.org/10.1145/3742413.3789167
+G19,review/reading_g19/sources.md,8,institutional paper,https://a11y.ist.psu.edu/downloads/IUI_2026__VoiceAlign.pdf#page=12
+G19,review/reading_g19/sources.md,9,Microsoft Research,https://www.microsoft.com/en-us/research/publication/voice-typing-new-speech-interaction-model-dictation-touchscreen-devices-2/
+G19,review/reading_g19/sources.md,9,author-hosted paper,https://www.cs.cmu.edu/~anujk1/CHI2012a.pdf#page=6
+G19,review/reading_g19/sources.md,15,Keyboard 2.1.1,https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html
+G19,review/reading_g19/sources.md,15,Label in Name 2.5.3,https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html
+G19,review/reading_g19/sources.md,15,Status Messages 4.1.3,https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html
+G19,review/reading_g19/sources.md,16,Error Prevention 3.3.4,https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html
+G19,review/reading_g19/sources.md,16,Redundant Entry 3.3.7,https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html
+G19,review/reading_g19/sources.md,17,license and attribution terms,https://creativecommons.org/licenses/by/4.0/
+G20,review/reading_g20/README.md,9,On the reproducibility of discrete-event simulation studies in health research: an empirical study using open models,https://doi.org/10.1080/17477778.2025.2552177
+G20,review/reading_g20/README.md,9,"team report, §5.2",https://pythonhealthdatascience.github.io/stars_wp1_summary/pages/reproduction.html
+G20,review/reading_g20/README.md,12,"Project protocol summary §§3.1, 3.3–3.4",https://pythonhealthdatascience.github.io/stars_wp1_summary/pages/protocol.html
+G20,review/reading_g20/README.md,28,A computational reproducibility study of PLOS ONE articles featuring longitudinal data analyses,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0251194
+G20,review/reading_g20/README.md,28,23 May 2022 correction,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0269047
+G20,review/reading_g20/README.md,31,"Published PDF, pp. 8–9, Table 4 and interpretation paragraph",https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0251194&type=printable#page=8
+G20,review/reading_g20/README.md,36,"National Academies, 2019, chapter 3, discussion following Table 3-1",https://www.nationalacademies.org/read/25303/chapter/6
+G20,review/reading_g20/attribution.md,1,published study,https://doi.org/10.1080/17477778.2025.2552177
+G20,review/reading_g20/attribution.md,1,research team’s companion table §5.2,https://pythonhealthdatascience.github.io/stars_wp1_summary/pages/reproduction.html
+G20,review/reading_g20/attribution.md,1,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+G20,review/reading_g20/attribution.md,3,"Seibold, Czerny, Decke, Dieterle, Eder, Fohr and colleagues (2021)",https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0251194
+G20,review/reading_g20/attribution.md,3,2022 affiliation correction,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0269047
+G20,review/reading_g20/routes.md,5,Author AI rules,https://journals.plos.org/plosone/s/ethical-publishing-practice
+G20,review/reading_g20/routes.md,5,authorship criteria and contributions section,https://journals.plos.org/plosone/s/authorship
+G20,review/reading_g20/routes.md,5,publication criteria,https://journals.plos.org/plosone/s/criteria-for-publication
+G20,review/reading_g20/routes.md,6,Society scope,https://www.theorsociety.com/ORS/ORS/Publications/Journals/jos.aspx
+G20,review/reading_g20/routes.md,6,title instructions,https://www.tandfonline.com/action/authorSubmission?journalCode=tjsm20&page=instructions
+G20,review/reading_g20/routes.md,6,alternative publisher page,https://www.tandfonline.com/action/journalInformation?journalCode=tjsm20&show=instructions
+G20,review/reading_g20/routes.md,6,Taylor & Francis AI rules,https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
+G20,review/reading_g20/routes.md,6,Authorship policy,https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/
+G20,review/reading_g20/search.md,11,Journal of Simulation,https://doi.org/10.1080/17477778.2025.2552177
+G20,review/reading_g20/search.md,11,journal PDF,https://www.tandfonline.com/doi/pdf/10.1080/17477778.2025.2552177
+G20,review/reading_g20/search.md,11,STARS §5.2,https://pythonhealthdatascience.github.io/stars_wp1_summary/pages/reproduction.html
+G20,review/reading_g20/search.md,11,§§3.1 and 3.3–3.4,https://pythonhealthdatascience.github.io/stars_wp1_summary/pages/protocol.html
+G20,review/reading_g20/search.md,11,team report licence,https://pythonhealthdatascience.github.io/stars_wp1_summary/
+G20,review/reading_g20/search.md,11,arXiv v1,https://arxiv.org/html/2501.13137v1
+G20,review/reading_g20/search.md,12,PLOS ONE,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0251194
+G20,review/reading_g20/search.md,12,PMID 34153038,https://pubmed.ncbi.nlm.nih.gov/34153038/
+G20,review/reading_g20/search.md,12,printable PDF,https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0251194&type=printable#page=8
+G20,review/reading_g20/search.md,12,"2022 correction, e0269047",https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0269047
+G20,review/reading_g20/search.md,12,PMID 35604918,https://pubmed.ncbi.nlm.nih.gov/35604918/
+G20,review/reading_g20/search.md,13,"NIHR Open Research 6:68, version 2",https://openresearch.nihr.ac.uk/articles/6-68/v2
+G20,review/reading_g20/search.md,14,"NIHR Open Research 3:48, version 2",https://openresearch.nihr.ac.uk/articles/3-48
+G20,review/reading_g20/search.md,15,Nine-team observational comparison,https://pubmed.ncbi.nlm.nih.gov/36826399/
+G20,review/reading_g20/search.md,15,PMC10114120,https://pmc.ncbi.nlm.nih.gov/articles/PMC10114120/
+G20,review/reading_g20/search.md,16,PMID 15774236,https://pubmed.ncbi.nlm.nih.gov/15774236/
+G20,review/reading_g20/search.md,16,DOI 10.3310/hta9130,https://doi.org/10.3310/hta9130
+G20,review/reading_g20/search.md,16,publisher page,https://www.journalslibrary.nihr.ac.uk/hta/hta9130
+G20,review/reading_g20/search.md,18,National Academies report,https://www.nationalacademies.org/read/25303/chapter/6
+G20,review/reading_g20/search.md,18,PMC8216542,https://pmc.ncbi.nlm.nih.gov/articles/PMC8216542/

@@ -1,0 +1,6 @@
+feed,event,id,effective,received,kind,dollars,ref,source_note
+F07,G03,G,70,75,release,2700,G02,Final order close
+F08,E02,E,72,76,invoice,14900,,Installation
+F09,C03,C,73,77,expand,1600,C02,Final conversion price
+F10,C04,C,79,80,invoice,1400,,Conversion work on C
+F11,C04,C,79,80,invoice,1400,,Conversion work on C

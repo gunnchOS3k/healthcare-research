@@ -1,0 +1,1 @@
+With three lost packets, bursts preserve 1.5 complete reports on average versus one for spaced gaps. The result reverses at minimum two. Keep completeness visible and ask reviewers which fields matter before crediting partial reports. Check coverage by location with authorized data before assigning resources.

@@ -1,0 +1,130 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:ambient AND TITLE_ABS:scribe AND TITLE_ABS:usability",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aambient+AND+TITLE_ABS%3Ascribe+AND+TITLE_ABS%3Ausability&format=json&pageSize=6&resultType=core",
+ "total": 19,
+ "records": [
+  {
+   "pmid": "42995698",
+   "doi": "10.2196/90442",
+   "pmcid": "PMC13788430",
+   "title": "AI Scribe in Specialized Rehabilitation: Usability Study of Perceived Usability and Usefulness Among Physicians and Psychologists.",
+   "authorString": "Engan HK, Landstad I, Sand K, Evenshaug S, Henjum Halsnes E.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR rehabilitation and assistive technologies",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43077293",
+   "doi": "10.1093/jamia/ocag192",
+   "pmcid": "PMC13897578",
+   "title": "Rapid comparative evaluation of 2 ambient artificial intelligence applications in a learning health system.",
+   "authorString": "Dorr DA, Joslin T, Young E, Cheng A, Pipalia A, Mohan V, Gold JA.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of the American Medical Informatics Association : JAMIA",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42902352",
+   "doi": "10.1186/s13643-026-03220-y",
+   "pmcid": "PMC13682100",
+   "title": "Effectiveness and user experience of ambient artificial intelligence-driven scribe technology among clinicians: a protocol for a systematic review.",
+   "authorString": "Shankar R, Kumar FDS, Bundele A, Mukhopadhyay A.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Systematic reviews",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42208058",
+   "doi": "10.2196/89996",
+   "pmcid": "PMC13218648",
+   "title": "Ambient AI Scribes to Create Educational Feedback Notes for Medical Students: Randomized Trial.",
+   "authorString": "Talwalkar JS, Chartash D, Zhang L, Makutonin M, Safranek CW, Sidamon-Eristoff AE, Schwamm LH, Wright DS.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Randomized Controlled Trial",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR medical education",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42141955",
+   "doi": "10.1002/lary.70625",
+   "pmcid": "PMC13569637",
+   "title": "Ambient Artificial Intelligence Scribes: A Scoping Review With Implications for Otolaryngology.",
+   "authorString": "Nallapaneni S, Crafton CL, Cabrera CI, Mosca C, Rodriguez K, Rangarajan SV, D'Anza B.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Scoping Review",
+     "review-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The Laryngoscope",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41734793",
+   "doi": "10.1055/a-2818-1706",
+   "pmcid": null,
+   "title": "Crossover Evaluation of Two Ambient AI Scribe Tools in the Emergency Department.",
+   "authorString": "Webb J, Chu L, Turer RW, Chen C, Rousseau JF, Salter A, Courtney DM, Higashi RT, Guzman N, Chapman WW, Willett D, McDonald SA.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Applied clinical informatics",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:44:06.923986+00:00"
+}

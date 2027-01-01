@@ -1,0 +1,456 @@
+{
+  "E480.archive": {
+    "asset": "E480.archive",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 480,
+    "edition": "E480",
+    "fingerprint": "dbd3b62c12e179bfbfc94dca3c4b6cd782ee88794b1ec6104bf575e0769a5f50",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Stewardship, permissions, retention, version history and destination",
+    "parents": {
+      "E480.poster": "6eacd04e529e7fb88a30535521cd3849aff1d2c35ed0436845a886475a5c7be9",
+      "E480.practitioner": "69dbb11fe7c1c93a9f12e289c4b40b3ebad85e8cc8f1ff0745f7c355ff395e34",
+      "E480.reader": "a65d7fe4c69316c29f197bcfe6f3f129b9b5fa74605b003151a7fb14542712f2"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "156519226b42b50dd4b9171e834afd9d9aab45cc100ca27e701fe0a32e1a85c3"
+  },
+  "E480.count": {
+    "asset": "E480.count",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 480,
+    "edition": "E480",
+    "fingerprint": "1e7d6b163da545485bdd8037b77c8d0c65b0a8f4c222063b5bff0c391d2f0f99",
+    "local_reviewers": 1,
+    "measures": {
+      "opened": {
+        "cases": 12,
+        "closed_now": 6,
+        "first_closures": 7
+      },
+      "ready": {
+        "cases": 12,
+        "closed_now": 6,
+        "first_closures": 7
+      }
+    },
+    "needs": "Human source and representation checks",
+    "parents": {
+      "E480.source": "ee57ee4f76bbbecb7913b72e8afcb7a6cac61312ee3e8359a0a4fb1a73cdec02"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "156519226b42b50dd4b9171e834afd9d9aab45cc100ca27e701fe0a32e1a85c3"
+  },
+  "E480.description": {
+    "asset": "E480.description",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 480,
+    "edition": "E480",
+    "fingerprint": "a30860b22a3e90682be8245acb80b0d7666b3cb2f8e1d04d85b023f06e7a73e5",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Human source and representation checks",
+    "parents": {
+      "E480.count": "1e7d6b163da545485bdd8037b77c8d0c65b0a8f4c222063b5bff0c391d2f0f99",
+      "E480.time": "346f86d26d812fa93da78827c9dbd0ef67c6aadb95b72ba185d297b9e1481319",
+      "E480.window": "00c0b77583ae26e121d43ac4b0f911259cddf78edbdacbb17b37c1b809565971"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "156519226b42b50dd4b9171e834afd9d9aab45cc100ca27e701fe0a32e1a85c3"
+  },
+  "E480.poster": {
+    "asset": "E480.poster",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 480,
+    "edition": "E480",
+    "fingerprint": "6eacd04e529e7fb88a30535521cd3849aff1d2c35ed0436845a886475a5c7be9",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Venue, rights, prior disclosure, accessibility, authorship and AI history",
+    "parents": {
+      "E480.count": "1e7d6b163da545485bdd8037b77c8d0c65b0a8f4c222063b5bff0c391d2f0f99",
+      "E480.description": "a30860b22a3e90682be8245acb80b0d7666b3cb2f8e1d04d85b023f06e7a73e5",
+      "E480.time": "346f86d26d812fa93da78827c9dbd0ef67c6aadb95b72ba185d297b9e1481319",
+      "E480.window": "00c0b77583ae26e121d43ac4b0f911259cddf78edbdacbb17b37c1b809565971"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "156519226b42b50dd4b9171e834afd9d9aab45cc100ca27e701fe0a32e1a85c3"
+  },
+  "E480.practitioner": {
+    "asset": "E480.practitioner",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 480,
+    "edition": "E480",
+    "fingerprint": "69dbb11fe7c1c93a9f12e289c4b40b3ebad85e8cc8f1ff0745f7c355ff395e34",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Workflow evidence, local authority, operational costs and scope",
+    "parents": {
+      "E480.time": "346f86d26d812fa93da78827c9dbd0ef67c6aadb95b72ba185d297b9e1481319"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "156519226b42b50dd4b9171e834afd9d9aab45cc100ca27e701fe0a32e1a85c3"
+  },
+  "E480.reader": {
+    "asset": "E480.reader",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 480,
+    "edition": "E480",
+    "fingerprint": "a65d7fe4c69316c29f197bcfe6f3f129b9b5fa74605b003151a7fb14542712f2",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Comprehension, accessibility, purpose and evidence limits",
+    "parents": {
+      "E480.count": "1e7d6b163da545485bdd8037b77c8d0c65b0a8f4c222063b5bff0c391d2f0f99",
+      "E480.description": "a30860b22a3e90682be8245acb80b0d7666b3cb2f8e1d04d85b023f06e7a73e5"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "156519226b42b50dd4b9171e834afd9d9aab45cc100ca27e701fe0a32e1a85c3"
+  },
+  "E480.source": {
+    "asset": "E480.source",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 480,
+    "edition": "E480",
+    "fingerprint": "ee57ee4f76bbbecb7913b72e8afcb7a6cac61312ee3e8359a0a4fb1a73cdec02",
+    "local_reviewers": 1,
+    "locators": [
+      {
+        "Q08_line": 9,
+        "decision_line": 2,
+        "edition": "E480",
+        "event_lines": "2-13",
+        "rule": "ready",
+        "work_lines": "2-11"
+      },
+      {
+        "Q08_line": 45,
+        "decision_line": 5,
+        "edition": "E480",
+        "event_lines": "38-49",
+        "rule": "opened",
+        "work_lines": "44-53"
+      }
+    ],
+    "measures": {},
+    "needs": "Human source and representation checks",
+    "parents": {},
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "156519226b42b50dd4b9171e834afd9d9aab45cc100ca27e701fe0a32e1a85c3"
+  },
+  "E480.time": {
+    "asset": "E480.time",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 480,
+    "edition": "E480",
+    "fingerprint": "346f86d26d812fa93da78827c9dbd0ef67c6aadb95b72ba185d297b9e1481319",
+    "local_reviewers": 1,
+    "measures": {
+      "opened": {
+        "Q08_open_min": 345,
+        "busy": 415,
+        "cases": 12,
+        "first_misses": 3,
+        "unresolved_min": 3550
+      },
+      "ready": {
+        "Q08_open_min": 280,
+        "busy": 415,
+        "cases": 12,
+        "first_misses": 3,
+        "unresolved_min": 3715
+      }
+    },
+    "needs": "Human source and representation checks",
+    "parents": {
+      "E480.source": "ee57ee4f76bbbecb7913b72e8afcb7a6cac61312ee3e8359a0a4fb1a73cdec02"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "156519226b42b50dd4b9171e834afd9d9aab45cc100ca27e701fe0a32e1a85c3"
+  },
+  "E480.window": {
+    "asset": "E480.window",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 480,
+    "edition": "E480",
+    "fingerprint": "00c0b77583ae26e121d43ac4b0f911259cddf78edbdacbb17b37c1b809565971",
+    "local_reviewers": 1,
+    "measures": {
+      "opened": {
+        "first_closures": 7,
+        "mature": 3,
+        "mature_returns": 2,
+        "return_max": 6,
+        "return_min": 3
+      },
+      "ready": {
+        "first_closures": 7,
+        "mature": 3,
+        "mature_returns": 3,
+        "return_max": 7,
+        "return_min": 3
+      }
+    },
+    "needs": "Human source and representation checks",
+    "parents": {
+      "E480.source": "ee57ee4f76bbbecb7913b72e8afcb7a6cac61312ee3e8359a0a4fb1a73cdec02"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "156519226b42b50dd4b9171e834afd9d9aab45cc100ca27e701fe0a32e1a85c3"
+  },
+  "E960.archive": {
+    "asset": "E960.archive",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 960,
+    "edition": "E960",
+    "fingerprint": "53187bfcf938c745ca43ac15257ddff99722fbd4e6c6907a8745e9f4e18b3915",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Stewardship, permissions, retention, version history and destination",
+    "parents": {
+      "E960.poster": "ce92ebc3155f7960b9368fb55ee6737e6b2f78a3e25bc38ce750fb31b65d4b55",
+      "E960.practitioner": "ae3ea6818261d9b3ca908d0f7519a63031f80623f8221c2e4d80d5eaba1e3423",
+      "E960.reader": "72f04b6c9c72f45ebc1c72ac04b44800fce8f78da2485f46a015405d2f44a9de"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "b1512e758420140a7a1d7da12ee376c4222602868c5996e723e3c0ae2f4c4b59"
+  },
+  "E960.count": {
+    "asset": "E960.count",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 960,
+    "edition": "E960",
+    "fingerprint": "d916d68ba2fbc4046f8bbf83744d4ae8bfd89547525e94543939ae6633f914b0",
+    "local_reviewers": 1,
+    "measures": {
+      "opened": {
+        "cases": 12,
+        "closed_now": 11,
+        "first_closures": 11
+      },
+      "ready": {
+        "cases": 12,
+        "closed_now": 11,
+        "first_closures": 11
+      }
+    },
+    "needs": "Human source and representation checks",
+    "parents": {
+      "E960.source": "8abb3877b0a16fdaa5fe2493eae21cc091f729919f1c5505585ffd92c02dc723"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "b1512e758420140a7a1d7da12ee376c4222602868c5996e723e3c0ae2f4c4b59"
+  },
+  "E960.description": {
+    "asset": "E960.description",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 960,
+    "edition": "E960",
+    "fingerprint": "8fe9c140e8f517fe47567fc935ab946d4c02a8e13aba6d9f86da2f3a31768e05",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Human source and representation checks",
+    "parents": {
+      "E960.count": "d916d68ba2fbc4046f8bbf83744d4ae8bfd89547525e94543939ae6633f914b0",
+      "E960.time": "8eb4dbbd0621824022ce45c73fc978681827d3115471aa5dd1c123254049f5f1",
+      "E960.window": "e151cc9f2da765f07853e008899e1c4b9a9ad6a420fc3004ad27fe1b98683db9"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "b1512e758420140a7a1d7da12ee376c4222602868c5996e723e3c0ae2f4c4b59"
+  },
+  "E960.poster": {
+    "asset": "E960.poster",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 960,
+    "edition": "E960",
+    "fingerprint": "ce92ebc3155f7960b9368fb55ee6737e6b2f78a3e25bc38ce750fb31b65d4b55",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Venue, rights, prior disclosure, accessibility, authorship and AI history",
+    "parents": {
+      "E960.count": "d916d68ba2fbc4046f8bbf83744d4ae8bfd89547525e94543939ae6633f914b0",
+      "E960.description": "8fe9c140e8f517fe47567fc935ab946d4c02a8e13aba6d9f86da2f3a31768e05",
+      "E960.time": "8eb4dbbd0621824022ce45c73fc978681827d3115471aa5dd1c123254049f5f1",
+      "E960.window": "e151cc9f2da765f07853e008899e1c4b9a9ad6a420fc3004ad27fe1b98683db9"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "b1512e758420140a7a1d7da12ee376c4222602868c5996e723e3c0ae2f4c4b59"
+  },
+  "E960.practitioner": {
+    "asset": "E960.practitioner",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 960,
+    "edition": "E960",
+    "fingerprint": "ae3ea6818261d9b3ca908d0f7519a63031f80623f8221c2e4d80d5eaba1e3423",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Workflow evidence, local authority, operational costs and scope",
+    "parents": {
+      "E960.time": "8eb4dbbd0621824022ce45c73fc978681827d3115471aa5dd1c123254049f5f1"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "b1512e758420140a7a1d7da12ee376c4222602868c5996e723e3c0ae2f4c4b59"
+  },
+  "E960.reader": {
+    "asset": "E960.reader",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 960,
+    "edition": "E960",
+    "fingerprint": "72f04b6c9c72f45ebc1c72ac04b44800fce8f78da2485f46a015405d2f44a9de",
+    "local_reviewers": 1,
+    "measures": {},
+    "needs": "Comprehension, accessibility, purpose and evidence limits",
+    "parents": {
+      "E960.count": "d916d68ba2fbc4046f8bbf83744d4ae8bfd89547525e94543939ae6633f914b0",
+      "E960.description": "8fe9c140e8f517fe47567fc935ab946d4c02a8e13aba6d9f86da2f3a31768e05"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "b1512e758420140a7a1d7da12ee376c4222602868c5996e723e3c0ae2f4c4b59"
+  },
+  "E960.source": {
+    "asset": "E960.source",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 960,
+    "edition": "E960",
+    "fingerprint": "8abb3877b0a16fdaa5fe2493eae21cc091f729919f1c5505585ffd92c02dc723",
+    "local_reviewers": 1,
+    "locators": [
+      {
+        "Q08_line": 21,
+        "decision_line": 3,
+        "edition": "E960",
+        "event_lines": "14-25",
+        "rule": "ready",
+        "work_lines": "12-27"
+      },
+      {
+        "Q08_line": 57,
+        "decision_line": 6,
+        "edition": "E960",
+        "event_lines": "50-61",
+        "rule": "opened",
+        "work_lines": "54-69"
+      }
+    ],
+    "measures": {},
+    "needs": "Human source and representation checks",
+    "parents": {},
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "b1512e758420140a7a1d7da12ee376c4222602868c5996e723e3c0ae2f4c4b59"
+  },
+  "E960.time": {
+    "asset": "E960.time",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 960,
+    "edition": "E960",
+    "fingerprint": "8eb4dbbd0621824022ce45c73fc978681827d3115471aa5dd1c123254049f5f1",
+    "local_reviewers": 1,
+    "measures": {
+      "opened": {
+        "Q08_open_min": 370,
+        "busy": 775,
+        "cases": 12,
+        "first_misses": 3,
+        "unresolved_min": 4955
+      },
+      "ready": {
+        "Q08_open_min": 365,
+        "busy": 775,
+        "cases": 12,
+        "first_misses": 3,
+        "unresolved_min": 5225
+      }
+    },
+    "needs": "Human source and representation checks",
+    "parents": {
+      "E960.source": "8abb3877b0a16fdaa5fe2493eae21cc091f729919f1c5505585ffd92c02dc723"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "b1512e758420140a7a1d7da12ee376c4222602868c5996e723e3c0ae2f4c4b59"
+  },
+  "E960.window": {
+    "asset": "E960.window",
+    "basis": "fictional PE-04",
+    "build": "3d1da6750f6e9585a8d4e61d8b384fdc4201535b6bf3d589bf3b023afd4ecf01",
+    "clearance": "unconfirmed",
+    "cut_minutes": 960,
+    "edition": "E960",
+    "fingerprint": "e151cc9f2da765f07853e008899e1c4b9a9ad6a420fc3004ad27fe1b98683db9",
+    "local_reviewers": 1,
+    "measures": {
+      "opened": {
+        "first_closures": 11,
+        "mature": 10,
+        "mature_returns": 4,
+        "return_max": 5,
+        "return_min": 4
+      },
+      "ready": {
+        "first_closures": 11,
+        "mature": 10,
+        "mature_returns": 4,
+        "return_max": 5,
+        "return_min": 4
+      }
+    },
+    "needs": "Human source and representation checks",
+    "parents": {
+      "E960.source": "8abb3877b0a16fdaa5fe2493eae21cc091f729919f1c5505585ffd92c02dc723"
+    },
+    "purpose": "internal rehearsal only",
+    "route": "local",
+    "snapshot": "b1512e758420140a7a1d7da12ee376c4222602868c5996e723e3c0ae2f4c4b59"
+  }
+}

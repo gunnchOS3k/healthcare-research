@@ -1,0 +1,7 @@
+stratum,lower_pp,upper_pp,low_affirmative,low_joint,high_affirmative,high_joint
+North 0-4,-21.276596,35.714286,53,0,28,10
+North 5+,-24.827586,26.666667,255,0,135,36
+South 0-4,-5.970149,19.512195,132,0,82,16
+South 5+,-6.818182,11.538462,56,0,26,3
+all staff,-12.896825,23.985240,496,0,271,65
+equal stratum weights,-14.723128,23.357902,,,,

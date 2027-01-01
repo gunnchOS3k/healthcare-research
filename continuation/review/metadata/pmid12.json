@@ -1,0 +1,124 @@
+{
+ "query": "SRC:MED AND (EXT_ID:28269541 OR EXT_ID:29527231 OR EXT_ID:29714592 OR EXT_ID:30077284 OR EXT_ID:30126235 OR EXT_ID:30222419)",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A28269541+OR+EXT_ID%3A29527231+OR+EXT_ID%3A29714592+OR+EXT_ID%3A30077284+OR+EXT_ID%3A30126235+OR+EXT_ID%3A30222419%29&format=json&pageSize=6&resultType=core",
+ "total": 6,
+ "records": [
+  {
+   "pmid": "30126235",
+   "doi": "10.3390/s18082725",
+   "pmcid": "PMC6111613",
+   "title": "Activity Recognition Invariant to Wearable Sensor Unit Orientation Using Differential Rotational Transformations Represented by Quaternions.",
+   "authorString": "Yurtman A, Barshan B, Fidan B.",
+   "pubYear": "2018",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "29714592",
+   "doi": "10.1177/2168479018769290",
+   "pmcid": null,
+   "title": "Use of Proxy Variables to Determine the Impact of Protocol Complexity on Clinical Research Site Productivity.",
+   "authorString": "Morin DJ.",
+   "pubYear": "2019",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Therapeutic innovation & regulatory science",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "29527231",
+   "doi": "10.1186/s12982-018-0074-x",
+   "pmcid": "PMC5839032",
+   "title": "Role of survey response rates on valid inference: an application to HIV prevalence estimates.",
+   "authorString": "Marino M, Pagano M.",
+   "pubYear": "2018",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Emerging themes in epidemiology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "30077284",
+   "doi": "10.1016/j.jopan.2017.03.004",
+   "pmcid": null,
+   "title": "Use of Simulation Software in Optimizing PACU Operations and Promoting Evidence-Based Practice Guidelines.",
+   "authorString": "Criddle J, Holt J.",
+   "pubYear": "2018",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of perianesthesia nursing : official journal of the American Society of PeriAnesthesia Nurses",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "28269541",
+   "doi": "10.1109/embc.2016.7592013",
+   "pmcid": null,
+   "title": "Estimation of joint center and measurement of finger motion by inertial sensors.",
+   "authorString": "Kitano K, Ito A, Tsujiuchi N, Wakida S.",
+   "pubYear": "2016",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "30222419",
+   "doi": "10.1177/2168479014554399",
+   "pmcid": null,
+   "title": "A Trial Activation Initiative to Accelerate Trial Opening in an Academic Medical Center.",
+   "authorString": "Choi YJ, Jeon H, Kim S, In Y, Park SY, Park M, Park S, Lee Y, Kim S, Kim KP, Koo HY, Kim TW.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Therapeutic innovation & regulatory science",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:08.835464+00:00"
+}

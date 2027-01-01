@@ -1,0 +1,7 @@
+id,stakeholder,request,acceptance,script,required,passed,owner,check_day
+P1,analyst,download,export preserves rows,EX,12,12,Data,7
+P2,desk,clear form,reset clears all values,RS,5,5,,14
+P3,access,keyboard,finish without mouse,KB,8,7,Design,21
+P4,coordinator,offline,retain every pending case,OF,10,10,Data,
+P5,translation,language,,,,,Design,14
+P6,operations,handoff,one receiving role,HO,6,6,Desk,30

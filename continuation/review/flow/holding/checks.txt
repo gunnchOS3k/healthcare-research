@@ -1,0 +1,10 @@
+test_counting (test_transfer.TestTransfer.test_counting) ... ok
+test_extremes (test_transfer.TestTransfer.test_extremes) ... ok
+test_recompute (test_transfer.TestTransfer.test_recompute) ... ok
+test_regeneration (test_transfer.TestTransfer.test_regeneration) ... ok
+test_replay_all_cells (test_transfer.TestTransfer.test_replay_all_cells) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.460s
+
+OK

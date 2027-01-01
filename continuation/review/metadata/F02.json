@@ -1,0 +1,46 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:ambient AND TITLE_ABS:documentation AND TITLE_ABS:hospital AND TITLE_ABS:time AND TITLE_ABS:cost",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aambient+AND+TITLE_ABS%3Adocumentation+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Atime+AND+TITLE_ABS%3Acost&format=json&pageSize=6&resultType=core",
+ "total": 2,
+ "records": [
+  {
+   "pmid": "42832701",
+   "doi": "10.2196/105261",
+   "pmcid": null,
+   "title": "Evaluation of Ambient Voice Technology in the National Health Service in England: Protocol for a Phase 2 Study.",
+   "authorString": "Morris S, Shand J, Georghiou T, Herbert K, Lawrence R, Mehta R, Ng PL, Rolewicz L, Elphinstone H, Walton H.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "JMIR research protocols",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42200293",
+   "doi": "10.1111/jpc.70419",
+   "pmcid": null,
+   "title": "Improving Clinical Efficiency Using Artificial Intelligence Scribe for Documentation (ICE-AID Study): A Retrospective-Prospective Cohort Study at a Quaternary Children's Hospital and Health Service.",
+   "authorString": "Kapoor V, Skellern C, McGrath P, Brosnan S, Gofer Y, Thorburn L.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of paediatrics and child health",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:41.426765+00:00"
+}

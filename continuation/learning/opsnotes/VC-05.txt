@@ -1,0 +1,5 @@
+Reconstruction details
+
+Compute the present value of one avoided visit repeated in every active year. Multiply the unit value by the conversion fraction and discount each active year using its original calendar year number. Preserve the time elapsed in inactive years. Treat the outlay as paid once at the beginning.
+
+If this present value is positive divide the outlay by it and round up to a whole annual count. Test both that count and one fewer using unrounded values. Report the implied total over active years even if the annual count exceeds capacity. No positive benefit means the requirement is unavailable. For a sensitivity trace also compare annual counts of 0, 20, 40, 60 and capacity.

@@ -1,0 +1,4 @@
+doi,locator,outcome,unit,observed,simulated,scenario_sd
+10.23055/ijietap.2021.28.1.6365,Table 2,under_four_hours,pct,79,80,0.44
+10.23055/ijietap.2021.28.1.6365,Table 2,length_of_stay,minutes,164,168,2.59
+10.23055/ijietap.2021.28.1.6365,Table 2,time_to_triage,minutes,9,9,0.19

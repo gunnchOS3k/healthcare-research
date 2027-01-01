@@ -1,0 +1,67 @@
+{
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A42766331+OR+EXT_ID%3A42456601+OR+EXT_ID%3A42175282+OR+EXT_ID%3A40369547%29&format=json&pageSize=20&resultType=core",
+ "utc": "2026-12-27T20:20:39.427023+00:00",
+ "records": {
+  "F01": {
+   "pmid": "42766331",
+   "title": "Clinical Implementation of Wearable-Derived Sleep and Activity Reporting for Inpatient Psychiatric Monitoring.",
+   "pmcid": "PMC13592238",
+   "doi": "10.2196/88466",
+   "characters": 3213,
+   "description_digest": "4e1107771e186cf7b2b484537f717ae1ddd56ca330553d91054eb5b50a3b4586",
+   "types": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "F02": {
+   "pmid": "42456601",
+   "title": "Deployment of an ambient AI scribe in emergency care: A 12-month evaluation in a large Spanish hospital network.",
+   "pmcid": null,
+   "doi": "10.1016/j.ijmedinf.2026.106584",
+   "characters": 1783,
+   "description_digest": "6a9ce97510fc5fad42d32a27e38e348e7f00066395b9eeec1ccb875277694a79",
+   "types": {
+    "pubType": [
+     "Multicenter Study",
+     "Journal Article",
+     "Observational Study"
+    ]
+   },
+   "notices": null
+  },
+  "F03": {
+   "pmid": "42175282",
+   "title": "Accessibility of Digital Health and Welfare Services Among Immigrants in Finland.",
+   "pmcid": null,
+   "doi": "10.3233/shti260613",
+   "characters": 1208,
+   "description_digest": "85cdfa2a3fda36da681905832b7a59dda7979b43d62531d45a67cb1bd8c0bc55",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "F04": {
+   "pmid": "40369547",
+   "title": "Keeping healthcare afloat: a protocol for a 5-year multi-sited interdisciplinary research project into preparedness of healthcare for floods in the Netherlands.",
+   "pmcid": "PMC12077005",
+   "doi": "10.1186/s12961-025-01338-4",
+   "characters": 2563,
+   "description_digest": "63b195dd8473492a969c279f0b43b7bc4993a3678ab1d24a0ff67cfaba50fd7f",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:gesture AND TITLE_ABS:assistive AND TITLE_ABS:interface",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Agesture+AND+TITLE_ABS%3Aassistive+AND+TITLE_ABS%3Ainterface&format=json&pageSize=6&resultType=core",
+ "total": 23,
+ "records": [
+  {
+   "pmid": "43233514",
+   "doi": "10.1088/1741-2552/aed2e0",
+   "pmcid": null,
+   "title": "Impact of Electrode Size and Location on Electromyography and Myoelectric Control at the Wrist.",
+   "authorString": "Olsen CD, Wallace NA, Lewis SR, Gubler JD, Coleman MK, Davis TS, George JA.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of neural engineering",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42304003",
+   "doi": "10.1038/s41598-026-52643-z",
+   "pmcid": "PMC13538529",
+   "title": "Memristive nano-neuromorphic spiking neural network with self-adaptive continual and predictive learning for edge gesture recognition.",
+   "authorString": "Vidap R, Nadialli RK, Teriveedhi VK, Suresh Babu K, Pulluru SK, Manohar A, Thondapu S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Scientific reports",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42301576",
+   "doi": "10.1007/s40820-026-02263-z",
+   "pmcid": "PMC13272748",
+   "title": "Triboelectric Wearable Sensors for Human-Centric Smart Electronics: From Self-Powered Sensing to Artificial Intelligence-Assisted Human-Machine Interface Systems.",
+   "authorString": "Ra Y, Cho S, Guo X, Choi D, Lee C.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Nano-micro letters",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41336703",
+   "doi": "10.1109/embc58623.2025.11254337",
+   "pmcid": null,
+   "title": "Finger Joint Angle and Gesture Estimation Under Dynamic Hand Position Using a Soft Printed Electrode Array.",
+   "authorString": "Luxembourg N, Vebraite I, Siegelmann H, Hanein Y.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41302376",
+   "doi": "10.3390/healthcare13222989",
+   "pmcid": "PMC12652835",
+   "title": "Noncontact Gesture-Based Switch Improves Communication Speed and Social Function in Advanced Duchenne Muscular Dystrophy: A Case Report.",
+   "authorString": "Nishida D, Kinoshita T, Hayakawa T, Nakajima T, Kobayashi Y, Hara T, Yoda I, Mizuno K.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article",
+     "Case Reports",
+     "case-report"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41301123",
+   "doi": "10.3390/bioengineering12111167",
+   "pmcid": "PMC12649439",
+   "title": "Cloud-Based Personalized sEMG Classification Using Lightweight CNNs for Long-Term Haptic Communication in Deaf-Blind Individuals.",
+   "authorString": "Tatavarty K, Johnson M, Rubinsky B.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Bioengineering (Basel, Switzerland)",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:50.673377+00:00"
+}

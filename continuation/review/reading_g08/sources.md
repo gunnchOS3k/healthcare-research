@@ -1,0 +1,36 @@
+# G08 · Targeted evidence record
+
+Technical check on 1 January 2027 UTC. [Candidate](../dossiers/G08.md) · [route holds](routes.md) · [original retrieval](../metadata/G08.json) · [screen](../screen.csv) · [transcribed counts only](printed.csv).
+
+## Lead · pathway ownership
+
+J. W. M. van Grootel and colleagues, TULIP process evaluation, JBI Evidence Implementation, 25 August 2026, ahead of print on [PubMed 42644762](https://pubmed.ncbi.nlm.nih.gov/42644762/) · [DOI 10.1097/XEB.0000000000000648](https://doi.org/10.1097/XEB.0000000000000648).
+
+**Abstract only.** Methods and Results describe interviews, groups and surveys across hospital, rehabilitation and primary care, organized with RE-AIM. Reach counts 84 professionals. Patient inclusion and uptake were limited. Organizational responsibility, different expectations of tasks and reliance on an implementation researcher emerge as constraints. The number reached has no task-level denominator. It supplies no empirical backup delay, exclusive responsibility measure or completion rate. Confirm eligible counts, maintenance and assignment definitions in the full paper.
+
+The PubMed notice credits the authors and Wolters Kluwer. The older index flags CC BY, but full text and article-level provisions through [Ovid](https://www.ovid.com/10.1097/XEB.0000000000000648) were inaccessible here. [VU](https://research.vu.nl/en/publications/a-transmural-allied-healthcare-pathway-tulip-a-multi-methods-proc/) and [Amsterdam UMC](https://pure.amsterdamumc.nl/en/publications/a-transmural-allied-healthcare-pathway-tulip-a-multi-methods-proc-2/) furnished indexed metadata only. Keep related pathway development work separate. Verify the final issue and reuse rights.
+
+## Closer process evidence · actions and acknowledgments
+
+A. K. Dalal and colleagues, cluster trial of notification after discharge, Journal of General Internal Medicine 33(7), 1043–1051, July 2018. [DOI 10.1007/s11606-018-4393-y](https://doi.org/10.1007/s11606-018-4393-y) · [PubMed 29532297](https://pubmed.ncbi.nlm.nih.gov/29532297/) metadata through indexed record · [full PMC article](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025668/) © Society of General Internal Medicine 2018. No broad reuse permission assumed.
+
+- Methods, Intervention and Randomization. A named attending was given responsibility in the message. Physician assignment, network access and concordance restrictions matter. This is a single-hospital study of discharge results across two services, with no geriatric-only restriction asserted.
+- Methods, identification and documentation review and Box 1. Separate reviewers classified actionable results and inspected network documentation for up to six months. A documented action can include communication. An invisible action, an unassigned task and an unfinished transition are distinct.
+- Results, Table 2, first two outcome blocks. There were 150 and 103 actionable results over 123 and 90 discharges. Use raw arm totals for the [joint-count audit](results/joint.csv). Adjusted models used 146 and 99 tests and accounted for clustering. The reported adjusted action odds ratio 1.07 (95% interval 0.58–1.99) differs in meaning from the timing analysis (9 versus 14 days among documented actions). No model refit or effect claim.
+- Results, paragraphs between Tables 2 and 3. The 148 same-day pairs and one action lacking documented acknowledgment account for all 149 tests with a documented action. The arm containing that single case is unidentified from those counts. The [action-type check](results/type_check.csv) flags a second unit issue. The displayed Table 3 heading gives 538. The columns add to 536, matching the prose and the seven category totals. Dividing by 149 gives 3.60 to two decimals versus 3.58 in the narrative. Verify the publisher's table, analysis unit and possible exclusions before using any action multiplicity. The arithmetic cannot diagnose the source of the differences.
+
+## Closer population evidence · who gets counted?
+
+M. Simpson, S. Ryer, C. Rubach and J. Chase, outpatient follow-up pilot, Journal of Patient-Centered Research and Reviews 13(1), 21–28, 1 April 2026. [DOI 10.17294/2330-0698.2125](https://doi.org/10.17294/2330-0698.2125) · [PubMed 42004804](https://pubmed.ncbi.nlm.nih.gov/42004804/) · [journal abstract](https://institutionalrepository.aah.org/jpcrr/vol13/iss1/3/) · [PMC13086442](https://pmc.ncbi.nlm.nih.gov/articles/PMC13086442/).
+
+**Abstract plus indexed PMC extracts.** The initial local screen lacks this PMCID. Direct PMC access encountered a browser check and the PDF was unavailable here. The [journal access policy](https://institutionalrepository.aah.org/jpcrr/about.html) grants access and attribution-based permissions under copyright. Check article-level terms and table before further use.
+
+- Abstract Methods. A prospective descriptive pilot of people 65 or older discharged from six emergency departments in one system, October 2023 through May 2024. Indexed limitations mention selection and absence of random allocation.
+- Results, Follow-up Outcome paragraph and Table 3. The paragraph describes referral placement while the table counts attendance within 30 days. Rebuild only the latter as labeled. The abstract's portal 35% differs from nearest-integer rounding of 26/73 (35.62%). Check endpoint wording and record capture with the full article.
+- Only 210 of 820 in the described point-of-care pool received that scheduling method. The portal subset of 73 out of 1,000 reflects stated preference. The [bounds](results/attendance.csv) show what remains possible under an explicit inclusion assumption. No inference about outcomes for patients outside these subsets, the comparability of referral groups or causality.
+
+## Search boundary and outstanding checks
+
+[Initial query](../metadata/G08.json) combined geriatric, care, coordination and transitions in Europe PMC titles and abstracts. Only six of 25 indexed results were saved. Prioritize the selected lead and the directly relevant follow-up pilot. At title level defer [41598685](https://pubmed.ncbi.nlm.nih.gov/41598685/) on competencies, [42719118](https://pubmed.ncbi.nlm.nih.gov/42719118/) on a community case pathway and [42040048](https://pubmed.ncbi.nlm.nih.gov/42040048/) on lived experience. [41650837](https://pubmed.ncbi.nlm.nih.gov/41650837/) is a scoping review. These records may help contextualize the work. Their titles alone cannot rule out relevant comparisons.
+
+Live searches used TULIP plus process evaluation, DOI and PDF, Simpson plus coordination, scheduling, Table 3, limitations, and a PMC query combining discharge, notification, documented acknowledgment, action and randomized trial. Retain Dalal for separate event definitions and joint counts. Exclude [commentary](https://pubmed.ncbi.nlm.nih.gov/29667087/) as a distinct study. Searched each DOI with correction, erratum and retraction on publisher, journal, institutional and PubMed domains. No linked adverse notice surfaced in returned records or the [older lead lookup](../checks/60.json). Retrieval and rights checks remain incomplete. Human reviewers must inspect final versions, updates and supplements, re-extract counts and screen remaining studies, including competing assignment rules and reconciliation clocks. This search cannot establish novelty.

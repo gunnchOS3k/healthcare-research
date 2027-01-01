@@ -1,0 +1,13 @@
+test_blind_scripts_against_manual_reading (test_teaching.Evidence.test_blind_scripts_against_manual_reading) ... ok
+test_coaching_bound_and_no_carryover (test_teaching.Evidence.test_coaching_bound_and_no_carryover) ... ok
+test_correct_count_can_hide_a_clean_looking_swap (test_teaching.Evidence.test_correct_count_can_hide_a_clean_looking_swap) ... ok
+test_dashboards_by_signed_difference (test_teaching.Evidence.test_dashboards_by_signed_difference) ... ok
+test_pack_is_input_only (test_teaching.Evidence.test_pack_is_input_only) ... ok
+test_phrase_order_and_action_do_not_decide (test_teaching.Evidence.test_phrase_order_and_action_do_not_decide) ... ok
+test_reproduction (test_teaching.Evidence.test_reproduction) ... ok
+test_support_assignments_using_explicit_worklists (test_teaching.Evidence.test_support_assignments_using_explicit_worklists) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK

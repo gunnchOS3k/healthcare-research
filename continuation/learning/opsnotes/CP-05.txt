@@ -1,0 +1,5 @@
+Reconstruction details
+
+Compute cost separately for each area. Charge its per-kit amount for each delivered kit and the fixed fee once when the quantity is positive. Double only East’s fixed fee in the stress test. Retain the all-zero plan.
+
+Each unmet fraction uses that area’s own need. Compare fractions exactly before displaying rounded values. The worst fraction and the largest count may come from different areas. Use the fixed sequence of tie rules after the selected primary objective, ignoring a repeated criterion. Read coordinates only to map the allocation.

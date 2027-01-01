@@ -1,0 +1,15 @@
+A05 | All 252 grid cells matched for feasibility, both NPVs and the winning decision. {'manual': 149, 'subscribe': 19, 'purchase': 84}
+A05 extension | capital relief only, keep all fees, subscription unchanged, vary only purchase year-one uptake.
+Purchase year-one indifference before rounding: 24.0184%. Subscription NPV USD 18610.60.
+  Purchase adoption 20% -> purchase NPV USD 16716.22
+  Purchase adoption 30% -> purchase NPV USD 21430.51
+  Purchase adoption 50% -> purchase NPV USD 30859.08
+Deterministic synthetic assumptions. No probabilities, empirical prices or estimated implementation effects.
+D01 | 206 tracts, 201 positive denominators, 307402 households. Above both regional rates: 65.
+D01 | First tract, household sums and three overlap counts matched across 27 comparisons. 4 common tracts across three joint top tens.
+D01 extension | Vary the minimum household denominator, retaining the original regional benchmarks. Exploratory only.
+  Minimum 1: 201 eligible, 10 retained, 6513 households in selected areas.
+  Minimum 100: 200 eligible, 9 retained, 6780 households in selected areas.
+  Minimum 250: 197 eligible, 9 retained, 6780 households in selected areas.
+  Minimum 500: 189 eligible, 6 retained, 9308 households in selected areas.
+No household-level overlap or healthcare use inferred. Input extract not independently reacquired. No human signoff.

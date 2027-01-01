@@ -1,0 +1,19 @@
+# Fictional research office · internal administrative simulation
+
+27 December 2026. Freeze before deriving any outcomes. Run all finite scenarios. Preserve ties and impossible deadlines. These are invented staffing and documentation exercises. No real study, consent determination, authorization, legal interpretation, official checklist or organizational rule. Never equate the ability to send a file for review with permission to act.
+
+## RA-04 · document readiness
+
+Use twelve packet IDs, each with a protocol copy, use-scope record and internal routing note for version 1. For a subset, a version 2 revision replaces version 1 on a recorded office day. Only records matching the active version count. Missing entries coded zero remain absent. Other days are inclusive at opening. For snapshots at office days 5, 10, 15, 20 and 30, compare normal updates to a five-day delay of nonempty rights records. Count mutually exclusive first holds in the order protocol, use scope, routing. Also count every missing item even when holds overlap. Test a stale-document error by counting the packets that would be routed incorrectly if any version of each item sufficed. A complete file advances only to a human review queue. A record denotes paperwork availability only.
+
+## RA-01 · administrative startup
+
+Use only the version-1 entries of the same fictional packets. Hold revisions outside this separate planning replay. This is a sensitivity exercise for staffed setup conditional on unchanged paperwork. Two parallel dependencies are the maximum document receipt and a funding worksheet arrival. A missing item prevents entry, including in accelerated cases. Compare base, three days earlier paperwork, or three days earlier worksheets, flooring at day 1. One or two coordinators work six hours per office day, with all coordinators unavailable on day 9 in the interruption stress. Simulate days 1–30 plus drain until all eligible files receive service. Each packet requires one uninterrupted six-hour block per setup day, on the same coordinator, with resumption next day after a closure. Once started retain the slot. Assign waiting work by earliest deadline then ascending ID or earliest readiness then ID. Never split a setup between coordinators.
+
+Measure administrative readiness on or before deadline, files on hold, missed targets among eligible files and elapsed days before setup. Decompose ready delay above day one into the earlier prerequisite interval, extra document or worksheet delay beyond that interval, queue delay and interruption within setup. Examine how many additional on-time completions each acceleration produces at matched staffing and order. Competing work may reverse an apparent benefit. Do not claim an actual study opens.
+
+## RA-03 · weekly time allocation
+
+Separate fictional 13-week roster. Use paid hours after leave. Fixed coverage has priority. Reserve 8, 16 or 24 paid teaching hours each week with no postponement. All remaining hours are potentially available for research office work. Only uninterrupted four-hour blocks count toward research requests. Carry unmet research blocks in arrival order through week 13. Report ending backlog and unusable fragments. Compare 0 and 12 hours of weekly funded relief, charged $45 per paid hour, and an unexpected eight-hour absence during weeks 4, 8 and 12 or none. Record unmet coverage and teaching separately. Any shortfall makes the schedule infeasible, even if the quarter has spare hours. Do not count unpaid staff time or transfer unmet service to trainees.
+
+Inputs are deliberately uneven to exercise chronology, revisions, deadline bunching and short weeks. No scenario probabilities, calibration, workload prediction, clinical decisions or population inference. Future tests need defined institutional roles, validated calendars and permissions before use.

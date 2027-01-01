@@ -1,0 +1,55 @@
+location,line,field,value
+tables.csv prior_line 318,67,rows,12
+tables.csv prior_line 319,67,state positive,9
+tables.csv prior_line 320,67,state zero,2
+tables.csv prior_line 321,67,state missing,1
+tables.csv prior_line 322,67,sum matched,12
+tables.csv prior_line 323,68,rows,12
+tables.csv prior_line 324,68,state positive,9
+tables.csv prior_line 325,68,state zero,2
+tables.csv prior_line 326,68,state missing,1
+tables.csv prior_line 327,68,sum matched,12
+tables.csv prior_line 328,69,rows,12
+tables.csv prior_line 329,69,state positive,9
+tables.csv prior_line 330,69,state zero,2
+tables.csv prior_line 331,69,state missing,1
+tables.csv prior_line 332,69,sum matched,12
+tables.csv prior_line 333,70,rows,12
+tables.csv prior_line 334,70,state positive,9
+tables.csv prior_line 335,70,state zero,2
+tables.csv prior_line 336,70,state missing,1
+tables.csv prior_line 337,70,sum matched,12
+tables.csv prior_line 338,78,distinct trials,2
+tables.csv prior_line 339,78,cases,8
+tables.csv prior_line 340,79,distinct trials,2
+tables.csv prior_line 341,79,cases,8
+tables.csv prior_line 342,80,distinct trials,3
+tables.csv prior_line 343,80,cases,12
+tables.csv prior_line 344,81,distinct trials,2
+tables.csv prior_line 345,81,cases,8
+tables.csv prior_line 346,82,distinct trials,2
+tables.csv prior_line 347,82,cases,8
+tables.csv prior_line 348,83,distinct trials,4
+tables.csv prior_line 349,83,cases,16
+tables.csv prior_line 350,84,distinct trials,2
+tables.csv prior_line 351,84,cases,8
+tables.csv prior_line 352,85,distinct trials,2
+tables.csv prior_line 353,85,cases,8
+abstracts.csv B02,15,Matched reference windows,48
+checks.csv L36,15,character 18,48
+checks.csv L37,15,character 126,76
+checks.csv L38,15,character 190,60
+checks.csv L39,72,character 36,625
+checks.csv L40,72,character 43,720
+checks.csv L41,72,character 94,1
+checks.csv L42,72,character 100,10
+checks.csv L43,72,character 132,7
+checks.csv L44,15,character 443,9.67
+checks.csv L45,15,character 509,8.87
+checks.csv L46,87,character 47,106.4
+checks.csv L47,87,character 78,9.67
+checks.csv L48,87,character 165,8.87
+checks.csv L49,87,character 265,11.82
+checks.csv L50,13,character 313,19
+checks.csv L51,31,character 75,60
+checks.csv L52,59,character 316,76

@@ -1,0 +1,7 @@
+id	comparison	extra_information	checked_settings	fields_per_setting	sample_key	measure	value	contrast	contrast_value
+PH-02	digital gaps	none	30	7	central 10 sites floor 1	tracts above both	65	eligible tracts	201
+OR-01	schedule horizon	Overflow blocks.csv	24	5	one bed no carry no buffer	extension cases	1995	standalone cases	1023
+OR-01	changed demand	Overflow blocks.csv	24	5	one bed no carry no buffer	unresolved	525	same rule on standalone demand	286
+PH-01	timed return	Transit itinerary.csv	24	5	Tue walk 5 delay 0 visit 120	compatible departures	2	departure options	4
+PH-03	historical codes	Freshness codes.csv	12	5	all pages	strict missing hours	4	generous missing hours	3
+HE-04	script scores	instructor features.csv	36	6	linked 1 style 0 threshold 6 gate 1	passes	3	toggle G carryover to 0	2

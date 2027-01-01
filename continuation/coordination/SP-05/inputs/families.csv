@@ -1,0 +1,9 @@
+family,mode,first_arrival,caregiver_home_by,return_minutes
+F1,bus,20,140,20
+F2,car,60,230,20
+F3,bus,100,270,30
+F4,car,0,105,15
+F5,bus,35,180,30
+F6,car,90,240,10
+F7,bus,115,275,25
+F8,car,30,200,20

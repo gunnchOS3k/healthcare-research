@@ -1,0 +1,433 @@
+setting,team,shift,relief_assigned,unfilled
+Need 1 relief 0 absent None night relief 1,A,day,0,0
+Need 1 relief 0 absent None night relief 1,B,day,0,0
+Need 1 relief 0 absent None night relief 1,C,day,0,0
+Need 1 relief 0 absent None night relief 1,A,evening,0,0
+Need 1 relief 0 absent None night relief 1,B,evening,0,0
+Need 1 relief 0 absent None night relief 1,C,evening,0,0
+Need 1 relief 0 absent None night relief 1,A,night,0,0
+Need 1 relief 0 absent None night relief 1,B,night,0,0
+Need 1 relief 0 absent None night relief 1,C,night,0,1
+Need 1 relief 0 absent None night relief 0,A,day,0,0
+Need 1 relief 0 absent None night relief 0,B,day,0,0
+Need 1 relief 0 absent None night relief 0,C,day,0,0
+Need 1 relief 0 absent None night relief 0,A,evening,0,0
+Need 1 relief 0 absent None night relief 0,B,evening,0,0
+Need 1 relief 0 absent None night relief 0,C,evening,0,0
+Need 1 relief 0 absent None night relief 0,A,night,0,0
+Need 1 relief 0 absent None night relief 0,B,night,0,0
+Need 1 relief 0 absent None night relief 0,C,night,0,1
+Need 1 relief 0 absent A night night relief 1,A,day,0,0
+Need 1 relief 0 absent A night night relief 1,B,day,0,0
+Need 1 relief 0 absent A night night relief 1,C,day,0,0
+Need 1 relief 0 absent A night night relief 1,A,evening,0,0
+Need 1 relief 0 absent A night night relief 1,B,evening,0,0
+Need 1 relief 0 absent A night night relief 1,C,evening,0,0
+Need 1 relief 0 absent A night night relief 1,A,night,0,1
+Need 1 relief 0 absent A night night relief 1,B,night,0,0
+Need 1 relief 0 absent A night night relief 1,C,night,0,1
+Need 1 relief 0 absent A night night relief 0,A,day,0,0
+Need 1 relief 0 absent A night night relief 0,B,day,0,0
+Need 1 relief 0 absent A night night relief 0,C,day,0,0
+Need 1 relief 0 absent A night night relief 0,A,evening,0,0
+Need 1 relief 0 absent A night night relief 0,B,evening,0,0
+Need 1 relief 0 absent A night night relief 0,C,evening,0,0
+Need 1 relief 0 absent A night night relief 0,A,night,0,1
+Need 1 relief 0 absent A night night relief 0,B,night,0,0
+Need 1 relief 0 absent A night night relief 0,C,night,0,1
+Need 1 relief 0 absent B evening night relief 1,A,day,0,0
+Need 1 relief 0 absent B evening night relief 1,B,day,0,0
+Need 1 relief 0 absent B evening night relief 1,C,day,0,0
+Need 1 relief 0 absent B evening night relief 1,A,evening,0,0
+Need 1 relief 0 absent B evening night relief 1,B,evening,0,1
+Need 1 relief 0 absent B evening night relief 1,C,evening,0,0
+Need 1 relief 0 absent B evening night relief 1,A,night,0,0
+Need 1 relief 0 absent B evening night relief 1,B,night,0,0
+Need 1 relief 0 absent B evening night relief 1,C,night,0,1
+Need 1 relief 0 absent B evening night relief 0,A,day,0,0
+Need 1 relief 0 absent B evening night relief 0,B,day,0,0
+Need 1 relief 0 absent B evening night relief 0,C,day,0,0
+Need 1 relief 0 absent B evening night relief 0,A,evening,0,0
+Need 1 relief 0 absent B evening night relief 0,B,evening,0,1
+Need 1 relief 0 absent B evening night relief 0,C,evening,0,0
+Need 1 relief 0 absent B evening night relief 0,A,night,0,0
+Need 1 relief 0 absent B evening night relief 0,B,night,0,0
+Need 1 relief 0 absent B evening night relief 0,C,night,0,1
+Need 1 relief 1 absent None night relief 1,A,day,0,0
+Need 1 relief 1 absent None night relief 1,B,day,0,0
+Need 1 relief 1 absent None night relief 1,C,day,0,0
+Need 1 relief 1 absent None night relief 1,A,evening,0,0
+Need 1 relief 1 absent None night relief 1,B,evening,0,0
+Need 1 relief 1 absent None night relief 1,C,evening,0,0
+Need 1 relief 1 absent None night relief 1,A,night,0,0
+Need 1 relief 1 absent None night relief 1,B,night,0,0
+Need 1 relief 1 absent None night relief 1,C,night,1,0
+Need 1 relief 1 absent None night relief 0,A,day,0,0
+Need 1 relief 1 absent None night relief 0,B,day,0,0
+Need 1 relief 1 absent None night relief 0,C,day,0,0
+Need 1 relief 1 absent None night relief 0,A,evening,0,0
+Need 1 relief 1 absent None night relief 0,B,evening,0,0
+Need 1 relief 1 absent None night relief 0,C,evening,0,0
+Need 1 relief 1 absent None night relief 0,A,night,0,0
+Need 1 relief 1 absent None night relief 0,B,night,0,0
+Need 1 relief 1 absent None night relief 0,C,night,0,1
+Need 1 relief 1 absent A night night relief 1,A,day,0,0
+Need 1 relief 1 absent A night night relief 1,B,day,0,0
+Need 1 relief 1 absent A night night relief 1,C,day,0,0
+Need 1 relief 1 absent A night night relief 1,A,evening,0,0
+Need 1 relief 1 absent A night night relief 1,B,evening,0,0
+Need 1 relief 1 absent A night night relief 1,C,evening,0,0
+Need 1 relief 1 absent A night night relief 1,A,night,1,0
+Need 1 relief 1 absent A night night relief 1,B,night,0,0
+Need 1 relief 1 absent A night night relief 1,C,night,0,1
+Need 1 relief 1 absent A night night relief 0,A,day,0,0
+Need 1 relief 1 absent A night night relief 0,B,day,0,0
+Need 1 relief 1 absent A night night relief 0,C,day,0,0
+Need 1 relief 1 absent A night night relief 0,A,evening,0,0
+Need 1 relief 1 absent A night night relief 0,B,evening,0,0
+Need 1 relief 1 absent A night night relief 0,C,evening,0,0
+Need 1 relief 1 absent A night night relief 0,A,night,0,1
+Need 1 relief 1 absent A night night relief 0,B,night,0,0
+Need 1 relief 1 absent A night night relief 0,C,night,0,1
+Need 1 relief 1 absent B evening night relief 1,A,day,0,0
+Need 1 relief 1 absent B evening night relief 1,B,day,0,0
+Need 1 relief 1 absent B evening night relief 1,C,day,0,0
+Need 1 relief 1 absent B evening night relief 1,A,evening,0,0
+Need 1 relief 1 absent B evening night relief 1,B,evening,1,0
+Need 1 relief 1 absent B evening night relief 1,C,evening,0,0
+Need 1 relief 1 absent B evening night relief 1,A,night,0,0
+Need 1 relief 1 absent B evening night relief 1,B,night,0,0
+Need 1 relief 1 absent B evening night relief 1,C,night,0,1
+Need 1 relief 1 absent B evening night relief 0,A,day,0,0
+Need 1 relief 1 absent B evening night relief 0,B,day,0,0
+Need 1 relief 1 absent B evening night relief 0,C,day,0,0
+Need 1 relief 1 absent B evening night relief 0,A,evening,0,0
+Need 1 relief 1 absent B evening night relief 0,B,evening,1,0
+Need 1 relief 1 absent B evening night relief 0,C,evening,0,0
+Need 1 relief 1 absent B evening night relief 0,A,night,0,0
+Need 1 relief 1 absent B evening night relief 0,B,night,0,0
+Need 1 relief 1 absent B evening night relief 0,C,night,0,1
+Need 1 relief 2 absent None night relief 1,A,day,0,0
+Need 1 relief 2 absent None night relief 1,B,day,0,0
+Need 1 relief 2 absent None night relief 1,C,day,0,0
+Need 1 relief 2 absent None night relief 1,A,evening,0,0
+Need 1 relief 2 absent None night relief 1,B,evening,0,0
+Need 1 relief 2 absent None night relief 1,C,evening,0,0
+Need 1 relief 2 absent None night relief 1,A,night,0,0
+Need 1 relief 2 absent None night relief 1,B,night,0,0
+Need 1 relief 2 absent None night relief 1,C,night,1,0
+Need 1 relief 2 absent None night relief 0,A,day,0,0
+Need 1 relief 2 absent None night relief 0,B,day,0,0
+Need 1 relief 2 absent None night relief 0,C,day,0,0
+Need 1 relief 2 absent None night relief 0,A,evening,0,0
+Need 1 relief 2 absent None night relief 0,B,evening,0,0
+Need 1 relief 2 absent None night relief 0,C,evening,0,0
+Need 1 relief 2 absent None night relief 0,A,night,0,0
+Need 1 relief 2 absent None night relief 0,B,night,0,0
+Need 1 relief 2 absent None night relief 0,C,night,0,1
+Need 1 relief 2 absent A night night relief 1,A,day,0,0
+Need 1 relief 2 absent A night night relief 1,B,day,0,0
+Need 1 relief 2 absent A night night relief 1,C,day,0,0
+Need 1 relief 2 absent A night night relief 1,A,evening,0,0
+Need 1 relief 2 absent A night night relief 1,B,evening,0,0
+Need 1 relief 2 absent A night night relief 1,C,evening,0,0
+Need 1 relief 2 absent A night night relief 1,A,night,1,0
+Need 1 relief 2 absent A night night relief 1,B,night,0,0
+Need 1 relief 2 absent A night night relief 1,C,night,1,0
+Need 1 relief 2 absent A night night relief 0,A,day,0,0
+Need 1 relief 2 absent A night night relief 0,B,day,0,0
+Need 1 relief 2 absent A night night relief 0,C,day,0,0
+Need 1 relief 2 absent A night night relief 0,A,evening,0,0
+Need 1 relief 2 absent A night night relief 0,B,evening,0,0
+Need 1 relief 2 absent A night night relief 0,C,evening,0,0
+Need 1 relief 2 absent A night night relief 0,A,night,0,1
+Need 1 relief 2 absent A night night relief 0,B,night,0,0
+Need 1 relief 2 absent A night night relief 0,C,night,0,1
+Need 1 relief 2 absent B evening night relief 1,A,day,0,0
+Need 1 relief 2 absent B evening night relief 1,B,day,0,0
+Need 1 relief 2 absent B evening night relief 1,C,day,0,0
+Need 1 relief 2 absent B evening night relief 1,A,evening,0,0
+Need 1 relief 2 absent B evening night relief 1,B,evening,1,0
+Need 1 relief 2 absent B evening night relief 1,C,evening,0,0
+Need 1 relief 2 absent B evening night relief 1,A,night,0,0
+Need 1 relief 2 absent B evening night relief 1,B,night,0,0
+Need 1 relief 2 absent B evening night relief 1,C,night,1,0
+Need 1 relief 2 absent B evening night relief 0,A,day,0,0
+Need 1 relief 2 absent B evening night relief 0,B,day,0,0
+Need 1 relief 2 absent B evening night relief 0,C,day,0,0
+Need 1 relief 2 absent B evening night relief 0,A,evening,0,0
+Need 1 relief 2 absent B evening night relief 0,B,evening,1,0
+Need 1 relief 2 absent B evening night relief 0,C,evening,0,0
+Need 1 relief 2 absent B evening night relief 0,A,night,0,0
+Need 1 relief 2 absent B evening night relief 0,B,night,0,0
+Need 1 relief 2 absent B evening night relief 0,C,night,0,1
+Need 1 relief 3 absent None night relief 1,A,day,0,0
+Need 1 relief 3 absent None night relief 1,B,day,0,0
+Need 1 relief 3 absent None night relief 1,C,day,0,0
+Need 1 relief 3 absent None night relief 1,A,evening,0,0
+Need 1 relief 3 absent None night relief 1,B,evening,0,0
+Need 1 relief 3 absent None night relief 1,C,evening,0,0
+Need 1 relief 3 absent None night relief 1,A,night,0,0
+Need 1 relief 3 absent None night relief 1,B,night,0,0
+Need 1 relief 3 absent None night relief 1,C,night,1,0
+Need 1 relief 3 absent None night relief 0,A,day,0,0
+Need 1 relief 3 absent None night relief 0,B,day,0,0
+Need 1 relief 3 absent None night relief 0,C,day,0,0
+Need 1 relief 3 absent None night relief 0,A,evening,0,0
+Need 1 relief 3 absent None night relief 0,B,evening,0,0
+Need 1 relief 3 absent None night relief 0,C,evening,0,0
+Need 1 relief 3 absent None night relief 0,A,night,0,0
+Need 1 relief 3 absent None night relief 0,B,night,0,0
+Need 1 relief 3 absent None night relief 0,C,night,0,1
+Need 1 relief 3 absent A night night relief 1,A,day,0,0
+Need 1 relief 3 absent A night night relief 1,B,day,0,0
+Need 1 relief 3 absent A night night relief 1,C,day,0,0
+Need 1 relief 3 absent A night night relief 1,A,evening,0,0
+Need 1 relief 3 absent A night night relief 1,B,evening,0,0
+Need 1 relief 3 absent A night night relief 1,C,evening,0,0
+Need 1 relief 3 absent A night night relief 1,A,night,1,0
+Need 1 relief 3 absent A night night relief 1,B,night,0,0
+Need 1 relief 3 absent A night night relief 1,C,night,1,0
+Need 1 relief 3 absent A night night relief 0,A,day,0,0
+Need 1 relief 3 absent A night night relief 0,B,day,0,0
+Need 1 relief 3 absent A night night relief 0,C,day,0,0
+Need 1 relief 3 absent A night night relief 0,A,evening,0,0
+Need 1 relief 3 absent A night night relief 0,B,evening,0,0
+Need 1 relief 3 absent A night night relief 0,C,evening,0,0
+Need 1 relief 3 absent A night night relief 0,A,night,0,1
+Need 1 relief 3 absent A night night relief 0,B,night,0,0
+Need 1 relief 3 absent A night night relief 0,C,night,0,1
+Need 1 relief 3 absent B evening night relief 1,A,day,0,0
+Need 1 relief 3 absent B evening night relief 1,B,day,0,0
+Need 1 relief 3 absent B evening night relief 1,C,day,0,0
+Need 1 relief 3 absent B evening night relief 1,A,evening,0,0
+Need 1 relief 3 absent B evening night relief 1,B,evening,1,0
+Need 1 relief 3 absent B evening night relief 1,C,evening,0,0
+Need 1 relief 3 absent B evening night relief 1,A,night,0,0
+Need 1 relief 3 absent B evening night relief 1,B,night,0,0
+Need 1 relief 3 absent B evening night relief 1,C,night,1,0
+Need 1 relief 3 absent B evening night relief 0,A,day,0,0
+Need 1 relief 3 absent B evening night relief 0,B,day,0,0
+Need 1 relief 3 absent B evening night relief 0,C,day,0,0
+Need 1 relief 3 absent B evening night relief 0,A,evening,0,0
+Need 1 relief 3 absent B evening night relief 0,B,evening,1,0
+Need 1 relief 3 absent B evening night relief 0,C,evening,0,0
+Need 1 relief 3 absent B evening night relief 0,A,night,0,0
+Need 1 relief 3 absent B evening night relief 0,B,night,0,0
+Need 1 relief 3 absent B evening night relief 0,C,night,0,1
+Need 2 relief 0 absent None night relief 1,A,day,0,0
+Need 2 relief 0 absent None night relief 1,B,day,0,0
+Need 2 relief 0 absent None night relief 1,C,day,0,0
+Need 2 relief 0 absent None night relief 1,A,evening,0,1
+Need 2 relief 0 absent None night relief 1,B,evening,0,1
+Need 2 relief 0 absent None night relief 1,C,evening,0,1
+Need 2 relief 0 absent None night relief 1,A,night,0,1
+Need 2 relief 0 absent None night relief 1,B,night,0,1
+Need 2 relief 0 absent None night relief 1,C,night,0,2
+Need 2 relief 0 absent None night relief 0,A,day,0,0
+Need 2 relief 0 absent None night relief 0,B,day,0,0
+Need 2 relief 0 absent None night relief 0,C,day,0,0
+Need 2 relief 0 absent None night relief 0,A,evening,0,1
+Need 2 relief 0 absent None night relief 0,B,evening,0,1
+Need 2 relief 0 absent None night relief 0,C,evening,0,1
+Need 2 relief 0 absent None night relief 0,A,night,0,1
+Need 2 relief 0 absent None night relief 0,B,night,0,1
+Need 2 relief 0 absent None night relief 0,C,night,0,2
+Need 2 relief 0 absent A night night relief 1,A,day,0,0
+Need 2 relief 0 absent A night night relief 1,B,day,0,0
+Need 2 relief 0 absent A night night relief 1,C,day,0,0
+Need 2 relief 0 absent A night night relief 1,A,evening,0,1
+Need 2 relief 0 absent A night night relief 1,B,evening,0,1
+Need 2 relief 0 absent A night night relief 1,C,evening,0,1
+Need 2 relief 0 absent A night night relief 1,A,night,0,2
+Need 2 relief 0 absent A night night relief 1,B,night,0,1
+Need 2 relief 0 absent A night night relief 1,C,night,0,2
+Need 2 relief 0 absent A night night relief 0,A,day,0,0
+Need 2 relief 0 absent A night night relief 0,B,day,0,0
+Need 2 relief 0 absent A night night relief 0,C,day,0,0
+Need 2 relief 0 absent A night night relief 0,A,evening,0,1
+Need 2 relief 0 absent A night night relief 0,B,evening,0,1
+Need 2 relief 0 absent A night night relief 0,C,evening,0,1
+Need 2 relief 0 absent A night night relief 0,A,night,0,2
+Need 2 relief 0 absent A night night relief 0,B,night,0,1
+Need 2 relief 0 absent A night night relief 0,C,night,0,2
+Need 2 relief 0 absent B evening night relief 1,A,day,0,0
+Need 2 relief 0 absent B evening night relief 1,B,day,0,0
+Need 2 relief 0 absent B evening night relief 1,C,day,0,0
+Need 2 relief 0 absent B evening night relief 1,A,evening,0,1
+Need 2 relief 0 absent B evening night relief 1,B,evening,0,2
+Need 2 relief 0 absent B evening night relief 1,C,evening,0,1
+Need 2 relief 0 absent B evening night relief 1,A,night,0,1
+Need 2 relief 0 absent B evening night relief 1,B,night,0,1
+Need 2 relief 0 absent B evening night relief 1,C,night,0,2
+Need 2 relief 0 absent B evening night relief 0,A,day,0,0
+Need 2 relief 0 absent B evening night relief 0,B,day,0,0
+Need 2 relief 0 absent B evening night relief 0,C,day,0,0
+Need 2 relief 0 absent B evening night relief 0,A,evening,0,1
+Need 2 relief 0 absent B evening night relief 0,B,evening,0,2
+Need 2 relief 0 absent B evening night relief 0,C,evening,0,1
+Need 2 relief 0 absent B evening night relief 0,A,night,0,1
+Need 2 relief 0 absent B evening night relief 0,B,night,0,1
+Need 2 relief 0 absent B evening night relief 0,C,night,0,2
+Need 2 relief 1 absent None night relief 1,A,day,0,0
+Need 2 relief 1 absent None night relief 1,B,day,0,0
+Need 2 relief 1 absent None night relief 1,C,day,0,0
+Need 2 relief 1 absent None night relief 1,A,evening,0,1
+Need 2 relief 1 absent None night relief 1,B,evening,0,1
+Need 2 relief 1 absent None night relief 1,C,evening,0,1
+Need 2 relief 1 absent None night relief 1,A,night,0,1
+Need 2 relief 1 absent None night relief 1,B,night,0,1
+Need 2 relief 1 absent None night relief 1,C,night,1,1
+Need 2 relief 1 absent None night relief 0,A,day,0,0
+Need 2 relief 1 absent None night relief 0,B,day,0,0
+Need 2 relief 1 absent None night relief 0,C,day,0,0
+Need 2 relief 1 absent None night relief 0,A,evening,1,0
+Need 2 relief 1 absent None night relief 0,B,evening,0,1
+Need 2 relief 1 absent None night relief 0,C,evening,0,1
+Need 2 relief 1 absent None night relief 0,A,night,0,1
+Need 2 relief 1 absent None night relief 0,B,night,0,1
+Need 2 relief 1 absent None night relief 0,C,night,0,2
+Need 2 relief 1 absent A night night relief 1,A,day,0,0
+Need 2 relief 1 absent A night night relief 1,B,day,0,0
+Need 2 relief 1 absent A night night relief 1,C,day,0,0
+Need 2 relief 1 absent A night night relief 1,A,evening,0,1
+Need 2 relief 1 absent A night night relief 1,B,evening,0,1
+Need 2 relief 1 absent A night night relief 1,C,evening,0,1
+Need 2 relief 1 absent A night night relief 1,A,night,1,1
+Need 2 relief 1 absent A night night relief 1,B,night,0,1
+Need 2 relief 1 absent A night night relief 1,C,night,0,2
+Need 2 relief 1 absent A night night relief 0,A,day,0,0
+Need 2 relief 1 absent A night night relief 0,B,day,0,0
+Need 2 relief 1 absent A night night relief 0,C,day,0,0
+Need 2 relief 1 absent A night night relief 0,A,evening,1,0
+Need 2 relief 1 absent A night night relief 0,B,evening,0,1
+Need 2 relief 1 absent A night night relief 0,C,evening,0,1
+Need 2 relief 1 absent A night night relief 0,A,night,0,2
+Need 2 relief 1 absent A night night relief 0,B,night,0,1
+Need 2 relief 1 absent A night night relief 0,C,night,0,2
+Need 2 relief 1 absent B evening night relief 1,A,day,0,0
+Need 2 relief 1 absent B evening night relief 1,B,day,0,0
+Need 2 relief 1 absent B evening night relief 1,C,day,0,0
+Need 2 relief 1 absent B evening night relief 1,A,evening,0,1
+Need 2 relief 1 absent B evening night relief 1,B,evening,1,1
+Need 2 relief 1 absent B evening night relief 1,C,evening,0,1
+Need 2 relief 1 absent B evening night relief 1,A,night,0,1
+Need 2 relief 1 absent B evening night relief 1,B,night,0,1
+Need 2 relief 1 absent B evening night relief 1,C,night,0,2
+Need 2 relief 1 absent B evening night relief 0,A,day,0,0
+Need 2 relief 1 absent B evening night relief 0,B,day,0,0
+Need 2 relief 1 absent B evening night relief 0,C,day,0,0
+Need 2 relief 1 absent B evening night relief 0,A,evening,0,1
+Need 2 relief 1 absent B evening night relief 0,B,evening,1,1
+Need 2 relief 1 absent B evening night relief 0,C,evening,0,1
+Need 2 relief 1 absent B evening night relief 0,A,night,0,1
+Need 2 relief 1 absent B evening night relief 0,B,night,0,1
+Need 2 relief 1 absent B evening night relief 0,C,night,0,2
+Need 2 relief 2 absent None night relief 1,A,day,0,0
+Need 2 relief 2 absent None night relief 1,B,day,0,0
+Need 2 relief 2 absent None night relief 1,C,day,0,0
+Need 2 relief 2 absent None night relief 1,A,evening,1,0
+Need 2 relief 2 absent None night relief 1,B,evening,0,1
+Need 2 relief 2 absent None night relief 1,C,evening,0,1
+Need 2 relief 2 absent None night relief 1,A,night,0,1
+Need 2 relief 2 absent None night relief 1,B,night,0,1
+Need 2 relief 2 absent None night relief 1,C,night,1,1
+Need 2 relief 2 absent None night relief 0,A,day,0,0
+Need 2 relief 2 absent None night relief 0,B,day,0,0
+Need 2 relief 2 absent None night relief 0,C,day,0,0
+Need 2 relief 2 absent None night relief 0,A,evening,1,0
+Need 2 relief 2 absent None night relief 0,B,evening,1,0
+Need 2 relief 2 absent None night relief 0,C,evening,0,1
+Need 2 relief 2 absent None night relief 0,A,night,0,1
+Need 2 relief 2 absent None night relief 0,B,night,0,1
+Need 2 relief 2 absent None night relief 0,C,night,0,2
+Need 2 relief 2 absent A night night relief 1,A,day,0,0
+Need 2 relief 2 absent A night night relief 1,B,day,0,0
+Need 2 relief 2 absent A night night relief 1,C,day,0,0
+Need 2 relief 2 absent A night night relief 1,A,evening,0,1
+Need 2 relief 2 absent A night night relief 1,B,evening,0,1
+Need 2 relief 2 absent A night night relief 1,C,evening,0,1
+Need 2 relief 2 absent A night night relief 1,A,night,1,1
+Need 2 relief 2 absent A night night relief 1,B,night,0,1
+Need 2 relief 2 absent A night night relief 1,C,night,1,1
+Need 2 relief 2 absent A night night relief 0,A,day,0,0
+Need 2 relief 2 absent A night night relief 0,B,day,0,0
+Need 2 relief 2 absent A night night relief 0,C,day,0,0
+Need 2 relief 2 absent A night night relief 0,A,evening,1,0
+Need 2 relief 2 absent A night night relief 0,B,evening,1,0
+Need 2 relief 2 absent A night night relief 0,C,evening,0,1
+Need 2 relief 2 absent A night night relief 0,A,night,0,2
+Need 2 relief 2 absent A night night relief 0,B,night,0,1
+Need 2 relief 2 absent A night night relief 0,C,night,0,2
+Need 2 relief 2 absent B evening night relief 1,A,day,0,0
+Need 2 relief 2 absent B evening night relief 1,B,day,0,0
+Need 2 relief 2 absent B evening night relief 1,C,day,0,0
+Need 2 relief 2 absent B evening night relief 1,A,evening,0,1
+Need 2 relief 2 absent B evening night relief 1,B,evening,1,1
+Need 2 relief 2 absent B evening night relief 1,C,evening,0,1
+Need 2 relief 2 absent B evening night relief 1,A,night,0,1
+Need 2 relief 2 absent B evening night relief 1,B,night,0,1
+Need 2 relief 2 absent B evening night relief 1,C,night,1,1
+Need 2 relief 2 absent B evening night relief 0,A,day,0,0
+Need 2 relief 2 absent B evening night relief 0,B,day,0,0
+Need 2 relief 2 absent B evening night relief 0,C,day,0,0
+Need 2 relief 2 absent B evening night relief 0,A,evening,1,0
+Need 2 relief 2 absent B evening night relief 0,B,evening,1,1
+Need 2 relief 2 absent B evening night relief 0,C,evening,0,1
+Need 2 relief 2 absent B evening night relief 0,A,night,0,1
+Need 2 relief 2 absent B evening night relief 0,B,night,0,1
+Need 2 relief 2 absent B evening night relief 0,C,night,0,2
+Need 2 relief 3 absent None night relief 1,A,day,0,0
+Need 2 relief 3 absent None night relief 1,B,day,0,0
+Need 2 relief 3 absent None night relief 1,C,day,0,0
+Need 2 relief 3 absent None night relief 1,A,evening,1,0
+Need 2 relief 3 absent None night relief 1,B,evening,1,0
+Need 2 relief 3 absent None night relief 1,C,evening,0,1
+Need 2 relief 3 absent None night relief 1,A,night,0,1
+Need 2 relief 3 absent None night relief 1,B,night,0,1
+Need 2 relief 3 absent None night relief 1,C,night,1,1
+Need 2 relief 3 absent None night relief 0,A,day,0,0
+Need 2 relief 3 absent None night relief 0,B,day,0,0
+Need 2 relief 3 absent None night relief 0,C,day,0,0
+Need 2 relief 3 absent None night relief 0,A,evening,1,0
+Need 2 relief 3 absent None night relief 0,B,evening,1,0
+Need 2 relief 3 absent None night relief 0,C,evening,1,0
+Need 2 relief 3 absent None night relief 0,A,night,0,1
+Need 2 relief 3 absent None night relief 0,B,night,0,1
+Need 2 relief 3 absent None night relief 0,C,night,0,2
+Need 2 relief 3 absent A night night relief 1,A,day,0,0
+Need 2 relief 3 absent A night night relief 1,B,day,0,0
+Need 2 relief 3 absent A night night relief 1,C,day,0,0
+Need 2 relief 3 absent A night night relief 1,A,evening,1,0
+Need 2 relief 3 absent A night night relief 1,B,evening,0,1
+Need 2 relief 3 absent A night night relief 1,C,evening,0,1
+Need 2 relief 3 absent A night night relief 1,A,night,1,1
+Need 2 relief 3 absent A night night relief 1,B,night,0,1
+Need 2 relief 3 absent A night night relief 1,C,night,1,1
+Need 2 relief 3 absent A night night relief 0,A,day,0,0
+Need 2 relief 3 absent A night night relief 0,B,day,0,0
+Need 2 relief 3 absent A night night relief 0,C,day,0,0
+Need 2 relief 3 absent A night night relief 0,A,evening,1,0
+Need 2 relief 3 absent A night night relief 0,B,evening,1,0
+Need 2 relief 3 absent A night night relief 0,C,evening,1,0
+Need 2 relief 3 absent A night night relief 0,A,night,0,2
+Need 2 relief 3 absent A night night relief 0,B,night,0,1
+Need 2 relief 3 absent A night night relief 0,C,night,0,2
+Need 2 relief 3 absent B evening night relief 1,A,day,0,0
+Need 2 relief 3 absent B evening night relief 1,B,day,0,0
+Need 2 relief 3 absent B evening night relief 1,C,day,0,0
+Need 2 relief 3 absent B evening night relief 1,A,evening,1,0
+Need 2 relief 3 absent B evening night relief 1,B,evening,1,1
+Need 2 relief 3 absent B evening night relief 1,C,evening,0,1
+Need 2 relief 3 absent B evening night relief 1,A,night,0,1
+Need 2 relief 3 absent B evening night relief 1,B,night,0,1
+Need 2 relief 3 absent B evening night relief 1,C,night,1,1
+Need 2 relief 3 absent B evening night relief 0,A,day,0,0
+Need 2 relief 3 absent B evening night relief 0,B,day,0,0
+Need 2 relief 3 absent B evening night relief 0,C,day,0,0
+Need 2 relief 3 absent B evening night relief 0,A,evening,1,0
+Need 2 relief 3 absent B evening night relief 0,B,evening,2,0
+Need 2 relief 3 absent B evening night relief 0,C,evening,0,1
+Need 2 relief 3 absent B evening night relief 0,A,night,0,1
+Need 2 relief 3 absent B evening night relief 0,B,night,0,1
+Need 2 relief 3 absent B evening night relief 0,C,night,0,2

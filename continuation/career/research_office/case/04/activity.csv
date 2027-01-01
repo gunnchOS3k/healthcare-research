@@ -1,0 +1,4 @@
+feed,event,id,effective,received,kind,dollars,ref,source_note
+F16,E05,E,89,93,invoice,16400,,Configuration support
+F17,E04,E,88,94,expand,3800,E03,Final change including access setup
+F18,B04,B,92,95,credit,1800,B03,Next period adjustment

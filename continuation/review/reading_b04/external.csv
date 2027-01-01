@@ -1,0 +1,8 @@
+measure,count,location
+both_usable,484,Li Table 4
+ai_only_usable,69,Li Table 4
+human_only_usable,12,Li Table 4
+neither_usable,5,Li Table 4
+three_class_equal,271,Li Table 6
+broad_flags,274,Li Table 8
+broad_overlap_human_fail,46,Li Table 8

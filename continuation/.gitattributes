@@ -1,0 +1,2 @@
+# Retain the source bytes of the six handoff CSV files, including CRLF.
+inputs/handoff/control/*.csv -text -diff

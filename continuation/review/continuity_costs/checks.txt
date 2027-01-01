@@ -1,0 +1,13 @@
+test_cohort_conservation (test_models.Controls.test_cohort_conservation) ... ok
+test_invalid (test_models.Controls.test_invalid) ... ok
+test_manifest_locks (test_models.Controls.test_manifest_locks) ... ok
+test_packet_and_charts (test_models.Controls.test_packet_and_charts) ... ok
+test_priority_cases (test_models.Controls.test_priority_cases) ... ok
+test_rebuild (test_models.Controls.test_rebuild) ... ok
+test_retrofit_all_plans (test_models.Controls.test_retrofit_all_plans) ... ok
+test_service_forward (test_models.Controls.test_service_forward) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.532s
+
+OK

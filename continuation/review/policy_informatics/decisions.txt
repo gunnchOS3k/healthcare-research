@@ -1,0 +1,11 @@
+B01 Compare fidelity of reader decisions on raw versus reduced motion records. Need independent readers, permission, gold labels and a distinction from B02 transformations and F01 staffing.
+B02 Prioritize semantic errors under source-controlled perturbations. Compare the 1.2 guard and independent reader, nine discordant source values, and a separately maintained external conformant implementation. No hospital exchange was tested.
+B03 Evaluate false releases and preventable holds at matching review capacity. Preserve comparable fault prevalence and separate the reference definition from the detection algorithm.
+B04 Require an independently labeled test collection and assessed governance decisions. A synthetic queue alone cannot establish that an escalation policy protects users.
+B05 Audit every time split for future leakage, quantify area shortfall under equal staffing and separate prediction from decision impact. Retain negative subgroup results.
+D03 Recheck directory dates, language and eligibility with permission before studying human navigation. Confirm the contribution differs from G16 referral closure.
+D04 Verify keyboard and support pathways with a reviewed accessibility protocol and representative participants. Automated interaction does not measure inclusion.
+F01 Show who acts on each alert, how long it occupies staff and what is delayed. Establish whether the work studies implementation or only models batching.
+G16 Check accepted, declined and fully resolved tasks with a named owner. External validation needs permission and separate endpoints from D03 listing accuracy.
+G18 A transfer-time calculation alone cannot evaluate multi-site decision support. Require versioned cross-site semantic fixtures and a held-out decision benchmark.
+G19 Alternate only. Require independently observed corrections and participant feedback on accessibility. Reassess overlap with F02 time valuation before any separate route.

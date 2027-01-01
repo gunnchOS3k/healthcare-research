@@ -1,0 +1,15 @@
+calculation,location,unit,computed,printed,computed_minus_printed
+years_to_table,Modi_Table1,hospital_years,5678,5678,0
+years_to_abstract,Modi_Results,hospital_years,5678,5768,-90
+years_to_methods,Modi_Methods,hospital_years,5678,5897,-219
+capital_year0,FBC_p4,GBP,-179979,-179979,0
+capital_total,FBC_p4,GBP,2481633,2481633,0
+income_expenditure_0_to_3,FBC_p4,GBP,-3150952,-3150952,0
+nominal_balance,FBC_p4,GBP,993947,993947,0
+half_realization,FBC_p8,GBP,-5808515.5,,
+nominal_break_even,FBC_p4,percent,92.694212,,
+discounted_gross_sum,FBC_p7,GBP,8655272,8655273,-1
+economic_value,FBC_p7,GBP,25735336,25735336,0
+benefit_to_cost,FBC_p7,ratio,4.0,4.0,0.0
+three_deduction_check,FBC_p7,GBP,20446988,21386702,-939714
+revised_epr_only,Capital_section8,GBP_000,1575,1575,0

@@ -1,0 +1,12 @@
+test_all_adjudication_days (test_g12.IndependentChecks.test_all_adjudication_days) ... ok
+test_first_expiry_inclusive (test_g12.IndependentChecks.test_first_expiry_inclusive) ... ok
+test_invalid_proof_cannot_improve_shortlist (test_g12.IndependentChecks.test_invalid_proof_cannot_improve_shortlist) ... ok
+test_learner_values_and_memo_rounding (test_g12.IndependentChecks.test_learner_values_and_memo_rounding) ... ok
+test_public_horizons (test_g12.IndependentChecks.test_public_horizons) ... ok
+test_regeneration_and_replay (test_g12.IndependentChecks.test_regeneration_and_replay) ... ok
+test_switch_charges_without_geometric_series (test_g12.IndependentChecks.test_switch_charges_without_geometric_series) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.191s
+
+OK

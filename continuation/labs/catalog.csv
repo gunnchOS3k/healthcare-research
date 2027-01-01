@@ -1,0 +1,121 @@
+id,source,level,evidence,rows,files,kit_sha256,allowlist
+HA-01,operations/HA-01,Reference + stress test,Synthetic exercise,12,3,7f71e0996584bc5dfbaad0c5af761629c48214f21a8b9ba3f9e74394ea2ec1ea,START.txt; challenge.md; visits.csv
+HF-01,finance/HF-01,Reference + stress test,Synthetic exercise,384,3,7b096a32b7deaa014d7e94eed47925e1483a818e5da1e3b7a97b6d7ecac0c7a8,START.txt; challenge.md; inputs.json
+HW-01,extensions/people,Reference + stress test,Synthetic exercise,27,3,e8f86e34702e5a1584469d2ca0524c96cb355ba5e648b8688f9405122051abd1,START.txt; challenge.md; cohorts.csv
+HQ-05,extensions/people,Reference + stress test,Synthetic exercise,9,4,0467f07733bc0bc2d343ee9901e40a0577b2055a2904fca79d5ee57a29b4afbc,START.txt; audit.csv; challenge.md; weeks.csv
+DH-01,extensions/tech,Reference + stress test,Synthetic exercise,27,3,f0b993d41b37bd3b77250a580e2c225183b240a51ad5a13877171d32ad11e2e3,START.txt; challenge.md; windows.csv
+PH-01,extensions/people,Reference + stress test,Public aggregates with exploratory scenarios,24,5,fe55121389088db8e4ef6632686ac07798b14f9416d30f6ca041153aced8faf9,START.txt; challenge.md; households.csv; sizes.csv; tracts.csv
+AI-01,extensions/tech,Reference + stress test,Synthetic exercise,196,3,bc07a87a1495b27a02b452aa53c596cc6f3a740b12e28ea1ba492f5a07d673bc,START.txt; challenge.md; demand.csv
+HW-02,extensions/ops,Reference + stress test,Synthetic exercise,48,4,3e9022954663a40fd362c33dd0ef9cff09060ff52ea877e2acde1058c88a2348,START.txt; arrivals.csv; challenge.md; rosters.csv
+SC-01,extensions/ops,Reference + stress test,Synthetic exercise,18,3,816652add0006b6cac0ffc5738030c2ac0405df44d550b2e79e9edf4db423c0f,START.txt; challenge.md; inputs.json
+HI-05,informatics/HI-05,Reference + stress test,Synthetic exercise,40,4,9c91c4375b4e5f04e65ed76d50f65ec8d4312666557532a922f5a87aa52f2053,START.txt; challenge.md; session.json; windows.csv
+CP-02,extensions/people,Reference + stress test,Public aggregates with exploratory scenarios,12,4,dec7653414931ababf277ba1714cdc5a2684088e2f6f33431aa011815b0f8f6e,START.txt; challenge.md; partners.csv; tracts.csv
+EX-01,extensions/ops,Reference + stress test,Synthetic exercise,24,4,c225dc4f32058d6b79442b5cef1212639085dac4963ea1d5148e0a7b7ee121bb,START.txt; arrivals.csv; assumptions.json; challenge.md
+WR-01,extensions/tech,Reference + stress test,Synthetic exercise,36,5,66e33ea29da19190115646824705dea12594cb14337fb19b19a79f590c610b05,START.txt; challenge.md; masks.csv; rotations.csv; traces.csv
+HI-03,extensions/tech,Reference + stress test,Synthetic exercise,32,4,3aa5be49d58f985e707370026f6e47e9e96937ac39dde9695b6a782a719409c5,START.txt; challenge.md; clean.csv; faults.csv
+PH-02,community/PH-02,Reference + stress test,Public aggregates with exploratory scenarios,30,4,eb476341528653d8fa5b7b5495bcc7bf4befc45df6430979287b80afc8e3b090,START.txt; challenge.md; replicates.csv; tracts.csv
+OR-01,extensions/ops,Reference + stress test,Synthetic exercise,24,3,e0434fdf5d8a2c32c9dd18cf472d1a507d261d6e124e3ace9d5e6ea7227c9763,START.txt; cases.csv; challenge.md
+VC-01,extensions/people,Reference + stress test,Synthetic exercise,162,3,55177f9bfe35eaffd62dbc78c743786dbbd5297257fb649602264563403febe9,START.txt; challenge.md; months.csv
+RA-02,extensions/ops,Reference + stress test,Synthetic exercise,18,4,1b282622fac399ed7aa13cacdf43302ae940e8e6c598798c0200536bfe37bdb4,START.txt; challenge.md; limits.json; proposals.csv
+HA-03,operations/HA-03,Applied pilot,Synthetic exercise,68,4,6147830cfd84d675f770eea0a74a1018a5d804a14aaca7602c5a358bc1813a20,START.txt; challenge.md; discharges.csv; requests.csv
+HA-04,operations/HA-04,Applied pilot,Synthetic exercise,9,3,85ce3de9d4cccbb345fe9fc10fed01a7465539703a8c05b467b39c88af3c015e,START.txt; challenge.md; discharges.csv
+FS-02,operations/FS-02,Applied pilot,Synthetic exercise,12,3,6498e32679c3929ef08a901ee64fdff37e88504d152bae3a918da067443a88bf,START.txt; challenge.md; releases.csv
+HF-02,finance/HF-02,Applied pilot,Synthetic exercise,144,3,ae5bf482ca4fa4a07d55b46221d6c934115535ef20cb53525091284e562efb7a,START.txt; challenge.md; terms.json
+HI-02,informatics/HI-02,Applied pilot,Synthetic exercise,11,4,21f14f676ea176734e2d8c5e14849312bf8c5744d2a17e6ec2837a0fb8787005,START.txt; challenge.md; people.csv; visits.csv
+CP-01,community/CP-01,Applied pilot,Public aggregates with exploratory scenarios,9,4,c8f65692364ff9e1c96cccf7ccfd52602d0f3ceef56885372c9cc423d367f744,START.txt; challenge.md; tracts.csv; vehicles.csv
+HW-03,growth/HW-03,Applied pilot,Synthetic exercise,64,3,de39aed67d7ebb313a4de3d38f33ea7ed709dbccd5eec51e60790a0bfa10d90d,START.txt; challenge.md; openings.csv
+HQ-04,transfers/HQ-04,Applied pilot,Synthetic exercise,5,5,f58ca08dbad2fa76c9ec42a23e748c0007b9b0ade99df1839acc1b2a2c55e4eb,START.txt; challenge.md; events.csv; form.csv; register.csv
+HS-02,growth/HS-02,Applied pilot,Synthetic exercise,16,3,b612e8ba9c2467cf4ad651576f7442441ad101ee51121d362131d7a7db58a547,START.txt; appointments.csv; challenge.md
+DH-02,transfers/DH-02,Applied pilot,Synthetic exercise,60,4,d1b9c07dfc40bc6082acdee33ba5bb1ba0d2eb8e1db1d958e832528ffa0eb214,START.txt; bids.csv; challenge.md; evidence.csv
+PH-03,community/PH-03,Applied pilot,Public directory pages,12,3,815c66f929ed3c34f000a4fc0898888023ec4bac95c53c8565900dbffec7010e,START.txt; challenge.md; directory.csv
+CP-04,community/CP-04,Applied pilot,Synthetic exercise,6,4,a4e6b3a2270a5924547b3f12117fdb9cacb7ae2f537058ea2cff5259569a56ca,START.txt; challenge.md; referrals.csv; routing.csv
+HA-02,accessflow/HA-02,Applied pilot,Synthetic exercise,12,3,25d6117991b4a7a49c5b1ff323906df58c897adad609c395cffaaf36639368fe,START.txt; challenge.md; days.csv
+HA-05,accessflow/HA-05,Applied pilot,Synthetic exercise,72,3,c48d3c0294ecfefcb3f351c42cd975a199f6b571b3694c5ea47e6fce9c6e10dc,START.txt; challenge.md; units.csv
+OR-02,queues/OR-02,Applied pilot,Synthetic exercise,8,3,e4509bc887c4cdc0a87b77a9989d1274c1ba881be43ad0e137fa3d4b008d7658,START.txt; challenge.md; requests.csv
+OR-03,queues/OR-03,Applied pilot,Synthetic exercise,45,3,13117e547262285a9e91f529df3f8029b65ba9544ea15ff3631a3ad0401e6488,START.txt; challenge.md; requests.csv
+PE-02,queues/PE-02,Applied pilot,Synthetic exercise,8,3,9796a616e521cf36dcca1168c89abb92dccddad9ff06892a90a703a76a304c25,START.txt; challenge.md; requests.csv
+HI-04,informatics/HI-04,Applied pilot,Synthetic exercise,16,3,23c9b54df4ea4d6644d112bf406386c5cc72a541088d8d539f0071d25006c917,START.txt; challenge.md; forms.csv
+HQ-01,benchmark,Applied pilot,Public aggregates with exploratory scenarios,4,3,0a412ecfc06057a5d0ef13cb47bf264b1cf6075cab9d56645d080777a7e99445,START.txt; challenge.md; input.csv
+HQ-02,escalation/HQ-02,Applied pilot,Synthetic exercise,15,4,83709c03fcabc7eb35e312fc64f1a59aa07af8ec27acbded0539be40e0966ecf,START.txt; challenge.md; reports.csv; roster.csv
+HQ-03,outcomes/HQ-03,Applied pilot,Synthetic exercise,150,3,aae6a6d3935c962379da852b32901c7dd9a9fcc27bbea352e2dd16740ff1e5d8,START.txt; challenge.md; cohort.csv
+PE-01,outcomes/PE-01,Applied pilot,Synthetic exercise,156,3,95d723d9e84491756ece39d9520ab5c6ea8e64d1794de29c48f692357fa69640,START.txt; challenge.md; survey.csv
+PE-04,escalation/PE-04,Applied pilot,Synthetic exercise,21,3,d8f17fd56c37d75f9faf603cfeb358cf6c93ffb98854032fe59c376df0fdcffd,START.txt; challenge.md; complaints.csv
+HS-05,escalation/HS-05,Applied pilot,Synthetic exercise,14,5,cbaeae4ac87d6690cdb72fafbb8fc8ee6ddfe147a2a481fed4983116e23c894e,START.txt; backlogs.csv; challenge.md; context.csv; volumes.csv
+HF-03,revenue/HF-03,Applied pilot,Synthetic exercise,8,3,bdd2daf6ee0bd265114a064c45d020619fda52f2771f33e8dfb579b57eb2915a,START.txt; challenge.md; denied.csv
+HF-04,revenue/HF-04,Applied pilot,Synthetic exercise,12,3,85d241f7b72996602b227595c1c508c4b66769639993a5a312e1ece822a60316,START.txt; bookings.csv; challenge.md
+VC-02,revenue/VC-02,Applied pilot,Synthetic exercise,128,3,313f4430071ec4d8484d5e134ecfcf402013dbc392939eac5715cf36206928b2,START.txt; challenge.md; network.csv
+VC-03,contracts/VC-03,Applied pilot,Synthetic exercise,24,4,60bf0d46f9e47a94260674b92fac6606f145cd633488e3f73cce4abd69bf46b4,START.txt; challenge.md; repairs.csv; requests.csv
+VC-04,contracts/VC-04,Applied pilot,Synthetic exercise,24,4,e31363d582344157362e5c0a206ea45f23c8165be2ac733d30f59dccaf95cbba,START.txt; challenge.md; losses.csv; terms.csv
+VC-05,contracts/VC-05,Applied pilot,Synthetic exercise,36,4,233da11ff99bfceee5665000e0433a7d688761d87e2baf36635d25cd957d1ed4,START.txt; assumptions.csv; challenge.md; profiles.csv
+HF-05,planning/HF-05,Applied pilot,Synthetic exercise,48,3,a915927946e04def8590f8903d06b30b889dbe9444ab43571297bd52dd0399d5,START.txt; challenge.md; districts.csv
+HS-01,planning/HS-01,Applied pilot,Synthetic exercise,27,3,dd4419bcae709f7f58cda713b6e37bafec00b293fb697378b8af4eb0ffd63064,START.txt; challenge.md; phases.csv
+HS-04,planning/HS-04,Applied pilot,Synthetic exercise,16,4,710ab0099208732cffcf52325fd940c42390cb6a63972e50192d1f087f147509,START.txt; calendar.csv; challenge.md; partners.csv
+RA-01,researchoffice/RA-01,Applied pilot,Synthetic exercise,24,3,bc8251ba0380e296920962d839a4bb3e93d72b87a3793a69c98db5cc5259fb99,START.txt; challenge.md; startups.csv
+RA-03,researchoffice/RA-03,Applied pilot,Synthetic exercise,12,3,8553b719ab8c7a4c05649e201e421e5a9e8e20665be193c99e8cf56321b33edd,START.txt; challenge.md; quarter.csv
+RA-04,researchoffice/RA-04,Applied pilot,Synthetic exercise,10,3,a0248ce4580ea9ed4c579ab54aa24a822ae98045e1ce3d7ebfaeda8f871347b4,START.txt; challenge.md; documents.csv
+HS-03,readiness/HS-03,Applied pilot,Synthetic exercise,54,3,f180375fae98b15c953a7a30f726428094f491193a2af2b6ae0c5517ee4fd1b5,START.txt; challenge.md; teams.csv
+HW-04,readiness/HW-04,Applied pilot,Synthetic exercise,48,3,97c1c345b821ffda2cf36b8fb01e345d80fc891f40d6d3155d2f1e332f009a13,START.txt; challenge.md; roster.csv
+DH-03,rollout/DH-03,Applied pilot,Synthetic exercise,18,3,54d0062421ee4ac1b44da200e8d1442510851d13377e2712ecb5427cd922981c,START.txt; challenge.md; week.csv
+DH-04,readiness/DH-04,Applied pilot,Synthetic exercise,72,3,1c65bb850c314f6ff4ceb31ab09bac6fd7d62fb0e3b604965c73fdf83c22e483,START.txt; challenge.md; network.csv
+DH-05,rollout/DH-05,Applied pilot,Synthetic exercise,8,4,6a714e7bc3fb78f43d8ed120966a5aa991b18e7800644eba4d8be8674653d2fb,START.txt; challenge.md; changes.csv; features.csv
+RA-05,rollout/RA-05,Applied pilot,Synthetic exercise,16,4,fb6d0b1ea4161e69116474e2ba458d6bd08d6930064462299feaac763376f258,START.txt; additions.csv; challenge.md; dossier.csv
+HI-01,informatics/HI-01,Applied pilot,Synthetic exercise,5,4,7442b49f6e451a45264c0dfb7e0b96927959d28c877b8847e43554767f9b93e7,START.txt; challenge.md; slots.csv; visits.csv
+AI-02,forecast/AI-02,Applied pilot,Synthetic exercise,8,3,1eb0136498c3de50fe67218a74521f9be193b9150ec1c1577ea005f1e17ddb62,START.txt; challenge.md; events.csv
+AI-03,forecast/AI-03,Applied pilot,Synthetic exercise,16,3,7237cbebf59e5a5e6da3ba30c5bd0008b156b9b974eb553db49bb1a37c2028f2,START.txt; areas.csv; challenge.md
+AI-04,oversight/AI-04,Applied pilot,Synthetic exercise,9,4,838f53a4a2ad087858840d79333fa94e9b454ac3e8ff1153b775d17704ba24ae,START.txt; briefs.csv; challenge.md; register.csv
+AI-05,oversight/AI-05,Applied pilot,Synthetic exercise,9,5,1e455d51a567ea2ee201e9bce88dd4f21a8d05071fc84d806e66295be709615e,START.txt; briefs.csv; cards.csv; challenge.md; register.csv
+HG-05,oversight/HG-05,Applied pilot,Synthetic exercise,8,5,7142f94ddb1dedc2f7190db49d5a6a4909c091c9c312e43796251fee52164b36,START.txt; challenge.md; decisions.csv; history.csv; record.csv
+PH-04,outreach/PH-04,Applied pilot,Synthetic exercise,45,3,a2c8fac55a35b6ef6b213d874324a4330f751f1519b1195fabf8da4b1dcb08e1,START.txt; areas.csv; challenge.md
+PH-05,navigation/PH-05,Applied pilot,Synthetic exercise,64,3,b19f7252f6df80896ddf250f66643fcf1b5dfeb8a4099e721b35e46399d6bb8a,START.txt; challenge.md; steps.csv
+PE-03,navigation/PE-03,Applied pilot,Synthetic exercise,36,3,8a94216ec4311adaee3c0f5500a234915b4c4121172e4a6cf95a76f2fc43f895,START.txt; challenge.md; labels.csv
+PE-05,navigation/PE-05,Applied pilot,Synthetic exercise,32,3,f7b6406103eb160e8ef2bde18e377061b7fe9fde80d1460896009c73b64153c8,START.txt; challenge.md; controls.csv
+CP-03,outreach/CP-03,Applied pilot,Synthetic exercise,14,3,e795835c4886e83b3b2630fa768271821254160b559c10f5722970c5a28b003c,START.txt; challenge.md; referrals.csv
+HE-05,outreach/HE-05,Applied pilot,Synthetic exercise,72,3,9d421878bf0bdaa9911b5ba9e671d2c473edbae0072347c6b79c983b9be72ac4,START.txt; challenge.md; tasks.csv
+SP-01,populations/SP-01,Applied pilot,Synthetic exercise,12,3,8a5a96e3f9582dd0db752b6a24225fbff67753df598d6e079c9415e673c85235,START.txt; challenge.md; routes.csv
+SP-02,populations/SP-02,Applied pilot,Synthetic exercise,4,3,aeef5e8da2bd4e8ef2dc5878bb7a0db5b0ebe0260d908ad155ce16d48c00f980,START.txt; challenge.md; schedule.csv
+SP-03,coordination/SP-03,Applied pilot,Synthetic exercise,5,3,b56fa4ae65a8577a4ba3a97008b35fc76fae594c429ab85a44ef89655fe89afe,START.txt; challenge.md; tasks.csv
+SP-04,populations/SP-04,Applied pilot,Synthetic exercise,12,3,ccc1f77648dfdb5affe7567e7dcafe24b4cd47d9ad223a5877797f7122523c30,START.txt; challenge.md; schedule.csv
+SP-05,coordination/SP-05,Applied pilot,Synthetic exercise,18,4,50659e0f8905e9b22d4fc4b12aa329f44de786a5a58134a8a88d2656d2337032,START.txt; challenge.md; families.csv; windows.csv
+EX-04,coordination/EX-04,Applied pilot,Synthetic exercise,12,4,1b79928d0010a9d166f272f9beef685344fa43d38c5d46ab56da9adaddc3c8ee,START.txt; challenge.md; files.csv; rubric.csv
+WR-02,movement/WR-02,Applied pilot,Synthetic exercise,12,4,dba3cc41f80b67dce45262bde04b55b412efb4be3600c7491f7e093aa50546d1,START.txt; challenge.md; labels.csv; signals.csv
+WR-03,movement/WR-03,Applied pilot,Synthetic exercise,12,4,af305f735d848e0e21e169b07297f2d24a747d574a8e11553027afd7eb62c709,START.txt; challenge.md; labels.csv; signals.csv
+WR-04,movement/WR-04,Applied pilot,Synthetic exercise,12,4,93a81c63326ac37da86ec41cfe8fd819b53953f69f621fb330025570a82f1d2c,START.txt; challenge.md; labels.csv; signals.csv
+WR-05,movement/WR-05,Applied pilot,Synthetic exercise,12,4,250676ffa667132b0d164dccf6121da607539c35cfd3d4cd695955c6a9bf1b73,START.txt; challenge.md; labels.csv; signals.csv
+HW-05,ergonomics/HW-05,Applied pilot,Synthetic exercise,12,3,cf99d1b575ba03e4201cb8d4337fb29c89b3b99c23d6d01c08c4a326f4e414db,START.txt; challenge.md; work.csv
+EX-03,ergonomics/EX-03,Applied pilot,Synthetic exercise,36,3,501485208e587f75b9596ca260f0bd6d3092508751be673f3faf3c3d9b73d67e,START.txt; challenge.md; entries.csv
+HG-01,permissions/HG-01,Applied pilot,Synthetic exercise,24,4,90ab7f6b21a2bd03ae0a6937fda2f0b4985b4d8def36e377b0040c18289b9dc2,START.txt; challenge.md; matrix.csv; tasks.csv
+HG-02,permissions/HG-02,Applied pilot,Synthetic exercise,15,3,2ff795f161346314873a0926e4bdb65e13f2970d81fb6effc4e542839863071a,START.txt; challenge.md; motion.csv
+HG-04,permissions/HG-04,Applied pilot,Synthetic exercise,36,4,c1393bfeead3eddb3f0d1d1e99a18ac8d855aa6748fb173d7615982616ffd498,START.txt; challenge.md; commitments.csv; files.csv
+HP-02,choices/HP-02,Applied pilot,Synthetic exercise,6,3,211554bd968d23276f34bcc1260d0376a5d8220fa1f39abbe92b5dcd8fdbb0d7,START.txt; challenge.md; copy.csv
+HP-03,choices/HP-03,Applied pilot,Synthetic exercise,12,3,872c456dd7df3dd7c8229e1340a3c4af574e4a9457a86faa2a0dadd4d2cce58d,START.txt; challenge.md; notices.csv
+HP-05,choices/HP-05,Applied pilot,Synthetic exercise,9,4,4b4bd3bd7a66096d5fd2d37366c3868f7decbfab4d18ed08e744723e6cdf8076,START.txt; challenge.md; history.csv; jobs.csv
+HC-01,transport/HC-01,Applied pilot,Synthetic exercise,504,3,ce99d37d4229cb74dc675915380a96400aa8054bd30c0e0f683480f6dc182922,START.txt; challenge.md; report.csv
+HC-02,transport/HC-02,Applied pilot,Synthetic exercise,36,3,3a9f371e021cb5cd3c5a211ec29d1d2e94b829f0d75c14a2c5c2cac0747063f3,START.txt; challenge.md; shifts.csv
+HC-03,transport/HC-03,Applied pilot,Synthetic exercise,40,3,d3c37652331d44707acd57e8144a3964af9ca0239fe2b4766a34a14c1636408d,START.txt; challenge.md; changes.csv
+HC-04,continuity/HC-04,Applied pilot,Synthetic exercise,324,3,7e66771f37f90a942495ce1b9cf91f05d0b463560a3d991095e8dd97ec783478,START.txt; challenge.md; demand.csv
+HC-05,continuity/HC-05,Applied pilot,Synthetic exercise,48,3,7e17048841a1ff520b03c21badd96c8a5ec552547ded466f7a42aa46bb03f008,START.txt; challenge.md; reports.csv
+HG-03,continuity/HG-03,Applied pilot,Synthetic exercise,16,4,2a6fe45b37ff40823d70816c6248a74d3f530622eff263ceea2f7db50e5fe8b1,START.txt; challenge.md; paper.csv; restored.csv
+GH-01,comparison/GH-01,Applied pilot,Public definitions with illustrative cases,16,3,1475f9a7126d0c062695d86f031496eed7c3f9c8532f4bc4bf51f0da84aa2848,START.txt; challenge.md; routes.csv
+GH-02,comparison/GH-02,Applied pilot,Synthetic exercise,18,3,6798c4a7fa503e02aa3ff13d2502d35dfac54fb0c696bf3ac25a5ee4df8aa34d,START.txt; challenge.md; claims.csv
+GH-03,comparison/GH-03,Applied pilot,Public definitions with illustrative cases,12,3,13fa4cf756c371efb8705314430aa65cd7e544f8a2ab516fe52e3376cdbf9aa3,START.txt; challenge.md; indicators.csv
+GH-04,comparison/GH-04,Applied pilot,Public definitions with illustrative cases,24,3,01ff30a0dd035b5ade202657db73d9abcd89ad4331336fbda02e123ae7a5088a,START.txt; challenge.md; itineraries.csv
+HP-01,comparison/HP-01,Applied pilot,Public definitions with illustrative cases,24,3,bc00ce56a7ebd7f74090bf5b74e90210dc76b2e698ac996b444dcad43aa89be7,START.txt; challenge.md; reviews.csv
+HP-04,comparison/HP-04,Applied pilot,Synthetic exercise,24,3,30b51d1013fe7bf27971d2168204c36ead1a86d339313158bc7d606b75a847ee,START.txt; challenge.md; demand.csv
+SC-02,supplies/SC-02,Applied pilot,Synthetic exercise,18,3,d1c97c268347cd805872684d4661bc986e5910fb84b9bfd2d4ea864d815e7b14,START.txt; challenge.md; orders.csv
+SC-03,supplies/SC-03,Applied pilot,Synthetic exercise,48,5,33efae3edeff9d393c22ab15092b7b40ec349fc9ca2541a09d7baf332ee835b5,START.txt; challenge.md; costs.csv; fleet.csv; terms.csv
+SC-04,supplies/SC-04,Applied pilot,Synthetic exercise,36,3,3a3d9b3a51935d375ff347832d8bb944ae0c85d0d7c31967107edb5bc36b537a,START.txt; bids.csv; challenge.md
+SC-05,supplies/SC-05,Applied pilot,Synthetic exercise,12,3,a7c29ed99b9fdabf2631e788ba25c60a79323579c4f9c84d4190df83ef36cd0c,START.txt; challenge.md; packages.csv
+FS-01,facility/FS-01,Applied pilot,Synthetic exercise,12,4,4d61d4fd964875e70c2e2e8e3c06dabcd0d322a07149639b71653d17dd284e78,START.txt; challenge.md; edges.csv; trips.csv
+FS-05,facility/FS-05,Applied pilot,Synthetic exercise,20,3,7b7c519eb196240091478d76956cc116934f3fefb662fd791523d5cf480c22a7,START.txt; challenge.md; weeks.csv
+EX-02,energy/EX-02,Applied pilot,Synthetic exercise,12,4,0d3b79eb81a63bd570ee38e9292d4b401f5f643686cd9366c325030b303ff927,START.txt; capacity.csv; challenge.md; services.csv
+EX-05,energy/EX-05,Applied pilot,Synthetic exercise,12,3,55332052568e6ef3681ec76397500ba412ebcc00e5d8728d74ce8f277b3a2224,START.txt; challenge.md; shocks.csv
+FS-03,energy/FS-03,Applied pilot,Synthetic exercise,9,3,5c7e1dcde5808f02168c2049bcd805213f52a4c0a1194787ebafffc304149eaa,START.txt; challenge.md; order_groups.csv
+FS-04,energy/FS-04,Applied pilot,Synthetic exercise,12,3,dfb1ee208517476e529e97b74a1a39142a83984486372be8cd31ab20b9f76e44,START.txt; challenge.md; lighting.csv
+CP-05,preparedness/CP-05,Applied pilot,Synthetic exercise,18,3,10632fb5f466643993ed7301642217856bdab2ade47f8daaa0e0ee50adf39916,START.txt; areas.csv; challenge.md
+OR-04,preparedness/OR-04,Applied pilot,Synthetic exercise,12,4,157b632aff52b856dd522b09b62a9bffe80aabfce81cf47af38f54c1bb2f5079,START.txt; calls.csv; challenge.md; travel.csv
+OR-05,preparedness/OR-05,Applied pilot,Synthetic exercise,24,3,42fdfd1c705a0ff3ad62ff2375b0e6e37deb1f70d627cbcb6d2b7357888e381f,START.txt; challenge.md; requests.csv
+GH-05,comparison/GH-05,Applied pilot,Synthetic exercise,5,3,ecb8d6ea6446ac4264e8d7ff6ef94c7fab347574c7ba5a00ff84be4df448e093,START.txt; challenge.md; workforce.csv
+HE-01,training/HE-01,Applied pilot,Synthetic exercise,24,3,96ffda9aa610e5a47f0f5c54617d9345a48d06845b39888bc9f5396950b43aeb,START.txt; challenge.md; tasks.csv
+HE-02,training/HE-02,Applied pilot,Synthetic exercise,64,3,4e0e04bd891f0d14b577e2bf7442a12b79b69363a358397ee0a3a38bbbad04a9,START.txt; attendance.csv; challenge.md
+HE-03,training/HE-03,Applied pilot,Synthetic exercise,256,4,d7ef2f9631900829ebaf1f60ae4191a6ba58a67be10fbe3571adbf7cdfbf1ace,START.txt; challenge.md; practice.csv; queue.csv
+HE-04,training/HE-04,Applied pilot,Synthetic exercise,36,4,dcef3267b49a26710eb5cf39956bf45760cb64492305ad16ad7b4cb9c40c2262,START.txt; case.md; challenge.md; responses.csv

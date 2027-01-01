@@ -1,0 +1,9 @@
+{
+    "visits": ["Mon","Tue","Wed","Thu","Fri"],
+    "visit_min": 600,
+    "benchmark_min": 1440,
+    "notice_min": [1439,1440,1500,2880,4020,4021,4320,5760],
+    "lag_min": [0,60,180],
+    "hours": {"online":["na"],"phone":["unknown","matched","continuous"],"assisted":["na"]},
+    "index_days": ["2026-12-31","2027-01-01"]
+}

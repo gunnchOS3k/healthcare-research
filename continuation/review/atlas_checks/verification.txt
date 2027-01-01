@@ -1,0 +1,30 @@
+Fri Jan  1 14:05:27 UTC 2027
+Python 3.14.7
+v24.9.0
+design.md: OK
+policies.md: OK
+../../../projects/PH-02/tracts.csv: OK
+../../../projects/PH-02/results/atlas.csv: OK
+../../../projects/PH-02/results/coverage.csv: OK
+../../../projects/PH-02/results/regions.csv: OK
+../../../projects/PH-02/results/sensitivity.csv: OK
+../../labs/PH-02/comparison.csv: OK
+../access/B28003.csv: OK
+../access/contact_limits/stress/endpoints.csv: OK
+../access/contact_limits/stress/contrast.csv: OK
+../access/contact_limits/county/floors.csv: OK
+../access/contact_limits/results/replay.csv: OK
+test_actual_embedded_engine (test_atlas_checks.AtlasCheck.test_actual_embedded_engine) ... ok
+test_all_integer_regions_by_split (test_atlas_checks.AtlasCheck.test_all_integer_regions_by_split) ... ok
+test_control_replay (test_atlas_checks.AtlasCheck.test_control_replay) ... ok
+test_data_and_denominators (test_atlas_checks.AtlasCheck.test_data_and_denominators) ... ok
+test_guardrails (test_atlas_checks.AtlasCheck.test_guardrails) ... ok
+test_offline_scope (test_atlas_checks.AtlasCheck.test_offline_scope) ... ok
+test_regenerate (test_atlas_checks.AtlasCheck.test_regenerate) ... ok
+test_transition_and_infeasibility (test_atlas_checks.AtlasCheck.test_transition_and_infeasibility) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.698s
+
+OK
+3880 interval rows, 14 checks, 159030 bytes HTML

@@ -1,0 +1,9 @@
+pmid,source,group,count,denominator,pct
+43202030,abstract,primary_data,49,111,44.1441
+43202030,abstract,other_peer_reviewed,26,111,23.4234
+43202030,abstract,gray_literature,36,111,32.4324
+25889076,Table 1,unit_1_designated,6,42,14.2857
+25889076,Table 1,unit_2_designated,9,48,18.7500
+25889076,survey,initial,60,90,66.6667
+25889076,survey,follow_up,63,81,77.7778
+25889076,survey,longitudinal_among_still_eligible,43,52,82.6923

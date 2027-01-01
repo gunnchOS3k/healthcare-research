@@ -1,0 +1,1 @@
+Treat packets as a circular list of twelve. Start at each index and remove 0 through 6 positions at step 1 (burst) or 2 (spread). Count complete reports, surviving packets and reports with at least 2, 3 or 4 packets. Compare means and ranges across starts with the mean under all equally weighted subsets of each size. Plot the complete-report means.

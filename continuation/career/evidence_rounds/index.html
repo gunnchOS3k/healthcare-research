@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>Before the vote · Four evidence checks</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:#18353b;font:16px/1.5 system-ui,sans-serif}main{max-width:1080px;padding:clamp(14px,3.4vw,40px);margin:auto}
+header,nav,.row,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}header{border-top:4px solid #184848;border-bottom:1px solid #afc1bb;padding:14px 0}
+header,.tag,.eyebrow{font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase}.eyebrow{color:#a8441c}.tag{color:#09645b}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.12;margin:11px 0}h1{font-size:clamp(39px,6vw,65px);margin-top:24px}h2{font-size:clamp(30px,4.6vw,42px);max-width:31ch}h3{font-size:25px}p{max-width:74ch;margin:8px 0 15px}
+a{color:#09645b;text-underline-offset:4px}button,input{font:inherit;padding:11px 14px;border:1px solid #aac2b7;border-radius:5px;min-height:44px;background:#fff;color:inherit;min-width:0}
+button{cursor:pointer;font-weight:630}button:hover{border-color:#064c43}button[aria-pressed=true],.solid{background:#164c49;color:#fff}button:disabled{opacity:.55;cursor:default}:focus-visible{outline:3px solid #bd591b;outline-offset:3px}
+nav{margin:21px 0 26px}nav button{flex:1 1 154px;text-align:left;font-size:15px}
+section{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:start;margin:22px 0}
+aside,form{padding:clamp(16px,2.5vw,28px);background:white;border-radius:10px;border:1px solid #c8d5cf;min-width:0}
+aside{background:#e6efea;border-color:#bfd2cc}
+dl{margin:14px 0}dt{color:#385253;border-top:1px solid #c3d3ce;padding-top:10px;font-size:14px}dd{font-size:21px;font-family:Georgia,serif;margin:4px 0 11px}
+#context,.small{font-size:14px;color:#395252}.answer{display:grid;font-weight:620;gap:5px;margin:14px 0}.answer input{width:100%;font-size:17px;font-weight:450}
+fieldset{margin:22px 0 14px;border:0;padding:0;min-width:0}legend{font-weight:680;margin-bottom:8px}
+.option{display:flex;gap:12px;padding:9px 0;align-items:flex-start;cursor:pointer}.option input{min-height:0;width:18px;height:18px;flex:none;margin:3px 0;accent-color:#164c49}
+#feedback{padding:14px 20px;background:white;border-left:4px solid #15635b;margin:15px 0}
+#feedback div{margin:9px 0}#feedback p:last-child{margin-bottom:0}.miss{color:#8a351c;font-weight:620}.hit{color:#005b48;font-weight:620}#defend{border-block:1px solid #b9c8bf;padding:15px 0;margin:20px 0}
+footer{justify-content:flex-start;gap:18px;padding:15px 0;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:745px){section{grid-template-columns:1fr}nav button{flex-basis:42%;padding:10px;font-size:14px}}
+@media print{nav,button,footer{display:none}section{display:block}form,aside,#feedback{break-inside:avoid}body{background:white;font-size:11pt}}
+</style></head>
+<body><main>
+<header><span>Administrative fellowship &nbsp; / &nbsp; Rehearsal</span><span>Private · Offline</span></header>
+<h1>Before the vote</h1>
+<p>Check two numbers and choose a response. Give your reasoning aloud before checking the decision. Switching cases keeps your answers until you close or refresh the page.</p>
+<nav id="tabs" aria-label="Case selection"></nav>
+<div class="eyebrow" id="kind"></div><h2 id="title"></h2><p id="prompt"></p>
+<section>
+<aside><div class="tag">Case file</div><dl id="facts"></dl><p id="context"></p></aside>
+<form id="entry" novalidate>
+<div class="tag">Your check</div>
+<label class="answer"><span id="q0"></span><input id="a0" inputmode="decimal" autocomplete="off" maxlength="18"></label>
+<label class="answer"><span id="q1"></span><input id="a1" inputmode="decimal" autocomplete="off" maxlength="18"></label>
+<p class="small">Enter numbers only. Use a decimal point when needed.</p>
+<fieldset><legend>How would you respond?</legend><div id="options"></div></fieldset>
+<div class="row"><button type="submit" class="solid">Check my reasoning</button><button type="button" id="reset">Clear this case</button></div>
+</form></section>
+<div role="status" aria-live="polite"><div id="feedback" hidden></div></div>
+<div id="defend"><div class="tag">Defend your decision</div><h3 id="question"></h3></div>
+<div class="row"><a id="evidence">Open the evidence after your attempt</a><button id="next">Next case</button></div>
+<footer><a href="First-attempt.zip" download>Blank packet ↓</a><a href="README.md">Instructor guide</a></footer>
+<p class="small">Use only the supplied examples. Inputs stay in this page and are never submitted or used for certification.</p>
+</main><script>
+const cases=[{"id":"A02","area":"Capacity","title":"Should a shorter average wait change the staffing plan?","kind":"Synthetic day experiment","source":"reading_a02/README.md","prompt":"An operations director hears that real-time counts saved several minutes for every visitor. Check the claim before recommending a change.","facts":[["Fresh request draws","1,024"],["Opening states per draw","6"],["Fixed mean wait","14.617479 min"],["Two signals","14.354603 min"],["Change in share waiting over an hour","+0.213750 points"]],"context":"The same arrivals feed every state and both options. The policy switches to a desk only for an opening rush with no occupied bays. Each draw averages its six states. The displayed means are rounded.","questions":[["Reduction in mean wait, in seconds to one decimal",15.8,1,"Subtract the two mean waits in minutes, then multiply by 60."],["Number of independent draw positions",1024,0,"Six replays share one draw. Count the draw positions once."]],"choices":["Adopt the switch for all settings.","Keep testing with the longer-wait measure visible.","Count each state as an independent day."],"choice":1,"reason":"A modest average decrease coincides with a larger daily share over one hour. The settings reuse each draw. Other demand and duration settings erased the mean benefit.","extension":"Explain why a policy selected after seeing a whole day cannot guide a manager at opening."},{"id":"D02","area":"Transport","title":"Can one rounded survey percentage identify the denominator?","kind":"Published aggregate check","source":"reading_d02/README.md","prompt":"The team wants to use a convenient percentage from an individual survey to estimate rides for households. Decide how far the arithmetic supports that step.","facts":[["Primary weighted cells","2429 and 8550"],["Primary raw counts","952 and 3353"],["Secondary weighted cells","1416 and 2667"],["Secondary figure in Table 1","34.8%"]],"context":"Within each pair, divide the first entry by the sum. The primary weighted and raw calculations both give 22.1% to one decimal. Treat the secondary weighted entries as rounded whole cells in a common partition for this diagnostic.","questions":[["Secondary percentage from the two displayed cells, one decimal",34.7,1,"Divide the first weighted entry by the sum of both entries and multiply by 100."],["Largest possible percentage under nearest-unit cell rounding, two decimals",34.69,2,"For the upper bound add 0.5 to the first cell and subtract 0.5 from its complement. The sum stays fixed."]],"choices":["Flag the denominator and retain the study as context.","Use the percentage for every household with no vehicle.","Replace the printed percentage in the original report."],"choice":0,"reason":"The simple rounding interval misses the displayed 34.8%. Different weighting, sample restrictions or versions remain possible. Individual transport need and household vehicle availability differ.","extension":"Which item wording, weighted denominator and timing records would let you reproduce the figure?"},{"id":"E05","area":"Downtime","title":"Did waiting four minutes improve recovery?","kind":"Published count plus a separate simulation","source":"reading_e05/README.md","prompt":"A director wants one restart rule for every staffing level. First check an event count, then compare two independent staffing decisions in the exercise.","facts":[["Published unplanned reports","196 of 204"],["Simulated paired settings per staff level","24"],["One verifier, passes now → delayed","21 → 0"],["Two verifiers, passes now → delayed","13 → 24"]],"context":"The simulated pass requires six current reviews by minute 24. In the delayed route the start moves four minutes later. Each comparison uses the same settings. The report count above is a source check and does not enter the simulation.","questions":[["Published share unplanned, percent to one decimal",96.1,1,"Use all reports as the denominator."],["Change with two verifiers minus change with one, in passing settings",32,0,"For each staff level subtract immediate from delayed. Subtract the one-verifier change from the two-verifier change."]],"choices":["Require a four-minute hold regardless of staffing.","Apply the event percentage as the probability of recovery.","Test earlier verification and count unresolved items."],"choice":2,"reason":"The two changes have opposite signs. Their difference can exceed 24 because it compares changes, not unique scenarios. Earlier checking removes the apparent two-person advantage and exceptions remain.","extension":"Describe the difference between technical availability, permission to resume and completed reconciliation."},{"id":"G05","area":"Operating rooms","title":"Which clock changes the cancellation count?","kind":"Synthetic blocked-transfer comparison","source":"reading_g05/README.md","prompt":"A planner claims that starting recovery earlier both prevented cancellations and reduced overtime. Check the operating list before accepting either part.","facts":[["Bookings under each rule","1023"],["Cancellations, handoff → immediate","252 → 220"],["Overtime, handoff → immediate","1990 → 2072 min"],["Shared setting","One recovery bed · 15-minute buffer"]],"context":"One clock begins at handoff. The other permits recovery during a blocked transfer. The book of scheduled cases is fixed. Cases finishing under the two rules can differ.","questions":[["Reduction in cancellations per 100 original bookings, two decimals",3.13,2,"Use cancelled cases avoided divided by all originally scheduled bookings."],["Change in total overtime in minutes, immediate minus handoff",82,0,"Subtract the handoff total from the immediate total. Keep the sign."]],"choices":["Report the cancellations alone.","Show both totals and verify in-room resource assumptions.","Call the change a time saving for each completed case."],"choice":1,"reason":"More cases finish but overtime increases. The changed completion set prevents a simple per-person interpretation. Resource and staffing assumptions are unverified.","extension":"Explain why a percentage-point change in idle capacity differs from a relative decrease in idle minutes."}],$=id=>document.getElementById(id)
+const make=(p,k,t,cls='')=>{let n=document.createElement(k);n.textContent=t;n.className=cls;p.append(n);return n}
+let current=-1
+const clear=()=>({a:['',''],choice:'',checked:false})
+const notes=cases.map(clear)
+function save(){
+ if(current<0)return
+ let n=notes[current];n.a=[$('a0').value,$('a1').value];n.choice=document.querySelector('input[name=reply]:checked')?.value||''
+}
+function check(){
+ save()
+ let n=notes[current],c=cases[current],box=$('feedback')
+ box.hidden=false;box.replaceChildren()
+ if(n.a.some(x=>!/^[-+]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(x.trim())||!Number.isFinite(Number(x)))||n.choice===''){
+  make(box,'p','Enter both numbers and select a response before checking. Use a decimal point and omit units.','miss')
+  return
+ }
+ n.checked=true
+ make(box,'h3','Review your reasoning')
+ for(let i=0;i<2;i++){
+  let [q,a,places,why]=c.questions[i],good=Math.abs(+n.a[i]-a)<1e-8
+  let v=make(box,'div','');make(v,'span',(good?'Matched':'Revisit')+' · '+a.toFixed(places)+'  ',good?'hit':'miss')
+  v.append(why)
+ }
+ let ok=+n.choice===c.choice
+ make(box,'p',(ok?'Supported choice':'Reconsider')+' · '+c.choices[c.choice],ok?'hit':'miss')
+ make(box,'p',c.reason)
+}
+function show(i,keep=true){
+ if(keep)save()
+ current=i;let c=cases[i],n=notes[i]
+ for(let [j,b] of [...$('tabs').children].entries())b.setAttribute('aria-pressed',i===j)
+ for(let f of ['title','kind','prompt','context'])$(f).textContent=c[f]
+ $('facts').replaceChildren()
+ for(let [k,v] of c.facts){make($('facts'),'dt',k);make($('facts'),'dd',v)}
+ $('options').replaceChildren()
+ for(let k=0;k<2;k++){$('q'+k).textContent=c.questions[k][0];$('a'+k).value=n.a[k]}
+ c.choices.forEach((s,j)=>{let l=make($('options'),'label','','option'),radio=make(l,'input','');radio.type='radio';radio.name='reply';radio.value=String(j);radio.checked=String(j)===n.choice;make(l,'span',s)})
+ $('question').textContent=c.extension;$('evidence').href='../../review/'+c.source
+ $('feedback').replaceChildren();$('feedback').hidden=true
+ $('next').textContent=i===cases.length-1?'Return to first case':'Next case'
+ if(n.checked)check()
+}
+$('entry').onsubmit=e=>{e.preventDefault();check()}
+$('entry').oninput=()=>{notes[current].checked=false;$('feedback').hidden=true;save()}
+$('reset').onclick=()=>{notes[current]=clear();show(current,false);$('a0').focus()}
+$('next').onclick=()=>{show((current+1)%cases.length);$('tabs').children[current].focus()}
+cases.forEach((x,i)=>{let b=make($('tabs'),'button',x.id+' · '+x.area);b.onclick=()=>show(i)})
+show(0)
+</script></body></html>

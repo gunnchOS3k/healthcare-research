@@ -1,0 +1,141 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:tremor AND TITLE_ABS:wearable AND TITLE_ABS:sensor",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Atremor+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Asensor&format=json&pageSize=6&resultType=core",
+ "total": 93,
+ "records": [
+  {
+   "pmid": "42829400",
+   "doi": "10.1007/s00702-026-03302-0",
+   "pmcid": "PMC13893848",
+   "title": "The association between upper limb motor performances and gait dynamics in essential tremor: an emerging relationship.",
+   "authorString": "Terranova R, Terravecchia C, Contrafatto D, Donzuso G, Cicero CE, Nicoletti A.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of neural transmission (Vienna, Austria : 1996)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42543484",
+   "doi": "10.1002/advs.76724",
+   "pmcid": "PMC13429862",
+   "title": "Highly Repeatable Fibrous Crack-Based Strain Sensor for Multichannel Continuous Tremor Monitoring in Parkinson's Disease and Essential Tremor.",
+   "authorString": "Song C, Park C, Lee J, Kim H, Kang J, Lee B, Park C, Kim J, Lee H, Lee YJ, Yeo MK, Yeo WH, Cho SJ.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42921248",
+   "doi": "10.1212/nxg.0000000000200439",
+   "pmcid": "PMC13693800",
+   "title": "Quantification of Neuromotor Control in &lt;i&gt;STXBP1&lt;/i&gt;-Related Disorders With Wearable Sensors.",
+   "authorString": "Orlando JM, Bane B, Chisari T, Magielski JH, Pierce SR, Cunningham KG, Woo C, Tefft S, Nolan J, Ruggiero SM, Boland MJ, McKee JL, Helbig I, Prosser LA.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "MED",
+      "id": "41040694",
+      "reference": "medRxiv. 2025 Sep 22:2025.09.20.25336193. doi: 10.1101/2025.09.20.25336193.",
+      "type": "Update of",
+      "orderIn": 1
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Neurology. Genetics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42387488",
+   "doi": "10.1186/s12911-026-03650-7",
+   "pmcid": "PMC13591743",
+   "title": "Intelligent differentiation between Parkinson's disease and essential tremor using wearable sensors and machine learning: a temporal validation study.",
+   "authorString": "Xia W, Peng Y, Gao Z, Li L, He X, Yuan T, Pan L, Zhang Z.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Validation Study",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC medical informatics and decision making",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42853528",
+   "doi": "10.1007/s40120-026-01054-3",
+   "pmcid": "PMC13782386",
+   "title": "Wearable Electromyography and Inertial Sensor Phenotypes Across Clinical Subtypes of Parkinson's Disease.",
+   "authorString": "Tu R, Xue L, Liu X, Qin K, Wang Z, Yang B, Liu C, Tao Y, Cai M, Xie A.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Neurology and therapy",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41309883",
+   "doi": "10.1038/s41598-025-28927-1",
+   "pmcid": "PMC12748983",
+   "title": "Wearable inertial device for monitoring Parkinson's disease symptoms: a pilot study in a controlled environment.",
+   "authorString": "Poleur M, Gidaro T, Delstanche S, Gurruchaga JM, Tricot A, Bancel L, Palfi S, Servais L, Degos B.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Multicenter Study",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Scientific reports",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:44:30.394509+00:00"
+}

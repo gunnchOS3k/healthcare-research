@@ -1,0 +1,1 @@
+Compute one-way minutes per zone. Apply the disruption after choosing the faster available option and use the same delay when recomputing the Central comparator. Weight mean travel and worse-trip counts by requests across all zones. Restrict worst time, priority denominator and within-limit counts to zones without an alternative. Equal travel is not worse.

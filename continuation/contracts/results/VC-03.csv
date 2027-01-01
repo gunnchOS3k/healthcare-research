@@ -1,0 +1,25 @@
+setting,elapsed_case_days,days_saved,checks,repeat_rounds,paper_days,portal_days
+serial every 1d prevent none,59,0,39,39,36,23
+serial every 1d prevent owner,51,8,31,31,30,21
+serial every 1d prevent attachment,43,16,23,23,28,15
+serial every 1d prevent contact,44,15,24,24,24,20
+serial every 2d prevent none,64,0,22,22,40,24
+serial every 2d prevent owner,56,8,18,18,34,22
+serial every 2d prevent attachment,48,16,14,14,32,16
+serial every 2d prevent contact,44,20,12,12,24,20
+serial every 3d prevent none,71,0,17,17,43,28
+serial every 3d prevent owner,59,12,13,13,34,25
+serial every 3d prevent attachment,47,24,9,9,31,16
+serial every 3d prevent contact,56,15,12,12,31,25
+parallel every 1d prevent none,47,0,39,27,27,20
+parallel every 1d prevent owner,45,2,31,25,27,18
+parallel every 1d prevent attachment,39,8,23,19,24,15
+parallel every 1d prevent contact,40,7,24,20,20,20
+parallel every 2d prevent none,50,0,22,15,30,20
+parallel every 2d prevent owner,48,2,18,14,30,18
+parallel every 2d prevent attachment,44,6,14,12,28,16
+parallel every 2d prevent contact,40,10,12,10,20,20
+parallel every 3d prevent none,56,0,17,12,31,25
+parallel every 3d prevent owner,53,3,13,11,31,22
+parallel every 3d prevent attachment,41,15,9,7,25,16
+parallel every 3d prevent contact,50,6,12,10,25,25

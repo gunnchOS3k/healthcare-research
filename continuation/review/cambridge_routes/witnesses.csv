@@ -1,0 +1,9 @@
+candidate,venue_key,same,first,second,changed,first_context,second_context,first_result,second_result
+C01,WT,motion=cycle method=position peak_ok=1,3,31,slide_ms,offset_mm=-5 slide_ms=0,offset_mm=-5 slide_ms=400,1,0
+C02,WT,schedule=odd retained=32 traces=40,22,23,clock,loss=none clock=0,loss=none clock=0.5,0,16
+C03,WT,pace=usual budget=0 cases=7260,2,8,separation,policy=trusted separation=0,policy=trusted separation=10,0,768
+C04,ASSETS,threshold=0.45 window_ms=350 method=either5,2,6,amplitude,amplitude=full,amplitude=small,38|0,45|0
+C04,WT,threshold=0.45,2,3,representation,representation=relative window_ms=350,representation=absolute_index window_ms=350,64,65
+C05,WT,swaps=4 lost=0 sequence=AB reported_gap=0,3,5,offset,pace=fixed pause=0 spacing=0.25 window=1 offset=0,pace=fixed pause=0 spacing=0.25 window=1 offset=10,tie,negative
+F03,HEPL,rule=intersection profiles=256,8,14,scope+identity,scope=entry identity=split,scope=supplement identity=shared,52|0,22|0
+G19,ASSETS,inspection=text content=state undo=absent budget=5,14,158,access,access=both,access=voice,2,0

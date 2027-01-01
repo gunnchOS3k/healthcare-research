@@ -1,0 +1,32 @@
+Fri Jan  1 16:58:04 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+../../populations/SP-01/inputs/routes.csv: OK
+../../populations/SP-02/inputs/schedule.csv: OK
+../../labs/SP-01/comparison.csv: OK
+../../labs/SP-02/comparison.csv: OK
+../population_capacity/design.md: OK
+../population_capacity/results/SP-01.csv: OK
+../population_capacity/results/SP-02.csv: OK
+../population_capacity/results/zones.csv: OK
+../population_capacity/results/inventory.csv: OK
+README.md: OK
+sources.md: OK
+run_g07.py: OK
+test_reading_g07.py: OK
+inputs.sha256: OK
+frozen.txt: OK
+results/calendars.csv: OK
+results/comparison.csv: OK
+results/controls.csv: OK
+results/prices.csv: OK
+test_all_clocks (test_reading_g07.G07.test_all_clocks) ... ok
+test_boundary (test_reading_g07.G07.test_boundary) ... ok
+test_every_decision (test_reading_g07.G07.test_every_decision) ... ok
+test_reproduce (test_reading_g07.G07.test_reproduce) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.652s
+
+OK

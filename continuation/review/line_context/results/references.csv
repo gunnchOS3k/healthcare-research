@@ -1,0 +1,23 @@
+inventory,column,document,line,reference,bibliography_line,reference_inventory,registry_key,match,url,reading,reading_line,check
+63,339,A04,19,1,64,78,HW01DallOra2015,registered DOI,https://pubmed.ncbi.nlm.nih.gov/26359284/,../ledger_sources/methods/README.md,11,external count plus pointer
+63,550,A04,19,2,65,79,HW01WellBQ2024,exact registered URL,https://www.cdc.gov/niosh/publications/numbered/2021-110.html,../ledger_sources/methods/README.md,28,pointer only
+64,98,A04,21,3,66,80,HW01Marino2018,exact registered URL,https://pmc.ncbi.nlm.nih.gov/articles/PMC5839032/,../ledger_sources/methods/README.md,12,pointer only
+122,147,B02,23,1,107,146,HI05Obs,exact registered URL,https://hl7.org/fhir/R4/observation.html,../ledger_sources/methods/README.md,32,pointer only
+122,192,B02,23,2,108,147,HI05Absent,exact registered URL,https://hl7.org/fhir/R4/codesystem-data-absent-reason.html,../ledger_sources/methods/README.md,33,pointer only
+122,261,B02,23,3,109,148,HI05Bundle,exact registered URL,https://hl7.org/fhir/R4/bundle.html,../ledger_sources/methods/README.md,34,pointer only
+122,358,B02,23,4,110,149,HI05Prov,exact registered URL,https://hl7.org/fhir/R4/provenance.html,../ledger_sources/methods/README.md,35,pointer only
+122,499,B02,23,5,111,150,HI05Period,exact registered URL,https://hl7.org/fhir/R4/datatypes.html,../ledger_sources/methods/README.md,36,pointer only
+122,501,B02,23,6,112,151,HI05UCUM,exact registered URL,https://ucum.org/ucum,../ledger_sources/methods/README.md,37,pointer only
+155,153,B03,21,1,84,171,HI03Kahn2016,exact registered URL,https://pubmed.ncbi.nlm.nih.gov/27713905/,../ledger_sources/methods/README.md,18,pointer only
+155,378,B03,21,2,85,172,HI03Biagetti2025,exact registered URL,https://pubmed.ncbi.nlm.nih.gov/39943395/,../ledger_sources/methods/README.md,19,pointer only
+176,124,B05,19,1,71,192,AI01AuYeung2009,exact registered URL,https://pubmed.ncbi.nlm.nih.gov/19307381/,../ledger_sources/methods/README.md,16,pointer only
+176,247,B05,19,2,72,193,AI01Munia2026,exact registered URL,https://pmc.ncbi.nlm.nih.gov/articles/PMC12919617/,../ledger_sources/methods/README.md,17,pointer only
+197,149,C01,21,1,88,216,WR01Kitano2016,exact registered URL,https://pubmed.ncbi.nlm.nih.gov/28269541/,../ledger_sources/methods/README.md,20,pointer only
+197,358,C01,21,2,89,217,WR01Yurtman2018,exact registered URL,https://pubmed.ncbi.nlm.nih.gov/30126235/,../ledger_sources/methods/README.md,21,pointer only
+197,450,C01,21,3,90,218,WR01Kapphahn2022,exact registered URL,https://pubmed.ncbi.nlm.nih.gov/39449992/,../ledger_sources/methods/README.md,22,pointer only
+281,406,F01,21,1,96,306,DH01Leenen2023,exact registered URL,https://pubmed.ncbi.nlm.nih.gov/37140977/,../ledger_sources/methods/README.md,15,pointer only
+282,82,F01,23,2,97,307,DH01BMI270,exact registered URL,https://www.bosch-sensortec.com/en/products/motion-sensors/imus/bmi270,../ledger_sources/methods/README.md,30,pointer only
+282,266,F01,23,3,98,308,DH01FHIRR4,exact registered URL,https://www.hl7.org/fhir/R4/observation-definitions.html,../ledger_sources/methods/README.md,31,pointer only
+471,357,QI01,19,1,72,489,HQ05Reinke2014,exact registered URL,https://pubmed.ncbi.nlm.nih.gov/24269034/,../ledger_sources/methods/README.md,13,external count plus pointer
+472,126,QI01,21,2,73,490,HQ05IHI,exact registered URL,https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet,../ledger_sources/methods/README.md,29,pointer only
+472,205,QI01,21,3,74,491,HQ05SQUIRE2016,exact registered URL,https://pubmed.ncbi.nlm.nih.gov/26385723/,../ledger_sources/methods/README.md,14,pointer only

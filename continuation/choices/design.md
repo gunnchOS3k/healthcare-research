@@ -1,0 +1,6 @@
+# Locked fictional case schedule v1
+2026-12-27T20:17:15Z. Deliberately crafted examples only. No sampling, legal determination, compliance test, or measurement of people.
+
+* HP-02. Measure claims with missing attachments under a local question checklist. All need count. Exactly adds accuracy. Disorder adds purpose and accuracy. Team adds audience. Compare to baseline count only and broad checklist (full plus audience for every row). Repeat if accuracy records unavailable. Compare prompt volume separately.
+* HP-03. Measure notices lacking a matched substantive reason or reachable review channel. Replay with reason recovery from known record and addition of phone independently. Repeat during web outage and phone outage. Report each missing feature and inaccessible notices by phone-only preference.
+* HP-05. Measure sends missing contemporaneous allow. All jobs require allow at queue. Compare later checks at neither, send only or send and use with status delayed 0, 5 or 10 minutes across stages. Count uses missing contemporaneous allow separately. Compare blocked qualifying workflows against full live checks. Only the current choice matters at each checkpoint. Study stale permission after re-entry separately in discussion.

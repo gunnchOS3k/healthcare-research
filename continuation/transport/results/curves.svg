@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 720 362" font-family="sans-serif" font-size="14" fill="#173c52"><title>Mean complete reports by lost packet count</title><rect width="720" height="362" fill="white"/><text x="26" y="35" font-size="22">Complete reports · mean across twelve starts</text>
+<text x="23" y="291">0</text><path d="M50 286h625" stroke="#c9d4dc"/>
+<text x="23" y="227">1</text><path d="M50 222h625" stroke="#c9d4dc"/>
+<text x="23" y="163">2</text><path d="M50 158h625" stroke="#c9d4dc"/>
+<text x="23" y="99">3</text><path d="M50 94h625" stroke="#c9d4dc"/>
+<text x="56" y="315">0</text>
+<text x="156" y="315">1</text>
+<text x="256" y="315">2</text>
+<text x="356" y="315">3</text>
+<text x="456" y="315">4</text>
+<text x="556" y="315">5</text>
+<text x="656" y="315">6</text>
+<polyline points="60,94.00 160,158.00 260,174.00 360,190.00 460,206.00 560,222.00 660,238.00" stroke="#00745a" stroke-width="4" fill="none" stroke-dasharray="none"/><text x="40" y="67" fill="#00745a">Burst · solid</text>
+<polyline points="60,94.00 160,158.00 260,190.00 360,222.00 460,254.00 560,286.00 660,286.00" stroke="#ad4411" stroke-width="4" fill="none" stroke-dasharray="8 4"/><text x="270" y="67" fill="#ad4411">Spread · dashed</text>
+<text x="248" y="345">Lost packets out of twelve</text></svg>

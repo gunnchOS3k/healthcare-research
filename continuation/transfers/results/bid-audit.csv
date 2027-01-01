@@ -1,0 +1,241 @@
+setting,bid,failed_controls,cost_usd,price_points,ease_pct,points
+90d 2y maint 1x price 0%,A,,40643.99,66.1300,70,70.0000
+90d 2y maint 1x price 0%,B,,36893.42,69.2555,90,90.0000
+90d 2y maint 1x price 0%,C,privacy,18204.08,84.8299,100,100.0000
+90d 2y maint 1x price 0%,D,support exit,29619.05,75.3175,85,85.0000
+90d 2y maint 1x price 25%,A,,40643.99,66.1300,70,69.0325
+90d 2y maint 1x price 25%,B,,36893.42,69.2555,90,84.8139
+90d 2y maint 1x price 25%,C,privacy,18204.08,84.8299,100,96.2075
+90d 2y maint 1x price 25%,D,support exit,29619.05,75.3175,85,82.5794
+90d 2y maint 1x price 50%,A,,40643.99,66.1300,70,68.0650
+90d 2y maint 1x price 50%,B,,36893.42,69.2555,90,79.6277
+90d 2y maint 1x price 50%,C,privacy,18204.08,84.8299,100,92.4150
+90d 2y maint 1x price 50%,D,support exit,29619.05,75.3175,85,80.1587
+90d 2y maint 1x price 75%,A,,40643.99,66.1300,70,67.0975
+90d 2y maint 1x price 75%,B,,36893.42,69.2555,90,74.4416
+90d 2y maint 1x price 75%,C,privacy,18204.08,84.8299,100,88.6224
+90d 2y maint 1x price 75%,D,support exit,29619.05,75.3175,85,77.7381
+90d 2y maint 1x price 100%,A,,40643.99,66.1300,70,66.1300
+90d 2y maint 1x price 100%,B,,36893.42,69.2555,90,69.2555
+90d 2y maint 1x price 100%,C,privacy,18204.08,84.8299,100,84.8299
+90d 2y maint 1x price 100%,D,support exit,29619.05,75.3175,85,75.3175
+90d 2y maint 1.5x price 0%,A,,42968.25,64.1931,70,70.0000
+90d 2y maint 1.5x price 0%,B,,39682.54,66.9312,90,90.0000
+90d 2y maint 1.5x price 0%,C,privacy,19598.64,83.6678,100,100.0000
+90d 2y maint 1.5x price 0%,D,support exit,31013.61,74.1553,85,85.0000
+90d 2y maint 1.5x price 25%,A,,42968.25,64.1931,70,68.5483
+90d 2y maint 1.5x price 25%,B,,39682.54,66.9312,90,84.2328
+90d 2y maint 1.5x price 25%,C,privacy,19598.64,83.6678,100,95.9170
+90d 2y maint 1.5x price 25%,D,support exit,31013.61,74.1553,85,82.2888
+90d 2y maint 1.5x price 50%,A,,42968.25,64.1931,70,67.0966
+90d 2y maint 1.5x price 50%,B,,39682.54,66.9312,90,78.4656
+90d 2y maint 1.5x price 50%,C,privacy,19598.64,83.6678,100,91.8339
+90d 2y maint 1.5x price 50%,D,support exit,31013.61,74.1553,85,79.5777
+90d 2y maint 1.5x price 75%,A,,42968.25,64.1931,70,65.6448
+90d 2y maint 1.5x price 75%,B,,39682.54,66.9312,90,72.6984
+90d 2y maint 1.5x price 75%,C,privacy,19598.64,83.6678,100,87.7509
+90d 2y maint 1.5x price 75%,D,support exit,31013.61,74.1553,85,76.8665
+90d 2y maint 1.5x price 100%,A,,42968.25,64.1931,70,64.1931
+90d 2y maint 1.5x price 100%,B,,39682.54,66.9312,90,66.9312
+90d 2y maint 1.5x price 100%,C,privacy,19598.64,83.6678,100,83.6678
+90d 2y maint 1.5x price 100%,D,support exit,31013.61,74.1553,85,74.1553
+90d 5y maint 1x price 0%,A,,57440.44,52.1330,70,70.0000
+90d 5y maint 1x price 0%,B,,68633.78,42.8052,90,90.0000
+90d 5y maint 1x price 0%,C,privacy,30430.91,74.6409,100,100.0000
+90d 5y maint 1x price 0%,D,support exit,50367.60,58.0270,85,85.0000
+90d 5y maint 1x price 25%,A,,57440.44,52.1330,70,65.5332
+90d 5y maint 1x price 25%,B,,68633.78,42.8052,90,78.2013
+90d 5y maint 1x price 25%,C,privacy,30430.91,74.6409,100,93.6602
+90d 5y maint 1x price 25%,D,support exit,50367.60,58.0270,85,78.2567
+90d 5y maint 1x price 50%,A,,57440.44,52.1330,70,61.0665
+90d 5y maint 1x price 50%,B,,68633.78,42.8052,90,66.4026
+90d 5y maint 1x price 50%,C,privacy,30430.91,74.6409,100,87.3205
+90d 5y maint 1x price 50%,D,support exit,50367.60,58.0270,85,71.5135
+90d 5y maint 1x price 75%,A,,57440.44,52.1330,70,56.5997
+90d 5y maint 1x price 75%,B,,68633.78,42.8052,90,54.6039
+90d 5y maint 1x price 75%,C,privacy,30430.91,74.6409,100,80.9807
+90d 5y maint 1x price 75%,D,support exit,50367.60,58.0270,85,64.7702
+90d 5y maint 1x price 100%,A,,57440.44,52.1330,70,52.1330
+90d 5y maint 1x price 100%,B,,68633.78,42.8052,90,42.8052
+90d 5y maint 1x price 100%,C,privacy,30430.91,74.6409,100,74.6409
+90d 5y maint 1x price 100%,D,support exit,50367.60,58.0270,85,58.0270
+90d 5y maint 1.5x price 0%,A,,62852.29,47.6231,70,70.0000
+90d 5y maint 1.5x price 0%,B,,75127.99,37.3933,90,90.0000
+90d 5y maint 1.5x price 0%,C,privacy,33678.02,71.9350,100,100.0000
+90d 5y maint 1.5x price 0%,D,support exit,53614.71,55.3211,85,85.0000
+90d 5y maint 1.5x price 25%,A,,62852.29,47.6231,70,64.4058
+90d 5y maint 1.5x price 25%,B,,75127.99,37.3933,90,76.8483
+90d 5y maint 1.5x price 25%,C,privacy,33678.02,71.9350,100,92.9837
+90d 5y maint 1.5x price 25%,D,support exit,53614.71,55.3211,85,77.5803
+90d 5y maint 1.5x price 50%,A,,62852.29,47.6231,70,58.8115
+90d 5y maint 1.5x price 50%,B,,75127.99,37.3933,90,63.6967
+90d 5y maint 1.5x price 50%,C,privacy,33678.02,71.9350,100,85.9675
+90d 5y maint 1.5x price 50%,D,support exit,53614.71,55.3211,85,70.1605
+90d 5y maint 1.5x price 75%,A,,62852.29,47.6231,70,53.2173
+90d 5y maint 1.5x price 75%,B,,75127.99,37.3933,90,50.5450
+90d 5y maint 1.5x price 75%,C,privacy,33678.02,71.9350,100,78.9512
+90d 5y maint 1.5x price 75%,D,support exit,53614.71,55.3211,85,62.7408
+90d 5y maint 1.5x price 100%,A,,62852.29,47.6231,70,47.6231
+90d 5y maint 1.5x price 100%,B,,75127.99,37.3933,90,37.3933
+90d 5y maint 1.5x price 100%,C,privacy,33678.02,71.9350,100,71.9350
+90d 5y maint 1.5x price 100%,D,support exit,53614.71,55.3211,85,55.3211
+60d 2y maint 1x price 0%,A,privacy,40643.99,66.1300,70,70.0000
+60d 2y maint 1x price 0%,B,,36893.42,69.2555,90,90.0000
+60d 2y maint 1x price 0%,C,privacy,18204.08,84.8299,100,100.0000
+60d 2y maint 1x price 0%,D,support exit,29619.05,75.3175,85,85.0000
+60d 2y maint 1x price 25%,A,privacy,40643.99,66.1300,70,69.0325
+60d 2y maint 1x price 25%,B,,36893.42,69.2555,90,84.8139
+60d 2y maint 1x price 25%,C,privacy,18204.08,84.8299,100,96.2075
+60d 2y maint 1x price 25%,D,support exit,29619.05,75.3175,85,82.5794
+60d 2y maint 1x price 50%,A,privacy,40643.99,66.1300,70,68.0650
+60d 2y maint 1x price 50%,B,,36893.42,69.2555,90,79.6277
+60d 2y maint 1x price 50%,C,privacy,18204.08,84.8299,100,92.4150
+60d 2y maint 1x price 50%,D,support exit,29619.05,75.3175,85,80.1587
+60d 2y maint 1x price 75%,A,privacy,40643.99,66.1300,70,67.0975
+60d 2y maint 1x price 75%,B,,36893.42,69.2555,90,74.4416
+60d 2y maint 1x price 75%,C,privacy,18204.08,84.8299,100,88.6224
+60d 2y maint 1x price 75%,D,support exit,29619.05,75.3175,85,77.7381
+60d 2y maint 1x price 100%,A,privacy,40643.99,66.1300,70,66.1300
+60d 2y maint 1x price 100%,B,,36893.42,69.2555,90,69.2555
+60d 2y maint 1x price 100%,C,privacy,18204.08,84.8299,100,84.8299
+60d 2y maint 1x price 100%,D,support exit,29619.05,75.3175,85,75.3175
+60d 2y maint 1.5x price 0%,A,privacy,42968.25,64.1931,70,70.0000
+60d 2y maint 1.5x price 0%,B,,39682.54,66.9312,90,90.0000
+60d 2y maint 1.5x price 0%,C,privacy,19598.64,83.6678,100,100.0000
+60d 2y maint 1.5x price 0%,D,support exit,31013.61,74.1553,85,85.0000
+60d 2y maint 1.5x price 25%,A,privacy,42968.25,64.1931,70,68.5483
+60d 2y maint 1.5x price 25%,B,,39682.54,66.9312,90,84.2328
+60d 2y maint 1.5x price 25%,C,privacy,19598.64,83.6678,100,95.9170
+60d 2y maint 1.5x price 25%,D,support exit,31013.61,74.1553,85,82.2888
+60d 2y maint 1.5x price 50%,A,privacy,42968.25,64.1931,70,67.0966
+60d 2y maint 1.5x price 50%,B,,39682.54,66.9312,90,78.4656
+60d 2y maint 1.5x price 50%,C,privacy,19598.64,83.6678,100,91.8339
+60d 2y maint 1.5x price 50%,D,support exit,31013.61,74.1553,85,79.5777
+60d 2y maint 1.5x price 75%,A,privacy,42968.25,64.1931,70,65.6448
+60d 2y maint 1.5x price 75%,B,,39682.54,66.9312,90,72.6984
+60d 2y maint 1.5x price 75%,C,privacy,19598.64,83.6678,100,87.7509
+60d 2y maint 1.5x price 75%,D,support exit,31013.61,74.1553,85,76.8665
+60d 2y maint 1.5x price 100%,A,privacy,42968.25,64.1931,70,64.1931
+60d 2y maint 1.5x price 100%,B,,39682.54,66.9312,90,66.9312
+60d 2y maint 1.5x price 100%,C,privacy,19598.64,83.6678,100,83.6678
+60d 2y maint 1.5x price 100%,D,support exit,31013.61,74.1553,85,74.1553
+60d 5y maint 1x price 0%,A,privacy,57440.44,52.1330,70,70.0000
+60d 5y maint 1x price 0%,B,,68633.78,42.8052,90,90.0000
+60d 5y maint 1x price 0%,C,privacy,30430.91,74.6409,100,100.0000
+60d 5y maint 1x price 0%,D,support exit,50367.60,58.0270,85,85.0000
+60d 5y maint 1x price 25%,A,privacy,57440.44,52.1330,70,65.5332
+60d 5y maint 1x price 25%,B,,68633.78,42.8052,90,78.2013
+60d 5y maint 1x price 25%,C,privacy,30430.91,74.6409,100,93.6602
+60d 5y maint 1x price 25%,D,support exit,50367.60,58.0270,85,78.2567
+60d 5y maint 1x price 50%,A,privacy,57440.44,52.1330,70,61.0665
+60d 5y maint 1x price 50%,B,,68633.78,42.8052,90,66.4026
+60d 5y maint 1x price 50%,C,privacy,30430.91,74.6409,100,87.3205
+60d 5y maint 1x price 50%,D,support exit,50367.60,58.0270,85,71.5135
+60d 5y maint 1x price 75%,A,privacy,57440.44,52.1330,70,56.5997
+60d 5y maint 1x price 75%,B,,68633.78,42.8052,90,54.6039
+60d 5y maint 1x price 75%,C,privacy,30430.91,74.6409,100,80.9807
+60d 5y maint 1x price 75%,D,support exit,50367.60,58.0270,85,64.7702
+60d 5y maint 1x price 100%,A,privacy,57440.44,52.1330,70,52.1330
+60d 5y maint 1x price 100%,B,,68633.78,42.8052,90,42.8052
+60d 5y maint 1x price 100%,C,privacy,30430.91,74.6409,100,74.6409
+60d 5y maint 1x price 100%,D,support exit,50367.60,58.0270,85,58.0270
+60d 5y maint 1.5x price 0%,A,privacy,62852.29,47.6231,70,70.0000
+60d 5y maint 1.5x price 0%,B,,75127.99,37.3933,90,90.0000
+60d 5y maint 1.5x price 0%,C,privacy,33678.02,71.9350,100,100.0000
+60d 5y maint 1.5x price 0%,D,support exit,53614.71,55.3211,85,85.0000
+60d 5y maint 1.5x price 25%,A,privacy,62852.29,47.6231,70,64.4058
+60d 5y maint 1.5x price 25%,B,,75127.99,37.3933,90,76.8483
+60d 5y maint 1.5x price 25%,C,privacy,33678.02,71.9350,100,92.9837
+60d 5y maint 1.5x price 25%,D,support exit,53614.71,55.3211,85,77.5803
+60d 5y maint 1.5x price 50%,A,privacy,62852.29,47.6231,70,58.8115
+60d 5y maint 1.5x price 50%,B,,75127.99,37.3933,90,63.6967
+60d 5y maint 1.5x price 50%,C,privacy,33678.02,71.9350,100,85.9675
+60d 5y maint 1.5x price 50%,D,support exit,53614.71,55.3211,85,70.1605
+60d 5y maint 1.5x price 75%,A,privacy,62852.29,47.6231,70,53.2173
+60d 5y maint 1.5x price 75%,B,,75127.99,37.3933,90,50.5450
+60d 5y maint 1.5x price 75%,C,privacy,33678.02,71.9350,100,78.9512
+60d 5y maint 1.5x price 75%,D,support exit,53614.71,55.3211,85,62.7408
+60d 5y maint 1.5x price 100%,A,privacy,62852.29,47.6231,70,47.6231
+60d 5y maint 1.5x price 100%,B,,75127.99,37.3933,90,37.3933
+60d 5y maint 1.5x price 100%,C,privacy,33678.02,71.9350,100,71.9350
+60d 5y maint 1.5x price 100%,D,support exit,53614.71,55.3211,85,55.3211
+30d 2y maint 1x price 0%,A,privacy exit,40643.99,66.1300,70,70.0000
+30d 2y maint 1x price 0%,B,support,36893.42,69.2555,90,90.0000
+30d 2y maint 1x price 0%,C,privacy,18204.08,84.8299,100,100.0000
+30d 2y maint 1x price 0%,D,support exit,29619.05,75.3175,85,85.0000
+30d 2y maint 1x price 25%,A,privacy exit,40643.99,66.1300,70,69.0325
+30d 2y maint 1x price 25%,B,support,36893.42,69.2555,90,84.8139
+30d 2y maint 1x price 25%,C,privacy,18204.08,84.8299,100,96.2075
+30d 2y maint 1x price 25%,D,support exit,29619.05,75.3175,85,82.5794
+30d 2y maint 1x price 50%,A,privacy exit,40643.99,66.1300,70,68.0650
+30d 2y maint 1x price 50%,B,support,36893.42,69.2555,90,79.6277
+30d 2y maint 1x price 50%,C,privacy,18204.08,84.8299,100,92.4150
+30d 2y maint 1x price 50%,D,support exit,29619.05,75.3175,85,80.1587
+30d 2y maint 1x price 75%,A,privacy exit,40643.99,66.1300,70,67.0975
+30d 2y maint 1x price 75%,B,support,36893.42,69.2555,90,74.4416
+30d 2y maint 1x price 75%,C,privacy,18204.08,84.8299,100,88.6224
+30d 2y maint 1x price 75%,D,support exit,29619.05,75.3175,85,77.7381
+30d 2y maint 1x price 100%,A,privacy exit,40643.99,66.1300,70,66.1300
+30d 2y maint 1x price 100%,B,support,36893.42,69.2555,90,69.2555
+30d 2y maint 1x price 100%,C,privacy,18204.08,84.8299,100,84.8299
+30d 2y maint 1x price 100%,D,support exit,29619.05,75.3175,85,75.3175
+30d 2y maint 1.5x price 0%,A,privacy exit,42968.25,64.1931,70,70.0000
+30d 2y maint 1.5x price 0%,B,support,39682.54,66.9312,90,90.0000
+30d 2y maint 1.5x price 0%,C,privacy,19598.64,83.6678,100,100.0000
+30d 2y maint 1.5x price 0%,D,support exit,31013.61,74.1553,85,85.0000
+30d 2y maint 1.5x price 25%,A,privacy exit,42968.25,64.1931,70,68.5483
+30d 2y maint 1.5x price 25%,B,support,39682.54,66.9312,90,84.2328
+30d 2y maint 1.5x price 25%,C,privacy,19598.64,83.6678,100,95.9170
+30d 2y maint 1.5x price 25%,D,support exit,31013.61,74.1553,85,82.2888
+30d 2y maint 1.5x price 50%,A,privacy exit,42968.25,64.1931,70,67.0966
+30d 2y maint 1.5x price 50%,B,support,39682.54,66.9312,90,78.4656
+30d 2y maint 1.5x price 50%,C,privacy,19598.64,83.6678,100,91.8339
+30d 2y maint 1.5x price 50%,D,support exit,31013.61,74.1553,85,79.5777
+30d 2y maint 1.5x price 75%,A,privacy exit,42968.25,64.1931,70,65.6448
+30d 2y maint 1.5x price 75%,B,support,39682.54,66.9312,90,72.6984
+30d 2y maint 1.5x price 75%,C,privacy,19598.64,83.6678,100,87.7509
+30d 2y maint 1.5x price 75%,D,support exit,31013.61,74.1553,85,76.8665
+30d 2y maint 1.5x price 100%,A,privacy exit,42968.25,64.1931,70,64.1931
+30d 2y maint 1.5x price 100%,B,support,39682.54,66.9312,90,66.9312
+30d 2y maint 1.5x price 100%,C,privacy,19598.64,83.6678,100,83.6678
+30d 2y maint 1.5x price 100%,D,support exit,31013.61,74.1553,85,74.1553
+30d 5y maint 1x price 0%,A,privacy exit,57440.44,52.1330,70,70.0000
+30d 5y maint 1x price 0%,B,support,68633.78,42.8052,90,90.0000
+30d 5y maint 1x price 0%,C,privacy,30430.91,74.6409,100,100.0000
+30d 5y maint 1x price 0%,D,support exit,50367.60,58.0270,85,85.0000
+30d 5y maint 1x price 25%,A,privacy exit,57440.44,52.1330,70,65.5332
+30d 5y maint 1x price 25%,B,support,68633.78,42.8052,90,78.2013
+30d 5y maint 1x price 25%,C,privacy,30430.91,74.6409,100,93.6602
+30d 5y maint 1x price 25%,D,support exit,50367.60,58.0270,85,78.2567
+30d 5y maint 1x price 50%,A,privacy exit,57440.44,52.1330,70,61.0665
+30d 5y maint 1x price 50%,B,support,68633.78,42.8052,90,66.4026
+30d 5y maint 1x price 50%,C,privacy,30430.91,74.6409,100,87.3205
+30d 5y maint 1x price 50%,D,support exit,50367.60,58.0270,85,71.5135
+30d 5y maint 1x price 75%,A,privacy exit,57440.44,52.1330,70,56.5997
+30d 5y maint 1x price 75%,B,support,68633.78,42.8052,90,54.6039
+30d 5y maint 1x price 75%,C,privacy,30430.91,74.6409,100,80.9807
+30d 5y maint 1x price 75%,D,support exit,50367.60,58.0270,85,64.7702
+30d 5y maint 1x price 100%,A,privacy exit,57440.44,52.1330,70,52.1330
+30d 5y maint 1x price 100%,B,support,68633.78,42.8052,90,42.8052
+30d 5y maint 1x price 100%,C,privacy,30430.91,74.6409,100,74.6409
+30d 5y maint 1x price 100%,D,support exit,50367.60,58.0270,85,58.0270
+30d 5y maint 1.5x price 0%,A,privacy exit,62852.29,47.6231,70,70.0000
+30d 5y maint 1.5x price 0%,B,support,75127.99,37.3933,90,90.0000
+30d 5y maint 1.5x price 0%,C,privacy,33678.02,71.9350,100,100.0000
+30d 5y maint 1.5x price 0%,D,support exit,53614.71,55.3211,85,85.0000
+30d 5y maint 1.5x price 25%,A,privacy exit,62852.29,47.6231,70,64.4058
+30d 5y maint 1.5x price 25%,B,support,75127.99,37.3933,90,76.8483
+30d 5y maint 1.5x price 25%,C,privacy,33678.02,71.9350,100,92.9837
+30d 5y maint 1.5x price 25%,D,support exit,53614.71,55.3211,85,77.5803
+30d 5y maint 1.5x price 50%,A,privacy exit,62852.29,47.6231,70,58.8115
+30d 5y maint 1.5x price 50%,B,support,75127.99,37.3933,90,63.6967
+30d 5y maint 1.5x price 50%,C,privacy,33678.02,71.9350,100,85.9675
+30d 5y maint 1.5x price 50%,D,support exit,53614.71,55.3211,85,70.1605
+30d 5y maint 1.5x price 75%,A,privacy exit,62852.29,47.6231,70,53.2173
+30d 5y maint 1.5x price 75%,B,support,75127.99,37.3933,90,50.5450
+30d 5y maint 1.5x price 75%,C,privacy,33678.02,71.9350,100,78.9512
+30d 5y maint 1.5x price 75%,D,support exit,53614.71,55.3211,85,62.7408
+30d 5y maint 1.5x price 100%,A,privacy exit,62852.29,47.6231,70,47.6231
+30d 5y maint 1.5x price 100%,B,support,75127.99,37.3933,90,37.3933
+30d 5y maint 1.5x price 100%,C,privacy,33678.02,71.9350,100,71.9350
+30d 5y maint 1.5x price 100%,D,support exit,53614.71,55.3211,85,55.3211

@@ -1,0 +1,4 @@
+tolerance,pairs,above_560,above_420,additional,exact_nonbaseline,within_minute,offset_above_560,offset_above_420,offset_sensitive_to_minute
+100,21,0,2,2,15,15,0,2,0
+115,21,6,10,4,15,15,6,10,0
+130,21,6,11,5,14,14,6,12,0

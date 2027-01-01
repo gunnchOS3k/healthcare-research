@@ -1,0 +1,22 @@
+candidate	HS_area	HS_decision	JOS_decision
+A01	Simulation Modelling	Require the same visit keys across departments before weighing a coupled staffing decision.	-
+A02	Operations Management	Keep the cost of an opening switch and the two queues in one paid-resource ledger.	Require a time-ordered intake and bay replay, with paired days and explicit opening-state information.
+A03	Mathematical Modelling	Prove that protected teaching, research and routine coverage draw on the same feasible hours.	-
+A06	Digital Transformation of Healthcare	Verify who covers routine night vacancies before crediting a faster rollout.	-
+B05	AI and Data Science	Verify that the shortage weights map to area-specific service priorities under the fixed daily budget.	-
+E05	Health IT Quality and Evaluation	Trace current records and verifier work together before interpreting a faster recovery count.	-
+F02	Human-Computer Interaction in Health	Verify who performs correction work and who actually captures the modeled time savings.	-
+F04	Operations Management	Reconcile hourly power limits and reserve energy with a service that loses coverage in heat.	-
+G01	Operations Management	Require both desks' request denominators before judging a reserve from the pooled target.	Distinguish daily stock accounting from a timed simulation by preserving within-day allocation, receipts and competing requests.
+G02	Simulation Modelling	Verify when a physically ready room can be assigned and who posts its status.	Demonstrate why departure-task overlap and readiness lags require an event model beyond fixed offsets.
+G03	Operations Management	Inspect work left at close and who is qualified to take each handoff when comparing relief.	Check whether an hourly queue approximation preserves handoff order and closing backlog under explicit event times.
+G05	Simulation Modelling	Require cancellations and overtime at both units under a common rule for the start of recovery.	Hold bookings fixed and reconcile the event clock for in-room recovery with bed handoff and occupancy.
+G06	Health IT Quality and Evaluation	Separate time shifted to preparation from time saved after arrival under coarse timestamps.	Show which competing event orders are consistent with the stored time blocks and how they change repeat visits.
+G07	Mathematical Modelling	Justify the shared price of credits and separate zone access from pediatric coverage.	-
+G08	Operations Management	Separate a reply from actual task completion when the backup queue competes for staff.	-
+G10	Operations Management	Trace which site waits longer after a transfer even when total kit-hours are identical.	Require time-stamped report receipt and stock conservation across both sites before modeling delayed decisions.
+G11	Mathematical Modelling	Check purchase timing, lighting units and the shared spending ceiling before a joint ranking.	-
+G13	Operations Management	Test the same initial grant selections across unknown staffing states before allowing later reassignment.	-
+G16	Public Health Informatics	Check directory rights and the distinction between named responsibility and a confirmed follow-up.	-
+G18	Technical Architecture of Health IT	Check whether the receiving site's capacity definition covers the entire promised stay.	-
+G20	-	-	Require the actual flow model and independent decision-level comparison. A checklist audit companion alone cannot establish a simulation contribution.

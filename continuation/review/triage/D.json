@@ -1,0 +1,67 @@
+{
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A34125071+OR+EXT_ID%3A41048154+OR+EXT_ID%3A39584574+OR+EXT_ID%3A42751138%29&format=json&pageSize=20&resultType=core",
+ "utc": "2026-12-27T20:20:36.572975+00:00",
+ "records": {
+  "D01": {
+   "pmid": "34125071",
+   "title": "Neighborhood Broadband and Use of Telehealth Among Older Adults: Cross-sectional Study of National Survey Data Linked With Census Data.",
+   "pmcid": "PMC8240798",
+   "doi": "10.2196/26242",
+   "characters": 1763,
+   "description_digest": "cadfb2b569c10d2124bc06d83b061adfb98817c4954d24b1e652a6a5afd289e8",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "D02": {
+   "pmid": "41048154",
+   "title": "Health Ratings and Unmet Transportation Needs in Indiana's Aged and Disabled Home and Community-Based Services Waiver Program.",
+   "pmcid": "PMC13386445",
+   "doi": "10.1080/08959420.2025.2568439",
+   "characters": 1326,
+   "description_digest": "ec3e013f8dab56b265887d805de8cca8e10f3e12865680ca26affa4d460132c6",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "D03": {
+   "pmid": "39584574",
+   "title": "Mental Health Care Navigation Tools in Australia: Infoveillance Study.",
+   "pmcid": "PMC11612577",
+   "doi": "10.2196/60079",
+   "characters": 3297,
+   "description_digest": "ed58487093172bc865a022f54f7cb5936a2b13308181d1b67b601d853123bd14",
+   "types": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "D04": {
+   "pmid": "42751138",
+   "title": "Centering disability in digital health: perspectives and actionable approaches to accessibility.",
+   "pmcid": "PMC13579619",
+   "doi": "10.3389/fdgth.2026.1923565",
+   "characters": 2012,
+   "description_digest": "db52b579b44b0362024568881a6b2989ff69a9ce8089c087b3139068572dd2d4",
+   "types": {
+    "pubType": [
+     "brief-report",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  }
+ }
+}

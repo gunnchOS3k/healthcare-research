@@ -1,0 +1,37 @@
+Fri Jan  1 18:59:57 UTC 2027
+Python 3.14.7
+check,count
+rounded_visits,45
+historical_opening_visits_repeated,28
+paired_release_times,16
+aligned_tracts,206
+empty_tracts,5
+replicate_denominator_pairs,16480
+unmatched_international_percentage,1
+invented_survey_examples,5
+directory_locators,5
+facility_measure_pairs,228
+projects,120
+practice_files,171
+distinct_inputs,163
+shared_groups,7
+shared_occurrences,15
+projects_sharing_bytes,12
+regenerated_files,31
+projects_with_generator,24
+nonfixture_catalog_labels,10
+nonfixture_decision_labels,11
+test_area_and_replicate_controls (test_source_rights.Audit.test_area_and_replicate_controls) ... ok
+test_derived_times_and_source_mismatch (test_source_rights.Audit.test_derived_times_and_source_mismatch) ... ok
+test_end_to_end_and_isolated_generators (test_source_rights.Audit.test_end_to_end_and_isolated_generators) ... ok
+test_fail_closed_catalog (test_source_rights.Audit.test_fail_closed_catalog) ... ok
+test_members_and_sharing_without_catalog_digests (test_source_rights.Audit.test_members_and_sharing_without_catalog_digests) ... ok
+test_no_imputation_or_release_merge (test_source_rights.Audit.test_no_imputation_or_release_merge) ... ok
+test_review_routes_and_local_links (test_source_rights.Audit.test_review_routes_and_local_links) ... ok
+test_scope_and_review_holds (test_source_rights.Audit.test_scope_and_review_holds) ... ok
+test_supplement_is_separate (test_source_rights.Audit.test_supplement_is_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.814s
+
+OK

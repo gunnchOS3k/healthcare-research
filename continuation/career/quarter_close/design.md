@@ -1,0 +1,9 @@
+# Quarter close rehearsal · local interaction contract
+
+1 January 2027 UTC. Rehearsal of the existing synthetic case. The four answers are known. No new events, scenarios of staffing, inferences or assignments of responsibility. Freeze the source case before building the page.
+
+- Use the existing numbered reports in order. Each shows its economic period, evidence receipt cutoff, all four current project balances and only the newly received feed rows. Keep the original report visible on revisiting it. Compare before and after the late document without changing the earlier answer. Dates are simulated day numbers.
+- Recompute posted expense, open reservations and line differences from each account. Verify cumulative controller statements, pending protections, exact include/exclude decisions, and agreement with the original headroom and three-way recommendation before generating the single file. Recheck the arithmetic from account figures in the browser.
+- Require a first calculation and recommendation before showing feedback, adjustable request and the next report. Allow retries. Preserve original attempts separately from edits. A discrepancy on any project takes priority. The sensitivity changes only the whole-dollar request between $1 and the $130,000 ceiling. Use the same protected headroom and same control rule. Do not modify the case or the attempt.
+- Show which numbers to enter, why a mismatch matters, and the source IDs at issue. Rehearsal is private, synthetic and in memory only. No identifying data fields, network, files to upload, persistence or actual authority. Progressive display is a teaching convention and does not hide source code.
+- Exercise receipt and period boundaries, malformed input, line differences, incorrect and corrected recommendations, first attempt stability, switch points, keyboard, narrow layout and byte regeneration. Tests are technical checks of this offline teaching example.

@@ -1,0 +1,91 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:downtime AND TITLE_ABS:hospital AND TITLE_ABS:operations AND TITLE_ABS:resilience",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Adowntime+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Aoperations+AND+TITLE_ABS%3Aresilience&format=json&pageSize=6&resultType=core",
+ "total": 4,
+ "records": [
+  {
+   "pmid": "41135583",
+   "doi": "10.1055/a-2701-5819",
+   "pmcid": "PMC12552068",
+   "title": "Electronic Health Record Downtime Events of a Hospital: A Retrospective Analysis from Adverse Event Reports.",
+   "authorString": "Fang Q, Liang J, Xiang P, Zhao M, He Y, Zhang Z, Wan H, Hu Y, Wang T, Lei J.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Applied clinical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42094748",
+   "doi": "10.1136/tsaco-2026-002293",
+   "pmcid": "PMC13141016",
+   "title": "Ransomware attacks and cybersecurity concerns in modern hospitals: vulnerabilities and impacts on trauma centers and patient care.",
+   "authorString": "Martin MJ, Patel PP, Egodage T.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Trauma surgery & acute care open",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41461791",
+   "doi": "10.1038/s41598-025-28907-5",
+   "pmcid": "PMC12749813",
+   "title": "AI-driven smart grid optimization for hospital energy systems integrating renewable generation, predictive maintenance, and resilient infrastructure.",
+   "authorString": "Sarker MT, Ramasamy G, Al Qwaid M, Hossen MS, Sadeque MG.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Scientific reports",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "31291677",
+   "doi": "10.1055/s-0039-1692678",
+   "pmcid": "PMC6620179",
+   "title": "Continuing Patient Care during Electronic Health Record Downtime.",
+   "authorString": "Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM.",
+   "pubYear": "2019",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, U.S. Gov't, P.H.S.",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Applied clinical informatics",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:39.247664+00:00"
+}

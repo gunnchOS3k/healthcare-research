@@ -1,0 +1,5 @@
+# Internal table audit • 27 December 2026
+
+Compare selected numeric cells across all 17 frozen standalone drafts and the QI01 component. Select complete outcome table sections from the original Markdown and match rows by named scenario. Reconcile direct values, fractions, multi-part intervals and explicitly indicated recomputations from the frozen CSVs. Preserve tokens and file lines. Compare in decimal units at printed precision, allowing half a printed unit on ties and half the last serialized decimal place for a noninteger source affected by earlier rounding. Integers must match exactly. Report discrepancies as review items. Never change a source or replace a failing row.
+
+An automated match says nothing about the validity of a model, causal interpretation, calibration, units, correctness of the prose or whether the study was prospective. Start with results tables. Methods, prose, captions and references remain separate. This is a retrospective forensic exercise on visible results, with no holdout or independent review claim.

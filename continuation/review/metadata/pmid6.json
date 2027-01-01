@@ -1,0 +1,131 @@
+{
+ "query": "SRC:MED AND (EXT_ID:24438712 OR EXT_ID:25239262 OR EXT_ID:26359284 OR EXT_ID:26385723 OR EXT_ID:27020812 OR EXT_ID:27713905)",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A24438712+OR+EXT_ID%3A25239262+OR+EXT_ID%3A26359284+OR+EXT_ID%3A26385723+OR+EXT_ID%3A27020812+OR+EXT_ID%3A27713905%29&format=json&pageSize=6&resultType=core",
+ "total": 6,
+ "records": [
+  {
+   "pmid": "27713905",
+   "doi": "10.13063/2327-9214.1244",
+   "pmcid": "PMC5051581",
+   "title": "A Harmonized Data Quality Assessment Terminology and Framework for the Secondary Use of Electronic Health Record Data.",
+   "authorString": "Kahn MG, Callahan TJ, Barnard J, Bauck AE, Brown J, Davidson BN, Estiri H, Goerg C, Holve E, Johnson SG, Liaw ST, Hamilton-Lopez M, Meeker D, Ong TC, Ryan P, Shang N, Weiskopf NG, Weng C, Zozus MN, Schilling L.",
+   "pubYear": "2016",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "EGEMS (Washington, DC)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "27020812",
+   "doi": "10.1016/j.jss.2015.10.043",
+   "pmcid": null,
+   "title": "Use of simulation to assess a statistically driven surgical scheduling system.",
+   "authorString": "Kougias P, Tiwari V, Berger DH.",
+   "pubYear": "2016",
+   "pubTypeList": {
+    "pubType": [
+     "Comparative Study",
+     "Evaluation Study",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The Journal of surgical research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "26359284",
+   "doi": "10.1136/bmjopen-2015-008331",
+   "pmcid": "PMC4577950",
+   "title": "Association of 12 h shifts and nurses' job satisfaction, burnout and intention to leave: findings from a cross-sectional study of 12 European countries.",
+   "authorString": "Dall'Ora C, Griffiths P, Ball J, Simon M, Aiken LH.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Multicenter Study",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMJ open",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "26385723",
+   "doi": "10.1016/j.jamcollsurg.2015.07.456",
+   "pmcid": null,
+   "title": "SQUIRE 2.0-Standards for Quality Improvement Reporting Excellence-Revised Publication Guidelines from a Detailed Consensus Process.",
+   "authorString": "Ogrinc G, Davies L, Goodman D, Batalden P, Davidoff F, Stevens D.",
+   "pubYear": "2016",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Consensus Statement",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of the American College of Surgeons",
+   "abstract_indexed": false
+  },
+  {
+   "pmid": "25239262",
+   "doi": "10.1016/j.jbi.2014.09.005",
+   "pmcid": null,
+   "title": "Comparison of geographic methods to assess travel patterns of persons diagnosed with HIV in Philadelphia: how close is close enough?",
+   "authorString": "Eberhart MG, Share AM, Shpaner M, Brady KA.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "Comparative Study",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of biomedical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "24438712",
+   "doi": "10.1016/j.jval.2013.08.2291",
+   "pmcid": null,
+   "title": "Budget impact analysis-principles of good practice: report of the ISPOR 2012 Budget Impact Analysis Good Practice II Task Force.",
+   "authorString": "Sullivan SD, Mauskopf JA, Augustovski F, Jaime Caro J, Lee KM, Minchin M, Orlewska E, Penna P, Rodriguez Barrios JM, Shau WY.",
+   "pubYear": "2014",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Value in health : the journal of the International Society for Pharmacoeconomics and Outcomes Research",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:07.664662+00:00"
+}

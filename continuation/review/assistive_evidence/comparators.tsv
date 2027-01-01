@@ -1,0 +1,15 @@
+pmid	metric	numerator	denominator	percent_or_pp	unit_context
+38584852	success_lock	1578	1600	98.625	scheduled trials
+38584852	success_relock	1540	1600	96.25	scheduled trials
+38584852	failure_difference	38	1600	2.375	percentage points
+38584852	wrong_trigger_difference_min	-22	1600	-1.375	conditional pp
+38584852	wrong_trigger_difference_max	60	1600	3.75	conditional pp
+33328950	displayed_mean_TPR	1028.90	11	93.536364	unweighted displayed percentages
+33328950	compatible_entries_TPR	10	11	90.909091	table rows only
+33328950	compatible_example_TPR	43	45	95.555556	arithmetic witness only
+33328950	displayed_mean_FPR	5.01	11	0.455455	unweighted displayed percentages
+33328950	compatible_entries_FPR	11	11	100.000000	table rows only
+33328950	conditional_pooled_FPR	3	660	0.454545	if all scheduled trials counted
+24607065	unintended_per_negative	901	12440	7.242765	pooled event counts
+24607065	unintended_per_activation	901	3299	27.311306	pooled event counts
+24607065	miss_per_intended	386	2784	13.864943	pooled event counts

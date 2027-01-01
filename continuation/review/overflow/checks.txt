@@ -1,0 +1,11 @@
+test_cleaning_and_cutoff_hand_checks (test_overflow.Audit.test_cleaning_and_cutoff_hand_checks) ... ok
+test_every_pair_and_resource_clock (test_overflow.Audit.test_every_pair_and_resource_clock) ... ok
+test_paired_contrasts_and_rankings (test_overflow.Audit.test_paired_contrasts_and_rankings) ... ok
+test_reference_control_inventory (test_overflow.Audit.test_reference_control_inventory) ... ok
+test_replay (test_overflow.Audit.test_replay) ... ok
+test_transfer_search_with_endpoints (test_overflow.Audit.test_transfer_search_with_endpoints) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.829s
+
+OK

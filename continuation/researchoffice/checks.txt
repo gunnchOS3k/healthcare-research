@@ -1,0 +1,10 @@
+test_files (test_office.TestOffice.test_files) ... ok
+test_repeat (test_office.TestOffice.test_repeat) ... ok
+test_schedule (test_office.TestOffice.test_schedule) ... ok
+test_week (test_office.TestOffice.test_week) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK
+exit 0

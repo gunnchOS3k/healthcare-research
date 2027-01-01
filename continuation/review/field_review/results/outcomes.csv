@@ -1,0 +1,1899 @@
+family,budget,rule,phase,series,stream,trial,changed,detected,random_hit
+visit,0,locations,development,additional,visits,shift both,1,0,0
+visit,0,locations,development,additional,visits,zero fractions,0,0,0
+visit,0,locations,development,original,visits,clean,0,0,0
+visit,0,locations,development,original,visits,flipped active,1,0,0
+visit,0,locations,development,original,visits,reassigned patient,1,0,0
+visit,0,locations,development,original,visits,reverse,0,0,0
+visit,0,locations,challenge,projection,visits,boolean,1,0,0
+visit,0,locations,challenge,wire,visits,offset,0,0,0
+visit,1,locations,development,additional,visits,shift both,1,0,1/7
+visit,1,locations,development,additional,visits,zero fractions,0,0,0
+visit,1,locations,development,original,visits,clean,0,0,0
+visit,1,locations,development,original,visits,flipped active,1,1,1/14
+visit,1,locations,development,original,visits,reassigned patient,1,0,1/14
+visit,1,locations,development,original,visits,reverse,0,0,0
+visit,1,locations,challenge,projection,visits,boolean,1,0,1/14
+visit,1,locations,challenge,wire,visits,offset,0,0,0
+visit,2,locations,development,additional,visits,shift both,1,0,25/91
+visit,2,locations,development,additional,visits,zero fractions,0,0,0
+visit,2,locations,development,original,visits,clean,0,0,0
+visit,2,locations,development,original,visits,flipped active,1,1,1/7
+visit,2,locations,development,original,visits,reassigned patient,1,1,1/7
+visit,2,locations,development,original,visits,reverse,0,0,0
+visit,2,locations,challenge,projection,visits,boolean,1,0,1/7
+visit,2,locations,challenge,wire,visits,offset,0,0,0
+visit,3,locations,development,additional,visits,shift both,1,1,36/91
+visit,3,locations,development,additional,visits,zero fractions,0,0,0
+visit,3,locations,development,original,visits,clean,0,0,0
+visit,3,locations,development,original,visits,flipped active,1,1,3/14
+visit,3,locations,development,original,visits,reassigned patient,1,1,3/14
+visit,3,locations,development,original,visits,reverse,0,0,0
+visit,3,locations,challenge,projection,visits,boolean,1,0,3/14
+visit,3,locations,challenge,wire,visits,offset,0,0,0
+visit,4,locations,development,additional,visits,shift both,1,1,46/91
+visit,4,locations,development,additional,visits,zero fractions,0,0,0
+visit,4,locations,development,original,visits,clean,0,0,0
+visit,4,locations,development,original,visits,flipped active,1,1,2/7
+visit,4,locations,development,original,visits,reassigned patient,1,1,2/7
+visit,4,locations,development,original,visits,reverse,0,0,0
+visit,4,locations,challenge,projection,visits,boolean,1,0,2/7
+visit,4,locations,challenge,wire,visits,offset,0,0,0
+visit,5,locations,development,additional,visits,shift both,1,1,55/91
+visit,5,locations,development,additional,visits,zero fractions,0,0,0
+visit,5,locations,development,original,visits,clean,0,0,0
+visit,5,locations,development,original,visits,flipped active,1,1,5/14
+visit,5,locations,development,original,visits,reassigned patient,1,1,5/14
+visit,5,locations,development,original,visits,reverse,0,0,0
+visit,5,locations,challenge,projection,visits,boolean,1,0,5/14
+visit,5,locations,challenge,wire,visits,offset,0,0,0
+visit,6,locations,development,additional,visits,shift both,1,1,9/13
+visit,6,locations,development,additional,visits,zero fractions,0,0,0
+visit,6,locations,development,original,visits,clean,0,0,0
+visit,6,locations,development,original,visits,flipped active,1,1,3/7
+visit,6,locations,development,original,visits,reassigned patient,1,1,3/7
+visit,6,locations,development,original,visits,reverse,0,0,0
+visit,6,locations,challenge,projection,visits,boolean,1,0,3/7
+visit,6,locations,challenge,wire,visits,offset,0,0,0
+visit,7,locations,development,additional,visits,shift both,1,1,10/13
+visit,7,locations,development,additional,visits,zero fractions,0,0,0
+visit,7,locations,development,original,visits,clean,0,0,0
+visit,7,locations,development,original,visits,flipped active,1,1,1/2
+visit,7,locations,development,original,visits,reassigned patient,1,1,1/2
+visit,7,locations,development,original,visits,reverse,0,0,0
+visit,7,locations,challenge,projection,visits,boolean,1,0,1/2
+visit,7,locations,challenge,wire,visits,offset,0,0,0
+visit,8,locations,development,additional,visits,shift both,1,1,76/91
+visit,8,locations,development,additional,visits,zero fractions,0,0,0
+visit,8,locations,development,original,visits,clean,0,0,0
+visit,8,locations,development,original,visits,flipped active,1,1,4/7
+visit,8,locations,development,original,visits,reassigned patient,1,1,4/7
+visit,8,locations,development,original,visits,reverse,0,0,0
+visit,8,locations,challenge,projection,visits,boolean,1,0,4/7
+visit,8,locations,challenge,wire,visits,offset,0,0,0
+visit,9,locations,development,additional,visits,shift both,1,1,81/91
+visit,9,locations,development,additional,visits,zero fractions,0,0,0
+visit,9,locations,development,original,visits,clean,0,0,0
+visit,9,locations,development,original,visits,flipped active,1,1,9/14
+visit,9,locations,development,original,visits,reassigned patient,1,1,9/14
+visit,9,locations,development,original,visits,reverse,0,0,0
+visit,9,locations,challenge,projection,visits,boolean,1,0,9/14
+visit,9,locations,challenge,wire,visits,offset,0,0,0
+visit,10,locations,development,additional,visits,shift both,1,1,85/91
+visit,10,locations,development,additional,visits,zero fractions,0,0,0
+visit,10,locations,development,original,visits,clean,0,0,0
+visit,10,locations,development,original,visits,flipped active,1,1,5/7
+visit,10,locations,development,original,visits,reassigned patient,1,1,5/7
+visit,10,locations,development,original,visits,reverse,0,0,0
+visit,10,locations,challenge,projection,visits,boolean,1,0,5/7
+visit,10,locations,challenge,wire,visits,offset,0,0,0
+visit,11,locations,development,additional,visits,shift both,1,1,88/91
+visit,11,locations,development,additional,visits,zero fractions,0,0,0
+visit,11,locations,development,original,visits,clean,0,0,0
+visit,11,locations,development,original,visits,flipped active,1,1,11/14
+visit,11,locations,development,original,visits,reassigned patient,1,1,11/14
+visit,11,locations,development,original,visits,reverse,0,0,0
+visit,11,locations,challenge,projection,visits,boolean,1,0,11/14
+visit,11,locations,challenge,wire,visits,offset,0,0,0
+visit,12,locations,development,additional,visits,shift both,1,1,90/91
+visit,12,locations,development,additional,visits,zero fractions,0,0,0
+visit,12,locations,development,original,visits,clean,0,0,0
+visit,12,locations,development,original,visits,flipped active,1,1,6/7
+visit,12,locations,development,original,visits,reassigned patient,1,1,6/7
+visit,12,locations,development,original,visits,reverse,0,0,0
+visit,12,locations,challenge,projection,visits,boolean,1,0,6/7
+visit,12,locations,challenge,wire,visits,offset,0,0,0
+visit,13,locations,development,additional,visits,shift both,1,1,1
+visit,13,locations,development,additional,visits,zero fractions,0,0,0
+visit,13,locations,development,original,visits,clean,0,0,0
+visit,13,locations,development,original,visits,flipped active,1,1,13/14
+visit,13,locations,development,original,visits,reassigned patient,1,1,13/14
+visit,13,locations,development,original,visits,reverse,0,0,0
+visit,13,locations,challenge,projection,visits,boolean,1,0,13/14
+visit,13,locations,challenge,wire,visits,offset,0,0,0
+visit,14,locations,development,additional,visits,shift both,1,1,1
+visit,14,locations,development,additional,visits,zero fractions,0,0,0
+visit,14,locations,development,original,visits,clean,0,0,0
+visit,14,locations,development,original,visits,flipped active,1,1,1
+visit,14,locations,development,original,visits,reassigned patient,1,1,1
+visit,14,locations,development,original,visits,reverse,0,0,0
+visit,14,locations,challenge,projection,visits,boolean,1,0,1
+visit,14,locations,challenge,wire,visits,offset,0,0,0
+visit,0,names,development,additional,visits,shift both,1,0,0
+visit,0,names,development,additional,visits,zero fractions,0,0,0
+visit,0,names,development,original,visits,clean,0,0,0
+visit,0,names,development,original,visits,flipped active,1,0,0
+visit,0,names,development,original,visits,reassigned patient,1,0,0
+visit,0,names,development,original,visits,reverse,0,0,0
+visit,0,names,challenge,projection,visits,boolean,1,0,0
+visit,0,names,challenge,wire,visits,offset,0,0,0
+visit,1,names,development,additional,visits,shift both,1,0,1/7
+visit,1,names,development,additional,visits,zero fractions,0,0,0
+visit,1,names,development,original,visits,clean,0,0,0
+visit,1,names,development,original,visits,flipped active,1,0,1/14
+visit,1,names,development,original,visits,reassigned patient,1,0,1/14
+visit,1,names,development,original,visits,reverse,0,0,0
+visit,1,names,challenge,projection,visits,boolean,1,0,1/14
+visit,1,names,challenge,wire,visits,offset,0,0,0
+visit,2,names,development,additional,visits,shift both,1,0,25/91
+visit,2,names,development,additional,visits,zero fractions,0,0,0
+visit,2,names,development,original,visits,clean,0,0,0
+visit,2,names,development,original,visits,flipped active,1,1,1/7
+visit,2,names,development,original,visits,reassigned patient,1,0,1/7
+visit,2,names,development,original,visits,reverse,0,0,0
+visit,2,names,challenge,projection,visits,boolean,1,1,1/7
+visit,2,names,challenge,wire,visits,offset,0,0,0
+visit,3,names,development,additional,visits,shift both,1,0,36/91
+visit,3,names,development,additional,visits,zero fractions,0,0,0
+visit,3,names,development,original,visits,clean,0,0,0
+visit,3,names,development,original,visits,flipped active,1,1,3/14
+visit,3,names,development,original,visits,reassigned patient,1,0,3/14
+visit,3,names,development,original,visits,reverse,0,0,0
+visit,3,names,challenge,projection,visits,boolean,1,1,3/14
+visit,3,names,challenge,wire,visits,offset,0,0,0
+visit,4,names,development,additional,visits,shift both,1,0,46/91
+visit,4,names,development,additional,visits,zero fractions,0,0,0
+visit,4,names,development,original,visits,clean,0,0,0
+visit,4,names,development,original,visits,flipped active,1,1,2/7
+visit,4,names,development,original,visits,reassigned patient,1,0,2/7
+visit,4,names,development,original,visits,reverse,0,0,0
+visit,4,names,challenge,projection,visits,boolean,1,1,2/7
+visit,4,names,challenge,wire,visits,offset,0,0,0
+visit,5,names,development,additional,visits,shift both,1,1,55/91
+visit,5,names,development,additional,visits,zero fractions,0,0,0
+visit,5,names,development,original,visits,clean,0,0,0
+visit,5,names,development,original,visits,flipped active,1,1,5/14
+visit,5,names,development,original,visits,reassigned patient,1,0,5/14
+visit,5,names,development,original,visits,reverse,0,0,0
+visit,5,names,challenge,projection,visits,boolean,1,1,5/14
+visit,5,names,challenge,wire,visits,offset,0,0,0
+visit,6,names,development,additional,visits,shift both,1,1,9/13
+visit,6,names,development,additional,visits,zero fractions,0,0,0
+visit,6,names,development,original,visits,clean,0,0,0
+visit,6,names,development,original,visits,flipped active,1,1,3/7
+visit,6,names,development,original,visits,reassigned patient,1,0,3/7
+visit,6,names,development,original,visits,reverse,0,0,0
+visit,6,names,challenge,projection,visits,boolean,1,1,3/7
+visit,6,names,challenge,wire,visits,offset,0,0,0
+visit,7,names,development,additional,visits,shift both,1,1,10/13
+visit,7,names,development,additional,visits,zero fractions,0,0,0
+visit,7,names,development,original,visits,clean,0,0,0
+visit,7,names,development,original,visits,flipped active,1,1,1/2
+visit,7,names,development,original,visits,reassigned patient,1,0,1/2
+visit,7,names,development,original,visits,reverse,0,0,0
+visit,7,names,challenge,projection,visits,boolean,1,1,1/2
+visit,7,names,challenge,wire,visits,offset,0,0,0
+visit,8,names,development,additional,visits,shift both,1,1,76/91
+visit,8,names,development,additional,visits,zero fractions,0,0,0
+visit,8,names,development,original,visits,clean,0,0,0
+visit,8,names,development,original,visits,flipped active,1,1,4/7
+visit,8,names,development,original,visits,reassigned patient,1,1,4/7
+visit,8,names,development,original,visits,reverse,0,0,0
+visit,8,names,challenge,projection,visits,boolean,1,1,4/7
+visit,8,names,challenge,wire,visits,offset,0,0,0
+visit,9,names,development,additional,visits,shift both,1,1,81/91
+visit,9,names,development,additional,visits,zero fractions,0,0,0
+visit,9,names,development,original,visits,clean,0,0,0
+visit,9,names,development,original,visits,flipped active,1,1,9/14
+visit,9,names,development,original,visits,reassigned patient,1,1,9/14
+visit,9,names,development,original,visits,reverse,0,0,0
+visit,9,names,challenge,projection,visits,boolean,1,1,9/14
+visit,9,names,challenge,wire,visits,offset,0,0,0
+visit,10,names,development,additional,visits,shift both,1,1,85/91
+visit,10,names,development,additional,visits,zero fractions,0,0,0
+visit,10,names,development,original,visits,clean,0,0,0
+visit,10,names,development,original,visits,flipped active,1,1,5/7
+visit,10,names,development,original,visits,reassigned patient,1,1,5/7
+visit,10,names,development,original,visits,reverse,0,0,0
+visit,10,names,challenge,projection,visits,boolean,1,1,5/7
+visit,10,names,challenge,wire,visits,offset,0,0,0
+visit,11,names,development,additional,visits,shift both,1,1,88/91
+visit,11,names,development,additional,visits,zero fractions,0,0,0
+visit,11,names,development,original,visits,clean,0,0,0
+visit,11,names,development,original,visits,flipped active,1,1,11/14
+visit,11,names,development,original,visits,reassigned patient,1,1,11/14
+visit,11,names,development,original,visits,reverse,0,0,0
+visit,11,names,challenge,projection,visits,boolean,1,1,11/14
+visit,11,names,challenge,wire,visits,offset,0,0,0
+visit,12,names,development,additional,visits,shift both,1,1,90/91
+visit,12,names,development,additional,visits,zero fractions,0,0,0
+visit,12,names,development,original,visits,clean,0,0,0
+visit,12,names,development,original,visits,flipped active,1,1,6/7
+visit,12,names,development,original,visits,reassigned patient,1,1,6/7
+visit,12,names,development,original,visits,reverse,0,0,0
+visit,12,names,challenge,projection,visits,boolean,1,1,6/7
+visit,12,names,challenge,wire,visits,offset,0,0,0
+visit,13,names,development,additional,visits,shift both,1,1,1
+visit,13,names,development,additional,visits,zero fractions,0,0,0
+visit,13,names,development,original,visits,clean,0,0,0
+visit,13,names,development,original,visits,flipped active,1,1,13/14
+visit,13,names,development,original,visits,reassigned patient,1,1,13/14
+visit,13,names,development,original,visits,reverse,0,0,0
+visit,13,names,challenge,projection,visits,boolean,1,1,13/14
+visit,13,names,challenge,wire,visits,offset,0,0,0
+visit,14,names,development,additional,visits,shift both,1,1,1
+visit,14,names,development,additional,visits,zero fractions,0,0,0
+visit,14,names,development,original,visits,clean,0,0,0
+visit,14,names,development,original,visits,flipped active,1,1,1
+visit,14,names,development,original,visits,reassigned patient,1,1,1
+visit,14,names,development,original,visits,reverse,0,0,0
+visit,14,names,challenge,projection,visits,boolean,1,1,1
+visit,14,names,challenge,wire,visits,offset,0,0,0
+visit,14,full,development,additional,visits,shift both,1,1,1
+visit,14,full,development,additional,visits,zero fractions,0,0,0
+visit,14,full,development,original,visits,clean,0,0,0
+visit,14,full,development,original,visits,flipped active,1,1,1
+visit,14,full,development,original,visits,reassigned patient,1,1,1
+visit,14,full,development,original,visits,reverse,0,0,0
+visit,14,full,challenge,projection,visits,boolean,1,1,1
+visit,14,full,challenge,wire,visits,offset,0,0,0
+motion,0,locations,development,additional,A,+14:00,0,0,0
+motion,0,locations,development,additional,A,paired drop,1,0,0
+motion,0,locations,development,additional,B,+14:00,0,0,0
+motion,0,locations,development,additional,B,paired drop,1,0,0
+motion,0,locations,development,extended,A,extra extension,0,0,0
+motion,0,locations,development,extended,A,zero fraction,0,0,0
+motion,0,locations,development,extended,B,extra extension,0,0,0
+motion,0,locations,development,extended,B,zero fraction,0,0,0
+motion,0,locations,development,original,A,clean,0,0,0
+motion,0,locations,development,original,A,plausible count edit,1,0,0
+motion,0,locations,development,original,A,plausible speed edit,1,0,0
+motion,0,locations,development,original,A,reverse components,0,0,0
+motion,0,locations,development,original,A,reverse entries,0,0,0
+motion,0,locations,development,original,B,clean,0,0,0
+motion,0,locations,development,original,B,plausible count edit,1,0,0
+motion,0,locations,development,original,B,plausible speed edit,1,0,0
+motion,0,locations,development,original,B,reverse components,0,0,0
+motion,0,locations,development,original,B,reverse entries,0,0,0
+motion,0,locations,challenge,projection,A,unknown,1,0,0
+motion,0,locations,challenge,projection,B,recurring,0,0,0
+motion,0,locations,challenge,wire,A,reordered,0,0,0
+motion,0,locations,challenge,wire,A,swap,1,0,0
+motion,1,locations,development,additional,A,+14:00,0,0,0
+motion,1,locations,development,additional,A,paired drop,1,1,1/18
+motion,1,locations,development,additional,B,+14:00,0,0,0
+motion,1,locations,development,additional,B,paired drop,1,1,1/18
+motion,1,locations,development,extended,A,extra extension,0,0,0
+motion,1,locations,development,extended,A,zero fraction,0,0,0
+motion,1,locations,development,extended,B,extra extension,0,0,0
+motion,1,locations,development,extended,B,zero fraction,0,0,0
+motion,1,locations,development,original,A,clean,0,0,0
+motion,1,locations,development,original,A,plausible count edit,1,1,1/36
+motion,1,locations,development,original,A,plausible speed edit,1,0,1/36
+motion,1,locations,development,original,A,reverse components,0,0,0
+motion,1,locations,development,original,A,reverse entries,0,0,0
+motion,1,locations,development,original,B,clean,0,0,0
+motion,1,locations,development,original,B,plausible count edit,1,1,1/36
+motion,1,locations,development,original,B,plausible speed edit,1,0,1/36
+motion,1,locations,development,original,B,reverse components,0,0,0
+motion,1,locations,development,original,B,reverse entries,0,0,0
+motion,1,locations,challenge,projection,A,unknown,1,0,1/36
+motion,1,locations,challenge,projection,B,recurring,0,0,0
+motion,1,locations,challenge,wire,A,reordered,0,0,0
+motion,1,locations,challenge,wire,A,swap,1,0,1/18
+motion,2,locations,development,additional,A,+14:00,0,0,0
+motion,2,locations,development,additional,A,paired drop,1,1,23/210
+motion,2,locations,development,additional,B,+14:00,0,0,0
+motion,2,locations,development,additional,B,paired drop,1,1,23/210
+motion,2,locations,development,extended,A,extra extension,0,0,0
+motion,2,locations,development,extended,A,zero fraction,0,0,0
+motion,2,locations,development,extended,B,extra extension,0,0,0
+motion,2,locations,development,extended,B,zero fraction,0,0,0
+motion,2,locations,development,original,A,clean,0,0,0
+motion,2,locations,development,original,A,plausible count edit,1,1,1/18
+motion,2,locations,development,original,A,plausible speed edit,1,1,1/18
+motion,2,locations,development,original,A,reverse components,0,0,0
+motion,2,locations,development,original,A,reverse entries,0,0,0
+motion,2,locations,development,original,B,clean,0,0,0
+motion,2,locations,development,original,B,plausible count edit,1,1,1/18
+motion,2,locations,development,original,B,plausible speed edit,1,1,1/18
+motion,2,locations,development,original,B,reverse components,0,0,0
+motion,2,locations,development,original,B,reverse entries,0,0,0
+motion,2,locations,challenge,projection,A,unknown,1,0,1/18
+motion,2,locations,challenge,projection,B,recurring,0,0,0
+motion,2,locations,challenge,wire,A,reordered,0,0,0
+motion,2,locations,challenge,wire,A,swap,1,1,23/210
+motion,3,locations,development,additional,A,+14:00,0,0,0
+motion,3,locations,development,additional,A,paired drop,1,1,17/105
+motion,3,locations,development,additional,B,+14:00,0,0,0
+motion,3,locations,development,additional,B,paired drop,1,1,17/105
+motion,3,locations,development,extended,A,extra extension,0,0,0
+motion,3,locations,development,extended,A,zero fraction,0,0,0
+motion,3,locations,development,extended,B,extra extension,0,0,0
+motion,3,locations,development,extended,B,zero fraction,0,0,0
+motion,3,locations,development,original,A,clean,0,0,0
+motion,3,locations,development,original,A,plausible count edit,1,1,1/12
+motion,3,locations,development,original,A,plausible speed edit,1,1,1/12
+motion,3,locations,development,original,A,reverse components,0,0,0
+motion,3,locations,development,original,A,reverse entries,0,0,0
+motion,3,locations,development,original,B,clean,0,0,0
+motion,3,locations,development,original,B,plausible count edit,1,1,1/12
+motion,3,locations,development,original,B,plausible speed edit,1,1,1/12
+motion,3,locations,development,original,B,reverse components,0,0,0
+motion,3,locations,development,original,B,reverse entries,0,0,0
+motion,3,locations,challenge,projection,A,unknown,1,0,1/12
+motion,3,locations,challenge,projection,B,recurring,0,0,0
+motion,3,locations,challenge,wire,A,reordered,0,0,0
+motion,3,locations,challenge,wire,A,swap,1,1,17/105
+motion,4,locations,development,additional,A,+14:00,0,0,0
+motion,4,locations,development,additional,A,paired drop,1,1,67/315
+motion,4,locations,development,additional,B,+14:00,0,0,0
+motion,4,locations,development,additional,B,paired drop,1,1,67/315
+motion,4,locations,development,extended,A,extra extension,0,0,0
+motion,4,locations,development,extended,A,zero fraction,0,0,0
+motion,4,locations,development,extended,B,extra extension,0,0,0
+motion,4,locations,development,extended,B,zero fraction,0,0,0
+motion,4,locations,development,original,A,clean,0,0,0
+motion,4,locations,development,original,A,plausible count edit,1,1,1/9
+motion,4,locations,development,original,A,plausible speed edit,1,1,1/9
+motion,4,locations,development,original,A,reverse components,0,0,0
+motion,4,locations,development,original,A,reverse entries,0,0,0
+motion,4,locations,development,original,B,clean,0,0,0
+motion,4,locations,development,original,B,plausible count edit,1,1,1/9
+motion,4,locations,development,original,B,plausible speed edit,1,1,1/9
+motion,4,locations,development,original,B,reverse components,0,0,0
+motion,4,locations,development,original,B,reverse entries,0,0,0
+motion,4,locations,challenge,projection,A,unknown,1,0,1/9
+motion,4,locations,challenge,projection,B,recurring,0,0,0
+motion,4,locations,challenge,wire,A,reordered,0,0,0
+motion,4,locations,challenge,wire,A,swap,1,1,67/315
+motion,5,locations,development,additional,A,+14:00,0,0,0
+motion,5,locations,development,additional,A,paired drop,1,1,11/42
+motion,5,locations,development,additional,B,+14:00,0,0,0
+motion,5,locations,development,additional,B,paired drop,1,1,11/42
+motion,5,locations,development,extended,A,extra extension,0,0,0
+motion,5,locations,development,extended,A,zero fraction,0,0,0
+motion,5,locations,development,extended,B,extra extension,0,0,0
+motion,5,locations,development,extended,B,zero fraction,0,0,0
+motion,5,locations,development,original,A,clean,0,0,0
+motion,5,locations,development,original,A,plausible count edit,1,1,5/36
+motion,5,locations,development,original,A,plausible speed edit,1,1,5/36
+motion,5,locations,development,original,A,reverse components,0,0,0
+motion,5,locations,development,original,A,reverse entries,0,0,0
+motion,5,locations,development,original,B,clean,0,0,0
+motion,5,locations,development,original,B,plausible count edit,1,1,5/36
+motion,5,locations,development,original,B,plausible speed edit,1,1,5/36
+motion,5,locations,development,original,B,reverse components,0,0,0
+motion,5,locations,development,original,B,reverse entries,0,0,0
+motion,5,locations,challenge,projection,A,unknown,1,0,5/36
+motion,5,locations,challenge,projection,B,recurring,0,0,0
+motion,5,locations,challenge,wire,A,reordered,0,0,0
+motion,5,locations,challenge,wire,A,swap,1,1,11/42
+motion,6,locations,development,additional,A,+14:00,0,0,0
+motion,6,locations,development,additional,A,paired drop,1,1,13/42
+motion,6,locations,development,additional,B,+14:00,0,0,0
+motion,6,locations,development,additional,B,paired drop,1,1,13/42
+motion,6,locations,development,extended,A,extra extension,0,0,0
+motion,6,locations,development,extended,A,zero fraction,0,0,0
+motion,6,locations,development,extended,B,extra extension,0,0,0
+motion,6,locations,development,extended,B,zero fraction,0,0,0
+motion,6,locations,development,original,A,clean,0,0,0
+motion,6,locations,development,original,A,plausible count edit,1,1,1/6
+motion,6,locations,development,original,A,plausible speed edit,1,1,1/6
+motion,6,locations,development,original,A,reverse components,0,0,0
+motion,6,locations,development,original,A,reverse entries,0,0,0
+motion,6,locations,development,original,B,clean,0,0,0
+motion,6,locations,development,original,B,plausible count edit,1,1,1/6
+motion,6,locations,development,original,B,plausible speed edit,1,1,1/6
+motion,6,locations,development,original,B,reverse components,0,0,0
+motion,6,locations,development,original,B,reverse entries,0,0,0
+motion,6,locations,challenge,projection,A,unknown,1,0,1/6
+motion,6,locations,challenge,projection,B,recurring,0,0,0
+motion,6,locations,challenge,wire,A,reordered,0,0,0
+motion,6,locations,challenge,wire,A,swap,1,1,13/42
+motion,7,locations,development,additional,A,+14:00,0,0,0
+motion,7,locations,development,additional,A,paired drop,1,1,16/45
+motion,7,locations,development,additional,B,+14:00,0,0,0
+motion,7,locations,development,additional,B,paired drop,1,1,16/45
+motion,7,locations,development,extended,A,extra extension,0,0,0
+motion,7,locations,development,extended,A,zero fraction,0,0,0
+motion,7,locations,development,extended,B,extra extension,0,0,0
+motion,7,locations,development,extended,B,zero fraction,0,0,0
+motion,7,locations,development,original,A,clean,0,0,0
+motion,7,locations,development,original,A,plausible count edit,1,1,7/36
+motion,7,locations,development,original,A,plausible speed edit,1,1,7/36
+motion,7,locations,development,original,A,reverse components,0,0,0
+motion,7,locations,development,original,A,reverse entries,0,0,0
+motion,7,locations,development,original,B,clean,0,0,0
+motion,7,locations,development,original,B,plausible count edit,1,1,7/36
+motion,7,locations,development,original,B,plausible speed edit,1,1,7/36
+motion,7,locations,development,original,B,reverse components,0,0,0
+motion,7,locations,development,original,B,reverse entries,0,0,0
+motion,7,locations,challenge,projection,A,unknown,1,0,7/36
+motion,7,locations,challenge,projection,B,recurring,0,0,0
+motion,7,locations,challenge,wire,A,reordered,0,0,0
+motion,7,locations,challenge,wire,A,swap,1,1,16/45
+motion,8,locations,development,additional,A,+14:00,0,0,0
+motion,8,locations,development,additional,A,paired drop,1,1,2/5
+motion,8,locations,development,additional,B,+14:00,0,0,0
+motion,8,locations,development,additional,B,paired drop,1,1,2/5
+motion,8,locations,development,extended,A,extra extension,0,0,0
+motion,8,locations,development,extended,A,zero fraction,0,0,0
+motion,8,locations,development,extended,B,extra extension,0,0,0
+motion,8,locations,development,extended,B,zero fraction,0,0,0
+motion,8,locations,development,original,A,clean,0,0,0
+motion,8,locations,development,original,A,plausible count edit,1,1,2/9
+motion,8,locations,development,original,A,plausible speed edit,1,1,2/9
+motion,8,locations,development,original,A,reverse components,0,0,0
+motion,8,locations,development,original,A,reverse entries,0,0,0
+motion,8,locations,development,original,B,clean,0,0,0
+motion,8,locations,development,original,B,plausible count edit,1,1,2/9
+motion,8,locations,development,original,B,plausible speed edit,1,1,2/9
+motion,8,locations,development,original,B,reverse components,0,0,0
+motion,8,locations,development,original,B,reverse entries,0,0,0
+motion,8,locations,challenge,projection,A,unknown,1,0,2/9
+motion,8,locations,challenge,projection,B,recurring,0,0,0
+motion,8,locations,challenge,wire,A,reordered,0,0,0
+motion,8,locations,challenge,wire,A,swap,1,1,2/5
+motion,9,locations,development,additional,A,+14:00,0,0,0
+motion,9,locations,development,additional,A,paired drop,1,1,31/70
+motion,9,locations,development,additional,B,+14:00,0,0,0
+motion,9,locations,development,additional,B,paired drop,1,1,31/70
+motion,9,locations,development,extended,A,extra extension,0,0,0
+motion,9,locations,development,extended,A,zero fraction,0,0,0
+motion,9,locations,development,extended,B,extra extension,0,0,0
+motion,9,locations,development,extended,B,zero fraction,0,0,0
+motion,9,locations,development,original,A,clean,0,0,0
+motion,9,locations,development,original,A,plausible count edit,1,1,1/4
+motion,9,locations,development,original,A,plausible speed edit,1,1,1/4
+motion,9,locations,development,original,A,reverse components,0,0,0
+motion,9,locations,development,original,A,reverse entries,0,0,0
+motion,9,locations,development,original,B,clean,0,0,0
+motion,9,locations,development,original,B,plausible count edit,1,1,1/4
+motion,9,locations,development,original,B,plausible speed edit,1,1,1/4
+motion,9,locations,development,original,B,reverse components,0,0,0
+motion,9,locations,development,original,B,reverse entries,0,0,0
+motion,9,locations,challenge,projection,A,unknown,1,0,1/4
+motion,9,locations,challenge,projection,B,recurring,0,0,0
+motion,9,locations,challenge,wire,A,reordered,0,0,0
+motion,9,locations,challenge,wire,A,swap,1,1,31/70
+motion,10,locations,development,additional,A,+14:00,0,0,0
+motion,10,locations,development,additional,A,paired drop,1,1,61/126
+motion,10,locations,development,additional,B,+14:00,0,0,0
+motion,10,locations,development,additional,B,paired drop,1,1,61/126
+motion,10,locations,development,extended,A,extra extension,0,0,0
+motion,10,locations,development,extended,A,zero fraction,0,0,0
+motion,10,locations,development,extended,B,extra extension,0,0,0
+motion,10,locations,development,extended,B,zero fraction,0,0,0
+motion,10,locations,development,original,A,clean,0,0,0
+motion,10,locations,development,original,A,plausible count edit,1,1,5/18
+motion,10,locations,development,original,A,plausible speed edit,1,1,5/18
+motion,10,locations,development,original,A,reverse components,0,0,0
+motion,10,locations,development,original,A,reverse entries,0,0,0
+motion,10,locations,development,original,B,clean,0,0,0
+motion,10,locations,development,original,B,plausible count edit,1,1,5/18
+motion,10,locations,development,original,B,plausible speed edit,1,1,5/18
+motion,10,locations,development,original,B,reverse components,0,0,0
+motion,10,locations,development,original,B,reverse entries,0,0,0
+motion,10,locations,challenge,projection,A,unknown,1,0,5/18
+motion,10,locations,challenge,projection,B,recurring,0,0,0
+motion,10,locations,challenge,wire,A,reordered,0,0,0
+motion,10,locations,challenge,wire,A,swap,1,1,61/126
+motion,11,locations,development,additional,A,+14:00,0,0,0
+motion,11,locations,development,additional,A,paired drop,1,1,11/21
+motion,11,locations,development,additional,B,+14:00,0,0,0
+motion,11,locations,development,additional,B,paired drop,1,1,11/21
+motion,11,locations,development,extended,A,extra extension,0,0,0
+motion,11,locations,development,extended,A,zero fraction,0,0,0
+motion,11,locations,development,extended,B,extra extension,0,0,0
+motion,11,locations,development,extended,B,zero fraction,0,0,0
+motion,11,locations,development,original,A,clean,0,0,0
+motion,11,locations,development,original,A,plausible count edit,1,1,11/36
+motion,11,locations,development,original,A,plausible speed edit,1,1,11/36
+motion,11,locations,development,original,A,reverse components,0,0,0
+motion,11,locations,development,original,A,reverse entries,0,0,0
+motion,11,locations,development,original,B,clean,0,0,0
+motion,11,locations,development,original,B,plausible count edit,1,1,11/36
+motion,11,locations,development,original,B,plausible speed edit,1,1,11/36
+motion,11,locations,development,original,B,reverse components,0,0,0
+motion,11,locations,development,original,B,reverse entries,0,0,0
+motion,11,locations,challenge,projection,A,unknown,1,0,11/36
+motion,11,locations,challenge,projection,B,recurring,0,0,0
+motion,11,locations,challenge,wire,A,reordered,0,0,0
+motion,11,locations,challenge,wire,A,swap,1,1,11/21
+motion,12,locations,development,additional,A,+14:00,0,0,0
+motion,12,locations,development,additional,A,paired drop,1,1,59/105
+motion,12,locations,development,additional,B,+14:00,0,0,0
+motion,12,locations,development,additional,B,paired drop,1,1,59/105
+motion,12,locations,development,extended,A,extra extension,0,0,0
+motion,12,locations,development,extended,A,zero fraction,0,0,0
+motion,12,locations,development,extended,B,extra extension,0,0,0
+motion,12,locations,development,extended,B,zero fraction,0,0,0
+motion,12,locations,development,original,A,clean,0,0,0
+motion,12,locations,development,original,A,plausible count edit,1,1,1/3
+motion,12,locations,development,original,A,plausible speed edit,1,1,1/3
+motion,12,locations,development,original,A,reverse components,0,0,0
+motion,12,locations,development,original,A,reverse entries,0,0,0
+motion,12,locations,development,original,B,clean,0,0,0
+motion,12,locations,development,original,B,plausible count edit,1,1,1/3
+motion,12,locations,development,original,B,plausible speed edit,1,1,1/3
+motion,12,locations,development,original,B,reverse components,0,0,0
+motion,12,locations,development,original,B,reverse entries,0,0,0
+motion,12,locations,challenge,projection,A,unknown,1,0,1/3
+motion,12,locations,challenge,projection,B,recurring,0,0,0
+motion,12,locations,challenge,wire,A,reordered,0,0,0
+motion,12,locations,challenge,wire,A,swap,1,1,59/105
+motion,13,locations,development,additional,A,+14:00,0,0,0
+motion,13,locations,development,additional,A,paired drop,1,1,377/630
+motion,13,locations,development,additional,B,+14:00,0,0,0
+motion,13,locations,development,additional,B,paired drop,1,1,377/630
+motion,13,locations,development,extended,A,extra extension,0,0,0
+motion,13,locations,development,extended,A,zero fraction,0,0,0
+motion,13,locations,development,extended,B,extra extension,0,0,0
+motion,13,locations,development,extended,B,zero fraction,0,0,0
+motion,13,locations,development,original,A,clean,0,0,0
+motion,13,locations,development,original,A,plausible count edit,1,1,13/36
+motion,13,locations,development,original,A,plausible speed edit,1,1,13/36
+motion,13,locations,development,original,A,reverse components,0,0,0
+motion,13,locations,development,original,A,reverse entries,0,0,0
+motion,13,locations,development,original,B,clean,0,0,0
+motion,13,locations,development,original,B,plausible count edit,1,1,13/36
+motion,13,locations,development,original,B,plausible speed edit,1,1,13/36
+motion,13,locations,development,original,B,reverse components,0,0,0
+motion,13,locations,development,original,B,reverse entries,0,0,0
+motion,13,locations,challenge,projection,A,unknown,1,0,13/36
+motion,13,locations,challenge,projection,B,recurring,0,0,0
+motion,13,locations,challenge,wire,A,reordered,0,0,0
+motion,13,locations,challenge,wire,A,swap,1,1,377/630
+motion,14,locations,development,additional,A,+14:00,0,0,0
+motion,14,locations,development,additional,A,paired drop,1,1,19/30
+motion,14,locations,development,additional,B,+14:00,0,0,0
+motion,14,locations,development,additional,B,paired drop,1,1,19/30
+motion,14,locations,development,extended,A,extra extension,0,0,0
+motion,14,locations,development,extended,A,zero fraction,0,0,0
+motion,14,locations,development,extended,B,extra extension,0,0,0
+motion,14,locations,development,extended,B,zero fraction,0,0,0
+motion,14,locations,development,original,A,clean,0,0,0
+motion,14,locations,development,original,A,plausible count edit,1,1,7/18
+motion,14,locations,development,original,A,plausible speed edit,1,1,7/18
+motion,14,locations,development,original,A,reverse components,0,0,0
+motion,14,locations,development,original,A,reverse entries,0,0,0
+motion,14,locations,development,original,B,clean,0,0,0
+motion,14,locations,development,original,B,plausible count edit,1,1,7/18
+motion,14,locations,development,original,B,plausible speed edit,1,1,7/18
+motion,14,locations,development,original,B,reverse components,0,0,0
+motion,14,locations,development,original,B,reverse entries,0,0,0
+motion,14,locations,challenge,projection,A,unknown,1,0,7/18
+motion,14,locations,challenge,projection,B,recurring,0,0,0
+motion,14,locations,challenge,wire,A,reordered,0,0,0
+motion,14,locations,challenge,wire,A,swap,1,1,19/30
+motion,15,locations,development,additional,A,+14:00,0,0,0
+motion,15,locations,development,additional,A,paired drop,1,1,2/3
+motion,15,locations,development,additional,B,+14:00,0,0,0
+motion,15,locations,development,additional,B,paired drop,1,1,2/3
+motion,15,locations,development,extended,A,extra extension,0,0,0
+motion,15,locations,development,extended,A,zero fraction,0,0,0
+motion,15,locations,development,extended,B,extra extension,0,0,0
+motion,15,locations,development,extended,B,zero fraction,0,0,0
+motion,15,locations,development,original,A,clean,0,0,0
+motion,15,locations,development,original,A,plausible count edit,1,1,5/12
+motion,15,locations,development,original,A,plausible speed edit,1,1,5/12
+motion,15,locations,development,original,A,reverse components,0,0,0
+motion,15,locations,development,original,A,reverse entries,0,0,0
+motion,15,locations,development,original,B,clean,0,0,0
+motion,15,locations,development,original,B,plausible count edit,1,1,5/12
+motion,15,locations,development,original,B,plausible speed edit,1,1,5/12
+motion,15,locations,development,original,B,reverse components,0,0,0
+motion,15,locations,development,original,B,reverse entries,0,0,0
+motion,15,locations,challenge,projection,A,unknown,1,0,5/12
+motion,15,locations,challenge,projection,B,recurring,0,0,0
+motion,15,locations,challenge,wire,A,reordered,0,0,0
+motion,15,locations,challenge,wire,A,swap,1,1,2/3
+motion,16,locations,development,additional,A,+14:00,0,0,0
+motion,16,locations,development,additional,A,paired drop,1,1,44/63
+motion,16,locations,development,additional,B,+14:00,0,0,0
+motion,16,locations,development,additional,B,paired drop,1,1,44/63
+motion,16,locations,development,extended,A,extra extension,0,0,0
+motion,16,locations,development,extended,A,zero fraction,0,0,0
+motion,16,locations,development,extended,B,extra extension,0,0,0
+motion,16,locations,development,extended,B,zero fraction,0,0,0
+motion,16,locations,development,original,A,clean,0,0,0
+motion,16,locations,development,original,A,plausible count edit,1,1,4/9
+motion,16,locations,development,original,A,plausible speed edit,1,1,4/9
+motion,16,locations,development,original,A,reverse components,0,0,0
+motion,16,locations,development,original,A,reverse entries,0,0,0
+motion,16,locations,development,original,B,clean,0,0,0
+motion,16,locations,development,original,B,plausible count edit,1,1,4/9
+motion,16,locations,development,original,B,plausible speed edit,1,1,4/9
+motion,16,locations,development,original,B,reverse components,0,0,0
+motion,16,locations,development,original,B,reverse entries,0,0,0
+motion,16,locations,challenge,projection,A,unknown,1,0,4/9
+motion,16,locations,challenge,projection,B,recurring,0,0,0
+motion,16,locations,challenge,wire,A,reordered,0,0,0
+motion,16,locations,challenge,wire,A,swap,1,1,44/63
+motion,17,locations,development,additional,A,+14:00,0,0,0
+motion,17,locations,development,additional,A,paired drop,1,1,51/70
+motion,17,locations,development,additional,B,+14:00,0,0,0
+motion,17,locations,development,additional,B,paired drop,1,1,51/70
+motion,17,locations,development,extended,A,extra extension,0,0,0
+motion,17,locations,development,extended,A,zero fraction,0,0,0
+motion,17,locations,development,extended,B,extra extension,0,0,0
+motion,17,locations,development,extended,B,zero fraction,0,0,0
+motion,17,locations,development,original,A,clean,0,0,0
+motion,17,locations,development,original,A,plausible count edit,1,1,17/36
+motion,17,locations,development,original,A,plausible speed edit,1,1,17/36
+motion,17,locations,development,original,A,reverse components,0,0,0
+motion,17,locations,development,original,A,reverse entries,0,0,0
+motion,17,locations,development,original,B,clean,0,0,0
+motion,17,locations,development,original,B,plausible count edit,1,1,17/36
+motion,17,locations,development,original,B,plausible speed edit,1,1,17/36
+motion,17,locations,development,original,B,reverse components,0,0,0
+motion,17,locations,development,original,B,reverse entries,0,0,0
+motion,17,locations,challenge,projection,A,unknown,1,0,17/36
+motion,17,locations,challenge,projection,B,recurring,0,0,0
+motion,17,locations,challenge,wire,A,reordered,0,0,0
+motion,17,locations,challenge,wire,A,swap,1,1,51/70
+motion,18,locations,development,additional,A,+14:00,0,0,0
+motion,18,locations,development,additional,A,paired drop,1,1,53/70
+motion,18,locations,development,additional,B,+14:00,0,0,0
+motion,18,locations,development,additional,B,paired drop,1,1,53/70
+motion,18,locations,development,extended,A,extra extension,0,0,0
+motion,18,locations,development,extended,A,zero fraction,0,0,0
+motion,18,locations,development,extended,B,extra extension,0,0,0
+motion,18,locations,development,extended,B,zero fraction,0,0,0
+motion,18,locations,development,original,A,clean,0,0,0
+motion,18,locations,development,original,A,plausible count edit,1,1,1/2
+motion,18,locations,development,original,A,plausible speed edit,1,1,1/2
+motion,18,locations,development,original,A,reverse components,0,0,0
+motion,18,locations,development,original,A,reverse entries,0,0,0
+motion,18,locations,development,original,B,clean,0,0,0
+motion,18,locations,development,original,B,plausible count edit,1,1,1/2
+motion,18,locations,development,original,B,plausible speed edit,1,1,1/2
+motion,18,locations,development,original,B,reverse components,0,0,0
+motion,18,locations,development,original,B,reverse entries,0,0,0
+motion,18,locations,challenge,projection,A,unknown,1,0,1/2
+motion,18,locations,challenge,projection,B,recurring,0,0,0
+motion,18,locations,challenge,wire,A,reordered,0,0,0
+motion,18,locations,challenge,wire,A,swap,1,1,53/70
+motion,19,locations,development,additional,A,+14:00,0,0,0
+motion,19,locations,development,additional,A,paired drop,1,1,247/315
+motion,19,locations,development,additional,B,+14:00,0,0,0
+motion,19,locations,development,additional,B,paired drop,1,1,247/315
+motion,19,locations,development,extended,A,extra extension,0,0,0
+motion,19,locations,development,extended,A,zero fraction,0,0,0
+motion,19,locations,development,extended,B,extra extension,0,0,0
+motion,19,locations,development,extended,B,zero fraction,0,0,0
+motion,19,locations,development,original,A,clean,0,0,0
+motion,19,locations,development,original,A,plausible count edit,1,1,19/36
+motion,19,locations,development,original,A,plausible speed edit,1,1,19/36
+motion,19,locations,development,original,A,reverse components,0,0,0
+motion,19,locations,development,original,A,reverse entries,0,0,0
+motion,19,locations,development,original,B,clean,0,0,0
+motion,19,locations,development,original,B,plausible count edit,1,1,19/36
+motion,19,locations,development,original,B,plausible speed edit,1,1,19/36
+motion,19,locations,development,original,B,reverse components,0,0,0
+motion,19,locations,development,original,B,reverse entries,0,0,0
+motion,19,locations,challenge,projection,A,unknown,1,0,19/36
+motion,19,locations,challenge,projection,B,recurring,0,0,0
+motion,19,locations,challenge,wire,A,reordered,0,0,0
+motion,19,locations,challenge,wire,A,swap,1,1,247/315
+motion,20,locations,development,additional,A,+14:00,0,0,0
+motion,20,locations,development,additional,A,paired drop,1,1,17/21
+motion,20,locations,development,additional,B,+14:00,0,0,0
+motion,20,locations,development,additional,B,paired drop,1,1,17/21
+motion,20,locations,development,extended,A,extra extension,0,0,0
+motion,20,locations,development,extended,A,zero fraction,0,0,0
+motion,20,locations,development,extended,B,extra extension,0,0,0
+motion,20,locations,development,extended,B,zero fraction,0,0,0
+motion,20,locations,development,original,A,clean,0,0,0
+motion,20,locations,development,original,A,plausible count edit,1,1,5/9
+motion,20,locations,development,original,A,plausible speed edit,1,1,5/9
+motion,20,locations,development,original,A,reverse components,0,0,0
+motion,20,locations,development,original,A,reverse entries,0,0,0
+motion,20,locations,development,original,B,clean,0,0,0
+motion,20,locations,development,original,B,plausible count edit,1,1,5/9
+motion,20,locations,development,original,B,plausible speed edit,1,1,5/9
+motion,20,locations,development,original,B,reverse components,0,0,0
+motion,20,locations,development,original,B,reverse entries,0,0,0
+motion,20,locations,challenge,projection,A,unknown,1,0,5/9
+motion,20,locations,challenge,projection,B,recurring,0,0,0
+motion,20,locations,challenge,wire,A,reordered,0,0,0
+motion,20,locations,challenge,wire,A,swap,1,1,17/21
+motion,21,locations,development,additional,A,+14:00,0,0,0
+motion,21,locations,development,additional,A,paired drop,1,1,5/6
+motion,21,locations,development,additional,B,+14:00,0,0,0
+motion,21,locations,development,additional,B,paired drop,1,1,5/6
+motion,21,locations,development,extended,A,extra extension,0,0,0
+motion,21,locations,development,extended,A,zero fraction,0,0,0
+motion,21,locations,development,extended,B,extra extension,0,0,0
+motion,21,locations,development,extended,B,zero fraction,0,0,0
+motion,21,locations,development,original,A,clean,0,0,0
+motion,21,locations,development,original,A,plausible count edit,1,1,7/12
+motion,21,locations,development,original,A,plausible speed edit,1,1,7/12
+motion,21,locations,development,original,A,reverse components,0,0,0
+motion,21,locations,development,original,A,reverse entries,0,0,0
+motion,21,locations,development,original,B,clean,0,0,0
+motion,21,locations,development,original,B,plausible count edit,1,1,7/12
+motion,21,locations,development,original,B,plausible speed edit,1,1,7/12
+motion,21,locations,development,original,B,reverse components,0,0,0
+motion,21,locations,development,original,B,reverse entries,0,0,0
+motion,21,locations,challenge,projection,A,unknown,1,0,7/12
+motion,21,locations,challenge,projection,B,recurring,0,0,0
+motion,21,locations,challenge,wire,A,reordered,0,0,0
+motion,21,locations,challenge,wire,A,swap,1,1,5/6
+motion,22,locations,development,additional,A,+14:00,0,0,0
+motion,22,locations,development,additional,A,paired drop,1,1,77/90
+motion,22,locations,development,additional,B,+14:00,0,0,0
+motion,22,locations,development,additional,B,paired drop,1,1,77/90
+motion,22,locations,development,extended,A,extra extension,0,0,0
+motion,22,locations,development,extended,A,zero fraction,0,0,0
+motion,22,locations,development,extended,B,extra extension,0,0,0
+motion,22,locations,development,extended,B,zero fraction,0,0,0
+motion,22,locations,development,original,A,clean,0,0,0
+motion,22,locations,development,original,A,plausible count edit,1,1,11/18
+motion,22,locations,development,original,A,plausible speed edit,1,1,11/18
+motion,22,locations,development,original,A,reverse components,0,0,0
+motion,22,locations,development,original,A,reverse entries,0,0,0
+motion,22,locations,development,original,B,clean,0,0,0
+motion,22,locations,development,original,B,plausible count edit,1,1,11/18
+motion,22,locations,development,original,B,plausible speed edit,1,1,11/18
+motion,22,locations,development,original,B,reverse components,0,0,0
+motion,22,locations,development,original,B,reverse entries,0,0,0
+motion,22,locations,challenge,projection,A,unknown,1,0,11/18
+motion,22,locations,challenge,projection,B,recurring,0,0,0
+motion,22,locations,challenge,wire,A,reordered,0,0,0
+motion,22,locations,challenge,wire,A,swap,1,1,77/90
+motion,23,locations,development,additional,A,+14:00,0,0,0
+motion,23,locations,development,additional,A,paired drop,1,1,92/105
+motion,23,locations,development,additional,B,+14:00,0,0,0
+motion,23,locations,development,additional,B,paired drop,1,1,92/105
+motion,23,locations,development,extended,A,extra extension,0,0,0
+motion,23,locations,development,extended,A,zero fraction,0,0,0
+motion,23,locations,development,extended,B,extra extension,0,0,0
+motion,23,locations,development,extended,B,zero fraction,0,0,0
+motion,23,locations,development,original,A,clean,0,0,0
+motion,23,locations,development,original,A,plausible count edit,1,1,23/36
+motion,23,locations,development,original,A,plausible speed edit,1,1,23/36
+motion,23,locations,development,original,A,reverse components,0,0,0
+motion,23,locations,development,original,A,reverse entries,0,0,0
+motion,23,locations,development,original,B,clean,0,0,0
+motion,23,locations,development,original,B,plausible count edit,1,1,23/36
+motion,23,locations,development,original,B,plausible speed edit,1,1,23/36
+motion,23,locations,development,original,B,reverse components,0,0,0
+motion,23,locations,development,original,B,reverse entries,0,0,0
+motion,23,locations,challenge,projection,A,unknown,1,0,23/36
+motion,23,locations,challenge,projection,B,recurring,0,0,0
+motion,23,locations,challenge,wire,A,reordered,0,0,0
+motion,23,locations,challenge,wire,A,swap,1,1,92/105
+motion,24,locations,development,additional,A,+14:00,0,0,0
+motion,24,locations,development,additional,A,paired drop,1,1,94/105
+motion,24,locations,development,additional,B,+14:00,0,0,0
+motion,24,locations,development,additional,B,paired drop,1,1,94/105
+motion,24,locations,development,extended,A,extra extension,0,0,0
+motion,24,locations,development,extended,A,zero fraction,0,0,0
+motion,24,locations,development,extended,B,extra extension,0,0,0
+motion,24,locations,development,extended,B,zero fraction,0,0,0
+motion,24,locations,development,original,A,clean,0,0,0
+motion,24,locations,development,original,A,plausible count edit,1,1,2/3
+motion,24,locations,development,original,A,plausible speed edit,1,1,2/3
+motion,24,locations,development,original,A,reverse components,0,0,0
+motion,24,locations,development,original,A,reverse entries,0,0,0
+motion,24,locations,development,original,B,clean,0,0,0
+motion,24,locations,development,original,B,plausible count edit,1,1,2/3
+motion,24,locations,development,original,B,plausible speed edit,1,1,2/3
+motion,24,locations,development,original,B,reverse components,0,0,0
+motion,24,locations,development,original,B,reverse entries,0,0,0
+motion,24,locations,challenge,projection,A,unknown,1,0,2/3
+motion,24,locations,challenge,projection,B,recurring,0,0,0
+motion,24,locations,challenge,wire,A,reordered,0,0,0
+motion,24,locations,challenge,wire,A,swap,1,1,94/105
+motion,25,locations,development,additional,A,+14:00,0,0,0
+motion,25,locations,development,additional,A,paired drop,1,1,115/126
+motion,25,locations,development,additional,B,+14:00,0,0,0
+motion,25,locations,development,additional,B,paired drop,1,1,115/126
+motion,25,locations,development,extended,A,extra extension,0,0,0
+motion,25,locations,development,extended,A,zero fraction,0,0,0
+motion,25,locations,development,extended,B,extra extension,0,0,0
+motion,25,locations,development,extended,B,zero fraction,0,0,0
+motion,25,locations,development,original,A,clean,0,0,0
+motion,25,locations,development,original,A,plausible count edit,1,1,25/36
+motion,25,locations,development,original,A,plausible speed edit,1,1,25/36
+motion,25,locations,development,original,A,reverse components,0,0,0
+motion,25,locations,development,original,A,reverse entries,0,0,0
+motion,25,locations,development,original,B,clean,0,0,0
+motion,25,locations,development,original,B,plausible count edit,1,1,25/36
+motion,25,locations,development,original,B,plausible speed edit,1,1,25/36
+motion,25,locations,development,original,B,reverse components,0,0,0
+motion,25,locations,development,original,B,reverse entries,0,0,0
+motion,25,locations,challenge,projection,A,unknown,1,0,25/36
+motion,25,locations,challenge,projection,B,recurring,0,0,0
+motion,25,locations,challenge,wire,A,reordered,0,0,0
+motion,25,locations,challenge,wire,A,swap,1,1,115/126
+motion,26,locations,development,additional,A,+14:00,0,0,0
+motion,26,locations,development,additional,A,paired drop,1,1,13/14
+motion,26,locations,development,additional,B,+14:00,0,0,0
+motion,26,locations,development,additional,B,paired drop,1,1,13/14
+motion,26,locations,development,extended,A,extra extension,0,0,0
+motion,26,locations,development,extended,A,zero fraction,0,0,0
+motion,26,locations,development,extended,B,extra extension,0,0,0
+motion,26,locations,development,extended,B,zero fraction,0,0,0
+motion,26,locations,development,original,A,clean,0,0,0
+motion,26,locations,development,original,A,plausible count edit,1,1,13/18
+motion,26,locations,development,original,A,plausible speed edit,1,1,13/18
+motion,26,locations,development,original,A,reverse components,0,0,0
+motion,26,locations,development,original,A,reverse entries,0,0,0
+motion,26,locations,development,original,B,clean,0,0,0
+motion,26,locations,development,original,B,plausible count edit,1,1,13/18
+motion,26,locations,development,original,B,plausible speed edit,1,1,13/18
+motion,26,locations,development,original,B,reverse components,0,0,0
+motion,26,locations,development,original,B,reverse entries,0,0,0
+motion,26,locations,challenge,projection,A,unknown,1,0,13/18
+motion,26,locations,challenge,projection,B,recurring,0,0,0
+motion,26,locations,challenge,wire,A,reordered,0,0,0
+motion,26,locations,challenge,wire,A,swap,1,1,13/14
+motion,27,locations,development,additional,A,+14:00,0,0,0
+motion,27,locations,development,additional,A,paired drop,1,1,33/35
+motion,27,locations,development,additional,B,+14:00,0,0,0
+motion,27,locations,development,additional,B,paired drop,1,1,33/35
+motion,27,locations,development,extended,A,extra extension,0,0,0
+motion,27,locations,development,extended,A,zero fraction,0,0,0
+motion,27,locations,development,extended,B,extra extension,0,0,0
+motion,27,locations,development,extended,B,zero fraction,0,0,0
+motion,27,locations,development,original,A,clean,0,0,0
+motion,27,locations,development,original,A,plausible count edit,1,1,3/4
+motion,27,locations,development,original,A,plausible speed edit,1,1,3/4
+motion,27,locations,development,original,A,reverse components,0,0,0
+motion,27,locations,development,original,A,reverse entries,0,0,0
+motion,27,locations,development,original,B,clean,0,0,0
+motion,27,locations,development,original,B,plausible count edit,1,1,3/4
+motion,27,locations,development,original,B,plausible speed edit,1,1,3/4
+motion,27,locations,development,original,B,reverse components,0,0,0
+motion,27,locations,development,original,B,reverse entries,0,0,0
+motion,27,locations,challenge,projection,A,unknown,1,0,3/4
+motion,27,locations,challenge,projection,B,recurring,0,0,0
+motion,27,locations,challenge,wire,A,reordered,0,0,0
+motion,27,locations,challenge,wire,A,swap,1,1,33/35
+motion,28,locations,development,additional,A,+14:00,0,0,0
+motion,28,locations,development,additional,A,paired drop,1,1,43/45
+motion,28,locations,development,additional,B,+14:00,0,0,0
+motion,28,locations,development,additional,B,paired drop,1,1,43/45
+motion,28,locations,development,extended,A,extra extension,0,0,0
+motion,28,locations,development,extended,A,zero fraction,0,0,0
+motion,28,locations,development,extended,B,extra extension,0,0,0
+motion,28,locations,development,extended,B,zero fraction,0,0,0
+motion,28,locations,development,original,A,clean,0,0,0
+motion,28,locations,development,original,A,plausible count edit,1,1,7/9
+motion,28,locations,development,original,A,plausible speed edit,1,1,7/9
+motion,28,locations,development,original,A,reverse components,0,0,0
+motion,28,locations,development,original,A,reverse entries,0,0,0
+motion,28,locations,development,original,B,clean,0,0,0
+motion,28,locations,development,original,B,plausible count edit,1,1,7/9
+motion,28,locations,development,original,B,plausible speed edit,1,1,7/9
+motion,28,locations,development,original,B,reverse components,0,0,0
+motion,28,locations,development,original,B,reverse entries,0,0,0
+motion,28,locations,challenge,projection,A,unknown,1,0,7/9
+motion,28,locations,challenge,projection,B,recurring,0,0,0
+motion,28,locations,challenge,wire,A,reordered,0,0,0
+motion,28,locations,challenge,wire,A,swap,1,1,43/45
+motion,29,locations,development,additional,A,+14:00,0,0,0
+motion,29,locations,development,additional,A,paired drop,1,1,29/30
+motion,29,locations,development,additional,B,+14:00,0,0,0
+motion,29,locations,development,additional,B,paired drop,1,1,29/30
+motion,29,locations,development,extended,A,extra extension,0,0,0
+motion,29,locations,development,extended,A,zero fraction,0,0,0
+motion,29,locations,development,extended,B,extra extension,0,0,0
+motion,29,locations,development,extended,B,zero fraction,0,0,0
+motion,29,locations,development,original,A,clean,0,0,0
+motion,29,locations,development,original,A,plausible count edit,1,1,29/36
+motion,29,locations,development,original,A,plausible speed edit,1,1,29/36
+motion,29,locations,development,original,A,reverse components,0,0,0
+motion,29,locations,development,original,A,reverse entries,0,0,0
+motion,29,locations,development,original,B,clean,0,0,0
+motion,29,locations,development,original,B,plausible count edit,1,1,29/36
+motion,29,locations,development,original,B,plausible speed edit,1,1,29/36
+motion,29,locations,development,original,B,reverse components,0,0,0
+motion,29,locations,development,original,B,reverse entries,0,0,0
+motion,29,locations,challenge,projection,A,unknown,1,0,29/36
+motion,29,locations,challenge,projection,B,recurring,0,0,0
+motion,29,locations,challenge,wire,A,reordered,0,0,0
+motion,29,locations,challenge,wire,A,swap,1,1,29/30
+motion,30,locations,development,additional,A,+14:00,0,0,0
+motion,30,locations,development,additional,A,paired drop,1,1,41/42
+motion,30,locations,development,additional,B,+14:00,0,0,0
+motion,30,locations,development,additional,B,paired drop,1,1,41/42
+motion,30,locations,development,extended,A,extra extension,0,0,0
+motion,30,locations,development,extended,A,zero fraction,0,0,0
+motion,30,locations,development,extended,B,extra extension,0,0,0
+motion,30,locations,development,extended,B,zero fraction,0,0,0
+motion,30,locations,development,original,A,clean,0,0,0
+motion,30,locations,development,original,A,plausible count edit,1,1,5/6
+motion,30,locations,development,original,A,plausible speed edit,1,1,5/6
+motion,30,locations,development,original,A,reverse components,0,0,0
+motion,30,locations,development,original,A,reverse entries,0,0,0
+motion,30,locations,development,original,B,clean,0,0,0
+motion,30,locations,development,original,B,plausible count edit,1,1,5/6
+motion,30,locations,development,original,B,plausible speed edit,1,1,5/6
+motion,30,locations,development,original,B,reverse components,0,0,0
+motion,30,locations,development,original,B,reverse entries,0,0,0
+motion,30,locations,challenge,projection,A,unknown,1,0,5/6
+motion,30,locations,challenge,projection,B,recurring,0,0,0
+motion,30,locations,challenge,wire,A,reordered,0,0,0
+motion,30,locations,challenge,wire,A,swap,1,1,41/42
+motion,31,locations,development,additional,A,+14:00,0,0,0
+motion,31,locations,development,additional,A,paired drop,1,1,62/63
+motion,31,locations,development,additional,B,+14:00,0,0,0
+motion,31,locations,development,additional,B,paired drop,1,1,62/63
+motion,31,locations,development,extended,A,extra extension,0,0,0
+motion,31,locations,development,extended,A,zero fraction,0,0,0
+motion,31,locations,development,extended,B,extra extension,0,0,0
+motion,31,locations,development,extended,B,zero fraction,0,0,0
+motion,31,locations,development,original,A,clean,0,0,0
+motion,31,locations,development,original,A,plausible count edit,1,1,31/36
+motion,31,locations,development,original,A,plausible speed edit,1,1,31/36
+motion,31,locations,development,original,A,reverse components,0,0,0
+motion,31,locations,development,original,A,reverse entries,0,0,0
+motion,31,locations,development,original,B,clean,0,0,0
+motion,31,locations,development,original,B,plausible count edit,1,1,31/36
+motion,31,locations,development,original,B,plausible speed edit,1,1,31/36
+motion,31,locations,development,original,B,reverse components,0,0,0
+motion,31,locations,development,original,B,reverse entries,0,0,0
+motion,31,locations,challenge,projection,A,unknown,1,0,31/36
+motion,31,locations,challenge,projection,B,recurring,0,0,0
+motion,31,locations,challenge,wire,A,reordered,0,0,0
+motion,31,locations,challenge,wire,A,swap,1,1,62/63
+motion,32,locations,development,additional,A,+14:00,0,0,0
+motion,32,locations,development,additional,A,paired drop,1,1,104/105
+motion,32,locations,development,additional,B,+14:00,0,0,0
+motion,32,locations,development,additional,B,paired drop,1,1,104/105
+motion,32,locations,development,extended,A,extra extension,0,0,0
+motion,32,locations,development,extended,A,zero fraction,0,0,0
+motion,32,locations,development,extended,B,extra extension,0,0,0
+motion,32,locations,development,extended,B,zero fraction,0,0,0
+motion,32,locations,development,original,A,clean,0,0,0
+motion,32,locations,development,original,A,plausible count edit,1,1,8/9
+motion,32,locations,development,original,A,plausible speed edit,1,1,8/9
+motion,32,locations,development,original,A,reverse components,0,0,0
+motion,32,locations,development,original,A,reverse entries,0,0,0
+motion,32,locations,development,original,B,clean,0,0,0
+motion,32,locations,development,original,B,plausible count edit,1,1,8/9
+motion,32,locations,development,original,B,plausible speed edit,1,1,8/9
+motion,32,locations,development,original,B,reverse components,0,0,0
+motion,32,locations,development,original,B,reverse entries,0,0,0
+motion,32,locations,challenge,projection,A,unknown,1,0,8/9
+motion,32,locations,challenge,projection,B,recurring,0,0,0
+motion,32,locations,challenge,wire,A,reordered,0,0,0
+motion,32,locations,challenge,wire,A,swap,1,1,104/105
+motion,33,locations,development,additional,A,+14:00,0,0,0
+motion,33,locations,development,additional,A,paired drop,1,1,209/210
+motion,33,locations,development,additional,B,+14:00,0,0,0
+motion,33,locations,development,additional,B,paired drop,1,1,209/210
+motion,33,locations,development,extended,A,extra extension,0,0,0
+motion,33,locations,development,extended,A,zero fraction,0,0,0
+motion,33,locations,development,extended,B,extra extension,0,0,0
+motion,33,locations,development,extended,B,zero fraction,0,0,0
+motion,33,locations,development,original,A,clean,0,0,0
+motion,33,locations,development,original,A,plausible count edit,1,1,11/12
+motion,33,locations,development,original,A,plausible speed edit,1,1,11/12
+motion,33,locations,development,original,A,reverse components,0,0,0
+motion,33,locations,development,original,A,reverse entries,0,0,0
+motion,33,locations,development,original,B,clean,0,0,0
+motion,33,locations,development,original,B,plausible count edit,1,1,11/12
+motion,33,locations,development,original,B,plausible speed edit,1,1,11/12
+motion,33,locations,development,original,B,reverse components,0,0,0
+motion,33,locations,development,original,B,reverse entries,0,0,0
+motion,33,locations,challenge,projection,A,unknown,1,0,11/12
+motion,33,locations,challenge,projection,B,recurring,0,0,0
+motion,33,locations,challenge,wire,A,reordered,0,0,0
+motion,33,locations,challenge,wire,A,swap,1,1,209/210
+motion,34,locations,development,additional,A,+14:00,0,0,0
+motion,34,locations,development,additional,A,paired drop,1,1,629/630
+motion,34,locations,development,additional,B,+14:00,0,0,0
+motion,34,locations,development,additional,B,paired drop,1,1,629/630
+motion,34,locations,development,extended,A,extra extension,0,0,0
+motion,34,locations,development,extended,A,zero fraction,0,0,0
+motion,34,locations,development,extended,B,extra extension,0,0,0
+motion,34,locations,development,extended,B,zero fraction,0,0,0
+motion,34,locations,development,original,A,clean,0,0,0
+motion,34,locations,development,original,A,plausible count edit,1,1,17/18
+motion,34,locations,development,original,A,plausible speed edit,1,1,17/18
+motion,34,locations,development,original,A,reverse components,0,0,0
+motion,34,locations,development,original,A,reverse entries,0,0,0
+motion,34,locations,development,original,B,clean,0,0,0
+motion,34,locations,development,original,B,plausible count edit,1,1,17/18
+motion,34,locations,development,original,B,plausible speed edit,1,1,17/18
+motion,34,locations,development,original,B,reverse components,0,0,0
+motion,34,locations,development,original,B,reverse entries,0,0,0
+motion,34,locations,challenge,projection,A,unknown,1,0,17/18
+motion,34,locations,challenge,projection,B,recurring,0,0,0
+motion,34,locations,challenge,wire,A,reordered,0,0,0
+motion,34,locations,challenge,wire,A,swap,1,1,629/630
+motion,35,locations,development,additional,A,+14:00,0,0,0
+motion,35,locations,development,additional,A,paired drop,1,1,1
+motion,35,locations,development,additional,B,+14:00,0,0,0
+motion,35,locations,development,additional,B,paired drop,1,1,1
+motion,35,locations,development,extended,A,extra extension,0,0,0
+motion,35,locations,development,extended,A,zero fraction,0,0,0
+motion,35,locations,development,extended,B,extra extension,0,0,0
+motion,35,locations,development,extended,B,zero fraction,0,0,0
+motion,35,locations,development,original,A,clean,0,0,0
+motion,35,locations,development,original,A,plausible count edit,1,1,35/36
+motion,35,locations,development,original,A,plausible speed edit,1,1,35/36
+motion,35,locations,development,original,A,reverse components,0,0,0
+motion,35,locations,development,original,A,reverse entries,0,0,0
+motion,35,locations,development,original,B,clean,0,0,0
+motion,35,locations,development,original,B,plausible count edit,1,1,35/36
+motion,35,locations,development,original,B,plausible speed edit,1,1,35/36
+motion,35,locations,development,original,B,reverse components,0,0,0
+motion,35,locations,development,original,B,reverse entries,0,0,0
+motion,35,locations,challenge,projection,A,unknown,1,0,35/36
+motion,35,locations,challenge,projection,B,recurring,0,0,0
+motion,35,locations,challenge,wire,A,reordered,0,0,0
+motion,35,locations,challenge,wire,A,swap,1,1,1
+motion,36,locations,development,additional,A,+14:00,0,0,0
+motion,36,locations,development,additional,A,paired drop,1,1,1
+motion,36,locations,development,additional,B,+14:00,0,0,0
+motion,36,locations,development,additional,B,paired drop,1,1,1
+motion,36,locations,development,extended,A,extra extension,0,0,0
+motion,36,locations,development,extended,A,zero fraction,0,0,0
+motion,36,locations,development,extended,B,extra extension,0,0,0
+motion,36,locations,development,extended,B,zero fraction,0,0,0
+motion,36,locations,development,original,A,clean,0,0,0
+motion,36,locations,development,original,A,plausible count edit,1,1,1
+motion,36,locations,development,original,A,plausible speed edit,1,1,1
+motion,36,locations,development,original,A,reverse components,0,0,0
+motion,36,locations,development,original,A,reverse entries,0,0,0
+motion,36,locations,development,original,B,clean,0,0,0
+motion,36,locations,development,original,B,plausible count edit,1,1,1
+motion,36,locations,development,original,B,plausible speed edit,1,1,1
+motion,36,locations,development,original,B,reverse components,0,0,0
+motion,36,locations,development,original,B,reverse entries,0,0,0
+motion,36,locations,challenge,projection,A,unknown,1,0,1
+motion,36,locations,challenge,projection,B,recurring,0,0,0
+motion,36,locations,challenge,wire,A,reordered,0,0,0
+motion,36,locations,challenge,wire,A,swap,1,1,1
+motion,0,names,development,additional,A,+14:00,0,0,0
+motion,0,names,development,additional,A,paired drop,1,0,0
+motion,0,names,development,additional,B,+14:00,0,0,0
+motion,0,names,development,additional,B,paired drop,1,0,0
+motion,0,names,development,extended,A,extra extension,0,0,0
+motion,0,names,development,extended,A,zero fraction,0,0,0
+motion,0,names,development,extended,B,extra extension,0,0,0
+motion,0,names,development,extended,B,zero fraction,0,0,0
+motion,0,names,development,original,A,clean,0,0,0
+motion,0,names,development,original,A,plausible count edit,1,0,0
+motion,0,names,development,original,A,plausible speed edit,1,0,0
+motion,0,names,development,original,A,reverse components,0,0,0
+motion,0,names,development,original,A,reverse entries,0,0,0
+motion,0,names,development,original,B,clean,0,0,0
+motion,0,names,development,original,B,plausible count edit,1,0,0
+motion,0,names,development,original,B,plausible speed edit,1,0,0
+motion,0,names,development,original,B,reverse components,0,0,0
+motion,0,names,development,original,B,reverse entries,0,0,0
+motion,0,names,challenge,projection,A,unknown,1,0,0
+motion,0,names,challenge,projection,B,recurring,0,0,0
+motion,0,names,challenge,wire,A,reordered,0,0,0
+motion,0,names,challenge,wire,A,swap,1,0,0
+motion,1,names,development,additional,A,+14:00,0,0,0
+motion,1,names,development,additional,A,paired drop,1,0,1/18
+motion,1,names,development,additional,B,+14:00,0,0,0
+motion,1,names,development,additional,B,paired drop,1,0,1/18
+motion,1,names,development,extended,A,extra extension,0,0,0
+motion,1,names,development,extended,A,zero fraction,0,0,0
+motion,1,names,development,extended,B,extra extension,0,0,0
+motion,1,names,development,extended,B,zero fraction,0,0,0
+motion,1,names,development,original,A,clean,0,0,0
+motion,1,names,development,original,A,plausible count edit,1,0,1/36
+motion,1,names,development,original,A,plausible speed edit,1,0,1/36
+motion,1,names,development,original,A,reverse components,0,0,0
+motion,1,names,development,original,A,reverse entries,0,0,0
+motion,1,names,development,original,B,clean,0,0,0
+motion,1,names,development,original,B,plausible count edit,1,0,1/36
+motion,1,names,development,original,B,plausible speed edit,1,0,1/36
+motion,1,names,development,original,B,reverse components,0,0,0
+motion,1,names,development,original,B,reverse entries,0,0,0
+motion,1,names,challenge,projection,A,unknown,1,0,1/36
+motion,1,names,challenge,projection,B,recurring,0,0,0
+motion,1,names,challenge,wire,A,reordered,0,0,0
+motion,1,names,challenge,wire,A,swap,1,0,1/18
+motion,2,names,development,additional,A,+14:00,0,0,0
+motion,2,names,development,additional,A,paired drop,1,0,23/210
+motion,2,names,development,additional,B,+14:00,0,0,0
+motion,2,names,development,additional,B,paired drop,1,0,23/210
+motion,2,names,development,extended,A,extra extension,0,0,0
+motion,2,names,development,extended,A,zero fraction,0,0,0
+motion,2,names,development,extended,B,extra extension,0,0,0
+motion,2,names,development,extended,B,zero fraction,0,0,0
+motion,2,names,development,original,A,clean,0,0,0
+motion,2,names,development,original,A,plausible count edit,1,0,1/18
+motion,2,names,development,original,A,plausible speed edit,1,0,1/18
+motion,2,names,development,original,A,reverse components,0,0,0
+motion,2,names,development,original,A,reverse entries,0,0,0
+motion,2,names,development,original,B,clean,0,0,0
+motion,2,names,development,original,B,plausible count edit,1,0,1/18
+motion,2,names,development,original,B,plausible speed edit,1,0,1/18
+motion,2,names,development,original,B,reverse components,0,0,0
+motion,2,names,development,original,B,reverse entries,0,0,0
+motion,2,names,challenge,projection,A,unknown,1,0,1/18
+motion,2,names,challenge,projection,B,recurring,0,0,0
+motion,2,names,challenge,wire,A,reordered,0,0,0
+motion,2,names,challenge,wire,A,swap,1,0,23/210
+motion,3,names,development,additional,A,+14:00,0,0,0
+motion,3,names,development,additional,A,paired drop,1,0,17/105
+motion,3,names,development,additional,B,+14:00,0,0,0
+motion,3,names,development,additional,B,paired drop,1,0,17/105
+motion,3,names,development,extended,A,extra extension,0,0,0
+motion,3,names,development,extended,A,zero fraction,0,0,0
+motion,3,names,development,extended,B,extra extension,0,0,0
+motion,3,names,development,extended,B,zero fraction,0,0,0
+motion,3,names,development,original,A,clean,0,0,0
+motion,3,names,development,original,A,plausible count edit,1,0,1/12
+motion,3,names,development,original,A,plausible speed edit,1,0,1/12
+motion,3,names,development,original,A,reverse components,0,0,0
+motion,3,names,development,original,A,reverse entries,0,0,0
+motion,3,names,development,original,B,clean,0,0,0
+motion,3,names,development,original,B,plausible count edit,1,0,1/12
+motion,3,names,development,original,B,plausible speed edit,1,0,1/12
+motion,3,names,development,original,B,reverse components,0,0,0
+motion,3,names,development,original,B,reverse entries,0,0,0
+motion,3,names,challenge,projection,A,unknown,1,0,1/12
+motion,3,names,challenge,projection,B,recurring,0,0,0
+motion,3,names,challenge,wire,A,reordered,0,0,0
+motion,3,names,challenge,wire,A,swap,1,0,17/105
+motion,4,names,development,additional,A,+14:00,0,0,0
+motion,4,names,development,additional,A,paired drop,1,0,67/315
+motion,4,names,development,additional,B,+14:00,0,0,0
+motion,4,names,development,additional,B,paired drop,1,0,67/315
+motion,4,names,development,extended,A,extra extension,0,0,0
+motion,4,names,development,extended,A,zero fraction,0,0,0
+motion,4,names,development,extended,B,extra extension,0,0,0
+motion,4,names,development,extended,B,zero fraction,0,0,0
+motion,4,names,development,original,A,clean,0,0,0
+motion,4,names,development,original,A,plausible count edit,1,0,1/9
+motion,4,names,development,original,A,plausible speed edit,1,0,1/9
+motion,4,names,development,original,A,reverse components,0,0,0
+motion,4,names,development,original,A,reverse entries,0,0,0
+motion,4,names,development,original,B,clean,0,0,0
+motion,4,names,development,original,B,plausible count edit,1,0,1/9
+motion,4,names,development,original,B,plausible speed edit,1,0,1/9
+motion,4,names,development,original,B,reverse components,0,0,0
+motion,4,names,development,original,B,reverse entries,0,0,0
+motion,4,names,challenge,projection,A,unknown,1,0,1/9
+motion,4,names,challenge,projection,B,recurring,0,0,0
+motion,4,names,challenge,wire,A,reordered,0,0,0
+motion,4,names,challenge,wire,A,swap,1,0,67/315
+motion,5,names,development,additional,A,+14:00,0,0,0
+motion,5,names,development,additional,A,paired drop,1,0,11/42
+motion,5,names,development,additional,B,+14:00,0,0,0
+motion,5,names,development,additional,B,paired drop,1,0,11/42
+motion,5,names,development,extended,A,extra extension,0,0,0
+motion,5,names,development,extended,A,zero fraction,0,0,0
+motion,5,names,development,extended,B,extra extension,0,0,0
+motion,5,names,development,extended,B,zero fraction,0,0,0
+motion,5,names,development,original,A,clean,0,0,0
+motion,5,names,development,original,A,plausible count edit,1,0,5/36
+motion,5,names,development,original,A,plausible speed edit,1,0,5/36
+motion,5,names,development,original,A,reverse components,0,0,0
+motion,5,names,development,original,A,reverse entries,0,0,0
+motion,5,names,development,original,B,clean,0,0,0
+motion,5,names,development,original,B,plausible count edit,1,0,5/36
+motion,5,names,development,original,B,plausible speed edit,1,0,5/36
+motion,5,names,development,original,B,reverse components,0,0,0
+motion,5,names,development,original,B,reverse entries,0,0,0
+motion,5,names,challenge,projection,A,unknown,1,0,5/36
+motion,5,names,challenge,projection,B,recurring,0,0,0
+motion,5,names,challenge,wire,A,reordered,0,0,0
+motion,5,names,challenge,wire,A,swap,1,0,11/42
+motion,6,names,development,additional,A,+14:00,0,0,0
+motion,6,names,development,additional,A,paired drop,1,0,13/42
+motion,6,names,development,additional,B,+14:00,0,0,0
+motion,6,names,development,additional,B,paired drop,1,0,13/42
+motion,6,names,development,extended,A,extra extension,0,0,0
+motion,6,names,development,extended,A,zero fraction,0,0,0
+motion,6,names,development,extended,B,extra extension,0,0,0
+motion,6,names,development,extended,B,zero fraction,0,0,0
+motion,6,names,development,original,A,clean,0,0,0
+motion,6,names,development,original,A,plausible count edit,1,0,1/6
+motion,6,names,development,original,A,plausible speed edit,1,0,1/6
+motion,6,names,development,original,A,reverse components,0,0,0
+motion,6,names,development,original,A,reverse entries,0,0,0
+motion,6,names,development,original,B,clean,0,0,0
+motion,6,names,development,original,B,plausible count edit,1,0,1/6
+motion,6,names,development,original,B,plausible speed edit,1,0,1/6
+motion,6,names,development,original,B,reverse components,0,0,0
+motion,6,names,development,original,B,reverse entries,0,0,0
+motion,6,names,challenge,projection,A,unknown,1,0,1/6
+motion,6,names,challenge,projection,B,recurring,0,0,0
+motion,6,names,challenge,wire,A,reordered,0,0,0
+motion,6,names,challenge,wire,A,swap,1,0,13/42
+motion,7,names,development,additional,A,+14:00,0,0,0
+motion,7,names,development,additional,A,paired drop,1,0,16/45
+motion,7,names,development,additional,B,+14:00,0,0,0
+motion,7,names,development,additional,B,paired drop,1,0,16/45
+motion,7,names,development,extended,A,extra extension,0,0,0
+motion,7,names,development,extended,A,zero fraction,0,0,0
+motion,7,names,development,extended,B,extra extension,0,0,0
+motion,7,names,development,extended,B,zero fraction,0,0,0
+motion,7,names,development,original,A,clean,0,0,0
+motion,7,names,development,original,A,plausible count edit,1,0,7/36
+motion,7,names,development,original,A,plausible speed edit,1,0,7/36
+motion,7,names,development,original,A,reverse components,0,0,0
+motion,7,names,development,original,A,reverse entries,0,0,0
+motion,7,names,development,original,B,clean,0,0,0
+motion,7,names,development,original,B,plausible count edit,1,0,7/36
+motion,7,names,development,original,B,plausible speed edit,1,0,7/36
+motion,7,names,development,original,B,reverse components,0,0,0
+motion,7,names,development,original,B,reverse entries,0,0,0
+motion,7,names,challenge,projection,A,unknown,1,0,7/36
+motion,7,names,challenge,projection,B,recurring,0,0,0
+motion,7,names,challenge,wire,A,reordered,0,0,0
+motion,7,names,challenge,wire,A,swap,1,0,16/45
+motion,8,names,development,additional,A,+14:00,0,0,0
+motion,8,names,development,additional,A,paired drop,1,0,2/5
+motion,8,names,development,additional,B,+14:00,0,0,0
+motion,8,names,development,additional,B,paired drop,1,0,2/5
+motion,8,names,development,extended,A,extra extension,0,0,0
+motion,8,names,development,extended,A,zero fraction,0,0,0
+motion,8,names,development,extended,B,extra extension,0,0,0
+motion,8,names,development,extended,B,zero fraction,0,0,0
+motion,8,names,development,original,A,clean,0,0,0
+motion,8,names,development,original,A,plausible count edit,1,0,2/9
+motion,8,names,development,original,A,plausible speed edit,1,0,2/9
+motion,8,names,development,original,A,reverse components,0,0,0
+motion,8,names,development,original,A,reverse entries,0,0,0
+motion,8,names,development,original,B,clean,0,0,0
+motion,8,names,development,original,B,plausible count edit,1,0,2/9
+motion,8,names,development,original,B,plausible speed edit,1,0,2/9
+motion,8,names,development,original,B,reverse components,0,0,0
+motion,8,names,development,original,B,reverse entries,0,0,0
+motion,8,names,challenge,projection,A,unknown,1,0,2/9
+motion,8,names,challenge,projection,B,recurring,0,0,0
+motion,8,names,challenge,wire,A,reordered,0,0,0
+motion,8,names,challenge,wire,A,swap,1,0,2/5
+motion,9,names,development,additional,A,+14:00,0,0,0
+motion,9,names,development,additional,A,paired drop,1,0,31/70
+motion,9,names,development,additional,B,+14:00,0,0,0
+motion,9,names,development,additional,B,paired drop,1,0,31/70
+motion,9,names,development,extended,A,extra extension,0,0,0
+motion,9,names,development,extended,A,zero fraction,0,0,0
+motion,9,names,development,extended,B,extra extension,0,0,0
+motion,9,names,development,extended,B,zero fraction,0,0,0
+motion,9,names,development,original,A,clean,0,0,0
+motion,9,names,development,original,A,plausible count edit,1,0,1/4
+motion,9,names,development,original,A,plausible speed edit,1,0,1/4
+motion,9,names,development,original,A,reverse components,0,0,0
+motion,9,names,development,original,A,reverse entries,0,0,0
+motion,9,names,development,original,B,clean,0,0,0
+motion,9,names,development,original,B,plausible count edit,1,0,1/4
+motion,9,names,development,original,B,plausible speed edit,1,0,1/4
+motion,9,names,development,original,B,reverse components,0,0,0
+motion,9,names,development,original,B,reverse entries,0,0,0
+motion,9,names,challenge,projection,A,unknown,1,0,1/4
+motion,9,names,challenge,projection,B,recurring,0,0,0
+motion,9,names,challenge,wire,A,reordered,0,0,0
+motion,9,names,challenge,wire,A,swap,1,0,31/70
+motion,10,names,development,additional,A,+14:00,0,0,0
+motion,10,names,development,additional,A,paired drop,1,0,61/126
+motion,10,names,development,additional,B,+14:00,0,0,0
+motion,10,names,development,additional,B,paired drop,1,0,61/126
+motion,10,names,development,extended,A,extra extension,0,0,0
+motion,10,names,development,extended,A,zero fraction,0,0,0
+motion,10,names,development,extended,B,extra extension,0,0,0
+motion,10,names,development,extended,B,zero fraction,0,0,0
+motion,10,names,development,original,A,clean,0,0,0
+motion,10,names,development,original,A,plausible count edit,1,0,5/18
+motion,10,names,development,original,A,plausible speed edit,1,0,5/18
+motion,10,names,development,original,A,reverse components,0,0,0
+motion,10,names,development,original,A,reverse entries,0,0,0
+motion,10,names,development,original,B,clean,0,0,0
+motion,10,names,development,original,B,plausible count edit,1,0,5/18
+motion,10,names,development,original,B,plausible speed edit,1,0,5/18
+motion,10,names,development,original,B,reverse components,0,0,0
+motion,10,names,development,original,B,reverse entries,0,0,0
+motion,10,names,challenge,projection,A,unknown,1,0,5/18
+motion,10,names,challenge,projection,B,recurring,0,0,0
+motion,10,names,challenge,wire,A,reordered,0,0,0
+motion,10,names,challenge,wire,A,swap,1,0,61/126
+motion,11,names,development,additional,A,+14:00,0,0,0
+motion,11,names,development,additional,A,paired drop,1,0,11/21
+motion,11,names,development,additional,B,+14:00,0,0,0
+motion,11,names,development,additional,B,paired drop,1,0,11/21
+motion,11,names,development,extended,A,extra extension,0,0,0
+motion,11,names,development,extended,A,zero fraction,0,0,0
+motion,11,names,development,extended,B,extra extension,0,0,0
+motion,11,names,development,extended,B,zero fraction,0,0,0
+motion,11,names,development,original,A,clean,0,0,0
+motion,11,names,development,original,A,plausible count edit,1,0,11/36
+motion,11,names,development,original,A,plausible speed edit,1,0,11/36
+motion,11,names,development,original,A,reverse components,0,0,0
+motion,11,names,development,original,A,reverse entries,0,0,0
+motion,11,names,development,original,B,clean,0,0,0
+motion,11,names,development,original,B,plausible count edit,1,0,11/36
+motion,11,names,development,original,B,plausible speed edit,1,0,11/36
+motion,11,names,development,original,B,reverse components,0,0,0
+motion,11,names,development,original,B,reverse entries,0,0,0
+motion,11,names,challenge,projection,A,unknown,1,0,11/36
+motion,11,names,challenge,projection,B,recurring,0,0,0
+motion,11,names,challenge,wire,A,reordered,0,0,0
+motion,11,names,challenge,wire,A,swap,1,0,11/21
+motion,12,names,development,additional,A,+14:00,0,0,0
+motion,12,names,development,additional,A,paired drop,1,1,59/105
+motion,12,names,development,additional,B,+14:00,0,0,0
+motion,12,names,development,additional,B,paired drop,1,1,59/105
+motion,12,names,development,extended,A,extra extension,0,0,0
+motion,12,names,development,extended,A,zero fraction,0,0,0
+motion,12,names,development,extended,B,extra extension,0,0,0
+motion,12,names,development,extended,B,zero fraction,0,0,0
+motion,12,names,development,original,A,clean,0,0,0
+motion,12,names,development,original,A,plausible count edit,1,1,1/3
+motion,12,names,development,original,A,plausible speed edit,1,0,1/3
+motion,12,names,development,original,A,reverse components,0,0,0
+motion,12,names,development,original,A,reverse entries,0,0,0
+motion,12,names,development,original,B,clean,0,0,0
+motion,12,names,development,original,B,plausible count edit,1,1,1/3
+motion,12,names,development,original,B,plausible speed edit,1,0,1/3
+motion,12,names,development,original,B,reverse components,0,0,0
+motion,12,names,development,original,B,reverse entries,0,0,0
+motion,12,names,challenge,projection,A,unknown,1,0,1/3
+motion,12,names,challenge,projection,B,recurring,0,0,0
+motion,12,names,challenge,wire,A,reordered,0,0,0
+motion,12,names,challenge,wire,A,swap,1,0,59/105
+motion,13,names,development,additional,A,+14:00,0,0,0
+motion,13,names,development,additional,A,paired drop,1,1,377/630
+motion,13,names,development,additional,B,+14:00,0,0,0
+motion,13,names,development,additional,B,paired drop,1,1,377/630
+motion,13,names,development,extended,A,extra extension,0,0,0
+motion,13,names,development,extended,A,zero fraction,0,0,0
+motion,13,names,development,extended,B,extra extension,0,0,0
+motion,13,names,development,extended,B,zero fraction,0,0,0
+motion,13,names,development,original,A,clean,0,0,0
+motion,13,names,development,original,A,plausible count edit,1,1,13/36
+motion,13,names,development,original,A,plausible speed edit,1,0,13/36
+motion,13,names,development,original,A,reverse components,0,0,0
+motion,13,names,development,original,A,reverse entries,0,0,0
+motion,13,names,development,original,B,clean,0,0,0
+motion,13,names,development,original,B,plausible count edit,1,1,13/36
+motion,13,names,development,original,B,plausible speed edit,1,0,13/36
+motion,13,names,development,original,B,reverse components,0,0,0
+motion,13,names,development,original,B,reverse entries,0,0,0
+motion,13,names,challenge,projection,A,unknown,1,0,13/36
+motion,13,names,challenge,projection,B,recurring,0,0,0
+motion,13,names,challenge,wire,A,reordered,0,0,0
+motion,13,names,challenge,wire,A,swap,1,0,377/630
+motion,14,names,development,additional,A,+14:00,0,0,0
+motion,14,names,development,additional,A,paired drop,1,1,19/30
+motion,14,names,development,additional,B,+14:00,0,0,0
+motion,14,names,development,additional,B,paired drop,1,1,19/30
+motion,14,names,development,extended,A,extra extension,0,0,0
+motion,14,names,development,extended,A,zero fraction,0,0,0
+motion,14,names,development,extended,B,extra extension,0,0,0
+motion,14,names,development,extended,B,zero fraction,0,0,0
+motion,14,names,development,original,A,clean,0,0,0
+motion,14,names,development,original,A,plausible count edit,1,1,7/18
+motion,14,names,development,original,A,plausible speed edit,1,0,7/18
+motion,14,names,development,original,A,reverse components,0,0,0
+motion,14,names,development,original,A,reverse entries,0,0,0
+motion,14,names,development,original,B,clean,0,0,0
+motion,14,names,development,original,B,plausible count edit,1,1,7/18
+motion,14,names,development,original,B,plausible speed edit,1,0,7/18
+motion,14,names,development,original,B,reverse components,0,0,0
+motion,14,names,development,original,B,reverse entries,0,0,0
+motion,14,names,challenge,projection,A,unknown,1,0,7/18
+motion,14,names,challenge,projection,B,recurring,0,0,0
+motion,14,names,challenge,wire,A,reordered,0,0,0
+motion,14,names,challenge,wire,A,swap,1,0,19/30
+motion,15,names,development,additional,A,+14:00,0,0,0
+motion,15,names,development,additional,A,paired drop,1,1,2/3
+motion,15,names,development,additional,B,+14:00,0,0,0
+motion,15,names,development,additional,B,paired drop,1,1,2/3
+motion,15,names,development,extended,A,extra extension,0,0,0
+motion,15,names,development,extended,A,zero fraction,0,0,0
+motion,15,names,development,extended,B,extra extension,0,0,0
+motion,15,names,development,extended,B,zero fraction,0,0,0
+motion,15,names,development,original,A,clean,0,0,0
+motion,15,names,development,original,A,plausible count edit,1,1,5/12
+motion,15,names,development,original,A,plausible speed edit,1,0,5/12
+motion,15,names,development,original,A,reverse components,0,0,0
+motion,15,names,development,original,A,reverse entries,0,0,0
+motion,15,names,development,original,B,clean,0,0,0
+motion,15,names,development,original,B,plausible count edit,1,1,5/12
+motion,15,names,development,original,B,plausible speed edit,1,0,5/12
+motion,15,names,development,original,B,reverse components,0,0,0
+motion,15,names,development,original,B,reverse entries,0,0,0
+motion,15,names,challenge,projection,A,unknown,1,0,5/12
+motion,15,names,challenge,projection,B,recurring,0,0,0
+motion,15,names,challenge,wire,A,reordered,0,0,0
+motion,15,names,challenge,wire,A,swap,1,0,2/3
+motion,16,names,development,additional,A,+14:00,0,0,0
+motion,16,names,development,additional,A,paired drop,1,1,44/63
+motion,16,names,development,additional,B,+14:00,0,0,0
+motion,16,names,development,additional,B,paired drop,1,1,44/63
+motion,16,names,development,extended,A,extra extension,0,0,0
+motion,16,names,development,extended,A,zero fraction,0,0,0
+motion,16,names,development,extended,B,extra extension,0,0,0
+motion,16,names,development,extended,B,zero fraction,0,0,0
+motion,16,names,development,original,A,clean,0,0,0
+motion,16,names,development,original,A,plausible count edit,1,1,4/9
+motion,16,names,development,original,A,plausible speed edit,1,0,4/9
+motion,16,names,development,original,A,reverse components,0,0,0
+motion,16,names,development,original,A,reverse entries,0,0,0
+motion,16,names,development,original,B,clean,0,0,0
+motion,16,names,development,original,B,plausible count edit,1,1,4/9
+motion,16,names,development,original,B,plausible speed edit,1,0,4/9
+motion,16,names,development,original,B,reverse components,0,0,0
+motion,16,names,development,original,B,reverse entries,0,0,0
+motion,16,names,challenge,projection,A,unknown,1,0,4/9
+motion,16,names,challenge,projection,B,recurring,0,0,0
+motion,16,names,challenge,wire,A,reordered,0,0,0
+motion,16,names,challenge,wire,A,swap,1,0,44/63
+motion,17,names,development,additional,A,+14:00,0,0,0
+motion,17,names,development,additional,A,paired drop,1,1,51/70
+motion,17,names,development,additional,B,+14:00,0,0,0
+motion,17,names,development,additional,B,paired drop,1,1,51/70
+motion,17,names,development,extended,A,extra extension,0,0,0
+motion,17,names,development,extended,A,zero fraction,0,0,0
+motion,17,names,development,extended,B,extra extension,0,0,0
+motion,17,names,development,extended,B,zero fraction,0,0,0
+motion,17,names,development,original,A,clean,0,0,0
+motion,17,names,development,original,A,plausible count edit,1,1,17/36
+motion,17,names,development,original,A,plausible speed edit,1,0,17/36
+motion,17,names,development,original,A,reverse components,0,0,0
+motion,17,names,development,original,A,reverse entries,0,0,0
+motion,17,names,development,original,B,clean,0,0,0
+motion,17,names,development,original,B,plausible count edit,1,1,17/36
+motion,17,names,development,original,B,plausible speed edit,1,0,17/36
+motion,17,names,development,original,B,reverse components,0,0,0
+motion,17,names,development,original,B,reverse entries,0,0,0
+motion,17,names,challenge,projection,A,unknown,1,0,17/36
+motion,17,names,challenge,projection,B,recurring,0,0,0
+motion,17,names,challenge,wire,A,reordered,0,0,0
+motion,17,names,challenge,wire,A,swap,1,0,51/70
+motion,18,names,development,additional,A,+14:00,0,0,0
+motion,18,names,development,additional,A,paired drop,1,1,53/70
+motion,18,names,development,additional,B,+14:00,0,0,0
+motion,18,names,development,additional,B,paired drop,1,1,53/70
+motion,18,names,development,extended,A,extra extension,0,0,0
+motion,18,names,development,extended,A,zero fraction,0,0,0
+motion,18,names,development,extended,B,extra extension,0,0,0
+motion,18,names,development,extended,B,zero fraction,0,0,0
+motion,18,names,development,original,A,clean,0,0,0
+motion,18,names,development,original,A,plausible count edit,1,1,1/2
+motion,18,names,development,original,A,plausible speed edit,1,0,1/2
+motion,18,names,development,original,A,reverse components,0,0,0
+motion,18,names,development,original,A,reverse entries,0,0,0
+motion,18,names,development,original,B,clean,0,0,0
+motion,18,names,development,original,B,plausible count edit,1,1,1/2
+motion,18,names,development,original,B,plausible speed edit,1,0,1/2
+motion,18,names,development,original,B,reverse components,0,0,0
+motion,18,names,development,original,B,reverse entries,0,0,0
+motion,18,names,challenge,projection,A,unknown,1,0,1/2
+motion,18,names,challenge,projection,B,recurring,0,0,0
+motion,18,names,challenge,wire,A,reordered,0,0,0
+motion,18,names,challenge,wire,A,swap,1,0,53/70
+motion,19,names,development,additional,A,+14:00,0,0,0
+motion,19,names,development,additional,A,paired drop,1,1,247/315
+motion,19,names,development,additional,B,+14:00,0,0,0
+motion,19,names,development,additional,B,paired drop,1,1,247/315
+motion,19,names,development,extended,A,extra extension,0,0,0
+motion,19,names,development,extended,A,zero fraction,0,0,0
+motion,19,names,development,extended,B,extra extension,0,0,0
+motion,19,names,development,extended,B,zero fraction,0,0,0
+motion,19,names,development,original,A,clean,0,0,0
+motion,19,names,development,original,A,plausible count edit,1,1,19/36
+motion,19,names,development,original,A,plausible speed edit,1,0,19/36
+motion,19,names,development,original,A,reverse components,0,0,0
+motion,19,names,development,original,A,reverse entries,0,0,0
+motion,19,names,development,original,B,clean,0,0,0
+motion,19,names,development,original,B,plausible count edit,1,1,19/36
+motion,19,names,development,original,B,plausible speed edit,1,0,19/36
+motion,19,names,development,original,B,reverse components,0,0,0
+motion,19,names,development,original,B,reverse entries,0,0,0
+motion,19,names,challenge,projection,A,unknown,1,0,19/36
+motion,19,names,challenge,projection,B,recurring,0,0,0
+motion,19,names,challenge,wire,A,reordered,0,0,0
+motion,19,names,challenge,wire,A,swap,1,0,247/315
+motion,20,names,development,additional,A,+14:00,0,0,0
+motion,20,names,development,additional,A,paired drop,1,1,17/21
+motion,20,names,development,additional,B,+14:00,0,0,0
+motion,20,names,development,additional,B,paired drop,1,1,17/21
+motion,20,names,development,extended,A,extra extension,0,0,0
+motion,20,names,development,extended,A,zero fraction,0,0,0
+motion,20,names,development,extended,B,extra extension,0,0,0
+motion,20,names,development,extended,B,zero fraction,0,0,0
+motion,20,names,development,original,A,clean,0,0,0
+motion,20,names,development,original,A,plausible count edit,1,1,5/9
+motion,20,names,development,original,A,plausible speed edit,1,0,5/9
+motion,20,names,development,original,A,reverse components,0,0,0
+motion,20,names,development,original,A,reverse entries,0,0,0
+motion,20,names,development,original,B,clean,0,0,0
+motion,20,names,development,original,B,plausible count edit,1,1,5/9
+motion,20,names,development,original,B,plausible speed edit,1,0,5/9
+motion,20,names,development,original,B,reverse components,0,0,0
+motion,20,names,development,original,B,reverse entries,0,0,0
+motion,20,names,challenge,projection,A,unknown,1,0,5/9
+motion,20,names,challenge,projection,B,recurring,0,0,0
+motion,20,names,challenge,wire,A,reordered,0,0,0
+motion,20,names,challenge,wire,A,swap,1,0,17/21
+motion,21,names,development,additional,A,+14:00,0,0,0
+motion,21,names,development,additional,A,paired drop,1,1,5/6
+motion,21,names,development,additional,B,+14:00,0,0,0
+motion,21,names,development,additional,B,paired drop,1,1,5/6
+motion,21,names,development,extended,A,extra extension,0,0,0
+motion,21,names,development,extended,A,zero fraction,0,0,0
+motion,21,names,development,extended,B,extra extension,0,0,0
+motion,21,names,development,extended,B,zero fraction,0,0,0
+motion,21,names,development,original,A,clean,0,0,0
+motion,21,names,development,original,A,plausible count edit,1,1,7/12
+motion,21,names,development,original,A,plausible speed edit,1,0,7/12
+motion,21,names,development,original,A,reverse components,0,0,0
+motion,21,names,development,original,A,reverse entries,0,0,0
+motion,21,names,development,original,B,clean,0,0,0
+motion,21,names,development,original,B,plausible count edit,1,1,7/12
+motion,21,names,development,original,B,plausible speed edit,1,0,7/12
+motion,21,names,development,original,B,reverse components,0,0,0
+motion,21,names,development,original,B,reverse entries,0,0,0
+motion,21,names,challenge,projection,A,unknown,1,0,7/12
+motion,21,names,challenge,projection,B,recurring,0,0,0
+motion,21,names,challenge,wire,A,reordered,0,0,0
+motion,21,names,challenge,wire,A,swap,1,0,5/6
+motion,22,names,development,additional,A,+14:00,0,0,0
+motion,22,names,development,additional,A,paired drop,1,1,77/90
+motion,22,names,development,additional,B,+14:00,0,0,0
+motion,22,names,development,additional,B,paired drop,1,1,77/90
+motion,22,names,development,extended,A,extra extension,0,0,0
+motion,22,names,development,extended,A,zero fraction,0,0,0
+motion,22,names,development,extended,B,extra extension,0,0,0
+motion,22,names,development,extended,B,zero fraction,0,0,0
+motion,22,names,development,original,A,clean,0,0,0
+motion,22,names,development,original,A,plausible count edit,1,1,11/18
+motion,22,names,development,original,A,plausible speed edit,1,0,11/18
+motion,22,names,development,original,A,reverse components,0,0,0
+motion,22,names,development,original,A,reverse entries,0,0,0
+motion,22,names,development,original,B,clean,0,0,0
+motion,22,names,development,original,B,plausible count edit,1,1,11/18
+motion,22,names,development,original,B,plausible speed edit,1,0,11/18
+motion,22,names,development,original,B,reverse components,0,0,0
+motion,22,names,development,original,B,reverse entries,0,0,0
+motion,22,names,challenge,projection,A,unknown,1,0,11/18
+motion,22,names,challenge,projection,B,recurring,0,0,0
+motion,22,names,challenge,wire,A,reordered,0,0,0
+motion,22,names,challenge,wire,A,swap,1,0,77/90
+motion,23,names,development,additional,A,+14:00,0,0,0
+motion,23,names,development,additional,A,paired drop,1,1,92/105
+motion,23,names,development,additional,B,+14:00,0,0,0
+motion,23,names,development,additional,B,paired drop,1,1,92/105
+motion,23,names,development,extended,A,extra extension,0,0,0
+motion,23,names,development,extended,A,zero fraction,0,0,0
+motion,23,names,development,extended,B,extra extension,0,0,0
+motion,23,names,development,extended,B,zero fraction,0,0,0
+motion,23,names,development,original,A,clean,0,0,0
+motion,23,names,development,original,A,plausible count edit,1,1,23/36
+motion,23,names,development,original,A,plausible speed edit,1,0,23/36
+motion,23,names,development,original,A,reverse components,0,0,0
+motion,23,names,development,original,A,reverse entries,0,0,0
+motion,23,names,development,original,B,clean,0,0,0
+motion,23,names,development,original,B,plausible count edit,1,1,23/36
+motion,23,names,development,original,B,plausible speed edit,1,0,23/36
+motion,23,names,development,original,B,reverse components,0,0,0
+motion,23,names,development,original,B,reverse entries,0,0,0
+motion,23,names,challenge,projection,A,unknown,1,0,23/36
+motion,23,names,challenge,projection,B,recurring,0,0,0
+motion,23,names,challenge,wire,A,reordered,0,0,0
+motion,23,names,challenge,wire,A,swap,1,0,92/105
+motion,24,names,development,additional,A,+14:00,0,0,0
+motion,24,names,development,additional,A,paired drop,1,1,94/105
+motion,24,names,development,additional,B,+14:00,0,0,0
+motion,24,names,development,additional,B,paired drop,1,1,94/105
+motion,24,names,development,extended,A,extra extension,0,0,0
+motion,24,names,development,extended,A,zero fraction,0,0,0
+motion,24,names,development,extended,B,extra extension,0,0,0
+motion,24,names,development,extended,B,zero fraction,0,0,0
+motion,24,names,development,original,A,clean,0,0,0
+motion,24,names,development,original,A,plausible count edit,1,1,2/3
+motion,24,names,development,original,A,plausible speed edit,1,1,2/3
+motion,24,names,development,original,A,reverse components,0,0,0
+motion,24,names,development,original,A,reverse entries,0,0,0
+motion,24,names,development,original,B,clean,0,0,0
+motion,24,names,development,original,B,plausible count edit,1,1,2/3
+motion,24,names,development,original,B,plausible speed edit,1,1,2/3
+motion,24,names,development,original,B,reverse components,0,0,0
+motion,24,names,development,original,B,reverse entries,0,0,0
+motion,24,names,challenge,projection,A,unknown,1,1,2/3
+motion,24,names,challenge,projection,B,recurring,0,0,0
+motion,24,names,challenge,wire,A,reordered,0,0,0
+motion,24,names,challenge,wire,A,swap,1,1,94/105
+motion,25,names,development,additional,A,+14:00,0,0,0
+motion,25,names,development,additional,A,paired drop,1,1,115/126
+motion,25,names,development,additional,B,+14:00,0,0,0
+motion,25,names,development,additional,B,paired drop,1,1,115/126
+motion,25,names,development,extended,A,extra extension,0,0,0
+motion,25,names,development,extended,A,zero fraction,0,0,0
+motion,25,names,development,extended,B,extra extension,0,0,0
+motion,25,names,development,extended,B,zero fraction,0,0,0
+motion,25,names,development,original,A,clean,0,0,0
+motion,25,names,development,original,A,plausible count edit,1,1,25/36
+motion,25,names,development,original,A,plausible speed edit,1,1,25/36
+motion,25,names,development,original,A,reverse components,0,0,0
+motion,25,names,development,original,A,reverse entries,0,0,0
+motion,25,names,development,original,B,clean,0,0,0
+motion,25,names,development,original,B,plausible count edit,1,1,25/36
+motion,25,names,development,original,B,plausible speed edit,1,1,25/36
+motion,25,names,development,original,B,reverse components,0,0,0
+motion,25,names,development,original,B,reverse entries,0,0,0
+motion,25,names,challenge,projection,A,unknown,1,1,25/36
+motion,25,names,challenge,projection,B,recurring,0,0,0
+motion,25,names,challenge,wire,A,reordered,0,0,0
+motion,25,names,challenge,wire,A,swap,1,1,115/126
+motion,26,names,development,additional,A,+14:00,0,0,0
+motion,26,names,development,additional,A,paired drop,1,1,13/14
+motion,26,names,development,additional,B,+14:00,0,0,0
+motion,26,names,development,additional,B,paired drop,1,1,13/14
+motion,26,names,development,extended,A,extra extension,0,0,0
+motion,26,names,development,extended,A,zero fraction,0,0,0
+motion,26,names,development,extended,B,extra extension,0,0,0
+motion,26,names,development,extended,B,zero fraction,0,0,0
+motion,26,names,development,original,A,clean,0,0,0
+motion,26,names,development,original,A,plausible count edit,1,1,13/18
+motion,26,names,development,original,A,plausible speed edit,1,1,13/18
+motion,26,names,development,original,A,reverse components,0,0,0
+motion,26,names,development,original,A,reverse entries,0,0,0
+motion,26,names,development,original,B,clean,0,0,0
+motion,26,names,development,original,B,plausible count edit,1,1,13/18
+motion,26,names,development,original,B,plausible speed edit,1,1,13/18
+motion,26,names,development,original,B,reverse components,0,0,0
+motion,26,names,development,original,B,reverse entries,0,0,0
+motion,26,names,challenge,projection,A,unknown,1,1,13/18
+motion,26,names,challenge,projection,B,recurring,0,0,0
+motion,26,names,challenge,wire,A,reordered,0,0,0
+motion,26,names,challenge,wire,A,swap,1,1,13/14
+motion,27,names,development,additional,A,+14:00,0,0,0
+motion,27,names,development,additional,A,paired drop,1,1,33/35
+motion,27,names,development,additional,B,+14:00,0,0,0
+motion,27,names,development,additional,B,paired drop,1,1,33/35
+motion,27,names,development,extended,A,extra extension,0,0,0
+motion,27,names,development,extended,A,zero fraction,0,0,0
+motion,27,names,development,extended,B,extra extension,0,0,0
+motion,27,names,development,extended,B,zero fraction,0,0,0
+motion,27,names,development,original,A,clean,0,0,0
+motion,27,names,development,original,A,plausible count edit,1,1,3/4
+motion,27,names,development,original,A,plausible speed edit,1,1,3/4
+motion,27,names,development,original,A,reverse components,0,0,0
+motion,27,names,development,original,A,reverse entries,0,0,0
+motion,27,names,development,original,B,clean,0,0,0
+motion,27,names,development,original,B,plausible count edit,1,1,3/4
+motion,27,names,development,original,B,plausible speed edit,1,1,3/4
+motion,27,names,development,original,B,reverse components,0,0,0
+motion,27,names,development,original,B,reverse entries,0,0,0
+motion,27,names,challenge,projection,A,unknown,1,1,3/4
+motion,27,names,challenge,projection,B,recurring,0,0,0
+motion,27,names,challenge,wire,A,reordered,0,0,0
+motion,27,names,challenge,wire,A,swap,1,1,33/35
+motion,28,names,development,additional,A,+14:00,0,0,0
+motion,28,names,development,additional,A,paired drop,1,1,43/45
+motion,28,names,development,additional,B,+14:00,0,0,0
+motion,28,names,development,additional,B,paired drop,1,1,43/45
+motion,28,names,development,extended,A,extra extension,0,0,0
+motion,28,names,development,extended,A,zero fraction,0,0,0
+motion,28,names,development,extended,B,extra extension,0,0,0
+motion,28,names,development,extended,B,zero fraction,0,0,0
+motion,28,names,development,original,A,clean,0,0,0
+motion,28,names,development,original,A,plausible count edit,1,1,7/9
+motion,28,names,development,original,A,plausible speed edit,1,1,7/9
+motion,28,names,development,original,A,reverse components,0,0,0
+motion,28,names,development,original,A,reverse entries,0,0,0
+motion,28,names,development,original,B,clean,0,0,0
+motion,28,names,development,original,B,plausible count edit,1,1,7/9
+motion,28,names,development,original,B,plausible speed edit,1,1,7/9
+motion,28,names,development,original,B,reverse components,0,0,0
+motion,28,names,development,original,B,reverse entries,0,0,0
+motion,28,names,challenge,projection,A,unknown,1,1,7/9
+motion,28,names,challenge,projection,B,recurring,0,0,0
+motion,28,names,challenge,wire,A,reordered,0,0,0
+motion,28,names,challenge,wire,A,swap,1,1,43/45
+motion,29,names,development,additional,A,+14:00,0,0,0
+motion,29,names,development,additional,A,paired drop,1,1,29/30
+motion,29,names,development,additional,B,+14:00,0,0,0
+motion,29,names,development,additional,B,paired drop,1,1,29/30
+motion,29,names,development,extended,A,extra extension,0,0,0
+motion,29,names,development,extended,A,zero fraction,0,0,0
+motion,29,names,development,extended,B,extra extension,0,0,0
+motion,29,names,development,extended,B,zero fraction,0,0,0
+motion,29,names,development,original,A,clean,0,0,0
+motion,29,names,development,original,A,plausible count edit,1,1,29/36
+motion,29,names,development,original,A,plausible speed edit,1,1,29/36
+motion,29,names,development,original,A,reverse components,0,0,0
+motion,29,names,development,original,A,reverse entries,0,0,0
+motion,29,names,development,original,B,clean,0,0,0
+motion,29,names,development,original,B,plausible count edit,1,1,29/36
+motion,29,names,development,original,B,plausible speed edit,1,1,29/36
+motion,29,names,development,original,B,reverse components,0,0,0
+motion,29,names,development,original,B,reverse entries,0,0,0
+motion,29,names,challenge,projection,A,unknown,1,1,29/36
+motion,29,names,challenge,projection,B,recurring,0,0,0
+motion,29,names,challenge,wire,A,reordered,0,0,0
+motion,29,names,challenge,wire,A,swap,1,1,29/30
+motion,30,names,development,additional,A,+14:00,0,0,0
+motion,30,names,development,additional,A,paired drop,1,1,41/42
+motion,30,names,development,additional,B,+14:00,0,0,0
+motion,30,names,development,additional,B,paired drop,1,1,41/42
+motion,30,names,development,extended,A,extra extension,0,0,0
+motion,30,names,development,extended,A,zero fraction,0,0,0
+motion,30,names,development,extended,B,extra extension,0,0,0
+motion,30,names,development,extended,B,zero fraction,0,0,0
+motion,30,names,development,original,A,clean,0,0,0
+motion,30,names,development,original,A,plausible count edit,1,1,5/6
+motion,30,names,development,original,A,plausible speed edit,1,1,5/6
+motion,30,names,development,original,A,reverse components,0,0,0
+motion,30,names,development,original,A,reverse entries,0,0,0
+motion,30,names,development,original,B,clean,0,0,0
+motion,30,names,development,original,B,plausible count edit,1,1,5/6
+motion,30,names,development,original,B,plausible speed edit,1,1,5/6
+motion,30,names,development,original,B,reverse components,0,0,0
+motion,30,names,development,original,B,reverse entries,0,0,0
+motion,30,names,challenge,projection,A,unknown,1,1,5/6
+motion,30,names,challenge,projection,B,recurring,0,0,0
+motion,30,names,challenge,wire,A,reordered,0,0,0
+motion,30,names,challenge,wire,A,swap,1,1,41/42
+motion,31,names,development,additional,A,+14:00,0,0,0
+motion,31,names,development,additional,A,paired drop,1,1,62/63
+motion,31,names,development,additional,B,+14:00,0,0,0
+motion,31,names,development,additional,B,paired drop,1,1,62/63
+motion,31,names,development,extended,A,extra extension,0,0,0
+motion,31,names,development,extended,A,zero fraction,0,0,0
+motion,31,names,development,extended,B,extra extension,0,0,0
+motion,31,names,development,extended,B,zero fraction,0,0,0
+motion,31,names,development,original,A,clean,0,0,0
+motion,31,names,development,original,A,plausible count edit,1,1,31/36
+motion,31,names,development,original,A,plausible speed edit,1,1,31/36
+motion,31,names,development,original,A,reverse components,0,0,0
+motion,31,names,development,original,A,reverse entries,0,0,0
+motion,31,names,development,original,B,clean,0,0,0
+motion,31,names,development,original,B,plausible count edit,1,1,31/36
+motion,31,names,development,original,B,plausible speed edit,1,1,31/36
+motion,31,names,development,original,B,reverse components,0,0,0
+motion,31,names,development,original,B,reverse entries,0,0,0
+motion,31,names,challenge,projection,A,unknown,1,1,31/36
+motion,31,names,challenge,projection,B,recurring,0,0,0
+motion,31,names,challenge,wire,A,reordered,0,0,0
+motion,31,names,challenge,wire,A,swap,1,1,62/63
+motion,32,names,development,additional,A,+14:00,0,0,0
+motion,32,names,development,additional,A,paired drop,1,1,104/105
+motion,32,names,development,additional,B,+14:00,0,0,0
+motion,32,names,development,additional,B,paired drop,1,1,104/105
+motion,32,names,development,extended,A,extra extension,0,0,0
+motion,32,names,development,extended,A,zero fraction,0,0,0
+motion,32,names,development,extended,B,extra extension,0,0,0
+motion,32,names,development,extended,B,zero fraction,0,0,0
+motion,32,names,development,original,A,clean,0,0,0
+motion,32,names,development,original,A,plausible count edit,1,1,8/9
+motion,32,names,development,original,A,plausible speed edit,1,1,8/9
+motion,32,names,development,original,A,reverse components,0,0,0
+motion,32,names,development,original,A,reverse entries,0,0,0
+motion,32,names,development,original,B,clean,0,0,0
+motion,32,names,development,original,B,plausible count edit,1,1,8/9
+motion,32,names,development,original,B,plausible speed edit,1,1,8/9
+motion,32,names,development,original,B,reverse components,0,0,0
+motion,32,names,development,original,B,reverse entries,0,0,0
+motion,32,names,challenge,projection,A,unknown,1,1,8/9
+motion,32,names,challenge,projection,B,recurring,0,0,0
+motion,32,names,challenge,wire,A,reordered,0,0,0
+motion,32,names,challenge,wire,A,swap,1,1,104/105
+motion,33,names,development,additional,A,+14:00,0,0,0
+motion,33,names,development,additional,A,paired drop,1,1,209/210
+motion,33,names,development,additional,B,+14:00,0,0,0
+motion,33,names,development,additional,B,paired drop,1,1,209/210
+motion,33,names,development,extended,A,extra extension,0,0,0
+motion,33,names,development,extended,A,zero fraction,0,0,0
+motion,33,names,development,extended,B,extra extension,0,0,0
+motion,33,names,development,extended,B,zero fraction,0,0,0
+motion,33,names,development,original,A,clean,0,0,0
+motion,33,names,development,original,A,plausible count edit,1,1,11/12
+motion,33,names,development,original,A,plausible speed edit,1,1,11/12
+motion,33,names,development,original,A,reverse components,0,0,0
+motion,33,names,development,original,A,reverse entries,0,0,0
+motion,33,names,development,original,B,clean,0,0,0
+motion,33,names,development,original,B,plausible count edit,1,1,11/12
+motion,33,names,development,original,B,plausible speed edit,1,1,11/12
+motion,33,names,development,original,B,reverse components,0,0,0
+motion,33,names,development,original,B,reverse entries,0,0,0
+motion,33,names,challenge,projection,A,unknown,1,1,11/12
+motion,33,names,challenge,projection,B,recurring,0,0,0
+motion,33,names,challenge,wire,A,reordered,0,0,0
+motion,33,names,challenge,wire,A,swap,1,1,209/210
+motion,34,names,development,additional,A,+14:00,0,0,0
+motion,34,names,development,additional,A,paired drop,1,1,629/630
+motion,34,names,development,additional,B,+14:00,0,0,0
+motion,34,names,development,additional,B,paired drop,1,1,629/630
+motion,34,names,development,extended,A,extra extension,0,0,0
+motion,34,names,development,extended,A,zero fraction,0,0,0
+motion,34,names,development,extended,B,extra extension,0,0,0
+motion,34,names,development,extended,B,zero fraction,0,0,0
+motion,34,names,development,original,A,clean,0,0,0
+motion,34,names,development,original,A,plausible count edit,1,1,17/18
+motion,34,names,development,original,A,plausible speed edit,1,1,17/18
+motion,34,names,development,original,A,reverse components,0,0,0
+motion,34,names,development,original,A,reverse entries,0,0,0
+motion,34,names,development,original,B,clean,0,0,0
+motion,34,names,development,original,B,plausible count edit,1,1,17/18
+motion,34,names,development,original,B,plausible speed edit,1,1,17/18
+motion,34,names,development,original,B,reverse components,0,0,0
+motion,34,names,development,original,B,reverse entries,0,0,0
+motion,34,names,challenge,projection,A,unknown,1,1,17/18
+motion,34,names,challenge,projection,B,recurring,0,0,0
+motion,34,names,challenge,wire,A,reordered,0,0,0
+motion,34,names,challenge,wire,A,swap,1,1,629/630
+motion,35,names,development,additional,A,+14:00,0,0,0
+motion,35,names,development,additional,A,paired drop,1,1,1
+motion,35,names,development,additional,B,+14:00,0,0,0
+motion,35,names,development,additional,B,paired drop,1,1,1
+motion,35,names,development,extended,A,extra extension,0,0,0
+motion,35,names,development,extended,A,zero fraction,0,0,0
+motion,35,names,development,extended,B,extra extension,0,0,0
+motion,35,names,development,extended,B,zero fraction,0,0,0
+motion,35,names,development,original,A,clean,0,0,0
+motion,35,names,development,original,A,plausible count edit,1,1,35/36
+motion,35,names,development,original,A,plausible speed edit,1,1,35/36
+motion,35,names,development,original,A,reverse components,0,0,0
+motion,35,names,development,original,A,reverse entries,0,0,0
+motion,35,names,development,original,B,clean,0,0,0
+motion,35,names,development,original,B,plausible count edit,1,1,35/36
+motion,35,names,development,original,B,plausible speed edit,1,1,35/36
+motion,35,names,development,original,B,reverse components,0,0,0
+motion,35,names,development,original,B,reverse entries,0,0,0
+motion,35,names,challenge,projection,A,unknown,1,1,35/36
+motion,35,names,challenge,projection,B,recurring,0,0,0
+motion,35,names,challenge,wire,A,reordered,0,0,0
+motion,35,names,challenge,wire,A,swap,1,1,1
+motion,36,names,development,additional,A,+14:00,0,0,0
+motion,36,names,development,additional,A,paired drop,1,1,1
+motion,36,names,development,additional,B,+14:00,0,0,0
+motion,36,names,development,additional,B,paired drop,1,1,1
+motion,36,names,development,extended,A,extra extension,0,0,0
+motion,36,names,development,extended,A,zero fraction,0,0,0
+motion,36,names,development,extended,B,extra extension,0,0,0
+motion,36,names,development,extended,B,zero fraction,0,0,0
+motion,36,names,development,original,A,clean,0,0,0
+motion,36,names,development,original,A,plausible count edit,1,1,1
+motion,36,names,development,original,A,plausible speed edit,1,1,1
+motion,36,names,development,original,A,reverse components,0,0,0
+motion,36,names,development,original,A,reverse entries,0,0,0
+motion,36,names,development,original,B,clean,0,0,0
+motion,36,names,development,original,B,plausible count edit,1,1,1
+motion,36,names,development,original,B,plausible speed edit,1,1,1
+motion,36,names,development,original,B,reverse components,0,0,0
+motion,36,names,development,original,B,reverse entries,0,0,0
+motion,36,names,challenge,projection,A,unknown,1,1,1
+motion,36,names,challenge,projection,B,recurring,0,0,0
+motion,36,names,challenge,wire,A,reordered,0,0,0
+motion,36,names,challenge,wire,A,swap,1,1,1
+motion,36,full,development,additional,A,+14:00,0,0,0
+motion,36,full,development,additional,A,paired drop,1,1,1
+motion,36,full,development,additional,B,+14:00,0,0,0
+motion,36,full,development,additional,B,paired drop,1,1,1
+motion,36,full,development,extended,A,extra extension,0,0,0
+motion,36,full,development,extended,A,zero fraction,0,0,0
+motion,36,full,development,extended,B,extra extension,0,0,0
+motion,36,full,development,extended,B,zero fraction,0,0,0
+motion,36,full,development,original,A,clean,0,0,0
+motion,36,full,development,original,A,plausible count edit,1,1,1
+motion,36,full,development,original,A,plausible speed edit,1,1,1
+motion,36,full,development,original,A,reverse components,0,0,0
+motion,36,full,development,original,A,reverse entries,0,0,0
+motion,36,full,development,original,B,clean,0,0,0
+motion,36,full,development,original,B,plausible count edit,1,1,1
+motion,36,full,development,original,B,plausible speed edit,1,1,1
+motion,36,full,development,original,B,reverse components,0,0,0
+motion,36,full,development,original,B,reverse entries,0,0,0
+motion,36,full,challenge,projection,A,unknown,1,1,1
+motion,36,full,challenge,projection,B,recurring,0,0,0
+motion,36,full,challenge,wire,A,reordered,0,0,0
+motion,36,full,challenge,wire,A,swap,1,1,1

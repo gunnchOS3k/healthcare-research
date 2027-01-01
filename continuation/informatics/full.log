@@ -1,0 +1,11 @@
+test_broken_identity (test_lab.Audit.test_broken_identity) ... ok
+test_clean_output (test_lab.Audit.test_clean_output) ... ok
+test_manual_visit (test_lab.Audit.test_manual_visit) ... ok
+test_nonbooked (test_lab.Audit.test_nonbooked) ... ok
+test_source_difference (test_lab.Audit.test_source_difference) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.245s
+
+OK
+Direct Counter({'reject': 37, 'match': 8, 'mismatch': 6})

@@ -1,0 +1,27 @@
+Fri Jan  1 17:34:52 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+hours.csv: OK
+../../planning/HF-05/inputs/districts.csv: OK
+../../researchoffice/RA-03/inputs/quarter.csv: OK
+../../planning/results/allocations.csv: OK
+../../planning/results/frontier.csv: OK
+../../planning/results/HF-05.csv: OK
+../../planning/HF-05/challenge.md: OK
+../office_limits/design.md: OK
+../protected_service/design.md: OK
+../protected_service/results/grid.csv: OK
+../protected_service/results/weeks.csv: OK
+test_choices_and_linear_support (test_check.Verify.test_choices_and_linear_support) ... ok
+test_counterexample (test_check.Verify.test_counterexample) ... ok
+test_existence_all_hours (test_check.Verify.test_existence_all_hours) ... ok
+test_prior (test_check.Verify.test_prior) ... ok
+test_regenerate (test_check.Verify.test_regenerate) ... ok
+test_tail_exhaustion (test_check.Verify.test_tail_exhaustion) ... ok
+test_timings_and_published_examples (test_check.Verify.test_timings_and_published_examples) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.528s
+
+OK

@@ -1,0 +1,5 @@
+# Additional comparison selected after examining training
+
+The first choice table returned the same training calendar for limits one, two and twelve. That choice accumulated 27 block-weeks of delay against eight for the clearing rule. This makes it hard to separate delay shifted to another group from the value of retiming. No evaluation quarter had yet been run.
+
+Add one **exploratory retimed assignment**. Preserve the exact number of A shifts of the clearing rule in each week, and hence all weekly academic counts and individual completion weeks under the weekly assumption. Among the patterns meeting each count, minimize that week's total training wait and break ties by A before W. This deliberately allows an A shift to move to a different weekday. Compare retimed minus clearing and optimized two-week minus retimed using the same independent quarters, sensitivity settings and output measures. Do not reinterpret the original primary rule after looking at the results. Confirm that the shift move is actually feasible before using the comparison. No assumptions about within-week academic deadlines or available workers have been validated.

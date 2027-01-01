@@ -1,0 +1,10 @@
+test_clean (test_training.Training.test_clean) ... ok
+test_desk (test_training.Training.test_desk) ... ok
+test_lesson (test_training.Training.test_lesson) ... ok
+test_map (test_training.Training.test_map) ... ok
+test_scoring (test_training.Training.test_scoring) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.016s
+
+OK

@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>Two paths through a service · PE-02 and HI-04</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2eb;color:#16363c;font:16px/1.5 system-ui,sans-serif}main{max-width:1110px;margin:auto;padding:clamp(12px,4vw,42px)}
+header,nav,.controls,.buttons,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-top:4px solid #143d40;border-bottom:1px solid #a8b2af;padding:14px 0}
+header,.tag,.label{font-size:12px;letter-spacing:.11em;text-transform:uppercase;font-weight:700}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.13}
+h1{font-size:clamp(34px,5vw,58px);margin:21px 0 15px}h2{font-size:clamp(28px,4vw,40px);margin:10px 0}h3{font-size:25px;margin:10px 0}
+nav,.buttons,.controls,.legend{justify-content:flex-start}nav{margin:18px 0}a{color:#00625f;text-underline-offset:4px}strong{font-weight:680}
+.controls{align-items:end;margin:16px 0}.controls label{display:grid;gap:6px;flex:1 1 161px;min-width:0;font-weight:620;font-size:14px}
+select,button{font:inherit;min-height:43px;background:#fff;color:#133f43;border:1px solid #7f928f;border-radius:5px;padding:9px 11px;cursor:pointer}
+button{background:#134b4c;color:white;border:none}button:hover{background:#216965}:focus-visible{outline:3px solid #ac4c26;outline-offset:3px}
+.deck{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}.deck.three{grid-template-columns:repeat(3,1fr)}.panel{border-radius:9px;padding:clamp(12px,2.2vw,22px);background:white;border:1px solid #cad5d2;break-inside:avoid}
+p{max-width:80ch;margin:7px 0 14px}.legend{font-size:14px;color:#374f53;margin:12px 0}.tag{color:#006b67}
+.summary,.box{padding:14px 18px;background:#e1ede7;border-left:4px solid #17695e;margin:14px 0}.box{border-color:#8b4e32;background:#f3e6d9}
+.strip{display:flex;height:16px;overflow:hidden;border-radius:3px;margin:15px 0}.waiting{background:#b85524}.working{background:#146d78}.writing{background:#705798}
+ol{list-style:none;padding:0;margin:12px 0}.step{border-left:4px solid #146d78;background:#edf4f3;position:relative;padding:8px 11px;font-size:14px}
+.step+.step{margin-top:22px}.step+.step:before{content:"↓";position:absolute;top:-24px;left:12px;color:#39565a;font-size:16px}
+.queued{background:#f8eee4;border-color:#b85524}.form{background:#f1edf6;border-color:#705798}.skip{border-color:#88928c;background:#f3f5f4;color:#415257}
+.step span{display:block;font-variant-numeric:tabular-nums}.step b{display:block}.small,small{font-size:14px;color:#425b5b}.flag{color:#863711;font-weight:bold}.gate{border:1px solid #78938c;border-radius:6px;padding:16px;background:#fff}
+section{margin:27px 0 35px;padding-top:17px;border-top:1px solid #aeb8b3;scroll-margin-top:10px}.dot{display:inline-block;width:11px;height:11px;margin-right:5px}
+@media(max-width:790px){.deck.three{grid-template-columns:1fr}}@media(max-width:600px){.deck{grid-template-columns:1fr}.controls label{flex-basis:100%}.buttons button{flex:auto}}
+@media print{body{background:#fff;font-size:11pt}*{print-color-adjust:exact}.buttons,nav{display:none}.step{font-size:11px}.deck,.deck.three{display:grid;grid-template-columns:repeat(2,1fr)}.deck.three{grid-template-columns:repeat(3,1fr)}section{break-before:page}.panel{padding:10px}}
+</style></head>
+<body><main>
+<header><span>Service operations</span><span>Private · Two separate simulations</span></header>
+<h1>Follow one request at a time</h1>
+<p>See where the minutes go, then switch to a separate example to trace a language entry. The visit records and request numbers belong to different exercises.</p>
+<nav><a href="#journey">Journey map</a><a href="#forms">Field workflow</a><a href="learn.md">Rebuild both</a><a href="README.md">Evidence and limits</a></nav>
+<section id="journey">
+<div class="tag">PE-02 &nbsp; / &nbsp; Day 1</div>
+<h2>What if the return visit to the desk disappeared?</h2>
+<p>Everyone enters one shared line. Some requests require an eight-minute form. Compare the same request with and without a second desk visit. People completing forms keep that work in both routes.</p>
+<div class="controls">
+<label>Request<select id="request"></select></label>
+<label>Appointments<select id="space"><option value="0">Clusters of ten</option><option value="1">Six minutes apart</option></select></label>
+<label>Reviewers<select id="staff"><option>2</option><option>3</option></select></label>
+<button id="reset">Show request 2</button>
+</div>
+<div id="summary" class="summary" aria-live="polite"></div>
+<div class="legend"><span><i class="dot waiting"></i>In line</span><span><i class="dot working"></i>Receiving service</span><span><i class="dot writing"></i>Completing form</span></div>
+<div class="small">Bars use the longer elapsed time in the pair as their shared scale. Read each step for exact minutes. All clocks count from day start.</div>
+<div id="routes" class="deck"></div>
+<p id="exception"></p>
+<nav><a href="paths.csv" download>480 route records</a><a href="changes.csv" download>240 paired changes</a></nav>
+</section>
+<section id="forms">
+<div class="tag">HI-04 &nbsp; / &nbsp; Intake</div>
+<h2>What reaches the final field?</h2>
+<p>Before the change, staff retype the form. After the change, copied fields can stay as entered or pass through an explicit language check. Trace the language to its source.</p>
+<div class="controls">
+<label>Visit<select id="visit"><option>v1</option><option selected>v2</option><option>v3</option><option>v4</option></select></label>
+<label>Input to test<select id="probe"><option value="original">Original fields</option><option value="identity absent">Missing intake ID</option><option value="wrong person">Conflicting desk ID</option><option value="wrong route">Different contact route</option><option value="unconfirmed">No confirmation available</option></select></label>
+<label>Cost of a check in typed entries<select id="cost"><option>0</option><option selected>1</option><option>2</option><option>2.75</option><option>3</option><option>4</option></select></label>
+</div>
+<div class="buttons"><button id="trans">v2 · Transcription error</button><button id="blank">v4 · Empty intake language</button></div>
+<div class="box" id="source"></div>
+<div class="gate" id="gate" aria-live="polite"></div>
+<div class="deck three" id="flows"></div>
+<div class="summary" id="total"></div>
+<p class="small">The cost comparison uses the original four visits only. It ignores the cost of errors. A missing ID or conflict stops the path before entry counts are assigned. A missing confirmation is a separate probe for the confirmed route only.</p>
+<nav><a href="field_audit.csv" download>52 field traces</a><a href="../event_order/README.md">What if messages arrive out of order?</a></nav>
+</section>
+<footer>Offline classroom exercise · No personal data, clinical advice or observed staff performance.</footer></main>
+<script>
+const data=/*EMBED*/,$=id=>document.getElementById(id)
+function node(parent,tag,txt,cl=''){let a=document.createElement(tag);a.className=cl;a.textContent=txt;parent.append(a);return a}
+function step(list,title,detail,cls=''){let li=node(list,'li','','step '+cls);node(li,'b',title);node(li,'span',detail)}
+function list(r,end){
+ let card=node($('routes'),'article','','panel'),back=r.setting.endsWith('1')
+ node(card,'div',back?'Before · Desk return enabled':'After · One desk visit','tag')
+ node(card,'h3',r.wait+' minutes waiting')
+ node(card,'div','Arrive '+r.arrival+' · Exit '+r.exit+' · '+r.elapsed+' min elapsed','small')
+ let t=node(card,'div','','strip')
+ let a=node(card,'ol','')
+ for(let [label,k,start,kind,skip] of [
+ ['Desk queue','wait_desk',r.arrival,'waiting',false],['First desk visit','active_desk',r.start,'working',false],
+ ['Form','form',r.finish,'writing',!r.repeat],['Return queue','wait_return',r.form_end,'waiting',!r.repeat||!back],
+ ['Second desk visit','active_return',r.second_start,'working',!r.repeat||!back],
+ ['Review queue','wait_review',r.second_end,'waiting',false],['Review','active_review',r.room_start,'working',false]]){
+   let duration=r[k]
+   if(duration)node(t,'span','',kind).style.width=100*duration/end+'%'
+   step(a,label,skip?'Skipped':start+' → '+(start+duration)+' · '+duration+' min',skip?'skip':kind==='waiting'?'queued':kind==='writing'?'form':'')
+ }
+ node(card,'strong','Exit at minute '+r.exit)
+}
+function show(){
+ let base=$('staff').value+'-'+$('space').value+'-',id=+$('request').value
+ const get=t=>data.routes.find(r=>r.setting===base+t&&r.id===id)
+ let a=get(1),b=get(0),w=b.wait-a.wait,dt=b.exit-a.exit
+ let fmt=n=>(n>0?'+':'')+n
+ $('summary').textContent='Request '+id+' · '+(a.repeat?'Needs a form':'No form')+'. Change after removing reentry for the whole day comes to '+fmt(w)+' minutes in line and '+fmt(dt)+' minutes to exit. Review queue alone changed by '+fmt(b.wait_review-a.wait_review)+' minutes.'
+ $('routes').replaceChildren();for(let r of [a,b])list(r,Math.max(a.elapsed,b.elapsed))
+ $('exception').textContent=a.repeat?'Removing the return step also changes review arrivals. Check whether the review line got longer.':'This request never returns to the desk. Other people’s changed routes can still move its place in line.'
+}
+function forms(){
+ let v=$('visit').value,p=$('probe').value,f=data.forms.find(r=>r.visit===v)
+ $('source').textContent='Original '+v+' · Intake '+f.intake_id+' / '+(f.intake_language||'blank')+' / '+f.intake_route+' · Desk '+f.desk_id+' / '+f.desk_language+' / '+f.desk_route+' · Confirmed '+f.confirmed_language+'.'
+ let cases=data.cases.filter(r=>r.trial===p&&r.visit===v)
+ let held=cases[0].outcome==='hold'&&p!=='unconfirmed'
+ $('gate').textContent='1. Match a nonblank ID and contact route → '+(held?'Hold all three routes. '+cases[0].reason+'.':'Pass. '+(p==='unconfirmed'?'Remove confirmation for this probe only.':'Compare language handling below.'))
+ $('flows').replaceChildren()
+ for(let [k,title] of [['dual','Before · Retype'],['prefill','After · Copy'],['confirm','After · Confirm']]){
+   let box=node($('flows'),'article','','panel')
+   node(box,'h3',title)
+   let a=node(box,'ol',''),r=cases.find(y=>y.rule===k)
+   if(!r){step(a,'Outside this probe','Only confirmed prefill is tested.','skip');continue}
+   if(held){step(a,'Hold',r.reason,'queued');continue}
+   step(a,'2. Intake',f.intake_language||'Blank language')
+   step(a,k==='dual'?'3. Enter desk fields':'3. Carry intake forward',(k==='dual'?f.desk_language:f.intake_language)||'Blank')
+   if(r.outcome==='hold'){step(a,'4. Hold',r.reason,'queued');continue}
+   if(k==='confirm'){
+    step(a,'4. Ask once',f.confirmed_language)
+    step(a,'5. Correction',r.correction?'Enter '+r.final:'Already matches',r.correction?'form':'skip')
+   }else step(a,'4. No verbal check','Compare against the reference only in the audit.','skip')
+   step(a,'Final · '+(r.final||'Blank'),r.outcome,r.outcome==='complete'?'':'queued')
+   node(box,'b',r.typed+' entries · '+r.checks+' checks')
+ }
+ let price=+$('cost').value,cost=12+4*price
+ $('total').textContent='Across all four original visits, dual entry costs 23 entry units with one discrepancy. Copying costs 11 with one discrepancy. Confirmation costs 12 + 4 × '+price+' = '+cost+' with no discrepancies on these examples. '+(cost===23?'Equal effort to dual entry.':Math.abs(cost-23)+(cost<23?' fewer':' more')+' entry units than dual entry.')
+}
+for(let i=1;i<=60;i++)node($('request'),'option',String(i))
+function demo(v){$('visit').value=v;$('probe').value='original';forms()}
+$('trans').onclick=()=>demo('v2');$('blank').onclick=()=>demo('v4')
+function reset(){$('request').value='2';$('space').value='0';$('staff').value='2';show()}
+$('reset').onclick=reset
+document.addEventListener('change',()=>{show();forms()});reset();forms()
+</script></body></html>

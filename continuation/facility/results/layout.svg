@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" font-family="sans-serif">
+<title>Two fictional layouts with link distances in metres</title>
+<rect width="820" height="300" fill="white"/>
+<text x="30" y="28">North · metres</text>
+<path d="M45 80L145 80" stroke="#657684" stroke-width="4"/>
+<text x="101" y="71" fill="#657684">20</text>
+<path d="M145 80L245 80" stroke="#657684" stroke-width="4"/>
+<text x="201" y="71" fill="#657684">30</text>
+<path d="M245 80L345 80" stroke="#657684" stroke-width="4"/>
+<text x="301" y="71" fill="#657684">40</text>
+<path d="M45 208L145 208" stroke="#657684" stroke-width="4"/>
+<text x="101" y="199" fill="#657684">30</text>
+<path d="M145 208L245 208" stroke="#657684" stroke-width="4"/>
+<text x="201" y="199" fill="#657684">25</text>
+<path d="M245 208L345 208" stroke="#657684" stroke-width="4"/>
+<text x="301" y="199" fill="#657684">30</text>
+<path d="M45 80L45 208" stroke="#657684" stroke-width="4"/>
+<text x="51" y="135" fill="#657684">30</text>
+<path d="M145 80L145 208" stroke="#1767bc" stroke-width="4"/>
+<text x="151" y="135" fill="#1767bc">15</text>
+<path d="M245 80L245 208" stroke="#ba4b27" stroke-width="4"/>
+<text x="251" y="135" fill="#ba4b27">10</text>
+<path d="M345 80L345 208" stroke="#905382" stroke-width="4"/>
+<text x="351" y="135" fill="#905382">40</text>
+<circle cx="45" cy="80" r="16" fill="#134554"/><text text-anchor="middle" x="45" y="85" fill="white">A</text>
+<circle cx="145" cy="80" r="16" fill="#134554"/><text text-anchor="middle" x="145" y="85" fill="white">B</text>
+<circle cx="245" cy="80" r="16" fill="#134554"/><text text-anchor="middle" x="245" y="85" fill="white">C</text>
+<circle cx="345" cy="80" r="16" fill="#134554"/><text text-anchor="middle" x="345" y="85" fill="white">D</text>
+<circle cx="45" cy="208" r="16" fill="#134554"/><text text-anchor="middle" x="45" y="213" fill="white">E</text>
+<circle cx="145" cy="208" r="16" fill="#134554"/><text text-anchor="middle" x="145" y="213" fill="white">F</text>
+<circle cx="245" cy="208" r="16" fill="#134554"/><text text-anchor="middle" x="245" y="213" fill="white">G</text>
+<circle cx="345" cy="208" r="16" fill="#134554"/><text text-anchor="middle" x="345" y="213" fill="white">H</text>
+<text x="440" y="28">East · metres</text>
+<path d="M455 80L555 80" stroke="#657684" stroke-width="4"/>
+<text x="511" y="71" fill="#657684">40</text>
+<path d="M555 80L655 80" stroke="#657684" stroke-width="4"/>
+<text x="611" y="71" fill="#657684">15</text>
+<path d="M655 80L755 80" stroke="#657684" stroke-width="4"/>
+<text x="711" y="71" fill="#657684">20</text>
+<path d="M455 208L555 208" stroke="#657684" stroke-width="4"/>
+<text x="511" y="199" fill="#657684">30</text>
+<path d="M555 208L655 208" stroke="#657684" stroke-width="4"/>
+<text x="611" y="199" fill="#657684">15</text>
+<path d="M655 208L755 208" stroke="#657684" stroke-width="4"/>
+<text x="711" y="199" fill="#657684">25</text>
+<path d="M455 80L455 208" stroke="#657684" stroke-width="4"/>
+<text x="461" y="135" fill="#657684">55</text>
+<path d="M555 80L555 208" stroke="#1767bc" stroke-width="4"/>
+<text x="561" y="135" fill="#1767bc">20</text>
+<path d="M655 80L655 208" stroke="#ba4b27" stroke-width="4"/>
+<text x="661" y="135" fill="#ba4b27">5</text>
+<path d="M755 80L755 208" stroke="#905382" stroke-width="4"/>
+<text x="761" y="135" fill="#905382">20</text>
+<circle cx="455" cy="80" r="16" fill="#134554"/><text text-anchor="middle" x="455" y="85" fill="white">A</text>
+<circle cx="555" cy="80" r="16" fill="#134554"/><text text-anchor="middle" x="555" y="85" fill="white">B</text>
+<circle cx="655" cy="80" r="16" fill="#134554"/><text text-anchor="middle" x="655" y="85" fill="white">C</text>
+<circle cx="755" cy="80" r="16" fill="#134554"/><text text-anchor="middle" x="755" y="85" fill="white">D</text>
+<circle cx="455" cy="208" r="16" fill="#134554"/><text text-anchor="middle" x="455" y="213" fill="white">E</text>
+<circle cx="555" cy="208" r="16" fill="#134554"/><text text-anchor="middle" x="555" y="213" fill="white">F</text>
+<circle cx="655" cy="208" r="16" fill="#134554"/><text text-anchor="middle" x="655" y="213" fill="white">G</text>
+<circle cx="755" cy="208" r="16" fill="#134554"/><text text-anchor="middle" x="755" y="213" fill="white">H</text>
+<text x="25" y="270">Blue B–F bridge · Purple D–H connector · Orange C–G stairs excluded · Illustrative only</text></svg>

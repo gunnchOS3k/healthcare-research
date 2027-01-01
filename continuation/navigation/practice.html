@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Appointment lab</title>
+<style>
+*{box-sizing:border-box}body{background:#eff5f4;color:#102f44;font:1.125rem/1.55 system-ui;margin:1rem auto;max-width:39rem;padding:0 1rem}h1{line-height:1.1}h2{font-size:1.25rem}b{color:#00625a}fieldset{margin:1rem 0;border:1px solid #9cacae;min-width:0;background:white;padding:1rem}legend{font-weight:700}label,select,button{display:block;max-width:100%;margin:.6rem 0;font:inherit}button,select{padding:.7rem;border-radius:.4rem;border:1px solid #265868}button{color:white;background:#005952;text-align:left;overflow-wrap:anywhere}button.secondary{background:white;color:#123853}:focus-visible{outline:4px solid #b45100;outline-offset:2px}div{min-height:2em;font-weight:650}hr{border:1px solid #bcc}
+</style>
+<main>
+<b>Practice only · offline</b>
+<h1>Change an appointment</h1>
+<p>No accounts, real bookings or personal information. Choose a time, review it and confirm. Press Tab to move between controls.</p>
+<button type="button" id="start">Change Tuesday 09:00 visit</button>
+<fieldset hidden id="options">
+<legend>Choose a new time</legend>
+<label for="time">New appointment time</label>
+<select id="time"><option value="">Select a time</option><option>Thursday 14:00</option><option>Friday 10:00</option></select>
+<label><input type="checkbox" id="keep" checked> Restore my selection after practice interruption</label>
+<button class="secondary" id="pause">Simulate interruption</button>
+<button id="review">Review time</button>
+</fieldset>
+<fieldset id="verify" hidden>
+<legend>Check your choice</legend>
+<button id="back" class="secondary">Return to time choices</button>
+<button id="confirm">Confirm practice change</button>
+</fieldset>
+<div role="status" id="status"></div>
+<button class="secondary" id="reset">Reset exercise</button>
+<hr>
+<h2>Five labels to review</h2>
+<p>Illustrative translations for discussion. No consent is requested.</p>
+<label for="lang">Guide language</label>
+<select id="lang"><option value="en">English</option><option value="es">Español</option><option value="ar">العربية</option></select>
+<ol id="steps"></ol>
+</main>
+<script>
+const by=id=>document.getElementById(id), say=t=>by('status').textContent=t;
+function edit(){
+ by('options').hidden=false;by('verify').hidden=true;by('start').hidden=true;
+ by('time').focus();say('Choose a time.');
+}
+by('start').onclick=by('back').onclick=edit;
+by('pause').onclick=()=>{
+ if(!by('keep').checked)by('time').value='';
+ by('time').focus();say(by('time').value?'Restored '+by('time').value:'No time saved. Select one to continue.');
+};
+by('review').onclick=()=>{
+ if(!by('time').value){by('time').focus();say('Choose a time before reviewing.');return}
+ by('verify').hidden=false;by('options').hidden=true;
+ by('confirm').textContent='Confirm practice change to '+by('time').value;
+ by('back').focus();say('Review '+by('time').value);
+};
+by('confirm').onclick=()=>{
+ by('verify').hidden=true;by('reset').focus();say('Practice complete. '+by('time').value+' selected. Nothing booked.');
+};
+by('reset').onclick=()=>{
+ by('verify').hidden=by('options').hidden=true;by('start').hidden=false;
+ by('keep').checked=true;by('time').value='';by('start').focus();say('');
+};
+const labels={en:['Find a location','Choose a time','Review appointment','Review consent information','Confirm selection'],
+es:['Buscar un lugar','Elegir una hora','Revisar la cita','Revisar la información de consentimiento','Confirmar la selección'],
+ar:['البحث عن موقع','اختيار وقت','مراجعة الموعد','مراجعة معلومات الموافقة','تأكيد الاختيار']};
+(by('lang').onchange=()=>{
+ const lang=by('lang').value,list=by('steps');list.lang=lang;list.dir=lang==='ar'?'rtl':'ltr';
+ list.replaceChildren(...labels[lang].map(text=>{const x=document.createElement('li');x.textContent=text;return x}));
+})();
+</script></html>

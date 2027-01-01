@@ -1,0 +1,11 @@
+test_all_historical_anchors (test_window.Audit.test_all_historical_anchors) ... ok
+test_complete_grid_eligibility_and_frontiers (test_window.Audit.test_complete_grid_eligibility_and_frontiers) ... ok
+test_full_regeneration (test_window.Audit.test_full_regeneration) ... ok
+test_groups_cash_and_censoring (test_window.Audit.test_groups_cash_and_censoring) ... ok
+test_minute_dispatch_for_all_pairs (test_window.Audit.test_minute_dispatch_for_all_pairs) ... ok
+test_ties_and_bad_inputs (test_window.Audit.test_ties_and_bad_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.524s
+
+OK

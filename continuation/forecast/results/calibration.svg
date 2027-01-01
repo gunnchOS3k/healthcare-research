@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 725" font-family="sans-serif">
+<title>Calibration in synthetic administrative events</title>
+<rect width="700" height="725" fill="white"/>
+<text x="30" y="32" font-size="19">Observed share vs forecast · ten bins</text>
+<text x="55" y="77">timely · early</text>
+<path fill="none" stroke="#637982" d="M55 95v245h245m-245 0l245 -245"/>
+<text x="40" y="100">1</text><text x="40" y="356">0</text><text x="295" y="356">1</text>
+<circle cx="79.5" cy="318.0128205128205" r="5" fill="#00665c"/>
+<circle cx="135.12842465753425" cy="261.7195121951219" r="5" fill="#00665c"/>
+<text x="395" y="77">timely · late</text>
+<path fill="none" stroke="#637982" d="M395 95v245h245m-245 0l245 -245"/>
+<text x="380" y="100">1</text><text x="380" y="356">0</text><text x="635" y="356">1</text>
+<circle cx="419.5" cy="298.66564417177915" r="5" fill="#00665c"/>
+<circle cx="475.12842465753425" cy="242.39304812834223" r="5" fill="#00665c"/>
+<text x="55" y="402">future · early</text>
+<path fill="none" stroke="#637982" d="M55 420v245h245m-245 0l245 -245"/>
+<text x="40" y="425">1</text><text x="40" y="681">0</text><text x="295" y="681">1</text>
+<circle cx="61.33050630971236" cy="659.4608695652174" r="5" fill="#a34c14"/>
+<circle cx="189.27884615384616" cy="556.1111111111111" r="5" fill="#a34c14"/>
+<circle cx="252.7981651376147" cy="471.24183006535947" r="5" fill="#a34c14"/>
+<text x="395" y="402">future · late</text>
+<path fill="none" stroke="#637982" d="M395 420v245h245m-245 0l245 -245"/>
+<text x="380" y="425">1</text><text x="380" y="681">0</text><text x="635" y="681">1</text>
+<circle cx="401.4900117508813" cy="653.6526315789474" r="5" fill="#a34c14"/>
+<circle cx="529.2788461538462" cy="500.54794520547944" r="5" fill="#a34c14"/>
+<circle cx="592.7981651376147" cy="450.625" r="5" fill="#a34c14"/>
+</svg>

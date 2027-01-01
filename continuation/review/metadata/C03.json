@@ -1,0 +1,70 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:rehabilitation AND TITLE_ABS:wearable AND TITLE_ABS:sensor AND TITLE_ABS:occupational AND TITLE_ABS:therapy",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Arehabilitation+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Asensor+AND+TITLE_ABS%3Aoccupational+AND+TITLE_ABS%3Atherapy&format=json&pageSize=6&resultType=core",
+ "total": 3,
+ "records": [
+  {
+   "pmid": "35849669",
+   "doi": "10.1109/tbme.2022.3191690",
+   "pmcid": null,
+   "title": "Cooperative Hand Therapy via a Soft, Wearable, and Unilateral Telerobotic System.",
+   "authorString": "Kim DH, Lee Y, Park HS.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "IEEE transactions on bio-medical engineering",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "36264782",
+   "doi": "10.1371/journal.pone.0274142",
+   "pmcid": "PMC9584451",
+   "title": "Envisioning the use of in-situ arm movement data in stroke rehabilitation: Stroke survivors' and occupational therapists' perspectives.",
+   "authorString": "Jung HT, Kim Y, Lee J, Lee SI, Choe EK.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "PloS one",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "35604762",
+   "doi": "10.2196/23887",
+   "pmcid": "PMC9171595",
+   "title": "Physical Activity Behavior of Patients at a Skilled Nursing Facility: Longitudinal Cohort Study.",
+   "authorString": "Ramezani R, Zhang W, Roberts P, Shen J, Elashoff D, Xie Z, Stanton A, Eslami M, Wenger NS, Trent J, Petruse A, Weldon A, Ascencio A, Sarrafzadeh M, Naeim A.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, U.S. Gov't, P.H.S.",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR mHealth and uHealth",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:25.483629+00:00"
+}

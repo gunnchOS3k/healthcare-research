@@ -1,0 +1,28 @@
+Fri Jan  1 13:50:05 UTC 2027
+Python 3.14.7
+v24.9.0
+design.md: OK
+../../../projects/CP-02/tracts.csv: OK
+../../../projects/CP-02/partners.csv: OK
+../../../projects/CP-02/results/minutes.csv: OK
+../../../projects/CP-02/results/plans.csv: OK
+../../../projects/CP-02/results/decisions.csv: OK
+test_all_portfolios (test_scorecard.Scorecard.test_all_portfolios) ... ok
+test_embedded_all_pairs (test_scorecard.Scorecard.test_embedded_all_pairs) ... ok
+test_invalid_controls (test_scorecard.Scorecard.test_invalid_controls) ... ok
+test_minutes_and_denominators (test_scorecard.Scorecard.test_minutes_and_denominators) ... ok
+test_prior_winners (test_scorecard.Scorecard.test_prior_winners) ... ok
+test_regeneration_and_offline (test_scorecard.Scorecard.test_regeneration_and_offline) ... ok
+test_small_sharp_bounds (test_scorecard.Scorecard.test_small_sharp_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.367s
+
+OK
+
+Additional local Chrome run, 1 January 2027 UTC. The coordinating agent ran browser.cjs and reported all checks passed.
+1366 px · 144 layouts
+390 px · 144 layouts
+320 px · 144 layouts
+No external requests or page errors reported.
+These are automated checks. Human accessibility review and actual device use remain open.

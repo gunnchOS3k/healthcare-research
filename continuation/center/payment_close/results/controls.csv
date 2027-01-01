@@ -1,0 +1,15 @@
+gate,reserve,prior,replayed
+separate,0,hold,hold
+linked,0,hold,hold
+separate,4402,hold,hold
+linked,4402,hold,hold
+separate,4403,base,base
+linked,4403,base,base
+separate,4505,base,base
+linked,4505,base,base
+separate,4506,base,base
+linked,4506,relief,relief
+separate,4786,base,base
+linked,4786,relief,relief
+separate,4787,base,base
+linked,4787,relief,relief

@@ -1,0 +1,47 @@
+Fri Jan  1 13:09:09 UTC 2027
+Python 3.14.7
+design.md: OK
+../number_inventory.csv: OK
+../abstract_checks.csv: OK
+../venue_status.csv: OK
+../tables/numeric.csv: OK
+../tables/queue.csv: OK
+../../../projects/PH-01/households.csv: OK
+../../../projects/PH-01/results.csv: OK
+../../../projects/PH-01/sizes.csv: OK
+../../../projects/PH-01/tracts.csv: OK
+../../../projects/PH-01/results/areas.csv: OK
+../../../projects/PH-01/results/hubs.csv: OK
+../../../projects/PH-01/results/routes.csv: OK
+../../../projects/PH-01/results/scenarios.csv: OK
+../../../projects/PH-01/results/sensitivity.csv: OK
+../../../projects/PH-01/results/strata.csv: OK
+../../../projects/PH-02/tracts.csv: OK
+../../../projects/PH-02/results/atlas.csv: OK
+../../../projects/PH-02/results/coverage.csv: OK
+../../../projects/PH-02/results/regions.csv: OK
+../../../projects/PH-02/results/sensitivity.csv: OK
+../../../projects/CP-02/partners.csv: OK
+../../../projects/CP-02/tracts.csv: OK
+../../../projects/CP-02/results/decisions.csv: OK
+../../../projects/CP-02/results/minutes.csv: OK
+../../../projects/CP-02/results/plans.csv: OK
+../../../projects/PH-01/D02.md: OK
+../../../projects/PH-02/D01.md: OK
+../../../projects/CP-02/G09.md: OK
+test_all_tables_and_prior_cells (test_audit_access.Audit.test_all_tables_and_prior_cells) ... ok
+test_exact_comparison_and_rounding (test_audit_access.Audit.test_exact_comparison_and_rounding) ... ok
+test_exact_digital_threshold (test_audit_access.Audit.test_exact_digital_threshold) ... ok
+test_inventory_coverage (test_audit_access.Audit.test_inventory_coverage) ... ok
+test_rebuild_every_byte (test_audit_access.Audit.test_rebuild_every_byte) ... ok
+test_shared_overlaps (test_audit_access.Audit.test_shared_overlaps) ... ok
+test_standardization (test_audit_access.Audit.test_standardization) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.088s
+
+OK
+tables 14 cells 15465 mismatches 0
+inventory lines 80 tokens 398 statuses Counter({'match': 180, 'reference open': 102, 'assumption open': 39, 'setting reproduced': 32, 'source review open': 23, 'identifier only': 12, 'identifier located': 10})
+earlier comparisons 90 statuses Counter({'match': 90})
+earlier table lines 18

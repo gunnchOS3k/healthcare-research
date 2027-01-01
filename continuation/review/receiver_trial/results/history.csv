@@ -1,0 +1,103 @@
+family,stream,intervention,target,guard,receiver,reader_agreement,compared_cells,changed_rows,changed_cells,columns_equal,tuples_equal,guard_hold,receiver_hold,class_gap
+original,visits,clean,match,match,match,1,14,0,0,1,1,,,0
+extended,visits,duration bound,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,visits,April 31,reject,reject,reject,,0,,,,,calendar,day 31 must be in range 1..30 for month 4 in year 2026,0
+additional,visits,subject type,reject,reject,reject,,0,,,,,reference fields,expected reference,0
+additional,visits,zero fractions,match,match,match,1,14,0,0,1,1,,,0
+additional,visits,shift both,mismatch,mismatch,mismatch,1,14,1,2,0,0,,,0
+original,visits,reverse,match,match,match,1,14,0,0,1,1,,,0
+original,visits,drop active,reject,reject,reject,,0,,,,,patient fields,expected active,0
+original,visits,drop class,reject,reject,reject,,0,,,,,encounter fields,expected status subject period length class,0
+original,visits,broken subject,reject,reject,reject,,0,,,,,subject,unresolved person,0
+original,visits,duplicate URL,reject,reject,reject,,0,,,,,duplicate reference,repeated URL,0
+original,visits,wrong unit,reject,reject,reject,,0,,,,,unit,quantity unit,0
+original,visits,bad elapsed time,reject,reject,reject,,0,,,,,duration,elapsed minutes,0
+original,visits,missing offset,reject,reject,reject,,0,,,,,whole seconds and offset,whole seconds and explicit offset required,0
+original,visits,flipped active,mismatch,mismatch,mismatch,1,14,1,1,0,0,,,0
+original,visits,reassigned patient,mismatch,mismatch,mismatch,1,14,1,1,0,0,,,0
+original,A,clean,match,match,match,1,36,0,0,1,1,,,0
+extended,A,<,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,A,<=,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,A,>,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,A,>=,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,A,metadata,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,A,extra extension,match,match,match,1,36,0,0,1,1,,,0
+extended,A,zero fraction,match,match,match,1,36,0,0,1,1,,,0
+extended,A,half second,reject,reject,reject,,0,,,,,whole seconds and offset,whole seconds and explicit offset required,0
+extended,A,converted,reject,reject,reject,,0,,,,,units,quantity unit,0
+extended,A,two effective types,reject,reject,reject,,0,,,,,observation fields,expected status code device effectivePeriod component valueQuantity,0
+extended,A,two component types,reject,reject,reject,,0,,,,,component fields,expected code valueInteger,0
+extended,A,component absence,reject,reject,reject,,0,,,,,component fields,expected code valueInteger,0
+extended,A,modifier,reject,reject,reject,,0,,,,,observation fields,expected status code device effectivePeriod component valueQuantity,0
+extended,A,other logger,reject,reject,reject,,0,,,,,device or measurement,logger or time slot,0
+additional,A,+14:00,match,match,match,1,36,0,0,1,1,,,0
+additional,A,+14:01,reject,reject,reject,,0,,,,,whole seconds and offset,offset limit,0
+additional,A,undeclared,reject,reject,reject,,0,,,,,unknown extension,unrecognized extension,0
+additional,A,type conflict,reject,reject,reject,,0,,,,,reference fields,expected reference,0
+additional,A,nested modifier,reject,reject,reject,,0,,,,,supplemental quantity fields,expected system code unit value,0
+additional,A,subject,reject,reject,reject,,0,,,,,observation fields,expected status code device effectivePeriod component valueQuantity,0
+additional,A,origin shift,reject,reject,reject,,0,,,,,untrusted session,configuration differs,0
+additional,A,paired drop,mismatch,mismatch,mismatch,1,36,1,2,0,0,,,0
+original,A,reverse entries,match,match,match,1,36,0,0,1,1,,,0
+original,A,reverse components,match,match,match,1,36,0,0,1,1,,,0
+original,A,drop missing minute,reject,reject,reject,,0,,,,,inventory,inventory,0
+original,A,duplicate entry,reject,reject,reject,,0,,,,,duplicate reference,repeated URL,0
+original,A,zero to absent,reject,reject,reject,,0,,,,,measured without quantity,presence,0
+original,A,absent to zero,reject,reject,reject,,0,,,,,missing with value,presence,0
+original,A,both value and reason,reject,reject,reject,,0,,,,,observation fields,expected status code device effectivePeriod component dataAbsentReason,0
+original,A,wrong UCUM code,reject,reject,reject,,0,,,,,units,quantity unit,0
+original,A,wrong UCUM system,reject,reject,reject,,0,,,,,units,quantity unit,0
+original,A,missing offset,reject,reject,reject,,0,,,,,whole seconds and offset,whole seconds and explicit offset required,0
+original,A,inclusive end too late,reject,reject,reject,,0,,,,,window,logger or time slot,0
+original,A,wrong device,reject,reject,reject,,0,,,,,device or measurement,logger or time slot,0
+original,A,orphan target,reject,reject,reject,,0,,,,,target count,list cardinality,0
+original,A,wrong agent,reject,reject,reject,,0,,,,,agent,provenance,0
+original,A,late provenance,reject,reject,reject,,0,,,,,recorded,provenance,0
+original,A,duplicate component,reject,reject,reject,,0,,,,,components,list cardinality,0
+original,A,overcount,reject,reject,reject,,0,,,,,counts,volume,0
+original,A,plausible speed edit,mismatch,mismatch,mismatch,1,36,1,1,0,0,,,0
+original,A,plausible count edit,mismatch,mismatch,mismatch,1,36,1,1,0,0,,,0
+original,B,clean,match,match,match,1,36,0,0,1,1,,,0
+extended,B,<,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,B,<=,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,B,>,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,B,>=,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,B,metadata,reject,reject,reject,,0,,,,,point quantity fields,expected system code unit value,0
+extended,B,extra extension,match,match,match,1,36,0,0,1,1,,,0
+extended,B,zero fraction,match,match,match,1,36,0,0,1,1,,,0
+extended,B,half second,reject,reject,reject,,0,,,,,whole seconds and offset,whole seconds and explicit offset required,0
+extended,B,converted,reject,reject,reject,,0,,,,,units,quantity unit,0
+extended,B,two effective types,reject,reject,reject,,0,,,,,observation fields,expected status code device effectivePeriod component valueQuantity,0
+extended,B,two component types,reject,reject,reject,,0,,,,,component fields,expected code valueInteger,0
+extended,B,component absence,reject,reject,reject,,0,,,,,component fields,expected code valueInteger,0
+extended,B,modifier,reject,reject,reject,,0,,,,,observation fields,expected status code device effectivePeriod component valueQuantity,0
+extended,B,other logger,reject,reject,reject,,0,,,,,device or measurement,logger or time slot,0
+additional,B,+14:00,match,match,match,1,36,0,0,1,1,,,0
+additional,B,+14:01,reject,reject,reject,,0,,,,,whole seconds and offset,offset limit,0
+additional,B,undeclared,reject,reject,reject,,0,,,,,unknown extension,unrecognized extension,0
+additional,B,type conflict,reject,reject,reject,,0,,,,,reference fields,expected reference,0
+additional,B,nested modifier,reject,reject,reject,,0,,,,,supplemental quantity fields,expected system code unit value,0
+additional,B,subject,reject,reject,reject,,0,,,,,observation fields,expected status code device effectivePeriod component valueQuantity,0
+additional,B,origin shift,reject,reject,reject,,0,,,,,untrusted session,configuration differs,0
+additional,B,paired drop,mismatch,mismatch,mismatch,1,36,1,2,0,0,,,0
+original,B,reverse entries,match,match,match,1,36,0,0,1,1,,,0
+original,B,reverse components,match,match,match,1,36,0,0,1,1,,,0
+original,B,drop missing minute,reject,reject,reject,,0,,,,,inventory,inventory,0
+original,B,duplicate entry,reject,reject,reject,,0,,,,,duplicate reference,repeated URL,0
+original,B,zero to absent,reject,reject,reject,,0,,,,,measured without quantity,presence,0
+original,B,absent to zero,reject,reject,reject,,0,,,,,missing with value,presence,0
+original,B,both value and reason,reject,reject,reject,,0,,,,,observation fields,expected status code device effectivePeriod component dataAbsentReason,0
+original,B,wrong UCUM code,reject,reject,reject,,0,,,,,units,quantity unit,0
+original,B,wrong UCUM system,reject,reject,reject,,0,,,,,units,quantity unit,0
+original,B,missing offset,reject,reject,reject,,0,,,,,whole seconds and offset,whole seconds and explicit offset required,0
+original,B,inclusive end too late,reject,reject,reject,,0,,,,,window,logger or time slot,0
+original,B,wrong device,reject,reject,reject,,0,,,,,device or measurement,logger or time slot,0
+original,B,orphan target,reject,reject,reject,,0,,,,,target count,list cardinality,0
+original,B,wrong agent,reject,reject,reject,,0,,,,,agent,provenance,0
+original,B,late provenance,reject,reject,reject,,0,,,,,recorded,provenance,0
+original,B,duplicate component,reject,reject,reject,,0,,,,,components,list cardinality,0
+original,B,overcount,reject,reject,reject,,0,,,,,counts,volume,0
+original,B,plausible speed edit,mismatch,mismatch,mismatch,1,36,1,1,0,0,,,0
+original,B,plausible count edit,mismatch,mismatch,mismatch,1,36,1,1,0,0,,,0
+lexical,A,repeated field,reject,reject,reject,,0,,,,,batch held: duplicate key in batch,batch held: repeated member,0
+lexical,A,rounded decimal,reject,reject,reject,,0,,,,,decimal loss,inexact transport value,0

@@ -1,0 +1,9 @@
+A05 sensitivity analysis | 252 cases in 12 budget and uptake groups
+Synthetic five-year scenarios | preferred feasible option and NPV vs manual
+base                 subscribe  $18,610.60
+slow_adoption        manual     $0.00
+low_conversion       manual     $0.00
+high_conversion      subscribe  $62,303.82
+no_cash_savings      manual     $0.00
+capital_relief       purchase   $30,859.08
+operating_freeze     manual     $0.00

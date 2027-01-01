@@ -1,0 +1,25 @@
+setting,compatible_departures,verified_routes,trip1,trip2,trip3,trip4
+Tue walk 5 delay 0 visit 120,2,0,1,1,0,0
+Tue walk 5 delay 0 visit 180,2,0,1,1,0,0
+Tue walk 5 delay 30 visit 120,2,0,1,1,0,0
+Tue walk 5 delay 30 visit 180,2,0,1,1,0,0
+Tue walk 15 delay 0 visit 120,2,0,1,1,0,0
+Tue walk 15 delay 0 visit 180,2,0,1,1,0,0
+Tue walk 15 delay 30 visit 120,2,0,1,1,0,0
+Tue walk 15 delay 30 visit 180,2,0,1,1,0,0
+Tue walk 30 delay 0 visit 120,2,0,1,1,0,0
+Tue walk 30 delay 0 visit 180,2,0,1,1,0,0
+Tue walk 30 delay 30 visit 120,2,0,1,1,0,0
+Tue walk 30 delay 30 visit 180,2,0,1,1,0,0
+Wed walk 5 delay 0 visit 120,3,0,1,1,1,0
+Wed walk 5 delay 0 visit 180,2,0,1,1,0,0
+Wed walk 5 delay 30 visit 120,3,0,1,1,1,0
+Wed walk 5 delay 30 visit 180,2,0,1,1,0,0
+Wed walk 15 delay 0 visit 120,3,0,1,1,1,0
+Wed walk 15 delay 0 visit 180,2,0,1,1,0,0
+Wed walk 15 delay 30 visit 120,3,0,1,1,1,0
+Wed walk 15 delay 30 visit 180,2,0,1,1,0,0
+Wed walk 30 delay 0 visit 120,3,0,1,1,1,0
+Wed walk 30 delay 0 visit 180,2,0,1,1,0,0
+Wed walk 30 delay 30 visit 120,2,0,1,1,0,0
+Wed walk 30 delay 30 visit 180,2,0,1,1,0,0

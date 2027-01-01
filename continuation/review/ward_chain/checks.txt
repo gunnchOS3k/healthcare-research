@@ -1,0 +1,13 @@
+test_factorial (test_ward.Ward.test_factorial) ... ok
+test_full_timelines (test_ward.Ward.test_full_timelines) ... ok
+test_oracle (test_ward.Ward.test_oracle) ... ok
+test_regeneration (test_ward.Ward.test_regeneration) ... ok
+test_reject_invalid (test_ward.Ward.test_reject_invalid) ... ok
+test_room_reuse_and_deadline (test_ward.Ward.test_room_reuse_and_deadline) ... ok
+test_task_overlap (test_ward.Ward.test_task_overlap) ... ok
+test_worked_case (test_ward.Ward.test_worked_case) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.023s
+
+OK

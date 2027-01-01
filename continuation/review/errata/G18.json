@@ -1,0 +1,25 @@
+{
+ "url": "https://api.crossref.org/works/10.1503/cmaj.260830",
+ "utc": "2027-01-01T19:09:28.252054+00:00",
+ "digest": "03178bdd6df739e557b826b4e5065b18e9b9dc6f499bff12570e592439671921",
+ "fields": {
+  "DOI": "10.1503/cmaj.260830",
+  "title": [
+   "Correction to “The current state of electronic health records across Canada: an environmental scan and interoperability maturity assessment”"
+  ],
+  "volume": "198",
+  "issue": "22",
+  "page": "E876-E876",
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     7
+    ]
+   ]
+  },
+  "update-to": null,
+  "relation": {}
+ }
+}

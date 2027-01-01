@@ -1,0 +1,13 @@
+setting,incremental,worst_retained,cost_usd,redundant
+day 20 nominal A+C,2932,880,90000,0
+day 20 outage A+C,2932,880,90000,0
+day 30 nominal A+C,5608,1707,90000,0
+day 30 outage A+C,5608,1707,90000,0
+day 45 nominal A+C,5318,1862,90000,0
+day 45 outage A+C,5318,1862,90000,0
+evening 20 nominal A+C,2932,880,90000,0
+evening 20 outage A+C,2932,880,90000,0
+evening 30 nominal A+C,5608,1707,90000,0
+evening 30 outage A+C,5608,1707,90000,0
+evening 45 nominal A+C,5914,2458,90000,0
+evening 45 outage A+C,5914,2458,90000,0

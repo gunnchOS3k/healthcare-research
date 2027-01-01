@@ -1,0 +1,9 @@
+case,system,financing,organizer,schedule
+1,US-B,Medicare,practice,clinic
+2,US-B,practice,Medicare,clinic
+3,FI-county,state,county,clinic
+4,FI-county,county,clinic,county
+5,FI-capital,state,county,clinic
+6,FI-private,insurer,practice,clinic
+7,US-other,unknown,network,clinic
+8,US-B,Medicare,practice,payer

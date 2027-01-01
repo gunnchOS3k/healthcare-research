@@ -1,0 +1,5 @@
+bid,start_usd,annual_usd,maintenance_usd,exit_usd,scripted_successes,attempts
+A,24000,4500,2500,4000,14,20
+B,10000,10000,3000,3000,18,20
+C,8000,3500,1500,1000,20,20
+D,12000,7000,1500,2000,17,20

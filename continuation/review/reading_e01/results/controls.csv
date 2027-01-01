@@ -1,0 +1,5 @@
+file,checked_rows,differences
+../../permissions/results/HG-02.csv,15,0
+../../labs/HG-02/comparison.csv,15,0
+../retention/results/HG-02.csv,99,0
+../retention/results/transfers.csv,396,0

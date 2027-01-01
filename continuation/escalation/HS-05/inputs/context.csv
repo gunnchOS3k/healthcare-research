@@ -1,0 +1,9 @@
+series,workload_event,first_week,last_week
+S1,temporary_unstaffed_desk,2,2
+S2,reduced_review_time,2,5
+S3,none,0,0
+S4,additional_matched_staff_and_demand,0,0
+S5,reduced_review_time,2,6
+S6,staffing_gap,2,7
+S7,staffing_gap,2,6
+S8,invalid_denominator,0,0

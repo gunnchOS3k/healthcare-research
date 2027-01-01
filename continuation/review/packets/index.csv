@@ -1,0 +1,51 @@
+candidate,question,neighbor,projects,history,primary,alternate,source_count,worksheet,status,release
+A01,A Digital Twin Framework for Healthcare Administrative Decision-Making,G03,EX-01|HA-01|HF-01|HW-02|OR-02,standalone,Health Systems,PLOS ONE,26,forms/A01.md,unreviewed,unauthorized
+A02,Simulation-Based Evaluation of Hospital Patient Flow and Capacity Management,A01,HA-01|HA-03|HA-02,standalone,Journal of Simulation,Health Systems,23,forms/A02.md,unreviewed,unauthorized
+A03,Multi-Objective Resource Allocation in Academic Medical Centers,G13,HF-05|RA-03|HS-01|HS-02,no_text,Health Systems,MDM Policy & Practice,25,forms/A03.md,unreviewed,unauthorized
+A04,A Data-Driven Framework for Healthcare Workforce Retention and Burnout Mitigation,G14,HW-01|HW-03|HW-04,standalone,Health Services Research,Journal of Healthcare Management,24,forms/A04.md,unreviewed,unauthorized
+A05,Financial and Operational Evaluation of Emerging Healthcare Technologies,F02,HF-01|HF-02|DH-02,standalone,MDM Policy & Practice,Journal of Healthcare Management,24,forms/A05.md,unreviewed,unauthorized
+A06,Organizational Readiness for Digital Transformation in Healthcare,G17,HS-03|DH-04|HE-03|HW-04,no_text,Journal of Healthcare Management,Health Systems,25,forms/A06.md,unreviewed,unauthorized
+A07,Simulation-Based Administrative Leadership Development in Healthcare,G17,HE-04|HS-05|HS-01,no_text,Journal of Health Administration Education,Journal of Healthcare Management,24,forms/A07.md,unreviewed,unauthorized
+B01,From Wearable Motion to Meaningful Health Information,F01,WR-01|HI-05|HI-03,no_text,JAMIA Open,JMIR Formative Research,24,forms/B01.md,unreviewed,unauthorized
+B02,An Interoperable FHIR-Based Architecture for Wearable Motion Observations,B03,HI-05|HI-02|HI-01,standalone,JAMIA Open,JMIR Medical Informatics,24,forms/B02.md,unreviewed,unauthorized
+B03,Data Quality Assessment for Distributed Wearable Health Information Systems,E02,HI-03|HC-01|HI-05,standalone,JAMIA Open,PLOS ONE,24,forms/B03.md,unreviewed,unauthorized
+B04,Responsible Artificial Intelligence Governance in Healthcare Administration,B05,AI-05|HG-05|AI-04|HP-03,no_text,JAMIA Open,JMIR Medical Informatics,25,forms/B04.md,unreviewed,unauthorized
+B05,Fairness and Explainability in Healthcare Operational Forecasting,B04,AI-03|AI-01|AI-05,standalone,JAMIA Open,Health Systems,24,forms/B05.md,unreviewed,unauthorized
+C01,Exploring Finger-Worn Inertial Sensors for Human Movement Characterization,C02,WR-01|HC-01,standalone,Wearable Technologies,PLOS ONE,23,forms/C01.md,unreviewed,unauthorized
+C02,Exploratory Characterization of Tremor-Like Motion Using Finger-Worn Sensors,C01,WR-02|WR-01,no_text,Wearable Technologies,PLOS ONE,23,forms/C02.md,unreviewed,unauthorized
+C03,Wearable Computing Frameworks for Occupational and Physical Therapy Research,C05,WR-03|WR-01,no_text,Wearable Technologies,JMIR Formative Research,22,forms/C03.md,unreviewed,unauthorized
+C04,Gesture-Based Assistive Computing for Accessible Human-Computer Interaction,G19,WR-04|PH-05,no_text,ACM ASSETS,Wearable Technologies,23,forms/C04.md,unreviewed,unauthorized
+C05,Finger-Worn Motion Sensing for Occupational Ergonomics Research,C03,WR-05|HW-05,no_text,Wearable Technologies,PLOS ONE,23,forms/C05.md,unreviewed,unauthorized
+D01,Digital Health Accessibility and the Healthcare Digital Divide,D02,PH-02|PH-01|PE-05,standalone,Health Affairs Scholar,PLOS ONE,23,forms/D01.md,unreviewed,unauthorized
+D02,Geographic and Socioeconomic Barriers to Healthcare Access in Northwest Indiana,D01,PH-01|CP-01,standalone,Health Affairs Scholar,Preventing Chronic Disease,23,forms/D02.md,unreviewed,unauthorized
+D03,A Digital Framework for Improving Mental Health Resource Accessibility,G16,PH-03|PE-03|PH-05,no_text,JAMIA Open,Preventing Chronic Disease,25,forms/D03.md,unreviewed,unauthorized
+D04,Inclusive Digital Health Implementation for Underserved Communities,D01,PH-05|DH-04|HE-05|PE-05,no_text,JAMIA Open,JMIR Formative Research,25,forms/D04.md,unreviewed,unauthorized
+E01,A Privacy-Preserving Edge Computing Framework for Finger-Worn Motion Sensors,B02,HG-02|HC-05|HG-01|HP-05,no_text,IEEE Internet of Things Journal,IEEE Access,25,forms/E01.md,unreviewed,unauthorized
+E02,Communication Reliability for Distributed Wearable Health Information Systems,B03,HC-01|HI-03|HC-05,no_text,IEEE Internet of Things Journal,IEEE Access,24,forms/E02.md,unreviewed,unauthorized
+E03,Minimum Useful Service for Resilient Digital Healthcare Systems,E05,HC-03|HC-02|HI-01,no_text,IEEE Access,IEEE Internet of Things Journal,25,forms/E03.md,unreviewed,unauthorized
+E04,Non-Terrestrial Network Continuity for Rural and Remote Healthcare,E03,HC-04|GH-04|HC-03,no_text,IEEE Internet of Things Journal,IEEE Access,24,forms/E04.md,unreviewed,unauthorized
+E05,Healthcare Operational Resilience Under Cybersecurity and Network Disruptions,E03,HG-03|HC-02|HG-04,no_text,Health Systems,IEEE Access,24,forms/E05.md,unreviewed,unauthorized
+F01,From Sensor Data to Healthcare Workflows: An Implementation Science Framework,B01,DH-01|WR-01|HI-05|DH-03,standalone,JAMIA Open,JMIR Formative Research,26,forms/F01.md,unreviewed,unauthorized
+F02,Evaluating the Administrative Feasibility of Ambient Healthcare Computing,G19,EX-03|HF-02|HI-04,no_text,MDM Policy & Practice,Health Systems,25,forms/F02.md,unreviewed,unauthorized
+F03,Comparative Digital Health Administration in the United States and Finland,G15,GH-01|GH-03|HP-01|GH-02,no_text,"Health Economics, Policy and Law",Health Affairs Scholar,26,forms/F03.md,unreviewed,unauthorized
+F04,Climate-Resilient Healthcare Operations Through Simulation and Digital Twins,G02,EX-02|EX-01|FS-04,no_text,Health Systems,Health Affairs Scholar,25,forms/F04.md,unreviewed,unauthorized
+G01,Multi-Objective Optimization of Hospital Supply Chain Resilience,G12,SC-01|SC-02|SC-04,standalone,Journal of Simulation,Health Systems,24,forms/G01.md,unreviewed,unauthorized
+G02,Digital Twin-Based Evaluation of Hospital Facility and Support-Service Operations,F04,FS-02|FS-01|HA-04|FS-05,no_text,Health Systems,Journal of Simulation,24,forms/G02.md,unreviewed,unauthorized
+G03,"Integrated Hospital Workforce, Financial and Patient Flow Modeling",A01,HW-02|HA-01|HF-01|HA-05,standalone,Health Systems,Journal of Simulation,26,forms/G03.md,unreviewed,unauthorized
+G04,Simulation-Based Evaluation of Value-Based Healthcare Reimbursement,A05,VC-01|VC-02|VC-04|HF-03|VC-03,standalone,MDM Policy & Practice,Health Services Research,26,forms/G04.md,unreviewed,unauthorized
+G05,Operating Room Scheduling Under Demand and Resource Uncertainty,A02,OR-01|HA-03|HW-02,standalone,Journal of Simulation,Health Systems,24,forms/G05.md,unreviewed,unauthorized
+G06,A Patient Journey Digital Twin for Healthcare Experience Improvement,D04,PE-02|PE-01|OR-03|HI-04,no_text,Health Systems,Journal of Simulation,26,forms/G06.md,unreviewed,unauthorized
+G07,Equity-Aware Allocation of Maternal and Pediatric Healthcare Resources,D02,SP-01|SP-02|SP-05|PH-04,no_text,Health Systems,Health Affairs Scholar,25,forms/G07.md,unreviewed,unauthorized
+G08,Data-Driven Strategies for Geriatric Care Coordination,G06,SP-03|SP-04|HQ-04|HQ-03,no_text,Health Systems,Health Services Research,25,forms/G08.md,unreviewed,unauthorized
+G09,Community Benefit Investment and Healthcare Accessibility Modeling,D01,CP-02|CP-01|HS-04|PH-01|HF-04,standalone,Health Affairs Scholar,MDM Policy & Practice,27,forms/G09.md,unreviewed,unauthorized
+G10,Administrative Decision-Making Under Healthcare System Disruptions,E05,EX-05|OR-05|CP-05|HS-05|OR-04,no_text,Health Systems,Journal of Simulation,26,forms/G10.md,unreviewed,unauthorized
+G11,Sustainable Hospital Operations Through Multi-Objective Resource Planning,F04,SC-05|FS-03|FS-04|HF-05,no_text,Health Systems,Journal of Healthcare Management,25,forms/G11.md,unreviewed,unauthorized
+G12,A Framework for Healthcare Technology Procurement and Lifecycle Evaluation,G01,DH-02|DH-05|HG-04|SC-03|EX-04|RA-05,no_text,Journal of Healthcare Management,MDM Policy & Practice,26,forms/G12.md,unreviewed,unauthorized
+G13,Academic Medical Center Research Portfolio Management,A03,RA-02|RA-01|RA-03|RA-04,standalone,Health Systems,Journal of Healthcare Management,25,forms/G13.md,unreviewed,unauthorized
+G14,Modeling the Organizational and Financial Effects of Healthcare Employee Burnout,A04,HW-03|HW-01|HF-01|GH-05,no_text,Health Services Research,Journal of Healthcare Management,25,forms/G14.md,unreviewed,unauthorized
+G15,Evaluating Digital Health Adoption Across Socioeconomic Populations,D01,PH-02|DH-04|PH-04|HP-04,no_text,Health Affairs Scholar,JMIR Medical Informatics,25,forms/G15.md,unreviewed,unauthorized
+G16,Integrated Mental Health Referral and Resource Navigation Systems,D03,CP-04|PH-03|CP-03,no_text,JAMIA Open,Health Systems,25,forms/G16.md,unreviewed,unauthorized
+G17,A Competency-Based Simulation Environment for Healthcare Administrative Education,A07,HE-04|HE-01|HE-02|HE-03,no_text,Journal of Health Administration Education,PLOS ONE,26,forms/G17.md,unreviewed,unauthorized
+G18,Interoperable Executive Decision Support for Multi-Hospital Healthcare Networks,G10,OR-05|HI-02|HS-05|HA-03,no_text,JAMIA Open,Health Systems,25,forms/G18.md,unreviewed,unauthorized
+G19,Human-Centered Ambient Computing for Healthcare Administrative Workflows,F02,EX-03|HI-04|PH-05,no_text,ACM ASSETS,JAMIA Open,24,forms/G19.md,unreviewed,unauthorized
+G20,A Reproducible Open Research Framework for Healthcare Administration and Informatics,A01,HQ-05|EX-01|HA-01|HI-03,component_only,PLOS ONE,Journal of Simulation,26,forms/G20.md,unreviewed,unauthorized

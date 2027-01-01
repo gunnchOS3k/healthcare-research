@@ -1,0 +1,13 @@
+test_all_fixed_order_scores_and_realizations (test_energy.Energy.test_all_fixed_order_scores_and_realizations) ... ok
+test_all_rankings_by_descending_marginal_savings (test_energy.Energy.test_all_rankings_by_descending_marginal_savings) ... ok
+test_answer_free_practice_and_byte_rebuild (test_energy.Energy.test_answer_free_practice_and_byte_rebuild) ... ok
+test_every_area_and_budget_including_nonselected_load (test_energy.Energy.test_every_area_and_budget_including_nonselected_load) ... ok
+test_offline_report_has_all_links_ledgers_and_feasible_rankings (test_energy.Energy.test_offline_report_has_all_links_ledgers_and_feasible_rankings) ... ok
+test_original_12_winners_and_384_candidates (test_energy.Energy.test_original_12_winners_and_384_candidates) ... ok
+test_prior_fee_study_1152_masks_27_choices_108_paths (test_energy.Energy.test_prior_fee_study_1152_masks_27_choices_108_paths) ... ok
+test_switches_and_same_bundle_order_reversal (test_energy.Energy.test_switches_and_same_bundle_order_reversal) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.500s
+
+OK

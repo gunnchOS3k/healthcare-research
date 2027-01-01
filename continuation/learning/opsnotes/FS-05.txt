@@ -1,0 +1,5 @@
+Reconstruction details
+
+Start each calendar afresh. Repeat inspections at the chosen interval measured from week one, including an opening inspection. At an inspection reset age before testing the weekly draw. Treat threshold as the random draw already supplied on a 1 to 100 scale. Compare it directly to the calculated percentage. Allow one interruption even in an inspection week.
+
+Sum planned and unplanned unavailable hours without overlap. Price those hours in addition to inspection and repair bills. Pair total annual costs by annual_draw, comparing each interval less the four-week interval at the same slope and hourly price. Compare mean total costs before rounding.

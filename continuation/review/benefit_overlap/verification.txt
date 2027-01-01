@@ -1,0 +1,37 @@
+Fri Jan  1 10:36:09 UTC 2027
+Python 3.14.7
+design.md: OK
+../../../projects/CP-02/tracts.csv: OK
+../../../projects/CP-02/partners.csv: OK
+../../../projects/CP-02/results/minutes.csv: OK
+../../../projects/CP-02/results/plans.csv: OK
+../../../projects/CP-02/results/decisions.csv: OK
+../../../projects/PH-01/tracts.csv: OK
+../../community/vehicles.csv: OK
+../../extensions/people/results/offers.csv: OK
+../../extensions/people/results/CP-02.csv: OK
+../community/design.md: OK
+../community/results/committed.csv: OK
+../dossiers/G09.md: OK
+Matched 201 by 8 travel times, 144 plans, 72 decisions, 78 outage values and 12 outage decisions
+Matched primary.csv 15 rows
+Matched incremental.csv 81 rows
+Matched reversals.csv 4 rows
+Matched frontier.csv 74 rows
+Matched settings.csv 18 rows
+Matched interruptions.csv 81 rows
+Checked frontier bands, losses, reversal edges and network solves 74 81 4 3152
+Aggregate witness rows 147
+test_byte_rebuild (test_assignment.AssignmentChecks.test_byte_rebuild) ... ok
+test_cost_and_label_ties (test_assignment.AssignmentChecks.test_cost_and_label_ties) ... ok
+test_direct_exhaustive_small_instances (test_assignment.AssignmentChecks.test_direct_exhaustive_small_instances) ... ok
+test_empty_and_unaffordable (test_assignment.AssignmentChecks.test_empty_and_unaffordable) ... ok
+test_manual_overlap (test_assignment.AssignmentChecks.test_manual_overlap) ... ok
+test_reference_and_primary (test_assignment.AssignmentChecks.test_reference_and_primary) ... ok
+test_rerouting (test_assignment.AssignmentChecks.test_rerouting) ... ok
+test_stress_and_boundaries (test_assignment.AssignmentChecks.test_stress_and_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.196s
+
+OK

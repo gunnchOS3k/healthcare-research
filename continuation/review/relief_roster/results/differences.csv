@@ -1,0 +1,17 @@
+period,wave,service,rule,comparator,pooled_delta,worst_delta,deferred,closing,closing_min,paid_min,pay_usd
+first,usual,cycle,group,aggregate,0.004364,-0.261072,7,2,30,0,0
+first,usual,cycle,middle,aggregate,0.077307,-0.261072,124,11,160,0,0
+first,usual,fixed,group,aggregate,-0.003741,-0.261072,-6,2,30,0,0
+first,usual,fixed,middle,aggregate,0.060474,-0.261072,97,11,165,0,0
+first,late,cycle,group,aggregate,0.007576,-0.245077,13,2,30,0,0
+first,late,cycle,middle,aggregate,0.159674,-0.245077,274,15,240,0,0
+first,late,fixed,group,aggregate,0.001166,-0.245077,2,2,30,0,0
+first,late,fixed,middle,aggregate,0.147436,-0.245077,253,16,240,0,0
+second,usual,cycle,group,aggregate,-0.023114,-0.254545,-38,1,20,0,0
+second,usual,cycle,middle,aggregate,0.013382,-0.254545,22,9,130,0,0
+second,usual,fixed,group,aggregate,-0.020073,-0.254545,-33,1,15,0,0
+second,usual,fixed,middle,aggregate,0.017640,-0.254545,29,8,120,0,0
+second,late,cycle,group,aggregate,-0.027335,-0.252137,-48,1,20,0,0
+second,late,cycle,middle,aggregate,0.095103,-0.252137,167,11,175,0,0
+second,late,fixed,group,aggregate,-0.023349,-0.239316,-41,1,15,0,0
+second,late,fixed,middle,aggregate,0.095672,-0.239316,168,11,165,0,0

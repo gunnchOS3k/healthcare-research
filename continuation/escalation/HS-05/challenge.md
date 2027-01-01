@@ -1,0 +1,4 @@
+# HS-05 | Board trigger audit
+Use eight weeks for each fictional series. Compare backlog count with 100 times backlog divided by request volume. Both views treat blank counts and zero denominators as exceptions. Break the run and withhold a signal there. A spike is at least 16. Persistent is at least 12 for two, three or four consecutive valid weeks. Either combines signals without counting a week twice. Repeated weeks count separately.
+
+After producing weekly decisions, open context.csv. Positive first and last weeks define a scripted interval inclusive. Zero means control. Count intervals detected, intervals missed, flagged control series, total reviews, reviews outside intervals, exceptions and sum of lags from first event week to first within-interval flag among detected intervals. Explain the difference between workload and rates.

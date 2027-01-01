@@ -1,0 +1,7 @@
+id,notice,treatment_checked,service_checked,channel_checked,promotion_reviewed
+r1,date,1,1,1,0
+r2,date,1,0,1,0
+r3,date,0,1,0,0
+r4,offer,1,1,1,0
+r5,offer,0,0,1,1
+r6,offer,1,1,1,1

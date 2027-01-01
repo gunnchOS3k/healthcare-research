@@ -1,0 +1,5 @@
+Reconstruction details
+
+Use rights_day for use scope. Apply the delay to positive rights dates only, across both versions, without changing any version’s activation. Choose the highest version number active at the review day. Check only its dates for ordinary routing. A date qualifies when positive and no later than the review day.
+
+Count every missing item but only the earliest failed item per packet. For the error check allow protocol, rights and route each to come from any version available by that day. Count a false route only when mixing versions would pass all three but the current version fails. Record the selected version and the three gaps.

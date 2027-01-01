@@ -1,0 +1,2 @@
+# Divide the losses
+For each fictional annual excess loss apply each corridor in terms.csv. The provider bears all through the lower amount. Between lower and upper apply provider shares of 0, 20, 50 or 100 percent. Above upper use either 0 or 20 percent. Give the remainder to the insurer. Show who bears the next dollar at each boundary. Reconcile each total before reporting both means and maxima plus provider's 18th sorted loss among the 20 examples. Explain why these examples cannot price an actual contract.

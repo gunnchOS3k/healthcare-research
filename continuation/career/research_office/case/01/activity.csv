@@ -1,0 +1,7 @@
+feed,event,id,effective,received,kind,dollars,ref,source_note
+F01,B01,B,12,13,invoice,28800,,Startup configuration
+F02,G01,G,19,19,invoice,17000,,Survey setup
+F03,C01,C,44,46,invoice,21000,,Interface preparation
+F04,E01,E,65,67,invoice,3200,,Activation
+F05,C02,C,68,68,estimate_add,1800,,Conversion quote under review
+F06,G02,G,69,70,estimate_release,2700,,Draft order close

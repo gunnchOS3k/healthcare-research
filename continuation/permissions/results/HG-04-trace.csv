@@ -1,0 +1,217 @@
+setting,vendor,topic,item,passed,strict_gaps
+all 15d promise,V1,deletion,D1,1,
+all 15d promise,V1,access,A1,1,age
+all 15d promise,V1,continuity,C1,1,age
+all 15d promise,V2,deletion,D2,1,wrong kind
+all 15d promise,V2,access,A2,1,age
+all 15d promise,V2,continuity,C2,1,signoff
+all 15d promise,V3,deletion,D3,1,age
+all 15d promise,V3,access,A3,0,commitment
+all 15d promise,V3,continuity,C3,1,
+all 15d promise,V4,deletion,D4,1,age
+all 15d promise,V4,access,A4,1,age
+all 15d promise,V4,continuity,,1,missing file
+all 15d file,V1,deletion,D1,1,
+all 15d file,V1,access,A1,1,age
+all 15d file,V1,continuity,C1,1,age
+all 15d file,V2,deletion,D2,1,wrong kind
+all 15d file,V2,access,A2,1,age
+all 15d file,V2,continuity,C2,1,signoff
+all 15d file,V3,deletion,D3,1,age
+all 15d file,V3,access,A3,0,commitment
+all 15d file,V3,continuity,C3,1,
+all 15d file,V4,deletion,D4,1,age
+all 15d file,V4,access,A4,1,age
+all 15d file,V4,continuity,,0,missing file
+all 15d documented,V1,deletion,D1,1,
+all 15d documented,V1,access,A1,0,age
+all 15d documented,V1,continuity,C1,0,age
+all 15d documented,V2,deletion,D2,0,wrong kind
+all 15d documented,V2,access,A2,0,age
+all 15d documented,V2,continuity,C2,0,signoff
+all 15d documented,V3,deletion,D3,0,age
+all 15d documented,V3,access,A3,0,commitment
+all 15d documented,V3,continuity,C3,1,
+all 15d documented,V4,deletion,D4,0,age
+all 15d documented,V4,access,A4,0,age
+all 15d documented,V4,continuity,,0,missing file
+all 30d promise,V1,deletion,D1,1,
+all 30d promise,V1,access,A1,1,
+all 30d promise,V1,continuity,C1,1,age
+all 30d promise,V2,deletion,D2,1,wrong kind
+all 30d promise,V2,access,A2,1,
+all 30d promise,V2,continuity,C2,1,signoff
+all 30d promise,V3,deletion,D3,1,
+all 30d promise,V3,access,A3,0,commitment
+all 30d promise,V3,continuity,C3,1,
+all 30d promise,V4,deletion,D4,1,age
+all 30d promise,V4,access,A4,1,age
+all 30d promise,V4,continuity,,1,missing file
+all 30d file,V1,deletion,D1,1,
+all 30d file,V1,access,A1,1,
+all 30d file,V1,continuity,C1,1,age
+all 30d file,V2,deletion,D2,1,wrong kind
+all 30d file,V2,access,A2,1,
+all 30d file,V2,continuity,C2,1,signoff
+all 30d file,V3,deletion,D3,1,
+all 30d file,V3,access,A3,0,commitment
+all 30d file,V3,continuity,C3,1,
+all 30d file,V4,deletion,D4,1,age
+all 30d file,V4,access,A4,1,age
+all 30d file,V4,continuity,,0,missing file
+all 30d documented,V1,deletion,D1,1,
+all 30d documented,V1,access,A1,1,
+all 30d documented,V1,continuity,C1,0,age
+all 30d documented,V2,deletion,D2,0,wrong kind
+all 30d documented,V2,access,A2,1,
+all 30d documented,V2,continuity,C2,0,signoff
+all 30d documented,V3,deletion,D3,1,
+all 30d documented,V3,access,A3,0,commitment
+all 30d documented,V3,continuity,C3,1,
+all 30d documented,V4,deletion,D4,0,age
+all 30d documented,V4,access,A4,0,age
+all 30d documented,V4,continuity,,0,missing file
+all 60d promise,V1,deletion,D1,1,
+all 60d promise,V1,access,A1,1,
+all 60d promise,V1,continuity,C1,1,
+all 60d promise,V2,deletion,D2,1,wrong kind
+all 60d promise,V2,access,A2,1,
+all 60d promise,V2,continuity,C2,1,signoff
+all 60d promise,V3,deletion,D3,1,
+all 60d promise,V3,access,A3,0,commitment
+all 60d promise,V3,continuity,C3,1,
+all 60d promise,V4,deletion,D4,1,
+all 60d promise,V4,access,A4,1,
+all 60d promise,V4,continuity,,1,missing file
+all 60d file,V1,deletion,D1,1,
+all 60d file,V1,access,A1,1,
+all 60d file,V1,continuity,C1,1,
+all 60d file,V2,deletion,D2,1,wrong kind
+all 60d file,V2,access,A2,1,
+all 60d file,V2,continuity,C2,1,signoff
+all 60d file,V3,deletion,D3,1,
+all 60d file,V3,access,A3,0,commitment
+all 60d file,V3,continuity,C3,1,
+all 60d file,V4,deletion,D4,1,
+all 60d file,V4,access,A4,1,
+all 60d file,V4,continuity,,0,missing file
+all 60d documented,V1,deletion,D1,1,
+all 60d documented,V1,access,A1,1,
+all 60d documented,V1,continuity,C1,1,
+all 60d documented,V2,deletion,D2,0,wrong kind
+all 60d documented,V2,access,A2,1,
+all 60d documented,V2,continuity,C2,0,signoff
+all 60d documented,V3,deletion,D3,1,
+all 60d documented,V3,access,A3,0,commitment
+all 60d documented,V3,continuity,C3,1,
+all 60d documented,V4,deletion,D4,1,
+all 60d documented,V4,access,A4,1,
+all 60d documented,V4,continuity,,0,missing file
+deletion 15d promise,V1,deletion,D1,1,
+deletion 15d promise,V2,deletion,D2,1,wrong kind
+deletion 15d promise,V3,deletion,D3,1,age
+deletion 15d promise,V4,deletion,D4,1,age
+deletion 15d file,V1,deletion,D1,1,
+deletion 15d file,V2,deletion,D2,1,wrong kind
+deletion 15d file,V3,deletion,D3,1,age
+deletion 15d file,V4,deletion,D4,1,age
+deletion 15d documented,V1,deletion,D1,1,
+deletion 15d documented,V2,deletion,D2,0,wrong kind
+deletion 15d documented,V3,deletion,D3,0,age
+deletion 15d documented,V4,deletion,D4,0,age
+deletion 30d promise,V1,deletion,D1,1,
+deletion 30d promise,V2,deletion,D2,1,wrong kind
+deletion 30d promise,V3,deletion,D3,1,
+deletion 30d promise,V4,deletion,D4,1,age
+deletion 30d file,V1,deletion,D1,1,
+deletion 30d file,V2,deletion,D2,1,wrong kind
+deletion 30d file,V3,deletion,D3,1,
+deletion 30d file,V4,deletion,D4,1,age
+deletion 30d documented,V1,deletion,D1,1,
+deletion 30d documented,V2,deletion,D2,0,wrong kind
+deletion 30d documented,V3,deletion,D3,1,
+deletion 30d documented,V4,deletion,D4,0,age
+deletion 60d promise,V1,deletion,D1,1,
+deletion 60d promise,V2,deletion,D2,1,wrong kind
+deletion 60d promise,V3,deletion,D3,1,
+deletion 60d promise,V4,deletion,D4,1,
+deletion 60d file,V1,deletion,D1,1,
+deletion 60d file,V2,deletion,D2,1,wrong kind
+deletion 60d file,V3,deletion,D3,1,
+deletion 60d file,V4,deletion,D4,1,
+deletion 60d documented,V1,deletion,D1,1,
+deletion 60d documented,V2,deletion,D2,0,wrong kind
+deletion 60d documented,V3,deletion,D3,1,
+deletion 60d documented,V4,deletion,D4,1,
+access 15d promise,V1,access,A1,1,age
+access 15d promise,V2,access,A2,1,age
+access 15d promise,V3,access,A3,0,commitment
+access 15d promise,V4,access,A4,1,age
+access 15d file,V1,access,A1,1,age
+access 15d file,V2,access,A2,1,age
+access 15d file,V3,access,A3,0,commitment
+access 15d file,V4,access,A4,1,age
+access 15d documented,V1,access,A1,0,age
+access 15d documented,V2,access,A2,0,age
+access 15d documented,V3,access,A3,0,commitment
+access 15d documented,V4,access,A4,0,age
+access 30d promise,V1,access,A1,1,
+access 30d promise,V2,access,A2,1,
+access 30d promise,V3,access,A3,0,commitment
+access 30d promise,V4,access,A4,1,age
+access 30d file,V1,access,A1,1,
+access 30d file,V2,access,A2,1,
+access 30d file,V3,access,A3,0,commitment
+access 30d file,V4,access,A4,1,age
+access 30d documented,V1,access,A1,1,
+access 30d documented,V2,access,A2,1,
+access 30d documented,V3,access,A3,0,commitment
+access 30d documented,V4,access,A4,0,age
+access 60d promise,V1,access,A1,1,
+access 60d promise,V2,access,A2,1,
+access 60d promise,V3,access,A3,0,commitment
+access 60d promise,V4,access,A4,1,
+access 60d file,V1,access,A1,1,
+access 60d file,V2,access,A2,1,
+access 60d file,V3,access,A3,0,commitment
+access 60d file,V4,access,A4,1,
+access 60d documented,V1,access,A1,1,
+access 60d documented,V2,access,A2,1,
+access 60d documented,V3,access,A3,0,commitment
+access 60d documented,V4,access,A4,1,
+continuity 15d promise,V1,continuity,C1,1,age
+continuity 15d promise,V2,continuity,C2,1,signoff
+continuity 15d promise,V3,continuity,C3,1,
+continuity 15d promise,V4,continuity,,1,missing file
+continuity 15d file,V1,continuity,C1,1,age
+continuity 15d file,V2,continuity,C2,1,signoff
+continuity 15d file,V3,continuity,C3,1,
+continuity 15d file,V4,continuity,,0,missing file
+continuity 15d documented,V1,continuity,C1,0,age
+continuity 15d documented,V2,continuity,C2,0,signoff
+continuity 15d documented,V3,continuity,C3,1,
+continuity 15d documented,V4,continuity,,0,missing file
+continuity 30d promise,V1,continuity,C1,1,age
+continuity 30d promise,V2,continuity,C2,1,signoff
+continuity 30d promise,V3,continuity,C3,1,
+continuity 30d promise,V4,continuity,,1,missing file
+continuity 30d file,V1,continuity,C1,1,age
+continuity 30d file,V2,continuity,C2,1,signoff
+continuity 30d file,V3,continuity,C3,1,
+continuity 30d file,V4,continuity,,0,missing file
+continuity 30d documented,V1,continuity,C1,0,age
+continuity 30d documented,V2,continuity,C2,0,signoff
+continuity 30d documented,V3,continuity,C3,1,
+continuity 30d documented,V4,continuity,,0,missing file
+continuity 60d promise,V1,continuity,C1,1,
+continuity 60d promise,V2,continuity,C2,1,signoff
+continuity 60d promise,V3,continuity,C3,1,
+continuity 60d promise,V4,continuity,,1,missing file
+continuity 60d file,V1,continuity,C1,1,
+continuity 60d file,V2,continuity,C2,1,signoff
+continuity 60d file,V3,continuity,C3,1,
+continuity 60d file,V4,continuity,,0,missing file
+continuity 60d documented,V1,continuity,C1,1,
+continuity 60d documented,V2,continuity,C2,0,signoff
+continuity 60d documented,V3,continuity,C3,1,
+continuity 60d documented,V4,continuity,,0,missing file

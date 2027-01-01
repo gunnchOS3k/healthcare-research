@@ -1,0 +1,11 @@
+test_balance (test_supply.Checks.test_balance) ... ok
+test_fleet (test_supply.Checks.test_fleet) ... ok
+test_flex (test_supply.Checks.test_flex) ... ok
+test_recreation (test_supply.Checks.test_recreation) ... ok
+test_scores (test_supply.Checks.test_scores) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.036s
+
+OK
+exit 0

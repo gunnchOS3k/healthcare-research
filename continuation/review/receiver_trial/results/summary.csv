@@ -1,0 +1,13 @@
+family,stream,cases,held,equivalent,different,falsely_clear_columns,falsely_clear_tuples,compared_cells,changed_cells,gaps
+prior,visits,16,10,3,3,0,0,84,4,0
+prior,A,44,35,6,3,0,0,324,4,0
+prior,B,42,33,6,3,0,0,324,4,0
+payload,A,66,0,1,65,65,65,2376,238,0
+speed,A,55,0,1,54,54,11,1980,108,0
+audit,A,6,3,2,1,0,0,108,2,0
+payload,B,66,0,1,65,65,65,2376,238,0
+speed,B,55,0,1,54,54,11,1980,108,0
+audit,B,6,3,2,1,0,0,108,2,0
+subject,visits,3,0,1,2,2,0,42,4,0
+payload,visits,3,0,0,3,3,3,42,22,0
+audit,visits,5,2,1,2,1,1,42,6,0

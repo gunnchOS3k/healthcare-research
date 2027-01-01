@@ -1,0 +1,5 @@
+check,numerator,complement,reported_pct,location
+availability_weighted,2429,8550,22.1,PMC13386445 Table 1 appointment availability and Results first paragraph
+availability_raw,952,3353,,PMC13386445 Table 1 unweighted appointment availability
+ride_weighted,1416,2667,34.8,PMC13386445 Table 1 composite and Results first paragraph
+ride_comparison,1416,2667,35.0,PMC13386445 Table 1 cells assessed against Table 3 overall row

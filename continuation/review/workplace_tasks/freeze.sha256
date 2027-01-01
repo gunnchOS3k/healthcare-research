@@ -1,0 +1,14 @@
+9521bd26fa79401873e4443b9626bdd4c9bc17546871cd2f49f652b5cb693045  design.md
+c61e601ba9f3fad43e630d2bb6ae82711cf95d1752801874a9afe48d9dfce78b  ../../movement/protocol.md
+a19033dab85e8ba09bd23b142c889362f025097a552964044bd108052393416a  ../../movement/generate.py
+121dfcfdc895ddebabe6caa8d1faa34b49d5d43afbc78014f6c78634ccd75b0e  ../../movement/WR-05/inputs/labels.csv
+bbb7224f59ab8d59cc82ef4e38f2e0a59136ceb6766c95085b37a2e174887dc8  ../../movement/WR-05/inputs/signals.csv
+49e1707970573dd44f47627ca36d7f566005b78a8fcd16d87961fb6cbabb62c1  ../../movement/results/WR-05.csv
+d422ae874b1708823b06bca3c71ea3448f449cbeba6aeec0b3eb9565d3db277c  ../../movement/results/peaks.csv
+dd4bac6bda22e71c50c476ee17dce3e474989ab846a74058124cd16b609a7b1b  ../../ergonomics/protocol.md
+43d5712cf8ce3a7b2dc46ee8f097e0f1262b676b9d48d5c0e184c1abaa52afa0  ../../ergonomics/EX-03/inputs/entries.csv
+6fa691c8db724c256763a4025d3737e6aaa353fced049fa6d09cbb858c43af73  ../../ergonomics/HW-05/inputs/work.csv
+a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766  ../../ergonomics/results/EX-03.csv
+0670aee70c403be4cb645d3793f892afa9e81af4044d4f7986a58838d0387768  ../../ergonomics/results/HW-05.csv
+4751eebd95e2731ed2b2bda39930cbb2e26298091f61157a6250623b97113d94  ../../ergonomics/results/replay.csv
+8030d556fea750de40f956a6c45765d204788912d65196470572bbb9537259bb  ../../ergonomics/results/roster.csv

@@ -1,0 +1,4 @@
+Synthetic exchange | 48 clean window comparisons
+match 8
+reject 60
+mismatch 8

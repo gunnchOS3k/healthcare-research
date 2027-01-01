@@ -1,0 +1,5 @@
+Reconstruction details
+
+Each hire week equals the original exit week plus the vacancy duration. The complete comparison ends with the last scheduled hire from the original roster, even after removing openings. For the annual view exclude costs after week 52. Treat training as an additional hire-week expense outside the internal relief pool.
+
+Start each comparison with all openings. Under voluntary eligibility remove only voluntary exits and keep every other opening. Recompute weekly coverage for surviving openings. For each subset size find the minimum and maximum total spending avoided compared with all openings. Break-even includes equality and can be unavailable. For two removals subtract the program price once from each bound. When listing tied subsets use ascending post order and report the first minimum and last maximum.

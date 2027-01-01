@@ -1,0 +1,128 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:clinical AND TITLE_ABS:trial AND TITLE_ABS:coordinator AND TITLE_ABS:workload",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aclinical+AND+TITLE_ABS%3Atrial+AND+TITLE_ABS%3Acoordinator+AND+TITLE_ABS%3Aworkload&format=json&pageSize=6&resultType=core",
+ "total": 6,
+ "records": [
+  {
+   "pmid": "40918601",
+   "doi": "10.36922/jctr025260032",
+   "pmcid": "PMC12413211",
+   "title": "Prospective evaluation of the adapted Ontario Protocol Assessment Level score for predicting clinical research coordinator workload: An internal validation study.",
+   "authorString": "Holmes K, Idris M, Harvey J, Forney L, Brinton D, Billingslea JM, Pemu P.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of clinical and translational research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40959662",
+   "doi": "10.1016/j.conctc.2025.101485",
+   "pmcid": "PMC12434995",
+   "title": "Design and refinement of a clinical trial staffing model within the evolving landscape of oncology clinical trials.",
+   "authorString": "Siglinsky E, Phan H, Meletath S, Neal A, Gerber DE, Rahimi A, Williams EL.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Contemporary clinical trials communications",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "32936710",
+   "doi": "10.1200/jop.19.00386",
+   "pmcid": null,
+   "title": "How Many Cancer Clinical Trials Can a Clinical Research Coordinator Manage? The Clinical Research Coordinator Workload Assessment Tool.",
+   "authorString": "Fabbri F, Gentili G, Serra P, Vertogen B, Andreis D, Dall'Agata M, Fabbri G, Gallà V, Massa I, Montanari E, Monti M, Pagan F, Piancastelli A, Ragazzini A, Rudnas B, Testoni S, Valmorri L, Zingaretti C, Zumaglini F, Nanni O.",
+   "pubYear": "2021",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "JCO oncology practice",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "34753515",
+   "doi": "10.1186/s40814-021-00942-9",
+   "pmcid": "PMC8576081",
+   "title": "Sugammadex, neostigmine and postoperative pulmonary complications: an international randomised feasibility and pilot trial.",
+   "authorString": "Leslie K, Chan MTV, Darvall JN, De Silva AP, Braat S, Devlin NJ, Peyton PJ, Radnor J, Lam CKM, Sidiropoulos S, Story DA.",
+   "pubYear": "2021",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Pilot and feasibility studies",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "22762552",
+   "doi": "10.3109/10428194.2012.708929",
+   "pmcid": null,
+   "title": "Tools to optimize the functionality of a leukemia clinical trial team.",
+   "authorString": "Bethelmie-Bryan B, Lord K, Holloway S, Safavi F, Shepard M, Rogers S, Harvey RD, Rodger K, Waller EK, El-Rayes B, Arellano M, Khoury HJ.",
+   "pubYear": "2013",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Leukemia & lymphoma",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "22044486",
+   "doi": "10.1186/1471-244x-11-172",
+   "pmcid": "PMC3247067",
+   "title": "Involving relatives in relapse prevention for bipolar disorder: a multi-perspective qualitative study of value and barriers.",
+   "authorString": "Peters S, Pontin E, Lobban F, Morriss R.",
+   "pubYear": "2011",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Randomized Controlled Trial",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC psychiatry",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:44:04.547883+00:00"
+}

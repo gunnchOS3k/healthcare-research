@@ -1,0 +1,15 @@
+test_profiles_and_conservation (test_outreach.Area.test_profiles_and_conservation) ... ok
+test_range_witnesses (test_outreach.Area.test_range_witnesses) ... ok
+test_all_selector_states (test_outreach.Offline.test_all_selector_states) ... ok
+test_clean_outputs (test_outreach.Offline.test_clean_outputs) ... ok
+test_dashboard_data (test_outreach.Offline.test_dashboard_data) ... ok
+test_inputs_only_and_links (test_outreach.Offline.test_inputs_only_and_links) ... ok
+test_every_event_and_deadline (test_outreach.Referrals.test_every_event_and_deadline) ... ok
+test_hidden_swap (test_outreach.Referrals.test_hidden_swap) ... ok
+test_boundary_and_zero (test_outreach.Workshop.test_boundary_and_zero) ... ok
+test_shared_budgets (test_outreach.Workshop.test_shared_budgets) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.289s
+
+OK

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'">
+<title>Repair a simulated booking</title>
+<style>
+*{box-sizing:border-box}body{font:1rem/1.5 system-ui,sans-serif;background:#f7f7f0;color:#173146;max-width:53rem;padding:1rem;margin:0 auto}
+header{font-weight:750;letter-spacing:.08em;color:#075d59;font-size:.82rem;border-top:.35rem solid;padding-top:.75rem}
+h1,h2{font-family:Georgia,serif;line-height:1.14}h1{font-size:clamp(2rem,5vw,3rem);margin:.9rem 0}h2{font-size:1.5rem}
+nav,.choices{display:flex;flex-wrap:wrap;gap:.8rem}label{font-weight:650;flex:1 1 11rem}
+select,button{font:inherit;min-height:3rem;border:1px solid #34536a;border-radius:.45rem;padding:.5rem .75rem;color:#173146;background:#fff}
+select{display:block;width:100%;margin-top:.3rem}select:focus-visible,button:focus-visible{outline:3px solid #b75116;outline-offset:.15rem}
+button{cursor:pointer;font-weight:700}button:last-child{color:white;background:#075d59}button:disabled{cursor:default;opacity:.65}
+section{margin:1rem 0;background:white;border:1px solid #bdd1cd;padding:1rem;border-radius:.8rem;min-height:15rem}
+strong{color:#075d59}small{font-size:.88rem}footer{border-top:1px solid #b1c6c4;margin-top:1.5rem;padding-top:.5rem}
+</style></head>
+<body>
+<header>EX-03 &nbsp; / &nbsp; FICTIONAL OFFICE PRACTICE</header>
+<main><h1>Repair a simulated booking</h1>
+<p>Walk through the first interrupted mismatch at full intended uptake, every second mismatch interrupted. The example uses month 1, entry 2. Voice and text are simulated controls. No audio or typed information is collected.</p>
+<div class="choices">
+<label for="policy">Recovery route<select id="policy"><option value="checkpoint">Resume checkpoint</option><option value="restart">Discard and restart</option></select></label>
+<label for="access">Available after interruption<select id="access"><option value="both">Voice and text</option><option value="voice">Voice only</option><option value="text">Text only</option><option value="none">Neither</option></select></label>
+<label for="repair">Repair seconds<select id="repair"><option>20</option><option selected>60</option><option>180</option></select></label>
+</div>
+<section aria-live="polite" id="stage"></section>
+<nav aria-label="Walkthrough"><button id="reset" type="button">Start over</button><button id="next" type="button">Start simulation</button></nav>
+<p>Before the last step, predict whether the draft can be committed. Try the other route with only one input mode available. The time for the original manual entry was 83 seconds. Compare complete entries only.</p>
+<noscript>Read the accompanying time budget for a paper walkthrough. This page requires local JavaScript.</noscript>
+</main>
+<footer>Offline, no live system. The illustrative room labels below are teaching placeholders. No actual record is created.</footer>
+<script id="examples" type="application/json">[{"uptake":"100","repair_s":"20","interrupt_every":"2","policy":"checkpoint","access":"both","month":"1","entry":"2","route":"resume","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"10.0","next_s":"37.0","elapsed_s":"94.0","committed":"1"},{"uptake":"100","repair_s":"20","interrupt_every":"2","policy":"checkpoint","access":"text","month":"1","entry":"2","route":"resume","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"10.0","next_s":"37.0","elapsed_s":"94.0","committed":"1"},{"uptake":"100","repair_s":"20","interrupt_every":"2","policy":"checkpoint","access":"voice","month":"1","entry":"2","route":"held","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"10.0","next_s":"0.0","elapsed_s":"57.0","committed":"0"},{"uptake":"100","repair_s":"20","interrupt_every":"2","policy":"checkpoint","access":"none","month":"1","entry":"2","route":"held","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"10.0","next_s":"0.0","elapsed_s":"57.0","committed":"0"},{"uptake":"100","repair_s":"20","interrupt_every":"2","policy":"restart","access":"both","month":"1","entry":"2","route":"repeat","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"10.0","next_s":"67.0","elapsed_s":"124.0","committed":"1"},{"uptake":"100","repair_s":"20","interrupt_every":"2","policy":"restart","access":"text","month":"1","entry":"2","route":"manual","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"10.0","next_s":"83.0","elapsed_s":"140.0","committed":"1"},{"uptake":"100","repair_s":"20","interrupt_every":"2","policy":"restart","access":"voice","month":"1","entry":"2","route":"repeat","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"10.0","next_s":"67.0","elapsed_s":"124.0","committed":"1"},{"uptake":"100","repair_s":"20","interrupt_every":"2","policy":"restart","access":"none","month":"1","entry":"2","route":"held","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"10.0","next_s":"0.0","elapsed_s":"57.0","committed":"0"},{"uptake":"100","repair_s":"60","interrupt_every":"2","policy":"checkpoint","access":"both","month":"1","entry":"2","route":"resume","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"30.0","next_s":"57.0","elapsed_s":"134.0","committed":"1"},{"uptake":"100","repair_s":"60","interrupt_every":"2","policy":"checkpoint","access":"text","month":"1","entry":"2","route":"resume","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"30.0","next_s":"57.0","elapsed_s":"134.0","committed":"1"},{"uptake":"100","repair_s":"60","interrupt_every":"2","policy":"checkpoint","access":"voice","month":"1","entry":"2","route":"held","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"30.0","next_s":"0.0","elapsed_s":"77.0","committed":"0"},{"uptake":"100","repair_s":"60","interrupt_every":"2","policy":"checkpoint","access":"none","month":"1","entry":"2","route":"held","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"30.0","next_s":"0.0","elapsed_s":"77.0","committed":"0"},{"uptake":"100","repair_s":"60","interrupt_every":"2","policy":"restart","access":"both","month":"1","entry":"2","route":"repeat","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"30.0","next_s":"107.0","elapsed_s":"184.0","committed":"1"},{"uptake":"100","repair_s":"60","interrupt_every":"2","policy":"restart","access":"text","month":"1","entry":"2","route":"manual","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"30.0","next_s":"83.0","elapsed_s":"160.0","committed":"1"},{"uptake":"100","repair_s":"60","interrupt_every":"2","policy":"restart","access":"voice","month":"1","entry":"2","route":"repeat","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"30.0","next_s":"107.0","elapsed_s":"184.0","committed":"1"},{"uptake":"100","repair_s":"60","interrupt_every":"2","policy":"restart","access":"none","month":"1","entry":"2","route":"held","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"30.0","next_s":"0.0","elapsed_s":"77.0","committed":"0"},{"uptake":"100","repair_s":"180","interrupt_every":"2","policy":"checkpoint","access":"both","month":"1","entry":"2","route":"resume","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"90.0","next_s":"117.0","elapsed_s":"254.0","committed":"1"},{"uptake":"100","repair_s":"180","interrupt_every":"2","policy":"checkpoint","access":"text","month":"1","entry":"2","route":"resume","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"90.0","next_s":"117.0","elapsed_s":"254.0","committed":"1"},{"uptake":"100","repair_s":"180","interrupt_every":"2","policy":"checkpoint","access":"voice","month":"1","entry":"2","route":"held","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"90.0","next_s":"0.0","elapsed_s":"137.0","committed":"0"},{"uptake":"100","repair_s":"180","interrupt_every":"2","policy":"checkpoint","access":"none","month":"1","entry":"2","route":"held","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"90.0","next_s":"0.0","elapsed_s":"137.0","committed":"0"},{"uptake":"100","repair_s":"180","interrupt_every":"2","policy":"restart","access":"both","month":"1","entry":"2","route":"repeat","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"90.0","next_s":"227.0","elapsed_s":"364.0","committed":"1"},{"uptake":"100","repair_s":"180","interrupt_every":"2","policy":"restart","access":"text","month":"1","entry":"2","route":"manual","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"90.0","next_s":"83.0","elapsed_s":"220.0","committed":"1"},{"uptake":"100","repair_s":"180","interrupt_every":"2","policy":"restart","access":"voice","month":"1","entry":"2","route":"repeat","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"90.0","next_s":"227.0","elapsed_s":"364.0","committed":"1"},{"uptake":"100","repair_s":"180","interrupt_every":"2","policy":"restart","access":"none","month":"1","entry":"2","route":"held","manual_s":"83","capture_s":"28","verify_s":"19","spent_repair_s":"90.0","next_s":"0.0","elapsed_s":"137.0","committed":"0"}]</script>
+<script>
+const examples=JSON.parse(document.getElementById('examples').textContent);
+const get=id=>document.getElementById(id);
+let step=0;
+function draw(){
+ const row=examples.find(r=>r.policy===get('policy').value&&r.access===get('access').value&&r.repair_s===get('repair').value);
+ const start=Number(row.capture_s),checked=start+Number(row.verify_s),paused=checked+Number(row.spent_repair_s);
+ const ending={resume:'Text control resumes the draft. Spend eight seconds navigating, finish repair and verify again.',
+ repeat:'Discard the old draft. Repeat capture and verification, then complete the full correction.',
+ manual:'Discard the old draft. Complete one manual entry using the text control.',
+ held:'No permitted recovery route is available. Keep the draft on hold. No record is committed.'};
+ const states=[
+ ['Before entry','The intended room is B. Start with an empty draft.',0,'Simulate capture'],
+ ['Captured','The draft shows room A. The entry is still unverified.',start,'Verify draft'],
+ ['Mismatch identified','Room A differs from intended room B. Do not commit the draft.',checked,'Begin repair'],
+ ['Repair interrupted','Half the planned correction time has elapsed. Check available controls before proceeding.',paused,'Try recovery'],
+ [row.committed==='1'?'Room B committed':'Draft on hold',ending[row.route],Number(row.elapsed_s),'End of replay']
+ ];
+ const [title,body,elapsed,label]=states[step];
+ get('stage').innerHTML='<small>Step '+(step+1)+' of 5</small><h2>'+title+'</h2><p>'+body+'</p><strong>'+elapsed+' seconds elapsed</strong>'+
+ (step===4&&row.committed==='1'?'<p>Complete entry. '+(elapsed-Number(row.manual_s))+' seconds over the manual baseline for this example.</p>':'');
+ get('next').textContent=label;
+ get('next').disabled=step===4;
+}
+function reset(){step=0; draw();}
+['policy','access','repair'].forEach(id=>get(id).addEventListener('change',reset));
+get('reset').addEventListener('click',reset);
+get('next').addEventListener('click',()=>{step=Math.min(4,step+1);draw()});
+draw();
+</script></body></html>

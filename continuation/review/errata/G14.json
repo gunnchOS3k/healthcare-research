@@ -1,0 +1,42 @@
+{
+ "url": "https://api.crossref.org/works/10.1016/j.ajic.2012.07.005",
+ "utc": "2027-01-01T19:09:27.944775+00:00",
+ "digest": "3469f110ce1ab127edcb52236cc195e9a16c70cbb770e7088a3c89be38ea40c3",
+ "fields": {
+  "DOI": "10.1016/j.ajic.2012.07.005",
+  "title": [
+   "Erratum"
+  ],
+  "volume": "40",
+  "issue": "7",
+  "page": "680",
+  "published": {
+   "date-parts": [
+    [
+     2012,
+     9
+    ]
+   ]
+  },
+  "update-to": [
+   {
+    "DOI": "10.1016/j.ajic.2012.02.029",
+    "type": "erratum",
+    "label": "Erratum",
+    "source": "publisher",
+    "updated": {
+     "date-parts": [
+      [
+       2012,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2012-09-01T00:00:00Z",
+     "timestamp": 1346457600000
+    }
+   }
+  ],
+  "relation": {}
+ }
+}

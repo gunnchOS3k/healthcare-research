@@ -1,0 +1,3 @@
+Use month and entry together to identify each row. Attempt the interface only for eligible draws. Count fallback only if an attempted row meets an outage. An outage incurs manual time alone. Only an actual interface use can require repair. Sum manual seconds minus final seconds over the year and deduct training once if any row used the interface. Treat the licensing charge as a separate annual cash item.
+
+For the labor cutoff, compute annual time saved after training with repair duration set to zero. Divide by the number of actual repairs if positive. For the cash comparison convert net seconds to hours first. Apply the chosen realization fraction only to positive savings, then use the wage and subtract the applicable fee. Count uses, repairs and fallbacks separately.

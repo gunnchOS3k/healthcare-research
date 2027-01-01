@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 690 340" font-family="sans-serif" fill="#20334a" font-size="15"><title>Transfer seconds and usable reports for aggregate task at 120 bytes per second</title><rect width="690" height="340" fill="white"/><text x="22" y="34" font-size="19">Aggregate task at 120 bytes/s · bar length shows transfer time</text>
+<text x="22" y="63">raw · 240 B</text><rect x="175" y="50" width="0.0" height="13" fill="#0d756b"/><text x="188.0" y="63">0s · 0 usable</text>
+<text x="22" y="94">raw · 1200 B</text><rect x="175" y="81" width="105.0" height="13" fill="#0d756b"/><text x="293.0" y="94">7.5s · 2 usable</text>
+<text x="22" y="125">raw · 1800 B</text><rect x="175" y="112" width="210.0" height="13" fill="#0d756b"/><text x="398.0" y="125">15s · 3 usable</text>
+<text x="22" y="156">raw · 2400 B</text><rect x="175" y="143" width="280.0" height="13" fill="#0d756b"/><text x="468.0" y="156">20s · 4 usable</text>
+<text x="22" y="187">summary · 240 B</text><rect x="175" y="174" width="28.0" height="13" fill="#984813"/><text x="216.0" y="187">2s · 4 usable</text>
+<text x="22" y="218">summary · 1200 B</text><rect x="175" y="205" width="28.0" height="13" fill="#984813"/><text x="216.0" y="218">2s · 4 usable</text>
+<text x="22" y="249">summary · 1800 B</text><rect x="175" y="236" width="28.0" height="13" fill="#984813"/><text x="216.0" y="249">2s · 4 usable</text>
+<text x="22" y="280">summary · 2400 B</text><rect x="175" y="267" width="28.0" height="13" fill="#984813"/><text x="216.0" y="280">2s · 4 usable</text>
+</svg>

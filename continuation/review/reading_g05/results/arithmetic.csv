@@ -1,0 +1,6 @@
+problem,quantity,numerator,denominator,computed,unit,interpretation
+1,baseline_idle,3330,4800,69.38,percent,consistent with R1
+1,overflow_idle,2612,4800,54.42,percent,consistent with R1
+1,absolute_decrease,718,4800,14.96,percentage points,consistent with R2
+1,relative_decrease,718,3330,21.56,percent,different reference from R2
+1,per_bed,718,24000,2.99,points per overflow bed,consistent with R3

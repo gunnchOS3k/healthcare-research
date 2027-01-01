@@ -1,0 +1,5 @@
+Reconstruction details
+
+Apply each end cutoff to the current service and all proposed partners. Then recompute priority zones by counting unique existing hours over all listed days. Include the empty partner set. Charge each selected partner once.
+
+Count unique hours by zone, day and hour within each provider. Gross coverage sums these provider counts. Partner overlap equals gross coverage less the size of their union. Count overlap with current service once per distinct slot, then remove it from the union. Show new hours separately for each zone. Compare affordable plans under each objective.

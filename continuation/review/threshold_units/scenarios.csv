@@ -1,0 +1,6 @@
+source,scenario,percent,daily_if_proportional
+scenario description,low,-20,48235.2
+scenario description,moderate,10,66323.4
+scenario description,high,30,78382.2
+alternative results,low,-33.4,40155.804
+alternative results,high,10.5,66624.870

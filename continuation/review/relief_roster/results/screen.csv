@@ -1,0 +1,7 @@
+roster,rn_min,pct_min,paid_usd,matched_minutes,break_pairs,feasible,reason
+early,960,1200,1040,1,0,0,uncovered break
+middle,960,1200,1040,1,12,12,eligible
+late,960,1200,1040,1,0,0,uncovered break
+split,960,1200,1040,1,0,0,uncovered break
+RN focus,1200,720,1040,0,0,0,role minutes
+PCT focus,720,1680,1040,0,0,0,role minutes

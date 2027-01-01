@@ -1,0 +1,5 @@
+role,existing,reduced
+booking,slot type token language reason,slot type
+contact,slot type token language,slot token
+analysis,slot type language,slot
+supervisor,slot type token language reason,slot reason

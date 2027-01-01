@@ -1,0 +1,17 @@
+voluntary_rr,end,cell,respondents,nonrespondents,respondent_voluntary,respondent_other,nonrespondent_voluntary,nonrespondent_other,voluntary_ratio,gap_pp
+free,lower,NL,75,25,7,0,3,2,1.285714,-3.380952
+free,lower,NH,280,120,16,8,20,0,2.916667,-3.380952
+free,lower,SL,350,50,16,3,0,5,0.000000,-3.380952
+free,lower,SH,70,30,1,2,2,0,4.666667,-3.380952
+free,upper,NL,75,25,5,2,5,0,3.000000,1.523810
+free,upper,NH,280,120,24,0,12,8,1.166667,1.523810
+free,upper,SL,350,50,11,8,5,0,3.181818,1.523810
+free,upper,SH,70,30,3,0,0,2,0.000000,1.523810
+one_to_three,lower,NL,75,25,7,0,3,2,1.285714,-2.380952
+one_to_three,lower,NH,280,120,16,8,20,0,2.916667,-2.380952
+one_to_three,lower,SL,350,50,14,5,2,3,1.000000,-2.380952
+one_to_three,lower,SH,70,30,2,1,1,1,1.166667,-2.380952
+one_to_three,upper,NL,75,25,5,2,5,0,3.000000,0.666667
+one_to_three,upper,NH,280,120,24,0,12,8,1.166667,0.666667
+one_to_three,upper,SL,350,50,12,7,4,1,2.333333,0.666667
+one_to_three,upper,SH,70,30,2,1,1,1,1.166667,0.666667

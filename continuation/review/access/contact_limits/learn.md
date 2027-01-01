@@ -1,0 +1,13 @@
+# Reconstruct the review limit without opening the answer key
+
+Use a blank sheet or an empty folder. Start with the [survey extract](../robust/tract_counts.csv), the [data dictionary](../robust/methods.md) and the prompts below. Hide the program and result files until step 6. No contact data are needed.
+
+1. **Define the question.** Sketch ten boxes. Give each 100 tokens. Explain the unit consumed by a token and why a random draw from a tract with 40 households and 17 joint gaps cannot contribute 100 joint gaps. Name a quantity you could never observe from the extract.
+2. **Rebuild the population.** Use county codes 18089, 18091 and 18127 together, and 18097 separately. Verify that the three line 001 estimates agree. Log zero denominators before calculating a rate. Use B28002 lines 003, 012 and 013 to get H. Subtract B28003 lines 003 and 005 to get X. Check X against the no-device marginal from B28001 line 011. Reconcile the first row by hand.
+3. **Learn the decision.** Select one of two toy tracts A and B. A has 2 joint gaps among 4 households, B has 3 among 9. At limits 2, 6 and 7 compute both scores and choose by highest value, then alphabetically. Explain why the best choice changes.
+4. **Rebuild independently.** For each region and integer cap from 1 through the largest N, compute every score from scratch. Sort descending, breaking ties by geographic ID. Retain the ten IDs in sorted ID order. Start a new interval only when membership changes. Track separate totals for the lists ranked by X and by X/N. Never sort rounded values.
+5. **Change one assumption.** At 100 compare ten independent budgets with a single 1,000-unit pool on the share list. Sort that list by share. Assign the smaller of remaining budget and N before proceeding. Record the gain and name someone who could be missed by that rule.
+6. **Challenge your build.** Compare your interval starts and exact sums with the released tables. Swap input order, include a tied case and make a zero-denominator test row. Explain any discrepancies before looking at the supplied program. Archive the independent sheet, error log and changed assumption.
+7. **Defend the analysis.** Give a 90-second briefing. A director asks whether 104 is a service threshold, why 1,000 reviews may yield fewer than 1,000 usable draws and whether these results justify a field program. Identify a competing study, name the decision it informs and propose one test that could overturn your preferred ranking.
+
+Completion requires a personally produced calculation and an independently reviewed explanation. This packet records neither.

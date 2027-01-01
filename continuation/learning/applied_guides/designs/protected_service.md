@@ -1,0 +1,19 @@
+## HF-05 and RA-03 · One shared fictional team
+
+Use districts.csv and quarter.csv. A district allocation is a nonnegative whole A, B, C triple within row capacities. Multiply slots by visit_usd for spending and staff_h for hours. Charge setup_h once per active district in that week. The quarter table gives week, paid hours, mandatory service hours and new requests for four-hour research blocks. Check the week sequence and all counts. Distinguish additional district slots from mandatory service. No roster, throughput, grant or actual deployment is assumed.
+
+### Separate controls
+
+For a weekly district-only comparison start with 16 hours. Deduct 0, 3 or 6 teaching hours. At each budget 500, 800, 1,400 or 2,200 fictional dollars, test a minimum of 0, 1, 2 or 3 per district. Among feasible triples maximize slots, then the smallest district count, then minimize spending and favor the lexicographically larger A, B, C tuple. With no budget ceiling, find the cheapest feasible allocation for each attainable visit total under each teaching and minimum pair. Resolve equal prices by greater smallest district count then larger tuple.
+
+For a separate quarter-only comparison omit districts. Add 0 or 12 relief hours each week and either lose no hours or lose eight hours in weeks 4, 8 and 12. Provide as much mandatory coverage as possible first, then up to the teaching target of 8, 16 or 24 hours per week, then fill whole research blocks in release order from remaining time. Release new requests at the beginning of each week. Track shortfalls, assigned blocks and unfilled requests. A shortfall in these controls must remain visible.
+
+### Shared constraint
+
+Use a single weekly paid pool. Add relief of 0, 12 or 20 hours each week, paid separately at 45 per hour. Use the same two loss patterns. Mandatory service is now required. Protect teaching of 0, 8, 16 or 24 hours every week and the four original per-district minimums and budgets. District work also has its own ceiling of 16 hours. That ceiling supplies no new hours. Do not subtract teaching twice. No overlap, overtime, interweek time or spending transfers, or work before release. Assume interchangeable staff, contiguous blocks and full advance knowledge of the calendar.
+
+Each week deduct mandatory coverage, teaching, district time including setup and four hours per scheduled block. Total may not exceed paid hours plus relief minus loss. Only unfilled research requests carry forward. The first weekly failure is classified in order of mandatory coverage, teaching, district cost, then district time. For the cost check use the full district ceiling before applying the remaining weekly hours. Keep a separate quarterly failure when all weeks are serviceable but the research minimum is unattainable.
+
+For every exact research count from zero through total requests maximize additional district slots. On ties minimize the sum of weekly closing backlogs, then total district spending, then prefer the lexicographically larger chronological sequence of (blocks,A,B,C) tuples. At quarterly minimums 0, 32 or 64 maximize slots first, then research count, then the same tie rules. Record infeasibility, first failing week when applicable, assignments, expenditure and slack. Compare matched losses from a baseline without academic obligations by adding teaching first and research second, then in the reverse order. Focus on weekly budget 1,400, teaching 8, district minimum one, relief 12 and no loss. Repeat under disruption.
+
+Within each fixed budget, teaching, minimum, relief and attendance setting, identify all feasible slot-and-block combinations for which neither count can improve without a worsening of the other. For each best exact block count find every nonnegative real weight λ where slots + λ times blocks ties or beats every other count. Use exact comparisons and retain empty, single-point or unbounded intervals. No weight is a measured institutional preference.

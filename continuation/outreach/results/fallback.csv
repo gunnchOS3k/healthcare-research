@@ -1,0 +1,217 @@
+setting,task,seconds,within_limit,proposed_alternative
+100 kbps Standard limit 35 retry None,Find the clinic,8.0,1,
+100 kbps Standard limit 35 retry None,Read the schedule,32.0,1,
+100 kbps Standard limit 35 retry None,Review preparation,82.0,0,Staffed callback
+100 kbps Standard limit 35 retry Schedule,Find the clinic,8.0,1,
+100 kbps Standard limit 35 retry Schedule,Read the schedule,52.0,0,Paper timetable
+100 kbps Standard limit 35 retry Schedule,Review preparation,82.0,0,Staffed callback
+100 kbps Standard limit 35 retry Every,Find the clinic,16.0,1,
+100 kbps Standard limit 35 retry Every,Read the schedule,52.0,0,Paper timetable
+100 kbps Standard limit 35 retry Every,Review preparation,127.0,0,Staffed callback
+100 kbps Standard limit 10 retry None,Find the clinic,8.0,1,
+100 kbps Standard limit 10 retry None,Read the schedule,32.0,0,Paper timetable
+100 kbps Standard limit 10 retry None,Review preparation,82.0,0,Staffed callback
+100 kbps Standard limit 10 retry Schedule,Find the clinic,8.0,1,
+100 kbps Standard limit 10 retry Schedule,Read the schedule,52.0,0,Paper timetable
+100 kbps Standard limit 10 retry Schedule,Review preparation,82.0,0,Staffed callback
+100 kbps Standard limit 10 retry Every,Find the clinic,16.0,0,Printed locator
+100 kbps Standard limit 10 retry Every,Read the schedule,52.0,0,Paper timetable
+100 kbps Standard limit 10 retry Every,Review preparation,127.0,0,Staffed callback
+100 kbps Standard limit 90 retry None,Find the clinic,8.0,1,
+100 kbps Standard limit 90 retry None,Read the schedule,32.0,1,
+100 kbps Standard limit 90 retry None,Review preparation,82.0,1,
+100 kbps Standard limit 90 retry Schedule,Find the clinic,8.0,1,
+100 kbps Standard limit 90 retry Schedule,Read the schedule,52.0,1,
+100 kbps Standard limit 90 retry Schedule,Review preparation,82.0,1,
+100 kbps Standard limit 90 retry Every,Find the clinic,16.0,1,
+100 kbps Standard limit 90 retry Every,Read the schedule,52.0,1,
+100 kbps Standard limit 90 retry Every,Review preparation,127.0,0,Staffed callback
+100 kbps Compact limit 35 retry None,Find the clinic,4.0,1,
+100 kbps Compact limit 35 retry None,Read the schedule,10.0,1,
+100 kbps Compact limit 35 retry None,Review preparation,20.0,1,
+100 kbps Compact limit 35 retry Schedule,Find the clinic,4.0,1,
+100 kbps Compact limit 35 retry Schedule,Read the schedule,19.0,1,
+100 kbps Compact limit 35 retry Schedule,Review preparation,20.0,1,
+100 kbps Compact limit 35 retry Every,Find the clinic,10.0,1,
+100 kbps Compact limit 35 retry Every,Read the schedule,19.0,1,
+100 kbps Compact limit 35 retry Every,Review preparation,34.0,1,
+100 kbps Compact limit 10 retry None,Find the clinic,4.0,1,
+100 kbps Compact limit 10 retry None,Read the schedule,10.0,1,
+100 kbps Compact limit 10 retry None,Review preparation,20.0,0,Staffed callback
+100 kbps Compact limit 10 retry Schedule,Find the clinic,4.0,1,
+100 kbps Compact limit 10 retry Schedule,Read the schedule,19.0,0,Paper timetable
+100 kbps Compact limit 10 retry Schedule,Review preparation,20.0,0,Staffed callback
+100 kbps Compact limit 10 retry Every,Find the clinic,10.0,1,
+100 kbps Compact limit 10 retry Every,Read the schedule,19.0,0,Paper timetable
+100 kbps Compact limit 10 retry Every,Review preparation,34.0,0,Staffed callback
+100 kbps Compact limit 90 retry None,Find the clinic,4.0,1,
+100 kbps Compact limit 90 retry None,Read the schedule,10.0,1,
+100 kbps Compact limit 90 retry None,Review preparation,20.0,1,
+100 kbps Compact limit 90 retry Schedule,Find the clinic,4.0,1,
+100 kbps Compact limit 90 retry Schedule,Read the schedule,19.0,1,
+100 kbps Compact limit 90 retry Schedule,Review preparation,20.0,1,
+100 kbps Compact limit 90 retry Every,Find the clinic,10.0,1,
+100 kbps Compact limit 90 retry Every,Read the schedule,19.0,1,
+100 kbps Compact limit 90 retry Every,Review preparation,34.0,1,
+25 kbps Standard limit 35 retry None,Find the clinic,26.0,1,
+25 kbps Standard limit 35 retry None,Read the schedule,122.0,0,Paper timetable
+25 kbps Standard limit 35 retry None,Review preparation,322.0,0,Staffed callback
+25 kbps Standard limit 35 retry Schedule,Find the clinic,26.0,1,
+25 kbps Standard limit 35 retry Schedule,Read the schedule,187.0,0,Paper timetable
+25 kbps Standard limit 35 retry Schedule,Review preparation,322.0,0,Staffed callback
+25 kbps Standard limit 35 retry Every,Find the clinic,43.0,0,Printed locator
+25 kbps Standard limit 35 retry Every,Read the schedule,187.0,0,Paper timetable
+25 kbps Standard limit 35 retry Every,Review preparation,487.0,0,Staffed callback
+25 kbps Standard limit 10 retry None,Find the clinic,26.0,0,Printed locator
+25 kbps Standard limit 10 retry None,Read the schedule,122.0,0,Paper timetable
+25 kbps Standard limit 10 retry None,Review preparation,322.0,0,Staffed callback
+25 kbps Standard limit 10 retry Schedule,Find the clinic,26.0,0,Printed locator
+25 kbps Standard limit 10 retry Schedule,Read the schedule,187.0,0,Paper timetable
+25 kbps Standard limit 10 retry Schedule,Review preparation,322.0,0,Staffed callback
+25 kbps Standard limit 10 retry Every,Find the clinic,43.0,0,Printed locator
+25 kbps Standard limit 10 retry Every,Read the schedule,187.0,0,Paper timetable
+25 kbps Standard limit 10 retry Every,Review preparation,487.0,0,Staffed callback
+25 kbps Standard limit 90 retry None,Find the clinic,26.0,1,
+25 kbps Standard limit 90 retry None,Read the schedule,122.0,0,Paper timetable
+25 kbps Standard limit 90 retry None,Review preparation,322.0,0,Staffed callback
+25 kbps Standard limit 90 retry Schedule,Find the clinic,26.0,1,
+25 kbps Standard limit 90 retry Schedule,Read the schedule,187.0,0,Paper timetable
+25 kbps Standard limit 90 retry Schedule,Review preparation,322.0,0,Staffed callback
+25 kbps Standard limit 90 retry Every,Find the clinic,43.0,1,
+25 kbps Standard limit 90 retry Every,Read the schedule,187.0,0,Paper timetable
+25 kbps Standard limit 90 retry Every,Review preparation,487.0,0,Staffed callback
+25 kbps Compact limit 35 retry None,Find the clinic,10.0,1,
+25 kbps Compact limit 35 retry None,Read the schedule,34.0,1,
+25 kbps Compact limit 35 retry None,Review preparation,74.0,0,Staffed callback
+25 kbps Compact limit 35 retry Schedule,Find the clinic,10.0,1,
+25 kbps Compact limit 35 retry Schedule,Read the schedule,55.0,0,Paper timetable
+25 kbps Compact limit 35 retry Schedule,Review preparation,74.0,0,Staffed callback
+25 kbps Compact limit 35 retry Every,Find the clinic,19.0,1,
+25 kbps Compact limit 35 retry Every,Read the schedule,55.0,0,Paper timetable
+25 kbps Compact limit 35 retry Every,Review preparation,115.0,0,Staffed callback
+25 kbps Compact limit 10 retry None,Find the clinic,10.0,1,
+25 kbps Compact limit 10 retry None,Read the schedule,34.0,0,Paper timetable
+25 kbps Compact limit 10 retry None,Review preparation,74.0,0,Staffed callback
+25 kbps Compact limit 10 retry Schedule,Find the clinic,10.0,1,
+25 kbps Compact limit 10 retry Schedule,Read the schedule,55.0,0,Paper timetable
+25 kbps Compact limit 10 retry Schedule,Review preparation,74.0,0,Staffed callback
+25 kbps Compact limit 10 retry Every,Find the clinic,19.0,0,Printed locator
+25 kbps Compact limit 10 retry Every,Read the schedule,55.0,0,Paper timetable
+25 kbps Compact limit 10 retry Every,Review preparation,115.0,0,Staffed callback
+25 kbps Compact limit 90 retry None,Find the clinic,10.0,1,
+25 kbps Compact limit 90 retry None,Read the schedule,34.0,1,
+25 kbps Compact limit 90 retry None,Review preparation,74.0,1,
+25 kbps Compact limit 90 retry Schedule,Find the clinic,10.0,1,
+25 kbps Compact limit 90 retry Schedule,Read the schedule,55.0,1,
+25 kbps Compact limit 90 retry Schedule,Review preparation,74.0,1,
+25 kbps Compact limit 90 retry Every,Find the clinic,19.0,1,
+25 kbps Compact limit 90 retry Every,Read the schedule,55.0,1,
+25 kbps Compact limit 90 retry Every,Review preparation,115.0,0,Staffed callback
+800 kbps Standard limit 35 retry None,Find the clinic,2.75,1,
+800 kbps Standard limit 35 retry None,Read the schedule,5.75,1,
+800 kbps Standard limit 35 retry None,Review preparation,12.0,1,
+800 kbps Standard limit 35 retry Schedule,Find the clinic,2.75,1,
+800 kbps Standard limit 35 retry Schedule,Read the schedule,12.625,1,
+800 kbps Standard limit 35 retry Schedule,Review preparation,12.0,1,
+800 kbps Standard limit 35 retry Every,Find the clinic,8.125,1,
+800 kbps Standard limit 35 retry Every,Read the schedule,12.625,1,
+800 kbps Standard limit 35 retry Every,Review preparation,22.0,1,
+800 kbps Standard limit 10 retry None,Find the clinic,2.75,1,
+800 kbps Standard limit 10 retry None,Read the schedule,5.75,1,
+800 kbps Standard limit 10 retry None,Review preparation,12.0,0,Staffed callback
+800 kbps Standard limit 10 retry Schedule,Find the clinic,2.75,1,
+800 kbps Standard limit 10 retry Schedule,Read the schedule,12.625,0,Paper timetable
+800 kbps Standard limit 10 retry Schedule,Review preparation,12.0,0,Staffed callback
+800 kbps Standard limit 10 retry Every,Find the clinic,8.125,1,
+800 kbps Standard limit 10 retry Every,Read the schedule,12.625,0,Paper timetable
+800 kbps Standard limit 10 retry Every,Review preparation,22.0,0,Staffed callback
+800 kbps Standard limit 90 retry None,Find the clinic,2.75,1,
+800 kbps Standard limit 90 retry None,Read the schedule,5.75,1,
+800 kbps Standard limit 90 retry None,Review preparation,12.0,1,
+800 kbps Standard limit 90 retry Schedule,Find the clinic,2.75,1,
+800 kbps Standard limit 90 retry Schedule,Read the schedule,12.625,1,
+800 kbps Standard limit 90 retry Schedule,Review preparation,12.0,1,
+800 kbps Standard limit 90 retry Every,Find the clinic,8.125,1,
+800 kbps Standard limit 90 retry Every,Read the schedule,12.625,1,
+800 kbps Standard limit 90 retry Every,Review preparation,22.0,1,
+800 kbps Compact limit 35 retry None,Find the clinic,2.25,1,
+800 kbps Compact limit 35 retry None,Read the schedule,3.0,1,
+800 kbps Compact limit 35 retry None,Review preparation,4.25,1,
+800 kbps Compact limit 35 retry Schedule,Find the clinic,2.25,1,
+800 kbps Compact limit 35 retry Schedule,Read the schedule,8.5,1,
+800 kbps Compact limit 35 retry Schedule,Review preparation,4.25,1,
+800 kbps Compact limit 35 retry Every,Find the clinic,7.375,1,
+800 kbps Compact limit 35 retry Every,Read the schedule,8.5,1,
+800 kbps Compact limit 35 retry Every,Review preparation,10.375,1,
+800 kbps Compact limit 10 retry None,Find the clinic,2.25,1,
+800 kbps Compact limit 10 retry None,Read the schedule,3.0,1,
+800 kbps Compact limit 10 retry None,Review preparation,4.25,1,
+800 kbps Compact limit 10 retry Schedule,Find the clinic,2.25,1,
+800 kbps Compact limit 10 retry Schedule,Read the schedule,8.5,1,
+800 kbps Compact limit 10 retry Schedule,Review preparation,4.25,1,
+800 kbps Compact limit 10 retry Every,Find the clinic,7.375,1,
+800 kbps Compact limit 10 retry Every,Read the schedule,8.5,1,
+800 kbps Compact limit 10 retry Every,Review preparation,10.375,0,Staffed callback
+800 kbps Compact limit 90 retry None,Find the clinic,2.25,1,
+800 kbps Compact limit 90 retry None,Read the schedule,3.0,1,
+800 kbps Compact limit 90 retry None,Review preparation,4.25,1,
+800 kbps Compact limit 90 retry Schedule,Find the clinic,2.25,1,
+800 kbps Compact limit 90 retry Schedule,Read the schedule,8.5,1,
+800 kbps Compact limit 90 retry Schedule,Review preparation,4.25,1,
+800 kbps Compact limit 90 retry Every,Find the clinic,7.375,1,
+800 kbps Compact limit 90 retry Every,Read the schedule,8.5,1,
+800 kbps Compact limit 90 retry Every,Review preparation,10.375,1,
+0 kbps Standard limit 35 retry None,Find the clinic,-1,0,Printed locator
+0 kbps Standard limit 35 retry None,Read the schedule,-1,0,Paper timetable
+0 kbps Standard limit 35 retry None,Review preparation,-1,0,Staffed callback
+0 kbps Standard limit 35 retry Schedule,Find the clinic,-1,0,Printed locator
+0 kbps Standard limit 35 retry Schedule,Read the schedule,-1,0,Paper timetable
+0 kbps Standard limit 35 retry Schedule,Review preparation,-1,0,Staffed callback
+0 kbps Standard limit 35 retry Every,Find the clinic,-1,0,Printed locator
+0 kbps Standard limit 35 retry Every,Read the schedule,-1,0,Paper timetable
+0 kbps Standard limit 35 retry Every,Review preparation,-1,0,Staffed callback
+0 kbps Standard limit 10 retry None,Find the clinic,-1,0,Printed locator
+0 kbps Standard limit 10 retry None,Read the schedule,-1,0,Paper timetable
+0 kbps Standard limit 10 retry None,Review preparation,-1,0,Staffed callback
+0 kbps Standard limit 10 retry Schedule,Find the clinic,-1,0,Printed locator
+0 kbps Standard limit 10 retry Schedule,Read the schedule,-1,0,Paper timetable
+0 kbps Standard limit 10 retry Schedule,Review preparation,-1,0,Staffed callback
+0 kbps Standard limit 10 retry Every,Find the clinic,-1,0,Printed locator
+0 kbps Standard limit 10 retry Every,Read the schedule,-1,0,Paper timetable
+0 kbps Standard limit 10 retry Every,Review preparation,-1,0,Staffed callback
+0 kbps Standard limit 90 retry None,Find the clinic,-1,0,Printed locator
+0 kbps Standard limit 90 retry None,Read the schedule,-1,0,Paper timetable
+0 kbps Standard limit 90 retry None,Review preparation,-1,0,Staffed callback
+0 kbps Standard limit 90 retry Schedule,Find the clinic,-1,0,Printed locator
+0 kbps Standard limit 90 retry Schedule,Read the schedule,-1,0,Paper timetable
+0 kbps Standard limit 90 retry Schedule,Review preparation,-1,0,Staffed callback
+0 kbps Standard limit 90 retry Every,Find the clinic,-1,0,Printed locator
+0 kbps Standard limit 90 retry Every,Read the schedule,-1,0,Paper timetable
+0 kbps Standard limit 90 retry Every,Review preparation,-1,0,Staffed callback
+0 kbps Compact limit 35 retry None,Find the clinic,-1,0,Printed locator
+0 kbps Compact limit 35 retry None,Read the schedule,-1,0,Paper timetable
+0 kbps Compact limit 35 retry None,Review preparation,-1,0,Staffed callback
+0 kbps Compact limit 35 retry Schedule,Find the clinic,-1,0,Printed locator
+0 kbps Compact limit 35 retry Schedule,Read the schedule,-1,0,Paper timetable
+0 kbps Compact limit 35 retry Schedule,Review preparation,-1,0,Staffed callback
+0 kbps Compact limit 35 retry Every,Find the clinic,-1,0,Printed locator
+0 kbps Compact limit 35 retry Every,Read the schedule,-1,0,Paper timetable
+0 kbps Compact limit 35 retry Every,Review preparation,-1,0,Staffed callback
+0 kbps Compact limit 10 retry None,Find the clinic,-1,0,Printed locator
+0 kbps Compact limit 10 retry None,Read the schedule,-1,0,Paper timetable
+0 kbps Compact limit 10 retry None,Review preparation,-1,0,Staffed callback
+0 kbps Compact limit 10 retry Schedule,Find the clinic,-1,0,Printed locator
+0 kbps Compact limit 10 retry Schedule,Read the schedule,-1,0,Paper timetable
+0 kbps Compact limit 10 retry Schedule,Review preparation,-1,0,Staffed callback
+0 kbps Compact limit 10 retry Every,Find the clinic,-1,0,Printed locator
+0 kbps Compact limit 10 retry Every,Read the schedule,-1,0,Paper timetable
+0 kbps Compact limit 10 retry Every,Review preparation,-1,0,Staffed callback
+0 kbps Compact limit 90 retry None,Find the clinic,-1,0,Printed locator
+0 kbps Compact limit 90 retry None,Read the schedule,-1,0,Paper timetable
+0 kbps Compact limit 90 retry None,Review preparation,-1,0,Staffed callback
+0 kbps Compact limit 90 retry Schedule,Find the clinic,-1,0,Printed locator
+0 kbps Compact limit 90 retry Schedule,Read the schedule,-1,0,Paper timetable
+0 kbps Compact limit 90 retry Schedule,Review preparation,-1,0,Staffed callback
+0 kbps Compact limit 90 retry Every,Find the clinic,-1,0,Printed locator
+0 kbps Compact limit 90 retry Every,Read the schedule,-1,0,Paper timetable
+0 kbps Compact limit 90 retry Every,Review preparation,-1,0,Staffed callback

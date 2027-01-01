@@ -1,0 +1,9 @@
+task,role,required
+book,booking,slot type
+reschedule,booking,slot type token
+remind,contact,slot token
+translate,contact,slot token language
+count,analysis,slot
+stratify,analysis,slot type
+approve,supervisor,slot type reason
+review_route,supervisor,slot reason language

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Who releases the room? · A01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.52 system-ui,sans-serif;color:#173744;background:#f5f4ef;font-variant-numeric:tabular-nums}main,header div{margin:auto;max-width:1060px;padding:22px}header{background:#133745;color:#fff}header div{padding-block:34px}h1,h2,p{margin:0 0 10px}h1,h2{font-family:Georgia,serif;line-height:1.12;font-weight:500}h1{font-size:clamp(2.3rem,5vw,3.8rem)}h2{font-size:1.8rem}header p,section>p{max-width:74ch}small,summary{font-size:14px}.over{font-size:12px;font-weight:750;letter-spacing:2px;text-transform:uppercase;color:#90ddd0;margin-bottom:12px}section{background:white;border:1px solid #d1deda;border-radius:13px;padding:22px;margin:18px 0}label{display:grid;gap:4px;font-size:14px;font-weight:650}select,input,button{padding:10px;font:inherit;background:white;border:1px solid #8da8a7;border-radius:7px;color:inherit}input{width:100%;max-width:145px}select{max-width:100%}button{background:#11574f;border:0;color:white;cursor:pointer;padding-inline:20px}a{color:#095e61;text-underline-offset:4px}nav,.controls{display:flex;gap:16px;flex-wrap:wrap;align-items:end}nav{padding-block:12px}nav a{font-size:14px}strong{font-weight:710}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:16px 0}.box{border-top:4px solid #0b7768;padding:13px 15px;background:#edf6f3;border-radius:5px}.box:last-child{border-color:#aa4a2f;background:#fcf3ea}.big{display:block;font-size:1.75rem;line-height:1.4}svg{width:100%;height:auto;display:block;margin:8px auto 4px}.scroll{overflow:auto;margin-top:16px}table{border-collapse:collapse;text-align:right;width:100%;font-size:15px}th,td{padding:9px 8px;border-bottom:1px solid #d7e2df}th:first-child{text-align:left}thead th{font-size:13px}caption{text-align:left;font-weight:700}summary{cursor:pointer;padding:12px 0}#error{color:#8c3318;font-weight:700}.info{padding:12px 14px;border-left:4px solid #0b7768;background:#f4f8f7}footer{font-size:14px;margin:22px 0 40px}
+@media(max-width:665px){main,header div,section{padding:14px}header div{padding-block:24px}.grid{grid-template-columns:1fr}.controls{gap:12px}.controls label{flex:1 0 110px}td,th{padding:8px 6px}table{font-size:14px}h2{font-size:1.55rem}.box{padding:12px}section{margin:14px 0}}
+</style>
+<header><div><p class="over">A01 &nbsp;/&nbsp; Medical center &nbsp; · &nbsp; Private simulation</p>
+<h1>Who releases the room?</h1>
+<p>A cart shortens cleaning. An extra two hours of office coverage lets staff confirm more rooms before closing. Keep the same arrivals and change the rule for admitting the next person.</p></div></header>
+<main>
+<nav><a href="Rebuild.zip" download>Practice packet</a><a href="design.md">Rules</a><a href="README.md">Study guide</a><a href="evidence.md">Sources</a><a href="answers.md">Answer key</a></nav>
+<div class="controls"><label>Early requests<select id=e><option>9</option><option selected>16</option></select></label>
+<label>New per day<select id=n><option>6</option><option selected>10</option><option>14</option></select></label>
+<label>Arrival stream<input id=s type=number min=0 max=255 value=0 step=1></label><button id=reset>Reset all</button></div>
+<section><h2>1 &nbsp; What changes the wait?</h2>
+<p>Each dot is one three-day arrival stream. Above zero means the cart left people waiting longer than relief did. The band marks a one-cycle difference in either direction. The dark ring tracks the same stream in both panels.</p>
+<div id=error role=alert></div><div id=contrasts class=grid aria-live=polite></div><p id=change class=info></p>
+<details><summary>Read the numbers for all 256 streams</summary><div id=raw class=scroll tabindex=0></div></details>
+<nav><a href="results/paired.csv" download>All pairs</a><a href="results/runs.csv" download>All 9,216 runs</a></nav>
+</section>
+<section><h2>2 &nbsp; Does the choice pay for itself?</h2>
+<p>These training averages include the first two days and every paid day through the last audit. The over-hour share and average wait cover new arrivals only. Late counts streams missing the hour 168 deadline.</p>
+<div class=controls><label>Release rule<select id=g><option value=linked>Office post</option><option value=separate>Cleaning only</option></select></label>
+<label>Cart premium per cleaning day ($)<input id=fee type=number min=0 max=1000 value=96 step=.01></label></div>
+<div id=plans class=scroll tabindex=0></div><p id=price class=info aria-live=polite></p>
+<nav><a href="results/policies.csv" download>Policy averages</a><a href="results/contrasts.csv" download>Cost breakdown</a></nav>
+</section>
+<section><h2>3 &nbsp; Which plan fits the reserve?</h2>
+<p>Separate follow-up with 16 early requests, 10 new arrivals per day and a fixed $96 cart premium. The reserve covers the largest training shortfall under 30-day settlement. Change the cleaning time and reserve to test both rules on 256 fresh streams.</p>
+<div class=controls><label>Cleaning minutes<select id=w><option>30</option><option>35</option><option>40</option><option>45</option></select></label>
+<label>Reserve ($)<input id=b type=number min=0 max=99999 value=4506 step=1></label></div>
+<div id=outcome class=grid aria-live=polite></div>
+<p>Among plans that fit and finish on time in every training run, keep those within 15 minutes of the shortest average wait. Select the lowest average cost from that set. New streams test the choice without changing it.</p>
+<nav><a href="reserve.md">Decision rule</a><a href="evaluation/choices.csv" download>Thresholds</a><a href="evaluation/streams.csv" download>Follow-up runs</a></nav>
+</section>
+<footer>All visits, payments and screens are fictional. A room may have mandatory release requirements. This tool cannot authorize a change in practice or establish equipment performance. Everything runs locally.</footer>
+</main>
+<script>
+const data=/*DATA*/,id=x=>document.getElementById(x),val=x=>Number(id(x).value),fmt=x=>Number(x).toFixed(2),usd=x=>Number(x).toLocaleString('en-US',{style:'currency',currency:'USD'})
+const names={base:'Regular',cart:'Cart',relief:'Office relief',hold:'Hold'}, gates={separate:'Cleaning only',linked:'Office post'}
+function valid(x){return id(x).value!==''&&id(x).checkValidity()}
+function table(head,rows,label){return '<table><caption>'+label+'</caption><thead><tr>'+head.map(v=>'<th scope=col>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr><th scope=row>'+row[0]+'</th>'+row.slice(1).map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function compare(){
+ const match=r=>r.early==val('e')&&r.n==val('n'),z=data.paired.filter(match),a=data.contrasts.filter(match),gap=data.interaction.find(match)
+ const pts=z.flatMap(r=>[+r.separate_min,+r.linked_min]),lo=Math.floor(Math.min(-20,...pts)/10)*10,hi=Math.ceil(Math.max(20,...pts)/10)*10,toY=v=>12+165*(hi-v)/(hi-lo)
+ id('error').textContent=valid('s')?'':'Choose a whole stream number from 0 through 255.'
+ id('contrasts').innerHTML=a.map((r,j)=>{
+   const g=r.gate,k=g+'_min',idx=val('s'),c=j?'#a5442b':'#087261'
+   let svg='<svg viewBox="0 0 380 205" role="img" aria-label="'+gates[g]+' cart minus relief minutes by stream, mean '+fmt(r.mean_min)+'"><rect x="44" width="328" y="'+toY(15)+'" height="'+(toY(-15)-toY(15))+'" fill="#193842" opacity=".09"/>'
+   for(let y of [hi,0,lo])svg+='<path d="M44 '+toY(y)+' h328" stroke="#889b9a"/><text x="39" y="'+(toY(y)+4)+'" text-anchor="end" font-size="13">'+y+'</text>'
+   const dot=(i,rad,col)=>'<circle cx="'+(46+i*1.26)+'" cy="'+toY(+z[i][k])+'" r="'+rad+'" '+col+'/>'
+   svg+=z.map((_,i)=>dot(i,2.1,'fill="'+c+'" opacity=".7"')).join('')
+   if(valid('s'))svg+=dot(idx,5.3,'fill="none" stroke="#142f40" stroke-width="2"')
+   return '<div class=box><strong>'+gates[g]+'</strong><b class=big>'+fmt(r.mean_min)+' min</b>Cart minus relief on average<br>Simulation interval '+fmt(r.low)+' to '+fmt(r.high)+svg+'<text x="44" y="199" font-size="13">Stream 0</text><text x="370" y="199" text-anchor="end" font-size="13">255</text></svg>'+(valid('s')?'Stream '+idx+' gives '+fmt(z[idx][k])+' min. ':'')+'<br>One-cycle screen &nbsp; <strong>'+(r.screen==='unresolved'?'Unresolved':names[r.screen])+'</strong></div>'
+ }).join('')
+ id('change').textContent='Requiring a post shifts the mean difference by '+fmt(gap.mean_min)+' minutes. The faster option switches in '+gap.reversals+' streams. In '+gap.strong+' of those, both differences exceed 15 minutes in magnitude.'
+ id('raw').innerHTML=table(['Stream','Clean','Post','Change'],z.map(r=>[r.seed,fmt(r.separate_min),fmt(r.linked_min),fmt(r.change_min)]),'Paired wait differences in minutes')
+ const g=id('g').value,r=a.find(d=>d.gate===g)
+ id('plans').innerHTML=valid('fee')?table(['Plan','Mean min','Over 1 h','Avg. cost','Late'],data.policies.filter(x=>match(x)&&x.gate===g).map(x=>[names[x.plan],fmt(x.mean_wait),fmt(x.over60_pct)+'%',usd(+x.full_cost+(x.plan==='cart'?(val('fee')-96)*x.cleaning_days:0)),x.deadline_misses]),gates[g]+' · 256 streams'):''
+ id('price').textContent=valid('fee')?'A daily premium of '+usd(r.tie_cart_day)+' ties relief on mean cost, rounded to cents. Changing the price leaves all timing unchanged.':'Enter $0 to $1,000 in dollars and cents.'
+}
+function reserve(){
+ if(!valid('b')){id('outcome').textContent='Enter a whole dollar reserve from 0 through 99,999.';return}
+ id('outcome').innerHTML=Object.keys(gates).map(g=>{
+   const r=data.choices.filter(x=>x.gate===g&&+x.width===val('w')&&+x.reserve<=val('b')).at(-1)
+   let z='<div class=box><strong>'+gates[g]+'</strong><b class=big>'+names[r.choice]+'</b>'
+   if(r.choice==='hold')return z+'No plan covers every training stream.</div>'
+   let runs=data.new.find(x=>x.gate===g&&x.plan===r.choice&&+x.start===256&&+x.width===(r.choice==='cart'?val('w'):45))
+   return z+'New mean wait &nbsp; '+fmt(r.test_min)+' min<br>New mean cost &nbsp; '+usd(r.test_usd)+'<br>Largest advance &nbsp; '+usd(runs.max_advance)+'<br>Missed deadline &nbsp; '+r.late+' of 256<br>Worst uncovered &nbsp; '+usd(Math.max(0,+runs.max_advance-val('b')))+'</div>'
+ }).join('')
+}
+for(let x of ['e','n','s','g','fee'])id(x).oninput=compare
+for(let x of ['w','b'])id(x).oninput=reserve
+id('reset').onclick=()=>{for(let [k,v] of Object.entries({e:16,n:10,g:'linked',s:0,w:30,b:4506,fee:96}))id(k).value=v;compare();reserve()}
+compare();reserve()
+</script></html>

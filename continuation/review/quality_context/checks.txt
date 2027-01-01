@@ -1,0 +1,33 @@
+Fri Jan  1 18:41:38 UTC 2027
+Python 3.14.7
+sources.md: OK
+source_check.txt: OK
+retrieve.py: OK
+design.md: OK
+agency.csv: OK
+../../benchmark/input.csv: OK
+../../benchmark/metadata.json: OK
+../../benchmark/results/HQ-01.csv: OK
+../../benchmark/results/exclusions.csv: OK
+../../labs/HQ-01/comparison.csv: OK
+../quality_denominators/results/HQ-01.csv: OK
+../quality_denominators/results/exclusions.csv: OK
+test_all_paired_intervals_exhaustive (test_context.Context.test_all_paired_intervals_exhaustive) ... ok
+test_certificates (test_context.Context.test_certificates) ... ok
+test_continuous_interior_and_tied_endpoints (test_context.Context.test_continuous_interior_and_tied_endpoints) ... ok
+test_denominators_and_codes (test_context.Context.test_denominators_and_codes) ... ok
+test_refuse_drift (test_context.Context.test_refuse_drift) ... ok
+test_static_display_and_regeneration (test_context.Context.test_static_display_and_regeneration) ... ok
+test_workload_and_key_loss (test_context.Context.test_workload_and_key_loss) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.359s
+
+OK
+
+1 January 2027 UTC · node card.cjs
+Chrome 159.0.8154.113
+1366 px | offline, dimensions, summary cells and contrast OK
+390 px | offline, dimensions, summary cells and contrast OK
+320 px | offline, dimensions, summary cells and contrast OK
+Phone widths used browser emulation. No physical phone, screen reader, printed page or human review was assessed.

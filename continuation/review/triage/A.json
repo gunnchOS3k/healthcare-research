@@ -1,0 +1,113 @@
+{
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A42460593+OR+EXT_ID%3A18387699+OR+EXT_ID%3A38856785+OR+EXT_ID%3A43192180+OR+EXT_ID%3A38265848+OR+EXT_ID%3A43202030+OR+EXT_ID%3A42131597%29&format=json&pageSize=20&resultType=core",
+ "utc": "2026-12-27T20:20:32.634983+00:00",
+ "records": {
+  "A01": {
+   "pmid": "42460593",
+   "title": "Digital Twins for Decision Making: Combining Ambulance and ED Facility Resources.",
+   "pmcid": null,
+   "doi": "10.3233/shti260965",
+   "characters": 920,
+   "description_digest": "6d593ce70fc9fea2161020f16113c623ff1e5ed75e833e655dc527072f5591d2",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "A02": {
+   "pmid": "18387699",
+   "title": "Forecasting emergency department crowding: a discrete event simulation.",
+   "pmcid": "PMC7252622",
+   "doi": "10.1016/j.annemergmed.2007.12.011",
+   "characters": 1846,
+   "description_digest": "c5b021cd8f5cad3fafca62c82b15467f1dab64a549c0b476b5d7d85e3a8960fa",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Validation Study",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "notices": null
+  },
+  "A03": {
+   "pmid": "38856785",
+   "title": "Managing low-acuity patients in an Emergency Department through simulation-based multiobjective optimization using a neural network metamodel.",
+   "pmcid": "PMC11461778",
+   "doi": "10.1007/s10729-024-09678-3",
+   "characters": 1213,
+   "description_digest": "c697f7cf9d29695b2e67b017fafe822c103b5a2082d548acc66fe93af929d712",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "A04": {
+   "pmid": "43192180",
+   "title": "The Relationship Between Nurses' Exposure to Toxic Leadership Behaviors and Job Satisfaction, Burnout, and Turnover Intentions.",
+   "pmcid": null,
+   "doi": "10.1097/nna.0000000000001808",
+   "characters": 924,
+   "description_digest": "7d762cfdd97b76da8ddc5568bde11fb4d3b7d2915d9da086b2f593a6ff1d7037",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "A05": {
+   "pmid": "38265848",
+   "title": "Value of Electronic Health Records Measured Using Financial and Clinical Outcomes: Quantitative Study.",
+   "pmcid": "PMC10851116",
+   "doi": "10.2196/52524",
+   "characters": 2566,
+   "description_digest": "239207663b2812145906a75e0930e67ac74abe5c69a0f660b771b09e298a2d27",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "A06": {
+   "pmid": "43202030",
+   "title": "Implementing Hospital-Level Digital Transformation: A Scoping Review Using the i-PARIHS Framework.",
+   "pmcid": "PMC13876231",
+   "doi": "10.2147/jhl.s656141",
+   "characters": 2537,
+   "description_digest": "7a1534cc13fabca6513c16113dafea6aac366eb7095e4545f67897579ffcb76a",
+   "types": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "A07": {
+   "pmid": "42131597",
+   "title": "Non-technical skills in acute care: an umbrella review of assessment, training, and implications for emergency department practice.",
+   "pmcid": "PMC13160740",
+   "doi": "10.3389/fmed.2026.1791714",
+   "characters": 2540,
+   "description_digest": "94cac717799d9a12a527f566f662672d81df394628fa2f92f5468f21d0426818",
+   "types": {
+    "pubType": [
+     "Systematic Review",
+     "systematic-review",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  }
+ }
+}

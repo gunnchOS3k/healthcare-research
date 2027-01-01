@@ -1,0 +1,12 @@
+test_archived_no_change_schedules (test_shared_ward.SharedWard.test_archived_no_change_schedules) ... ok
+test_byte_reconstruction (test_shared_ward.SharedWard.test_byte_reconstruction) ... ok
+test_closed_forms_all_outcomes (test_shared_ward.SharedWard.test_closed_forms_all_outcomes) ... ok
+test_each_path_and_interaction_shares (test_shared_ward.SharedWard.test_each_path_and_interaction_shares) ... ok
+test_missing_duplicate_mislinked_and_altered_inputs (test_shared_ward.SharedWard.test_missing_duplicate_mislinked_and_altered_inputs) ... ok
+test_raw_lines_and_pair_identity (test_shared_ward.SharedWard.test_raw_lines_and_pair_identity) ... ok
+test_rebuild_all_metrics_from_visit_ledgers (test_shared_ward.SharedWard.test_rebuild_all_metrics_from_visit_ledgers) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.165s
+
+OK

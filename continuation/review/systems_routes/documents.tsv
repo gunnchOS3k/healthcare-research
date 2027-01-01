@@ -1,0 +1,9 @@
+candidate	role	path	digest	abstract_tokens	excluding_bold_labels	screen_200	hs_exact_labels	hs_ordered_set	keyword_marker	tables	inline_images	named_lines	ai_marker_lines	availability_heading	local_links	required	missing_from_direct	generated_input	stage	direct_result_links	matched
+A01	teaching draft	projects/EX-01/A01.md	b2852d87930de37ecd82624e91309520c181b11570244ab2f2c2126daf1cef58	172	168	neither over	Results	no	no	2	0	3	7|73	no	7	arrivals.csv|assumptions.json|run.py	-	-	direct	2	4
+A02	teaching draft	projects/HA-01/A02.md	f5ea6c0de887c96543bd945a0c762ba7cd32d9adcd1b54967167f53d5ee3bc1d	108	108	neither over	-	no	no	2	0	3	5	no	8	run.py	-	results/visits.csv	direct	5	8
+B05	teaching draft	projects/AI-01/B05.md	6638df3e7cbd67e505a0fad3ca2d3329484c31514a8a76f7c86127148ad20e70	178	174	neither over	Results	no	no	2	0	3	5|67	no	8	demand.csv|run.py	-	-	direct	4	4
+G01	teaching draft	projects/SC-01/G01.md	7e437bb151d64bb155e69eda6ab73abd7353b9b48b6378a2588eb39bc783a899	147	147	neither over	-	no	no	1	0	3	5|80	no	6	inputs.json|run.py	-	-	direct	3	5
+G03	teaching draft	projects/HW-02/G03.md	38b883cb43fa2ec024c8010e08ac8aea2381be0ac585eccfe326039b89f6069b	187	183	neither over	Results	no	no	2	0	3	5|75	no	9	arrivals.csv|rosters.csv|run.py	-	-	direct	4	4
+G05	teaching draft	projects/OR-01/G05.md	523a65a2c0f4dfbf47f4a7692913179e6119575fb4a459dd79c995e41eb5e314	174	170	neither over	Results	no	no	1	0	3	5|93	no	0	cases.csv|run.py	cases.csv|run.py	-	folder repair	0	3
+G13	teaching draft	projects/RA-02/G13.md	bdbe98adbf31d45b2e13e52bd12a2a204a491c9e19860cc12aa43a0ad60d7140	211	207	both over	Results	no	no	2	0	3	7	no	7	limits.json|proposals.csv|run.py	-	-	direct	2	4
+G20	component	projects/HQ-05/QI01.md	0873d6ae4ffaaefce9da616b16d4a62a92ad9fb19204f75b65548c8cc1b2a7f5	182	178	n/a	n/a	n/a	no	2	0	3	5|68	no	9	audit.csv|run.py|weeks.csv	-	-	direct	5	5

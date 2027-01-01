@@ -1,0 +1,11 @@
+test_clean (test_people.Extensions.test_clean) ... ok
+test_collections (test_people.Extensions.test_collections) ... ok
+test_content (test_people.Extensions.test_content) ... ok
+test_dedup (test_people.Extensions.test_dedup) ... ok
+test_itinerary (test_people.Extensions.test_itinerary) ... ok
+test_shifts (test_people.Extensions.test_shifts) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK

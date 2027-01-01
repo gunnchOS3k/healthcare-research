@@ -1,0 +1,14 @@
+test_clocks_independently (test_alignment.Alignment.test_clocks_independently) ... ok
+test_crossing_partition (test_alignment.Alignment.test_crossing_partition) ... ok
+test_effective_index_and_boundaries (test_alignment.Alignment.test_effective_index_and_boundaries) ... ok
+test_exact_closing (test_alignment.Alignment.test_exact_closing) ... ok
+test_frozen_and_baseline (test_alignment.Alignment.test_frozen_and_baseline) ... ok
+test_full_design (test_alignment.Alignment.test_full_design) ... ok
+test_kit_exact_inputs (test_alignment.Alignment.test_kit_exact_inputs) ... ok
+test_rebuild_and_no_overwrite (test_alignment.Alignment.test_rebuild_and_no_overwrite) ... ok
+test_summary_counts_and_assumption_changes (test_alignment.Alignment.test_summary_counts_and_assumption_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.477s
+
+OK

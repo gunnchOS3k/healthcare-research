@@ -1,0 +1,126 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:sustainability AND TITLE_ABS:optimization AND TITLE_ABS:energy",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Asustainability+AND+TITLE_ABS%3Aoptimization+AND+TITLE_ABS%3Aenergy&format=json&pageSize=6&resultType=core",
+ "total": 9,
+ "records": [
+  {
+   "pmid": "43070471",
+   "doi": "10.1177/19475535261509808",
+   "pmcid": null,
+   "title": "Implementing Green Biobanking in an LMIC: Insights from Shefa Al-Orman Hospital, Egypt.",
+   "authorString": "Abdelhafiz AS, Mohamed R, Gamal AM, Saady M, Aboelela S, Ghaleb F.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Biopreservation and biobanking",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42891126",
+   "doi": "10.7759/cureus.116338",
+   "pmcid": null,
+   "title": "Greener Surgery, Greener Hospital: Organizational Strategies for Carbon Footprint Reduction in Anesthesia and Perioperative Departments.",
+   "authorString": "Bourazani M, Chrysi MS, Pappa D, Poulopoulou S, Korkolis DP.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Cureus",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42816681",
+   "doi": "10.1007/s10278-026-02345-9",
+   "pmcid": null,
+   "title": "Data-Driven MRI Workflow Optimization and Platform Modernization: An Imaging Informatics and Energy Sustainability Study in a Resource-Limited Setting.",
+   "authorString": "Gupta K, Raj G, Singh N, Laxmi S, Shukla B, Kumar S, Kumar A.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of imaging informatics in medicine",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42231315",
+   "doi": "10.1186/s12911-026-03603-0",
+   "pmcid": "PMC13465231",
+   "title": "Optimized task allocation in SDN-enabled 5G IoMT networks using fog computing.",
+   "authorString": "Mohammadi R.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC medical informatics and decision making",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41021347",
+   "doi": "10.20960/nh.05851",
+   "pmcid": null,
+   "title": "Association of sustainable practices according to types of collective food services.",
+   "authorString": "Garrote-Carrizo C, Durán-Aguero S, Silva Ocampo PA, Marabolí-Ulloa DA, Vilches-Herrera MA, Voisier-Cerda A, Rivera-Gutiérrez M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Nutricion hospitalaria",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41395727",
+   "doi": "10.1684/abc.2025.2009",
+   "pmcid": null,
+   "title": "[Suppliers of in vitro diagnostic medical devices (IVD-MD) in the age of sustainable development: A 2025 overview].",
+   "authorString": "Cisse SH, Khaterchi A, Laplanche S, Ohana S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article",
+     "English Abstract"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Annales de biologie clinique",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:56.424437+00:00"
+}

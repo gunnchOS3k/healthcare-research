@@ -1,0 +1,128 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:geriatric AND TITLE_ABS:care AND TITLE_ABS:coordination AND TITLE_ABS:transitions",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ageriatric+AND+TITLE_ABS%3Acare+AND+TITLE_ABS%3Acoordination+AND+TITLE_ABS%3Atransitions&format=json&pageSize=6&resultType=core",
+ "total": 25,
+ "records": [
+  {
+   "pmid": "42644762",
+   "doi": "10.1097/xeb.0000000000000648",
+   "pmcid": null,
+   "title": "A transmural allied healthcare pathway (TULIP): a multi-methods process evaluation.",
+   "authorString": "van Grootel JWM, Wiertsema S, van Dongen JM, van Nassau F, Geleijn E, Collet RJ, van Bemmel AM, van der Schaaf M, Ostelo R, van der Leeden M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "JBI evidence implementation",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41598685",
+   "doi": "10.3390/jcm15020749",
+   "pmcid": "PMC12842237",
+   "title": "Core Competencies of the Modern Geriatric Cardiologist: A Framework for Comprehensive Cardiovascular Care in Older Adults.",
+   "authorString": "Esser R, Mondragon A, Larbaneix M, Esteban M, Farges C, Nisse Durgeat S, Maurou O, Harboun M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of clinical medicine",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42004804",
+   "doi": "10.17294/2330-0698.2125",
+   "pmcid": "PMC13086442",
+   "title": "Comparison of Three Coordination Methods to Increase Outpatient Follow Up Among Older Adults Discharged From the Emergency Department: A Pilot Study.",
+   "authorString": "Simpson M, Ryer S, Rubach C, Chase J.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of patient-centered research and reviews",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42719118",
+   "doi": "10.3389/frhs.2026.1877754",
+   "pmcid": "PMC13553880",
+   "title": "Building an integrated cardiogeriatric heart failure pathway for very old adults: a four-year community case study from Hôpital La Porte Verte.",
+   "authorString": "Esser R, Maurou O, Larbaneix M, Mondragon A, Balesdent S, Assayag M, Esteban M, Farges C, Palermo V, Nisse Durgeat S, Harboun M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in health services",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42040048",
+   "doi": "10.5334/ijic.9119",
+   "pmcid": "PMC13109917",
+   "title": "Experiences From Older Patients Regarding Their Transition From the Acute Hospital to Their Home: A Phenomenological Study.",
+   "authorString": "Özkan Ş, De Coninck E, Leithaus M, Goderis G, Verbeek H, Deschodt M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "International journal of integrated care",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41650837",
+   "doi": "10.1016/j.archger.2026.106160",
+   "pmcid": null,
+   "title": "Geriatric transition care between acute hospital and residential healthcare settings: scoping review of current models and proposed conceptual framework.",
+   "authorString": "Rossi E, Lorenzo FD, Congedo R, D'Accolti D.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Scoping Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Archives of gerontology and geriatrics",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:52.882674+00:00"
+}

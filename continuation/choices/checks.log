@@ -1,0 +1,13 @@
+test_boundary (test_choices.Audit.test_boundary) ... ok
+test_clean (test_choices.Audit.test_clean) ... ok
+test_evidence (test_choices.Audit.test_evidence) ... ok
+test_nonunique_key (test_choices.Audit.test_nonunique_key) ... ok
+test_notice (test_choices.Audit.test_notice) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.006s
+
+OK
+HP-02 6 54
+HP-03 12 96
+HP-05 9 90

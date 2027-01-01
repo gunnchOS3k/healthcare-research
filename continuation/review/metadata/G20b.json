@@ -1,0 +1,29 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:discrete AND TITLE_ABS:event AND TITLE_ABS:simulation AND TITLE_ABS:reproducibility AND TITLE_ABS:health",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Adiscrete+AND+TITLE_ABS%3Aevent+AND+TITLE_ABS%3Asimulation+AND+TITLE_ABS%3Areproducibility+AND+TITLE_ABS%3Ahealth&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "15774236",
+   "doi": "10.3310/hta9130",
+   "pmcid": null,
+   "title": "Cervical screening programmes: can automation help? Evidence from systematic reviews, an economic analysis and a simulation modelling exercise applied to the UK.",
+   "authorString": "Willis BH, Barton P, Pearmain P, Bryan S, Hyde C.",
+   "pubYear": "2005",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Health technology assessment (Winchester, England)",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:44:07.875306+00:00"
+}

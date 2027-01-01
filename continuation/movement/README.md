@@ -1,0 +1,5 @@
+# Synthetic movement replays
+
+Protocol.md fixes the designs. Use `python3 -Bm unittest discover -v` to recreate sources and results in fresh directories or `python3 -B run.py --output /path/to/new/folder` to export. Python 3.9+ standard library. Generate.py takes a new destination folder. Seeded noise and labels exercise scripted behaviors only. Independent kits contain challenge.md plus both raw CSVs. Keep labels hidden until checking.
+
+Signals have trace ID, zero-based sample and dimensionless value. Labels carry known frequency, count or intended action and trace length. Do not use ID, ordering or labels to estimate signal features. WR-02 setting is nominal rate and gap, WR-03 speed and rule, WR-04 range, threshold and method, WR-05 pace, B pause seconds and minimum separation seconds. Frequencies and mean errors are Hz. Scores and percentages refer to entire traces. WR-04 trigger index −1 means none. WR-05 peak logs contain accepted samples only. The linked traces are simulations, with no patient data or protected material. Distinct from WR-01 rotation. No real-world effectiveness, device qualification or injury prediction follows.

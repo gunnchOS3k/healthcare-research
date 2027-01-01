@@ -1,0 +1,169 @@
+history_gap,repair,brief,period,snapshot,snapshot_check,build,build_check,authorized,role,disposition,reason,missing_or_failed,documented,original_errors,hypothetical_remaining,residual_fields,accepted_matches,unverified_correction,conditional_match
+none,reason_only,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+none,reason_only,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+none,reason_only,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+none,reason_only,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+none,reason_only,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+none,reason_only,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+none,reason_only,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+none,reason_only,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+none,reason_only,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+none,reason_only,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+none,reason_only,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+none,reason_only,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M01,reason_only,D01,M01,S1,history absent,V1,history absent,unknown,Desk,correct,figure,snapshot | build,0,late rule,not evaluated,,0,0,0
+M01,reason_only,D02,M01,S1,history absent,V1,history absent,unknown,Desk,accept,blank,snapshot | build,0,none,not evaluated,,0,0,0
+M01,reason_only,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M01,reason_only,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M01,reason_only,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M01,reason_only,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M01,reason_only,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M01,reason_only,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M01,reason_only,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M01,reason_only,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M01,reason_only,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M01,reason_only,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M02,reason_only,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M02,reason_only,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M02,reason_only,D03,M02,blank,history absent,V1,history absent,unknown,Lead,correct,scope,snapshot | build,0,scope,not evaluated,,0,0,0
+M02,reason_only,D04,M02,S2,history absent,V1,history absent,unknown,blank,correct,figure,snapshot | build | role,0,scheduled,not evaluated,,0,0,0
+M02,reason_only,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M02,reason_only,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M02,reason_only,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M02,reason_only,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M02,reason_only,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M02,reason_only,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M02,reason_only,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M02,reason_only,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M03,reason_only,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M03,reason_only,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M03,reason_only,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M03,reason_only,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M03,reason_only,D05,M03,S3,history absent,V1,history absent,unknown,Desk,accept,blank,snapshot | build,0,none,not evaluated,,0,0,0
+M03,reason_only,D06,M03,S3,history absent,V2,history absent,unknown,Lead,correct,blank,snapshot | build | action,0,rule,not evaluated,,0,0,0
+M03,reason_only,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M03,reason_only,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M03,reason_only,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M03,reason_only,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M03,reason_only,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M03,reason_only,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M04,reason_only,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M04,reason_only,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M04,reason_only,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M04,reason_only,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M04,reason_only,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M04,reason_only,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M04,reason_only,D07,M04,S4,history absent,V2,history absent,unknown,Lead,hold,scope,snapshot | build | action,0,scope,not evaluated,,0,0,0
+M04,reason_only,D08,M04,S4,history absent,V2,history absent,unknown,Desk,correct,figure,snapshot | build,0,late rule,not evaluated,,0,0,0
+M04,reason_only,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M04,reason_only,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M04,reason_only,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M04,reason_only,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M05,reason_only,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M05,reason_only,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M05,reason_only,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M05,reason_only,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M05,reason_only,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M05,reason_only,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M05,reason_only,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M05,reason_only,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M05,reason_only,D09,M05,S4,history absent,V3,history absent,unknown,Desk,accept,blank,snapshot | build,0,scope,not evaluated,,0,0,0
+M05,reason_only,D10,M05,S5,history absent,V3,history absent,unknown,Desk,accept,blank,snapshot | build,0,none,not evaluated,,0,0,0
+M05,reason_only,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M05,reason_only,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M06,reason_only,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M06,reason_only,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M06,reason_only,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M06,reason_only,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M06,reason_only,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M06,reason_only,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M06,reason_only,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M06,reason_only,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,rule,1,0,1,0
+M06,reason_only,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M06,reason_only,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M06,reason_only,D11,M06,S6,history absent,blank,history absent,unknown,Lead,correct,rule,snapshot | build,0,rule,not evaluated,,0,0,0
+M06,reason_only,D12,M06,S6,history absent,V3,history absent,unknown,Lead,accept,blank,snapshot | build,0,none,not evaluated,,0,0,0
+none,plus_rule,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+none,plus_rule,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+none,plus_rule,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+none,plus_rule,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+none,plus_rule,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+none,plus_rule,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+none,plus_rule,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+none,plus_rule,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+none,plus_rule,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+none,plus_rule,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+none,plus_rule,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+none,plus_rule,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M01,plus_rule,D01,M01,S1,history absent,V1,history absent,unknown,Desk,correct,figure,snapshot | build,0,late rule,not evaluated,,0,0,0
+M01,plus_rule,D02,M01,S1,history absent,V1,history absent,unknown,Desk,accept,blank,snapshot | build,0,none,not evaluated,,0,0,0
+M01,plus_rule,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M01,plus_rule,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M01,plus_rule,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M01,plus_rule,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M01,plus_rule,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M01,plus_rule,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M01,plus_rule,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M01,plus_rule,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M01,plus_rule,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M01,plus_rule,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M02,plus_rule,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M02,plus_rule,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M02,plus_rule,D03,M02,blank,history absent,V1,history absent,unknown,Lead,correct,scope,snapshot | build,0,scope,not evaluated,,0,0,0
+M02,plus_rule,D04,M02,S2,history absent,V1,history absent,unknown,blank,correct,figure,snapshot | build | role,0,scheduled,not evaluated,,0,0,0
+M02,plus_rule,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M02,plus_rule,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M02,plus_rule,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M02,plus_rule,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M02,plus_rule,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M02,plus_rule,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M02,plus_rule,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M02,plus_rule,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M03,plus_rule,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M03,plus_rule,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M03,plus_rule,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M03,plus_rule,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M03,plus_rule,D05,M03,S3,history absent,V1,history absent,unknown,Desk,accept,blank,snapshot | build,0,none,not evaluated,,0,0,0
+M03,plus_rule,D06,M03,S3,history absent,V2,history absent,unknown,Lead,correct,blank,snapshot | build | action,0,rule,not evaluated,,0,0,0
+M03,plus_rule,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M03,plus_rule,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M03,plus_rule,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M03,plus_rule,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M03,plus_rule,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M03,plus_rule,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M04,plus_rule,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M04,plus_rule,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M04,plus_rule,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M04,plus_rule,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M04,plus_rule,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M04,plus_rule,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M04,plus_rule,D07,M04,S4,history absent,V2,history absent,unknown,Lead,hold,scope,snapshot | build | action,0,scope,not evaluated,,0,0,0
+M04,plus_rule,D08,M04,S4,history absent,V2,history absent,unknown,Desk,correct,figure,snapshot | build,0,late rule,not evaluated,,0,0,0
+M04,plus_rule,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M04,plus_rule,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M04,plus_rule,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M04,plus_rule,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M05,plus_rule,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M05,plus_rule,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M05,plus_rule,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M05,plus_rule,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M05,plus_rule,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M05,plus_rule,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M05,plus_rule,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M05,plus_rule,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M05,plus_rule,D09,M05,S4,history absent,V3,history absent,unknown,Desk,accept,blank,snapshot | build,0,scope,not evaluated,,0,0,0
+M05,plus_rule,D10,M05,S5,history absent,V3,history absent,unknown,Desk,accept,blank,snapshot | build,0,none,not evaluated,,0,0,0
+M05,plus_rule,D11,M06,S6,match,blank,blank,V3,Lead,correct,rule,build,0,rule,not evaluated,,0,0,0
+M05,plus_rule,D12,M06,S6,match,V3,match,V3,Lead,accept,blank,none,1,none,none,0,1,0,1
+M06,plus_rule,D01,M01,S1,match,V1,match,V1,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M06,plus_rule,D02,M01,S1,match,V1,match,V1,Desk,accept,blank,none,1,none,none,0,1,0,1
+M06,plus_rule,D03,M02,blank,blank,V1,match,V1,Lead,correct,scope,snapshot,0,scope,not evaluated,,0,0,0
+M06,plus_rule,D04,M02,S2,match,V1,match,V1,blank,correct,figure,role,0,scheduled,not evaluated,,0,0,0
+M06,plus_rule,D05,M03,S3,match,V1,mismatch,V2,Desk,accept,blank,build,0,none,not evaluated,,0,0,0
+M06,plus_rule,D06,M03,S3,match,V2,match,V2,Lead,correct,blank,action,0,rule,not evaluated,,0,0,0
+M06,plus_rule,D07,M04,S4,match,V2,match,V2,Lead,hold,scope,action,0,scope,not evaluated,,0,0,0
+M06,plus_rule,D08,M04,S4,match,V2,match,V2,Desk,correct,figure,none,1,late rule,none,0,0,1,1
+M06,plus_rule,D09,M05,S4,mismatch,V3,match,V3,Desk,accept,blank,snapshot,0,scope,not evaluated,,0,0,0
+M06,plus_rule,D10,M05,S5,match,V3,match,V3,Desk,accept,blank,none,1,none,none,0,1,0,1
+M06,plus_rule,D11,M06,S6,history absent,blank,history absent,unknown,Lead,correct,rule,snapshot | build,0,rule,not evaluated,,0,0,0
+M06,plus_rule,D12,M06,S6,history absent,V3,history absent,unknown,Lead,accept,blank,snapshot | build,0,none,not evaluated,,0,0,0

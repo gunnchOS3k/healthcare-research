@@ -1,0 +1,13 @@
+series,stream,trial,path,row,field,source,observed,source_type,observed_type,changed
+additional,visits,shift both,HI-02/visits.csv,Encounter/v2,end,1777718700,1777718760,int,int,1
+additional,visits,shift both,HI-02/visits.csv,Encounter/v2,start,1777716900,1777716960,int,int,1
+original,visits,flipped active,HI-02/people.csv,Patient/sim-b,active,false,true,bool,bool,1
+original,visits,reassigned patient,HI-02/visits.csv,Encounter/v1,patient,"""sim-a""","""sim-b""",str,str,1
+additional,A,paired drop,HI-05/windows.csv@lab-12/sim-imu-01,2,received,59,0,int,int,1
+additional,A,paired drop,HI-05/windows.csv@lab-12/sim-imu-01,2,speed,"""14.2""",null,Decimal,NoneType,1
+original,A,plausible speed edit,HI-05/windows.csv@lab-12/sim-imu-01,2,speed,"""14.2""",14.3,Decimal,float,1
+original,A,plausible count edit,HI-05/windows.csv@lab-12/sim-imu-01,2,received,59,58,int,int,1
+additional,B,paired drop,HI-05/windows.csv@lab-12/sim-imu-01,2,received,59,0,int,int,1
+additional,B,paired drop,HI-05/windows.csv@lab-12/sim-imu-01,2,speed,"""14.2""",null,Decimal,NoneType,1
+original,B,plausible speed edit,HI-05/windows.csv@lab-12/sim-imu-01,2,speed,"""14.2""",14.3,Decimal,float,1
+original,B,plausible count edit,HI-05/windows.csv@lab-12/sim-imu-01,2,received,59,58,int,int,1

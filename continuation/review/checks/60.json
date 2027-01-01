@@ -1,0 +1,97 @@
+{
+ "utc": "2026-12-27T19:50:43.280293+00:00",
+ "lookup": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=42153367,42175282,42374561,42456601,42460593,42644762,42684304,42712035,42751138,42766331,42828042,42829400",
+ "records": {
+  "42153367": {
+   "title": "Hospital Medical Surge Capacity Assessment and Planning Tools for Disaster Response: A Systematic Review and Meta-analysis.",
+   "types": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis"
+   ],
+   "links": []
+  },
+  "42175282": {
+   "title": "Accessibility of Digital Health and Welfare Services Among Immigrants in Finland.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42374561": {
+   "title": "Toward maternal health equity in Iran: nationwide analysis of spatial and resource distribution in primary healthcare.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42456601": {
+   "title": "Deployment of an ambient AI scribe in emergency care: A 12-month evaluation in a large Spanish hospital network.",
+   "types": [
+    "Journal Article",
+    "Observational Study",
+    "Multicenter Study"
+   ],
+   "links": []
+  },
+  "42460593": {
+   "title": "Digital Twins for Decision Making: Combining Ambulance and ED Facility Resources.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42644762": {
+   "title": "A transmural allied healthcare pathway (TULIP): a multi-methods process evaluation.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42684304": {
+   "title": "Patient Portal Activation Disparities by Ward, Census Tract, and Zip Code in an Urban Landscape Among Neurology Patients: Cross-Sectional Multi-Scale Analysis.",
+   "types": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "links": []
+  },
+  "42712035": {
+   "title": "A Mental Health Care Navigation Program for Older Adults: Scope of Practice and Patient Outcomes.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42751138": {
+   "title": "Centering disability in digital health: perspectives and actionable approaches to accessibility.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42766331": {
+   "title": "Clinical Implementation of Wearable-Derived Sleep and Activity Reporting for Inpatient Psychiatric Monitoring.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "42828042": {
+   "title": "Decision-centered wearable biosensors for personalized rehabilitation: integrating multimodal monitoring, artificial intelligence, and closed-loop intervention.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "links": []
+  },
+  "42829400": {
+   "title": "The association between upper limb motor performances and gait dynamics in essential tremor: an emerging relationship.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  }
+ }
+}

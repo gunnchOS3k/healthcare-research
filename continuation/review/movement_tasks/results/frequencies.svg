@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="610" viewBox="0 0 1090 610" role="img">
+<title>Which candidate frequencies tied for the largest projection?</title>
+<desc>Each panel uses 32 readings per trace at nominal 8 Hz and actual selected times. Colored dots identify correct, wrong and tied candidates.</desc>
+<rect width="1090" height="610" fill="#ffffff"/>
+<g font-family="Arial,sans-serif">
+<text x="28.0" y="39.0" text-anchor="start" font-size="25" fill="#163650">A single tallest frequency can still be wrong</text>
+<text x="28.0" y="70.0" text-anchor="start" font-size="16" fill="#163650">Nominal 8 Hz, no added gaps. Each trace retains 32 values. Projections use actual sample times.</text>
+<text x="195.0" y="115.0" text-anchor="middle" font-size="18" fill="#163650">Regular</text>
+<text x="195.0" y="138.0" text-anchor="middle" font-size="14" fill="#163650">0 of 40 uniquely recovered</text>
+<text x="59.0" y="480.0" text-anchor="middle" font-size="13" fill="#163650">0</text>
+<path d="M74 475l248 0" stroke="#d8e1e7"/>
+<text x="59.0" y="405.0" text-anchor="middle" font-size="13" fill="#163650">5</text>
+<path d="M74 400l248 0" stroke="#d8e1e7"/>
+<text x="59.0" y="330.0" text-anchor="middle" font-size="13" fill="#163650">10</text>
+<path d="M74 325l248 0" stroke="#d8e1e7"/>
+<text x="59.0" y="255.0" text-anchor="middle" font-size="13" fill="#163650">15</text>
+<path d="M74 250l248 0" stroke="#d8e1e7"/>
+<text x="59.0" y="180.0" text-anchor="middle" font-size="13" fill="#163650">20</text>
+<path d="M74 175l248 0" stroke="#d8e1e7"/>
+<path d="M82 175l0 300" stroke="#d8e1e7"/>
+<text x="82.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">3</text>
+<circle cx="82" cy="430.00" r="6.60" fill="#594796"><title>Known 3 Hz, candidate 3.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="82" cy="400.00" r="6.60" fill="#594796"><title>Known 3 Hz, candidate 5.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="82" cy="310.00" r="6.60" fill="#594796"><title>Known 3 Hz, candidate 11.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="82" cy="280.00" r="6.60" fill="#594796"><title>Known 3 Hz, candidate 13.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="82" cy="190.00" r="6.60" fill="#594796"><title>Known 3 Hz, candidate 19.0 Hz, tie on 8 of 8 traces</title></circle>
+<path d="M140 175l0 300" stroke="#d8e1e7"/>
+<text x="140.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">5</text>
+<circle cx="140" cy="430.00" r="6.60" fill="#594796"><title>Known 5 Hz, candidate 3.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="140" cy="400.00" r="6.60" fill="#594796"><title>Known 5 Hz, candidate 5.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="140" cy="310.00" r="6.60" fill="#594796"><title>Known 5 Hz, candidate 11.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="140" cy="280.00" r="6.60" fill="#594796"><title>Known 5 Hz, candidate 13.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="140" cy="190.00" r="6.60" fill="#594796"><title>Known 5 Hz, candidate 19.0 Hz, tie on 8 of 8 traces</title></circle>
+<path d="M198 175l0 300" stroke="#d8e1e7"/>
+<text x="198.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">7</text>
+<circle cx="198" cy="460.00" r="6.60" fill="#594796"><title>Known 7 Hz, candidate 1.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="198" cy="370.00" r="6.60" fill="#594796"><title>Known 7 Hz, candidate 7.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="198" cy="340.00" r="6.60" fill="#594796"><title>Known 7 Hz, candidate 9.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="198" cy="250.00" r="6.60" fill="#594796"><title>Known 7 Hz, candidate 15.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="198" cy="220.00" r="6.60" fill="#594796"><title>Known 7 Hz, candidate 17.0 Hz, tie on 8 of 8 traces</title></circle>
+<path d="M256 175l0 300" stroke="#d8e1e7"/>
+<text x="256.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">9</text>
+<circle cx="256" cy="460.00" r="6.60" fill="#594796"><title>Known 9 Hz, candidate 1.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="256" cy="370.00" r="6.60" fill="#594796"><title>Known 9 Hz, candidate 7.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="256" cy="340.00" r="6.60" fill="#594796"><title>Known 9 Hz, candidate 9.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="256" cy="250.00" r="6.60" fill="#594796"><title>Known 9 Hz, candidate 15.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="256" cy="220.00" r="6.60" fill="#594796"><title>Known 9 Hz, candidate 17.0 Hz, tie on 8 of 8 traces</title></circle>
+<path d="M314 175l0 300" stroke="#d8e1e7"/>
+<text x="314.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">13</text>
+<circle cx="314" cy="430.00" r="6.60" fill="#594796"><title>Known 13 Hz, candidate 3.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="314" cy="400.00" r="6.60" fill="#594796"><title>Known 13 Hz, candidate 5.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="314" cy="310.00" r="6.60" fill="#594796"><title>Known 13 Hz, candidate 11.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="314" cy="280.00" r="6.60" fill="#594796"><title>Known 13 Hz, candidate 13.0 Hz, tie on 8 of 8 traces</title></circle>
+<circle cx="314" cy="190.00" r="6.60" fill="#594796"><title>Known 13 Hz, candidate 19.0 Hz, tie on 8 of 8 traces</title></circle>
+<text x="549.0" y="115.0" text-anchor="middle" font-size="18" fill="#163650">Odd samples shifted</text>
+<text x="549.0" y="138.0" text-anchor="middle" font-size="14" fill="#163650">40 of 40 uniquely recovered</text>
+<text x="413.0" y="480.0" text-anchor="middle" font-size="13" fill="#163650">0</text>
+<path d="M428 475l248 0" stroke="#d8e1e7"/>
+<text x="413.0" y="405.0" text-anchor="middle" font-size="13" fill="#163650">5</text>
+<path d="M428 400l248 0" stroke="#d8e1e7"/>
+<text x="413.0" y="330.0" text-anchor="middle" font-size="13" fill="#163650">10</text>
+<path d="M428 325l248 0" stroke="#d8e1e7"/>
+<text x="413.0" y="255.0" text-anchor="middle" font-size="13" fill="#163650">15</text>
+<path d="M428 250l248 0" stroke="#d8e1e7"/>
+<text x="413.0" y="180.0" text-anchor="middle" font-size="13" fill="#163650">20</text>
+<path d="M428 175l248 0" stroke="#d8e1e7"/>
+<path d="M436 175l0 300" stroke="#d8e1e7"/>
+<text x="436.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">3</text>
+<circle cx="436" cy="430.00" r="6.60" fill="#067061"><title>Known 3 Hz, candidate 3.0 Hz, correct on 8 of 8 traces</title></circle>
+<path d="M494 175l0 300" stroke="#d8e1e7"/>
+<text x="494.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">5</text>
+<circle cx="494" cy="400.00" r="6.60" fill="#067061"><title>Known 5 Hz, candidate 5.0 Hz, correct on 8 of 8 traces</title></circle>
+<path d="M552 175l0 300" stroke="#d8e1e7"/>
+<text x="552.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">7</text>
+<circle cx="552" cy="370.00" r="6.60" fill="#067061"><title>Known 7 Hz, candidate 7.0 Hz, correct on 8 of 8 traces</title></circle>
+<path d="M610 175l0 300" stroke="#d8e1e7"/>
+<text x="610.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">9</text>
+<circle cx="610" cy="340.00" r="6.60" fill="#067061"><title>Known 9 Hz, candidate 9.0 Hz, correct on 8 of 8 traces</title></circle>
+<path d="M668 175l0 300" stroke="#d8e1e7"/>
+<text x="668.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">13</text>
+<circle cx="668" cy="280.00" r="6.60" fill="#067061"><title>Known 13 Hz, candidate 13.0 Hz, correct on 8 of 8 traces</title></circle>
+<text x="903.0" y="115.0" text-anchor="middle" font-size="18" fill="#163650">One in four shifted</text>
+<text x="903.0" y="138.0" text-anchor="middle" font-size="14" fill="#163650">8 of 40 uniquely recovered</text>
+<text x="767.0" y="480.0" text-anchor="middle" font-size="13" fill="#163650">0</text>
+<path d="M782 475l248 0" stroke="#d8e1e7"/>
+<text x="767.0" y="405.0" text-anchor="middle" font-size="13" fill="#163650">5</text>
+<path d="M782 400l248 0" stroke="#d8e1e7"/>
+<text x="767.0" y="330.0" text-anchor="middle" font-size="13" fill="#163650">10</text>
+<path d="M782 325l248 0" stroke="#d8e1e7"/>
+<text x="767.0" y="255.0" text-anchor="middle" font-size="13" fill="#163650">15</text>
+<path d="M782 250l248 0" stroke="#d8e1e7"/>
+<text x="767.0" y="180.0" text-anchor="middle" font-size="13" fill="#163650">20</text>
+<path d="M782 175l248 0" stroke="#d8e1e7"/>
+<path d="M790 175l0 300" stroke="#d8e1e7"/>
+<text x="790.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">3</text>
+<circle cx="790" cy="430.00" r="3.90" fill="#067061"><title>Known 3 Hz, candidate 3.0 Hz, correct on 2 of 8 traces</title></circle>
+<circle cx="790" cy="310.00" r="3.90" fill="#b04318"><title>Known 3 Hz, candidate 11.0 Hz, error on 2 of 8 traces</title></circle>
+<circle cx="790" cy="280.00" r="3.90" fill="#b04318"><title>Known 3 Hz, candidate 13.0 Hz, error on 2 of 8 traces</title></circle>
+<circle cx="790" cy="190.00" r="3.90" fill="#b04318"><title>Known 3 Hz, candidate 19.0 Hz, error on 2 of 8 traces</title></circle>
+<path d="M848 175l0 300" stroke="#d8e1e7"/>
+<text x="848.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">5</text>
+<circle cx="848" cy="430.00" r="3.90" fill="#b04318"><title>Known 5 Hz, candidate 3.0 Hz, error on 2 of 8 traces</title></circle>
+<circle cx="848" cy="310.00" r="3.90" fill="#b04318"><title>Known 5 Hz, candidate 11.0 Hz, error on 2 of 8 traces</title></circle>
+<circle cx="848" cy="280.00" r="4.80" fill="#b04318"><title>Known 5 Hz, candidate 13.0 Hz, error on 4 of 8 traces</title></circle>
+<path d="M906 175l0 300" stroke="#d8e1e7"/>
+<text x="906.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">7</text>
+<circle cx="906" cy="460.00" r="3.90" fill="#b04318"><title>Known 7 Hz, candidate 1.0 Hz, error on 2 of 8 traces</title></circle>
+<circle cx="906" cy="250.00" r="4.80" fill="#b04318"><title>Known 7 Hz, candidate 15.0 Hz, error on 4 of 8 traces</title></circle>
+<circle cx="906" cy="220.00" r="3.90" fill="#b04318"><title>Known 7 Hz, candidate 17.0 Hz, error on 2 of 8 traces</title></circle>
+<path d="M964 175l0 300" stroke="#d8e1e7"/>
+<text x="964.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">9</text>
+<circle cx="964" cy="460.00" r="3.90" fill="#b04318"><title>Known 9 Hz, candidate 1.0 Hz, error on 2 of 8 traces</title></circle>
+<circle cx="964" cy="250.00" r="3.90" fill="#b04318"><title>Known 9 Hz, candidate 15.0 Hz, error on 2 of 8 traces</title></circle>
+<circle cx="964" cy="220.00" r="4.80" fill="#b04318"><title>Known 9 Hz, candidate 17.0 Hz, error on 4 of 8 traces</title></circle>
+<path d="M1022 175l0 300" stroke="#d8e1e7"/>
+<text x="1022.0" y="497.0" text-anchor="middle" font-size="14" fill="#163650">13</text>
+<circle cx="1022" cy="430.00" r="3.90" fill="#b04318"><title>Known 13 Hz, candidate 3.0 Hz, error on 2 of 8 traces</title></circle>
+<circle cx="1022" cy="280.00" r="5.70" fill="#067061"><title>Known 13 Hz, candidate 13.0 Hz, correct on 6 of 8 traces</title></circle>
+<text x="545.0" y="530.0" text-anchor="middle" font-size="15" fill="#163650">Known script rhythm in Hz across columns. Vertical axis shows all maximum-power candidates in Hz.</text>
+<circle cx="104" cy="568" r="6" fill="#067061"/>
+<text x="120.0" y="573.0" text-anchor="start" font-size="15" fill="#163650">Unique and within tolerance</text>
+<circle cx="432" cy="568" r="6" fill="#b04318"/>
+<text x="448.0" y="573.0" text-anchor="start" font-size="15" fill="#163650">Unique and outside tolerance</text>
+<circle cx="760" cy="568" r="6" fill="#594796"/>
+<text x="776.0" y="573.0" text-anchor="start" font-size="15" fill="#163650">Tied maximum</text>
+</g></svg>

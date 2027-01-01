@@ -1,0 +1,28 @@
+source,setting,plan,internal_usd,nominal_usd,hours,priorities,schedule,count,count_unit
+original,timely calendar,BCEG,127000,770000,184,5,B1 C2 E3 G1,136,eligible sets
+original,timely pooled,ABCG,130000,785000,188,5,,138,eligible sets
+original,retained after pooled,BCG,88000,555000,134,5,B1 C2 G1,,
+original,delayed calendar,ACDF,128000,755000,176,5,A1 C2 D3 F1,111,eligible sets
+original stress,B and C late after selection,CEG,92000,560000,132,4,C2 E3 G1,,
+workbook cache,Grant review opening,BCEG,127000,770000,184,5,B1 C2 E3 G1,,
+Calc archive,original and restored opening,BCEG,127000,770000,184,5,B1 C2 E3 G1,2246,archived feasible rows
+extension and lab,base-0-0,BCEG,127000,770000,184,5,,136,eligible sets
+extension and lab,base-0-1,BCEG,127000,770000,184,5,,137,eligible sets
+extension and lab,base-16-0,ACDF,128000,755000,176,5,,116,eligible sets
+extension and lab,base-16-1,BCEG,127000,770000,184,5,,136,eligible sets
+extension and lab,base-32-0,BDE,102000,580000,138,5,,41,eligible sets
+extension and lab,base-32-1,CFGH,109000,645000,152,5,,65,eligible sets
+reviewers,control,BCEG,127000,770000,184,5,B1 C2 E3 G1,136,feasible sets
+reviewers,full,BCEG,127000,770000,184,5,B1 C2 E3 G1,136,feasible sets
+reviewers,conflict,BCEG,127000,770000,184,5,B1 C2 E3 G2,136,feasible sets
+reviewers,absence,BCEG,127000,770000,184,5,B1 C2 E3 G2,136,feasible sets
+reviewers,joint,ACDF,128000,755000,176,5,A1 C2 D3 F3,112,feasible sets
+reviewers,alternate,BCEG,127000,770000,184,5,B1 C2 E3 G2,122,feasible sets
+reviewer commitments,projects,ACDF,128000,755000,176,5,,94,sets across 40 states
+reviewer commitments,months,ACDF,128000,755000,176,5,,94,sets across 40 states
+reviewer commitments,reviewers,CEFG,117000,685000,162,5,,56,sets across 40 states
+timing,advance charge 0,BCEG,127000,770000,184,5,,119,sets across 4 futures
+timing,common charge 0,BCEG,127000,770000,184,5,,114,sets across 4 futures
+timing,advance charge 100,BCEG,127000,770000,184,5,,108,sets across 4 futures
+timing,common charge 100,BCEG,127000,770000,184,5,,107,sets across 4 futures
+timing,example common opening,BCEG,127000,770000,184,5,B2 C1 E3 G1,,

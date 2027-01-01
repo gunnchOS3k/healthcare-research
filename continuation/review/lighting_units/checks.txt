@@ -1,0 +1,21 @@
+design.md: OK
+table4.tsv: OK
+observations.tsv: OK
+../reading_g11/public_numbers.csv: OK
+../reading_g11/results/published.csv: OK
+../../energy/FS-04/inputs/lighting.csv: OK
+../reading_g11/results/comparison.csv: OK
+scales.tsv 8 rows 56a52d6dd93db7891cad5f58b47bd1c45157c04a101403a4e56d54eff734b0ff
+power.tsv 12 rows c39f55e3989c4f716438ba51144ca613c7498f83485bd3d72ec68652b9c2356b
+decision.tsv 2 rows 183befc1534e1fb9f240f4ed2ed39c451a5697ec17e7a1da82b1c6c84aab1a97
+test_common_scale_can_fit_without_being_identified (test_units.Reconciliation.test_common_scale_can_fit_without_being_identified) ... ok
+test_fixed_clock_direct_by_minutes (test_units.Reconciliation.test_fixed_clock_direct_by_minutes) ... ok
+test_frozen_inputs_and_byte_replay (test_units.Reconciliation.test_frozen_inputs_and_byte_replay) ... ok
+test_historical_plans_and_consequence (test_units.Reconciliation.test_historical_plans_and_consequence) ... ok
+test_independent_ratios_and_daypart_bounds (test_units.Reconciliation.test_independent_ratios_and_daypart_bounds) ... ok
+test_reject_inconsistent_inputs (test_units.Reconciliation.test_reject_inconsistent_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK

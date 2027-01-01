@@ -1,0 +1,9 @@
+trace,truth,samples
+fixed-0-A,60,1200
+fixed-0-B,120,1200
+fixed-20-A,60,1200
+fixed-20-B,80,1200
+vary-0-A,60,1200
+vary-0-B,120,1200
+vary-20-A,60,1200
+vary-20-B,80,1200

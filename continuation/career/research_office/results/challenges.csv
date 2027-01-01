@@ -1,0 +1,12 @@
+round,scenario,headroom,after_quote,discrepancy_test,decision
+1,as recorded,1200,-1300,0,hold for funding or repricing
+2,as recorded,4100,1600,2800,hold for controller review
+3,as recorded,2900,400,0,forward for separate decision
+4,as recorded,1200,-1300,0,hold for funding or repricing
+1,incorrect early release,3900,1400,0,forward for separate decision
+2,incorrect net-only control,4100,1600,0,forward for separate decision
+4,incorrect later credit,3000,500,0,forward for separate decision
+3,alternative final E change 2100,2900,400,0,forward for separate decision
+3,alternative final E change 2500,2500,0,0,forward for separate decision
+3,alternative final E change 2501,2499,-1,0,hold for funding or repricing
+3,alternative final E change 3800,1200,-1300,0,hold for funding or repricing

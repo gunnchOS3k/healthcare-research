@@ -1,0 +1,9 @@
+# Frozen numerical audit plan
+
+Private retrospective check, 1 January 2027 UTC. Earlier results and legacy program rules were visible. No changes to originals or manuscripts. Lock the inventory, earlier observations, four draft digests, original inputs and all fifteen output tables before recomputing. No external transfer or contact. Treat all four as fictional examples.
+
+Reconstruct complete keyed tables independently without importing original project or reconciliation programs. Use exact decimal discounting and a piecewise linear capped threshold in HF-01, cumulative earned and due cash in VC-01, shared seeded sequences and cumulative unit balances in SC-01, and exhaustive start calendars in RA-02. Check every key, count, category, empty entry and numerical cell. Compare stored values at their declared display precision. Record any differences. Stop the claim check on changed frozen material, missing keys or a failed reconstruction.
+
+Preserve the original 1-based inventory CSV line, manuscript line and token position. Recheck each prior selected comparison against the independently rebuilt result, checking version, location and printed precision. Extend to identified prose calculations and denominators. Separate protocol constants, scenario labels, citations and unresolved context. Do not infer a claim from equality of values alone. Record the location, denominator or calculation unit, formula, rounding and status. The earlier selected rows, abstract checks and inventory overlap. No counts represent independent observations.
+
+This is an arithmetic and source-location check. No inference about eligibility, validity, interpretation, textual accuracy in context, originality, publication or author review. Exclude supplements and workbook output. Require a human to assess every line in context and inspect the original data generation process.

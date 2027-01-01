@@ -1,0 +1,112 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:wearable AND TITLE_ABS:hospital AND TITLE_ABS:implementation AND TITLE_ABS:workflow AND TITLE_ABS:barriers",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Aimplementation+AND+TITLE_ABS%3Aworkflow+AND+TITLE_ABS%3Abarriers&format=json&pageSize=6&resultType=core",
+ "total": 5,
+ "records": [
+  {
+   "pmid": "42766331",
+   "doi": "10.2196/88466",
+   "pmcid": "PMC13592238",
+   "title": "Clinical Implementation of Wearable-Derived Sleep and Activity Reporting for Inpatient Psychiatric Monitoring.",
+   "authorString": "Culhane BW, Patterson RD, Rahimi-Eichi H, Yip AG, Huesman K, Kostick-Quenet K, Salvi J, Beauchamp P, Ressler KJ, Baker JT.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR formative research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43073714",
+   "doi": "10.1111/jocn.70662",
+   "pmcid": null,
+   "title": "Wearable Digital Health Technologies for Enhancing Patient Safety in Hospitals: A Scoping Review.",
+   "authorString": "Yang Q, Yu M, Liu K, Wang K, Tian Y, Liu Y.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of clinical nursing",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41788667",
+   "doi": "10.1177/20552076261430105",
+   "pmcid": "PMC12957607",
+   "title": "Bridging policy and practice in smart clinical trials: Quantifying regulatory friction and technology adoption in Korea and the UK.",
+   "authorString": "Yang JE, Kim AR.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Digital health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42253600",
+   "doi": "10.5334/gh.1561",
+   "pmcid": "PMC13239346",
+   "title": "Factors Influencing the Uptake of Digital Health Interventions for Cardiovascular Disease Prevention Among Healthcare Providers: A Systematic Review.",
+   "authorString": "Kraselnik A, McGowan H, Amiali IA, Gibson I, Joshi S, Magero N, Miller CH, Oulousian S, Sharma A, Sonyuy MF, Kulnik ST, Shah NS.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Systematic Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Global heart",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "35612880",
+   "doi": "10.2196/34451",
+   "pmcid": "PMC9178447",
+   "title": "Findings and Guidelines on Provider Technology, Fatigue, and Well-being: Scoping Review.",
+   "authorString": "Hilty DM, Armstrong CM, Smout SA, Crawford A, Maheu MM, Drude KP, Chan S, Yellowlees PM, Krupinski EA.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "Scoping Review",
+     "review-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of medical Internet research",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:40.341988+00:00"
+}

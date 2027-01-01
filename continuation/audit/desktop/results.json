@@ -1,0 +1,14 @@
+{
+  "utc": "2027-01-01T16:21:32.542071+00:00",
+  "engine": "LibreOffice 26.2.5.2 cd7284b4cbbfeb507e630c1aac019f4157393acb",
+  "java": "openjdk 17.0.17 2025-10-21 LTS",
+  "grant_rows": 2246,
+  "No selection": 24,
+  "Fits limits": 2222,
+  "payment_pairs": 27,
+  "summary_and_balance_cells": 2322,
+  "month_differences": 432,
+  "largest_absolute_error": 4.7638292988150255e-07,
+  "warnings_and_boundaries": 18,
+  "restored": true
+}

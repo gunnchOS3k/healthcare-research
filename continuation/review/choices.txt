@@ -1,0 +1,50 @@
+A01 0 Check whether integrating ambulance and ED facilities already changes the resource ranking when the exact visit stream is held fixed. Keep only the incremental effect of a shared crew ledger.
+A02 1 Contrast forecasting crowding with choosing between two equally priced resources. Test whether the comparison survives calibrated length distributions at a second site.
+A03 1 Low-acuity flow is a partial match. Require joint teaching and geographic access floors to change the efficient allocation and compare against a weighted sum.
+A04 0 Screen exposure and turnover-intention instruments for actual departures. Refuse a burnout construct inferred from exits. Consolidate with G14 if costs merely rescale counts.
+A05 0 Distinguish longitudinal adoption and financial outcomes from a purchasing decision under two independent limits. Exclude the first-pass pharmacy training paper as a contract comparator.
+A06 0 Compare published implementation domains with a prospective site holdout. If no ranking changes under minimum readiness rules, narrow to a measurement audit.
+A07 1 Acute-care performance measures may not transfer to administrators. Separate the effect of financial uncertainty on decisions from G17 rubric reliability.
+B01 1 Require independent readers to extract a specified decision correctly from raw and summarized observations. Defer a participant study until approved.
+B02 1 Compare transformation loss in real data models with source-aligned mutations that survive standard parsing. Require a held-out receiver before any interoperability claim.
+B03 0 Separate detecting a corrupt but plausible minute from explaining why readings go missing. Compare with E02 under identical loss patterns.
+B04 0 Compare organizational governance structures against a held-out replay of a disputed recommendation and its appeal. Check whether review changes the outcome.
+B05 1 Verify if heterogeneous demand models report allocation loss by area. Require forward-only shortfall comparisons and prohibit individual fairness conclusions.
+C01 1 Finger tracking is adjacent. Exclude the blood pressure ring as a motion comparator. Seek paired mounting tests with independent motion truth.
+C02 0 Weak match. Search signal processing proceedings for gap location and aliasing tests. Require frequency error relative to a known generator, with no diagnostic labels.
+C03 1 Separate rehabilitation study aims from identifying speed versus missed repetitions. Validate sequences with independent labels before considering therapy inferences.
+C04 0 Electrode geometry is an indirect match. Search assistive interaction proceedings for confirmation costs by movement range and non-gesture alternatives.
+C05 0 Review methods for ergonomic repetition counts against labelled pauses. Do not treat review coverage or estimated work cycles as evidence of injury risk.
+D01 2 Compare tract-level selection stability with individual telehealth associations. Keep uptake and portal behavior in G15 and outside the present estimand.
+D02 0 Distinguish reported unmet travel needs from a reproducible door-to-door schedule audit. Resolve intake address, stop and eligibility before interpreting route access.
+D03 1 Compare directory field availability to actual search success, separate from referral ownership in G16. Require dated snapshots and dual extraction.
+D04 0 Examine whether an accessible fallback changes task completion at a fixed support budget. Separate disability barriers from site readiness scores in A06.
+E01 1 Weak technical match. Require field minimization and successful consent withdrawal across stores. Do not infer security from small payload size.
+E02 1 Determine whether energy-focused sensor methods preserve complete windows during burst loss. Separate transport recovery from B03 validation of received data.
+E03 0 Rural telehealth access is an adjacent context. Test whether a workable offline booking survives field removal and conflict recovery. Exclude link choice from this paper.
+E04 0 Compare terrestrial failover before attributing any added value to satellite. Require independent price and service evidence, with the E03 task fixed.
+E05 0 Contrast retrospective downtime frequency with the size of the unresolved queue after recovery. Count ambiguous bookings that require human adjudication.
+F01 0 Review deployment workload evidence against modeled clock offsets and reviewer contention. Separate staff burden from B03 message validity.
+F02 0 Compare observed scribe deployment time to break-even at the correction stage. Do not price human accessibility barriers from G19 as avoided payroll.
+F03 0 Population-specific access in Finland alone cannot compare systems. Align one service and distinguish payer from organizing authority at an explicit date.
+F04 0 A resilience protocol is design context only. Verify the heat-to-outage link and site-specific loads before generalizing a power priority experiment.
+G01 0 Compare shortage prioritization with the incremental effect of paired supplier delays. Require separate replication streams and equal expenditure.
+G02 2 Compare bed management simulation with explicit departure, route and crew availability. Look for matched layout and timing interactions before claiming originality.
+G03 0 Check workforce optimization literature for protected breaks and pay caps on the same arrivals. Restrict this contribution to scheduling after capacity is fixed.
+G04 0 Compare modeled risk sharing with the separate month of liquidity failure. Identify when collection delay changes affordability without changing earned margin.
+G05 0 Verify if bed-shortage scheduling accounts for next-day carryover. Require cancellations per scheduled case, with trial lists fixed across buffers.
+G06 1 Compare event mining with reconstructing repeated registration from a shared clock. Check whether administrative delay is identifiable without process annotations.
+G07 1 Test whether a geographic minimum protects underserved areas at a quantified cost. Do not join maternal and pediatric outcomes without compatible denominators.
+G08 0 Examine actual handoff completion in transitional pathways. A simulated acknowledgment can only test routing and staffing assumptions.
+G09 1 Review prioritization methods for overlap correction. Require a coverage comparison that differs from D02 travel burden even on the same regional inputs.
+G10 0 Test whether protecting the worst site changes allocations relative to throughput. Keep the decision separate from electronic downtime reconciliation in E05.
+G11 1 Compare environmental programs with costed equipment mixes under minimum service and waste constraints. Check whether an apparent gain shifts burden to suppliers.
+G12 1 Indirect formulary comparison. Seek lifecycle tenders with noncompensable evidence gates. A05 already covers purchase affordability.
+G13 1 Require opening-month conflicts and a joint portfolio constraint beyond per-trial staffing. Check whether splitting a start across months reverses selection.
+G14 3 A Markov cost comparison already addresses turnover attributed to burnout. Hold for consolidation with A04 unless new linked measurement identifies a distinct mechanism.
+G15 0 Portal activation data are more relevant than connectivity alone. Require measured use with a defined eligible population. D01 area margins cannot provide this outcome.
+G16 1 Verify if navigators closed referrals or only identified resources. Compare owner-confirmed handoffs with directory search alone.
+G17 1 A competency assessment in another field supplies indirect evidence only. Estimate agreement on held-out scripts separately from learner improvement in A07.
+G18 1 Contrast a single dashboard with independently reconciled definitions at multiple institutions. Use seeded conflicts to distinguish transmission delay from semantic differences.
+G19 0 Usability and burden need participant evidence and review. Separate an accessible correction pathway from the time valuation in F02.
+G20 0 Exclude the cervical screening article as a direct reproducibility comparator. Broaden to simulation artifacts and replication challenges. Require independent human rebuilds beyond regression checks. QI01 is one case.

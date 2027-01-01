@@ -1,0 +1,6 @@
+reference,cohort,role,months,event,mismatch,action
+x,y,RN,12,job,none,compare
+x,z,RN,12,registration,event,hold
+x,q,Mixed,12,job,role,hold
+x,r,RN,6,job,months,hold
+x,s,RN,12,job,none,compare

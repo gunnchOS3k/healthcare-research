@@ -1,0 +1,8 @@
+test_all_small_boxes (test_bounds.Bounds.test_all_small_boxes) ... ok
+test_point_and_replay (test_bounds.Bounds.test_point_and_replay) ... ok
+test_ties_and_overlap (test_bounds.Bounds.test_ties_and_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.403s
+
+OK

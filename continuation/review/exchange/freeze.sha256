@@ -1,0 +1,10 @@
+d8847a2c3a781cba0ef76701d7869dac0565c931e287116df0d5fb989e56e1c2  protocol.md
+57e128d66a3311abd9e38390bb255674a0972975bfde330614c04192ac308060  ../../../projects/HI-05/run.py
+551ebaa39583fb34a778e6cac0f2d4623a1cec29fa7afbf73f35e4a06638aa2d  ../../../projects/HI-05/B02.md
+d7a31a90c7e9852d2dd18b6b2b3ed6dae5c0e54bded93b7fb1f23bbcf8aa8192  ../../../projects/HI-05/windows.csv
+ca167308633f4b3852ce685f730a2a0aceb24c17c762a9380fddfd9f29865541  ../../../projects/HI-05/results/bundle-A.json
+db3066114c051e665e2623117857ad104312ad160981da1939c7591887e271c6  ../../../projects/HI-05/results/bundle-B.json
+76a02c554d831bb1ecddb32e62a1d9b20a2d29052d2e692ddaf8a38f169962b6  ../../../projects/HI-05/results/mutations.csv
+b4edc6fbfd14e3aaa135a7c967d26203409ec7b96ebe7f7c70de563200e4df38  ../../../projects/HI-05/results/roundtrip.csv
+56427ad959c42181e1a44904986790d1a03baea4f3277fee751091e9d0dd951b  ../../informatics/receiver.cjs
+34edbf5d16d486a9881509fe6a380b5b96bff76bf73b959b8afaf2ecac0d4279  ../../informatics/results/trials.csv

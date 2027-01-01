@@ -1,0 +1,13 @@
+promote_min,relief_task_min,order,start_hour,worst_first_min,worst_second_min,worst_wait_min
+never,60,priority,2,120,540,30120
+never,60,routine,2,540,120,30120
+never,75,priority,3,180,600,35385
+never,75,routine,3,600,180,35385
+120,60,priority,3,540,240,29820
+120,60,routine,3,240,540,29820
+120,75,priority,3,600,240,35385
+120,75,routine,3,240,600,35385
+240,60,priority,3,480,360,29820
+240,60,routine,3,360,480,29820
+240,75,priority,3,600,360,35385
+240,75,routine,3,360,600,35385

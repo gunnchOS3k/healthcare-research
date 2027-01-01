@@ -1,0 +1,1637 @@
+{
+ "browser": "159.0.8154.113",
+ "report": [
+  {
+   "version": "prior",
+   "width": 1366,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 1366,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 1366,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 1366,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 1366,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 1366,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 1366,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 1366,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 1366,
+   "font": 1,
+   "mode": "toggle",
+   "cleared": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "refilled": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   }
+  },
+  {
+   "version": "prior",
+   "width": 390,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 390,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 390,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 390,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 390,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 390,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 390,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 390,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 390,
+   "font": 1,
+   "mode": "toggle",
+   "cleared": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "refilled": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   }
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 1,
+   "mode": "toggle",
+   "cleared": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "refilled": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   }
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 2,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 2,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 2,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 2,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 2,
+   "mode": "pointer",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 2,
+   "mode": "pointer",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 2,
+   "mode": "pointer",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 2,
+   "mode": "pointer",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Choose an available time before reviewing.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "prior",
+   "width": 320,
+   "font": 2,
+   "mode": "toggle",
+   "cleared": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "refilled": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   }
+  },
+  {
+   "version": "revised",
+   "width": 1366,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 1366,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 1366,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 1366,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 1366,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 1366,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 1366,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 1366,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 1366,
+   "font": 1,
+   "mode": "toggle",
+   "cleared": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "refilled": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   }
+  },
+  {
+   "version": "revised",
+   "width": 390,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 390,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 390,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 390,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 390,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 390,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 390,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 390,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 390,
+   "font": 1,
+   "mode": "toggle",
+   "cleared": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "refilled": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   }
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 1,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 1,
+   "mode": "pointer",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 1,
+   "mode": "toggle",
+   "cleared": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "refilled": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   }
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 2,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 2,
+   "mode": "keyboard",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 2,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 2,
+   "mode": "keyboard",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 2,
+   "mode": "pointer",
+   "choice": 0,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 2,
+   "mode": "pointer",
+   "choice": 0,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot0",
+    "choice": "slot0",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 2,
+   "mode": "pointer",
+   "choice": 1,
+   "change": false,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Friday 10:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 2,
+   "mode": "pointer",
+   "choice": 1,
+   "change": true,
+   "fixed": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "timeFixed": {
+    "text": "Practice location · Review your selected time.",
+    "invalid": null,
+    "focus": "slot1",
+    "choice": "slot1",
+    "overflow": false
+   },
+   "end": "Practice complete. Thursday 14:00 selected. Nothing booked."
+  },
+  {
+   "version": "revised",
+   "width": 320,
+   "font": 2,
+   "mode": "toggle",
+   "cleared": {
+    "text": "Choose a practice location before opening the schedule.",
+    "invalid": "true",
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   },
+   "refilled": {
+    "text": "",
+    "invalid": null,
+    "focus": "location",
+    "choice": "",
+    "overflow": false
+   }
+  }
+ ]
+}

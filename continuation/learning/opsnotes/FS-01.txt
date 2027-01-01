@@ -1,0 +1,5 @@
+Reconstruction details
+
+Each edge can be traversed either way using the distance of the chosen plan. A journey count refers to one-way travel. Do not add a return trip. Remove unavailable links before calculating each shortest distance. Compare tied routes by their entire sequence of node letters from origin.
+
+Multiply each distance by that stream’s volume before summing, then divide by total journeys for the daily mean. Longest distance is the maximum one-way distance among demanded routes. Count disconnected journeys by volume. If any are disconnected, withhold total, mean and maximum while preserving the trip counts.

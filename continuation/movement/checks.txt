@@ -1,0 +1,10 @@
+test_alias (test_signals.Signals.test_alias) ... ok
+test_counts (test_signals.Signals.test_counts) ... ok
+test_repeat (test_signals.Signals.test_repeat) ... ok
+test_trigger (test_signals.Signals.test_trigger) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.496s
+
+OK
+exit 0

@@ -1,0 +1,135 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:supply AND TITLE_ABS:chain AND TITLE_ABS:disruption",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Asupply+AND+TITLE_ABS%3Achain+AND+TITLE_ABS%3Adisruption&format=json&pageSize=6&resultType=core",
+ "total": 16,
+ "records": [
+  {
+   "pmid": "41570085",
+   "doi": "10.1093/ajhp/zxag017",
+   "pmcid": null,
+   "title": "Development of an acuity scoring system to proactively address drug shortages and increase supply chain resiliency.",
+   "authorString": "Canedo JE, Andrews E, Mabry WA, Allen DC, Robertson J, Hoffman JM, Aguero D.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41709505",
+   "doi": "10.1111/nup.70069",
+   "pmcid": "PMC12917292",
+   "title": "Rural Health Services Disruption: An Evaluation of Nursing's Professional 'Positionality'.",
+   "authorString": "Smith JG, Laver S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Nursing philosophy : an international journal for healthcare professionals",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40513007",
+   "doi": "10.1097/jhq.0000000000000484",
+   "pmcid": "PMC12634143",
+   "title": "Navigating an Intravenous Fluid Shortage Crisis: A Health System's Response to a Hurricane-Induced Supply Disruption.",
+   "authorString": "Nahass TA, Nahass TA, Parikh PD, Gilligan C, O'Mahony S, Loftus ML, Holecek NE, Andy Anderson R, Granet KM.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal for healthcare quality : official publication of the National Association for Healthcare Quality",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42330086",
+   "doi": "10.1093/milmed/usag282",
+   "pmcid": null,
+   "title": "From Golden Hour to Hospital Survivability: Treatment-System Degradation as the New Center of Gravity in Modern Military Medicine.",
+   "authorString": "Tudose RC, Rusu MC.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Military medicine",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42856770",
+   "doi": "10.1177/00185787261489688",
+   "pmcid": null,
+   "title": "Operational Workflows and Decision Making Processes in Hospital Pharmacy Services During Drug Shortages: A Scoping Review.",
+   "authorString": "Ong TC, Hatah E.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Hospital pharmacy",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41625742",
+   "doi": "10.3389/fmed.2025.1671978",
+   "pmcid": "PMC12855094",
+   "title": "Disruption of normal saline supply chain due to a disaster: an analysis of the impact of normal saline shortage on anesthesia practice in a large hospital system and models toward resiliency.",
+   "authorString": "Hussain R, Pickle E, Lonjin T, Then J, Rivosecchi R, Cassavaugh J, Fichman M, Kaynar AM.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "PPR",
+      "id": "PPR920538",
+      "type": "Preprint in",
+      "note": "CrossRef Pre-print loader",
+      "orderIn": 10002
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in medicine",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:58.734003+00:00"
+}

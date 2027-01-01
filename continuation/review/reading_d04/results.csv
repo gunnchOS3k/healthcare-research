@@ -1,0 +1,9 @@
+version,width,font_factor,traces,completed,stale_invalid,stale_location_message,stale_time_message,toggles,consistent_toggle
+prior,320,1,8,8,8,8,8,1,0
+prior,320,2,8,8,8,8,8,1,0
+prior,390,1,8,8,8,8,8,1,0
+prior,1366,1,8,8,8,8,8,1,0
+revised,320,1,8,8,0,0,0,1,1
+revised,320,2,8,8,0,0,0,1,1
+revised,390,1,8,8,0,0,0,1,1
+revised,1366,1,8,8,0,0,0,1,1

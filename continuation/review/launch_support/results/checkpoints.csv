@@ -1,0 +1,309 @@
+course_seats,night_relief,dispatch,loss,reserve_at,uncovered,remaining,covered_sites,committed,all_committed_covered
+0,0,fixed,none,A day,1,C night,AB,none,1
+0,0,fixed,A day,A day,1,C night,AB,none,1
+0,0,fixed,A evening,A day,2,A evening | C night,B,none,1
+0,0,fixed,A night,A day,2,A night | C night,B,none,1
+0,0,fixed,B day,A day,1,C night,AB,none,1
+0,0,fixed,B evening,A day,2,B evening | C night,A,none,1
+0,0,fixed,B night,A day,2,B night | C night,A,none,1
+0,0,fixed,C day,A day,1,C night,AB,none,1
+0,0,fixed,C evening,A day,2,C evening | C night,AB,none,1
+0,0,fixed,C night,A day,1,C night,AB,none,1
+0,0,fixed,reserve,unavailable,1,C night,AB,none,1
+1,0,fixed,none,A evening,1,C night,AB,A,1
+1,0,fixed,A day,A evening,1,C night,AB,A,1
+1,0,fixed,A evening,A evening,1,C night,AB,A,1
+1,0,fixed,A night,A evening,1,C night,AB,A,1
+1,0,fixed,B day,A evening,1,C night,AB,A,1
+1,0,fixed,B evening,A evening,2,B evening | C night,A,A,1
+1,0,fixed,B night,A evening,2,B night | C night,A,A,1
+1,0,fixed,C day,A evening,1,C night,AB,A,1
+1,0,fixed,C evening,A evening,2,C evening | C night,AB,A,1
+1,0,fixed,C night,A evening,1,C night,AB,A,1
+1,0,fixed,reserve,unavailable,1,C night,AB,A,1
+2,0,fixed,none,A evening,1,C night,AB,A,1
+2,0,fixed,A day,A evening,1,C night,AB,A,1
+2,0,fixed,A evening,A evening,1,C night,AB,A,1
+2,0,fixed,A night,A evening,1,C night,AB,A,1
+2,0,fixed,B day,A evening,1,C night,AB,A,1
+2,0,fixed,B evening,A evening,2,B evening | C night,A,A,1
+2,0,fixed,B night,A evening,2,B night | C night,A,A,1
+2,0,fixed,C day,A evening,1,C night,AB,A,1
+2,0,fixed,C evening,A evening,2,C evening | C night,AB,A,1
+2,0,fixed,C night,A evening,1,C night,AB,A,1
+2,0,fixed,reserve,unavailable,1,C night,AB,A,1
+3,0,fixed,none,B evening,1,C night,AB,AB,1
+3,0,fixed,A day,B evening,1,C night,AB,AB,1
+3,0,fixed,A evening,B evening,1,C night,AB,AB,1
+3,0,fixed,A night,B evening,1,C night,AB,AB,1
+3,0,fixed,B day,B evening,1,C night,AB,AB,1
+3,0,fixed,B evening,B evening,1,C night,AB,AB,1
+3,0,fixed,B night,B evening,1,C night,AB,AB,1
+3,0,fixed,C day,B evening,1,C night,AB,AB,1
+3,0,fixed,C evening,B evening,2,C evening | C night,AB,AB,1
+3,0,fixed,C night,B evening,1,C night,AB,AB,1
+3,0,fixed,reserve,unavailable,1,C night,AB,AB,1
+4,0,fixed,none,B evening,1,C night,AB,AB,1
+4,0,fixed,A day,B evening,1,C night,AB,AB,1
+4,0,fixed,A evening,B evening,1,C night,AB,AB,1
+4,0,fixed,A night,B evening,1,C night,AB,AB,1
+4,0,fixed,B day,B evening,1,C night,AB,AB,1
+4,0,fixed,B evening,B evening,1,C night,AB,AB,1
+4,0,fixed,B night,B evening,1,C night,AB,AB,1
+4,0,fixed,C day,B evening,1,C night,AB,AB,1
+4,0,fixed,C evening,B evening,2,C evening | C night,AB,AB,1
+4,0,fixed,C night,B evening,1,C night,AB,AB,1
+4,0,fixed,reserve,unavailable,1,C night,AB,AB,1
+5,0,fixed,none,B evening,1,C night,AB,AB,1
+5,0,fixed,A day,B evening,1,C night,AB,AB,1
+5,0,fixed,A evening,B evening,1,C night,AB,AB,1
+5,0,fixed,A night,B evening,1,C night,AB,AB,1
+5,0,fixed,B day,B evening,1,C night,AB,AB,1
+5,0,fixed,B evening,B evening,1,C night,AB,AB,1
+5,0,fixed,B night,B evening,1,C night,AB,AB,1
+5,0,fixed,C day,B evening,1,C night,AB,AB,1
+5,0,fixed,C evening,B evening,2,C evening | C night,AB,AB,1
+5,0,fixed,C night,B evening,1,C night,AB,AB,1
+5,0,fixed,reserve,unavailable,1,C night,AB,AB,1
+6,0,fixed,none,B evening,1,C night,AB,AB,1
+6,0,fixed,A day,B evening,1,C night,AB,AB,1
+6,0,fixed,A evening,B evening,1,C night,AB,AB,1
+6,0,fixed,A night,B evening,1,C night,AB,AB,1
+6,0,fixed,B day,B evening,1,C night,AB,AB,1
+6,0,fixed,B evening,B evening,1,C night,AB,AB,1
+6,0,fixed,B night,B evening,1,C night,AB,AB,1
+6,0,fixed,C day,B evening,1,C night,AB,AB,1
+6,0,fixed,C evening,B evening,2,C evening | C night,AB,AB,1
+6,0,fixed,C night,B evening,1,C night,AB,AB,1
+6,0,fixed,reserve,unavailable,1,C night,AB,AB,1
+0,0,on_call,none,unused,1,C night,AB,none,1
+0,0,on_call,A day,unused,1,C night,AB,none,1
+0,0,on_call,A evening,A evening,1,C night,AB,none,1
+0,0,on_call,A night,unused,2,A night | C night,B,none,1
+0,0,on_call,B day,unused,1,C night,AB,none,1
+0,0,on_call,B evening,B evening,1,C night,AB,none,1
+0,0,on_call,B night,unused,2,B night | C night,A,none,1
+0,0,on_call,C day,unused,1,C night,AB,none,1
+0,0,on_call,C evening,C evening,1,C night,AB,none,1
+0,0,on_call,C night,unused,1,C night,AB,none,1
+0,0,on_call,reserve,unavailable,1,C night,AB,none,1
+1,0,on_call,none,unused,1,C night,AB,A,1
+1,0,on_call,A day,unused,1,C night,AB,A,1
+1,0,on_call,A evening,A evening,1,C night,AB,A,1
+1,0,on_call,A night,unused,1,C night,AB,A,1
+1,0,on_call,B day,unused,1,C night,AB,A,1
+1,0,on_call,B evening,B evening,1,C night,AB,A,1
+1,0,on_call,B night,unused,2,B night | C night,A,A,1
+1,0,on_call,C day,unused,1,C night,AB,A,1
+1,0,on_call,C evening,C evening,1,C night,AB,A,1
+1,0,on_call,C night,unused,1,C night,AB,A,1
+1,0,on_call,reserve,unavailable,1,C night,AB,A,1
+2,0,on_call,none,unused,1,C night,AB,AB,1
+2,0,on_call,A day,unused,1,C night,AB,AB,1
+2,0,on_call,A evening,A evening,1,C night,AB,AB,1
+2,0,on_call,A night,unused,1,C night,AB,AB,1
+2,0,on_call,B day,unused,1,C night,AB,AB,1
+2,0,on_call,B evening,B evening,1,C night,AB,AB,1
+2,0,on_call,B night,unused,1,C night,AB,AB,1
+2,0,on_call,C day,unused,1,C night,AB,AB,1
+2,0,on_call,C evening,C evening,1,C night,AB,AB,1
+2,0,on_call,C night,unused,1,C night,AB,AB,1
+2,0,on_call,reserve,unavailable,1,C night,AB,AB,1
+3,0,on_call,none,unused,1,C night,AB,AB,1
+3,0,on_call,A day,unused,1,C night,AB,AB,1
+3,0,on_call,A evening,A evening,1,C night,AB,AB,1
+3,0,on_call,A night,unused,1,C night,AB,AB,1
+3,0,on_call,B day,unused,1,C night,AB,AB,1
+3,0,on_call,B evening,B evening,1,C night,AB,AB,1
+3,0,on_call,B night,unused,1,C night,AB,AB,1
+3,0,on_call,C day,unused,1,C night,AB,AB,1
+3,0,on_call,C evening,C evening,1,C night,AB,AB,1
+3,0,on_call,C night,unused,1,C night,AB,AB,1
+3,0,on_call,reserve,unavailable,1,C night,AB,AB,1
+4,0,on_call,none,unused,1,C night,AB,AB,1
+4,0,on_call,A day,unused,1,C night,AB,AB,1
+4,0,on_call,A evening,A evening,1,C night,AB,AB,1
+4,0,on_call,A night,unused,1,C night,AB,AB,1
+4,0,on_call,B day,unused,1,C night,AB,AB,1
+4,0,on_call,B evening,B evening,1,C night,AB,AB,1
+4,0,on_call,B night,unused,1,C night,AB,AB,1
+4,0,on_call,C day,unused,1,C night,AB,AB,1
+4,0,on_call,C evening,C evening,1,C night,AB,AB,1
+4,0,on_call,C night,unused,1,C night,AB,AB,1
+4,0,on_call,reserve,unavailable,1,C night,AB,AB,1
+5,0,on_call,none,unused,1,C night,AB,AB,1
+5,0,on_call,A day,unused,1,C night,AB,AB,1
+5,0,on_call,A evening,A evening,1,C night,AB,AB,1
+5,0,on_call,A night,unused,1,C night,AB,AB,1
+5,0,on_call,B day,unused,1,C night,AB,AB,1
+5,0,on_call,B evening,B evening,1,C night,AB,AB,1
+5,0,on_call,B night,unused,1,C night,AB,AB,1
+5,0,on_call,C day,unused,1,C night,AB,AB,1
+5,0,on_call,C evening,C evening,1,C night,AB,AB,1
+5,0,on_call,C night,unused,1,C night,AB,AB,1
+5,0,on_call,reserve,unavailable,1,C night,AB,AB,1
+6,0,on_call,none,unused,1,C night,AB,AB,1
+6,0,on_call,A day,unused,1,C night,AB,AB,1
+6,0,on_call,A evening,A evening,1,C night,AB,AB,1
+6,0,on_call,A night,unused,1,C night,AB,AB,1
+6,0,on_call,B day,unused,1,C night,AB,AB,1
+6,0,on_call,B evening,B evening,1,C night,AB,AB,1
+6,0,on_call,B night,unused,1,C night,AB,AB,1
+6,0,on_call,C day,unused,1,C night,AB,AB,1
+6,0,on_call,C evening,C evening,1,C night,AB,AB,1
+6,0,on_call,C night,unused,1,C night,AB,AB,1
+6,0,on_call,reserve,unavailable,1,C night,AB,AB,1
+0,1,fixed,none,A day,1,C night,AB,none,1
+0,1,fixed,A day,A day,1,C night,AB,none,1
+0,1,fixed,A evening,A day,2,A evening | C night,B,none,1
+0,1,fixed,A night,A day,2,A night | C night,B,none,1
+0,1,fixed,B day,A day,1,C night,AB,none,1
+0,1,fixed,B evening,A day,2,B evening | C night,A,none,1
+0,1,fixed,B night,A day,2,B night | C night,A,none,1
+0,1,fixed,C day,A day,1,C night,AB,none,1
+0,1,fixed,C evening,A day,2,C evening | C night,AB,none,1
+0,1,fixed,C night,A day,1,C night,AB,none,1
+0,1,fixed,reserve,unavailable,1,C night,AB,none,1
+1,1,fixed,none,A night,1,C night,AB,A,1
+1,1,fixed,A day,A night,1,C night,AB,A,1
+1,1,fixed,A evening,A night,1,C night,AB,A,1
+1,1,fixed,A night,A night,1,C night,AB,A,1
+1,1,fixed,B day,A night,1,C night,AB,A,1
+1,1,fixed,B evening,A night,2,B evening | C night,A,A,1
+1,1,fixed,B night,A night,2,B night | C night,A,A,1
+1,1,fixed,C day,A night,1,C night,AB,A,1
+1,1,fixed,C evening,A night,2,C evening | C night,AB,A,1
+1,1,fixed,C night,A night,1,C night,AB,A,1
+1,1,fixed,reserve,unavailable,1,C night,AB,A,1
+2,1,fixed,none,A night,1,C night,AB,A,1
+2,1,fixed,A day,A night,1,C night,AB,A,1
+2,1,fixed,A evening,A night,1,C night,AB,A,1
+2,1,fixed,A night,A night,1,C night,AB,A,1
+2,1,fixed,B day,A night,1,C night,AB,A,1
+2,1,fixed,B evening,A night,2,B evening | C night,A,A,1
+2,1,fixed,B night,A night,2,B night | C night,A,A,1
+2,1,fixed,C day,A night,1,C night,AB,A,1
+2,1,fixed,C evening,A night,2,C evening | C night,AB,A,1
+2,1,fixed,C night,A night,1,C night,AB,A,1
+2,1,fixed,reserve,unavailable,1,C night,AB,A,1
+3,1,fixed,none,B night,1,C night,AB,AB,1
+3,1,fixed,A day,B night,1,C night,AB,AB,1
+3,1,fixed,A evening,B night,1,C night,AB,AB,1
+3,1,fixed,A night,B night,1,C night,AB,AB,1
+3,1,fixed,B day,B night,1,C night,AB,AB,1
+3,1,fixed,B evening,B night,1,C night,AB,AB,1
+3,1,fixed,B night,B night,1,C night,AB,AB,1
+3,1,fixed,C day,B night,1,C night,AB,AB,1
+3,1,fixed,C evening,B night,2,C evening | C night,AB,AB,1
+3,1,fixed,C night,B night,1,C night,AB,AB,1
+3,1,fixed,reserve,unavailable,1,C night,AB,AB,1
+4,1,fixed,none,B night,1,C night,AB,AB,1
+4,1,fixed,A day,B night,1,C night,AB,AB,1
+4,1,fixed,A evening,B night,1,C night,AB,AB,1
+4,1,fixed,A night,B night,1,C night,AB,AB,1
+4,1,fixed,B day,B night,1,C night,AB,AB,1
+4,1,fixed,B evening,B night,1,C night,AB,AB,1
+4,1,fixed,B night,B night,1,C night,AB,AB,1
+4,1,fixed,C day,B night,1,C night,AB,AB,1
+4,1,fixed,C evening,B night,2,C evening | C night,AB,AB,1
+4,1,fixed,C night,B night,1,C night,AB,AB,1
+4,1,fixed,reserve,unavailable,1,C night,AB,AB,1
+5,1,fixed,none,B night,1,C night,AB,AB,1
+5,1,fixed,A day,B night,1,C night,AB,AB,1
+5,1,fixed,A evening,B night,1,C night,AB,AB,1
+5,1,fixed,A night,B night,1,C night,AB,AB,1
+5,1,fixed,B day,B night,1,C night,AB,AB,1
+5,1,fixed,B evening,B night,1,C night,AB,AB,1
+5,1,fixed,B night,B night,1,C night,AB,AB,1
+5,1,fixed,C day,B night,1,C night,AB,AB,1
+5,1,fixed,C evening,B night,2,C evening | C night,AB,AB,1
+5,1,fixed,C night,B night,1,C night,AB,AB,1
+5,1,fixed,reserve,unavailable,1,C night,AB,AB,1
+6,1,fixed,none,C night,0,none,ABC,ABC,1
+6,1,fixed,A day,C night,0,none,ABC,ABC,1
+6,1,fixed,A evening,C night,0,none,ABC,ABC,1
+6,1,fixed,A night,C night,0,none,ABC,ABC,1
+6,1,fixed,B day,C night,0,none,ABC,ABC,1
+6,1,fixed,B evening,C night,0,none,ABC,ABC,1
+6,1,fixed,B night,C night,0,none,ABC,ABC,1
+6,1,fixed,C day,C night,0,none,ABC,ABC,1
+6,1,fixed,C evening,C night,0,none,ABC,ABC,1
+6,1,fixed,C night,C night,0,none,ABC,ABC,1
+6,1,fixed,reserve,unavailable,0,none,ABC,ABC,1
+0,1,on_call,none,C night,0,none,ABC,AB,1
+0,1,on_call,A day,C night,0,none,ABC,AB,1
+0,1,on_call,A evening,A evening,1,C night,AB,AB,1
+0,1,on_call,A night,A night,1,C night,AB,AB,1
+0,1,on_call,B day,C night,0,none,ABC,AB,1
+0,1,on_call,B evening,B evening,1,C night,AB,AB,1
+0,1,on_call,B night,B night,1,C night,AB,AB,1
+0,1,on_call,C day,C night,0,none,ABC,AB,1
+0,1,on_call,C evening,C evening,1,C night,AB,AB,1
+0,1,on_call,C night,C night,0,none,ABC,AB,1
+0,1,on_call,reserve,unavailable,1,C night,AB,AB,1
+1,1,on_call,none,unused,0,none,ABC,ABC,1
+1,1,on_call,A day,unused,0,none,ABC,ABC,1
+1,1,on_call,A evening,A evening,0,none,ABC,ABC,1
+1,1,on_call,A night,A night,0,none,ABC,ABC,1
+1,1,on_call,B day,unused,0,none,ABC,ABC,1
+1,1,on_call,B evening,B evening,0,none,ABC,ABC,1
+1,1,on_call,B night,B night,0,none,ABC,ABC,1
+1,1,on_call,C day,unused,0,none,ABC,ABC,1
+1,1,on_call,C evening,C evening,0,none,ABC,ABC,1
+1,1,on_call,C night,C night,0,none,ABC,ABC,1
+1,1,on_call,reserve,unavailable,0,none,ABC,ABC,1
+2,1,on_call,none,unused,0,none,ABC,ABC,1
+2,1,on_call,A day,unused,0,none,ABC,ABC,1
+2,1,on_call,A evening,A evening,0,none,ABC,ABC,1
+2,1,on_call,A night,A night,0,none,ABC,ABC,1
+2,1,on_call,B day,unused,0,none,ABC,ABC,1
+2,1,on_call,B evening,B evening,0,none,ABC,ABC,1
+2,1,on_call,B night,B night,0,none,ABC,ABC,1
+2,1,on_call,C day,unused,0,none,ABC,ABC,1
+2,1,on_call,C evening,C evening,0,none,ABC,ABC,1
+2,1,on_call,C night,C night,0,none,ABC,ABC,1
+2,1,on_call,reserve,unavailable,0,none,ABC,ABC,1
+3,1,on_call,none,unused,0,none,ABC,ABC,1
+3,1,on_call,A day,unused,0,none,ABC,ABC,1
+3,1,on_call,A evening,A evening,0,none,ABC,ABC,1
+3,1,on_call,A night,A night,0,none,ABC,ABC,1
+3,1,on_call,B day,unused,0,none,ABC,ABC,1
+3,1,on_call,B evening,B evening,0,none,ABC,ABC,1
+3,1,on_call,B night,B night,0,none,ABC,ABC,1
+3,1,on_call,C day,unused,0,none,ABC,ABC,1
+3,1,on_call,C evening,C evening,0,none,ABC,ABC,1
+3,1,on_call,C night,C night,0,none,ABC,ABC,1
+3,1,on_call,reserve,unavailable,0,none,ABC,ABC,1
+4,1,on_call,none,unused,0,none,ABC,ABC,1
+4,1,on_call,A day,unused,0,none,ABC,ABC,1
+4,1,on_call,A evening,A evening,0,none,ABC,ABC,1
+4,1,on_call,A night,A night,0,none,ABC,ABC,1
+4,1,on_call,B day,unused,0,none,ABC,ABC,1
+4,1,on_call,B evening,B evening,0,none,ABC,ABC,1
+4,1,on_call,B night,B night,0,none,ABC,ABC,1
+4,1,on_call,C day,unused,0,none,ABC,ABC,1
+4,1,on_call,C evening,C evening,0,none,ABC,ABC,1
+4,1,on_call,C night,C night,0,none,ABC,ABC,1
+4,1,on_call,reserve,unavailable,0,none,ABC,ABC,1
+5,1,on_call,none,unused,0,none,ABC,ABC,1
+5,1,on_call,A day,unused,0,none,ABC,ABC,1
+5,1,on_call,A evening,A evening,0,none,ABC,ABC,1
+5,1,on_call,A night,A night,0,none,ABC,ABC,1
+5,1,on_call,B day,unused,0,none,ABC,ABC,1
+5,1,on_call,B evening,B evening,0,none,ABC,ABC,1
+5,1,on_call,B night,B night,0,none,ABC,ABC,1
+5,1,on_call,C day,unused,0,none,ABC,ABC,1
+5,1,on_call,C evening,C evening,0,none,ABC,ABC,1
+5,1,on_call,C night,C night,0,none,ABC,ABC,1
+5,1,on_call,reserve,unavailable,0,none,ABC,ABC,1
+6,1,on_call,none,unused,0,none,ABC,ABC,1
+6,1,on_call,A day,unused,0,none,ABC,ABC,1
+6,1,on_call,A evening,A evening,0,none,ABC,ABC,1
+6,1,on_call,A night,A night,0,none,ABC,ABC,1
+6,1,on_call,B day,unused,0,none,ABC,ABC,1
+6,1,on_call,B evening,B evening,0,none,ABC,ABC,1
+6,1,on_call,B night,B night,0,none,ABC,ABC,1
+6,1,on_call,C day,unused,0,none,ABC,ABC,1
+6,1,on_call,C evening,C evening,0,none,ABC,ABC,1
+6,1,on_call,C night,C night,0,none,ABC,ABC,1
+6,1,on_call,reserve,unavailable,0,none,ABC,ABC,1

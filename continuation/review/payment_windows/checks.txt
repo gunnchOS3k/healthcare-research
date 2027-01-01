@@ -1,0 +1,15 @@
+test_controls (test_payment.Claims.test_controls) ... ok
+test_expiry_edge_and_hidden_labels (test_payment.Claims.test_expiry_edge_and_hidden_labels) ... ok
+test_replay_and_buckets (test_payment.Claims.test_replay_and_buckets) ... ok
+test_controls (test_payment.Network.test_controls) ... ok
+test_gate_edges (test_payment.Network.test_gate_edges) ... ok
+test_thresholds_and_cash (test_payment.Network.test_thresholds_and_cash) ... ok
+test_annual_optima (test_payment.Outreach.test_annual_optima) ... ok
+test_controls (test_payment.Outreach.test_controls) ... ok
+test_small_exhaustive_and_quarter_boundary (test_payment.Outreach.test_small_exhaustive_and_quarter_boundary) ... ok
+test_regeneration (test_payment.Rebuild.test_regeneration) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.826s
+
+OK

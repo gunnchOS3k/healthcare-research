@@ -1,0 +1,15 @@
+scope,comparison,rows,observed
+Original,coverage IDs and denominators,206,pass
+Original,"margins, fallback, counts, all nine scores and ranks",201,pass
+Original,fixed benchmark flags and totals,4,pass
+Original,"list overlap, first and totals",27,pass
+Lab,regional benchmark and floor scenarios,30,pass
+Extension,separate three-table overlap,206,13269
+Extension,three earlier ten-tract counts,3,pass
+Extension,fixed lists count minus share point,1,-69.89196183 to -69.89196183
+Extension,fixed lists count minus share fixed,1,-111.17597092 to -23.42833892
+Extension,fixed lists count minus share vary,1,-117.28911633 to -13.40558028
+Extension,county minimum 0 versus none,1,0.00000000 to 0.00000000
+Extension,county minimum 1 versus none,1,-17.02503122 to 2.34926925
+Extension,county minimum 2 versus none,1,-30.70720709 to 2.34761218
+Extension,county minimum 3 versus none,1,-72.00447759 to -5.61112964

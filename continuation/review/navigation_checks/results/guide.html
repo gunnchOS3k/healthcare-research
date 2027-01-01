@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'">
+<title>Explore five guide labels · Offline navigation workshop</title><style>
+*{box-sizing:border-box}
+:root{font:110%/1.55 system-ui,-apple-system,sans-serif;color:#163541;background:#eef4f2}
+body{margin:0;overflow-wrap:anywhere}
+main,header,footer{width:min(100%,48rem);margin:auto;padding:0 clamp(.65rem,3vw,1.6rem)}
+header{padding-top:1rem}
+.skip{position:absolute;left:.5rem;top:-20rem;padding:.6rem;background:white;z-index:3}
+.skip:focus{top:.5rem}
+a{color:#005c54;text-decoration-thickness:.1em;text-underline-offset:.16em}
+header strong{display:block;letter-spacing:.08em;font-size:.8rem;color:#315d65}
+nav{display:flex;flex-wrap:wrap;gap:.35rem;margin:.6rem 0 1rem}
+nav a{padding:.55em .85em;border:1px solid #9ebbb8;background:white;border-radius:.45rem;text-decoration:none}
+nav a[aria-current]{background:#173745;color:white;font-weight:650}
+h1{font-size:1.7rem;line-height:1.18;margin:0 0 .35em}
+h2{font-size:1.21rem;margin:.5rem 0 .45rem}
+p{margin:.55rem 0 1rem}
+section{border-radius:.85rem;background:white;border:1px solid #cedcd9;padding:clamp(.7rem,3vw,1.5rem)}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font-size:1.16rem;font-weight:680;margin-bottom:.5rem;padding:0}
+label{display:block;margin:.55rem 0 .25rem;font-weight:600}
+select,button{font:inherit;min-height:2.65rem;max-width:100%;padding:.5rem .65rem;border:1px solid #446d77;border-radius:.45rem}
+select{width:100%;background:white;color:#163541}
+button{display:block;margin:.75rem 0 .25rem;background:#006055;color:white;font-weight:650;cursor:pointer;text-align:start;overflow-wrap:anywhere}
+.secondary{background:white;color:#154555}
+button:disabled{color:#365962;background:#dfe8e7;cursor:default}
+.radio{display:flex;align-items:center;gap:.5rem;border:1px solid #b7cccc;padding:.6em .7em;border-radius:.5rem;cursor:pointer}
+.radio:has(:checked){background:#dbf4ed;border:2px solid #006055}
+.radio:has(:disabled){background:#ebedec;color:#435353}
+input{width:1.25rem;height:1.25rem;flex-shrink:0;accent-color:#006055}
+:focus-visible{outline:.2rem solid #a1430b;outline-offset:.16rem;box-shadow:0 0 0 .15rem white}
+[tabindex="-1"]:focus{outline:.16rem dashed #8c4717;outline-offset:.12rem}
+[hidden]{display:none!important}
+#status:not(:empty),.warn{border-left:.28rem solid #996118;background:#fff2d7;padding:.65rem .85rem;margin:.8rem 0}
+.tip{background:#e3f5f0;border-left:.28rem solid #006358;padding:.7rem .9rem;margin:.65rem 0}
+#word{font-size:1.32rem;font-weight:650}
+small,footer{font-size:.91rem}
+footer{padding-top:1rem;padding-bottom:1.4rem;color:#345662}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.5rem}
+details{margin:.8rem 0}
+summary{cursor:pointer;color:#075950;font-weight:600}
+</style></head>
+<body><a class="skip" href="#task">Skip to exercise</a>
+<header><strong>OFFLINE WORKSHOP · PRACTICE ONLY</strong><nav aria-label="Exercises"><a href="booking.html">1 · Booking</a><a href="guide.html" aria-current="page">2 · Guide</a><a href="portal.html">3 · Reschedule</a></nav></header>
+<main id="task" tabindex="-1"><h1>Explore five guide labels</h1><p>The controls are in English. Only the five example labels change language. Spanish and Arabic drafts await qualified review. No consent is requested and no helper is contacted.</p>
+<noscript>This exercise needs JavaScript. Use the accompanying written guide if scripts are disabled.</noscript>
+<section aria-label="Practice controls">
+<div role="status" aria-live="polite" aria-atomic="true" id="status"></div><div class="controls"><div><label for="language">Example labels</label><select id="language"><option value="english">English</option><option value="spanish">Spanish</option><option value="arabic">Arabic</option></select></div><div><label for="repair">Labels restored</label><select id="repair"><option value="Original">No repair</option><option value="Step 1">Step 1</option><option value="Step 2">Step 2</option><option value="Step 3">Step 3</option><option value="Step 4">Step 4</option><option value="Step 5">Step 5</option><option value="Scheduling">Steps 2 and 3</option><option value="All">All five</option></select></div><div><label for="contacts">Simulated help contacts</label><select id="contacts"><option value="0">0</option><option value="1">1</option><option value="2">2</option></select></div><div><label for="policy">When does a contact end?</label><select id="policy"><option value="single">After one missing label</option><option value="run">At a local label</option><option value="bridge">After two local labels</option></select></div></div>
+    <p id="settings"></p><p>Changing any setting restarts the walkthrough. Moving back reviews earlier steps without spending another contact.</p>
+    <div class="tip"><h2 id="position" tabindex="-1"></h2><p id="word"></p><p id="state"></p></div>
+    <button id="previous" class="secondary">Previous label</button><button id="next">Next label</button>
+    <details id="audit"><summary>Check all five steps</summary><ol id="report"></ol></details>
+<button type="button" class="secondary" id="reset">Reset exercise</button>
+</section></main><footer>No accounts, personal details, service requests or stored answers. All dates and times are fictional. Keyboard paths still need review with people who use assistive technology.</footer>
+<script>
+const by=id=>document.getElementById(id);
+const say=text=>by('status').textContent=text;
+const focusOn=id=>by(id).focus();
+const labels=[{"step":"1","english":"Find a location","spanish":"Buscar un lugar","arabic":"البحث عن موقع","missing_spanish":"0","missing_arabic":"1"},{"step":"2","english":"Choose a time","spanish":"Elegir una hora","arabic":"اختيار وقت","missing_spanish":"1","missing_arabic":"1"},{"step":"3","english":"Review appointment","spanish":"Revisar la cita","arabic":"مراجعة الموعد","missing_spanish":"0","missing_arabic":"1"},{"step":"4","english":"Review consent information","spanish":"Revisar la información de consentimiento","arabic":"مراجعة معلومات الموافقة","missing_spanish":"1","missing_arabic":"0"},{"step":"5","english":"Confirm selection","spanish":"Confirmar la selección","arabic":"تأكيد الاختيار","missing_spanish":"0","missing_arabic":"1"}];
+const repairMap={"Original": [], "Step 1": [1], "Step 2": [2], "Step 3": [3], "Step 4": [4], "Step 5": [5], "Scheduling": [2, 3], "All": [1, 2, 3, 4, 5]};
+
+let step=0;
+const code={english:'en',spanish:'es',arabic:'ar'};
+function draw(focus,changed){
+ const lang=by('language').value,fix=repairMap[by('repair').value],budget=Number(by('contacts').value);
+ const kind=by('policy').value;
+ by('settings').textContent=['language','repair','contacts','policy'].map(k=>by(k).selectedOptions[0].textContent).join(' · ');
+ let used=0,active=false,clear=0,halt=false;
+ const records=[];
+ by('report').replaceChildren();
+ for(const [i,r] of labels.entries()){
+   const missing=lang!=='english'&&r['missing_'+lang]==='1'&&!fix.includes(i+1);
+   let state='local';
+   if(halt)state='unreached';
+   else if(missing){
+     if(!active){
+       if(used===budget){halt=true;state='stop'}
+       else{used++;active=true}
+     }
+     if(active)state='assisted';
+     clear=0;
+     if(kind==='single')active=false;
+   }else{
+     clear++;
+     if(kind==='run'||clear>=2)active=false;
+   }
+   records.push({missing,state,used});
+   const li=document.createElement('li');
+   const status={local:'Local draft',assisted:'Help contact '+used,stop:'Blocked',unreached:'Not reached'}[state];
+   li.textContent=status+(missing?' · Label missing':' · Label available');
+   by('report').append(li);
+ }
+ const here=records[step];
+ by('position').textContent='Step '+(step+1)+' of 5';
+ by('word').lang=here.missing?'en':code[lang];
+ by('word').dir=by('word').lang==='ar'?'rtl':'ltr';
+ by('word').textContent=here.missing?'Local label missing':labels[step][lang];
+ by('state').textContent=here.state==='stop'?'No help contact remains. Change a setting or go back.':
+   here.state==='assisted'?'This step uses simulated help contact '+here.used+'. No translation is supplied.':
+   'Draft label available. No contact needed here.';
+ by('previous').disabled=step===0;
+ by('next').disabled=here.state==='stop';
+ by('next').textContent=step===4?'Finish walkthrough':'Next label';
+ const status=(changed?'Restarted. ':'')+by('position').textContent+'. '+by('state').textContent;
+ say(status);if(focus)focusOn('position');
+}
+for(const field of ['language','repair','contacts','policy']){
+ by(field).onchange=()=>{step=0;draw(false,true)};
+}
+by('previous').onclick=()=>{if(step>0){step--;draw(true,false)}};
+by('next').onclick=()=>{
+ if(step<4){step++;draw(true,false)}
+ else{say('Walkthrough complete. No consent or booking was recorded.');focusOn('reset')}
+};
+by('reset').onclick=()=>{
+ for(const picker of document.querySelectorAll('select'))picker.selectedIndex=0;
+ by('audit').open=false;step=0;draw(false,true);focusOn('language');
+};
+draw(false,false);
+
+</script></body></html>

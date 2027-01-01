@@ -1,0 +1,12 @@
+vendor,topic,item,kind,age,signoff
+V1,deletion,D1,log,10,yes
+V1,access,A1,review,20,yes
+V1,continuity,C1,drill,45,yes
+V2,deletion,D2,statement,5,yes
+V2,access,A2,review,30,yes
+V2,continuity,C2,drill,5,no
+V3,deletion,D3,log,20,yes
+V3,access,A3,review,10,yes
+V3,continuity,C3,drill,15,yes
+V4,deletion,D4,log,60,yes
+V4,access,A4,review,45,yes

@@ -1,0 +1,5 @@
+Reconstruction details
+
+Each positive due quantity is the full order for that scheduled day. Apply the delay only to flagged orders. Add up all consignments reaching the same calendar day, including already delayed orders, before serving demand. Closing stock becomes the next opening stock. Track outstanding units separately, including units arriving after day 84.
+
+A shortage day has strictly positive unmet need. Days avoided equal the all-A shortage count less the current count for the same delay and disruption scenario. Price every order when committed, including late deliveries. Add the B fee once per positive B order. Test the incremental cost against the ceiling, allowing equality.

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Which forecast would you use? · AI-01</title>
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.55 system-ui,-apple-system,sans-serif;background:#f4f2ec;color:#162f37;margin:0}
+main{max-width:1060px;margin:auto;padding:clamp(15px,4vw,45px)}header{border-top:5px solid #164548;display:flex;justify-content:space-between;padding:12px 0;gap:10px;flex-wrap:wrap}
+.tag,header{font-size:12px;font-weight:730;text-transform:uppercase;letter-spacing:.12em}
+h1,h2,h3{line-height:1.1;margin:.45em 0}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(34px,5vw,53px)}h2{font-size:clamp(27px,3vw,34px)}h3{font-size:18px}
+p{max-width:80ch;margin:.55em 0 1em}form,nav{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:24px 0}
+label{display:grid;gap:5px;font-weight:620;font-size:14px;flex:1 1 192px}
+button,select{font:inherit;font-weight:500;font-size:16px;min-height:46px;background:white;border:1px solid #889b9a;color:#103f45;padding:9px;border-radius:5px;max-width:100%}button{background:#164548;color:white;cursor:pointer}
+a{color:#07594e;text-underline-offset:3px}button,summary,select{cursor:pointer}:focus-visible{outline:3px solid #93420d;outline-offset:3px}
+section,details{background:white;padding:clamp(16px,3vw,30px);margin:17px 0;border:1px solid #d4ddd5;border-radius:9px}
+section>p,details p{color:#34525a}#lead{border-left:4px solid #007563;padding-left:16px;min-height:50px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;margin:14px 0 26px}
+.low{background:#b7532b}.high{background:#167872}.legend i{display:inline-block;width:15px;height:12px;margin-right:5px}
+.chartrow{margin:18px 0;border-bottom:1px solid #e7ebe7;padding-bottom:13px}
+.chartrow div:first-child{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.track{display:flex;background:#edf1ef;min-height:19px;margin:6px 0}
+small{color:#45616a;font-size:14px}.n{font-variant-numeric:tabular-nums}strong{color:#133d41}
+.pair,.policies,#future{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
+.pair{grid-template-columns:1fr 1fr}.policies>div,#future>div{background:#eef4f1;padding:14px;border-radius:4px}
+.score{font:normal 29px Georgia;color:#144945;margin-bottom:8px}
+.foot{font-size:14px}.foot p{max-width:100%}footer{border-top:1px solid #779e96;padding-top:18px}
+@media(max-width:695px){.pair,.policies,#future{grid-template-columns:1fr}label{width:100%}header{font-size:11px}form{align-items:stretch}form button{width:100%}}
+@media print{body{background:white}main{padding:0}button,nav{display:none}section{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<main>
+<header><span>AI-01 &nbsp; / &nbsp; Demand planning</span><span>Private · Synthetic data</span></header>
+<h1>Which forecast would you use?</h1>
+<p>Predict one day ahead for four fictional services. Start by choosing the cost of a shortfall. A forecast can have a smaller average error yet leave more demand uncovered.</p>
+<form id="controls">
+<label>Service or group<select id="group"><option value="all">All four services</option><option value="low">Meadow and Harbor</option><option value="high">Central and Market</option><option>Meadow</option><option>Harbor</option><option>Central</option><option>Market</option></select></label>
+<label>Dates for the chart<select id="block"><option value="0">All 112 days</option><option value="1">1 · Mar 10 – Apr 6</option><option value="2">2 · Apr 7 – May 4</option><option value="3">3 · May 5 – Jun 1</option><option value="4">4 · Jun 2 – Jun 29</option></select></label>
+<label>Shortfall weight<select id="w"><option value="1">1× · equal</option><option value="2" selected>2× · double</option><option value="3">3× · triple</option><option value="4">4×</option><option value="8">8×</option></select></label>
+<button type="reset">Reset</button>
+</form>
+<section>
+<div class="tag" id="scope"></div>
+<h2>Which error matters more?</h2>
+<p id="lead" aria-live="polite"></p>
+<div class="legend"><span><i class="low"></i>Weighted shortfall</span><span><i class="high"></i>Excess prediction</span></div>
+<div id="chart" class="n"></div>
+<small>Each bar shows weighted loss per service-day. The labels below it give unweighted totals across the selected dates. The scale adjusts to the largest loss in this view. The shortfall share uses total arrivals as its denominator.</small>
+<h3>Find the point where two forecasts tie</h3>
+<div class="pair"><label>First rule<select id="a"></select></label><label>Second rule<select id="b"></select></label></div>
+<p id="point" aria-live="polite"></p>
+</section>
+<section>
+<div class="tag">Use only the past · Blocks 2 to 4</div>
+<h2>Would you switch next month?</h2>
+<p id="scope2"></p>
+<p>Choose one method per 28-day block. One policy follows the previous block’s best method. A second uses all completed blocks. A third keeps the four-weekday rule. Every forecast still uses the latest available daily history.</p>
+<div class="policies n" id="policies"></div>
+<p id="verdict" aria-live="polite"></p>
+<h3>What following the last block would have done</h3>
+<div id="future" class="n"></div>
+<p class="foot">The hindsight gap is the extra loss compared with the lowest loss after each block ends. That benchmark uses future outcomes and cannot be selected prospectively. Exact ties go to the first rule in the order shown in the chart.</p>
+</section>
+<details><summary><strong>How to reproduce the scores</strong></summary>
+<p>Use daily demand from January 6 to June 29, 2025. The first 63 days establish a history. The four test blocks have 28 days each. Prior week takes the same weekday one week earlier. Seven-day mean averages the last week. Four weekdays averages the four previous matching weekdays.</p>
+<p>Three matches compares the last seven-day total with the seven days preceding each of eight prior matching weekdays. Rank by absolute difference in totals, then by the shortest lag. Average demand on the three selected dates.</p>
+<p>For each service-day, subtract the forecast from arrivals. Count a positive gap as a shortfall and the magnitude of a negative gap as excess. Multiply only the shortfall by the selected weight. Sum across all service-days before dividing by their count. At equal weights this gives mean absolute error. An arrival in excess of a prediction does not establish an unmet visit or a need for an extra shift.</p>
+<p>The error file stores both parts multiplied by 84 to retain the exact fractions. Divide by 84 to get arrival units. In the policy file, the score and hindsight gap are whole-block sums multiplied by 84. In the crossings file, ratios are exact fractions. Ratios below zero have no operational interpretation in this exercise.</p>
+</details>
+<footer><strong>Private practice</strong><p>Explain what you would need to measure before pricing a shortfall. All 448 service-days come from one constructed calendar. Switching rules on these outcomes cannot establish how they will perform elsewhere.</p>
+<nav><a download href="errors.csv">Errors by block</a><a download href="choices.csv">Decision records</a><a download href="crossings.csv">Pairwise ties</a><a href="learn.md">Independent exercise</a><a href="README.md">Review notes</a></nav></footer>
+</main>
+<script>
+const db=/*DATA*/,get=id=>document.getElementById(id)
+const names={lag7:'Prior week',mean7:'Seven-day mean',weekday4:'Four weekdays',neighbors3:'Three matches'},methods=Object.keys(names)
+const fmt=(x,n=3)=>x.toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n})
+const add=(p,tag,text,c='')=>{let x=document.createElement(tag);x.textContent=text;x.className=c;p.append(x);return x}
+for(let m of methods)for(let k of ['a','b'])get(k).add(new Option(names[m],m))
+get('a').options[3].defaultSelected=true;get('b').options[2].defaultSelected=true
+function render(){
+ const g=get('group').value,b=+get('block').value,w=+get('w').value
+ let rows=db.grid.filter(r=>r.group===g&&r.block===b)
+ const total=r=>w*r.deficit84+r.excess84,score=r=>total(r)/(84*r.n)
+ const s=rows[0],scale=Math.max(...rows.map(total)),low=Math.min(...rows.map(total))
+ let winners=rows.filter(r=>total(r)===low).map(x=>names[x.model]).join(' and ')
+ get('scope').textContent=fmt(s.n,0)+' service-days · '+fmt(s.arrivals,0)+' arrivals · 2025'
+ get('lead').textContent='Lowest weighted loss per service-day at '+w+'× — '+winners+' ('+fmt(low/(84*s.n))+'). '+(w===1?'This is the mean absolute error.':'Each unit of shortfall counts '+w+' times as much as a unit of excess.')
+ let chart=get('chart');chart.replaceChildren()
+ for(let r of rows){
+    let el=add(chart,'div','','chartrow'),top=add(el,'div','')
+    add(top,'strong',names[r.model]+(total(r)===low?' · lowest':''));add(top,'b',fmt(score(r)))
+    let bar=add(el,'div','','track');bar.setAttribute('aria-hidden','true')
+    for(let [part,size] of [['low',w*r.deficit84],['high',r.excess84]])add(bar,'div','',part).style.width=100*size/(scale||1)+'%'
+    add(el,'small','Shortfall '+fmt(r.deficit84/84,2)+' ('+(r.arrivals?fmt(100*r.deficit84/84/r.arrivals,2)+'%':'undefined')+') · excess '+fmt(r.excess84/84,2)+' · below actual on '+r.below+' of '+r.n+' service-days')
+ }
+ let x=get('a').value,y=get('b').value
+ let cross=db.pairs.find(r=>r.group===g&&r.block===b&&[x,y].includes(r.a)&&[x,y].includes(r.b))
+ let v=rows.find(r=>r.model===x),z=rows.find(r=>r.model===y),gap=score(v)-score(z)
+ let note=x===y?'Choose two different methods to compare their losses.':''
+ if(x!==y){
+  let ratio=cross.ratio
+  if(ratio==='parallel')note='The methods have the same shortfall. Their excess differs, so the lines never meet.'
+  else if(ratio==='coincident')note='The two error totals match at every weight.'
+  else {
+    let [p,q=1]=ratio.split('/').map(Number),k=p/q
+    note=k<0?'There is no tie at a nonnegative weight.':'The two rules tie at '+fmt(k,4)+'× ('+ratio+'). '+(k>0?names[v.deficit84>z.deficit84?x:y]+' has less loss below the tie. ':'')+names[v.deficit84<z.deficit84?x:y]+' has less above it.'
+  }
+  note+=' At '+w+'× the first rule has '+(gap===0?'the same loss.':fmt(Math.abs(gap),4)+(gap<0?' less':' more')+' loss per service-day. This comparison considers only this pair.')
+ }
+ get('point').textContent=note
+ let future=db.choices.filter(r=>r.group===g&&r.weight===w)
+ let pol=get('policies'),next=get('future');pol.replaceChildren();next.replaceChildren()
+ let totals=[],n=0
+ for(let [key,title] of [['recent','Previous block'],['expanding','All prior blocks'],['fixed','Keep four weekdays']]){
+   let vals=future.filter(r=>r.rule===key)
+   n=vals.reduce((p,r)=>p+r.n,0)
+   let value=vals.reduce((p,r)=>p+r.score84,0)
+   totals.push(value)
+   let box=add(pol,'div','');add(box,'strong',title);add(box,'div',fmt(value/84/n),'score')
+   add(box,'small',fmt(value/84,2)+' total loss · '+vals.filter((r,i)=>i>0&&vals[i-1].pick!==r.pick).length+' switches')
+   if(key==='recent')for(let r of vals){
+    let el=add(next,'div','')
+    add(el,'div','Block '+r.block,'tag');add(el,'strong',names[r.pick]);add(el,'p','Loss '+fmt(r.score84/84,2)+' · gap '+fmt(r.gap84/84,2));add(el,'small','Lowest afterward — '+r.best_in_retrospect.split(' ').map(m=>names[m]).join(' and '))
+   }
+ }
+ get('scope2').textContent=get('group').selectedOptions[0].text+' · '+w+'× · '+n+' service-days. These scores always use the final three blocks, regardless of the chart dates above.'
+ let diff=(totals[0]-totals[2])/84
+ get('verdict').textContent=diff===0?'The previous-block and fixed policies have equal total loss.':'Following the previous block costs '+fmt(Math.abs(diff),2)+(diff>0?' more':' fewer')+' loss units than keeping four weekdays over the same '+n+' service-days.'
+}
+get('controls').onreset=()=>{get('a').value='neighbors3';get('b').value='weekday4';setTimeout(render,0)}
+document.addEventListener('change',render)
+render()
+</script></html>

@@ -1,0 +1,27 @@
+# Navigation checks • exploratory design
+
+1 January 2027 UTC. Prior [fictional pilots](../../navigation/protocol.md) and their effects were known. Freeze this file, the three inputs, prior practice page, control tables and lab copies before calculation. Recalculate all earlier summaries and priorities without importing their code. No new locations, languages, appointment times or observed people. Use only a generic practice location control and times already shown in the prior practice page. No data collection or external services.
+
+## PH-05 • Sequence repairs without undoing work
+
+The original best repair subsets at successive hour budgets need not nest. Use one nonpreemptive crew, the stated integer hours per step and atomic repairs. A step works only at completion. A route finishes once every blocker on it has been repaired. Baseline uses the four earlier routes. Sensitivity adds the three missing nonempty unions of keyboard, reader and zoom flags, seven combinations total. These are test cases, with no prevalence weighting. Reader is a scripted semantics flag. Zoom is a scripted layout flag.
+
+Enumerate all 24 step orders. Compare original step order, shortest job first with lower step breaking ties, minimum sum of completion hours with ties by smaller worst delay then lexical order, and smallest worst delay with ties by smaller sum then lexical order. Delay for one route is the completion hour minus the sum of its own repair durations. Also report the earlier independent subset ceiling at each hour and its unattainable total waiting bound. Main contrast is step order versus minimum total waiting with four routes. Publish the priority sequence, blocked steps and route-level test cases. No claim about the value of a person's time or actual repair effort.
+
+## PE-03 • Can filling a gap fragment assistance?
+
+Keep the five original English, Spanish and Arabic draft labels and missing flags. No translation additions. Test the original gaps, repairing each single step in turn, the earlier scheduling repair for steps 2 and 3, and all repairs. Supply zero, one or two fictional help contacts. A single-step contact covers just the encountered missing label. A run contact covers an uninterrupted sequence of gaps. A bridge contact can also remain connected across one consecutive locally available step, resetting the gap count when another missing label is reached. After two consecutive available steps the contact ends. No English fallback in the new tests. Compare the original English-switch and simulated help rules only as earlier controls.
+
+Require each encountered gap to be supported before progress. Report minimum contacts needed to finish regardless of budget, assisted steps reached, first stop and completed prefix. Main pair is Arabic with two run contacts, original versus repairing step two alone. Keep the proposed labels separate from simulated availability and explicitly identify missing steps in English. A simulated support event says nothing about comprehension, language preference, consent validity or actual availability.
+
+## PE-05 • Does an approved selection survive an interruption?
+
+Hold descriptive labels, keyboard selection and clear focus return constant. Use the two fictional alternatives in the prior demonstration. At a first review request or final confirmation, withdraw neither time, the chosen time, the other time or both. Compare blind reuse, automatic substitution if possible and an explicit recheck. Only the recheck is implemented in the working prototype. Blind reuse attempts the original even when gone. Automatic substitution attempts a surviving alternative without renewed confirmation when the chosen time is gone. The explicit rule blocks a stale choice and, only if an alternative survives and the scripted user allows one retry, requires an active reselection and a fresh review. With no surviving slot it stops. No live service or actual transaction.
+
+Count simulated attempts separately from valid explicit completions, stale attempts and unrequested changes. Show the interaction checkpoint and recovery path. Both starting choices must be symmetric. Main contrast is loss of the chosen slot at confirmation under explicit recheck, with zero or one retry. Preserve accessible back, retry, reset and no-slot paths. Do not expose a deliberate keyboard trap, invalid substitution or stale confirmation in the prototype.
+
+## Combined exercise and verification
+
+For each original four-route repair schedule at each whole hour, combine three guide languages with either the original or step-two repair, two run contacts, and explicit recheck at confirmation under chosen-time withdrawal with or without one retry. Count how many of twelve synthetic test combinations would pass each of the three exercises together. All are logical intersections of separate tasks. No person traversed that path. Do not infer population access, language skill or uptake.
+
+Independently verify sequence objectives, guidance paths and outcome logic. Test malformed inputs and rebuild outputs in a fresh local folder. Provide an offline keyboard rehearsal, guide and rescheduling form with no free-text entry, no persistence and no network. Use local browser automation where available, including narrow and enlarged-text views. Mark missing assisted technology testing, translation review and human participation explicitly. Package only the three earlier input CSVs for blind practice. No submissions, accounts, appointments, clinical guidance or personal data.

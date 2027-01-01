@@ -1,0 +1,50 @@
+Fri Jan  1 12:49:03 UTC 2027
+Python 3.14.7
+../../review/access/robust/tract_counts.csv: OK
+../../../projects/PH-02/tracts.csv: OK
+../../review/access/B28003.csv: OK
+../../../projects/AI-01/demand.csv: OK
+../../extensions/people/itinerary.csv: OK
+../../../projects/PH-01/households.csv: OK
+../../../projects/CP-02/tracts.csv: OK
+../../../projects/CP-02/partners.csv: OK
+../../../projects/VC-01/months.csv: OK
+../../finance/HF-02/terms.json: OK
+../../review/access/robust/design.md: OK
+../../review/access/contact_limits/design.md: OK
+../../review/access/contact_limits/stress-design.md: OK
+../../review/access/contact_limits/county-design.md: OK
+../../review/forecast_holdout/design.md: OK
+../../review/transport_bound/design.md: OK
+../../review/benefit_overlap/design.md: OK
+../../review/payment_timing/design.md: OK
+../../review/scheduling/design.md: OK
+benefit_overlap.zip: OK
+contact_limits.zip: OK
+forecast_holdout.zip: OK
+payment_timing.zip: OK
+robust.zip: OK
+scheduling.zip: OK
+transport_bound.zip: OK
+robust (2473, 8, 23)
+contact_limits (('247.56261086', '240.19282359', '231.91823648', '205.04170049'), 15, (33, 8), (47, 23))
+forecast_holdout (Fraction(3157, 8), Fraction(1445, 4))
+transport_bound (((660,), ()), 18435)
+benefit_overlap (4664, 4707)
+payment_timing ((120, -970380, 4013120), (0, 349620, 4013120))
+scheduling ('10191.34', '-7045.10')
+test_calendar (test_field_packets.Packets.test_calendar) ... ok
+test_cash (test_field_packets.Packets.test_cash) ... ok
+test_contract (test_field_packets.Packets.test_contract) ... ok
+test_forecast (test_field_packets.Packets.test_forecast) ... ok
+test_fresh_rebuild (test_field_packets.Packets.test_fresh_rebuild) ... ok
+test_limits (test_field_packets.Packets.test_limits) ... ok
+test_robust (test_field_packets.Packets.test_robust) ... ok
+test_scope (test_field_packets.Packets.test_scope) ... ok
+test_sites (test_field_packets.Packets.test_sites) ... ok
+test_timing (test_field_packets.Packets.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.452s
+
+OK

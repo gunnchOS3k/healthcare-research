@@ -1,0 +1,5 @@
+check,numerator,denominator,pct,rounded_pct,low_pct,high_pct,reported_pct,agreement
+availability_weighted,2429,10979,22.124055,22.1,22.119501,22.128609,22.1,inside
+availability_raw,952,4305,22.113821,22.1,22.113821,22.113821,,raw count diagnostic
+ride_weighted,1416,4083,34.680382,34.7,34.668136,34.692628,34.8,outside
+ride_comparison,1416,4083,34.680382,34.7,34.668136,34.692628,35.0,outside

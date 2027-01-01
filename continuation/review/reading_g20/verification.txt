@@ -1,0 +1,25 @@
+Fri Jan  1 15:49:08 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+attribution.md: OK
+counts.csv: OK
+README.md: OK
+search.md: OK
+inputs.sha256: OK
+frozen.txt: OK
+compute.py: OK
+test_g20.py: OK
+results/heather.csv: OK
+results/requirements.csv: OK
+results/seibold.csv: OK
+test_all_assignments_without_independence (test_g20.ExternalChecks.test_all_assignments_without_independence) ... ok
+test_all_rebuilt (test_g20.ExternalChecks.test_all_rebuilt) ... ok
+test_course_selection_and_contact (test_g20.ExternalChecks.test_course_selection_and_contact) ... ok
+test_scope_identity_and_rounded_percentages (test_g20.ExternalChecks.test_scope_identity_and_rounded_percentages) ... ok
+test_ties_and_empty_eligibility (test_g20.ExternalChecks.test_ties_and_empty_eligibility) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK

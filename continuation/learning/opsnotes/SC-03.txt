@@ -1,0 +1,5 @@
+Reconstruction details
+
+Use the quoted acquisition plus retirement cost for each cart replaced. Compare the full undiscounted fleet replacement outlay against the capital limit for any chosen replacement year. Do not subtract future resale or discount that authorization test. No replacement means no acquisition or retirement charge.
+
+Use one plus the annual rate as the discount base. For year y divide any replacement cost by the base raised to (y − 1). Divide repairs plus priced downtime less any terminal resale by the same base raised to y. Only at the end of year five use resale from the next age row. Sum unpriced downtime hours separately. Rank present costs only among eligible schedules.

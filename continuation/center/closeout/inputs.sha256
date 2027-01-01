@@ -1,0 +1,11 @@
+2083d2c738dc91342263ece3a31e01487b58153eaa228cd27d439a4f597bc27f  design.md
+2ff87684623a78106732ff1f055ee8d73f54d1f4eae5627ec34a5c77cde6997b  ../../operations/HA-03/requests.csv
+e294f2f7573c4fb0fcd5425e7f9f16c6694f5f9c1fa50188385dd9accf3670bd  ../../operations/HA-04/discharges.csv
+5d6016e2ccd90849c2647b7d4ef0bfd303ce61e5d78db88fab2366b3d64d5abf  ../desk_window/run.py
+f61658afb34f6a89c1e55c445163d7a8717586156ab42df34616aff9ca22674e  ../desk_window/results/pairs.csv
+b8f47643afdb9c63f56c252798f442d111aecdc93eaea8782782ded949d9e29c  ../desk_window/results/office.csv
+e383e856592088ea5383e2af932097784b88d980e8596d487defb2ace42ccd7e  ../desk_window/results/daily.csv
+d6d9e1e0eb814b5893b1979ee052fe17f7fd7a396145936484d17f831e0dbe74  ../desk_window/results/episodes.csv
+55f37b3b3974046aedeb6f1a8342b7de36e261c1a5ef2573fcf72469fdd81fa3  ../desk_window/results/groups.csv
+6489354abbd66ac729e0779afa0e749bafa0dfe7752bbdd402d03f7861119122  ../desk_window/results/decisions.csv
+4ec944a583648203143a2ea5b7b76f0976a72e542ee3459253679f77c6267524  ../capacity/run.py

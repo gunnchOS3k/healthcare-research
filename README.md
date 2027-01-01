@@ -1,5 +1,15 @@
 # Healthcare research portfolio
 
+**[Jordan, start here](continuation/PAUSE.md)** · [First 35-minute exercise](continuation/records/start.md) · [120-project study room](continuation/labs/index.html) · [Research record](continuation/records/overview.md)
+
+This public snapshot includes 120 teaching projects, 50 manuscript candidates and the latest learning, fellowship and review materials. Work paused on 1 January 2027 UTC. Earlier “private” labels describe the original workspace. No manuscript is cleared for submission. Keep your personal notes and responses off GitHub.
+
+To use the interactive materials, choose **Code → Download ZIP**, extract the folder and open `continuation/labs/index.html` in a browser. Keep the surrounding folders intact. For an exercise on paper, start with [Four decisions](continuation/learning/rounds/output/pdf/Four-decisions.pdf).
+
+[Snapshot file checksums](continuation/PUBLIC-SNAPSHOT.sha256) cover this public copy, excluding the checksum list itself. Older checkpoint lists refer to earlier local versions.
+
+## Original 18 reference studies
+
 Eighteen teaching studies in healthcare administration and informatics. Each project includes a decision to investigate, an interactive experiment, a step-by-step lesson, runnable code, a working manuscript, a one-page memo, an independent assignment and a separate answer key.
 
 **[Open the offline studio](index.html)** · **[Follow the learning path](LEARN.md)** · **[Download the eighteen editable drafts](manuscripts/Healthcare-research-drafts.docx)**

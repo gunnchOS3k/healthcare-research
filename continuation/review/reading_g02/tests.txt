@@ -1,0 +1,13 @@
+test_12_controls_and_96_room_rows (test_room_clock.RoomClock.test_12_controls_and_96_room_rows) ... ok
+test_all_histograms_by_independent_block_convolution (test_room_clock.RoomClock.test_all_histograms_by_independent_block_convolution) ... ok
+test_all_witness_ledgers_and_totals (test_room_clock.RoomClock.test_all_witness_ledgers_and_totals) ... ok
+test_byte_regeneration (test_room_clock.RoomClock.test_byte_regeneration) ... ok
+test_finish_boundary_and_largest_effect (test_room_clock.RoomClock.test_finish_boundary_and_largest_effect) ... ok
+test_public_aggregate_clocks_are_separate (test_room_clock.RoomClock.test_public_aggregate_clocks_are_separate) ... ok
+test_reported_ranges_and_clock_inversions (test_room_clock.RoomClock.test_reported_ranges_and_clock_inversions) ... ok
+test_two_point_lags_by_independent_calendar (test_room_clock.RoomClock.test_two_point_lags_by_independent_calendar) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.396s
+
+OK

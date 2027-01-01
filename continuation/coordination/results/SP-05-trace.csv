@@ -1,0 +1,145 @@
+setting,family,mode,possible,greedy,assigned
+early + middle 45min bus +0,F1,bus,early,early,early
+early + middle 45min bus +0,F2,car,early middle,early,early
+early + middle 45min bus +0,F3,bus,middle,middle,middle
+early + middle 45min bus +0,F4,car,,unplaced,unplaced
+early + middle 45min bus +0,F5,bus,early,early,early
+early + middle 45min bus +0,F6,car,middle,middle,middle
+early + middle 45min bus +0,F7,bus,middle,middle,middle
+early + middle 45min bus +0,F8,car,early middle,unplaced,unplaced
+early + middle 45min bus +20,F1,bus,early,early,early
+early + middle 45min bus +20,F2,car,early middle,early,early
+early + middle 45min bus +20,F3,bus,middle,middle,middle
+early + middle 45min bus +20,F4,car,,unplaced,unplaced
+early + middle 45min bus +20,F5,bus,early,early,early
+early + middle 45min bus +20,F6,car,middle,middle,middle
+early + middle 45min bus +20,F7,bus,,unplaced,unplaced
+early + middle 45min bus +20,F8,car,early middle,middle,middle
+early + middle 45min bus +45,F1,bus,,unplaced,unplaced
+early + middle 45min bus +45,F2,car,early middle,early,early
+early + middle 45min bus +45,F3,bus,,unplaced,unplaced
+early + middle 45min bus +45,F4,car,,unplaced,unplaced
+early + middle 45min bus +45,F5,bus,,unplaced,unplaced
+early + middle 45min bus +45,F6,car,middle,middle,middle
+early + middle 45min bus +45,F7,bus,,unplaced,unplaced
+early + middle 45min bus +45,F8,car,early middle,early,early
+early + middle 60min bus +0,F1,bus,early,early,early
+early + middle 60min bus +0,F2,car,early middle,early,early
+early + middle 60min bus +0,F3,bus,middle,middle,middle
+early + middle 60min bus +0,F4,car,,unplaced,unplaced
+early + middle 60min bus +0,F5,bus,early,early,early
+early + middle 60min bus +0,F6,car,middle,middle,middle
+early + middle 60min bus +0,F7,bus,middle,middle,middle
+early + middle 60min bus +0,F8,car,early middle,unplaced,unplaced
+early + middle 60min bus +20,F1,bus,early,early,early
+early + middle 60min bus +20,F2,car,early middle,early,early
+early + middle 60min bus +20,F3,bus,middle,middle,middle
+early + middle 60min bus +20,F4,car,,unplaced,unplaced
+early + middle 60min bus +20,F5,bus,early,early,early
+early + middle 60min bus +20,F6,car,middle,middle,middle
+early + middle 60min bus +20,F7,bus,,unplaced,unplaced
+early + middle 60min bus +20,F8,car,early middle,middle,middle
+early + middle 60min bus +45,F1,bus,,unplaced,unplaced
+early + middle 60min bus +45,F2,car,early middle,early,early
+early + middle 60min bus +45,F3,bus,,unplaced,unplaced
+early + middle 60min bus +45,F4,car,,unplaced,unplaced
+early + middle 60min bus +45,F5,bus,,unplaced,unplaced
+early + middle 60min bus +45,F6,car,middle,middle,middle
+early + middle 60min bus +45,F7,bus,,unplaced,unplaced
+early + middle 60min bus +45,F8,car,early middle,early,early
+early + late 45min bus +0,F1,bus,early,early,early
+early + late 45min bus +0,F2,car,early,early,early
+early + late 45min bus +0,F3,bus,late,late,late
+early + late 45min bus +0,F4,car,,unplaced,unplaced
+early + late 45min bus +0,F5,bus,early,early,early
+early + late 45min bus +0,F6,car,late,late,late
+early + late 45min bus +0,F7,bus,late,late,late
+early + late 45min bus +0,F8,car,early,unplaced,unplaced
+early + late 45min bus +20,F1,bus,early,early,early
+early + late 45min bus +20,F2,car,early,early,early
+early + late 45min bus +20,F3,bus,late,late,late
+early + late 45min bus +20,F4,car,,unplaced,unplaced
+early + late 45min bus +20,F5,bus,early,early,early
+early + late 45min bus +20,F6,car,late,late,late
+early + late 45min bus +20,F7,bus,late,late,late
+early + late 45min bus +20,F8,car,early,unplaced,unplaced
+early + late 45min bus +45,F1,bus,,unplaced,unplaced
+early + late 45min bus +45,F2,car,early,early,early
+early + late 45min bus +45,F3,bus,late,late,late
+early + late 45min bus +45,F4,car,,unplaced,unplaced
+early + late 45min bus +45,F5,bus,,unplaced,unplaced
+early + late 45min bus +45,F6,car,late,late,late
+early + late 45min bus +45,F7,bus,late,late,late
+early + late 45min bus +45,F8,car,early,early,early
+early + late 60min bus +0,F1,bus,early,early,early
+early + late 60min bus +0,F2,car,early,early,early
+early + late 60min bus +0,F3,bus,late,late,late
+early + late 60min bus +0,F4,car,,unplaced,unplaced
+early + late 60min bus +0,F5,bus,early,early,early
+early + late 60min bus +0,F6,car,,unplaced,unplaced
+early + late 60min bus +0,F7,bus,late,late,late
+early + late 60min bus +0,F8,car,early,unplaced,unplaced
+early + late 60min bus +20,F1,bus,early,early,early
+early + late 60min bus +20,F2,car,early,early,early
+early + late 60min bus +20,F3,bus,late,late,late
+early + late 60min bus +20,F4,car,,unplaced,unplaced
+early + late 60min bus +20,F5,bus,early,early,early
+early + late 60min bus +20,F6,car,,unplaced,unplaced
+early + late 60min bus +20,F7,bus,late,late,late
+early + late 60min bus +20,F8,car,early,unplaced,unplaced
+early + late 60min bus +45,F1,bus,,unplaced,unplaced
+early + late 60min bus +45,F2,car,early,early,early
+early + late 60min bus +45,F3,bus,late,late,late
+early + late 60min bus +45,F4,car,,unplaced,unplaced
+early + late 60min bus +45,F5,bus,,unplaced,unplaced
+early + late 60min bus +45,F6,car,,unplaced,unplaced
+early + late 60min bus +45,F7,bus,late,late,late
+early + late 60min bus +45,F8,car,early,early,early
+middle + late 45min bus +0,F1,bus,,unplaced,unplaced
+middle + late 45min bus +0,F2,car,middle,middle,middle
+middle + late 45min bus +0,F3,bus,middle late,middle,middle
+middle + late 45min bus +0,F4,car,,unplaced,unplaced
+middle + late 45min bus +0,F5,bus,,unplaced,unplaced
+middle + late 45min bus +0,F6,car,middle late,middle,late
+middle + late 45min bus +0,F7,bus,middle late,late,late
+middle + late 45min bus +0,F8,car,middle,unplaced,middle
+middle + late 45min bus +20,F1,bus,,unplaced,unplaced
+middle + late 45min bus +20,F2,car,middle,middle,middle
+middle + late 45min bus +20,F3,bus,middle late,middle,middle
+middle + late 45min bus +20,F4,car,,unplaced,unplaced
+middle + late 45min bus +20,F5,bus,,unplaced,unplaced
+middle + late 45min bus +20,F6,car,middle late,middle,late
+middle + late 45min bus +20,F7,bus,late,late,late
+middle + late 45min bus +20,F8,car,middle,unplaced,middle
+middle + late 45min bus +45,F1,bus,,unplaced,unplaced
+middle + late 45min bus +45,F2,car,middle,middle,middle
+middle + late 45min bus +45,F3,bus,late,late,late
+middle + late 45min bus +45,F4,car,,unplaced,unplaced
+middle + late 45min bus +45,F5,bus,,unplaced,unplaced
+middle + late 45min bus +45,F6,car,middle late,middle,middle
+middle + late 45min bus +45,F7,bus,late,late,late
+middle + late 45min bus +45,F8,car,middle,middle,middle
+middle + late 60min bus +0,F1,bus,,unplaced,unplaced
+middle + late 60min bus +0,F2,car,middle,middle,middle
+middle + late 60min bus +0,F3,bus,middle late,middle,late
+middle + late 60min bus +0,F4,car,,unplaced,unplaced
+middle + late 60min bus +0,F5,bus,,unplaced,unplaced
+middle + late 60min bus +0,F6,car,middle,middle,middle
+middle + late 60min bus +0,F7,bus,middle late,late,late
+middle + late 60min bus +0,F8,car,middle,unplaced,middle
+middle + late 60min bus +20,F1,bus,,unplaced,unplaced
+middle + late 60min bus +20,F2,car,middle,middle,middle
+middle + late 60min bus +20,F3,bus,middle late,middle,late
+middle + late 60min bus +20,F4,car,,unplaced,unplaced
+middle + late 60min bus +20,F5,bus,,unplaced,unplaced
+middle + late 60min bus +20,F6,car,middle,middle,middle
+middle + late 60min bus +20,F7,bus,late,late,late
+middle + late 60min bus +20,F8,car,middle,unplaced,middle
+middle + late 60min bus +45,F1,bus,,unplaced,unplaced
+middle + late 60min bus +45,F2,car,middle,middle,middle
+middle + late 60min bus +45,F3,bus,late,late,late
+middle + late 60min bus +45,F4,car,,unplaced,unplaced
+middle + late 60min bus +45,F5,bus,,unplaced,unplaced
+middle + late 60min bus +45,F6,car,middle,middle,middle
+middle + late 60min bus +45,F7,bus,late,late,late
+middle + late 60min bus +45,F8,car,middle,middle,middle

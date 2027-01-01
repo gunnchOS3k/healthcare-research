@@ -1,0 +1,10 @@
+SYNTHETIC   Minutes waiting per visit, averaged over simulated days
+Demand   Policy     Intake       Bay     Total    Visits still present at close
+usual    current     13.13     21.89     35.02      2.04
+usual    intake       1.88     30.22     32.10      1.89
+usual    bay         13.13      7.16     20.29      0.57
+usual    both         1.88     13.92     15.80      0.47
+surge    current     30.84     42.45     73.29      7.92
+surge    intake       4.30     65.43     69.72      7.66
+surge    bay         30.84     15.10     45.95      3.76
+surge    both         4.30     35.65     39.94      3.31

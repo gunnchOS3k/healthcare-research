@@ -1,0 +1,481 @@
+web,phone,review_slots,rule,id,action,reason,missing_reason,reachable,phone_only,receipt,status,review_order
+0,0,3,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,0,3,phone_first,b,move,time,0,phone,1,none,channel outage,
+0,0,3,phone_first,c,move,time,0,phone,1,none,channel outage,
+0,0,3,phone_first,d,hold,full,0,phone,0,none,channel outage,
+0,0,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,0,3,phone_first,f,hold,automated,1,phone,1,none,channel outage,
+0,0,3,phone_first,g,hold,full,0,phone web,0,none,channel outage,
+0,0,3,phone_first,h,move,time,1,phone,1,none,channel outage,
+0,0,3,protect,a,hold,full,0,web,0,none,channel outage,
+0,0,3,protect,b,move,time,0,phone,1,none,channel outage,
+0,0,3,protect,c,move,time,0,phone,1,none,channel outage,
+0,0,3,protect,d,hold,full,0,phone,0,none,channel outage,
+0,0,3,protect,e,move,time,0,none,0,none,no listed usable route,
+0,0,3,protect,f,hold,automated,1,phone,1,none,channel outage,
+0,0,3,protect,g,hold,full,0,phone web,0,none,channel outage,
+0,0,3,protect,h,move,time,1,phone,1,none,channel outage,
+0,0,5,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,0,5,phone_first,b,move,time,0,phone,1,none,channel outage,
+0,0,5,phone_first,c,move,time,0,phone,1,none,channel outage,
+0,0,5,phone_first,d,hold,full,0,phone,0,none,channel outage,
+0,0,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,0,5,phone_first,f,hold,automated,1,phone,1,none,channel outage,
+0,0,5,phone_first,g,hold,full,0,phone web,0,none,channel outage,
+0,0,5,phone_first,h,move,time,1,phone,1,none,channel outage,
+0,0,5,protect,a,hold,full,0,web,0,none,channel outage,
+0,0,5,protect,b,move,time,0,phone,1,none,channel outage,
+0,0,5,protect,c,move,time,0,phone,1,none,channel outage,
+0,0,5,protect,d,hold,full,0,phone,0,none,channel outage,
+0,0,5,protect,e,move,time,0,none,0,none,no listed usable route,
+0,0,5,protect,f,hold,automated,1,phone,1,none,channel outage,
+0,0,5,protect,g,hold,full,0,phone web,0,none,channel outage,
+0,0,5,protect,h,move,time,1,phone,1,none,channel outage,
+0,1,3,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,1,3,phone_first,b,move,time,0,phone,1,phone,review slot,1
+0,1,3,phone_first,c,move,time,0,phone,1,none,intake full,
+0,1,3,phone_first,d,hold,full,0,phone,0,none,intake full,
+0,1,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,1,3,phone_first,f,hold,automated,1,phone,1,none,intake full,
+0,1,3,phone_first,g,hold,full,0,phone web,0,none,intake full,
+0,1,3,phone_first,h,move,time,1,phone,1,none,intake full,
+0,1,3,protect,a,hold,full,0,web,0,none,channel outage,
+0,1,3,protect,b,move,time,0,phone,1,phone,review slot,1
+0,1,3,protect,c,move,time,0,phone,1,none,intake full,
+0,1,3,protect,d,hold,full,0,phone,0,none,intake full,
+0,1,3,protect,e,move,time,0,none,0,none,no listed usable route,
+0,1,3,protect,f,hold,automated,1,phone,1,none,intake full,
+0,1,3,protect,g,hold,full,0,phone web,0,none,intake full,
+0,1,3,protect,h,move,time,1,phone,1,none,intake full,
+0,1,5,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,1,5,phone_first,b,move,time,0,phone,1,phone,review slot,1
+0,1,5,phone_first,c,move,time,0,phone,1,none,intake full,
+0,1,5,phone_first,d,hold,full,0,phone,0,none,intake full,
+0,1,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,1,5,phone_first,f,hold,automated,1,phone,1,none,intake full,
+0,1,5,phone_first,g,hold,full,0,phone web,0,none,intake full,
+0,1,5,phone_first,h,move,time,1,phone,1,none,intake full,
+0,1,5,protect,a,hold,full,0,web,0,none,channel outage,
+0,1,5,protect,b,move,time,0,phone,1,phone,review slot,1
+0,1,5,protect,c,move,time,0,phone,1,none,intake full,
+0,1,5,protect,d,hold,full,0,phone,0,none,intake full,
+0,1,5,protect,e,move,time,0,none,0,none,no listed usable route,
+0,1,5,protect,f,hold,automated,1,phone,1,none,intake full,
+0,1,5,protect,g,hold,full,0,phone web,0,none,intake full,
+0,1,5,protect,h,move,time,1,phone,1,none,intake full,
+0,2,3,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,2,3,phone_first,b,move,time,0,phone,1,phone,review slot,1
+0,2,3,phone_first,c,move,time,0,phone,1,phone,review slot,2
+0,2,3,phone_first,d,hold,full,0,phone,0,none,intake full,
+0,2,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,2,3,phone_first,f,hold,automated,1,phone,1,none,intake full,
+0,2,3,phone_first,g,hold,full,0,phone web,0,none,intake full,
+0,2,3,phone_first,h,move,time,1,phone,1,none,intake full,
+0,2,3,protect,a,hold,full,0,web,0,none,channel outage,
+0,2,3,protect,b,move,time,0,phone,1,phone,review slot,1
+0,2,3,protect,c,move,time,0,phone,1,phone,review slot,2
+0,2,3,protect,d,hold,full,0,phone,0,none,intake full,
+0,2,3,protect,e,move,time,0,none,0,none,no listed usable route,
+0,2,3,protect,f,hold,automated,1,phone,1,none,intake full,
+0,2,3,protect,g,hold,full,0,phone web,0,none,intake full,
+0,2,3,protect,h,move,time,1,phone,1,none,intake full,
+0,2,5,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,2,5,phone_first,b,move,time,0,phone,1,phone,review slot,1
+0,2,5,phone_first,c,move,time,0,phone,1,phone,review slot,2
+0,2,5,phone_first,d,hold,full,0,phone,0,none,intake full,
+0,2,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,2,5,phone_first,f,hold,automated,1,phone,1,none,intake full,
+0,2,5,phone_first,g,hold,full,0,phone web,0,none,intake full,
+0,2,5,phone_first,h,move,time,1,phone,1,none,intake full,
+0,2,5,protect,a,hold,full,0,web,0,none,channel outage,
+0,2,5,protect,b,move,time,0,phone,1,phone,review slot,1
+0,2,5,protect,c,move,time,0,phone,1,phone,review slot,2
+0,2,5,protect,d,hold,full,0,phone,0,none,intake full,
+0,2,5,protect,e,move,time,0,none,0,none,no listed usable route,
+0,2,5,protect,f,hold,automated,1,phone,1,none,intake full,
+0,2,5,protect,g,hold,full,0,phone web,0,none,intake full,
+0,2,5,protect,h,move,time,1,phone,1,none,intake full,
+0,3,3,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,3,3,phone_first,b,move,time,0,phone,1,phone,review slot,1
+0,3,3,phone_first,c,move,time,0,phone,1,phone,review slot,2
+0,3,3,phone_first,d,hold,full,0,phone,0,phone,review slot,3
+0,3,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,3,3,phone_first,f,hold,automated,1,phone,1,none,intake full,
+0,3,3,phone_first,g,hold,full,0,phone web,0,none,intake full,
+0,3,3,phone_first,h,move,time,1,phone,1,none,intake full,
+0,3,3,protect,a,hold,full,0,web,0,none,channel outage,
+0,3,3,protect,b,move,time,0,phone,1,phone,review slot,1
+0,3,3,protect,c,move,time,0,phone,1,phone,review slot,2
+0,3,3,protect,d,hold,full,0,phone,0,none,intake full,
+0,3,3,protect,e,move,time,0,none,0,none,no listed usable route,
+0,3,3,protect,f,hold,automated,1,phone,1,phone,clarification,
+0,3,3,protect,g,hold,full,0,phone web,0,none,intake full,
+0,3,3,protect,h,move,time,1,phone,1,none,intake full,
+0,3,5,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,3,5,phone_first,b,move,time,0,phone,1,phone,review slot,1
+0,3,5,phone_first,c,move,time,0,phone,1,phone,review slot,2
+0,3,5,phone_first,d,hold,full,0,phone,0,phone,review slot,3
+0,3,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,3,5,phone_first,f,hold,automated,1,phone,1,none,intake full,
+0,3,5,phone_first,g,hold,full,0,phone web,0,none,intake full,
+0,3,5,phone_first,h,move,time,1,phone,1,none,intake full,
+0,3,5,protect,a,hold,full,0,web,0,none,channel outage,
+0,3,5,protect,b,move,time,0,phone,1,phone,review slot,1
+0,3,5,protect,c,move,time,0,phone,1,phone,review slot,2
+0,3,5,protect,d,hold,full,0,phone,0,none,intake full,
+0,3,5,protect,e,move,time,0,none,0,none,no listed usable route,
+0,3,5,protect,f,hold,automated,1,phone,1,phone,clarification,
+0,3,5,protect,g,hold,full,0,phone web,0,none,intake full,
+0,3,5,protect,h,move,time,1,phone,1,none,intake full,
+0,4,3,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,4,3,phone_first,b,move,time,0,phone,1,phone,review slot,1
+0,4,3,phone_first,c,move,time,0,phone,1,phone,review slot,2
+0,4,3,phone_first,d,hold,full,0,phone,0,phone,review slot,3
+0,4,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,4,3,phone_first,f,hold,automated,1,phone,1,phone,clarification,
+0,4,3,phone_first,g,hold,full,0,phone web,0,none,intake full,
+0,4,3,phone_first,h,move,time,1,phone,1,none,intake full,
+0,4,3,protect,a,hold,full,0,web,0,none,channel outage,
+0,4,3,protect,b,move,time,0,phone,1,phone,review slot,1
+0,4,3,protect,c,move,time,0,phone,1,phone,review slot,2
+0,4,3,protect,d,hold,full,0,phone,0,none,intake full,
+0,4,3,protect,e,move,time,0,none,0,none,no listed usable route,
+0,4,3,protect,f,hold,automated,1,phone,1,phone,clarification,
+0,4,3,protect,g,hold,full,0,phone web,0,none,intake full,
+0,4,3,protect,h,move,time,1,phone,1,phone,clarification,
+0,4,5,phone_first,a,hold,full,0,web,0,none,channel outage,
+0,4,5,phone_first,b,move,time,0,phone,1,phone,review slot,1
+0,4,5,phone_first,c,move,time,0,phone,1,phone,review slot,2
+0,4,5,phone_first,d,hold,full,0,phone,0,phone,review slot,3
+0,4,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+0,4,5,phone_first,f,hold,automated,1,phone,1,phone,clarification,
+0,4,5,phone_first,g,hold,full,0,phone web,0,none,intake full,
+0,4,5,phone_first,h,move,time,1,phone,1,none,intake full,
+0,4,5,protect,a,hold,full,0,web,0,none,channel outage,
+0,4,5,protect,b,move,time,0,phone,1,phone,review slot,1
+0,4,5,protect,c,move,time,0,phone,1,phone,review slot,2
+0,4,5,protect,d,hold,full,0,phone,0,none,intake full,
+0,4,5,protect,e,move,time,0,none,0,none,no listed usable route,
+0,4,5,protect,f,hold,automated,1,phone,1,phone,clarification,
+0,4,5,protect,g,hold,full,0,phone web,0,none,intake full,
+0,4,5,protect,h,move,time,1,phone,1,phone,clarification,
+2,0,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,0,3,phone_first,b,move,time,0,phone,1,none,channel outage,
+2,0,3,phone_first,c,move,time,0,phone,1,none,channel outage,
+2,0,3,phone_first,d,hold,full,0,phone,0,none,channel outage,
+2,0,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,0,3,phone_first,f,hold,automated,1,phone,1,none,channel outage,
+2,0,3,phone_first,g,hold,full,0,phone web,0,web,review slot,2
+2,0,3,phone_first,h,move,time,1,phone,1,none,channel outage,
+2,0,3,protect,a,hold,full,0,web,0,web,review slot,1
+2,0,3,protect,b,move,time,0,phone,1,none,channel outage,
+2,0,3,protect,c,move,time,0,phone,1,none,channel outage,
+2,0,3,protect,d,hold,full,0,phone,0,none,channel outage,
+2,0,3,protect,e,move,time,0,none,0,none,no listed usable route,
+2,0,3,protect,f,hold,automated,1,phone,1,none,channel outage,
+2,0,3,protect,g,hold,full,0,phone web,0,web,review slot,2
+2,0,3,protect,h,move,time,1,phone,1,none,channel outage,
+2,0,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,0,5,phone_first,b,move,time,0,phone,1,none,channel outage,
+2,0,5,phone_first,c,move,time,0,phone,1,none,channel outage,
+2,0,5,phone_first,d,hold,full,0,phone,0,none,channel outage,
+2,0,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,0,5,phone_first,f,hold,automated,1,phone,1,none,channel outage,
+2,0,5,phone_first,g,hold,full,0,phone web,0,web,review slot,2
+2,0,5,phone_first,h,move,time,1,phone,1,none,channel outage,
+2,0,5,protect,a,hold,full,0,web,0,web,review slot,1
+2,0,5,protect,b,move,time,0,phone,1,none,channel outage,
+2,0,5,protect,c,move,time,0,phone,1,none,channel outage,
+2,0,5,protect,d,hold,full,0,phone,0,none,channel outage,
+2,0,5,protect,e,move,time,0,none,0,none,no listed usable route,
+2,0,5,protect,f,hold,automated,1,phone,1,none,channel outage,
+2,0,5,protect,g,hold,full,0,phone web,0,web,review slot,2
+2,0,5,protect,h,move,time,1,phone,1,none,channel outage,
+2,1,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,1,3,phone_first,b,move,time,0,phone,1,phone,review slot,2
+2,1,3,phone_first,c,move,time,0,phone,1,none,intake full,
+2,1,3,phone_first,d,hold,full,0,phone,0,none,intake full,
+2,1,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,1,3,phone_first,f,hold,automated,1,phone,1,none,intake full,
+2,1,3,phone_first,g,hold,full,0,phone web,0,web,review slot,3
+2,1,3,phone_first,h,move,time,1,phone,1,none,intake full,
+2,1,3,protect,a,hold,full,0,web,0,web,review slot,1
+2,1,3,protect,b,move,time,0,phone,1,phone,review slot,2
+2,1,3,protect,c,move,time,0,phone,1,none,intake full,
+2,1,3,protect,d,hold,full,0,phone,0,none,intake full,
+2,1,3,protect,e,move,time,0,none,0,none,no listed usable route,
+2,1,3,protect,f,hold,automated,1,phone,1,none,intake full,
+2,1,3,protect,g,hold,full,0,phone web,0,web,review slot,3
+2,1,3,protect,h,move,time,1,phone,1,none,intake full,
+2,1,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,1,5,phone_first,b,move,time,0,phone,1,phone,review slot,2
+2,1,5,phone_first,c,move,time,0,phone,1,none,intake full,
+2,1,5,phone_first,d,hold,full,0,phone,0,none,intake full,
+2,1,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,1,5,phone_first,f,hold,automated,1,phone,1,none,intake full,
+2,1,5,phone_first,g,hold,full,0,phone web,0,web,review slot,3
+2,1,5,phone_first,h,move,time,1,phone,1,none,intake full,
+2,1,5,protect,a,hold,full,0,web,0,web,review slot,1
+2,1,5,protect,b,move,time,0,phone,1,phone,review slot,2
+2,1,5,protect,c,move,time,0,phone,1,none,intake full,
+2,1,5,protect,d,hold,full,0,phone,0,none,intake full,
+2,1,5,protect,e,move,time,0,none,0,none,no listed usable route,
+2,1,5,protect,f,hold,automated,1,phone,1,none,intake full,
+2,1,5,protect,g,hold,full,0,phone web,0,web,review slot,3
+2,1,5,protect,h,move,time,1,phone,1,none,intake full,
+2,2,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,2,3,phone_first,b,move,time,0,phone,1,phone,review slot,2
+2,2,3,phone_first,c,move,time,0,phone,1,phone,review slot,3
+2,2,3,phone_first,d,hold,full,0,phone,0,none,intake full,
+2,2,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,2,3,phone_first,f,hold,automated,1,phone,1,none,intake full,
+2,2,3,phone_first,g,hold,full,0,phone web,0,web,review wait,
+2,2,3,phone_first,h,move,time,1,phone,1,none,intake full,
+2,2,3,protect,a,hold,full,0,web,0,web,review slot,1
+2,2,3,protect,b,move,time,0,phone,1,phone,review slot,2
+2,2,3,protect,c,move,time,0,phone,1,phone,review slot,3
+2,2,3,protect,d,hold,full,0,phone,0,none,intake full,
+2,2,3,protect,e,move,time,0,none,0,none,no listed usable route,
+2,2,3,protect,f,hold,automated,1,phone,1,none,intake full,
+2,2,3,protect,g,hold,full,0,phone web,0,web,review wait,
+2,2,3,protect,h,move,time,1,phone,1,none,intake full,
+2,2,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,2,5,phone_first,b,move,time,0,phone,1,phone,review slot,2
+2,2,5,phone_first,c,move,time,0,phone,1,phone,review slot,3
+2,2,5,phone_first,d,hold,full,0,phone,0,none,intake full,
+2,2,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,2,5,phone_first,f,hold,automated,1,phone,1,none,intake full,
+2,2,5,phone_first,g,hold,full,0,phone web,0,web,review slot,4
+2,2,5,phone_first,h,move,time,1,phone,1,none,intake full,
+2,2,5,protect,a,hold,full,0,web,0,web,review slot,1
+2,2,5,protect,b,move,time,0,phone,1,phone,review slot,2
+2,2,5,protect,c,move,time,0,phone,1,phone,review slot,3
+2,2,5,protect,d,hold,full,0,phone,0,none,intake full,
+2,2,5,protect,e,move,time,0,none,0,none,no listed usable route,
+2,2,5,protect,f,hold,automated,1,phone,1,none,intake full,
+2,2,5,protect,g,hold,full,0,phone web,0,web,review slot,4
+2,2,5,protect,h,move,time,1,phone,1,none,intake full,
+2,3,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,3,3,phone_first,b,move,time,0,phone,1,phone,review slot,2
+2,3,3,phone_first,c,move,time,0,phone,1,phone,review slot,3
+2,3,3,phone_first,d,hold,full,0,phone,0,phone,review wait,
+2,3,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,3,3,phone_first,f,hold,automated,1,phone,1,none,intake full,
+2,3,3,phone_first,g,hold,full,0,phone web,0,web,review wait,
+2,3,3,phone_first,h,move,time,1,phone,1,none,intake full,
+2,3,3,protect,a,hold,full,0,web,0,web,review slot,1
+2,3,3,protect,b,move,time,0,phone,1,phone,review slot,2
+2,3,3,protect,c,move,time,0,phone,1,phone,review slot,3
+2,3,3,protect,d,hold,full,0,phone,0,none,intake full,
+2,3,3,protect,e,move,time,0,none,0,none,no listed usable route,
+2,3,3,protect,f,hold,automated,1,phone,1,phone,clarification,
+2,3,3,protect,g,hold,full,0,phone web,0,web,review wait,
+2,3,3,protect,h,move,time,1,phone,1,none,intake full,
+2,3,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,3,5,phone_first,b,move,time,0,phone,1,phone,review slot,2
+2,3,5,phone_first,c,move,time,0,phone,1,phone,review slot,3
+2,3,5,phone_first,d,hold,full,0,phone,0,phone,review slot,4
+2,3,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,3,5,phone_first,f,hold,automated,1,phone,1,none,intake full,
+2,3,5,phone_first,g,hold,full,0,phone web,0,web,review slot,5
+2,3,5,phone_first,h,move,time,1,phone,1,none,intake full,
+2,3,5,protect,a,hold,full,0,web,0,web,review slot,1
+2,3,5,protect,b,move,time,0,phone,1,phone,review slot,2
+2,3,5,protect,c,move,time,0,phone,1,phone,review slot,3
+2,3,5,protect,d,hold,full,0,phone,0,none,intake full,
+2,3,5,protect,e,move,time,0,none,0,none,no listed usable route,
+2,3,5,protect,f,hold,automated,1,phone,1,phone,clarification,
+2,3,5,protect,g,hold,full,0,phone web,0,web,review slot,4
+2,3,5,protect,h,move,time,1,phone,1,none,intake full,
+2,4,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,4,3,phone_first,b,move,time,0,phone,1,phone,review slot,2
+2,4,3,phone_first,c,move,time,0,phone,1,phone,review slot,3
+2,4,3,phone_first,d,hold,full,0,phone,0,phone,review wait,
+2,4,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,4,3,phone_first,f,hold,automated,1,phone,1,phone,clarification,
+2,4,3,phone_first,g,hold,full,0,phone web,0,web,review wait,
+2,4,3,phone_first,h,move,time,1,phone,1,none,intake full,
+2,4,3,protect,a,hold,full,0,web,0,web,review slot,1
+2,4,3,protect,b,move,time,0,phone,1,phone,review slot,2
+2,4,3,protect,c,move,time,0,phone,1,phone,review slot,3
+2,4,3,protect,d,hold,full,0,phone,0,none,intake full,
+2,4,3,protect,e,move,time,0,none,0,none,no listed usable route,
+2,4,3,protect,f,hold,automated,1,phone,1,phone,clarification,
+2,4,3,protect,g,hold,full,0,phone web,0,web,review wait,
+2,4,3,protect,h,move,time,1,phone,1,phone,clarification,
+2,4,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+2,4,5,phone_first,b,move,time,0,phone,1,phone,review slot,2
+2,4,5,phone_first,c,move,time,0,phone,1,phone,review slot,3
+2,4,5,phone_first,d,hold,full,0,phone,0,phone,review slot,4
+2,4,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+2,4,5,phone_first,f,hold,automated,1,phone,1,phone,clarification,
+2,4,5,phone_first,g,hold,full,0,phone web,0,web,review slot,5
+2,4,5,phone_first,h,move,time,1,phone,1,none,intake full,
+2,4,5,protect,a,hold,full,0,web,0,web,review slot,1
+2,4,5,protect,b,move,time,0,phone,1,phone,review slot,2
+2,4,5,protect,c,move,time,0,phone,1,phone,review slot,3
+2,4,5,protect,d,hold,full,0,phone,0,none,intake full,
+2,4,5,protect,e,move,time,0,none,0,none,no listed usable route,
+2,4,5,protect,f,hold,automated,1,phone,1,phone,clarification,
+2,4,5,protect,g,hold,full,0,phone web,0,web,review slot,4
+2,4,5,protect,h,move,time,1,phone,1,phone,clarification,
+3,0,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,0,3,phone_first,b,move,time,0,phone,1,none,channel outage,
+3,0,3,phone_first,c,move,time,0,phone,1,none,channel outage,
+3,0,3,phone_first,d,hold,full,0,phone,0,none,channel outage,
+3,0,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,0,3,phone_first,f,hold,automated,1,phone,1,none,channel outage,
+3,0,3,phone_first,g,hold,full,0,phone web,0,web,review slot,2
+3,0,3,phone_first,h,move,time,1,phone,1,none,channel outage,
+3,0,3,protect,a,hold,full,0,web,0,web,review slot,1
+3,0,3,protect,b,move,time,0,phone,1,none,channel outage,
+3,0,3,protect,c,move,time,0,phone,1,none,channel outage,
+3,0,3,protect,d,hold,full,0,phone,0,none,channel outage,
+3,0,3,protect,e,move,time,0,none,0,none,no listed usable route,
+3,0,3,protect,f,hold,automated,1,phone,1,none,channel outage,
+3,0,3,protect,g,hold,full,0,phone web,0,web,review slot,2
+3,0,3,protect,h,move,time,1,phone,1,none,channel outage,
+3,0,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,0,5,phone_first,b,move,time,0,phone,1,none,channel outage,
+3,0,5,phone_first,c,move,time,0,phone,1,none,channel outage,
+3,0,5,phone_first,d,hold,full,0,phone,0,none,channel outage,
+3,0,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,0,5,phone_first,f,hold,automated,1,phone,1,none,channel outage,
+3,0,5,phone_first,g,hold,full,0,phone web,0,web,review slot,2
+3,0,5,phone_first,h,move,time,1,phone,1,none,channel outage,
+3,0,5,protect,a,hold,full,0,web,0,web,review slot,1
+3,0,5,protect,b,move,time,0,phone,1,none,channel outage,
+3,0,5,protect,c,move,time,0,phone,1,none,channel outage,
+3,0,5,protect,d,hold,full,0,phone,0,none,channel outage,
+3,0,5,protect,e,move,time,0,none,0,none,no listed usable route,
+3,0,5,protect,f,hold,automated,1,phone,1,none,channel outage,
+3,0,5,protect,g,hold,full,0,phone web,0,web,review slot,2
+3,0,5,protect,h,move,time,1,phone,1,none,channel outage,
+3,1,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,1,3,phone_first,b,move,time,0,phone,1,phone,review slot,2
+3,1,3,phone_first,c,move,time,0,phone,1,none,intake full,
+3,1,3,phone_first,d,hold,full,0,phone,0,none,intake full,
+3,1,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,1,3,phone_first,f,hold,automated,1,phone,1,none,intake full,
+3,1,3,phone_first,g,hold,full,0,phone web,0,web,review slot,3
+3,1,3,phone_first,h,move,time,1,phone,1,none,intake full,
+3,1,3,protect,a,hold,full,0,web,0,web,review slot,1
+3,1,3,protect,b,move,time,0,phone,1,phone,review slot,2
+3,1,3,protect,c,move,time,0,phone,1,none,intake full,
+3,1,3,protect,d,hold,full,0,phone,0,none,intake full,
+3,1,3,protect,e,move,time,0,none,0,none,no listed usable route,
+3,1,3,protect,f,hold,automated,1,phone,1,none,intake full,
+3,1,3,protect,g,hold,full,0,phone web,0,web,review slot,3
+3,1,3,protect,h,move,time,1,phone,1,none,intake full,
+3,1,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,1,5,phone_first,b,move,time,0,phone,1,phone,review slot,2
+3,1,5,phone_first,c,move,time,0,phone,1,none,intake full,
+3,1,5,phone_first,d,hold,full,0,phone,0,none,intake full,
+3,1,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,1,5,phone_first,f,hold,automated,1,phone,1,none,intake full,
+3,1,5,phone_first,g,hold,full,0,phone web,0,web,review slot,3
+3,1,5,phone_first,h,move,time,1,phone,1,none,intake full,
+3,1,5,protect,a,hold,full,0,web,0,web,review slot,1
+3,1,5,protect,b,move,time,0,phone,1,phone,review slot,2
+3,1,5,protect,c,move,time,0,phone,1,none,intake full,
+3,1,5,protect,d,hold,full,0,phone,0,none,intake full,
+3,1,5,protect,e,move,time,0,none,0,none,no listed usable route,
+3,1,5,protect,f,hold,automated,1,phone,1,none,intake full,
+3,1,5,protect,g,hold,full,0,phone web,0,web,review slot,3
+3,1,5,protect,h,move,time,1,phone,1,none,intake full,
+3,2,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,2,3,phone_first,b,move,time,0,phone,1,phone,review slot,2
+3,2,3,phone_first,c,move,time,0,phone,1,phone,review slot,3
+3,2,3,phone_first,d,hold,full,0,phone,0,none,intake full,
+3,2,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,2,3,phone_first,f,hold,automated,1,phone,1,none,intake full,
+3,2,3,phone_first,g,hold,full,0,phone web,0,web,review wait,
+3,2,3,phone_first,h,move,time,1,phone,1,none,intake full,
+3,2,3,protect,a,hold,full,0,web,0,web,review slot,1
+3,2,3,protect,b,move,time,0,phone,1,phone,review slot,2
+3,2,3,protect,c,move,time,0,phone,1,phone,review slot,3
+3,2,3,protect,d,hold,full,0,phone,0,none,intake full,
+3,2,3,protect,e,move,time,0,none,0,none,no listed usable route,
+3,2,3,protect,f,hold,automated,1,phone,1,none,intake full,
+3,2,3,protect,g,hold,full,0,phone web,0,web,review wait,
+3,2,3,protect,h,move,time,1,phone,1,none,intake full,
+3,2,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,2,5,phone_first,b,move,time,0,phone,1,phone,review slot,2
+3,2,5,phone_first,c,move,time,0,phone,1,phone,review slot,3
+3,2,5,phone_first,d,hold,full,0,phone,0,none,intake full,
+3,2,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,2,5,phone_first,f,hold,automated,1,phone,1,none,intake full,
+3,2,5,phone_first,g,hold,full,0,phone web,0,web,review slot,4
+3,2,5,phone_first,h,move,time,1,phone,1,none,intake full,
+3,2,5,protect,a,hold,full,0,web,0,web,review slot,1
+3,2,5,protect,b,move,time,0,phone,1,phone,review slot,2
+3,2,5,protect,c,move,time,0,phone,1,phone,review slot,3
+3,2,5,protect,d,hold,full,0,phone,0,none,intake full,
+3,2,5,protect,e,move,time,0,none,0,none,no listed usable route,
+3,2,5,protect,f,hold,automated,1,phone,1,none,intake full,
+3,2,5,protect,g,hold,full,0,phone web,0,web,review slot,4
+3,2,5,protect,h,move,time,1,phone,1,none,intake full,
+3,3,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,3,3,phone_first,b,move,time,0,phone,1,phone,review slot,2
+3,3,3,phone_first,c,move,time,0,phone,1,phone,review slot,3
+3,3,3,phone_first,d,hold,full,0,phone,0,phone,review wait,
+3,3,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,3,3,phone_first,f,hold,automated,1,phone,1,none,intake full,
+3,3,3,phone_first,g,hold,full,0,phone web,0,web,review wait,
+3,3,3,phone_first,h,move,time,1,phone,1,none,intake full,
+3,3,3,protect,a,hold,full,0,web,0,web,review slot,1
+3,3,3,protect,b,move,time,0,phone,1,phone,review slot,2
+3,3,3,protect,c,move,time,0,phone,1,phone,review slot,3
+3,3,3,protect,d,hold,full,0,phone,0,none,intake full,
+3,3,3,protect,e,move,time,0,none,0,none,no listed usable route,
+3,3,3,protect,f,hold,automated,1,phone,1,phone,clarification,
+3,3,3,protect,g,hold,full,0,phone web,0,web,review wait,
+3,3,3,protect,h,move,time,1,phone,1,none,intake full,
+3,3,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,3,5,phone_first,b,move,time,0,phone,1,phone,review slot,2
+3,3,5,phone_first,c,move,time,0,phone,1,phone,review slot,3
+3,3,5,phone_first,d,hold,full,0,phone,0,phone,review slot,4
+3,3,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,3,5,phone_first,f,hold,automated,1,phone,1,none,intake full,
+3,3,5,phone_first,g,hold,full,0,phone web,0,web,review slot,5
+3,3,5,phone_first,h,move,time,1,phone,1,none,intake full,
+3,3,5,protect,a,hold,full,0,web,0,web,review slot,1
+3,3,5,protect,b,move,time,0,phone,1,phone,review slot,2
+3,3,5,protect,c,move,time,0,phone,1,phone,review slot,3
+3,3,5,protect,d,hold,full,0,phone,0,none,intake full,
+3,3,5,protect,e,move,time,0,none,0,none,no listed usable route,
+3,3,5,protect,f,hold,automated,1,phone,1,phone,clarification,
+3,3,5,protect,g,hold,full,0,phone web,0,web,review slot,4
+3,3,5,protect,h,move,time,1,phone,1,none,intake full,
+3,4,3,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,4,3,phone_first,b,move,time,0,phone,1,phone,review slot,2
+3,4,3,phone_first,c,move,time,0,phone,1,phone,review slot,3
+3,4,3,phone_first,d,hold,full,0,phone,0,phone,review wait,
+3,4,3,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,4,3,phone_first,f,hold,automated,1,phone,1,phone,clarification,
+3,4,3,phone_first,g,hold,full,0,phone web,0,web,review wait,
+3,4,3,phone_first,h,move,time,1,phone,1,none,intake full,
+3,4,3,protect,a,hold,full,0,web,0,web,review slot,1
+3,4,3,protect,b,move,time,0,phone,1,phone,review slot,2
+3,4,3,protect,c,move,time,0,phone,1,phone,review slot,3
+3,4,3,protect,d,hold,full,0,phone,0,none,intake full,
+3,4,3,protect,e,move,time,0,none,0,none,no listed usable route,
+3,4,3,protect,f,hold,automated,1,phone,1,phone,clarification,
+3,4,3,protect,g,hold,full,0,phone web,0,web,review wait,
+3,4,3,protect,h,move,time,1,phone,1,phone,clarification,
+3,4,5,phone_first,a,hold,full,0,web,0,web,review slot,1
+3,4,5,phone_first,b,move,time,0,phone,1,phone,review slot,2
+3,4,5,phone_first,c,move,time,0,phone,1,phone,review slot,3
+3,4,5,phone_first,d,hold,full,0,phone,0,phone,review slot,4
+3,4,5,phone_first,e,move,time,0,none,0,none,no listed usable route,
+3,4,5,phone_first,f,hold,automated,1,phone,1,phone,clarification,
+3,4,5,phone_first,g,hold,full,0,phone web,0,web,review slot,5
+3,4,5,phone_first,h,move,time,1,phone,1,none,intake full,
+3,4,5,protect,a,hold,full,0,web,0,web,review slot,1
+3,4,5,protect,b,move,time,0,phone,1,phone,review slot,2
+3,4,5,protect,c,move,time,0,phone,1,phone,review slot,3
+3,4,5,protect,d,hold,full,0,phone,0,none,intake full,
+3,4,5,protect,e,move,time,0,none,0,none,no listed usable route,
+3,4,5,protect,f,hold,automated,1,phone,1,phone,clarification,
+3,4,5,protect,g,hold,full,0,phone web,0,web,review slot,4
+3,4,5,protect,h,move,time,1,phone,1,phone,clarification,

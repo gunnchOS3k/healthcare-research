@@ -1,0 +1,107 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:turnover AND TITLE_ABS:burnout AND TITLE_ABS:cost AND TITLE_ABS:nurse",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Aturnover+AND+TITLE_ABS%3Aburnout+AND+TITLE_ABS%3Acost+AND+TITLE_ABS%3Anurse&format=json&pageSize=6&resultType=core",
+ "total": 5,
+ "records": [
+  {
+   "pmid": "41325049",
+   "doi": "10.1097/nna.0000000000001661",
+   "pmcid": null,
+   "title": "Combating Nurse Turnover: A Cost-Effective Mentorship Intervention.",
+   "authorString": "Volk I, Hultquist TB, Struwe L.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The Journal of nursing administration",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42233956",
+   "doi": "10.1097/nmg.0000000000000378",
+   "pmcid": null,
+   "title": "Addressing moral distress in nurse managers through facilitated ethical discussions.",
+   "authorString": "Allison A, Gorsuch PF, Tussing TE, Buck J.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Nursing management",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "38019329",
+   "doi": "10.1007/s10729-023-09659-y",
+   "pmcid": null,
+   "title": "Patient-to-nurse ratios: Balancing quality, nurse turnover, and cost.",
+   "authorString": "Cho DD, Bretthauer KM, Schoenfelder J.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Health care management science",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "35617593",
+   "doi": "10.1097/pts.0000000000000920",
+   "pmcid": null,
+   "title": "Evaluating the Costs of Nurse Burnout-Attributed Turnover: A Markov Modeling Approach.",
+   "authorString": "Muir KJ, Wanchek TN, Lobo JM, Keim-Malpass J.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of patient safety",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "15241077",
+   "doi": "10.1097/01.qco.0000136931.83167.d2",
+   "pmcid": null,
+   "title": "Nursing resources: a major determinant of nosocomial infection?",
+   "authorString": "Hugonnet S, Harbarth S, Sax H, Duncan RA, Pittet D.",
+   "pubYear": "2004",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Current opinion in infectious diseases",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:59.690474+00:00"
+}

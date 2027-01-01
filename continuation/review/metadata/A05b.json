@@ -1,0 +1,128 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:health AND TITLE_ABS:information AND TITLE_ABS:technology AND TITLE_ABS:return AND TITLE_ABS:investment",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Ahealth+AND+TITLE_ABS%3Ainformation+AND+TITLE_ABS%3Atechnology+AND+TITLE_ABS%3Areturn+AND+TITLE_ABS%3Ainvestment&format=json&pageSize=6&resultType=core",
+ "total": 10,
+ "records": [
+  {
+   "pmid": "38265848",
+   "doi": "10.2196/52524",
+   "pmcid": "PMC10851116",
+   "title": "Value of Electronic Health Records Measured Using Financial and Clinical Outcomes: Quantitative Study.",
+   "authorString": "Modi S, Feldman SS, Berner ES, Schooley B, Johnston A.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR medical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "33196284",
+   "doi": "10.37765/ajmc.2020.88528",
+   "pmcid": null,
+   "title": "Bridging to value with codes that promote care management.",
+   "authorString": "Hwang CS, Reddy A, Liao JM.",
+   "pubYear": "2020",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The American journal of managed care",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "33078276",
+   "doi": "10.1007/s10916-020-01660-0",
+   "pmcid": null,
+   "title": "Health Outcomes and Healthcare Efficiencies Associated with the Use of Electronic Health Records in Hospital Emergency Departments: a Systematic Review.",
+   "authorString": "Mullins A, O'Donnell R, Mousa M, Rankin D, Ben-Meir M, Boyd-Skinner C, Skouteris H.",
+   "pubYear": "2020",
+   "pubTypeList": {
+    "pubType": [
+     "Systematic Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of medical systems",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "26545192",
+   "doi": "10.1017/dmp.2015.147",
+   "pmcid": null,
+   "title": "Identifying Indirect Benefits of Federal Health Care Emergency Preparedness Grant Funding to Coalitions: A Content Analysis.",
+   "authorString": "Priest C, Stryckman B.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, U.S. Gov't, P.H.S.",
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Disaster medicine and public health preparedness",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "21871403",
+   "doi": "10.1016/j.anclin.2011.05.005",
+   "pmcid": null,
+   "title": "Creating a real return-on-investment for information system implementation: life after HITECH.",
+   "authorString": "Lai M, Kheterpal S.",
+   "pubYear": "2011",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Anesthesiology clinics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "36262009",
+   "doi": "10.2196/jopm.8924",
+   "pmcid": "PMC8080434",
+   "title": "Communication at Transitions: One Audacious Bite at a Time.",
+   "authorString": "van Leeuwen D.",
+   "pubYear": "2017",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of participatory medicine",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:47.086202+00:00"
+}

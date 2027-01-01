@@ -1,0 +1,5 @@
+Join on the full GEO_ID. Across all three tables require matching line 1 household estimates and margins. E denotes estimate and M denotes margin. Use B28002 lines 3, 12 and 13 as a sum check on the broadband gap.
+
+For the upper stress view add each gap-specific margin to the device and vehicle counts, dividing each by households minus their margin. For broadband subtract its margin from the subscriber count and divide by households plus their margin, then subtract that fraction from one. Reverse every shift for the lower view. Floor counts at zero. Cap device and vehicle counts at households plus their margin. Clip shares to the unit interval. Flag nonpositive stressed denominators for review. Broadband gap count is the stressed household total less stressed subscribers, floored at zero.
+
+For weighted shares recompute each regional gap total from the stressed counts and normalize by their sum. Rank on unrounded descending scores. Compare retention against the original equal-share list. Count extra ties at the cutoff across all tracts and sum original households in selected tracts. These scenarios provide no joint confidence limits.

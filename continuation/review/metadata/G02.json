@@ -1,0 +1,7 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:bed AND TITLE_ABS:cleaning AND TITLE_ABS:patient AND TITLE_ABS:discharge AND TITLE_ABS:simulation",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Abed+AND+TITLE_ABS%3Acleaning+AND+TITLE_ABS%3Apatient+AND+TITLE_ABS%3Adischarge+AND+TITLE_ABS%3Asimulation&format=json&pageSize=6&resultType=core",
+ "total": 0,
+ "records": [],
+ "utc": "2026-12-27T19:38:45.842850+00:00"
+}

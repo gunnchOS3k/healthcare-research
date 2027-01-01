@@ -1,0 +1,17 @@
+# Decision sources • checked 1 January 2027 UTC
+
+The only modeled populations and amounts are fictional. The external documents supply distinctions to test. They supply no payment terms, prices, effects or recommended thresholds for this case.
+
+| Primary location | What informs this exercise | Transfer limit |
+|---|---|---|
+| Canadian Patented Medicine Prices Review Board, [Budget Impact Analysis Guidelines](https://www.canada.ca/en/patented-medicine-prices-review/services/reports-studies/budget-impact-analysis-guidelines.html), recommendations on time horizon, reference and new scenarios, discounting and inflation, and §7.6 | State the payer perspective, compare a reference path with a changed path, report undiscounted annual differences. | The guidance concerns pharmaceutical reimbursement. The annual settlement and fee convention, separate cash account, limits and renewal horizon are local assumptions. No claim of guideline compliance. |
+| HM Treasury, [The Green Book 2026](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026), Sunk costs and Economic transfers | Already committed costs do not change the future choice. Alternative uses of existing resources still matter. | UK public appraisal covers a broader social perspective. This calculation is limited to sponsor cash. No public discount rate or national accounting rule is imported. |
+| US CDC, [Cost-Effectiveness Analysis](https://www.cdc.gov/polaris/php/economics/cost-effectiveness.html), definition, comparison and inputs | A health economic comparison requires costs and a health outcome difference relative to an alternative. | This exercise has no observed health outcome, unmet need, adverse effect or distributional assessment. The activity count is a hypothetical driver of receipts. No cost-effectiveness ratio or monetary valuation of health is warranted. |
+
+## Local provenance
+
+* [Launch assumptions](../../contracts/VC-05/inputs/assumptions.csv), [profiles](../../contracts/VC-05/inputs/profiles.csv), [original pilot](../../contracts/results/VC-05.csv) and [practice copy](../../labs/VC-05/comparison.csv). The launch exercise tested three rates and three conversion percentages over four profiles with no annual fee. The source dollar unit and 80-unit scenario limit do not measure enrollment or delivery capacity.
+* [Earlier design](../contract_cases/design.md), [decision table](../contract_cases/results/VC-05.csv) and [time ledger](../contract_cases/results/discounted_ledger.csv). The earlier example added operating costs and settlement delay with years 0–6. Its original question concerned recovery from inception. The new question is whether to renew at the start of year 4. The previous short profile has zero service from that point. The alternative residual quantities here are new conditional assumptions.
+* [Current protocol](design.md). New opening cash of $2,000, parent control over late credits, same-time settlement priority, two hypothetical annual spending limits, continuation after stopping and the strict incremental value rule were selected for teaching. Neither contract enforceability nor permission to recycle cash is assumed outside this case.
+
+Before an actual evaluation, humans would need an identified sponsor, signed terms, settlement calendars, cash restrictions, contractual remedies, opportunity costs, inflows from continued effects after stopping, a justified comparator and evidence of service eligibility, health and access under both alternatives. No data were collected and no contact was made.

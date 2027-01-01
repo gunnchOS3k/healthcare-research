@@ -1,0 +1,21 @@
+# Frozen design v1 • 27 December 2026 UTC
+
+This private analysis plan follows review of the old results, source metadata and the first rows of the new statewide files. It precedes execution of the new comparisons. All tests are exploratory. Each analysis exhausts the fixed inputs once. No recruitment, contact, clinical recommendations, person records, new outreach or external decisions. No claims of institutional or legal approval.
+
+## PH-02 • D01
+
+A team can investigate ten Indiana neighborhoods before deciding where to pilot non-digital enrollment assistance. How sensitive is that list to uncertainty in regional rates? Check the full 206-tract digital and vehicle extracts against the 2020–24 release in all fields. Fail on missing or duplicated rows, discrepancies, unequal universe, denominator or replicate numbering. Retain zero tracts in coverage and aggregate counts, exclude their undefined percentages. Flag n under 500, zero/100% indicators, missing estimates and rank ties. For each gap separately use the 80 numbered Census replicates only to estimate regional 90% margins via successive differences. Sum the corresponding counts across the three counties before forming the ratio, using zero for any undefined replicate ratio. Compare matching household replicates across tables. Do not infer joint covariance, individual overlap or rank probabilities.
+
+Order by the smaller local-to-regional gap rate ratio, largest first, breaking ties by full geographic ID. Perturb both regional references independently across point and ±1 derived margin, holding local estimates fixed. Report benchmark pairs, count exceeding both, retained IDs and common intersection, with size ten as primary and five and twenty secondary. Compare point benchmarks to exclusion of n below 500. No local margin inference. Hold benchmark uncertainty distinct from original local perturbations.
+
+## CP-01 • D02 and G09
+
+Use the same inclusion and tie rules. Compare neighborhood invitations under three indicators (no device, no broadband subscription, no vehicle) using average tract percentage versus average affected count per indicator. This gives equally weighted local rates versus local rates scaled by area household volume. Also test rate weights proportional to the three regional affected totals. Never sum affected counts as unique people. For uncertainty, lower or raise each numerator and denominator by its published count margin in opposing directions, constrain rates to [0,1]. Positive-denominator areas with an unstable lower denominator get upper rate 1. Recalculate regional weights in each view. These are stress scenarios, not confidence limits. Compare top-ten membership, cutoff ties, and reversal examples to equal point. Assess as a consultation screen only.
+
+## PH-03 • D03 and G16
+
+Conduct a single-reader administrative audit of up to six public pages on provider-owned domains describing mental health service access for Northwest Indiana or Chicago. Select first accessible distinct organizations with a relevant service or intake page by search relevance, record exclusions, URLs, supplied text scope and date. No links followed beyond the selected page for scoring. Unit is a page. Count only explicit intake time windows, languages or interpretation information and eligibility/age or service group. Mark uncertainty separately and test generous versus strict scoring, then omit each page in turn. Report a field-level gap matrix and binding omissions. Absence on that page does not imply absent services. No estimates of a regional rate. Human recoding, local validation and a probability sampling frame are open.
+
+## CP-04 • G16
+
+Use a wholly separate invented directory and fixed referrals. Compare ordinary routing to a freshness check plus fallback. Require a timestamped accepting owner within one business day (480 work minutes), never count transmission as acceptance. Test stricter 120-minute monitoring and 30 versus 90 calendar days of directory age. Trace rejections, stale information, missing owners, missing eligibility or language, duplicate and impossible events. Estimate follow-up burden in attempts, assume no shared queue. No individual outcomes. Directory omissions in the public audit inspire failure types only. Never link public provider identities to synthetic performance.

@@ -1,0 +1,10 @@
+pmid,doi,access,decision,reason
+41782159,10.1186/s13643-026-03144-7,PubMed indexed record,exclude design,Protocol without comparative results
+39385184,10.1186/s12911-024-02704-y,PMC full text,adjacent simulation,Emergency station scenarios change discharge arrangements
+41372290,10.1038/s41598-025-27553-1,Publisher abstract,adjacent mapping,Outcome modeling in historical hospital data
+41128410,10.1111/jan.70213,PubMed indexed abstract,exclude design,Secondary care transition review
+36821535,10.1371/journal.pone.0281836,PLOS notices and indexed PubMed,exclude retracted,Retraction 42658836 after correction 42545954
+37750687,10.1093/intqhc/mzad072,Publisher full text,adjacent missingness,Missing dates during a hospital system change
+36595527,10.1371/journal.pone.0279641,PLOS and PMC full text,primary methods,Administrative events absent and some timestamps assigned
+33732912,10.1016/j.tipsro.2021.02.005,PMC full text,check only,Conflicting plan totals and timing denominator
+26460104,10.1177/1460458215604348,PubMed indexed abstract,adjacent validation,Timestamp audit against expected process

@@ -1,0 +1,11 @@
+test_exact_envelope_all_crossings (test_weights.Thresholds.test_exact_envelope_all_crossings) ... ok
+test_frozen_rebuild (test_weights.Thresholds.test_frozen_rebuild) ... ok
+test_full_future_evaluation (test_weights.Thresholds.test_full_future_evaluation) ... ok
+test_no_future_and_visible_snapshot (test_weights.Thresholds.test_no_future_and_visible_snapshot) ... ok
+test_rankings_and_case_removal (test_weights.Thresholds.test_rankings_and_case_removal) ... ok
+test_worst_regret_and_perfect_information (test_weights.Thresholds.test_worst_regret_and_perfect_information) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.765s
+
+OK

@@ -1,0 +1,5 @@
+paper,project,inventory_lines,tokens,matched,recomputed,other_numbers,assumed,unresolved,prior_checked,prior_matched
+A01,EX-01,28,125,98,58,26,1,0,40,40
+A02,HA-01,29,146,111,68,35,0,0,40,40
+G03,HW-02,26,130,107,75,23,0,0,24,24
+G05,OR-01,27,149,123,68,26,0,0,27,27

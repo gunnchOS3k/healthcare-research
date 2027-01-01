@@ -1,0 +1,13 @@
+test_avoid_false_clock_precision (test_cycle.CycleChecks.test_avoid_false_clock_precision) ... ok
+test_indiana_cases (test_cycle.CycleChecks.test_indiana_cases) ... ok
+test_january_cases (test_cycle.CycleChecks.test_january_cases) ... ok
+test_links_and_regeneration (test_cycle.CycleChecks.test_links_and_regeneration) ... ok
+test_midwest_cases (test_cycle.CycleChecks.test_midwest_cases) ... ok
+test_no_guessed_materials (test_cycle.CycleChecks.test_no_guessed_materials) ... ok
+test_service_processing_is_separate (test_cycle.CycleChecks.test_service_processing_is_separate) ... ok
+test_site_dates_are_not_central_dates (test_cycle.CycleChecks.test_site_dates_are_not_central_dates) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.041s
+
+OK

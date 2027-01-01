@@ -1,0 +1,155 @@
+{
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A42153367+OR+EXT_ID%3A42891126+OR+EXT_ID%3A26639709+OR+EXT_ID%3A40959662+OR+EXT_ID%3A35617593+OR+EXT_ID%3A42684304+OR+EXT_ID%3A42712035+OR+EXT_ID%3A40636942+OR+EXT_ID%3A41477957+OR+EXT_ID%3A42995698%29&format=json&pageSize=20&resultType=core",
+ "utc": "2026-12-27T20:20:42.365468+00:00",
+ "records": {
+  "G10": {
+   "pmid": "42153367",
+   "title": "Hospital Medical Surge Capacity Assessment and Planning Tools for Disaster Response: A Systematic Review and Meta-analysis.",
+   "pmcid": null,
+   "doi": "10.1017/dmp.2026.10370",
+   "characters": 1250,
+   "description_digest": "f7ca8f4c934a1626e658427d513f97079bf6fad92eccae049538be115b9dc14d",
+   "types": {
+    "pubType": [
+     "Meta-Analysis",
+     "Systematic Review",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G11": {
+   "pmid": "42891126",
+   "title": "Greener Surgery, Greener Hospital: Organizational Strategies for Carbon Footprint Reduction in Anesthesia and Perioperative Departments.",
+   "pmcid": null,
+   "doi": "10.7759/cureus.116338",
+   "characters": 2342,
+   "description_digest": "c7744b04fe39c08f6026df82e0cbbc45b468edc8255314faf1107186285a5e56",
+   "types": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G12": {
+   "pmid": "26639709",
+   "title": "Developing drug formularies for the \"National Medical Holding\" JSC.",
+   "pmcid": null,
+   "doi": "10.3233/jrs-150686",
+   "characters": 4944,
+   "description_digest": "8ce3682dc1bc26973b7489e94a088101687c39ba1ac7e55c4299f23449718153",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G13": {
+   "pmid": "40959662",
+   "title": "Design and refinement of a clinical trial staffing model within the evolving landscape of oncology clinical trials.",
+   "pmcid": "PMC12434995",
+   "doi": "10.1016/j.conctc.2025.101485",
+   "characters": 1778,
+   "description_digest": "02fab5d7726faa9a11a5e24b0847a6f8ca0eebbaee31d2d7e5747b96647dc15a",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G14": {
+   "pmid": "35617593",
+   "title": "Evaluating the Costs of Nurse Burnout-Attributed Turnover: A Markov Modeling Approach.",
+   "pmcid": null,
+   "doi": "10.1097/pts.0000000000000920",
+   "characters": 1644,
+   "description_digest": "65fcf27f2176177611ee9d136c5bf3ea56cf01fa9fa2651ad1d3314702a57ebe",
+   "types": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G15": {
+   "pmid": "42684304",
+   "title": "Patient Portal Activation Disparities by Ward, Census Tract, and Zip Code in an Urban Landscape Among Neurology Patients: Cross-Sectional Multi-Scale Analysis.",
+   "pmcid": "PMC13515356",
+   "doi": "10.2196/98695",
+   "characters": 3257,
+   "description_digest": "98123fd6a463ade8c0d69aa6df0c7613299e32f9d132fe8d4f54dbc873bae4e1",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Multicenter Study",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G16": {
+   "pmid": "42712035",
+   "title": "A Mental Health Care Navigation Program for Older Adults: Scope of Practice and Patient Outcomes.",
+   "pmcid": null,
+   "doi": "10.1017/s0714980826100816",
+   "characters": 1146,
+   "description_digest": "ac2a8ecb8fdb77d9894aeedac889e608a299e6a01e5c637227014a547e49de94",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G17": {
+   "pmid": "40636942",
+   "title": "Development of a pain management competency assessment for physiotherapy students: Integrating simulation and written assessments.",
+   "pmcid": "PMC12239774",
+   "doi": "10.1080/24740527.2025.2512728",
+   "characters": 2097,
+   "description_digest": "26a990aaf2fbdca6c21aa33349da08fcc7016f05addc7a46ea40d21c73c34ee3",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G18": {
+   "pmid": "41477957",
+   "title": "A real-time dashboard for optimizing blood product utilization through a FHIR-based data integration pipeline.",
+   "pmcid": null,
+   "doi": "10.1016/j.transci.2025.104301",
+   "characters": 1713,
+   "description_digest": "76b0750922d47c015a273ea557f72922ed22a1ea999d4bbecbead393886e3814",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "G19": {
+   "pmid": "42995698",
+   "title": "AI Scribe in Specialized Rehabilitation: Usability Study of Perceived Usability and Usefulness Among Physicians and Psychologists.",
+   "pmcid": "PMC13788430",
+   "doi": "10.2196/90442",
+   "characters": 3380,
+   "description_digest": "fb811a82058df70f61ff2147f673f1a8d6a573d0a74ab3d8a164be086ab4ae32",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  }
+ }
+}

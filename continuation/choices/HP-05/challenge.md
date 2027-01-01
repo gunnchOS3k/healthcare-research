@@ -1,0 +1,3 @@
+For fictional optional sharing, read each job as proposed queue, send and use minutes. Check the latest choice for that person up to and including the checkpoint minus lag. Unknown blocks, as do decline and withdrawal. A later allow applies prospectively. Require allow at queue alone, queue plus send, then all three. A failed check cancels all later stages for that job. Try a uniform lag of zero, five and ten minutes.
+
+Count sends, uses, sends or uses lacking current allow at their respective minute (separate totals), plus jobs without use despite live allow at all three checkpoints. Provide an audit trail and a plain-language choice screen. Omit any assumption that earlier copies disappear.

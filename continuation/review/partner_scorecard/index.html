@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Community investment scorecard · CP-02</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f34;--deep:#123d43;--jade:#056555;--wine:#89334b;--gold:#c48222;--muted:#425c60;--paper:#f4f4ee;--rule:#c9d6d2;--light:#e2f1ea;--warn:#882f1b;--warm:#fce7db}
+body{background:var(--paper);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+header{background:var(--deep);color:white;border-bottom:5px solid #d5a254}
+main,header>div,footer{width:min(1100px,94%);margin:auto}
+header>div{padding:1.65rem 0}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2rem,4vw,3.25rem);margin:.45rem 0 .65rem}
+h2{font-size:clamp(1.55rem,3vw,2rem);margin:0 0 .7rem}
+h3{font-size:1.1rem}p{max-width:80ch}p+p{margin-top:.6rem}
+.tag{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:750}
+header .tag{color:#f2d6aa}
+main{display:grid;gap:1rem;padding:1rem 0}
+section,details{border:1px solid var(--rule);border-radius:14px;background:white;padding:clamp(.9rem,2.1vw,1.55rem);min-width:0}
+section>p,article>p,.sub,footer,details{color:var(--muted)}
+.controls,.pair,.metrics,.thirds,.choices,.rates{display:grid;gap:1rem}
+.controls{grid-template-columns:1fr 1fr 1fr 1.1fr 1.1fr}
+label{display:block;font-weight:650;min-width:0}
+button,select,summary{font:inherit;cursor:pointer;min-height:46px;line-height:1.4}
+select,button{color:var(--ink);border:1px solid #648587;border-radius:8px;background:white;padding:.65rem .7rem}
+select{width:100%;margin-top:.25rem}
+button{background:#edf4f0;font-weight:650;color:var(--deep)}
+button.primary{background:var(--deep);color:white}
+button:hover{box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid #8e5215;outline-offset:4px}
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin:.9rem 0}
+.sub,.hint{font-size:.93rem}
+#notice:not(:empty){color:var(--warn);font-weight:700;padding:.5rem 0}
+#summary{color:var(--ink);font-weight:650;max-width:none}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1rem;gap:.9rem}
+article{border-radius:10px;padding:1rem;border:1px solid var(--rule);border-top:5px solid var(--jade)}
+article+article{border-top-color:var(--wine)}
+article h3{font-size:1.35rem;overflow-wrap:anywhere}
+article .flag{padding:.25rem .55rem;background:var(--light);border-radius:6px;color:var(--jade);font-weight:750;font-size:.93rem;display:inline-block;margin:.25rem 0}
+article .over,.over{background:var(--warm);color:var(--warn)}
+.big{display:block;font-weight:750;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;color:var(--ink);margin-top:.6rem}
+dl{margin:.9rem 0 0}
+dl div{display:grid;grid-template-columns:1.5fr minmax(0,1fr);gap:.35rem;padding:.5rem 0;border-top:1px solid #dce4e0;align-items:baseline}
+dt{font-size:.95rem;color:var(--muted)}dd{margin:0;text-align:right;font-weight:700;overflow-wrap:anywhere}
+.counties{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;margin-top:.45rem}
+.counties span{font-size:.89rem}.counties strong{display:block;font-size:1.03rem}
+.lane{height:6px;display:block;border-radius:6px;background:#dce4e0;overflow:hidden;margin:.35rem 0}
+.lane i{display:block;background:var(--deep);height:100%}
+.counties-title{font-size:.9rem;font-weight:700;margin-top:1rem}
+.band{display:flex;overflow:hidden;border-radius:5px;height:19px;background:#e6ece8;margin:1.2rem 0 .7rem}
+.band i:nth-child(1),.thirds div:nth-child(1):before{background:var(--jade)}
+.band i:nth-child(2),.thirds div:nth-child(2):before{background:repeating-linear-gradient(135deg,#f4ce84 0 5px,#91622a 5px 8px)}
+.band i:nth-child(3),.thirds div:nth-child(3):before{background:var(--wine)}
+.thirds{grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+.thirds div:before{content:"";display:inline-block;margin-right:.4rem;width:.78rem;height:.78rem;border-radius:2px}
+.thirds strong,.metrics strong{display:block;font-size:clamp(1.2rem,2.7vw,1.75rem);font-weight:720}
+.callout{padding:.9rem 1rem;border-radius:8px;margin-top:1rem;background:var(--light);color:var(--ink);max-width:none}
+.callout.over{background:var(--warm);color:var(--warn)}
+.rates{grid-template-columns:minmax(12rem,1fr) 3fr;align-items:end;margin:1rem 0}
+.metrics{grid-template-columns:1fr 1fr;gap:.8rem}
+.metrics>div{background:#f2f5f1;border-radius:8px;padding:1rem}
+summary{font-weight:700;color:var(--ink);padding:.4rem 0}
+details[open]>summary{margin-bottom:.5rem}
+footer{padding:.5rem 0 2rem}
+noscript{display:block;color:var(--warn);padding:1rem}
+.skip{position:absolute;left:-9999px;background:white;color:var(--ink);padding:1rem}
+.skip:focus{left:.5rem;top:.5rem}
+@media(max-width:860px){.controls{grid-template-columns:repeat(6,1fr)}.controls label{grid-column:span 2}.controls label:nth-last-child(-n+2){grid-column:span 3}}
+@media(max-width:675px){.pair,.metrics,.rates{grid-template-columns:1fr}.rates{gap:.6rem}.controls{gap:.7rem}.actions button{flex:1 1 40%}article{padding:.85rem}.controls label{grid-column:span 3}.controls label:nth-child(3){grid-column:span 6}.thirds{font-size:.9rem}.thirds div:before{display:block;margin-bottom:.25rem}}
+@media(max-width:370px){section{padding:.7rem}.thirds{font-size:.85rem}.counties{gap:.25rem}.counties strong{font-size:.95rem}.counties span{font-size:.8rem}.actions button{font-size:.94rem}.controls select{padding:.65rem .35rem}article{padding:.65rem}}
+@media print{body{background:white;color:black}header{background:white;color:black}header .tag{color:black}.actions,.skip{display:none}section,article,details{break-inside:avoid}main{display:block}section{margin:.6rem 0}.pair{grid-template-columns:1fr 1fr}}
+</style></head>
+<body>
+<a href="#comparison" class="skip">Skip to the comparison</a>
+<header><div>
+<div class="tag">CP-02 &nbsp; / &nbsp; Private practice</div>
+<h1>Community investment scorecard</h1>
+<p>Compare two fictional outreach portfolios. See how counting the same households twice changes the value of a plan.</p>
+</div></header>
+<noscript>Enable local JavaScript to work through this comparison.</noscript>
+<main>
+<section aria-labelledby="choose">
+<h2 id="choose">Set the comparison</h2>
+<div class="controls">
+<label>Window<select id="window"><option value="day">Day</option><option value="evening">Evening</option></select></label>
+<label>Trip limit<select id="cut"><option value="20">20 min</option><option value="30" selected>30 min</option><option value="45">45 min</option></select></label>
+<label>Budget per option<select id="budget"><option value="60000">$60,000</option><option value="90000" selected>$90,000</option><option value="120000">$120,000</option></select></label>
+<label>First plan<select id="first"></select></label>
+<label>Second plan<select id="second"></select></label>
+</div>
+<div class="actions">
+<button type="button" id="swap">Swap plans</button>
+<button type="button" id="equity">County comparison</button>
+<button type="button" id="closure">Evening example</button>
+<button type="button" id="reset" class="primary">Reset example</button>
+</div>
+<p id="sites" class="sub"></p><p id="notice" role="alert"></p>
+</section>
+<section id="comparison" tabindex="-1" aria-labelledby="comp">
+<h2 id="comp">Reach and cost</h2>
+<p id="summary" role="status" aria-atomic="true"></p>
+<p id="baseline"></p>
+<div class="pair"><article id="left"></article><article id="right"></article></div>
+<p id="within" class="callout"></p>
+</section>
+<section aria-labelledby="cross">
+<h2 id="cross">Where do the two plans overlap?</h2>
+<p>Each segment counts additional households without a vehicle. A household covered by existing sites is excluded from all three segments.</p>
+<div class="band" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="thirds">
+<div>First only<strong id="onlyA"></strong></div>
+<div>Both plans<strong id="both"></strong></div>
+<div>Second only<strong id="onlyB"></strong></div>
+</div>
+<p id="pool" class="callout"></p>
+<p id="equation" class="hint"></p>
+</section>
+<section aria-labelledby="whatif">
+<h2 id="whatif">How many might be the same households?</h2>
+<p>This exercise assumes each alternative attracts a chosen fraction of its additional no-vehicle households. Which households participate is unknown.</p>
+<div class="rates">
+<label>Assumed rate<select id="rate"></select></label>
+<p id="participants"></p>
+</div>
+<div class="metrics" role="status" aria-atomic="true">
+<div>Possible participants in both<strong id="shared"></strong></div>
+<div>Possible participants unique to the second<strong id="extra"></strong></div>
+</div>
+<p class="callout" id="explain"></p>
+<p class="hint">These are conditional bounds across alternatives. Actual use, capacity and unmet need remain unknown. No participation rate has been observed.</p>
+</section>
+<details><summary>How to read the estimates</summary>
+<p>The source covers Lake, Porter and LaPorte counties in Indiana. The 2020–2024 American Community Survey B08201 and 2024 Census Gazetteer supply household estimates and representative tract points. Five of 206 tracts have zero estimated households. The other 201 represent 307,402 households, including 18,435 with no available vehicle.</p>
+<p>Approximate distance uses 83 km per longitude degree and 111 per latitude degree. Multiply straight-line distance by 1.25, travel at 24 km/h and add 10 minutes of waiting. Include the boundary. Actual journeys, hours and physical access are unverified.</p>
+<p>A costs $55,000, B $40,000, C and D $35,000 each, and E $30,000. Treat each price as a one-period commitment in fictional USD. All reference sites have zero additional cost. There is no service capacity limit, cost uncertainty or provision for enrollment. The budget tests arithmetic feasibility only.</p>
+<p>Each county percentage counts households without a vehicle inside existing or new modeled reach divided by all no-vehicle households in that county. Denominators are 14,036 in Lake, 2,320 in Porter and 2,079 in LaPorte. The smallest percentage is the county floor. Survey uncertainty is outside this classroom comparison.</p>
+<p>The participation exercise rounds down each plan’s assumed count. For the fewest repeats, use households outside the shared territory first and separate the rest as far as possible. For the most repeats, align the two groups as far as possible inside the shared territory. Either arrangement may be unrealistic. The comparison allows different participation under the two alternatives even if the sites coincide.</p>
+</details>
+</main>
+<footer class="sub">CP-02 · Historical model · Private learning only. Choices stay on this page until reload. No real allocation, service relationship or impact is implied.</footer>
+<script>
+"use strict";
+function calculate(rows,first,second,budget,rate) {
+  if(![60000,90000,120000].includes(budget)||!Number.isInteger(rate)||rate<0||rate>100||rate%5)
+    throw Error("Invalid comparison setting");
+  const get=name=>{
+    const p=rows.find(row=>row.name===name);
+    if(!p) throw Error("Plan unavailable");
+    return p;
+  };
+  const parts=name=>name==="none"?[]:name.split("+");
+  const a=get(first), b=get(second);
+  const merged=[...new Set(parts(first).concat(parts(second)))].sort().join("+")||"none";
+  const u=get(merged);
+  const common=a.add+b.add-u.add;
+  const x=Math.floor(rate*a.add/100),y=Math.floor(rate*b.add/100);
+  const low=Math.max(0,x+y-u.add), high=Math.min(x,y,common);
+  if(common<0||common>Math.min(a.add,b.add)||low>high) throw Error("Inconsistent sets");
+  const assess=p=>({...p,slack:budget-p.cost,eff:p.cost?p.add*10000/p.cost:null,
+    gross:p.add+p.repeat, floor:Math.min(...p.counties)});
+  return {a:assess(a),b:assess(b),u:assess(u),common,left:a.add-common,right:b.add-common,
+    x,y,low,high,newLow:y-high,newHigh:y-low,delta:b.add-a.add,costDelta:b.cost-a.cost};
+}
+
+const data={"day20":[{"add":0,"all":0,"base":462,"cost":0,"counties":[2.86406384,0.21551724,2.64550265],"name":"none","repeat":0},{"add":2052,"all":15955,"base":462,"cost":55000,"counties":[17.48361357,0.21551724,2.64550265],"name":"A","repeat":0},{"add":1553,"all":9023,"base":462,"cost":40000,"counties":[13.92846965,0.21551724,2.64550265],"name":"B","repeat":0},{"add":880,"all":11755,"base":462,"cost":35000,"counties":[9.13365631,0.21551724,2.64550265],"name":"C","repeat":0},{"add":88,"all":4109,"base":462,"cost":35000,"counties":[2.86406384,4.00862069,2.64550265],"name":"D","repeat":0},{"add":716,"all":10703,"base":462,"cost":30000,"counties":[2.86406384,0.21551724,37.08513709],"name":"E","repeat":0},{"add":3605,"all":24978,"base":462,"cost":95000,"counties":[28.54801938,0.21551724,2.64550265],"name":"A+B","repeat":0},{"add":2932,"all":27710,"base":462,"cost":90000,"counties":[23.75320604,0.21551724,2.64550265],"name":"A+C","repeat":0},{"add":2140,"all":20064,"base":462,"cost":90000,"counties":[17.48361357,4.00862069,2.64550265],"name":"A+D","repeat":0},{"add":2768,"all":26658,"base":462,"cost":85000,"counties":[17.48361357,0.21551724,37.08513709],"name":"A+E","repeat":0},{"add":2433,"all":20778,"base":462,"cost":75000,"counties":[20.19806213,0.21551724,2.64550265],"name":"B+C","repeat":0},{"add":1641,"all":13132,"base":462,"cost":75000,"counties":[13.92846965,4.00862069,2.64550265],"name":"B+D","repeat":0},{"add":2269,"all":19726,"base":462,"cost":70000,"counties":[13.92846965,0.21551724,37.08513709],"name":"B+E","repeat":0},{"add":968,"all":15864,"base":462,"cost":70000,"counties":[9.13365631,4.00862069,2.64550265],"name":"C+D","repeat":0},{"add":1596,"all":22458,"base":462,"cost":65000,"counties":[9.13365631,0.21551724,37.08513709],"name":"C+E","repeat":0},{"add":804,"all":14812,"base":462,"cost":65000,"counties":[2.86406384,4.00862069,37.08513709],"name":"D+E","repeat":0},{"add":4485,"all":36733,"base":462,"cost":130000,"counties":[34.81761186,0.21551724,2.64550265],"name":"A+B+C","repeat":0},{"add":3693,"all":29087,"base":462,"cost":130000,"counties":[28.54801938,4.00862069,2.64550265],"name":"A+B+D","repeat":0},{"add":4321,"all":35681,"base":462,"cost":125000,"counties":[28.54801938,0.21551724,37.08513709],"name":"A+B+E","repeat":0},{"add":3020,"all":31819,"base":462,"cost":125000,"counties":[23.75320604,4.00862069,2.64550265],"name":"A+C+D","repeat":0},{"add":3648,"all":38413,"base":462,"cost":120000,"counties":[23.75320604,0.21551724,37.08513709],"name":"A+C+E","repeat":0},{"add":2856,"all":30767,"base":462,"cost":120000,"counties":[17.48361357,4.00862069,37.08513709],"name":"A+D+E","repeat":0},{"add":2521,"all":24887,"base":462,"cost":110000,"counties":[20.19806213,4.00862069,2.64550265],"name":"B+C+D","repeat":0},{"add":3149,"all":31481,"base":462,"cost":105000,"counties":[20.19806213,0.21551724,37.08513709],"name":"B+C+E","repeat":0},{"add":2357,"all":23835,"base":462,"cost":105000,"counties":[13.92846965,4.00862069,37.08513709],"name":"B+D+E","repeat":0},{"add":1684,"all":26567,"base":462,"cost":100000,"counties":[9.13365631,4.00862069,37.08513709],"name":"C+D+E","repeat":0},{"add":4573,"all":40842,"base":462,"cost":165000,"counties":[34.81761186,4.00862069,2.64550265],"name":"A+B+C+D","repeat":0},{"add":5201,"all":47436,"base":462,"cost":160000,"counties":[34.81761186,0.21551724,37.08513709],"name":"A+B+C+E","repeat":0},{"add":4409,"all":39790,"base":462,"cost":160000,"counties":[28.54801938,4.00862069,37.08513709],"name":"A+B+D+E","repeat":0},{"add":3736,"all":42522,"base":462,"cost":155000,"counties":[23.75320604,4.00862069,37.08513709],"name":"A+C+D+E","repeat":0},{"add":3237,"all":35590,"base":462,"cost":140000,"counties":[20.19806213,4.00862069,37.08513709],"name":"B+C+D+E","repeat":0},{"add":5289,"all":51545,"base":462,"cost":195000,"counties":[34.81761186,4.00862069,37.08513709],"name":"A+B+C+D+E","repeat":0}],"day30":[{"add":0,"all":0,"base":3283,"cost":0,"counties":[13.58649188,38.06034483,23.71332371],"name":"none","repeat":0},{"add":3901,"all":40556,"base":3283,"cost":55000,"counties":[41.37931034,38.06034483,23.71332371],"name":"A","repeat":0},{"add":3055,"all":22648,"base":3283,"cost":40000,"counties":[35.35195212,38.06034483,23.71332371],"name":"B","repeat":0},{"add":1707,"all":26722,"base":3283,"cost":35000,"counties":[25.0,42.5862069,23.71332371],"name":"C","repeat":0},{"add":253,"all":8975,"base":3283,"cost":35000,"counties":[13.58649188,48.96551724,23.71332371],"name":"D","repeat":0},{"add":1090,"all":15204,"base":3283,"cost":30000,"counties":[13.58649188,38.06034483,76.14237614],"name":"E","repeat":0},{"add":6593,"all":57560,"base":3283,"cost":95000,"counties":[60.55856369,38.06034483,23.71332371],"name":"A+B","repeat":363},{"add":5608,"all":67278,"base":3283,"cost":90000,"counties":[52.79281847,42.5862069,23.71332371],"name":"A+C","repeat":0},{"add":4154,"all":49531,"base":3283,"cost":90000,"counties":[41.37931034,48.96551724,23.71332371],"name":"A+D","repeat":0},{"add":4991,"all":55760,"base":3283,"cost":85000,"counties":[41.37931034,38.06034483,76.14237614],"name":"A+E","repeat":0},{"add":4664,"all":48429,"base":3283,"cost":75000,"counties":[46.06725563,42.5862069,23.71332371],"name":"B+C","repeat":98},{"add":3308,"all":31623,"base":3283,"cost":75000,"counties":[35.35195212,48.96551724,23.71332371],"name":"B+D","repeat":0},{"add":4145,"all":37852,"base":3283,"cost":70000,"counties":[35.35195212,38.06034483,76.14237614],"name":"B+E","repeat":0},{"add":1960,"all":35697,"base":3283,"cost":70000,"counties":[25.0,53.49137931,23.71332371],"name":"C+D","repeat":0},{"add":2797,"all":41926,"base":3283,"cost":65000,"counties":[25.0,42.5862069,76.14237614],"name":"C+E","repeat":0},{"add":1343,"all":24179,"base":3283,"cost":65000,"counties":[13.58649188,48.96551724,76.14237614],"name":"D+E","repeat":0},{"add":8202,"all":83341,"base":3283,"cost":130000,"counties":[71.2738672,42.5862069,23.71332371],"name":"A+B+C","repeat":461},{"add":6846,"all":66535,"base":3283,"cost":130000,"counties":[60.55856369,48.96551724,23.71332371],"name":"A+B+D","repeat":363},{"add":7683,"all":72764,"base":3283,"cost":125000,"counties":[60.55856369,38.06034483,76.14237614],"name":"A+B+E","repeat":363},{"add":5861,"all":76253,"base":3283,"cost":125000,"counties":[52.79281847,53.49137931,23.71332371],"name":"A+C+D","repeat":0},{"add":6698,"all":82482,"base":3283,"cost":120000,"counties":[52.79281847,42.5862069,76.14237614],"name":"A+C+E","repeat":0},{"add":5244,"all":64735,"base":3283,"cost":120000,"counties":[41.37931034,48.96551724,76.14237614],"name":"A+D+E","repeat":0},{"add":4917,"all":57404,"base":3283,"cost":110000,"counties":[46.06725563,53.49137931,23.71332371],"name":"B+C+D","repeat":98},{"add":5754,"all":63633,"base":3283,"cost":105000,"counties":[46.06725563,42.5862069,76.14237614],"name":"B+C+E","repeat":98},{"add":4398,"all":46827,"base":3283,"cost":105000,"counties":[35.35195212,48.96551724,76.14237614],"name":"B+D+E","repeat":0},{"add":3050,"all":50901,"base":3283,"cost":100000,"counties":[25.0,53.49137931,76.14237614],"name":"C+D+E","repeat":0},{"add":8455,"all":92316,"base":3283,"cost":165000,"counties":[71.2738672,53.49137931,23.71332371],"name":"A+B+C+D","repeat":461},{"add":9292,"all":98545,"base":3283,"cost":160000,"counties":[71.2738672,42.5862069,76.14237614],"name":"A+B+C+E","repeat":461},{"add":7936,"all":81739,"base":3283,"cost":160000,"counties":[60.55856369,48.96551724,76.14237614],"name":"A+B+D+E","repeat":363},{"add":6951,"all":91457,"base":3283,"cost":155000,"counties":[52.79281847,53.49137931,76.14237614],"name":"A+C+D+E","repeat":0},{"add":6007,"all":72608,"base":3283,"cost":140000,"counties":[46.06725563,53.49137931,76.14237614],"name":"B+C+D+E","repeat":98},{"add":9545,"all":107520,"base":3283,"cost":195000,"counties":[71.2738672,53.49137931,76.14237614],"name":"A+B+C+D+E","repeat":461}],"day45":[{"add":0,"all":0,"base":10695,"cost":0,"counties":[54.5169564,78.62068966,58.63395863],"name":"none","repeat":0},{"add":3456,"all":26982,"base":10695,"cost":55000,"counties":[79.13935594,78.62068966,58.63395863],"name":"A","repeat":0},{"add":3102,"all":22775,"base":10695,"cost":40000,"counties":[76.61726988,78.62068966,58.63395863],"name":"B","repeat":0},{"add":1862,"all":20396,"base":10695,"cost":35000,"counties":[67.45511542,80.60344828,58.63395863],"name":"C","repeat":0},{"add":311,"all":6323,"base":10695,"cost":35000,"counties":[54.5169564,92.02586207,58.63395863],"name":"D","repeat":0},{"add":738,"all":10717,"base":10695,"cost":30000,"counties":[54.5169564,80.51724138,92.01539202],"name":"E","repeat":0},{"add":4571,"all":37146,"base":10695,"cost":95000,"counties":[87.08321459,78.62068966,58.63395863],"name":"A+B","repeat":1987},{"add":5318,"all":47378,"base":10695,"cost":90000,"counties":[92.07751496,80.60344828,58.63395863],"name":"A+C","repeat":0},{"add":3767,"all":33305,"base":10695,"cost":90000,"counties":[79.13935594,92.02586207,58.63395863],"name":"A+D","repeat":0},{"add":4194,"all":37699,"base":10695,"cost":85000,"counties":[79.13935594,80.51724138,92.01539202],"name":"A+E","repeat":0},{"add":3849,"all":33007,"base":10695,"cost":75000,"counties":[81.61157025,80.60344828,58.63395863],"name":"B+C","repeat":1115},{"add":3413,"all":29098,"base":10695,"cost":75000,"counties":[76.61726988,92.02586207,58.63395863],"name":"B+D","repeat":0},{"add":3840,"all":33492,"base":10695,"cost":70000,"counties":[76.61726988,80.51724138,92.01539202],"name":"B+E","repeat":0},{"add":2127,"all":25490,"base":10695,"cost":70000,"counties":[67.45511542,92.02586207,58.63395863],"name":"C+D","repeat":46},{"add":2600,"all":31113,"base":10695,"cost":65000,"counties":[67.45511542,82.5,92.01539202],"name":"C+E","repeat":0},{"add":1049,"all":17040,"base":10695,"cost":65000,"counties":[54.5169564,93.92241379,92.01539202],"name":"D+E","repeat":0},{"add":5318,"all":47378,"base":10695,"cost":130000,"counties":[92.07751496,80.60344828,58.63395863],"name":"A+B+C","repeat":3102},{"add":4882,"all":43469,"base":10695,"cost":130000,"counties":[87.08321459,92.02586207,58.63395863],"name":"A+B+D","repeat":1987},{"add":5309,"all":47863,"base":10695,"cost":125000,"counties":[87.08321459,80.51724138,92.01539202],"name":"A+B+E","repeat":1987},{"add":5583,"all":52472,"base":10695,"cost":125000,"counties":[92.07751496,92.02586207,58.63395863],"name":"A+C+D","repeat":46},{"add":6056,"all":58095,"base":10695,"cost":120000,"counties":[92.07751496,82.5,92.01539202],"name":"A+C+E","repeat":0},{"add":4505,"all":44022,"base":10695,"cost":120000,"counties":[79.13935594,93.92241379,92.01539202],"name":"A+D+E","repeat":0},{"add":4114,"all":38101,"base":10695,"cost":110000,"counties":[81.61157025,92.02586207,58.63395863],"name":"B+C+D","repeat":1161},{"add":4587,"all":43724,"base":10695,"cost":105000,"counties":[81.61157025,82.5,92.01539202],"name":"B+C+E","repeat":1115},{"add":4151,"all":39815,"base":10695,"cost":105000,"counties":[76.61726988,93.92241379,92.01539202],"name":"B+D+E","repeat":0},{"add":2865,"all":36207,"base":10695,"cost":100000,"counties":[67.45511542,93.92241379,92.01539202],"name":"C+D+E","repeat":46},{"add":5583,"all":52472,"base":10695,"cost":165000,"counties":[92.07751496,92.02586207,58.63395863],"name":"A+B+C+D","repeat":3148},{"add":6056,"all":58095,"base":10695,"cost":160000,"counties":[92.07751496,82.5,92.01539202],"name":"A+B+C+E","repeat":3102},{"add":5620,"all":54186,"base":10695,"cost":160000,"counties":[87.08321459,93.92241379,92.01539202],"name":"A+B+D+E","repeat":1987},{"add":6321,"all":63189,"base":10695,"cost":155000,"counties":[92.07751496,93.92241379,92.01539202],"name":"A+C+D+E","repeat":46},{"add":4852,"all":48818,"base":10695,"cost":140000,"counties":[81.61157025,93.92241379,92.01539202],"name":"B+C+D+E","repeat":1161},{"add":6321,"all":63189,"base":10695,"cost":195000,"counties":[92.07751496,93.92241379,92.01539202],"name":"A+B+C+D+E","repeat":3148}],"evening20":[{"add":0,"all":0,"base":457,"cost":0,"counties":[2.86406384,0.0,2.64550265],"name":"none","repeat":0},{"add":2052,"all":15955,"base":457,"cost":55000,"counties":[17.48361357,0.0,2.64550265],"name":"A","repeat":0},{"add":880,"all":11755,"base":457,"cost":35000,"counties":[9.13365631,0.0,2.64550265],"name":"C","repeat":0},{"add":88,"all":4109,"base":457,"cost":35000,"counties":[2.86406384,3.79310345,2.64550265],"name":"D","repeat":0},{"add":716,"all":10703,"base":457,"cost":30000,"counties":[2.86406384,0.0,37.08513709],"name":"E","repeat":0},{"add":2932,"all":27710,"base":457,"cost":90000,"counties":[23.75320604,0.0,2.64550265],"name":"A+C","repeat":0},{"add":2140,"all":20064,"base":457,"cost":90000,"counties":[17.48361357,3.79310345,2.64550265],"name":"A+D","repeat":0},{"add":2768,"all":26658,"base":457,"cost":85000,"counties":[17.48361357,0.0,37.08513709],"name":"A+E","repeat":0},{"add":968,"all":15864,"base":457,"cost":70000,"counties":[9.13365631,3.79310345,2.64550265],"name":"C+D","repeat":0},{"add":1596,"all":22458,"base":457,"cost":65000,"counties":[9.13365631,0.0,37.08513709],"name":"C+E","repeat":0},{"add":804,"all":14812,"base":457,"cost":65000,"counties":[2.86406384,3.79310345,37.08513709],"name":"D+E","repeat":0},{"add":3020,"all":31819,"base":457,"cost":125000,"counties":[23.75320604,3.79310345,2.64550265],"name":"A+C+D","repeat":0},{"add":3648,"all":38413,"base":457,"cost":120000,"counties":[23.75320604,0.0,37.08513709],"name":"A+C+E","repeat":0},{"add":2856,"all":30767,"base":457,"cost":120000,"counties":[17.48361357,3.79310345,37.08513709],"name":"A+D+E","repeat":0},{"add":1684,"all":26567,"base":457,"cost":100000,"counties":[9.13365631,3.79310345,37.08513709],"name":"C+D+E","repeat":0},{"add":3736,"all":42522,"base":457,"cost":155000,"counties":[23.75320604,3.79310345,37.08513709],"name":"A+C+D+E","repeat":0}],"evening30":[{"add":0,"all":0,"base":2400,"cost":0,"counties":[13.58649188,0.0,23.71332371],"name":"none","repeat":0},{"add":3901,"all":40556,"base":2400,"cost":55000,"counties":[41.37931034,0.0,23.71332371],"name":"A","repeat":0},{"add":1707,"all":26722,"base":2400,"cost":35000,"counties":[25.0,4.52586207,23.71332371],"name":"C","repeat":0},{"add":550,"all":14763,"base":2400,"cost":35000,"counties":[13.58649188,23.70689655,23.71332371],"name":"D","repeat":0},{"add":1090,"all":15204,"base":2400,"cost":30000,"counties":[13.58649188,0.0,76.14237614],"name":"E","repeat":0},{"add":5608,"all":67278,"base":2400,"cost":90000,"counties":[52.79281847,4.52586207,23.71332371],"name":"A+C","repeat":0},{"add":4451,"all":55319,"base":2400,"cost":90000,"counties":[41.37931034,23.70689655,23.71332371],"name":"A+D","repeat":0},{"add":4991,"all":55760,"base":2400,"cost":85000,"counties":[41.37931034,0.0,76.14237614],"name":"A+E","repeat":0},{"add":2257,"all":41485,"base":2400,"cost":70000,"counties":[25.0,28.23275862,23.71332371],"name":"C+D","repeat":0},{"add":2797,"all":41926,"base":2400,"cost":65000,"counties":[25.0,4.52586207,76.14237614],"name":"C+E","repeat":0},{"add":1640,"all":29967,"base":2400,"cost":65000,"counties":[13.58649188,23.70689655,76.14237614],"name":"D+E","repeat":0},{"add":6158,"all":82041,"base":2400,"cost":125000,"counties":[52.79281847,28.23275862,23.71332371],"name":"A+C+D","repeat":0},{"add":6698,"all":82482,"base":2400,"cost":120000,"counties":[52.79281847,4.52586207,76.14237614],"name":"A+C+E","repeat":0},{"add":5541,"all":70523,"base":2400,"cost":120000,"counties":[41.37931034,23.70689655,76.14237614],"name":"A+D+E","repeat":0},{"add":3347,"all":56689,"base":2400,"cost":100000,"counties":[25.0,28.23275862,76.14237614],"name":"C+D+E","repeat":0},{"add":7248,"all":97245,"base":2400,"cost":155000,"counties":[52.79281847,28.23275862,76.14237614],"name":"A+C+D+E","repeat":0}],"evening45":[{"add":0,"all":0,"base":8871,"cost":0,"counties":[54.5169564,0.0,58.63395863],"name":"none","repeat":0},{"add":3456,"all":26982,"base":8871,"cost":55000,"counties":[79.13935594,0.0,58.63395863],"name":"A","repeat":0},{"add":2458,"all":38842,"base":8871,"cost":35000,"counties":[67.45511542,27.67241379,58.63395863],"name":"C","repeat":0},{"add":1189,"all":35417,"base":8871,"cost":35000,"counties":[54.5169564,51.25,58.63395863],"name":"D","repeat":0},{"add":738,"all":10717,"base":8871,"cost":30000,"counties":[54.5169564,1.89655172,92.01539202],"name":"E","repeat":0},{"add":5914,"all":65824,"base":8871,"cost":90000,"counties":[92.07751496,27.67241379,58.63395863],"name":"A+C","repeat":0},{"add":4645,"all":62399,"base":8871,"cost":90000,"counties":[79.13935594,51.25,58.63395863],"name":"A+D","repeat":0},{"add":4194,"all":37699,"base":8871,"cost":85000,"counties":[79.13935594,1.89655172,92.01539202],"name":"A+E","repeat":0},{"add":3064,"all":56033,"base":8871,"cost":70000,"counties":[67.45511542,53.79310345,58.63395863],"name":"C+D","repeat":583},{"add":3196,"all":49559,"base":8871,"cost":65000,"counties":[67.45511542,29.56896552,92.01539202],"name":"C+E","repeat":0},{"add":1927,"all":46134,"base":8871,"cost":65000,"counties":[54.5169564,53.14655172,92.01539202],"name":"D+E","repeat":0},{"add":6520,"all":83015,"base":8871,"cost":125000,"counties":[92.07751496,53.79310345,58.63395863],"name":"A+C+D","repeat":583},{"add":6652,"all":76541,"base":8871,"cost":120000,"counties":[92.07751496,29.56896552,92.01539202],"name":"A+C+E","repeat":0},{"add":5383,"all":73116,"base":8871,"cost":120000,"counties":[79.13935594,53.14655172,92.01539202],"name":"A+D+E","repeat":0},{"add":3802,"all":66750,"base":8871,"cost":100000,"counties":[67.45511542,55.68965517,92.01539202],"name":"C+D+E","repeat":583},{"add":7258,"all":93732,"base":8871,"cost":155000,"counties":[92.07751496,55.68965517,92.01539202],"name":"A+C+D+E","repeat":583}]};
+const el=id=>document.getElementById(id);
+const set=(id,s)=>el(id).textContent=s;
+const num=x=>x.toLocaleString("en-US");
+const fixed=x=>x.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
+const pct=x=>fixed(x)+"%";
+const usd=x=>"$"+num(x);
+const label=n=>n==="none"?"No addition":n;
+const bounds=(low,high)=>low===high?num(low):num(low)+" to "+num(high);
+const delta=(n,fn)=>n===0?"unchanged":fn(Math.abs(n))+(n>0?" more":" less");
+const fit=slack=>slack<0?usd(-slack)+" over budget":slack===0?"Exactly on budget":usd(slack)+" under budget";
+function setup(first,second) {
+  const rows=current();
+  const lost=[];
+  for(const [id,name] of [["first",first],["second",second]]) {
+    const select=el(id);
+    select.replaceChildren(...rows.map(r=>new Option(label(r.name),r.name)));
+    if(rows.some(r=>r.name===name)) select.value=name;
+    else {select.value="none";lost.push(name)}
+  }
+  set("notice",lost.length?lost.join(" and ")+" unavailable in this window. Affected selections reset to No addition.":"");
+}
+function current(){return data[el("window").value+el("cut").value]}
+function card(id,p,pos) {
+  const box=el(id);
+  function append(parent,tag,value,cls=""){
+    const node=document.createElement(tag);
+    if(value!==null)node.textContent=value;
+    if(cls)node.className=cls;
+    parent.append(node);
+    return node;
+  }
+  box.replaceChildren();
+  append(box,"h3",pos+" · "+label(p.name));
+  append(box,"div",fit(p.slack),p.slack<0?"flag over":"flag");
+  append(box,"strong",num(p.add),"big");
+  append(box,"p","additional households without a vehicle");
+  const facts=append(box,"dl",null);
+  const rows=[
+    ["Committed",usd(p.cost)],
+    ["Site counts added together",num(p.gross)],
+    ["Repeated counts removed",num(p.repeat)],
+    ["Additional per $10,000",p.eff===null?"Undefined":fixed(p.eff)],
+    ["All households added",num(p.all)],
+    ["Final no-vehicle reach",num(p.base+p.add)],
+    ["County floor",pct(p.floor)]
+  ];
+  for(const [key,v] of rows){
+    const row=append(facts,"div",null);
+    append(row,"dt",key);
+    append(row,"dd",v);
+  }
+  append(box,"div","Final no-vehicle coverage","counties-title");
+  const strip=append(box,"div",null,"counties");
+  ["Lake","Porter","LaPorte"].forEach((name,i)=>{
+    const col=append(strip,"span",name);
+    const lane=append(col,"span",null,"lane");
+    lane.setAttribute("aria-hidden","true");
+    append(lane,"i",null).style.width=p.counties[i]+"%";
+    append(col,"strong",pct(p.counties[i]));
+  });
+}
+function render(){
+  const rate=Number(el("rate").value);
+  const m=calculate(current(),el("first").value,el("second").value,Number(el("budget").value),rate);
+  const {a,b,u}=m;
+  set("sites",el("window").value==="day"?"All sites are open. No addition keeps only H1, H2 and H3.":"B and H2 are closed. No addition keeps only H1 and H3.");
+  const eligible=[a,b].filter(p=>p.slack>=0).length;
+  const fitText=["Neither choice fits the budget.","Only the "+(a.slack>=0?"first":"second")+" choice fits the budget.","Both choices fit the budget."][eligible];
+  const more=m.delta===0?"the same number of":num(Math.abs(m.delta))+(m.delta>0?" more":" fewer");
+  const price=m.costDelta===0?"the same amount":delta(m.costDelta,usd);
+  set("summary",fitText+" The second choice adds "+more+" no-vehicle households and costs "+price+" compared with the first.");
+  set("baseline","Existing sites already cover "+num(a.base)+" of 18,435 households without a vehicle under these assumptions. Both alternatives start there.");
+  card("left",a,"First");
+  card("right",b,"Second");
+  const shown=r=>label(r.name)+": "+num(r.gross)+" − "+num(r.repeat)+" = "+num(r.add);
+  let note="Within each plan, remove repeated no-vehicle counts before comparing cost. "+shown(a)+". "+shown(b)+".";
+  if(a.cost&&b.cost){
+    const raw=Math.sign(a.gross*b.cost-b.gross*a.cost),correct=Math.sign(a.add*b.cost-b.add*a.cost);
+    const name=s=>s===0?"a tie":s>0?"the first plan":"the second plan";
+    note+=" Counting repeats gives "+fixed(10000*a.gross/a.cost)+" versus "+fixed(10000*b.gross/b.cost)+" per $10,000. The higher rate goes from "+name(raw)+" to "+name(correct)+".";
+    if(raw===correct) note=note.slice(0,note.indexOf(" The higher rate"))+(raw?" The same plan has the higher rate either way.":" Both comparisons tie.");
+  } else note+=" A plan with zero commitment has no per-dollar rate.";
+  set("within",note);
+  [m.left,m.common,m.right].forEach((n,i)=>{
+    set(["onlyA","both","onlyB"][i],num(n));
+    document.querySelectorAll(".band i")[i].style.width=(u.add?100*n/u.add:0)+"%";
+  });
+  el("pool").className="callout"+(u.slack<0?" over":"");
+  set("pool","Pooling the sites once ("+label(u.name)+") would add "+num(u.add)+" no-vehicle households for "+usd(u.cost)+". "+fit(u.slack)+".");
+  set("equation","Shared reach = "+num(a.add)+" + "+num(b.add)+" − "+num(u.add)+" = "+num(m.common)+". This comparison removes the shared households across plans, including overlap between different sites.");
+  set("participants","Assumed participation at "+rate+"% gives "+num(m.x)+" in the first plan and "+num(m.y)+" in the second. Each count rounds down.");
+  set("shared",bounds(m.low,m.high));
+  set("extra",bounds(m.newLow,m.newHigh));
+  set("explain","At least "+num(m.low)+" must overlap because only "+num(u.add)+" households are in either additional catchment. At most "+num(m.high)+" can overlap, limited by the smaller participating group and the "+num(m.common)+" households in shared reach. Subtract those limits from "+num(m.y)+" to bound the second plan’s unique participants.");
+}
+function example(windowName,cut,budget,a,b,rate){
+  el("window").value=windowName;
+  el("cut").value=cut;
+  el("budget").value=budget;
+  el("rate").value=rate;
+  setup(a,b);
+  render();
+}
+for(let i=0;i<=100;i+=5)el("rate").add(new Option(i+"%",String(i)));
+for(const id of ["window","cut","budget","first","second","rate"]){
+  el(id).addEventListener("change",()=>{
+    if(id==="window"||id==="cut")setup(el("first").value,el("second").value);
+    else set("notice","");
+    render();
+  });
+}
+el("swap").onclick=()=>{setup(el("second").value,el("first").value);render()};
+el("equity").onclick=()=>example("day",30,90000,"A+C","A+E",50);
+el("closure").onclick=()=>example("evening",30,90000,"A+C","C+D",50);
+el("reset").onclick=()=>example("day",30,90000,"B+C","A+C",50);
+el("reset").onclick();
+
+</script></body></html>

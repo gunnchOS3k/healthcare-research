@@ -1,0 +1,13 @@
+# Three independent service replays
+
+Use `python3 -Bm unittest discover -v` here to recreate raw fixtures and output tables in temporary storage, verify exact bytes and exercise edge cases. Use `python3 -B run.py --output /path/to/new/folder` for results and `python3 -B generate.py /path/to/new/fixtures` to regenerate synthetic inputs with Python 3.9+ standard library. The [design](protocol.md) fixes the rules. Each private study’s independent kit consists solely of its challenge.md and inputs/requests.csv. The remaining lesson, answer and memo files are for guided use.
+
+### Data dictionary
+
+Day and ID together form a key within one study. IDs are fictional sequence numbers. The three populations have no shared records. All stage times are minutes except where hours are explicit. Summary tables average daily metrics. Daily files permit paired checks. For every lo and hi use the average of the daily policy-minus-reference differences plus or minus 1.96 times their sample standard deviation divided by the square root of 60. These bounds reflect simulated day variation only.
+
+* OR-02 setting lists release pattern and extra server. Jitter shifts the arrival forward. Reception, processing and review fields hold work durations. lab_log.csv contains first-day starts and finishes, lab_days.csv the daily breakdown. The six wait/work terms use only the longest four jobs each day. The primary contrast compares P95 against batch-none. Local contrast compares P95 against no addition under the same release schedule. This isolated queue cannot establish shared resource effects for A01.
+* OR-03 setting gives threshold (percent), standby notice hours and message lead hours. Absence_draw runs 1–100. Reachable is a binary channel flag. Window_h limits responsive leads. Booking totals in booking_days.csv distinguish unreachable absences from acknowledged releases. Filled counts standby replacements. Compare against zero lead. These data cannot be joined to PE-02 as a G06 cohort.
+* PE-02 setting lists reviewer count, spacing flag and duplicate-entry flag. Deviation shifts scheduled minute, repeat is the original group, and desk, reentry and review give service durations. Journey timestamps in journey_log.csv are for day one. When reentry is skipped, its two clocks equal readiness after any forms. Desk, repeat and room minutes in journey_days.csv are waits. Compare mean waiting and each original group’s daily P95 to clustered duplicate entry at matching reviewer count. Longer_count totals adverse matched changes over all days. No rating or preference was collected.
+
+The simulations give hypotheses for process review. No evidence of access, staffing feasibility, actual quality change or validation is claimed.

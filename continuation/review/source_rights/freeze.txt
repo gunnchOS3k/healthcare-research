@@ -1,0 +1,14 @@
+Fri Jan  1 18:52:49 UTC 2027
+8998e17d81e19d77572086d8a8ed9dcce4837c8685c020db628cad6010f85fe1  protocol.md
+f7a33e863123c7434d6063c60c2523b5cfa3059558fa750f3d0e3eed989dfa81  ../../catalog/inputs.csv
+e050b2abf59b66cef6a10ca45272f14374b44dba63396f9536582b895d50290c  ../../labs/catalog.csv
+41cbf12aba2eb8fd20eda0dc12c13e1b2dd4a52f97fcf08cf814ce1e9a469d40  ../../records/projects.csv
+71f2c9ba7cfec62162b1e31fdd88483a72e3dc0a000d710c7f13dc1a3c5d4bc8  ../../records/learning.csv
+f838c55f640882000ce0958bc5c62f146e4760ffa72ca6b31c646dcc49c22d6b  ../../inputs/handoff/control/projects_120.csv
+f82c34c7dd831f9aa6f5e8cf88bf8cbb5b1eb7eb1f1a41ae1f663282f56e8a67  ../../modules.csv
+93206a1f15da94965e32f1f91ee5870adadf79dbd63af28150bf95a352966810  ../../audit/applied_rebuild.csv
+a3fd55d5dd95196675bca07bec5089e8cc11de6156c3dfe54f00ff6c00e7d1a2  ../../assemble.py
+41a5508e84b39f630d3516a72017a396d324ac7f6482f1165a4e51cf346a2823  ../../../registry/projects.csv
+1e07afbd453286ecc81be766b9d51766c737825090c2e2ad28676e8b87089e87  ../../../registry/sources.csv
+f5cce314ffb90c40a52057ca5b643e14d0d29c4fc2f4ad80ef2d7d83efc03567  ../../../registry/cases.csv
+e2efa65bb347954bae989de5e78528d4cca79eb6e915f4fee3f0a05318555dd5  ../decisions/cases.csv

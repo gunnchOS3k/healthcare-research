@@ -1,0 +1,10 @@
+code,description,VHA,Helsinki,source
+A,Correction destination distinguished from access or copy,1,1,VH and HC
+B,Identity instruction captured for this channel,1,1,VH typed name and HC form authentication
+C,Specific disputed detail,1,1,VH and HC
+D,Record or note title,1,0,VH
+E,Date of record or note,1,0,VH
+F,How to correct the item,0,1,HC
+G,Reason for disputing the information,1,0,VD only in supplemented frame
+H,Typed-name cue,1,0,VH replaces B only in split frame
+I,Electronic sign-in cue,0,1,HC replaces B only in split frame

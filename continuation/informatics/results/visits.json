@@ -1,0 +1,97 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example.org/fhir/Patient/sim-a",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "sim-a",
+        "active": true
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Patient/sim-b",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "sim-b",
+        "active": false
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Encounter/v1",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "v1",
+        "status": "finished",
+        "subject": {
+          "reference": "https://example.org/fhir/Patient/sim-a"
+        },
+        "period": {
+          "start": "2026-05-01T23:50:00-05:00",
+          "end": "2026-05-02T00:10:00-05:00"
+        },
+        "length": {
+          "system": "http://unitsofmeasure.org",
+          "code": "min",
+          "unit": "min",
+          "value": 20
+        },
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Encounter/v2",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "v2",
+        "status": "finished",
+        "subject": {
+          "reference": "https://example.org/fhir/Patient/sim-b"
+        },
+        "period": {
+          "start": "2026-05-02T10:15:00Z",
+          "end": "2026-05-02T10:45:00Z"
+        },
+        "length": {
+          "system": "http://unitsofmeasure.org",
+          "code": "min",
+          "unit": "min",
+          "value": 30
+        },
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/fhir/Encounter/v3",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "v3",
+        "status": "finished",
+        "subject": {
+          "reference": "https://example.org/fhir/Patient/sim-a"
+        },
+        "period": {
+          "start": "2026-05-02T15:00:00+01:00",
+          "end": "2026-05-02T15:01:00+01:00"
+        },
+        "length": {
+          "system": "http://unitsofmeasure.org",
+          "code": "min",
+          "unit": "min",
+          "value": 1
+        },
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        }
+      }
+    }
+  ]
+}

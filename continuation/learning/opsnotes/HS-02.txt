@@ -1,0 +1,5 @@
+Reconstruction details
+
+Select the eligible requests before cutting the list at the weekly limit. Do not reorder using later attendance or replacement information. Use the supplied months, which follow four, four and five weeks per quarter. Only booked switches can produce replacements. A restored daytime slot offsets displacement but earns no evening payment.
+
+Sum attendance across all evening bookings. Daytime losses equal booked switches less actual replacements. Net additional visits equal evening attendance less daytime losses. Subtract variable cost only for attended evening visits and fixed cost for every month. Count months with a strictly negative margin. For the weekly coverage test divide annual fixed costs by 52 times the margin per new attendance and round upward before comparing with capacity.

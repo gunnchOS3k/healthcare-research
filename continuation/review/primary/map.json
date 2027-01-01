@@ -1,0 +1,3771 @@
+{
+ "A01": {
+  "pmid": "42460593",
+  "doi": "10.3233/shti260965",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "A02": {
+  "pmid": "18387699",
+  "doi": "10.1016/j.annemergmed.2007.12.011",
+  "pmc": "PMC7252622",
+  "license_index": "",
+  "status": "not flagged open"
+ },
+ "A03": {
+  "pmid": "38856785",
+  "doi": "10.1007/s10729-024-09678-3",
+  "pmc": "PMC11461778",
+  "license_index": "cc by",
+  "status": "unreadable XML",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11461778/fullTextXML",
+  "utc": "2027-01-01T10:16:35.168289+00:00",
+  "sha256": "ecb1c7cc53859154f2ea5772e1fcc2aafb225e2d9b236e0fef3d8594064cfbf4"
+ },
+ "A04": {
+  "pmid": "43192180",
+  "doi": "10.1097/nna.0000000000001808",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "A05": {
+  "pmid": "38265848",
+  "doi": "10.2196/52524",
+  "pmc": "PMC10851116",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10851116/fullTextXML",
+  "utc": "2027-01-01T10:17:14.207249+00:00",
+  "sha256": "735685a30aec641aa6e02f9235e1abffdb119384fd80b5b2cee7f91a7321a31b",
+  "xml_ids": {
+   "pmcid": "PMC10851116",
+   "pmid": "38265848",
+   "doi": "10.2196/52524"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "",
+    "Introduction",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    2,
+    "",
+    "Overview",
+    3,
+    "b2058f766ef6503aa99e998eceb23d0bfffd1dde225c9e8029ac424a81471a59"
+   ],
+   [
+    3,
+    "",
+    "Conceptual Framework and Hypotheses",
+    5,
+    "6cdc7283757a096864946b0fedbf50bfea284043fcf1662f5a8c6f66de7e39f5"
+   ],
+   [
+    4,
+    "",
+    "Methods",
+    1,
+    "1747ba9892ad0ed8fcf04e0f08ab1fc8870da9119128dbafcd554ad22d5e2579"
+   ],
+   [
+    5,
+    "",
+    "Dependent Variables",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    6,
+    "",
+    "Financial Outcome Variables",
+    1,
+    "5916ceaca6c00449fae944e90ce77cc7e0763f8109351605f1edb64fc35568ef"
+   ],
+   [
+    7,
+    "",
+    "Clinical Outcome Variables",
+    2,
+    "2009f40ee988aff43e9177507893d9a98e2aea10e5baa28d34d13a6199045867"
+   ],
+   [
+    8,
+    "",
+    "Independent Variables",
+    2,
+    "5404116c9b1368512ade531a608286ff35f35ac62771e1162813c40679410dcb"
+   ],
+   [
+    9,
+    "",
+    "Control Variables",
+    2,
+    "e9caa8a6ef9f5552022d8d715d54dba1ca26e5f0ed4c5ae4f2b98a81cbc9d2a9"
+   ],
+   [
+    10,
+    "",
+    "Analysis",
+    2,
+    "74f970aacf5db189c2cf66eb0d896a78c6b0eda2a508e40badf1695a244e0c93"
+   ],
+   [
+    11,
+    "",
+    "Longitudinal Fixed Effects Moderation Analysis Model",
+    3,
+    "ba7dfad94054e79354b8cb492fe0f9d1917baf0e01ae64314f36df8950dcd465"
+   ],
+   [
+    12,
+    "",
+    "Ethical Considerations",
+    1,
+    "188afc9a6922dd447a7b3b072313fc06b6dcedc06546fdc73422d32691426197"
+   ],
+   [
+    13,
+    "",
+    "Results",
+    6,
+    "844b6488117692bee7230d5f576e182023af08139b1031da8978218a54d4be7b"
+   ],
+   [
+    14,
+    "",
+    "EHR: Length of Stay (Operating Margin and Total Margin)",
+    6,
+    "4d8d851ba088d7359cf3c8875889807a8e7cde8fe723c4da5a951af165734af5"
+   ],
+   [
+    15,
+    "",
+    "EHR: Readmission Rate (Operating Margin and Total Margin)",
+    9,
+    "84a8d91300a48e2d9c566e21c661ff8eed6bf0400668cde264eb82a5c1adbadc"
+   ],
+   [
+    16,
+    "",
+    "Discussion",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    17,
+    "",
+    "Overview",
+    7,
+    "56c793ee372c00f10248abe3def4b74ef5a8bf9df77ab144e5b0e969282de7ce"
+   ],
+   [
+    18,
+    "",
+    "Limitations of This Study",
+    2,
+    "41d2d18153d1a4a09297c806f6af228cbfb3dc23d7379c52a3d4e700ab9a7e2f"
+   ],
+   [
+    19,
+    "",
+    "Conclusion",
+    3,
+    "def16a432a71265b4082c6dc4eb3656f017c4774641227babeeb63df94987e4b"
+   ]
+  ]
+ },
+ "A06": {
+  "pmid": "43202030",
+  "doi": "10.2147/jhl.s656141",
+  "pmc": "PMC13876231",
+  "license_index": "cc by-nc",
+  "status": "unreadable XML",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13876231/fullTextXML",
+  "utc": "2027-01-01T10:17:16.410493+00:00",
+  "sha256": "8657537b2daedc5b82ae7afea13d63f49cec8fc06533b7a607640d9797ad556e"
+ },
+ "A07": {
+  "pmid": "42131597",
+  "doi": "10.3389/fmed.2026.1791714",
+  "pmc": "PMC13160740",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13160740/fullTextXML",
+  "utc": "2027-01-01T10:17:54.430254+00:00",
+  "sha256": "98ef74a5da01972cbc66eefdbdd6f32fd07b68026fc91fad45703d86ebbc9fd7",
+  "xml_ids": {
+   "pmcid": "PMC13160740",
+   "pmid": "42131597",
+   "doi": "10.3389/fmed.2026.1791714"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "systematic-review",
+  "sections": [
+   [
+    1,
+    "s1",
+    "Introduction",
+    4,
+    "06455e3bf84eab7add9880a4e70f1d1e911c8e2d842a048f34d3fb8b9d23b605"
+   ],
+   [
+    2,
+    "",
+    "Aim",
+    1,
+    "d5378a8297c7c1d8babf23f2c903e0fb217b264baa4bf0694dcebfff4fa0cc0f"
+   ],
+   [
+    3,
+    "s2",
+    "Materials and methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    4,
+    "",
+    "Study design and methodological approach",
+    2,
+    "d31dcdc835f69729183df478165a969f50750b7f5132690954b045a979e5fca9"
+   ],
+   [
+    5,
+    "",
+    "Ethics approval",
+    1,
+    "baf19b76f3240bf3980e3daea03a5ea03c0e7c682183b4e5554709a42a25f338"
+   ],
+   [
+    6,
+    "",
+    "Search strategy",
+    2,
+    "7316f4d2bfad6fb40940b9e854364595fbd2951f70a42602f91fd63a577fe895"
+   ],
+   [
+    7,
+    "",
+    "Eligibility criteria",
+    1,
+    "a9dba3a348bfa766572210d493b96b39923ef364bd31a88517e5a93f288c0423"
+   ],
+   [
+    8,
+    "",
+    "Study selection",
+    1,
+    "b401d354fbf00ddc728785e8dc67b4b34165bbb982cbc9c2a6299c82d18342ee"
+   ],
+   [
+    9,
+    "",
+    "Quality assessment",
+    1,
+    "79dcffb3093b63541a3f790554a24a9f6aef828a354d2b877b188ad2393e732a"
+   ],
+   [
+    10,
+    "",
+    "Data extraction",
+    1,
+    "bb25b81936f3a0bbf771f43e53145fba6d9e16863f4a8bf1d1a94dc63a237d66"
+   ],
+   [
+    11,
+    "",
+    "Data synthesis",
+    1,
+    "0cfa1c8d6b3a2853d1a69ea8e6b12cec1d8c80faa72a4100bb8186baf03e9815"
+   ],
+   [
+    12,
+    "s3",
+    "Results",
+    1,
+    "e9d767dc216a773afc49d3caf07c95b2d0fded11a516946a8bf764374941b883"
+   ],
+   [
+    13,
+    "",
+    "Characteristics of the included studies",
+    3,
+    "6d2bf3c50f56c7aadb0febb1de1ee3395ab185f450b58a95f2f191f221116b38"
+   ],
+   [
+    14,
+    "",
+    "Methodological quality of included reviews",
+    1,
+    "6af2454d2d9093cae7be21d1c7c6910631597233e9d5c619c19eb6ebe1c48086"
+   ],
+   [
+    15,
+    "",
+    "Synthesis of evidence",
+    1,
+    "348cf4a4b9dd91bae18c26eff3fb012ee50323ed65bb8c6f7560a9e0998af66a"
+   ],
+   [
+    16,
+    "",
+    "Conceptual foundations of NTS",
+    1,
+    "d01de4646b4193e8368f066d2d7cd8e4768fda78a950334f7717f70270b83175"
+   ],
+   [
+    17,
+    "",
+    "Study designs and methodological approaches",
+    3,
+    "9856b48d60e5b014f39f79db33f7558dd33ec3518fb3f6e3831537174e25ce8d"
+   ],
+   [
+    18,
+    "",
+    "Tools for non-technical skills assessment",
+    3,
+    "4b5474278d8f96170275763d8c5d3d4a6dbb4a79ef7c930f7e8ba9f490e8878d"
+   ],
+   [
+    19,
+    "",
+    "Training strategies and educational interventions",
+    2,
+    "36863daf0774d14cfc405e80e228f0fe833b4e295f8f77562e1b23fe8c8c3d46"
+   ],
+   [
+    20,
+    "",
+    "Role-related non-technical skill requirements",
+    1,
+    "01581e3f5a1cf6c49bde3ea0ba4196438e7a7dcb7be9f2434154e5b5e6a1a75d"
+   ],
+   [
+    21,
+    "",
+    "Reported outcome measures and quantitative data",
+    3,
+    "76f52a463b9ab1e141a5a48a2642427c0798f32de1866dd055d309b6c717aa7e"
+   ],
+   [
+    22,
+    "",
+    "Impact of NTS on team performance and patient-related outcomes",
+    1,
+    "ec756bcad728bf50a662c5664508c0be3452f92221c4e150da825ea3b894de77"
+   ],
+   [
+    23,
+    "s4",
+    "Discussion",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    24,
+    "",
+    "Simulation-based education as the dominant training context",
+    1,
+    "2bf69c698251f55d53b6f62b357b2deb128a4a8a01a2c21e4223527bdbe4637d"
+   ],
+   [
+    25,
+    "",
+    "Evidence for team-level performance improvements",
+    2,
+    "fbefd7dff85fb6ab93a157f4d7742c158b0996f8ac7385417b004ba6d3e3193d"
+   ],
+   [
+    26,
+    "",
+    "Assessment instruments and clinical applicability",
+    2,
+    "e25b3f4f612e124382e7906a7d67365a6d1e041a838981958fc222e9ab4c107f"
+   ],
+   [
+    27,
+    "",
+    "Transferability to emergency department practice",
+    1,
+    "d0385e66c6553813e22ee352a59a7c1c433da9d3251a928552ed65c7199bb76b"
+   ],
+   [
+    28,
+    "",
+    "Implementation challenges and barriers",
+    1,
+    "78f18ff3f483ee60958d2314b9202797e048d4b01827d96aa8d46f2b17711b7d"
+   ],
+   [
+    29,
+    "",
+    "Global context and equity considerations",
+    1,
+    "74da203cd89cdb2995ed1ad347c8b8883d494777ee8c083066e446e04ae62746"
+   ],
+   [
+    30,
+    "",
+    "Overall interpretation",
+    1,
+    "e22bac8f93b0bbc3274afd89d04ee034517407f7f1501f1a91133bcf6bebff75"
+   ],
+   [
+    31,
+    "s5",
+    "Strengths and limitations",
+    2,
+    "2d60e74062ddb7ac3312320047e0c19df9d002b3397d692414492d963752a1da"
+   ],
+   [
+    32,
+    "s6",
+    "Implications for emergency clinical practice",
+    2,
+    "5605c5926c4e20dc69a00f26ddfb55d1b121a38bd50cc6e47bee18602bcff1e2"
+   ],
+   [
+    33,
+    "s7",
+    "Recommendations for future research",
+    2,
+    "3677d768c2063c5d059c8c50e3a09349050e61e15c7a2ccce3554dd3874e3cad"
+   ],
+   [
+    34,
+    "s8",
+    "Conclusion",
+    2,
+    "56540a019889d104085c3857cb144ca0abb6c59a5568c093714394c6ed0b805b"
+   ]
+  ]
+ },
+ "B01": {
+  "pmid": "42074830",
+  "doi": "10.3390/jcm15083009",
+  "pmc": "PMC13116219",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13116219/fullTextXML",
+  "utc": "2027-01-01T10:18:35.142049+00:00",
+  "sha256": "8e1342c0d46f21ba983e2807f48feac7562e5a5cb936067f9f9e18ea32ce0376",
+  "xml_ids": {
+   "pmcid": "PMC13116219",
+   "pmid": "42074830",
+   "doi": "10.3390/jcm15083009"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "sec1-jcm-15-03009",
+    "1. Introduction",
+    2,
+    "0521ab704cff6e8a0865134f40fee7feccc6ecea84bf5609020486fee378de16"
+   ],
+   [
+    2,
+    "sec2-jcm-15-03009",
+    "2. Materials and Methods",
+    14,
+    "1de94a2cff8ff976b63f487978df28fb0b88ce2c2bb6c83e4ca8b1665a1ca9b7"
+   ],
+   [
+    3,
+    "sec3-jcm-15-03009",
+    "3. Results",
+    1,
+    "a7fa6725911234ad704b75b7f3383d79636a9f807442625d9a10ba0432bb97b6"
+   ],
+   [
+    4,
+    "sec3dot1-jcm-15-03009",
+    "3.1. Overview of Devices and Technologies",
+    1,
+    "84a63ca0f274fc8d8d0be1631f8f2073d8669d7d1fba2ec81c40e1bb4ef0978f"
+   ],
+   [
+    5,
+    "sec3dot2-jcm-15-03009",
+    "3.2. Clinical Applications and Use Cases",
+    1,
+    "bee70f7815e577ffc3b69504cbd38b4683d7f3886bbf3fc7ba5ff66ce4750e4c"
+   ],
+   [
+    6,
+    "sec3dot3-jcm-15-03009",
+    "3.3. Implementation in the Clinical Workflow",
+    2,
+    "92ca2cbc3f4d433e743dc7dc4249b2149bb283ff2a82054b4a83d3ef49b1f69a"
+   ],
+   [
+    7,
+    "sec3dot4-jcm-15-03009",
+    "3.4. Practical Guidance for Device Selection and Data Quality",
+    2,
+    "9f8f699d0f14f5b3d843aa8bb045c1e88f64c5f8a9ccb5fbe3166cfe934f89af"
+   ],
+   [
+    8,
+    "sec3dot5-jcm-15-03009",
+    "3.5. Data Management, Privacy, and Feedback",
+    1,
+    "9e1949846883a23617c7150597bf897399ef212ec4e2da9d1dce2da2f7e72685"
+   ],
+   [
+    9,
+    "sec3dot6-jcm-15-03009",
+    "3.6. Barriers, Solutions, and Outcomes to Track",
+    1,
+    "58a0be039acd9aef9619acb90d09320612f42955cc122019eb9a2b7b1c173424"
+   ],
+   [
+    10,
+    "sec3dot7-jcm-15-03009",
+    "3.7. Lessons Learned and Future Directions",
+    1,
+    "619a14a5c2b4fb43d3e5090f5a90863d434225b39b4eb7bd14e78fdcd6aa740c"
+   ],
+   [
+    11,
+    "sec4-jcm-15-03009",
+    "4. Discussion",
+    7,
+    "cfead66d7724d8c8cda32d2a9abaa556b5fbf35e5fe63cefff282dad86b0edb3"
+   ],
+   [
+    12,
+    "sec5-jcm-15-03009",
+    "5. Conclusions",
+    1,
+    "6cfaccaec08f2526a2473d380769c95eaf4eb60f5deed7bc13df4d4420ce2c19"
+   ],
+   [
+    13,
+    "sec13",
+    "Clinical Significance",
+    1,
+    "bc7b47688db37da07a699fc732a859f19d75c083abe0da386b2e5a27cae0576f"
+   ],
+   [
+    14,
+    "ack1",
+    "Acknowledgments",
+    1,
+    "b6c10f0e280eedcf15f1e7b5590c0ef9311b7b5127d19e4d859cb221e28d4103"
+   ],
+   [
+    15,
+    "glossary1",
+    "Abbreviations",
+    1,
+    "b7af9205c6e7f2cd79bd652b1e5ca1ba657881fe3282b689c81466ab19d79081"
+   ],
+   [
+    16,
+    "app1-jcm-15-03009",
+    "Supplementary Materials",
+    1,
+    "99b373c09f96982e53a7b3c596e599cac4c53933cf55f0b2840da0383910ea72"
+   ],
+   [
+    17,
+    "app2-jcm-15-03009",
+    "Appendix A",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    18,
+    "notes1",
+    "Author Contributions",
+    1,
+    "25c9fb642fa72005323d9423c96e135911c83f5300a198c28ff627c82b96e547"
+   ],
+   [
+    19,
+    "notes2",
+    "Institutional Review Board Statement",
+    1,
+    "8459e06ab288b7a5ce5aad0d65302ea4630562776e5251a17309fb70a2bdf75c"
+   ],
+   [
+    20,
+    "notes3",
+    "Informed Consent Statement",
+    1,
+    "eb6b71c509ea4d4cb45ba7e80caabee77b47d262c5fc1f3e897ddf3b3154796f"
+   ],
+   [
+    21,
+    "notes4",
+    "Data Availability Statement",
+    1,
+    "3c40d54a29f7bbf02c55c75beafc4c33d18a568b6e337b13a8870c1087272835"
+   ],
+   [
+    22,
+    "notes5",
+    "Conflicts of Interest",
+    1,
+    "d844552709650c02c406fe2e7d85f119e5f568f5b961c18fbe8c40b221d29086"
+   ],
+   [
+    23,
+    "funding-statement1",
+    "Funding Statement",
+    1,
+    "1cd68a91ab9ded6c245656872d678c6f107f0e3fb9fb10ec2113e74127ff6e08"
+   ],
+   [
+    24,
+    "fn-group1",
+    "Footnotes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    25,
+    "ref-list1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    26,
+    "ref-list1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    27,
+    "_ad93_",
+    "Associated Data",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    28,
+    "_adsm93_",
+    "Supplementary Materials",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    29,
+    "_adda93_",
+    "Data Availability Statement",
+    1,
+    "3c40d54a29f7bbf02c55c75beafc4c33d18a568b6e337b13a8870c1087272835"
+   ]
+  ]
+ },
+ "B02": {
+  "pmid": "43016812",
+  "doi": "10.3389/fdgth.2026.1943167",
+  "pmc": "PMC13752112",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13752112/fullTextXML",
+  "utc": "2027-01-01T10:18:54.165321+00:00",
+  "sha256": "6f63f26608d87099a6fa721564a5609a32612cf4e5eb7ef8dd96cdbb504a4857",
+  "xml_ids": {
+   "pmcid": "PMC13752112",
+   "pmid": "43016812",
+   "doi": "10.3389/fdgth.2026.1943167"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "s1",
+    "Introduction",
+    4,
+    "d4ec88297e5b74cfe3bd6dadede9a73917508dac044ad0eaa21ef9b1014ec5b9"
+   ],
+   [
+    2,
+    "s2",
+    "Methodology",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    3,
+    "s2a",
+    "Study design",
+    1,
+    "18fbccdd62a14aba7c2128f6a10c9dd1bdd28ee7c9b7599aada06407daa5c342"
+   ],
+   [
+    4,
+    "s2b",
+    "Derivation of architectural requirements",
+    11,
+    "bd82ec47436e8845c14f18a51b7dbb8c026e0eb486450b24acaa9da4a3bb36ea"
+   ],
+   [
+    5,
+    "s2c",
+    "Architectural principles for sustainable research infrastructures",
+    3,
+    "32ee795fe17354806e104ad89918725bcc671de6259ce9ca6c10513cd3048201"
+   ],
+   [
+    6,
+    "s2d",
+    "openEHR archetypes and templates",
+    1,
+    "f4e7cb517f52824e5533756ed608f53d4177e1eff399cf1969963847f961ceab"
+   ],
+   [
+    7,
+    "s3",
+    "Results",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    8,
+    "s3a",
+    "Reference architecture",
+    5,
+    "182520b5403c6f123a6a9387ba97cc154b279c0415956f7bf1db896fbdcdca4b"
+   ],
+   [
+    9,
+    "s3b",
+    "Proposed architecture instantiation",
+    5,
+    "47b8c1bf8c094de616b959e4e6afa67c8a2d02ca74d47892c09887b7d61c2b30"
+   ],
+   [
+    10,
+    "s3c",
+    "System architecture and deployment",
+    14,
+    "20e8b96b243fdc6da5557f673d1dc614f6f119bcdb2dd64f0054bb2c16f54701"
+   ],
+   [
+    11,
+    "s4",
+    "Discussion",
+    1,
+    "a1041df9217c049eaa5677d3be38473c8294ef3aa7b2b1c348b530cca75948b5"
+   ],
+   [
+    12,
+    "s4a",
+    "Architectural decisions",
+    2,
+    "290c4901bec1bcea638b20ed6ae5e4e1cf8cbd9122936981014feaa7b27a2173"
+   ],
+   [
+    13,
+    "s4b",
+    "Archetype governance and knowledge reuse",
+    4,
+    "e8d4293fdbf077aa1b4b5987e6fc1b9745b00fd68e687796060ddb9a9a634d37"
+   ],
+   [
+    14,
+    "s4c",
+    "Team and operating effort",
+    1,
+    "5b9e22e832c7b9fb068780edb0b65f1d8204b4d9ac3eaac85e12c30b9b417d4c"
+   ],
+   [
+    15,
+    "s4d",
+    "Comparison to related work",
+    2,
+    "70a2f40bb92e08132c0e5b02a4529d34df400690c84dc2a78831049ba6355009"
+   ],
+   [
+    16,
+    "s4e",
+    "Alignment with the European health data space",
+    1,
+    "06d5e408161ff0d47d3f172b9a66723e943f53503ee1c43c9ed02b4e21f5ba20"
+   ],
+   [
+    17,
+    "s4f",
+    "Outlook",
+    1,
+    "15045db08adf99f0989c06ce25fe3691b657c27b552b080dbf6e619a9d6fd6a6"
+   ],
+   [
+    18,
+    "s5",
+    "Conclusion",
+    1,
+    "1f02b99bdcafbec55591ec91a7e47855101aa9d70919c3a3767edd39ab9e1ef1"
+   ]
+  ]
+ },
+ "B03": {
+  "pmid": "41915671",
+  "doi": "10.2196/81123",
+  "pmc": "PMC13037767",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13037767/fullTextXML",
+  "utc": "2027-01-01T10:19:10.100412+00:00",
+  "sha256": "18c5924e0e72da6b8bae5cc740b80fef8c8d811c9d4cb58fe0ac5668fa25bfec",
+  "xml_ids": {
+   "pmcid": "PMC13037767",
+   "pmid": "41915671",
+   "doi": "10.2196/81123"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "s1",
+    "Introduction",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    2,
+    "s1-1",
+    "Wearable Fitness Trackers in Health Research",
+    1,
+    "1953589d643d0c0cf380b15d8d9ef33ac48558244d8d361a4b7393e9c8979262"
+   ],
+   [
+    3,
+    "s1-2",
+    "Research in Urban Slum Communities",
+    3,
+    "901077fd06eb1f9bf9dfae9d44b8ac13dd3453f82bf4b0ff92ab3b3a62afa343"
+   ],
+   [
+    4,
+    "s1-3",
+    "Missing Data",
+    4,
+    "81eac71e220cc33ae3886998c57013aeca5789bfaa6087c4969f500fa800af5a"
+   ],
+   [
+    5,
+    "s1-4",
+    "Analytical Methods for Determining the Mechanism of Missingness",
+    1,
+    "8940c8012233b232ea04292f5ec35df8d44114beeb1f11c25d30388e86274e48"
+   ],
+   [
+    6,
+    "s1-5",
+    "Wearable Fitness Trackers in Sleep Research",
+    2,
+    "cfba206d31f2f722d4946f1cf77e6524284f4c6f19471f125a96afc3d28c13c2"
+   ],
+   [
+    7,
+    "s1-6",
+    "Wearable Sleep Data Missingness",
+    1,
+    "c5fe75afd4aece8ceb166604dd3d78ba716cd27dad1e2acb942b6a4b3517d57f"
+   ],
+   [
+    8,
+    "s1-7",
+    "Study Purpose",
+    2,
+    "f14a9d3cac2228e5f00acbacee5e9eddf18e3b0208fee47caff03a8733817b09"
+   ],
+   [
+    9,
+    "s2",
+    "Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    10,
+    "s2-1",
+    "The TOPOWA Project",
+    2,
+    "f1e5c4a8ae2cc394b01ec0787d2cfe02f61cf7d4072edabfd1266caa9db507a1"
+   ],
+   [
+    11,
+    "s2-2",
+    "Ethical Considerations",
+    2,
+    "5fc8eab1f12627d998beade07ae5fe8f2fea346253b46a50006e56eff2502f9b"
+   ],
+   [
+    12,
+    "s2-3",
+    "Data Collection and Processing",
+    3,
+    "ef8bc6b8caba67d3522b0b0be40d4d1cc22bb7c2a7d22ce78090a8c82cfd15cc"
+   ],
+   [
+    13,
+    "s2-4",
+    "Statistical Analysis",
+    4,
+    "a9925fb026c0075a06ea156c423243fbc929ab7b61103981475d9b0f4e8fa980"
+   ],
+   [
+    14,
+    "s2-5",
+    "Random Forest Classification Model",
+    2,
+    "b3b36c0184e9056aebcbab7028ad5225bd5b09e5e22e13b2c534b45183e924ed"
+   ],
+   [
+    15,
+    "s2-6",
+    "GEE Model With Logit Link Function",
+    3,
+    "1cadd12da7c2053ced812983b0a6cfab2a880636dbc599d03cfd9769bdc906d1"
+   ],
+   [
+    16,
+    "s3",
+    "Results",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    17,
+    "s3-1",
+    "Participant Characteristics",
+    1,
+    "d9f672dd9037b3dfe909a970b6259ba6e13c6d4a61759340f05d14b6cae25b6a"
+   ],
+   [
+    18,
+    "s3-2",
+    "Missing Data in the TOPOWA Baseline Sleep Data",
+    2,
+    "409d0ed18b9b65a9b79f130ec918a8997fdcf89fdf894e65c361ff80c4c40e3c"
+   ],
+   [
+    19,
+    "s3-3",
+    "Data Exploration",
+    2,
+    "284b2cbb628d2379aad76548b04895b81fcb7de925192812620a26bdf5688ef9"
+   ],
+   [
+    20,
+    "s3-4",
+    "Missingness Patterns",
+    1,
+    "69204898a63a212b80f86a9336d874943e24df3c37e9708e72cd84675521d7d5"
+   ],
+   [
+    21,
+    "s3-5",
+    "The Little Test",
+    1,
+    "7f25b327215b13f72e5c87cee97e33d8cd64231a185538e06cecb33c3a5dc9e8"
+   ],
+   [
+    22,
+    "s3-6",
+    "Random Forest Classification Model",
+    1,
+    "c0615833db5cdff498eb9039db42222e51249d804cce4162e33ffb7b2c6da285"
+   ],
+   [
+    23,
+    "s3-7",
+    "GEE Model With Logit Link Function",
+    1,
+    "cfae09188361302177890ec07b27a85d65e2dbec678ce8b5771b723781e38cbd"
+   ],
+   [
+    24,
+    "s3-8",
+    "Comparing the Results of the 2 Classification Models",
+    1,
+    "d97acf3533a12fc2a1968980fd279fd001c5ed70dfb1a2c2358375a760b4abf2"
+   ],
+   [
+    25,
+    "s4",
+    "Discussion",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    26,
+    "s4-1",
+    "Principal Results",
+    2,
+    "1a47a0fa238ea2bcca1de173f639eb6b077480fded529f7b3be2fcde1b427b44"
+   ],
+   [
+    27,
+    "s4-2",
+    "Possible Explanations for Missing Data",
+    4,
+    "f21e694c571fe7ff73ba09683f853cec59537b250d8e8017ad93e780c468f964"
+   ],
+   [
+    28,
+    "s4-3",
+    "Limitations",
+    3,
+    "e5ec3d788dcce1a316f16faa8efbbb824a8346a7e9aec74d829aeae125703eb6"
+   ],
+   [
+    29,
+    "s4-4",
+    "Conclusion",
+    1,
+    "4ad4dae4eec33a6a39142d6a89afaae2e41058df7b991fddbcb002f31976ef7f"
+   ]
+  ]
+ },
+ "B04": {
+  "pmid": "42906928",
+  "doi": "10.1071/ah26110",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "B05": {
+  "pmid": "42987178",
+  "doi": "10.1097/mlr.0000000000002393",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "C01": {
+  "pmid": "41492532",
+  "doi": "10.1016/j.mex.2025.103609",
+  "pmc": "PMC12765117",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12765117/fullTextXML",
+  "utc": "2027-01-01T10:19:12.130343+00:00",
+  "sha256": "af2dba1466716532e1c536675d102cac0314569dda280d049562d8ccb7232368",
+  "xml_ids": {
+   "pmcid": "PMC12765117",
+   "pmid": "41492532",
+   "doi": "10.1016/j.mex.2025.103609"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "sec0001",
+    "Specifications table",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    2,
+    "sec0002",
+    "Background",
+    2,
+    "c5c073d2c789119b23644382c5c2556392bdc570c045f5f8832662303dfa3381"
+   ],
+   [
+    3,
+    "sec0003",
+    "Method details",
+    2,
+    "a6ef43ae0b53d9d55c85deb9709ad17336f95df664c00907501a83fb500b7837"
+   ],
+   [
+    4,
+    "sec0004",
+    "System architecture",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    5,
+    "sec0005",
+    "Hardware components",
+    3,
+    "ebaea228d48539e5f7fabd1d6bda699a4e7141cb947027b56a14780789d2d3c7"
+   ],
+   [
+    6,
+    "sec0006",
+    "Camera configuration",
+    1,
+    "3d0471227ebf54bcec86ae3acff425145a232550d40a3dde08eb96ccb3bea76c"
+   ],
+   [
+    7,
+    "sec0007",
+    "Camera specifications",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    8,
+    "sec0008",
+    "Marker configuration",
+    3,
+    "bd1b85783c8e7901379ddf3e6e0e895163e1afe5767cad1ecc882be97fc93f0f"
+   ],
+   [
+    9,
+    "sec0009",
+    "Marker configuration",
+    3,
+    "943b5881964082d8655c51a0a3bcfb40e0e441ac2eb72e34c825f22ee2aa78f3"
+   ],
+   [
+    10,
+    "sec0010",
+    "Experimental setup and parameter optimization",
+    4,
+    "d40cd20a44799b729e702453d88925212973c6b2b16b8b78ad8e152286d9e641"
+   ],
+   [
+    11,
+    "sec0011",
+    "Touch sensor integration",
+    3,
+    "7d6150c2c16915b7776de34e300cd092302e18beb183103e92e4422340c31783"
+   ],
+   [
+    12,
+    "sec0012",
+    "HAND movement tracking",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    13,
+    "sec0013",
+    "Computer vision algorithms",
+    1,
+    "3ae9192daad9a6b24602ecea7b418a4b768aefe70b3f8262ca33ec6e01fedcb8"
+   ],
+   [
+    14,
+    "sec0014",
+    "Marker detection and tracking",
+    1,
+    "91dda48dd6dbf1f44caa1ff39f3f15bd20e1048044b9d8a3f94f2b0114ea36dd"
+   ],
+   [
+    15,
+    "sec0015",
+    "Data and capacitive sensor inputs",
+    1,
+    "bfa6bd0cef8238517e69bb5abf09623bf2da29451ddab5c0fee982854d38b229"
+   ],
+   [
+    16,
+    "sec0016",
+    "Data processing and analysis",
+    1,
+    "b007d9e3c60524e4535ef6545391d56e07ab991efba17e7fbf53b0f60ce78951"
+   ],
+   [
+    17,
+    "sec0017",
+    "Hand tracking system",
+    1,
+    "6cfd12075b9d28911332793eb9a38d08a982eb978c6eca3c48201be5a163200f"
+   ],
+   [
+    18,
+    "sec0018",
+    "Device testing and detection accuracy",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    19,
+    "sec0019",
+    "Detection accuracy of the capacitive touch sensor",
+    3,
+    "7dc3afe09605363b249816417f099cd7eb32500e53b5436a2f915e3284c61202"
+   ],
+   [
+    20,
+    "sec0020",
+    "Translation accuracy",
+    4,
+    "effac23ffc07700ca5e46857e2f117dca35fe078015007008cacdafb0439288e"
+   ],
+   [
+    21,
+    "sec0021",
+    "Wrist orientation accuracy",
+    10,
+    "dff1b1fad5abd52199ae0a08896e0d60ae260359e4ee9770f0c05e18824762c1"
+   ],
+   [
+    22,
+    "sec0022",
+    "Applications",
+    5,
+    "df4fc0729e133ca09974c06cb8f23c7040ed06e9d81a5b6f331e1a190966a3b1"
+   ],
+   [
+    23,
+    "sec0023",
+    "Limitations",
+    2,
+    "f75df349ed238f0347f404c97a4930344361d17e100600f4dc192b1e4bba3773"
+   ],
+   [
+    24,
+    "sec0024",
+    "Future scope",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    25,
+    "sec0025",
+    "Proposed improvements",
+    1,
+    "dc227b049a2812c4a07aa6843b42c0430d8762b5a0de892cd13bc79f73059d45"
+   ],
+   [
+    26,
+    "sec0026",
+    "Potential for expanded functionality",
+    1,
+    "f7cfa9205dff0246cced99022ecb4735b3869c4282807d19e9be14444e9c1f67"
+   ],
+   [
+    27,
+    "sec0027",
+    "Conclusion",
+    3,
+    "26e46e6c975e8ad7f0bbc82b80f4a20f8b730a7fcc0ae932036c40949423a784"
+   ],
+   [
+    28,
+    "sec0028",
+    "Related research article",
+    1,
+    "f8af66eea4205c5c03bdac0f8740ad1f0a910c4eb8303ed70c77d85b34c7b2d6"
+   ],
+   [
+    29,
+    "sec0029",
+    "For a published article",
+    1,
+    "f8af66eea4205c5c03bdac0f8740ad1f0a910c4eb8303ed70c77d85b34c7b2d6"
+   ],
+   [
+    30,
+    "sec0030",
+    "Ethical approval",
+    1,
+    "0b88714e61aff38ffb5c3650c67c9827a9404459cd2d3616bf7364b7492d4fbe"
+   ],
+   [
+    31,
+    "sec0031",
+    "Funding",
+    1,
+    "9ec5f08c59f88b53eb3c8bee2ac92575225245b4081e6db4c55c94293ab23083"
+   ],
+   [
+    32,
+    "sec0032",
+    "CRediT authorship contribution statement",
+    1,
+    "f0ae32de41146bb1ed7218784bcaee6a1250baf83a36a567b02b11de0749cc7e"
+   ],
+   [
+    33,
+    "coi0001",
+    "Declaration of competing interest",
+    1,
+    "3f223d9cf407986517454dc4e630aabeb610adfcac7cc6ef0233fd4ee3343685"
+   ],
+   [
+    34,
+    "ack0001",
+    "Acknowledgments",
+    1,
+    "d5d1bfa694132f69291f3bb46f3823c76fb417f0d636636862b7eee664e8bb13"
+   ],
+   [
+    35,
+    "fn-group1",
+    "Footnotes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    36,
+    "refdata001",
+    "Data availability",
+    1,
+    "4e26930ecc6d16aaf2ed58f6f95f4b36f352846a71922413c25f42d71219e41a"
+   ],
+   [
+    37,
+    "cebibl1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    38,
+    "cebibl1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    39,
+    "_ad93_",
+    "Associated Data",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    40,
+    "_adda93_",
+    "Data Availability Statement",
+    1,
+    "4e26930ecc6d16aaf2ed58f6f95f4b36f352846a71922413c25f42d71219e41a"
+   ]
+  ]
+ },
+ "C02": {
+  "pmid": "42829400",
+  "doi": "10.1007/s00702-026-03302-0",
+  "pmc": "PMC13893848",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13893848/fullTextXML",
+  "utc": "2027-01-01T10:19:32.233824+00:00",
+  "sha256": "bb30d9b7cd62471427e323192d4b2145518303e33832016e67a371ce2280e3c2",
+  "xml_ids": {
+   "pmcid": "PMC13893848",
+   "pmid": "42829400",
+   "doi": "10.1007/s00702-026-03302-0"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "Sec1",
+    "Introduction",
+    5,
+    "41eab53517e1569885b50db08731655aed365b98ab01cbff53da2cf082e3bfb1"
+   ],
+   [
+    2,
+    "Sec2",
+    "Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    3,
+    "Sec3",
+    "Study population",
+    2,
+    "5a57bdd3f8c5620380036f405525285270894d149be4fe5b1f55946d03e35db1"
+   ],
+   [
+    4,
+    "Sec4",
+    "Quantitative gait assessment",
+    1,
+    "b29691c8cfd9720a76e7c2fef33124a0f4b22ca03d58f681d5b55fe967b95aa4"
+   ],
+   [
+    5,
+    "Sec5",
+    "Quantitative tremor assessment",
+    1,
+    "0edfb7989244b924e655de9b309ce295632b39865652f3d10da1379bee027523"
+   ],
+   [
+    6,
+    "Sec6",
+    "Upper limb kinematic assessment",
+    1,
+    "3d2081528d9e4d302b1fc8ec3a4f535b49b2a478106ea10b56a3cc431382020e"
+   ],
+   [
+    7,
+    "Sec7",
+    "Statistical analysis",
+    4,
+    "b58c1bbac2a4cd915bc37814d069c02d7bdbb90e6496387c0aa2662f928783f6"
+   ],
+   [
+    8,
+    "Sec8",
+    "Results",
+    9,
+    "f8e1041ce44236a96bfd9099935960bf4e7402b3e7c5dd3d0d22fe570ec5d4ff"
+   ],
+   [
+    9,
+    "Sec9",
+    "Discussion",
+    9,
+    "a3cf83096d105bc71beac498435002432882f74bb718306c8d720aa3bf7b6db5"
+   ],
+   [
+    10,
+    "Sec10",
+    "Supplementary Information",
+    1,
+    "a9253209ec730a7ed9e3695ab6ddd5966df5412beb919731c3e6f552c0b2a605"
+   ],
+   [
+    11,
+    "ack1",
+    "Acknowledgements",
+    1,
+    "5b011967f548e56834a6fc15cbcfcb4538f31b1f0e52f9e8773420baff77cf20"
+   ],
+   [
+    12,
+    "notes1",
+    "Author contributions",
+    1,
+    "5982629d8254b1c2e1e64c1aa06d4f192a61dba238f533cbed62caec4bb08e16"
+   ],
+   [
+    13,
+    "notes2",
+    "Funding",
+    1,
+    "2100435e0ec9c71fec79b998286e1af674db77a507b34c9e10e33a7bba73f429"
+   ],
+   [
+    14,
+    "notes3",
+    "Data availability",
+    1,
+    "777b3e58d7ed5a02f28d4adeb19d5431842ec83189a9aa348420ef6df7f44658"
+   ],
+   [
+    15,
+    "notes4",
+    "Declarations",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    16,
+    "FPar5",
+    "Conflict of interest",
+    1,
+    "6d0aa2e36d42a2bc62930d0892493d3c57f015637072bd8cf53409ef88245362"
+   ],
+   [
+    17,
+    "FPar12",
+    "Ethical approval",
+    1,
+    "5d16b26b6710d8a1a45a148152c442b2077b1f8f4fa764848f90210ce4b7068f"
+   ],
+   [
+    18,
+    "notes5",
+    "Supplementary Information",
+    1,
+    "e1aae66f423a2f3d8d3e363f08fb963cce387ad57a8c308eea8fc4a491d3099e"
+   ],
+   [
+    19,
+    "fn-group1",
+    "Footnotes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    20,
+    "Bib1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    21,
+    "Bib1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    22,
+    "_ad93_",
+    "Associated Data",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    23,
+    "_adsm93_",
+    "Supplementary Materials",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    24,
+    "_adda93_",
+    "Data Availability Statement",
+    1,
+    "777b3e58d7ed5a02f28d4adeb19d5431842ec83189a9aa348420ef6df7f44658"
+   ]
+  ]
+ },
+ "C03": {
+  "pmid": "36264782",
+  "doi": "10.1371/journal.pone.0274142",
+  "pmc": "PMC9584451",
+  "license_index": "cc by",
+  "status": "fetch failed 28",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9584451/fullTextXML",
+  "utc": "2027-01-01T10:19:33.723833+00:00"
+ },
+ "C04": {
+  "pmid": "43233514",
+  "doi": "10.1088/1741-2552/aed2e0",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "C05": {
+  "pmid": "42978333",
+  "doi": "10.1177/10519815261493101",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "D01": {
+  "pmid": "34125071",
+  "doi": "10.2196/26242",
+  "pmc": "PMC8240798",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8240798/fullTextXML",
+  "utc": "2027-01-01T10:20:15.218191+00:00",
+  "sha256": "4fa2a993d98510835fbef8a9d4caf7c432d0996616c50212036cbdd3c0c33024",
+  "xml_ids": {
+   "pmcid": "PMC8240798",
+   "pmid": "34125071",
+   "doi": "10.2196/26242"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "sec6",
+    "Introduction",
+    2,
+    "985e0dedc1c1ccf0637052c0e44ca14abe79c238ba0d950414ac4e34d740f6a4"
+   ],
+   [
+    2,
+    "sec7",
+    "Methods",
+    3,
+    "54263bcf98af9b6ab23d10266b4d0d34dba3c1d6623b3f5cf5f1b7fa5f190eef"
+   ],
+   [
+    3,
+    "sec8",
+    "Results",
+    3,
+    "ce09887614bc177ded2f594f54f8504196c224a2b5a92b77f864bbb6a00c53c8"
+   ],
+   [
+    4,
+    "sec9",
+    "Discussion",
+    3,
+    "59753db756b9ad75613f40c24dc2f749c2c85f4b59cee639e5348bf52eee9f58"
+   ],
+   [
+    5,
+    "ack1",
+    "Acknowledgments",
+    1,
+    "c8f173b4703fcd4d6dbdc0e9afdcd58732a9a42c6efdc087a55d177b2c10ba25"
+   ],
+   [
+    6,
+    "glossary1",
+    "Abbreviations",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    7,
+    "fn-group1",
+    "Footnotes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    8,
+    "ref-list1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    9,
+    "ref-list1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ]
+  ]
+ },
+ "D02": {
+  "pmid": "41048154",
+  "doi": "10.1080/08959420.2025.2568439",
+  "pmc": "PMC13386445",
+  "license_index": "",
+  "status": "not flagged open"
+ },
+ "D03": {
+  "pmid": "39584574",
+  "doi": "10.2196/60079",
+  "pmc": "PMC11612577",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11612577/fullTextXML",
+  "utc": "2027-01-01T10:20:27.611501+00:00",
+  "sha256": "2b94551869ccbe34f54ee36879b10a47d05043926c41ed486b1deebb4de3b992",
+  "xml_ids": {
+   "pmcid": "PMC11612577",
+   "pmid": "39584574",
+   "doi": "10.2196/60079"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "s1",
+    "Introduction",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    2,
+    "s1-1",
+    "Background",
+    16,
+    "c85ef8ebff9640ea3b8a2a25c34fa994f6a6c1d416b53dc57427e45be05d7392"
+   ],
+   [
+    3,
+    "s1-2",
+    "Aim",
+    1,
+    "a5c1ac186d22ae60a1badb2ce7915b8c985842dce2e4c855b6de50b1f0d969c9"
+   ],
+   [
+    4,
+    "s2",
+    "Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    5,
+    "s2-1",
+    "Search Criteria",
+    2,
+    "e42b84e64db9c6bffbedc50c9b21cc53713a9bc903e2188b9f67887a26da0fde"
+   ],
+   [
+    6,
+    "s2-2",
+    "Inclusion and Exclusion Criteria",
+    1,
+    "e7d572023e89d8e30578af936d0a490f3333828443c88ca3bcb78bd373b9e16a"
+   ],
+   [
+    7,
+    "s2-3",
+    "Development of a Data Extraction Tool",
+    3,
+    "aa33992c4a04d47ca3d716d3bd7855342a417f66cb983bf6a13090e5b954ae70"
+   ],
+   [
+    8,
+    "s2-4",
+    "Data Extraction",
+    1,
+    "56d8af4b5d3990218676d3c7e2c262dd41137e396b2f2138461ebd8505f315e6"
+   ],
+   [
+    9,
+    "s2-5",
+    "Ethical Considerations",
+    1,
+    "7d8161322b592a6732f39f2f247f0454934210e525b7c44b78d96229f4d5f505"
+   ],
+   [
+    10,
+    "s3",
+    "Results",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    11,
+    "s3-1",
+    "Overview",
+    1,
+    "8cb46cae7802afa8e8e73fe1693ac9289a498bf709aab6c01916de7d1ed0cb61"
+   ],
+   [
+    12,
+    "s3-2",
+    "Developers of Navigation Tools",
+    1,
+    "56c67c2f3e21de318ca869d39dd76c6f17ad6a013191df23a079e008affced25"
+   ],
+   [
+    13,
+    "s3-3",
+    "Costs",
+    1,
+    "195af476b320ed67e4051737e5f06a8f5ea245cb3570fee28f0af3cdcec17faf"
+   ],
+   [
+    14,
+    "s3-4",
+    "Target Audience",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    15,
+    "s3-4-1",
+    "Health Care Service Planners",
+    1,
+    "22e7ee4feae6733c86223ea7bd24683e6249f40d057dd457e2322637cc029dde"
+   ],
+   [
+    16,
+    "s3-4-2",
+    "Health Care Professionals",
+    1,
+    "2fb6f324c56fb6e752ad9bb537bcb48c2419ba8f62b693c07b8d454ce2853ee9"
+   ],
+   [
+    17,
+    "s3-4-3",
+    "Health Consumers",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    18,
+    "s3-4-3-1",
+    "Overview",
+    1,
+    "9b4ba08d9de15378fa1c397c189bbf9f403c5b9a7bfca267433830bedfb4b96e"
+   ],
+   [
+    19,
+    "s3-4-3-2",
+    "Caregivers",
+    1,
+    "991683a2cbb54fef5db088401157231a2a5f186b7c613f1aa5b9f75f9520f8ad"
+   ],
+   [
+    20,
+    "s3-4-3-3",
+    "Scope",
+    1,
+    "65eff300449744d50415b7c32f0649e5654973971dce69780a47fdde47464bd4"
+   ],
+   [
+    21,
+    "s3-5",
+    "Navigation Tool Modules",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    22,
+    "s3-5-1",
+    "Overview",
+    1,
+    "1b65d3b4e3a1ee4112fb1388cfddf1d8b36733879bf5342c60235aa53465ea65"
+   ],
+   [
+    23,
+    "s3-5-2",
+    "Composite",
+    1,
+    "461eec140dce36cd1ede69e65fbd45d7a3403635a496af1852771f59a417ce8a"
+   ],
+   [
+    24,
+    "s3-5-3",
+    "Service Directory",
+    1,
+    "4c5fdb209c32a758c6afe6919ac0e96a897a901545944d2e675813d7e4f6637d"
+   ],
+   [
+    25,
+    "s3-5-4",
+    "Geolocation",
+    1,
+    "42203d25961336141c40eb216b6130075cd84db4d0504a1d178acf44103869de"
+   ],
+   [
+    26,
+    "s3-5-5",
+    "Care Pathways",
+    1,
+    "3d821b7acf0c5981474b8382dfb22e5ec595d13a4e61e86166e4e6db4b212fed"
+   ],
+   [
+    27,
+    "s3-5-6",
+    "Referral",
+    1,
+    "c1b7e453e61ded9fe52289ded0c66b3a9f1c8bd8e66a818f422ab7d662fab929"
+   ],
+   [
+    28,
+    "s3-5-7",
+    "Diagnostic Screening",
+    4,
+    "9f59a11d50dcc3323a12d5c1afff2059718f40e3b3a81c1bf4c68cd72460dc55"
+   ],
+   [
+    29,
+    "s3-5-8",
+    "Other Characteristics: Estimated Wait Times and Accepting New Referrals",
+    1,
+    "eb4e8374395847d7171c2513b78dcdf12a8c9c4f67772cf576ce38d04fccc0ba"
+   ],
+   [
+    30,
+    "s3-5-9",
+    "Access to Care",
+    3,
+    "14f94464febe72a7ec2702b4a8683c37e51c5c7bfe2199adbd17363c9baeaff1"
+   ],
+   [
+    31,
+    "s3-5-10",
+    "Accuracy",
+    1,
+    "c3e6b0cb449233971e86e6dce62d56bb2dab601dd2bac201f6fadea3747cfbc1"
+   ],
+   [
+    32,
+    "s3-5-11",
+    "Interactivity",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    33,
+    "s3-5-11-1",
+    "Search Functions",
+    1,
+    "040e0d73321aa3db9d95e04a1e1ed251f1ecf54c2d389651233a9e95a8e285fc"
+   ],
+   [
+    34,
+    "s3-5-11-2",
+    "Feedback",
+    1,
+    "f4d929b13cd416aeaf9f55164ea8598fe80e1c865ce8261b3fc1de7ca9f0d14e"
+   ],
+   [
+    35,
+    "s3-6",
+    "Glossary",
+    1,
+    "859a1ba8f0f190d2de36103d718a609b05196ec84b586d118db727808ac03296"
+   ],
+   [
+    36,
+    "s3-7",
+    "Data Protection Policies",
+    1,
+    "cd4e567fc66d3f6f6d93cd366212c24ed7d2b24639990118b6989455b6ff4060"
+   ],
+   [
+    37,
+    "s4",
+    "Discussion",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    38,
+    "s4-1",
+    "Principal Results",
+    2,
+    "cf5c960d3bf056d9063613fdb2bf937ac4427ee61aae5e757362b62930dd2832"
+   ],
+   [
+    39,
+    "s4-2",
+    "Comparison With Prior Work",
+    6,
+    "6914dbff1cbb149dd3852dc2f2cfae9bd261ec37598a428827edd232a720018b"
+   ],
+   [
+    40,
+    "s4-3",
+    "Recommendations",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    41,
+    "s4-3-1",
+    "Framework",
+    1,
+    "a62f2fd06e36bcd218beaf2a61d3fa30c637d7261433c8ad959bf09e847c0bc7"
+   ],
+   [
+    42,
+    "s4-3-1-1",
+    "Care Planning: NSQDMHS Partnering With Service Users in Their Own Care 2.04",
+    2,
+    "ef74230f4272a485b18750c4799d89371cfa7aab950e3ecc797ea8c5064218be"
+   ],
+   [
+    43,
+    "s4-4",
+    "Accessibility, Usability, and Digital Literacy",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    44,
+    "s4-4-1",
+    "NSQDMHS Partnering With Service Users in Design and Governance 2.11—Accessibility",
+    2,
+    "acb7c0342d438076bb2026b455b05c5df59efaa8e4722e3dc5b892276092fb4a"
+   ],
+   [
+    45,
+    "s4-4-2",
+    "NSQDMHS Health and Digital Literacy 2.05 and 2.06—Communication That Supports Effective Partnerships",
+    1,
+    "3c0d63006e0926045eb335a5860d795c55194fa1741863fcd5301ce48e5f4cda"
+   ],
+   [
+    46,
+    "s4-4-3",
+    "NSQDMHS Partnering With Service Users in Design and Governance 2.10—Usability",
+    2,
+    "9d04efcd670496bc0e8edd1fb69c6d1f718c9be8ab9051688dcbe825c444a357"
+   ],
+   [
+    47,
+    "s4-5",
+    "Quality and Accuracy",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    48,
+    "s4-5-1",
+    "NSQDMHS Safety and Quality Systems 1.13 and 1.14—Feedback and Complaints Management",
+    1,
+    "0aa328324fc47b1a33093e1355d67669b220355bc274ff0374bfe43e2dddfdfb"
+   ],
+   [
+    49,
+    "s4-5-2",
+    "NSQDMHS Safe Environment for the Delivery of Care 1.36—Continuity and Updates",
+    2,
+    "379f71c5c47c45fa8ea80e0a1a744e7b240eb90f2caf80c2b09e21657e4a0ae5"
+   ],
+   [
+    50,
+    "s4-6",
+    "Limitations",
+    3,
+    "0ed71698c54cb81baca57c0c9c38fe7584e7fbd785acc6b64cba2f588db26c5d"
+   ],
+   [
+    51,
+    "s4-7",
+    "Conclusion",
+    4,
+    "c35e29b59f7f27566d18e0a575d7f3cc7262f25ae04034561ad61fef1394af0d"
+   ],
+   [
+    52,
+    "ack1",
+    "Acknowledgments",
+    1,
+    "939b62be8e65857ebb58937bbcdb697f8c6e7c7fef7736b5bacfa083245a1752"
+   ],
+   [
+    53,
+    "notes1",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    54,
+    "fn-group1",
+    "Footnotes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    55,
+    "ref-list1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    56,
+    "ref-list1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ]
+  ]
+ },
+ "D04": {
+  "pmid": "42751138",
+  "doi": "10.3389/fdgth.2026.1923565",
+  "pmc": "PMC13579619",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13579619/fullTextXML",
+  "utc": "2027-01-01T10:20:29.328488+00:00",
+  "sha256": "9ed5d3dc5794b4603444a8af6465701b5a47b80cc8aeb6d5332d1080a261a9f1",
+  "xml_ids": {
+   "pmcid": "PMC13579619",
+   "pmid": "42751138",
+   "doi": "10.3389/fdgth.2026.1923565"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "brief-report",
+  "sections": [
+   [
+    1,
+    "s1",
+    "Introduction",
+    3,
+    "356d8aba58b7116ca6ab6aaa392b0d1e126c6bc325897119dc717f969f41a697"
+   ],
+   [
+    2,
+    "s2",
+    "Conceptual foundations: disability and digital health",
+    5,
+    "322034931379c6855244788b1d7bc4d4dc86ac89dba5f4469682b7e7d5f27e2c"
+   ],
+   [
+    3,
+    "s3",
+    "Accessibility-as-standard: principles and approaches",
+    5,
+    "13015ecf3a9c43bf11b531a51023e552693ad63aaf0b66d18bd7bf4de8f403c1"
+   ],
+   [
+    4,
+    "s4",
+    "Discussion: actionable strategies for equitable design and implementation",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    5,
+    "s4a",
+    "Design principles and practices",
+    2,
+    "e8eeff1697cdfb6326b6e98bee06438474aee6ea1c86e170bc6bcd20160b531e"
+   ],
+   [
+    6,
+    "s4a1",
+    "Human-centered, participatory, and inclusive co-design",
+    1,
+    "4dd60fce027fd70d76c31bae7646b5f59fdba514455e6569a98083b18709c7dc"
+   ],
+   [
+    7,
+    "s4b",
+    "Disability centered workflows and implementation considerations",
+    3,
+    "8fd3d79c35125c25f20a326ca085922bf3eb5e82e4cad7d634d3a87f2cb7a331"
+   ],
+   [
+    8,
+    "s4c",
+    "Implications for clinicians, developers, and researchers",
+    2,
+    "44068e93c3a50e16fa2c9deae4c0ccef1cf616cd264e6b3b76a1403f8571e7c0"
+   ],
+   [
+    9,
+    "s5",
+    "Future directions",
+    2,
+    "ed3d9c0f7b2b6b900072edd215c4241058187db395f5565890d50fbb070821df"
+   ],
+   [
+    10,
+    "s6",
+    "Conclusion",
+    1,
+    "88d9d777ae53dc3ff91dc6ea3aadcfcebd6e30998419ab856714e405d355f4c4"
+   ],
+   [
+    11,
+    "funding-statement1",
+    "Funding Statement",
+    1,
+    "0f69c13c18434ff280439fa92ebdd9a7f27ea61915bf605f8d61d4e4ca0c801c"
+   ],
+   [
+    12,
+    "fn-group1",
+    "Footnotes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    13,
+    "s7",
+    "Data availability statement",
+    1,
+    "94f09df0fe74d5395326da4fd1a7dc9a1579880c6305a7b1da9c97ff251351af"
+   ],
+   [
+    14,
+    "s8",
+    "Author contributions",
+    1,
+    "d19e28ef992dd573469e28c7c8959021cd6b3c67dc1b359d6f7a117f9b21f907"
+   ],
+   [
+    15,
+    "s10",
+    "Conflict of interest",
+    1,
+    "87d5958bfcf8b410549bc445b15b26cc56ee630e7568e4bdfb35f8694206ddcb"
+   ],
+   [
+    16,
+    "s11",
+    "Generative AI statement",
+    1,
+    "fde779882bc905d882762f4b4fbc1b3841d41aa2d7e9f6917e98dd77a003cf98"
+   ],
+   [
+    17,
+    "s12",
+    "Publisher's note",
+    1,
+    "a530bbda52174e633cf51a7f0eaa5e1fd2dafe7721979868cdeadef93dd0a219"
+   ],
+   [
+    18,
+    "s32",
+    "Author disclaimer",
+    1,
+    "23b872e77e32e98e0d9bac3be7625622869577b14f5694252113d1a747be5230"
+   ],
+   [
+    19,
+    "ref-list1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    20,
+    "ref-list1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    21,
+    "_ad93_",
+    "Associated Data",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    22,
+    "_adda93_",
+    "Data Availability Statement",
+    1,
+    "94f09df0fe74d5395326da4fd1a7dc9a1579880c6305a7b1da9c97ff251351af"
+   ]
+  ]
+ },
+ "E01": {
+  "pmid": "42828042",
+  "doi": "10.3389/fbioe.2026.1948186",
+  "pmc": "PMC13631400",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13631400/fullTextXML",
+  "utc": "2027-01-01T10:21:01.529248+00:00",
+  "sha256": "040220d33b243569bf804c14a6d45f753af7d8824192028c8726705daf161b87",
+  "xml_ids": {
+   "pmcid": "PMC13631400",
+   "pmid": "42828042",
+   "doi": "10.3389/fbioe.2026.1948186"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "review-article",
+  "sections": [
+   [
+    1,
+    "s1",
+    "Introduction",
+    8,
+    "876e6068bb1d229533181c0c424081af5c21c01ef6819664c21d1da0e404425c"
+   ],
+   [
+    2,
+    "s2",
+    "Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    3,
+    "s2-1",
+    "Literature screening strategy",
+    3,
+    "a9f2956a58b81b7c41671bba28daf70d576ec7a1e1c23651faa966aec12b2cde"
+   ],
+   [
+    4,
+    "s2-2",
+    "Inclusion and exclusion criteria",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    5,
+    "s2-2-1",
+    "Inclusion criteria",
+    1,
+    "d61e8d5859642088f5d6e2cfa614cf996aa8e90a8039678814703aba8f5fc005"
+   ],
+   [
+    6,
+    "s2-2-2",
+    "Exclusion criteria",
+    1,
+    "3f8f3d9d271b85d841ca4777239c6d5280c467bac6c1702dcc2e52f3b9ced05f"
+   ],
+   [
+    7,
+    "s2-3",
+    "Study screening process",
+    3,
+    "0795691f697ed6c00c0641cffcb61d86c7ef0ea206ff3870f6239ae6c2ccfdfa"
+   ],
+   [
+    8,
+    "s3",
+    "Integrated wearable biosensors for personalized rehabilitation",
+    1,
+    "a7a07f31630fe20dccdd895720c3ca63c6ffd54cf10a3445f451331e4b0edc0d"
+   ],
+   [
+    9,
+    "s3-1",
+    "Multimodal biosensing and analytical reliability",
+    1,
+    "4db429bb8c8ef1cb185f2167fe8163328c1512b9c25c241203c15338c7155731"
+   ],
+   [
+    10,
+    "s3-1-1",
+    "Multimodal physiological, biochemical, and biomechanical sensing",
+    1,
+    "825ed6c82fedb6e1fb11b2c1c5a937e0d4a1f7c8fcd08c54c61a482b67b27e8a"
+   ],
+   [
+    11,
+    "s3-1-1-1",
+    "Biochemical and physiological biosensing",
+    3,
+    "8545ca5a03a718be34baeb279243e6a436fb620f87bc79ecfc88c3861a4d306a"
+   ],
+   [
+    12,
+    "s3-1-1-2",
+    "Kinematic, kinetic, and electrophysiological sensing",
+    1,
+    "8181a7cdf187172b7bac144cc92bf3d29bee39402fa0a4e7bb8397af44a5e90d"
+   ],
+   [
+    13,
+    "s3-1-2",
+    "Wearability, biocompatibility, and long-term signal fidelity",
+    7,
+    "b6f1b7f72f88700a5433944b1391266e57ecbcc7848d63d01f80cc1047c5e596"
+   ],
+   [
+    14,
+    "s3-1-3",
+    "Power endurance and continuity of monitoring",
+    3,
+    "a8e008612c91e0f48ce3fde22be98f1cce2011e38409fb898b4b4973510a9597"
+   ],
+   [
+    15,
+    "s3-2",
+    "AI and distributed computing for decision support",
+    1,
+    "015cd9032025122fc57b218a8d636fad4485abee3da5e6a6bf8eda90b6dc1b73"
+   ],
+   [
+    16,
+    "s3-2-1",
+    "Edge-cloud processing, data quality, and multimodal fusion",
+    5,
+    "21025bb8a17c2457f9fc12d7ae008f7242118cb9850e714f904ef3d44918cfe0"
+   ],
+   [
+    17,
+    "s3-2-2",
+    "Personalized prediction, model uncertainty, and safe adaptation",
+    4,
+    "a41bf832ac402db61a6e05a64f3268626ede01718f2a162532d30846d00ca42f"
+   ],
+   [
+    18,
+    "s3-2-3",
+    "Biosensor-enabled biofeedback and immersive interaction",
+    4,
+    "af73090627285de1a74315f1ec66becaa1f1bb85ca3c9bb776e98d869eac7d8e"
+   ],
+   [
+    19,
+    "s4",
+    "Biosensor-informed applications across the rehabilitation continuum",
+    1,
+    "d0a480986353077e58ef4058fe5c38cbe35f31d6569fc43261b06ec836e5cdab"
+   ],
+   [
+    20,
+    "s4-1",
+    "Objective assessment and continuous recovery monitoring",
+    1,
+    "9950e388eb87e2978f57d8ec8361d628b0877632c905735ab7c38b6581571408"
+   ],
+   [
+    21,
+    "s4-1-1",
+    "Motor, neural, and movement-function assessment",
+    6,
+    "cded32141034aa877177898f31299a9277251f1ad270e050366a5397d6c7d83f"
+   ],
+   [
+    22,
+    "s4-1-2",
+    "Physiological tolerance, fatigue, and psychological engagement",
+    4,
+    "d37b76310792380b955228757c3cdbcb6ee638f2e37c03343a5a11605ea3b1b4"
+   ],
+   [
+    23,
+    "s4-2",
+    "From biosensor monitoring to individualized feedback and adaptation",
+    1,
+    "7c1a0a872afeef7199e50aa05b42bd53b0868c851fc441be8c5792e27b16e401"
+   ],
+   [
+    24,
+    "s4-2-1",
+    "Real-time biofeedback and biosensor-guided dose adjustment",
+    4,
+    "7d46d7091b930d53ce64bedea33e2f087ec3a6097aea428131d989bb0f9c62bf"
+   ],
+   [
+    25,
+    "s4-2-2",
+    "Wearable-assisted motor training and assist-as-needed adaptation",
+    7,
+    "cdcf9609ed0c0ea315a8577e4b32afe122d9e7585f51f27213661677e7347f12"
+   ],
+   [
+    26,
+    "s4-2-3",
+    "Biosensor-triggered therapeutic actuation and neuromodulation",
+    5,
+    "f7525ef7e234b8f9e2c6861b53225d490048fc63399d09fbb637373daa6d5cc1"
+   ],
+   [
+    27,
+    "s4-2-4",
+    "Posture correction and daily-life assistance",
+    5,
+    "631011161092301d7d4adf6f6d967f00b460670dd56934786f09367e0e385659"
+   ],
+   [
+    28,
+    "s4-2-5",
+    "Sensor-rich smart prosthetics",
+    4,
+    "422b57e97781a3d6c462bb01b565927f0dd64a4efae90e607663ef96b284e19f"
+   ],
+   [
+    29,
+    "s4-3",
+    "Connected biosensor ecosystems for longitudinal and remote rehabilitation",
+    1,
+    "8715c88a5198741ecfe37ce08d945ef5caac5f49f47f00a0fe49844925263925"
+   ],
+   [
+    30,
+    "s4-3-1",
+    "Recovery trajectories, interoperability, and data governance",
+    4,
+    "0208d618433007b223120c6723bd0881e14e3d299c35becc47ca680a3cf02007"
+   ],
+   [
+    31,
+    "s4-3-2",
+    "Self-management and Internet of Things-enabled remote rehabilitation",
+    7,
+    "5af458a47d8aa97c071c58899ceb97108de31492d075d9d2680677aa0f135e5f"
+   ],
+   [
+    32,
+    "s5",
+    "Discussion",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    33,
+    "s5-1",
+    "From analytical performance to clinical validity",
+    2,
+    "b1ae1f87aa63e87fe04eaa3e7002aaba4e46bfb237e67ad0123fd20bd763b528"
+   ],
+   [
+    34,
+    "s5-2",
+    "Privacy, interoperability, ethics, and regulatory readiness",
+    1,
+    "c85999f58176447845c5a6bc17b2eee8bc32dec013e082ef8cb7335acf61582e"
+   ],
+   [
+    35,
+    "s5-3",
+    "Evidence gaps and future research priorities",
+    1,
+    "d2283ee9e616ebace66344f0b30c61ea71487f79681b28c76db6c341d594d25c"
+   ],
+   [
+    36,
+    "s5-4",
+    "Strengths and limitations of this narrative review",
+    1,
+    "ca1c7144f879c3cd65143462a3ac01abbfe77af2bd0127cbf22312b8ae8b5a29"
+   ],
+   [
+    37,
+    "s6",
+    "Conclusion",
+    3,
+    "c31c2f269723935af4e220ee2d4583f882121947ad5802cb95a3fa5d73dbe72c"
+   ]
+  ]
+ },
+ "E02": {
+  "pmid": "29558433",
+  "doi": "10.3390/s18030923",
+  "pmc": "PMC5876517",
+  "license_index": "cc by",
+  "status": "fetch failed 56",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5876517/fullTextXML",
+  "utc": "2027-01-01T10:21:06.537252+00:00"
+ },
+ "E03": {
+  "pmid": "31108511",
+  "doi": "10.7326/m19-1200",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "E04": {
+  "pmid": "41797528",
+  "doi": "10.1177/15305627251409990",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "E05": {
+  "pmid": "41135583",
+  "doi": "10.1055/a-2701-5819",
+  "pmc": "PMC12552068",
+  "license_index": "",
+  "status": "not flagged open"
+ },
+ "F01": {
+  "pmid": "42766331",
+  "doi": "10.2196/88466",
+  "pmc": "PMC13592238",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13592238/fullTextXML",
+  "utc": "2027-01-01T10:21:07.984690+00:00",
+  "sha256": "24354230645cdc7dfbbbe2a829209f2e9a85583858e1461cf93dc2f0e6c4dc19",
+  "xml_ids": {
+   "pmcid": "PMC13592238",
+   "pmid": "42766331",
+   "doi": "10.2196/88466"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "s1",
+    "Introduction",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    2,
+    "s1-1",
+    "Context",
+    1,
+    "347fbc3daa006f79bf33072746e7e9c27e63879a8099bde6560f27b5289f2006"
+   ],
+   [
+    3,
+    "s1-2",
+    "Problem Statement",
+    1,
+    "c686a29b7f64482c15f52bed22fcc3796de91c97dc68612c41bd541c91c2dc1d"
+   ],
+   [
+    4,
+    "s1-3",
+    "Similar Interventions",
+    1,
+    "ebe8946c514dd9555d5780b5eb8c1d30a074b8004587df2f31fb3bcf187f732b"
+   ],
+   [
+    5,
+    "s1-4",
+    "Aims and Objectives",
+    1,
+    "9373dcb79712e74f9b81de59b3fc3d7c4bba9c1c8703a145b195340e518f7e7b"
+   ],
+   [
+    6,
+    "s2",
+    "Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    7,
+    "s2-1",
+    "Blueprint Summary",
+    3,
+    "a2dde7517e80df88814e77b4a1ba4ea4935086de473d1945793fd7b50a68996f"
+   ],
+   [
+    8,
+    "s2-2",
+    "Technical Design",
+    3,
+    "7539e5f821066880bd6d232af616189977dca137985a6b69cd68d9b076142d16"
+   ],
+   [
+    9,
+    "s2-3",
+    "Target",
+    1,
+    "6c5aa9056fb16136a9e8c2d093f2808760980f4233f1ee7dbbf2c8ce879f8791"
+   ],
+   [
+    10,
+    "s2-4",
+    "Ethical Considerations",
+    2,
+    "63e35044057c5cadd9ac89f83127fbc0162d788a9ef55202b8fccb73b440847d"
+   ],
+   [
+    11,
+    "s2-5",
+    "Interoperability",
+    1,
+    "8c4670a882858f4d6995e61c26096928a28b07309bc890e110b4ca37a10c739b"
+   ],
+   [
+    12,
+    "s2-6",
+    "Participating Entities",
+    1,
+    "3883c820eede2bee86425aae5dfc7181fea96d230babe5ae754df3f2d0f7766b"
+   ],
+   [
+    13,
+    "s2-7",
+    "Budget Planning",
+    2,
+    "d51c0c786b33aa4de361157b928ef6c5180dbe1082890afaa44b0e2c94532c52"
+   ],
+   [
+    14,
+    "s2-8",
+    "Sustainability",
+    3,
+    "19560a4a18d2b4853f4954e544aa65d9aa2882b5c5c52adb42ef6bb26d6b1634"
+   ],
+   [
+    15,
+    "s3",
+    "Implementation (Results)",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    16,
+    "s3-1",
+    "Coverage",
+    3,
+    "724bd888618c9149cf9558b587f5853919fc9f2aed895220a046cd0261763851"
+   ],
+   [
+    17,
+    "s3-2",
+    "Outcomes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    18,
+    "s3-2-1",
+    "Operational Outcomes",
+    1,
+    "174add601aed602444d90e9dc5218d3ea22d485207f4352913a85d3dea5f8088"
+   ],
+   [
+    19,
+    "s3-2-2",
+    "Clinical Uptake",
+    2,
+    "83c44baa3dda905cdbf82bad8fa9284906ac3ef7b24eb14ec0ae23e823ef7602"
+   ],
+   [
+    20,
+    "s3-2-3",
+    "Clinician Impressions From Prototype Review",
+    1,
+    "c6a63df30409d4ef4cca0d9bb5beda2d2192df95d6bb74a64f4dbaa96b1bd052"
+   ],
+   [
+    21,
+    "s3-2-4",
+    "Patient and Staff Experience",
+    1,
+    "8d22457f64e33febcc8f2e6db362f18ad9f3f6f72211e534ffc4cca5fc185e87"
+   ],
+   [
+    22,
+    "s3-3",
+    "Lessons Learned",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    23,
+    "s3-3-1",
+    "Guiding Principles for Design",
+    1,
+    "2065b43ea6a560bc20dc9cb8c0fd8d3abd171ecc734ef63a3fad10ef403dd6b9"
+   ],
+   [
+    24,
+    "s3-3-2",
+    "Barriers and Facilitators",
+    3,
+    "8df7859e10f17c17e77e217921b666971c0940800615a7a93f37d758ea1afae4"
+   ],
+   [
+    25,
+    "s3-3-3",
+    "Success Factors and Sustainability",
+    2,
+    "4ffdfe84e2703a183a57180832e8b5a0b236f7cffa29c38cece9c388d45c7068"
+   ],
+   [
+    26,
+    "s4",
+    "Discussion",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    27,
+    "s4-1",
+    "Principal Findings",
+    6,
+    "033f427a49529f436c524a5feb01ab1b7670e7603532a15f51724ca351452f0c"
+   ],
+   [
+    28,
+    "s4-2",
+    "Limitations",
+    1,
+    "993547e9a405468aef2ea999ff47b7f36974d77d06cc31d895fc300c525f3e33"
+   ],
+   [
+    29,
+    "s4-3",
+    "Future Recommendations",
+    2,
+    "2fff9d0587a079cc6adf0cc3135b1e1c02ef58ab53a1fd3598b82329e6555e58"
+   ],
+   [
+    30,
+    "s4-4",
+    "Conclusions",
+    1,
+    "7484204c6d3ac70447c2fe0aef9a427d4390ae19146a5aab35a9a9a854a6af4c"
+   ],
+   [
+    31,
+    "s5",
+    "Supplementary material",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    32,
+    "ack1",
+    "Acknowledgments",
+    1,
+    "7a988da9e8f0c10f2682fcb75a512dc499779054802673330722d782988b52a1"
+   ],
+   [
+    33,
+    "notes1",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    34,
+    "fn-group1",
+    "Footnotes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    35,
+    "ref-list1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    36,
+    "ref-list1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    37,
+    "_ad93_",
+    "Associated Data",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    38,
+    "_adsm93_",
+    "Supplementary Materials",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ]
+  ]
+ },
+ "F02": {
+  "pmid": "42456601",
+  "doi": "10.1016/j.ijmedinf.2026.106584",
+  "pmc": "",
+  "license_index": "cc by-nc-nd",
+  "status": "no PMC id"
+ },
+ "F03": {
+  "pmid": "42175282",
+  "doi": "10.3233/shti260613",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "F04": {
+  "pmid": "40369547",
+  "doi": "10.1186/s12961-025-01338-4",
+  "pmc": "PMC12077005",
+  "license_index": "cc by-nc-nd",
+  "status": "fetch failed 28",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12077005/fullTextXML",
+  "utc": "2027-01-01T10:21:09.656193+00:00"
+ },
+ "G01": {
+  "pmid": "41570085",
+  "doi": "10.1093/ajhp/zxag017",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "G02": {
+  "pmid": "31017064",
+  "doi": "10.1108/ijhcqa-10-2017-0186",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "G03": {
+  "pmid": "30441246",
+  "doi": "10.1109/embc.2018.8513391",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "G04": {
+  "pmid": "34460182",
+  "doi": "10.37765/ajmc.2021.88729",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "G05": {
+  "pmid": "35340826",
+  "doi": "10.1007/s10479-022-04645-z",
+  "pmc": "PMC8939402",
+  "license_index": "",
+  "status": "unreadable XML",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8939402/fullTextXML",
+  "utc": "2027-01-01T10:21:51.149016+00:00",
+  "sha256": "cc4fdb91f3c7176f9ac9577f48821c5f29bc417c0ff3d69417d226064feff84e"
+ },
+ "G06": {
+  "pmid": "40200466",
+  "doi": "10.3233/shti250069",
+  "pmc": "",
+  "license_index": "cc by-nc",
+  "status": "no PMC id"
+ },
+ "G07": {
+  "pmid": "42374561",
+  "doi": "10.1186/s13690-026-02001-2",
+  "pmc": "PMC13584368",
+  "license_index": "cc by-nc-nd",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13584368/fullTextXML",
+  "utc": "2027-01-01T10:22:13.934950+00:00",
+  "sha256": "3f488145265c677ddff5011692a4932483dc4b1ac2b1caa2875e898510879db7",
+  "xml_ids": {
+   "pmcid": "PMC13584368",
+   "pmid": "42374561",
+   "doi": "10.1186/s13690-026-02001-2"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "Sec1",
+    "Background",
+    6,
+    "82650cd6507c26444aa2edccee20585d851384cb436e41a03f39108f295b1074"
+   ],
+   [
+    2,
+    "Sec2",
+    "Methods",
+    1,
+    "266d4be15120a785c7583003af6aad514e02710b19ede86e578923cb20663943"
+   ],
+   [
+    3,
+    "Sec3",
+    "Sample, sample size, and sampling method",
+    1,
+    "1220cfd62b3b38ddbe284a171e077b546c29e4c42158984b3632c92ed48c49d5"
+   ],
+   [
+    4,
+    "Sec4",
+    "Variables and data sources",
+    2,
+    "79db99a846d724d81b5fd9c4a32f9de96a1625f772bbfa752f62bbd698a68e2f"
+   ],
+   [
+    5,
+    "Sec5",
+    "Data gathering and quality assurance",
+    1,
+    "a160b84a3eab9b0c88ed4a9002f0cda6b2b93c56036502575f45193d5bf45258"
+   ],
+   [
+    6,
+    "Sec6",
+    "Data analysis",
+    6,
+    "413d5126cc4885b58df71de1772d6337b1273d5247e10b895cd0669ce8e9e729"
+   ],
+   [
+    7,
+    "Sec8",
+    "Results",
+    11,
+    "d3bcb46be6176584f18c9534e7737aad96612113bcd3026e8520cc43777fdbc9"
+   ],
+   [
+    8,
+    "Sec9",
+    "Discussion",
+    9,
+    "a0ff88931f464079df71aee48438d535f6a86c9da0fb792bfbc60d5df1b4c2da"
+   ],
+   [
+    9,
+    "Sec10",
+    "Conclusion",
+    1,
+    "5482a8f7e4555c09cc31814cefcfaf1904a6e390396a3cf8f15cead2d8b6e65b"
+   ],
+   [
+    10,
+    "Sec11",
+    "Supplementary Information",
+    2,
+    "7ec486b9d56947aa0a394ffc6cf3a1bd4cd13271b5d915384d400afb9ccb7f0d"
+   ]
+  ]
+ },
+ "G08": {
+  "pmid": "42644762",
+  "doi": "10.1097/xeb.0000000000000648",
+  "pmc": "",
+  "license_index": "cc by",
+  "status": "no PMC id"
+ },
+ "G09": {
+  "pmid": "41528769",
+  "doi": "10.1097/phh.0000000000002279",
+  "pmc": "PMC12998767",
+  "license_index": "cc by-nc-nd",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12998767/fullTextXML",
+  "utc": "2027-01-01T10:22:36.199082+00:00",
+  "sha256": "24df19fedfa0bae3b17ee6bcc660d0fd02e0d39053f528f47c75424c11156d5b",
+  "xml_ids": {
+   "pmcid": "PMC12998767",
+   "pmid": "41528769",
+   "doi": "10.1097/PHH.0000000000002279"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "sec6",
+    "Introduction",
+    1,
+    "eca4fc39d143dad0d53940076635c8a7f3273439b5d9156ba3b5352f68743ac2"
+   ],
+   [
+    2,
+    "sec7",
+    "Nonprofit status",
+    2,
+    "2f162a1742424b956deec8419443ebc53bdb18cc0f485b5f08536da0f044f3f1"
+   ],
+   [
+    3,
+    "sec8",
+    "Policy landscape",
+    1,
+    "6fd9fd929d92bca6aa95c63518531324f166464c7fdde195a2a0dfdb175db110"
+   ],
+   [
+    4,
+    "sec9",
+    "Community Health Needs Assessments",
+    8,
+    "61bbdb072fb40b219788e5b114418ac700e8618e9673310b0b66899a24be85ec"
+   ],
+   [
+    5,
+    "sec10",
+    "Methods",
+    3,
+    "a1577f6a826560040e2e69cd1daf299a795803aa1cf4bfca1b7612de70ca20de"
+   ],
+   [
+    6,
+    "sec11",
+    "Selection process",
+    2,
+    "cb55c5162d7ad73f3c56495c567ab5a4994b3ab7bbe2f394b8c13e1f0594044c"
+   ],
+   [
+    7,
+    "sec12",
+    "Data items",
+    1,
+    "c5bc6a0b0ea9bd7b6dd17ce73a9d18dcaae30c6074b8f48ecb9bc5f2bfc5bb2f"
+   ],
+   [
+    8,
+    "sec13",
+    "Results",
+    5,
+    "ca2a922d3dbf65f579ec630015c55b347b1d505043bd6400c5071edf6a14cf11"
+   ],
+   [
+    9,
+    "sec14",
+    "Community-driven approaches",
+    1,
+    "18c156837eb604213359f5a8e7f496111acb87d44c84eae6e3968d68ba7aecba"
+   ],
+   [
+    10,
+    "sec15",
+    "Structured prioritization frameworks",
+    5,
+    "005a157b494070e2b33ab1c6e390bf0dac232bc8b8449ac9c590a0d88c8005a0"
+   ],
+   [
+    11,
+    "sec16",
+    "Combination of approaches",
+    1,
+    "82e7cfde792a66f054ea7f1182786003e0d365e3a087d170563eade6e50f4e30"
+   ],
+   [
+    12,
+    "sec17",
+    "Discussion",
+    9,
+    "742cc56e69bad13167d55200f35158aa4f1f6bdd5ea1c97cd4b9940378762c78"
+   ],
+   [
+    13,
+    "sec18",
+    "Limitations",
+    1,
+    "d6fd5d4fd7c98dd76d8b178e0a5374e8bf8d5179279e8b772c40c845163d54b9"
+   ],
+   [
+    14,
+    "sec19",
+    "Implications",
+    1,
+    "928f048d89e5aff96af6a5a82ba34c8c1012b4c1ec814feabc9a7b0dd0542405"
+   ],
+   [
+    15,
+    "sec20",
+    "Conclusion",
+    1,
+    "c928a06101a1d06f664fc8239a0f1de5e1edda91ce216ab773eb721820c884cc"
+   ],
+   [
+    16,
+    "fn-group1",
+    "Footnotes",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    17,
+    "_ci93_",
+    "Contributor Information",
+    3,
+    "e59c5bddb08571450998d5dfc27d855bbf66da0eb0b95ca655017e4119ee0374"
+   ],
+   [
+    18,
+    "ref-list1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    19,
+    "ref-list1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ]
+  ]
+ },
+ "G10": {
+  "pmid": "42153367",
+  "doi": "10.1017/dmp.2026.10370",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "G11": {
+  "pmid": "42891126",
+  "doi": "10.7759/cureus.116338",
+  "pmc": "",
+  "license_index": "cc by",
+  "status": "no PMC id"
+ },
+ "G12": {
+  "pmid": "26639709",
+  "doi": "10.3233/jrs-150686",
+  "pmc": "",
+  "license_index": "cc by-nc",
+  "status": "no PMC id"
+ },
+ "G13": {
+  "pmid": "40959662",
+  "doi": "10.1016/j.conctc.2025.101485",
+  "pmc": "PMC12434995",
+  "license_index": "cc by-nc-nd",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12434995/fullTextXML",
+  "utc": "2027-01-01T10:22:38.515697+00:00",
+  "sha256": "93286362ef9073e0e4a778afbce4bb9012ff5c5d8670f002a80d77e3e1ff5b17",
+  "xml_ids": {
+   "pmcid": "PMC12434995",
+   "pmid": "40959662",
+   "doi": "10.1016/j.conctc.2025.101485"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "sec1",
+    "Introduction",
+    3,
+    "56507ddba744eda074488703c5a83ccdb40f9c396211efa7cfea74d016168ee4"
+   ],
+   [
+    2,
+    "sec2",
+    "Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    3,
+    "sec2.1",
+    "Staffing model development",
+    5,
+    "e898e6b9af306c2e08a7092d307fa6437c6739d6f4784e89abe449aeab538d6f"
+   ],
+   [
+    4,
+    "sec2.2",
+    "Staffing model evaluation and revision",
+    3,
+    "1266e4274579304fad71f8576e8674370ec2e16efe1c4a22baf7a288776c3f20"
+   ],
+   [
+    5,
+    "sec3",
+    "Results",
+    2,
+    "8992af03430bc065a4638815fdac872454ef669f1eb0909b2021ed0d225843f8"
+   ],
+   [
+    6,
+    "sec4",
+    "Discussion",
+    6,
+    "9d0b28a9d1984c131fac9e901a28920428fc60a30c4b0a7373cc96d7f6c3f438"
+   ],
+   [
+    7,
+    "sec5",
+    "Conclusion",
+    1,
+    "e9527e861f49950703bff6dbc2b5bfe550e64e3952e4a5e5b7053e14581bfb2e"
+   ],
+   [
+    8,
+    "sec7",
+    "CRediT authorship contribution statement",
+    1,
+    "12f79999322a51777a09ea197c315dcdd5832dae7fa2d7cfddbad781a37d5c35"
+   ],
+   [
+    9,
+    "sec8",
+    "Funding",
+    1,
+    "f6474dbed7260e1a313f7e866bd945cc0d77360ec9c6378da8e2170682f5f191"
+   ],
+   [
+    10,
+    "coi0010",
+    "Declaration of competing interest",
+    1,
+    "7c01408011bc89f908a3ec18505dcdda8e1ce7a1c2476ad72a4b8f9a0cffb422"
+   ],
+   [
+    11,
+    "_ci93_",
+    "Contributor Information",
+    7,
+    "7f32c391c7c90407ed3f6cab97b118ffc5023c136173363398d733304558494b"
+   ],
+   [
+    12,
+    "cebib0010",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    13,
+    "cebib0010_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ]
+  ]
+ },
+ "G14": {
+  "pmid": "35617593",
+  "doi": "10.1097/pts.0000000000000920",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ },
+ "G15": {
+  "pmid": "42684304",
+  "doi": "10.2196/98695",
+  "pmc": "PMC13515356",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13515356/fullTextXML",
+  "utc": "2027-01-01T10:22:43.206127+00:00",
+  "sha256": "1cc9b2a1473130cddebfe71e98612a565994d710a3d1894fc3cbda9781da3e98",
+  "xml_ids": {
+   "pmcid": "PMC13515356",
+   "pmid": "42684304",
+   "doi": "10.2196/98695"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "s1",
+    "Introduction",
+    6,
+    "e9ad41f7f054fa9f39ac06c70aa88da8937a8e8f92de1874ddd2de110c6d9548"
+   ],
+   [
+    2,
+    "s2",
+    "Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    3,
+    "s2-1",
+    "Study Design and Setting",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    4,
+    "s2-1-1",
+    "Overview",
+    1,
+    "41546b6719cb1d4468f267991b777de48da5853ea5889d6d83d7cb851e9fe2bd"
+   ],
+   [
+    5,
+    "s2-1-2",
+    "Sample Size, Power, and Precision",
+    1,
+    "80d03b7b52f69bd9525f910650092a698776a8976ba51bce8e6cd82ff28d6838"
+   ],
+   [
+    6,
+    "s2-1-3",
+    "Measures and Covariates",
+    1,
+    "b53c0e6ff591606beca3d96f81b0f3ef3d629e3d2156c9a76fb259e248fbaec3"
+   ],
+   [
+    7,
+    "s2-1-4",
+    "Geographic Assignment",
+    2,
+    "28ba741bf391eef9011310a958265c06d355254d76cca4ad20a0ff62a888ec26"
+   ],
+   [
+    8,
+    "s2-1-5",
+    "Neighborhood Socioeconomic Variables",
+    1,
+    "be1405cf161d4790b4099aee2d08c88f2e3c819210359d576f01162f3efa546f"
+   ],
+   [
+    9,
+    "s2-2",
+    "Data Cleaning and Quality Assurance",
+    1,
+    "58dfcd3ae41764a0dbb93a5dcf9e31b26b75388ec0dd5b7ec07b930b281259e8"
+   ],
+   [
+    10,
+    "s2-3",
+    "Statistical Analysis",
+    2,
+    "2f756a3329b22fa1ef6a12ea2706f4299c9c36a6bda5fae6549fa8a5c62b14f4"
+   ],
+   [
+    11,
+    "s2-4",
+    "Geospatial Visualization",
+    1,
+    "577ed26cd4683c9f325695c6e2ee572b591a1d3598ae7db15aafb219bbb55bd5"
+   ],
+   [
+    12,
+    "s2-5",
+    "Ethical Considerations",
+    1,
+    "ccd7646a3fc87649967ff9b65536cbea21ec63e84b9498d903a6325f2c34030f"
+   ],
+   [
+    13,
+    "s3",
+    "Results",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    14,
+    "s3-1",
+    "Study Population",
+    1,
+    "c163bd440712897d74292fef42c08efdcdc856a4b6c05a98cd7519d023a14a87"
+   ],
+   [
+    15,
+    "s3-2",
+    "Activation Rates by Subgroup",
+    1,
+    "758204121a4c10d2c5ec37beadb34422fce0501aa6a6b8074c9f04cbdad32697"
+   ],
+   [
+    16,
+    "s3-3",
+    "Individual-Level Predictors of Portal Activation",
+    1,
+    "5012c3a3acdfee7d36d1e6f87e1fcf1969235a0a7cfbe131d231c3225c6d16a0"
+   ],
+   [
+    17,
+    "s3-4",
+    "Geographic Variation by DC Ward",
+    1,
+    "ca25aa916060861f502c4c182391af207bef39ab32f67a515c4f2d8038f9297b"
+   ],
+   [
+    18,
+    "s3-5",
+    "Ecological Correlations",
+    1,
+    "7a4b05746dbad593b5f9827c101c6435cc6db2337dd059b2b0ffad6e6339f9ce"
+   ],
+   [
+    19,
+    "s3-6",
+    "Within-Ward Racial Disparities",
+    1,
+    "519a16207b901fd657f65d43de3ec8bdff3bc3c31eba36b96e73e453ed3834ce"
+   ],
+   [
+    20,
+    "s3-7",
+    "Neighborhood-Level Predictors",
+    1,
+    "d1e948216919117f9ed2c692d90f8f884c3e04ffdb072ca4d979174ce244f69e"
+   ],
+   [
+    21,
+    "s3-8",
+    "Sensitivity Analyses",
+    1,
+    "a37354de8eac98f27efef6e332188711fc974af87259a2a1692cbc88fa9edccc"
+   ],
+   [
+    22,
+    "s3-9",
+    "Facility Care Setting Analysis",
+    1,
+    "95d18c077483724373dad77a01177096927d45f2cd89ec9687c8341dd3a4dcdf"
+   ],
+   [
+    23,
+    "s4",
+    "Discussion",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    24,
+    "s4-1",
+    "Principal Findings",
+    2,
+    "fd4ffbbea595e14d82a68f8052691c04bf67325c8315943963a2fbdf554b9943"
+   ],
+   [
+    25,
+    "s4-2",
+    "Comparison With Prior Work",
+    5,
+    "c7bc7c0f214fb4238925c215cde0ac47a86ee5de31dcf3b84592819ff0ce6c63"
+   ],
+   [
+    26,
+    "s4-3",
+    "Practical Implications for Health Systems",
+    3,
+    "782a3931ec3b0a193b4e112768e7f87dcd24d01b3a3c287d82dfd8d40c116855"
+   ],
+   [
+    27,
+    "s4-4",
+    "Limitations",
+    2,
+    "8ca48a99d9ba5d85558e95411297d0841f0ddd324e1a79958108ebc8e88df35f"
+   ],
+   [
+    28,
+    "s4-5",
+    "Conclusions",
+    3,
+    "44b690377d4c18fff9aae464043d411c053a1a450221fdb64e537b649297adc1"
+   ],
+   [
+    29,
+    "s5",
+    "Supplementary material",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ]
+  ]
+ },
+ "G16": {
+  "pmid": "42712035",
+  "doi": "10.1017/s0714980826100816",
+  "pmc": "",
+  "license_index": "cc by",
+  "status": "no PMC id"
+ },
+ "G17": {
+  "pmid": "40636942",
+  "doi": "10.1080/24740527.2025.2512728",
+  "pmc": "PMC12239774",
+  "license_index": "cc by",
+  "status": "mapped",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12239774/fullTextXML",
+  "utc": "2027-01-01T10:23:03.459852+00:00",
+  "sha256": "2199dbdbf5200e2806a7e0565991ad03fa1790598218a00cf24e32e5a5108b8f",
+  "xml_ids": {
+   "pmcid": "PMC12239774",
+   "pmid": "40636942",
+   "doi": "10.1080/24740527.2025.2512728"
+  },
+  "license_urls": [
+   ""
+  ],
+  "type": "research-article",
+  "sections": [
+   [
+    1,
+    "s0001",
+    "Introduction",
+    4,
+    "c4c4fa41141f06e1597e473813388e7c89ad7ba52b7dab430ff4350d851721f0"
+   ],
+   [
+    2,
+    "s0002",
+    "Theoretical framework",
+    3,
+    "e90112b05b4d9ed84fd82736192c96135549e0cc2e2c22d24ed3401893a17b8d"
+   ],
+   [
+    3,
+    "s0003",
+    "Methods",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    4,
+    "s0003-s2001",
+    "Creation of a steering group",
+    1,
+    "a9abe73696fc7aec70625724da918089d0a5f88c1f247f40c4f0f4b9386e3af8"
+   ],
+   [
+    5,
+    "s0003-s2002",
+    "Integrated knowledge translation approach",
+    1,
+    "a0885d60d909d15411445b720b748cf627a6e9af368ef0af48df2546d87c1c11"
+   ],
+   [
+    6,
+    "s0003-s2003",
+    "Design",
+    1,
+    "3de211043d4a07637d414c0d78c87f6838d0b22bc380968b218073714ba069d5"
+   ],
+   [
+    7,
+    "s0003-s2003-s3001",
+    "Step 1 – defining the construct",
+    2,
+    "cb01380a3510cb9eba432db465ffadbb0cc6b2bbdf0f25b5c68d945105918ec0"
+   ],
+   [
+    8,
+    "s0003-s2003-s3002",
+    "Steps 2 and 3 – items generation & assessment format selection",
+    4,
+    "f3d7bfd89c94e90c3edc786b8da481e50eb35f7da5c0cf1217ba18f445ebc037"
+   ],
+   [
+    9,
+    "s0003-s2003-s3003",
+    "Steps 4 & 5 – items review & validation item",
+    3,
+    "d4a1cbf0dfe94be1d6f25fd67dd930edb86dfcb6d7df43e6abf1a74c3b26fa0a"
+   ],
+   [
+    10,
+    "s0003-s2003-s3004",
+    "Step 6 – Items administration",
+    5,
+    "b511f320b2650b0cb34be02c4deba48abe103cd7549399358eb2d510e203b171"
+   ],
+   [
+    11,
+    "s0003-s2003-s3005",
+    "Steps 7 and 8 – Items evaluation and scale length optimization",
+    3,
+    "da43a45affca64f3008fe3037337b0617bdee74e274c0026ff2c27f62a05873a"
+   ],
+   [
+    12,
+    "s0004",
+    "Results",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    13,
+    "s0004-s2001",
+    "MCQ written assessment",
+    3,
+    "27b8ad04e1ee775d32beb517afaf4d732e1c394561944ee3182b2590c7cfa810"
+   ],
+   [
+    14,
+    "s0004-s2002",
+    "Simulation-based assessment",
+    3,
+    "63f90779c0d37b7a9b22ad1cffc8ce2ebe34aa8aff827355048b5a72aa29f7cd"
+   ],
+   [
+    15,
+    "s0005",
+    "Discussion",
+    10,
+    "9630d25e10a58f12880127c86532ba7fff90b1b573adea261a08ab64766e49b2"
+   ],
+   [
+    16,
+    "s0006",
+    "Conclusion",
+    1,
+    "3d79abaea3303f877bb44c428b1900d744d5f21a993c18b73d0d807fd23f0c72"
+   ],
+   [
+    17,
+    "sec22",
+    "Supplementary Material",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    18,
+    "funding-statement1",
+    "Funding Statement",
+    1,
+    "f566b91dd156de340dc5e56ac115600e89343c0789d4583ab00ae84debad4aff"
+   ],
+   [
+    19,
+    "s0007",
+    "Disclosure statement",
+    1,
+    "8ff5802a0f783be37fb38a321f2198450e29dddbcad22256393125ce3b885f20"
+   ],
+   [
+    20,
+    "s0008",
+    "Data availability statement",
+    1,
+    "ca0dafd412bea96bdb8c676debc8bdb4e1ce42141ecdc5e0069c6cd667f809f0"
+   ],
+   [
+    21,
+    "s0009",
+    "Supplementary Material",
+    1,
+    "cdc29d9cc94bc6b6f1e92ff201d82ff7c7435ea2e56f85981c485ba09e805e9f"
+   ],
+   [
+    22,
+    "ref-list1",
+    "References",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    23,
+    "ref-list1_sec2",
+    "",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    24,
+    "_ad93_",
+    "Associated Data",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    25,
+    "_adsm93_",
+    "Supplementary Materials",
+    0,
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   [
+    26,
+    "_adda93_",
+    "Data Availability Statement",
+    1,
+    "ca0dafd412bea96bdb8c676debc8bdb4e1ce42141ecdc5e0069c6cd667f809f0"
+   ]
+  ]
+ },
+ "G18": {
+  "pmid": "41477957",
+  "doi": "10.1016/j.transci.2025.104301",
+  "pmc": "",
+  "license_index": "cc by",
+  "status": "no PMC id"
+ },
+ "G19": {
+  "pmid": "42995698",
+  "doi": "10.2196/90442",
+  "pmc": "PMC13788430",
+  "license_index": "cc by",
+  "status": "fetch failed 56",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13788430/fullTextXML",
+  "utc": "2027-01-01T10:23:14.015926+00:00"
+ },
+ "G20": {
+  "pmid": "15774236",
+  "doi": "10.3310/hta9130",
+  "pmc": "",
+  "license_index": "",
+  "status": "no PMC id"
+ }
+}

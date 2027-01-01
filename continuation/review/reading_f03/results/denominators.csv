@@ -1,0 +1,6 @@
+study,basis,numerator,denominator,percent,reported_percent,agrees_at_printed_precision
+Lam,abstract,342,627,54.5455,56,0
+Lam,item,342,614,55.7003,56,1
+Lam,all_missing_no,342,627,54.5455,,
+Lam,all_missing_yes,355,627,56.6188,,
+Kujala,table_mentions,65,2178,2.9844,3,1

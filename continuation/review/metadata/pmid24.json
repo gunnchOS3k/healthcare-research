@@ -1,0 +1,128 @@
+{
+ "query": "SRC:MED AND (EXT_ID:37140977 OR EXT_ID:39449992 OR EXT_ID:39943395 OR EXT_ID:39989918 OR EXT_ID:41476903 OR EXT_ID:41726443)",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A37140977+OR+EXT_ID%3A39449992+OR+EXT_ID%3A39943395+OR+EXT_ID%3A39989918+OR+EXT_ID%3A41476903+OR+EXT_ID%3A41726443%29&format=json&pageSize=6&resultType=core",
+ "total": 6,
+ "records": [
+  {
+   "pmid": "39943395",
+   "doi": "10.3390/s25030756",
+   "pmcid": "PMC11821185",
+   "title": "High-Accuracy Clock Synchronization in Low-Power Wireless sEMG Sensors.",
+   "authorString": "Biagetti G, Sulis M, Falaschetti L, Crippa P.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41476903",
+   "doi": "10.1016/j.mnl.2024.05.007",
+   "pmcid": "PMC12752786",
+   "title": "Strategies to Evaluate New Models of Nursing Care to Meet Hospital Staffing and Patient Care Needs.",
+   "authorString": "Steaban RL, Morrison J, Simmons S, Ivory C, France D, Leming-Lee S, Hollingsworth EK, Kleinpell R.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Nurse leader",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "39989918",
+   "doi": "10.1080/20476965.2024.2325991",
+   "pmcid": "PMC11843630",
+   "title": "A simple and practical approach to improving the cost effectiveness of surgical inventory management.",
+   "authorString": "Carter MW, Hawa T, Busby C.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Health systems (Basingstoke, England)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41726443",
+   "doi": null,
+   "pmcid": "PMC12919617",
+   "title": "Time-series Machine Learning Models to Support Emergency Department Operational Planning.",
+   "authorString": "Munia TTK, Marshall K, Kim K, Misra D, DeLong G, Durrani A, Manikowski J, Vawdrey DK, Bhattacharya BS.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "37140977",
+   "doi": "10.2196/44061",
+   "pmcid": "PMC10196902",
+   "title": "Process Evaluation of a Wireless Wearable Continuous Vital Signs Monitoring Intervention in 2 General Hospital Wards: Mixed Methods Study.",
+   "authorString": "Leenen JPL, Rasing HJM, Kalkman CJ, Schoonhoven L, Patijn GA.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR nursing",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "39449992",
+   "doi": "10.1123/jmpb.2021-0030",
+   "pmcid": "PMC11501082",
+   "title": "Simulation-Based Evaluation of Methods for Handling Nonwear Time in Accelerometer Studies of Physical Activity.",
+   "authorString": "Kapphahn KI, Banda JA, Haydel KF, Robinson TN, Desai M.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal for the measurement of physical behaviour",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:11.036772+00:00"
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 464" font-family="sans-serif">
+<title>Travel map and simulated response envelope</title><rect width="1000" height="464" fill="#f4f7fa"/>
+<text x="26" y="39" font-size="26" fill="#14334a" text-anchor="start">Travel map and simulated response envelope</text>
+<text x="26" y="70" font-size="16" fill="#14334a" text-anchor="start">Ordinary travel · fictional zones · no distance scale · nine calls per ordering</text>
+<rect x="23" y="96" width="413" height="299" rx="6" fill="white"/>
+<rect x="452" y="96" width="524" height="299" rx="6" fill="white"/>
+<text x="44" y="133" font-size="20" fill="#14334a" text-anchor="start">One-way minutes to each zone</text>
+<text x="475" y="133" font-size="20" fill="#14334a" text-anchor="start">Highest zone mean across orders (min)</text>
+<text x="195" y="178" font-size="17" fill="#14334a" text-anchor="middle">N</text>
+<text x="283" y="178" font-size="17" fill="#14334a" text-anchor="middle">C</text>
+<text x="371" y="178" font-size="17" fill="#14334a" text-anchor="middle">S</text>
+<text x="690" y="178" font-size="17" fill="#14334a" text-anchor="middle">Exact</text>
+<text x="797" y="178" font-size="17" fill="#14334a" text-anchor="middle">10 min</text>
+<text x="904" y="178" font-size="17" fill="#14334a" text-anchor="middle">20 min</text>
+<text x="44" y="225" font-size="17" fill="#14334a" text-anchor="start">North</text>
+<text x="475" y="225" font-size="16" fill="#14334a" text-anchor="start">Hub + Hub</text>
+<rect x="157" y="194" width="76" height="48" rx="6" fill="#c6ede5"/>
+<text x="195" y="225" font-size="18" fill="#14334a" text-anchor="middle">3</text>
+<rect x="245" y="194" width="76" height="48" rx="6" fill="#dcebed"/>
+<text x="283" y="225" font-size="18" fill="#14334a" text-anchor="middle">8</text>
+<rect x="333" y="194" width="76" height="48" rx="6" fill="#fce6d1"/>
+<text x="371" y="225" font-size="18" fill="#14334a" text-anchor="middle">15</text>
+<rect x="642" y="194" width="96" height="48" rx="6" fill="#e7eef6"/>
+<text x="690" y="225" font-size="18" fill="#14334a" text-anchor="middle">32.33</text>
+<rect x="749" y="194" width="96" height="48" rx="6" fill="#e7eef6"/>
+<text x="797" y="225" font-size="18" fill="#14334a" text-anchor="middle">41.67</text>
+<rect x="856" y="194" width="96" height="48" rx="6" fill="#e7eef6"/>
+<text x="904" y="225" font-size="18" fill="#14334a" text-anchor="middle">45.33</text>
+<text x="44" y="285" font-size="17" fill="#14334a" text-anchor="start">Hub</text>
+<text x="475" y="285" font-size="16" fill="#14334a" text-anchor="start">North + South</text>
+<rect x="157" y="254" width="76" height="48" rx="6" fill="#dcebed"/>
+<text x="195" y="285" font-size="18" fill="#14334a" text-anchor="middle">8</text>
+<rect x="245" y="254" width="76" height="48" rx="6" fill="#c6ede5"/>
+<text x="283" y="285" font-size="18" fill="#14334a" text-anchor="middle">4</text>
+<rect x="333" y="254" width="76" height="48" rx="6" fill="#dcebed"/>
+<text x="371" y="285" font-size="18" fill="#14334a" text-anchor="middle">8</text>
+<rect x="642" y="254" width="96" height="48" rx="6" fill="#e7eef6"/>
+<text x="690" y="285" font-size="18" fill="#14334a" text-anchor="middle">31.67</text>
+<rect x="749" y="254" width="96" height="48" rx="6" fill="#e7eef6"/>
+<text x="797" y="285" font-size="18" fill="#14334a" text-anchor="middle">37.00</text>
+<rect x="856" y="254" width="96" height="48" rx="6" fill="#e7eef6"/>
+<text x="904" y="285" font-size="18" fill="#14334a" text-anchor="middle">52.33</text>
+<text x="44" y="345" font-size="17" fill="#14334a" text-anchor="start">South</text>
+<text x="475" y="345" font-size="16" fill="#14334a" text-anchor="start">North + Hub</text>
+<rect x="157" y="314" width="76" height="48" rx="6" fill="#fce6d1"/>
+<text x="195" y="345" font-size="18" fill="#14334a" text-anchor="middle">15</text>
+<rect x="245" y="314" width="76" height="48" rx="6" fill="#dcebed"/>
+<text x="283" y="345" font-size="18" fill="#14334a" text-anchor="middle">8</text>
+<rect x="333" y="314" width="76" height="48" rx="6" fill="#c6ede5"/>
+<text x="371" y="345" font-size="18" fill="#14334a" text-anchor="middle">3</text>
+<rect x="642" y="314" width="96" height="48" rx="6" fill="#e7eef6"/>
+<text x="690" y="345" font-size="18" fill="#14334a" text-anchor="middle">31.00</text>
+<rect x="749" y="314" width="96" height="48" rx="6" fill="#e7eef6"/>
+<text x="797" y="345" font-size="18" fill="#14334a" text-anchor="middle">37.00</text>
+<rect x="856" y="314" width="96" height="48" rx="6" fill="#e7eef6"/>
+<text x="904" y="345" font-size="18" fill="#14334a" text-anchor="middle">53.33</text>
+<text x="26" y="433" font-size="16" fill="#14334a" text-anchor="start">The release interval changes which requests compete together. Station rows at right use two tokens.</text>
+</svg>

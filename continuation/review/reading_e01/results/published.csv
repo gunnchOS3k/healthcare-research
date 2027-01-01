@@ -1,0 +1,3 @@
+table5_path,P1_kB_per_s,P26_kB_per_s,printed_reduction_pct,recalculated_pct,lower_pct,upper_pct,rounding_compatible
+Ethernet,4.50,53.60,91.60,91.60,91.594365,91.614588,1
+Wi-Fi,3.80,44.84,91.52,91.53,91.513327,91.537518,1

@@ -1,0 +1,13 @@
+test_byte_rebuild (test_outages.Margins.test_byte_rebuild) ... ok
+test_duration_and_undefined_ratios (test_outages.Margins.test_duration_and_undefined_ratios) ... ok
+test_fixed_margins_and_paired_cases (test_outages.Margins.test_fixed_margins_and_paired_cases) ... ok
+test_incremental_contract_and_dispatch (test_outages.Margins.test_incremental_contract_and_dispatch) ... ok
+test_independent_assignment_extrema (test_outages.Margins.test_independent_assignment_extrema) ... ok
+test_item_oracle_all_days (test_outages.Margins.test_item_oracle_all_days) ... ok
+test_original_replays_and_fingerprints (test_outages.Margins.test_original_replays_and_fingerprints) ... ok
+test_zero_crossing_with_two_hour_swap (test_outages.Margins.test_zero_crossing_with_two_hour_swap) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.261s
+
+OK

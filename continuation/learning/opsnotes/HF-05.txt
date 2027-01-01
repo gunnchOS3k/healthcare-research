@@ -1,0 +1,5 @@
+Reconstruction details
+
+Multiply each district’s visits by its unit price and staff hours. Add its setup hours once if the count is positive. The total service hours include setup but exclude teaching. A plan qualifies at equality to either limit. Among plans tied on visits maximize the minimum district count before comparing spending.
+
+Compare visit loss with the same budget and teaching reserve at zero minimum. Mark visits and loss as unavailable for infeasible settings. For the improvement schedule consider all distinct spending totals obtainable from integer plans, including zero, in ascending order. At each fixed teaching and minimum level keep the first feasible point and each later increase in maximum visit count.

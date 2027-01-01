@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Follow a number · Private research desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ec;color:#163536;font:16px/1.52 system-ui;overflow-wrap:anywhere}
+main{margin:auto;max-width:1110px;padding:clamp(14px,4vw,42px)}a{color:#006056;text-underline-offset:.2em}
+header{border-top:4px solid #224d4d;padding-top:14px}header small,.tag{font-weight:700;letter-spacing:.09em;text-transform:uppercase;font-size:12px}
+h1,h2{font:normal clamp(29px,4vw,46px)/1.15 Georgia;margin:16px 0 9px}h2{font-size:28px}p{margin:.5em 0 1em;max-width:77ch}
+nav,form{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:18px 0}button,select,input{background:white;color:#17484a;padding:10px 12px;border:1px solid #9bafac;border-radius:6px;font:inherit;max-width:100%;min-height:44px}
+button{cursor:pointer}button:hover{background:#ebf5ef}label{display:grid;gap:4px;max-width:100%;font-size:15px}label:nth-child(2){flex:1 1 200px}
+:focus-visible{outline:3px solid #ae4c13;outline-offset:2px}
+#split{display:grid;grid-template-columns: minmax(220px,31%) 1fr;gap:18px}
+#list{overflow:auto;max-height:75vh;display:flex;flex-direction:column;gap:5px;padding:4px}#list button{flex:none;text-align:left;display:grid;gap:5px}#list small{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+button[aria-current=true]{background:#123f3d;color:white}
+article{background:white;padding:clamp(13px,3vw,30px);border-radius:8px;min-width:0}article section,.expression{border-top:1px solid #c9d8d2;padding:12px 0}aside{padding:13px 16px;background:#faeacd;color:#723611;border-left:3px solid #99491f;margin:9px 0}
+strong{font-variant-numeric:tabular-nums}.num{font:normal 22px/1.3 Georgia;color:#005d58}.follow{padding:14px 16px;margin:18px 0;background:#eff6f3;border-left:3px solid #167c73}.follow h3{margin:0 0 8px}
+.expression{font-variant-numeric:tabular-nums;display:grid;grid-template-columns:minmax(96px,36%) 1fr;gap:10px;font-size:15px}
+.expression strong{color:#064e4c}.caution{font-weight:650;color:#803c0f}
+footer{padding-top:20px}#count{margin-left:auto}
+@media(max-width:665px){#split{display:block}#list{max-height:180px;margin-bottom:14px}nav button{font-size:14px}label{width:100%}}
+@media print{nav,form,#list,footer{display:none}#split{display:block}body{background:white}section{break-inside:avoid}}
+</style>
+<main><header><small>Private research desk · 01 January 2027</small><h1>Follow a number</h1>
+<p>Find a draft line, compare the reported value with its calculation and check what the result can support. All 18 teaching documents still require human review. QI01 covers one part of G20.</p></header>
+<nav aria-label="Worked examples"><button data-pick="A05-86">A cent of difference</button><button data-pick="QI01-13">Target or result?</button><button data-pick="F01-15">Work or delay?</button><button data-pick="B05-72">Which year?</button><button data-pick="B02-51">What reversed?</button></nav>
+<form id="filters"><label>Document<select id="doc"><option value="">All documents</option></select></label>
+<label>Number, project or term<input id="search" type="search" placeholder="e.g. 3,150 or HW-01"></label>
+<label>Review focus<select id="focus"><option value="">All lines</option><option value="flag">Worked review notes</option><option value="table">Earlier table checks</option><option value="open">First 88 gaps revisited</option><option value="coverage">All follow-up notes</option><option value="meaning">Check wording or date</option><option value="ref">References</option></select></label>
+<button type="reset">Reset</button></form><p id="count" aria-live="polite"></p>
+<div id="split"><div id="list" aria-label="Matching lines"></div><article id="detail" aria-live="polite"></article></div>
+<footer><a href="added.csv" download>88 follow-up routes</a> · <a href="README.md">Review notes</a> · <a href="lines.csv" download>490 lines</a> · <a href="abstracts.csv" download>18 abstract checks</a> · <a href="tables.csv" download>554 table checks</a> · <a href="../decisions/index.html">Candidate review</a></footer></main>
+<script>
+const data=/*INDEX*/,by=id=>document.getElementById(id),idOf=x=>x.r.document+'-'+x.r.line;
+const opt=by('doc'),query=by('search'),filter=by('focus'),list=by('list'),detail=by('detail');
+for(let doc of [...new Set(data.map(x=>x.r.document))].sort())opt.add(new Option(doc,doc))
+function add(el,tag,txt,cl){let node=document.createElement(tag);node.textContent=txt;if(cl)node.className=cl;el.append(node);return node}
+function link(el,txt,file){let node=add(el,'a',txt);node.href=file;return node}
+function showFollowup(z){
+ const block=add(detail,'div','','follow')
+ add(block,'h3',z.question||'What the numbers identify')
+ if(z.finding){
+   add(block,'p',z.finding)
+   add(block,'p','Still open · '+z.open)
+   add(block,'small','Location · '+z.locator)
+ }else{
+   add(block,'p','Match the date to its event. An identifier can locate a record without confirming what it supports.')
+ }
+ for(const a of z.spans){
+   const line=add(block,'div','','expression')
+   const left=add(line,'div','')
+   add(left,'strong',a.text)
+   add(left,'div','Characters '+a.start+'–'+a.end)
+   const right=add(line,'div',a.role+(a.reference?' · '+a.reference:''))
+   if(a.result){
+      const warning=a.result==='disagrees'||a.result==='event needs review'
+      add(right,'div',(a.indexed?'Index · '+a.indexed+' · ':'')+a.result,warning?'caution':'')
+   }
+ }
+ link(block,'Read the evidence review',z.finding?'../line_context/README.md':'../identifier_audit/README.md')
+ block.append(' · ');link(block,'Line register',z.file)
+ if(!z.finding){block.append(' · ');link(block,'Check dates and identifiers','../identifier_audit/expressions.csv')}
+}
+function select(x){
+ detail.replaceChildren()
+ if(!x){add(detail,'h2','No matching line');add(detail,'p','Clear one filter or use Reset.');return}
+ let r=x.r
+ for(let b of list.children)b.setAttribute('aria-current',String(b.dataset.key===idOf(x)))
+ add(detail,'div',r.project+'  /  '+r.candidate+'  ·  Human review open','tag')
+ add(detail,'h2',r.document+' · Line '+r.line)
+ add(detail,'small',r.category+' · Inventory row '+r.inventory)
+ if(r.flag)add(detail,'aside',r.flag)
+ if(r.document==='A05'&&r.line===86){
+ add(detail,'p','Displayed amounts give $30,859.08 − $18,610.60 = $12,248.48. Carrying the underlying amounts through subtraction gives $12,248.486753878… or $12,248.49. Choose and document a rounding convention before reuse.')
+ link(detail,'Compare both calculations','../ledger_finance/results/precision.csv')}
+ if(r.document==='QI01'&&[11,13].includes(r.line))add(detail,'p','Line 11 sets the threshold. On line 13, the first 95% refers to the prompt and the second to the revision. Both are 114/120. Follow-up falls from 116 to 113 after three exclusions.')
+ if(x.extra){
+   if(r.inventory===193)add(detail,'aside','The pages and identifiers agree. The draft dates match a cached article display. The newer PubMed and PMC index records give different dates.')
+   if(r.inventory===193)link(detail,'Compare the four date records','../identifier_audit/date_views.csv')
+   if(r.inventory===126)add(detail,'aside','The observations reverse. The complete file does not reverse in the same way.')
+   showFollowup(x.extra)
+ }
+ if(x.extra&&!x.detail.length&&!x.prior.length){
+   let note=add(detail,'details','')
+   add(note,'summary','Earlier review question')
+   add(note,'p',r.remaining)
+ }else add(detail,'p',r.remaining)
+ if(r.category==='references'){
+  if(r.original_category!==r.category)add(detail,'p','Recovered from the combined transparency and references section.')
+  link(detail,'Source review and supporting locations','../ledger_sources/README.md')
+ }
+ let el=add(detail,'p','');link(el,'Frozen draft',r.original);el.append(' · ');link(el,'Method and limits','../ledger_'+r.review+'/README.md')
+ if(x.refs.length){
+  add(detail,'h3','Sources for this line')
+  for(let t of x.refs){
+    let row=add(detail,'p','['+t.number+'] · Bibliography line '+t.line+' · ')
+    link(row,t.id+' · Review support and limits',t.report)
+  }
+ }
+ add(detail,'h3','Original search fragments')
+ add(detail,'p',r.tokens)
+ if(x.detail.length)add(detail,'h3','Review details')
+ for(let q of x.detail){
+ let block=add(detail,'section','')
+ add(block,'div',q.token+(q.value?' → '+q.value:''),'num')
+ add(block,'small',q.state+(q.character?' · character '+q.character:''))
+ if(q.measurement)add(block,'p',q.measurement)
+ if(q.source)add(block,'p',q.source+(q.field?' · '+q.field:''))
+ link(block,'Evidence row '+q.row,q.review)}
+ if(x.prior.length)add(detail,'h3','Earlier table comparisons')
+ for(let t of x.prior){
+ let block=add(detail,'section','')
+ add(block,'strong',t.reported+' · '+t.field)
+ add(block,'p','Source rows '+t.source_rows)
+ link(block,'Original table',t.source);block.append(' · ');link(block,'Check row '+t.review_row,t.review)}
+}
+function render(target=''){
+ let text=query.value.trim().toLowerCase()
+ let a=data.filter(x=>(!opt.value||x.r.document===opt.value)&&(!text||JSON.stringify(x).toLowerCase().includes(text))&&
+ (!filter.value||({flag:x.r.flag,table:x.prior.length,open:!x.prior.length&&!x.detail.length,coverage:x.extra,meaning:[193,126].includes(x.r.inventory),ref:x.r.category==='references'})[filter.value]))
+ list.replaceChildren()
+ by('count').textContent=a.length+' of 490 lines · choose a line to inspect its evidence'
+ for(let x of a){let b=add(list,'button','');b.dataset.key=idOf(x);add(b,'strong',x.r.document+' · '+x.r.line);add(b,'small',x.r.tokens);b.onclick=()=>{select(x);history.replaceState(null,'','#'+idOf(x))}}
+ let item=a.find(x=>idOf(x)===target)||a[0];select(item)
+ list.scrollTop=list.querySelector('[aria-current=true]')?.offsetTop-list.firstChild?.offsetTop||0
+}
+function go(key){by('filters').reset();history.replaceState(null,'','#'+key);render(key)}
+by('filters').oninput=()=>render()
+by('filters').onsubmit=e=>e.preventDefault()
+by('filters').onreset=()=>{opt.value=query.value=filter.value='';render()}
+for(let b of document.querySelectorAll('[data-pick]'))b.onclick=()=>go(b.dataset.pick)
+render(location.hash.slice(1)||'A05-86')
+</script></html>

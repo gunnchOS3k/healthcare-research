@@ -1,0 +1,4 @@
+id,path,title_characters,abstract_tokens,pre_reference_tokens,markdown_tables,conclusion_heading,sha256
+D01,projects/PH-02/D01.md,68,151,1869,2,1,1541f44b895d52f7c086d3df74a0892f68b76a2d346e59cf99f1550012858ea5
+D02,projects/PH-01/D02.md,87,174,1616,2,0,5e1207bf1858396ebee50378602eb94256d29d4dcc45bb285e7989f3928b01a2
+G09,projects/CP-02/G09.md,72,129,1296,1,1,7a7c7485a9c9d19738e6649f72984b897fbec4c737ad25677d64d5f013d7cce3

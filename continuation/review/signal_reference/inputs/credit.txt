@@ -1,0 +1,12 @@
+Gyroscope coefficients adapted into six rows from Table 3 of the following open-access article.
+
+Guiling Zhao, Maolin Tan, Xu Wang, Weidong Liang, Shuai Gao and Zhijian Chen (2023).
+Research on IMU Calibration Model Based on Polar Decomposition.
+Micromachines 14(3), 697. https://doi.org/10.3390/mi14030697
+Article and table at https://www.mdpi.com/2072-666X/14/3/697
+Copyright 2023 by the authors. Creative Commons Attribution 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+Only the gyroscope off-diagonal coefficients were selected. They are arranged here by system and repeat in row-major order in radians. Identity is added separately. These published calibration summaries do not contain raw turntable traces. This exercise applies them to fictional inputs independently of the authors. No endorsement is implied.
+
+The WR-01 synthetic motion files remain local practice material. The article license does not extend to other files in this bundle.

@@ -1,0 +1,12 @@
+test_closed_form_and_all_cells (test_reading_g19.Audit.test_closed_form_and_all_cells) ... ok
+test_historical_subset_via_saved_replay (test_reading_g19.Audit.test_historical_subset_via_saved_replay) ... ok
+test_independent_event_replay (test_reading_g19.Audit.test_independent_event_replay) ... ok
+test_locked_inputs_and_exact_bytes (test_reading_g19.Audit.test_locked_inputs_and_exact_bytes) ... ok
+test_observation_sets_before_any_choice (test_reading_g19.Audit.test_observation_sets_before_any_choice) ... ok
+test_perceived_usability_denominator (test_reading_g19.Audit.test_perceived_usability_denominator) ... ok
+test_published_mean_and_rounding_envelope (test_reading_g19.Audit.test_published_mean_and_rounding_envelope) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.134s
+
+OK

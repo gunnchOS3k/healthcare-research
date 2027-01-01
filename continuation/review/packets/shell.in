@@ -1,0 +1,68 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Private review worksheets · Healthcare research</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.53 system-ui,sans-serif;background:#f3f1ec;color:#152e33;overflow-wrap:anywhere}main{max-width:1180px;margin:auto;padding:20px clamp(14px,4vw,46px) 54px}
+a{color:#00605d;text-underline-offset:3px}header,nav,.row{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}header{border-top:4px solid #183e42;padding:15px 0 20px}header b{margin-right:auto;font-size:17px}
+#workspace{display:grid;grid-template-columns:minmax(215px,29%) minmax(0,1fr);gap:24px;align-items:start}
+aside{position:sticky;top:12px;padding:4px;min-width:0}label{display:block;font-size:14px;font-weight:620}input,select,button,nav a{font:inherit;border:1px solid #90aca6;padding:10px 12px;color:#163c3c;background:white;min-height:44px;border-radius:6px;cursor:pointer}select,input{font-size:16px;cursor:auto;width:100%;margin:5px 0 10px}button:hover,nav a:hover{background:#e0eee8}#list{max-height:56vh;overflow:auto;padding:4px 6px 6px 3px}#list button{text-align:left;font-size:14px;width:100%;display:block;margin-bottom:7px;line-height:1.35}#list span{display:block;margin-bottom:4px;font-size:12px;font-weight:720;letter-spacing:.04em}#list button[aria-current=true]{background:#15474a;color:white;border-color:#15474a}
+#count{margin-right:auto;font-size:14px}.row{margin-bottom:10px}
+article{border:1px solid #e0dfd9;background:white;padding:clamp(16px,3vw,34px);border-radius:8px;min-width:0}
+small{color:#715022;letter-spacing:.06em;text-transform:uppercase;font-weight:680;font-size:12px}
+h1,h2{font:normal clamp(28px,3.6vw,41px)/1.16 Georgia,serif;margin:12px 0}h2{font-size:clamp(24px,2.35vw,30px)}h3{font-size:18px;margin:22px 0 9px}p{margin:12px 0}#about{color:#505d5c;font-size:15px}
+nav{gap:8px;margin:20px 0}nav a{text-decoration:none}#blank{background:#075f5b;color:#fff;border-color:#075f5b}
+section{padding-top:10px;margin:22px 0 0;border-top:2px solid #dbe6e1}code{font-size:.94em;color:#125253}.response{padding:10px 14px;border-left:3px solid #bd8841;background:#faf6ec;font-size:15px}
+:focus-visible{outline:3px solid #a54816;outline-offset:2px}#empty{padding:26px 16px}
+@media(max-width:740px){#workspace{display:block}aside{position:static}#list{max-height:148px}article{margin-top:15px}header{gap:8px;font-size:14px}header b{width:100%}nav a,nav button{font-size:14px}}
+@media print{body{background:white;color:black;font-size:10.5pt}article,main{border:0;padding:0}#workspace{display:block}nav,aside,header,#empty{display:none}h1{font-size:20pt}h2{font-size:16pt}h2,h3{break-after:avoid}.response{padding:6px 0 36px;border:none;border-bottom:1px solid #999;break-inside:avoid;background:white}p{orphans:3;widows:3}}
+</style>
+<main><header><b>Healthcare research · Review worksheets</b>
+<a href="../primary/index.html">Reading room</a><a href="sources.csv">Evidence list</a><a href="plan.md">Review rules</a></header>
+<div id="workspace"><aside aria-label="Find a worksheet">
+<label>Candidate, project or journal<input id="query" type="search" placeholder="Try HA-01 or A02"></label>
+<label>Existing material<select id="history"><option value="">All 50 candidates</option><option value="standalone">Earlier teaching draft</option><option value="component_only">Component only</option><option value="no_text">No registered draft</option></select></label>
+<div class="row"><span id="count" aria-live="polite"></span><button id="clear">Clear</button></div>
+<div id="list"></div></aside>
+<article id="record"><small id="label"></small><h1 id="title" tabindex="-1"></h1><div id="about"></div>
+<nav><a id="blank" download>Download blank worksheet</a><button id="print">Print</button><a id="desk">Read the evidence</a></nav>
+<p>Write in a separate private copy. Use this page for links after downloading. No responses, identities or decisions are collected here.</p>
+<div id="body"></div></article>
+<div id="empty" hidden>No matching record. Clear the filters or try a different ID.</div></div></main>
+<script>
+const sheets=/*SHEETS*/,el=id=>document.getElementById(id)
+const names={standalone:'Earlier teaching draft',component_only:'QI01 component only',no_text:'No registered draft'}
+function choose(r,jump){
+ el('empty').hidden=!!r;el('record').hidden=!r
+ el('body').replaceChildren()
+ if(!r)return
+ el('label').textContent=r.candidate+' · Private review · Release on hold'
+ el('title').textContent=r.question
+ el('about').textContent=names[r.history]+' · '+r.projects.split('|').join(', ')+' · '+r.source_count+' source files · b843906f831e · 1 January 2027 UTC'
+ el('body').innerHTML=r.html
+ el('desk').href='../primary/index.html#'+r.candidate
+ el('blank').href='data:application/octet-stream;base64,'+r.encoded;el('blank').download=r.candidate+'-private-review.md'
+ for(const b of el('list').children)b.setAttribute('aria-current',String(b.dataset.id===r.candidate))
+ if(location.hash!=='#'+r.candidate)history.replaceState(null,'','#'+r.candidate)
+ if(jump){el('title').focus({preventScroll:true});el('record').scrollIntoView({block:'start'})}
+}
+function show(id,jump=false){
+ const q=el('query').value.trim().toLowerCase(),type=el('history').value
+ const visible=sheets.filter(x=>(!type||type===x.history)&&[x.candidate,x.question,x.primary,x.alternate,x.projects].join(' ').toLowerCase().includes(q))
+ el('list').replaceChildren();el('count').textContent=visible.length+' of '+sheets.length
+ for(const r of visible){
+  const b=document.createElement('button'),t=document.createElement('span')
+  t.textContent=r.candidate+' · '+names[r.history];b.dataset.id=r.candidate
+  b.append(t,r.question);b.onclick=()=>choose(r,true);el('list').append(b)
+ }
+ choose(visible.find(r=>r.candidate===id)||visible[0],jump)
+ const active=el('list').querySelector('[aria-current=true]')
+ el('list').scrollTop=active?active.offsetTop-el('list').firstChild.offsetTop:0
+}
+function clear(id,jump=false){el('query').value='';el('history').value='';show(id,jump)}
+el('history').onchange=el('query').oninput=()=>show(location.hash.slice(1))
+el('clear').onclick=()=>clear(location.hash.slice(1))
+el('print').onclick=()=>window.print()
+window.addEventListener('hashchange',()=>clear(location.hash.slice(1),true))
+clear(location.hash.slice(1)||'A02')
+</script></html>

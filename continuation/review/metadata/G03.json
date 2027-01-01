@@ -1,0 +1,47 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:simulation AND TITLE_ABS:staffing AND TITLE_ABS:hospital AND TITLE_ABS:overtime AND TITLE_ABS:patient AND TITLE_ABS:flow",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Asimulation+AND+TITLE_ABS%3Astaffing+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Aovertime+AND+TITLE_ABS%3Apatient+AND+TITLE_ABS%3Aflow&format=json&pageSize=6&resultType=core",
+ "total": 2,
+ "records": [
+  {
+   "pmid": "35862214",
+   "doi": "10.5435/jaaos-d-21-01217",
+   "pmcid": null,
+   "title": "An Anesthesia Block Room Is Financially Net Positive for a Hospital Performing Arthroplasty.",
+   "authorString": "Toor J, Saleh I, Abbas A, Abouali J, Wong P, Chan TCY, Sarhangian V.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "33761931",
+   "doi": "10.1186/s12913-021-06234-5",
+   "pmcid": "PMC7992985",
+   "title": "Simulation-based evaluation of operating room management policies.",
+   "authorString": "Schoenfelder J, Kohl S, Glaser M, McRae S, Brunner JO, Koperna T.",
+   "pubYear": "2021",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC health services research",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:47.338607+00:00"
+}

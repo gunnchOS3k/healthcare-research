@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 296" font-family="sans-serif">
+<title>Fictional outreach routes without disruption in one-way minutes</title>
+<rect width="810" height="296" fill="white"/>
+<text x="20" y="30" font-size="17">Central · one-way min</text>
+<rect x="20" y="48" width="59" height="61" fill="#f2d7bf"/>
+<text x="28" y="70">A*</text>
+<text x="28" y="93">50</text>
+<rect x="82" y="48" width="59" height="61" fill="#f2d7bf"/>
+<text x="90" y="70">B*</text>
+<text x="90" y="93">43</text>
+<rect x="144" y="48" width="59" height="61" fill="#c5e5dd"/>
+<text x="152" y="70">C*</text>
+<text x="152" y="93">30</text>
+<rect x="206" y="48" width="59" height="61" fill="#c5e5dd"/>
+<text x="214" y="70">D</text>
+<text x="214" y="93">20</text>
+<rect x="20" y="112" width="59" height="61" fill="#f2d7bf"/>
+<text x="28" y="134">E*</text>
+<text x="28" y="157">36</text>
+<rect x="82" y="112" width="59" height="61" fill="#c5e5dd"/>
+<text x="90" y="134">F</text>
+<text x="90" y="157">12</text>
+<rect x="144" y="112" width="59" height="61" fill="#c5e5dd"/>
+<text x="152" y="134">G</text>
+<text x="152" y="157">10</text>
+<rect x="206" y="112" width="59" height="61" fill="#f2d7bf"/>
+<text x="214" y="134">H*</text>
+<text x="214" y="157">39</text>
+<rect x="20" y="176" width="59" height="61" fill="#f2d7bf"/>
+<text x="28" y="198">I*</text>
+<text x="28" y="221">47</text>
+<rect x="82" y="176" width="59" height="61" fill="#c5e5dd"/>
+<text x="90" y="198">J</text>
+<text x="90" y="221">28</text>
+<rect x="144" y="176" width="59" height="61" fill="#c5e5dd"/>
+<text x="152" y="198">K</text>
+<text x="152" y="221">25</text>
+<rect x="206" y="176" width="59" height="61" fill="#f2d7bf"/>
+<text x="214" y="198">L</text>
+<text x="214" y="221">32</text>
+<text x="285" y="30" font-size="17">North · one-way min</text>
+<rect x="285" y="48" width="59" height="61" fill="#c5e5dd"/>
+<text x="293" y="70">A*</text>
+<text x="293" y="93">25</text>
+<rect x="347" y="48" width="59" height="61" fill="#c5e5dd"/>
+<text x="355" y="70">B*</text>
+<text x="355" y="93">12</text>
+<rect x="409" y="48" width="59" height="61" fill="#c5e5dd"/>
+<text x="417" y="70">C*</text>
+<text x="417" y="93">15</text>
+<rect x="471" y="48" width="59" height="61" fill="#c5e5dd"/>
+<text x="479" y="70">D</text>
+<text x="479" y="93">20</text>
+<rect x="285" y="112" width="59" height="61" fill="#f2d7bf"/>
+<text x="293" y="134">E*</text>
+<text x="293" y="157">40</text>
+<rect x="347" y="112" width="59" height="61" fill="#c5e5dd"/>
+<text x="355" y="134">F</text>
+<text x="355" y="157">20</text>
+<rect x="409" y="112" width="59" height="61" fill="#c5e5dd"/>
+<text x="417" y="134">G</text>
+<text x="417" y="157">22</text>
+<rect x="471" y="112" width="59" height="61" fill="#f2d7bf"/>
+<text x="479" y="134">H*</text>
+<text x="479" y="157">37</text>
+<rect x="285" y="176" width="59" height="61" fill="#f2d7bf"/>
+<text x="293" y="198">I*</text>
+<text x="293" y="221">52</text>
+<rect x="347" y="176" width="59" height="61" fill="#c5e5dd"/>
+<text x="355" y="198">J</text>
+<text x="355" y="221">30</text>
+<rect x="409" y="176" width="59" height="61" fill="#c5e5dd"/>
+<text x="417" y="198">K</text>
+<text x="417" y="221">27</text>
+<rect x="471" y="176" width="59" height="61" fill="#f2d7bf"/>
+<text x="479" y="198">L</text>
+<text x="479" y="221">32</text>
+<text x="550" y="30" font-size="17">West · one-way min</text>
+<rect x="550" y="48" width="59" height="61" fill="#f2d7bf"/>
+<text x="558" y="70">A*</text>
+<text x="558" y="93">38</text>
+<rect x="612" y="48" width="59" height="61" fill="#f2d7bf"/>
+<text x="620" y="70">B*</text>
+<text x="620" y="93">35</text>
+<rect x="674" y="48" width="59" height="61" fill="#f2d7bf"/>
+<text x="682" y="70">C*</text>
+<text x="682" y="93">52</text>
+<rect x="736" y="48" width="59" height="61" fill="#c5e5dd"/>
+<text x="744" y="70">D</text>
+<text x="744" y="93">20</text>
+<rect x="550" y="112" width="59" height="61" fill="#c5e5dd"/>
+<text x="558" y="134">E*</text>
+<text x="558" y="157">12</text>
+<rect x="612" y="112" width="59" height="61" fill="#c5e5dd"/>
+<text x="620" y="134">F</text>
+<text x="620" y="157">20</text>
+<rect x="674" y="112" width="59" height="61" fill="#c5e5dd"/>
+<text x="682" y="134">G</text>
+<text x="682" y="157">22</text>
+<rect x="736" y="112" width="59" height="61" fill="#f2d7bf"/>
+<text x="744" y="134">H*</text>
+<text x="744" y="157">53</text>
+<rect x="550" y="176" width="59" height="61" fill="#c5e5dd"/>
+<text x="558" y="198">I*</text>
+<text x="558" y="221">26</text>
+<rect x="612" y="176" width="59" height="61" fill="#c5e5dd"/>
+<text x="620" y="198">J</text>
+<text x="620" y="221">30</text>
+<rect x="674" y="176" width="59" height="61" fill="#c5e5dd"/>
+<text x="682" y="198">K</text>
+<text x="682" y="221">27</text>
+<rect x="736" y="176" width="59" height="61" fill="#f2d7bf"/>
+<text x="744" y="198">L</text>
+<text x="744" y="221">32</text>
+<text x="20" y="272">* No alternate · Green marks journeys of 30 minutes or less · Illustrative grid only</text></svg>

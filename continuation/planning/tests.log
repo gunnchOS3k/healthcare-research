@@ -1,0 +1,9 @@
+test_allocation (test_planning.Checks.test_allocation) ... ok
+test_phase (test_planning.Checks.test_phase) ... ok
+test_rebuild (test_planning.Checks.test_rebuild) ... ok
+test_union (test_planning.Checks.test_union) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.016s
+
+OK

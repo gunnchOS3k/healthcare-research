@@ -1,0 +1,2 @@
+# Five-year conditional threshold
+Use the upfront cost, annual maximum, hypothetical USD per avoided visit and 5-year profiles. One denotes an active year. Assume constant whole visits per active year, calendar-year-end cash at 0%, 50% or 100% conversion, discounted at 0%, 5% or 10% annually. Exclude other costs. Find annual and total visits required, capacity feasibility and discounted net USD at 40 and 80. Prove the smallest sufficient count by testing one fewer. For zero benefit mark no solution. State what evidence a real decision would require.

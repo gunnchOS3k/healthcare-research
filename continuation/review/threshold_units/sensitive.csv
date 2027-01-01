@@ -1,0 +1,13 @@
+tolerance,row,column,absolute_implied,printed_7h,printed_560min,implied_7h,implied_560min
+100,CR,N,428,1,0,1,0
+100,C,N,521,1,0,1,0
+115,BL,RN,473,1,0,1,0
+115,BL,C,442,1,0,1,0
+115,CR,RN,516,1,0,1,0
+115,CN,C,515,1,0,1,0
+130,BL,RN,479,1,0,1,0
+130,BL,C,458,1,0,1,0
+130,CR,RN,535,0,0,1,0
+130,CR,R,447,1,0,1,0
+130,RN,CN,425,1,0,1,0
+130,CN,C,512,1,0,1,0

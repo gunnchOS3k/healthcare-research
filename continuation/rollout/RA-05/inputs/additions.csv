@@ -1,0 +1,7 @@
+gate,topic,record,review_day,result,steward
+G2,usage rights,Scope02,20,verified,ResearchOffice
+G5,accessibility,Access02,25,verified,Design
+G1,technical replay,Rebuild02,45,verified,Engineering
+G3,independent oversight,Observer02,45,verified,Methods
+G4,resource estimate,Cost02,45,verified,Finance
+G6,stop procedure,Hold02,45,verified,Operations

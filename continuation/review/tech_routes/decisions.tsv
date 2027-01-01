@@ -1,0 +1,6 @@
+candidate	cases	positives	groups	mixed_groups	in_mixed_groups	max_wrong	full_key_max_wrong
+E01	136	28	16	15	135	54	0
+E02	144	12	12	3	36	24	0
+E03	324	72	9	6	216	144	0
+E04	720	180	11	4	360	216	0
+E05	24	11	6	6	24	22	0

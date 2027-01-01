@@ -1,0 +1,12 @@
+test_all_key_totals_and_incremental_prices (test_panel.Panel.test_all_key_totals_and_incremental_prices) ... ok
+test_clean_candidate_archive_and_rebuild (test_panel.Panel.test_clean_candidate_archive_and_rebuild) ... ok
+test_every_subset_every_advance (test_panel.Panel.test_every_subset_every_advance) ... ok
+test_input_and_links (test_panel.Panel.test_input_and_links) ... ok
+test_ledger_and_negotiation (test_panel.Panel.test_ledger_and_negotiation) ... ok
+test_private_fixture_replay (test_panel.Panel.test_private_fixture_replay) ... ok
+test_sheet_counts_and_terms (test_panel.Panel.test_sheet_counts_and_terms) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.021s
+
+OK

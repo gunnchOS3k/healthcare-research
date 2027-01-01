@@ -1,0 +1,5 @@
+Synthetic next-day arrivals. Mean absolute error across 448 area-days
+lag7 3.895
+mean7 5.486
+weekday4 3.654
+neighbors3 3.575

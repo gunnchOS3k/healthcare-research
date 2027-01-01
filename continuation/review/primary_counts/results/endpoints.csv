@@ -1,0 +1,9 @@
+assignment,cadence,case,calibration_sum_rate,effective_full_frame_units,frequency_ratio,observed,predicted,predicted_low,predicted_high,overlap,relative_absolute_error_pct
+table,nested,P1,40.18,0.900392157,1/9,4.50,4.464444,4.463333,4.465556,disjoint,0.790123
+table,nested,P26,40.18,0.900392157,4/3,53.60,53.573333,53.560000,53.586667,disjoint,0.049751
+table,additive,P1,40.18,0.578823529,1/14,4.50,2.870000,2.869286,2.870714,disjoint,36.222222
+table,additive,P26,40.18,0.578823529,11/7,53.60,63.140000,63.124286,63.155714,disjoint,17.798507
+paragraph,nested,P1,40.18,0.900392157,4/3,4.50,53.573333,53.560000,53.586667,disjoint,1090.518519
+paragraph,nested,P26,40.18,0.900392157,1/9,53.60,4.464444,4.463333,4.465556,disjoint,91.670813
+paragraph,additive,P1,40.18,0.578823529,11/7,4.50,63.140000,63.124286,63.155714,disjoint,1303.111111
+paragraph,additive,P26,40.18,0.578823529,1/14,53.60,2.870000,2.869286,2.870714,disjoint,94.645522

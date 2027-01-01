@@ -1,0 +1,127 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:FHIR AND TITLE_ABS:hospital AND TITLE_ABS:decision AND TITLE_ABS:support AND TITLE_ABS:interoperability",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3AFHIR+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Adecision+AND+TITLE_ABS%3Asupport+AND+TITLE_ABS%3Ainteroperability&format=json&pageSize=6&resultType=core",
+ "total": 17,
+ "records": [
+  {
+   "pmid": "41041771",
+   "doi": "10.3233/shti251523",
+   "pmcid": null,
+   "title": "Integrating Garmin Wearable Data into FHIR-Based Health Systems for Improved Interoperability.",
+   "authorString": "Abedian S, Yesakov E, Ostrovskiy S, Hussein R.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Studies in health technology and informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41477957",
+   "doi": "10.1016/j.transci.2025.104301",
+   "pmcid": null,
+   "title": "A real-time dashboard for optimizing blood product utilization through a FHIR-based data integration pipeline.",
+   "authorString": "Schmidt CS, Wutzkowsky J, Schäfer H, Reinartz L, Chahin H, Winnekens P, Alsulaiman JA, Temme C, Lenz V, Hosch R, Nensa F, Friedrich CM, Böckmann B, Horn PA.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Transfusion and apheresis science : official journal of the World Apheresis Association : official journal of the European Society for Haemapheresis",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40380408",
+   "doi": "10.3233/shti250296",
+   "pmcid": null,
+   "title": "Standards-Based Interoperability for Clinical Decision Support Systems.",
+   "authorString": "Grob M, Hauptfeld L, Rappelsberger A, Adlassnig KP.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Studies in health technology and informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40737605",
+   "doi": "10.2196/68171",
+   "pmcid": "PMC12310147",
+   "title": "Leveraging Interoperable Electronic Health Record (EHR) Data for Distributed Analyses in Clinical Research: Technical Implementation Report of the HELP Study.",
+   "authorString": "Palm J, Saleh K, Scherag A, Ammon D.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR medical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41687005",
+   "doi": "10.2196/78144",
+   "pmcid": "PMC12904346",
+   "title": "Overview of a User-Centered, Mixed-Methods Process for Designing Interconnected and Focused Mobile Applications on Patient Care Environment (InterFACE): Augmented-Reality Decision Support System for Pediatric Resuscitation.",
+   "authorString": "Ehrler F, Rajic A, De Masi A, Olanka S, Generelli M, Davidson J, Lin Y, Kim K, Rebours PL, Ibrahim M, Duncan D, Kang R, Manzano S, Cheng A, Siebert JN.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR human factors",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "38893064",
+   "doi": "10.3390/jcm13113353",
+   "pmcid": "PMC11172530",
+   "title": "Use of Real-World FHIR Data Combined with Context-Sensitive Decision Modeling to Guide Sentinel Biopsy in Melanoma.",
+   "authorString": "Beckmann CL, Lodde G, Swoboda J, Livingstone E, Böckmann B.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of clinical medicine",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:39:04.479185+00:00"
+}

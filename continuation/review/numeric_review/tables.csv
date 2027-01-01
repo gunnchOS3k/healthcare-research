@@ -1,0 +1,555 @@
+prior_line,document,line,column,reported,original,source_rows,field,review,review_row,verdict
+2,A02,37,3,32.10,projects/HA-01/results/case_mix.csv,2,intake_total_min,../ledger_ops/results/prior.csv,2,arithmetic only
+3,A02,37,4,20.29,projects/HA-01/results/case_mix.csv,2,bay_total_min,../ledger_ops/results/prior.csv,3,arithmetic only
+4,A02,37,5,-11.81,projects/HA-01/results/case_mix.csv,2,difference_min,../ledger_ops/results/prior.csv,4,arithmetic only
+5,A02,37,5,-12.63,projects/HA-01/results/case_mix.csv,2,lower_min,../ledger_ops/results/prior.csv,5,arithmetic only
+6,A02,37,5,-10.98,projects/HA-01/results/case_mix.csv,2,upper_min,../ledger_ops/results/prior.csv,6,arithmetic only
+7,A02,37,6,458,projects/HA-01/results/case_mix.csv,2,better_days,../ledger_ops/results/prior.csv,7,arithmetic only
+8,A02,37,6,500,projects/HA-01/results/case_mix.csv,2,days,../ledger_ops/results/prior.csv,8,arithmetic only
+9,A02,38,3,69.72,projects/HA-01/results/case_mix.csv,3,intake_total_min,../ledger_ops/results/prior.csv,9,arithmetic only
+10,A02,38,4,45.95,projects/HA-01/results/case_mix.csv,3,bay_total_min,../ledger_ops/results/prior.csv,10,arithmetic only
+11,A02,38,5,-23.78,projects/HA-01/results/case_mix.csv,3,difference_min,../ledger_ops/results/prior.csv,11,arithmetic only
+12,A02,38,5,-24.69,projects/HA-01/results/case_mix.csv,3,lower_min,../ledger_ops/results/prior.csv,12,arithmetic only
+13,A02,38,5,-22.87,projects/HA-01/results/case_mix.csv,3,upper_min,../ledger_ops/results/prior.csv,13,arithmetic only
+14,A02,38,6,498,projects/HA-01/results/case_mix.csv,3,better_days,../ledger_ops/results/prior.csv,14,arithmetic only
+15,A02,38,6,500,projects/HA-01/results/case_mix.csv,3,days,../ledger_ops/results/prior.csv,15,arithmetic only
+16,A02,39,3,2.87,projects/HA-01/results/case_mix.csv,4,intake_total_min,../ledger_ops/results/prior.csv,16,arithmetic only
+17,A02,39,4,13.14,projects/HA-01/results/case_mix.csv,4,bay_total_min,../ledger_ops/results/prior.csv,17,arithmetic only
+18,A02,39,5,+10.27,projects/HA-01/results/case_mix.csv,4,difference_min,../ledger_ops/results/prior.csv,18,arithmetic only
+19,A02,39,5,+9.52,projects/HA-01/results/case_mix.csv,4,lower_min,../ledger_ops/results/prior.csv,19,arithmetic only
+20,A02,39,5,+11.01,projects/HA-01/results/case_mix.csv,4,upper_min,../ledger_ops/results/prior.csv,20,arithmetic only
+21,A02,39,6,0,projects/HA-01/results/case_mix.csv,4,better_days,../ledger_ops/results/prior.csv,21,arithmetic only
+22,A02,39,6,500,projects/HA-01/results/case_mix.csv,4,days,../ledger_ops/results/prior.csv,22,arithmetic only
+23,A02,40,3,7.20,projects/HA-01/results/case_mix.csv,5,intake_total_min,../ledger_ops/results/prior.csv,23,arithmetic only
+24,A02,40,4,30.85,projects/HA-01/results/case_mix.csv,5,bay_total_min,../ledger_ops/results/prior.csv,24,arithmetic only
+25,A02,40,5,+23.64,projects/HA-01/results/case_mix.csv,5,difference_min,../ledger_ops/results/prior.csv,25,arithmetic only
+26,A02,40,5,+22.30,projects/HA-01/results/case_mix.csv,5,lower_min,../ledger_ops/results/prior.csv,26,arithmetic only
+27,A02,40,5,+24.99,projects/HA-01/results/case_mix.csv,5,upper_min,../ledger_ops/results/prior.csv,27,arithmetic only
+28,A02,40,6,0,projects/HA-01/results/case_mix.csv,5,better_days,../ledger_ops/results/prior.csv,28,arithmetic only
+29,A02,40,6,500,projects/HA-01/results/case_mix.csv,5,days,../ledger_ops/results/prior.csv,29,arithmetic only
+30,A02,52,2,+2.56,projects/HA-01/results/frontier.csv,7,difference_min,../ledger_ops/results/prior.csv,30,arithmetic only
+31,A02,52,3,+2.70,projects/HA-01/results/recheck.csv,2,difference_min,../ledger_ops/results/prior.csv,31,arithmetic only
+32,A02,52,4,4.26,projects/HA-01/results/frontier.csv,7,bay_long_pct,../ledger_ops/results/prior.csv,32,arithmetic only
+33,A02,52,5,4.02,projects/HA-01/results/frontier.csv,7,intake_long_pct,../ledger_ops/results/prior.csv,33,arithmetic only
+34,A02,53,2,-0.15,projects/HA-01/results/frontier.csv,8,difference_min,../ledger_ops/results/prior.csv,34,arithmetic only
+35,A02,53,3,+0.22,projects/HA-01/results/recheck.csv,3,difference_min,../ledger_ops/results/prior.csv,35,arithmetic only
+36,A02,53,4,4.60,projects/HA-01/results/frontier.csv,8,bay_long_pct,../ledger_ops/results/prior.csv,36,arithmetic only
+37,A02,53,5,6.32,projects/HA-01/results/frontier.csv,8,intake_long_pct,../ledger_ops/results/prior.csv,37,arithmetic only
+38,A02,54,2,-3.09,projects/HA-01/results/frontier.csv,9,difference_min,../ledger_ops/results/prior.csv,38,arithmetic only
+39,A02,54,3,-2.51,projects/HA-01/results/recheck.csv,4,difference_min,../ledger_ops/results/prior.csv,39,arithmetic only
+40,A02,54,4,5.22,projects/HA-01/results/frontier.csv,9,bay_long_pct,../ledger_ops/results/prior.csv,40,arithmetic only
+41,A02,54,5,9.36,projects/HA-01/results/frontier.csv,9,intake_long_pct,../ledger_ops/results/prior.csv,41,arithmetic only
+42,A05,64,3,18610.60,projects/HF-01/results/decisions.csv,3,npv_usd,../ledger_finance/results/prior.csv,2,arithmetic only
+43,A05,64,4,30859.08,projects/HF-01/results/decisions.csv,4,npv_usd,../ledger_finance/results/prior.csv,3,arithmetic only
+44,A05,65,3,-18250.05,projects/HF-01/results/decisions.csv,6,npv_usd,../ledger_finance/results/prior.csv,4,arithmetic only
+45,A05,65,4,-6001.57,projects/HF-01/results/decisions.csv,7,npv_usd,../ledger_finance/results/prior.csv,5,arithmetic only
+46,A05,66,3,-38591.01,projects/HF-01/results/decisions.csv,9,npv_usd,../ledger_finance/results/prior.csv,6,arithmetic only
+47,A05,66,4,-26342.53,projects/HF-01/results/decisions.csv,10,npv_usd,../ledger_finance/results/prior.csv,7,arithmetic only
+48,A05,67,3,62303.82,projects/HF-01/results/decisions.csv,12,npv_usd,../ledger_finance/results/prior.csv,8,arithmetic only
+49,A05,67,4,74552.31,projects/HF-01/results/decisions.csv,13,npv_usd,../ledger_finance/results/prior.csv,9,arithmetic only
+50,A05,68,3,-138693.82,projects/HF-01/results/decisions.csv,15,npv_usd,../ledger_finance/results/prior.csv,10,arithmetic only
+51,A05,68,4,-126445.34,projects/HF-01/results/decisions.csv,16,npv_usd,../ledger_finance/results/prior.csv,11,arithmetic only
+52,A05,69,3,18610.60,projects/HF-01/results/decisions.csv,18,npv_usd,../ledger_finance/results/prior.csv,12,arithmetic only
+53,A05,69,4,30859.08,projects/HF-01/results/decisions.csv,19,npv_usd,../ledger_finance/results/prior.csv,13,arithmetic only
+54,A05,70,3,18610.60,projects/HF-01/results/decisions.csv,21,npv_usd,../ledger_finance/results/prior.csv,14,arithmetic only
+55,A05,70,4,30859.08,projects/HF-01/results/decisions.csv,22,npv_usd,../ledger_finance/results/prior.csv,15,arithmetic only
+56,A05,79,2,48.493,projects/HF-01/results/switches.csv,3,break_even_pct,../ledger_finance/results/prior.csv,16,arithmetic only
+57,A05,79,2,50,projects/HF-01/results/switches.csv,3,first_positive_grid_pct,../ledger_finance/results/prior.csv,17,arithmetic only
+58,A05,79,3,63.334,projects/HF-01/results/switches.csv,9,break_even_pct,../ledger_finance/results/prior.csv,18,arithmetic only
+59,A05,79,3,65,projects/HF-01/results/switches.csv,9,first_positive_grid_pct,../ledger_finance/results/prior.csv,19,arithmetic only
+60,A05,80,2,44.210,projects/HF-01/results/switches.csv,4,break_even_pct,../ledger_finance/results/prior.csv,20,arithmetic only
+61,A05,80,2,45,projects/HF-01/results/switches.csv,4,first_positive_grid_pct,../ledger_finance/results/prior.csv,21,arithmetic only
+62,A05,80,3,57.741,projects/HF-01/results/switches.csv,10,break_even_pct,../ledger_finance/results/prior.csv,22,arithmetic only
+63,A05,80,3,60,projects/HF-01/results/switches.csv,10,first_positive_grid_pct,../ledger_finance/results/prior.csv,23,arithmetic only
+64,A05,80,2,44.210,projects/HF-01/results/switches.csv,5,break_even_pct,../ledger_finance/results/prior.csv,24,arithmetic only
+65,A05,80,2,45,projects/HF-01/results/switches.csv,5,first_positive_grid_pct,../ledger_finance/results/prior.csv,25,arithmetic only
+66,A05,80,3,57.741,projects/HF-01/results/switches.csv,11,break_even_pct,../ledger_finance/results/prior.csv,26,arithmetic only
+67,A05,80,3,60,projects/HF-01/results/switches.csv,11,first_positive_grid_pct,../ledger_finance/results/prior.csv,27,arithmetic only
+68,A05,80,2,44.210,projects/HF-01/results/switches.csv,6,break_even_pct,../ledger_finance/results/prior.csv,28,arithmetic only
+69,A05,80,2,45,projects/HF-01/results/switches.csv,6,first_positive_grid_pct,../ledger_finance/results/prior.csv,29,arithmetic only
+70,A05,80,3,57.741,projects/HF-01/results/switches.csv,12,break_even_pct,../ledger_finance/results/prior.csv,30,arithmetic only
+71,A05,80,3,60,projects/HF-01/results/switches.csv,12,first_positive_grid_pct,../ledger_finance/results/prior.csv,31,arithmetic only
+72,A05,80,2,44.210,projects/HF-01/results/switches.csv,7,break_even_pct,../ledger_finance/results/prior.csv,32,arithmetic only
+73,A05,80,2,45,projects/HF-01/results/switches.csv,7,first_positive_grid_pct,../ledger_finance/results/prior.csv,33,arithmetic only
+74,A05,80,3,57.741,projects/HF-01/results/switches.csv,13,break_even_pct,../ledger_finance/results/prior.csv,34,arithmetic only
+75,A05,80,3,60,projects/HF-01/results/switches.csv,13,first_positive_grid_pct,../ledger_finance/results/prior.csv,35,arithmetic only
+76,A05,35,2,5000,projects/HF-01/results/budget.csv,8,capital_usd,../ledger_finance/results/prior.csv,36,arithmetic only
+77,A05,35,3,88000,projects/HF-01/results/budget.csv,14,capital_usd,../ledger_finance/results/prior.csv,37,arithmetic only
+78,A05,36,2,30000,projects/HF-01/results/budget.csv,10,operating_usd,../ledger_finance/results/prior.csv,38,arithmetic only
+79,A05,36,3,8000,projects/HF-01/results/budget.csv,16,operating_usd,../ledger_finance/results/prior.csv,39,arithmetic only
+80,A05,37,2,4000,projects/HF-01/results/budget.csv,8 9 10 11 12 13,year 1 operating - year 2 operating,../ledger_finance/results/prior.csv,40,arithmetic only
+81,A05,37,3,4000,projects/HF-01/results/budget.csv,14 15 16 17 18 19,year 1 operating - year 2 operating,../ledger_finance/results/prior.csv,41,arithmetic only
+82,A05,38,2,34000,projects/HF-01/results/budget.csv,9,operating_usd,../ledger_finance/results/prior.csv,42,arithmetic only
+83,A05,38,3,12000,projects/HF-01/results/budget.csv,15,operating_usd,../ledger_finance/results/prior.csv,43,arithmetic only
+84,A04,35,2,10,projects/HW-01/results/cohorts_summary.csv,2,exits,../ledger_methods/prior.csv,2,arithmetic only
+85,A04,35,2,100,projects/HW-01/results/cohorts_summary.csv,2,staff,../ledger_methods/prior.csv,3,arithmetic only
+86,A04,35,3,16,projects/HW-01/results/cohorts_summary.csv,3,exits,../ledger_methods/prior.csv,4,arithmetic only
+87,A04,35,3,400,projects/HW-01/results/cohorts_summary.csv,3,staff,../ledger_methods/prior.csv,5,arithmetic only
+88,A04,35,4,26,projects/HW-01/results/cohorts_summary.csv,4,exits,../ledger_methods/prior.csv,6,arithmetic only
+89,A04,35,4,500,projects/HW-01/results/cohorts_summary.csv,4,staff,../ledger_methods/prior.csv,7,arithmetic only
+90,A04,35,5,425,projects/HW-01/results/cohorts_summary.csv,4,respondents,../ledger_methods/prior.csv,8,arithmetic only
+91,A04,35,5,500,projects/HW-01/results/cohorts_summary.csv,4,staff,../ledger_methods/prior.csv,9,arithmetic only
+92,A04,35,6,110,projects/HW-01/results/cohorts_summary.csv,4,yes,../ledger_methods/prior.csv,10,arithmetic only
+93,A04,35,6,425,projects/HW-01/results/cohorts_summary.csv,4,respondents,../ledger_methods/prior.csv,11,arithmetic only
+94,A04,35,7,22.0,projects/HW-01/results/cohorts_summary.csv,4,low_pct,../ledger_methods/prior.csv,12,arithmetic only
+95,A04,35,7,37.0,projects/HW-01/results/cohorts_summary.csv,4,high_pct,../ledger_methods/prior.csv,13,arithmetic only
+96,A04,36,2,36,projects/HW-01/results/cohorts_summary.csv,5,exits,../ledger_methods/prior.csv,14,arithmetic only
+97,A04,36,2,400,projects/HW-01/results/cohorts_summary.csv,5,staff,../ledger_methods/prior.csv,15,arithmetic only
+98,A04,36,3,3,projects/HW-01/results/cohorts_summary.csv,6,exits,../ledger_methods/prior.csv,16,arithmetic only
+99,A04,36,3,100,projects/HW-01/results/cohorts_summary.csv,6,staff,../ledger_methods/prior.csv,17,arithmetic only
+100,A04,36,4,39,projects/HW-01/results/cohorts_summary.csv,7,exits,../ledger_methods/prior.csv,18,arithmetic only
+101,A04,36,4,500,projects/HW-01/results/cohorts_summary.csv,7,staff,../ledger_methods/prior.csv,19,arithmetic only
+102,A04,36,5,350,projects/HW-01/results/cohorts_summary.csv,7,respondents,../ledger_methods/prior.csv,20,arithmetic only
+103,A04,36,5,500,projects/HW-01/results/cohorts_summary.csv,7,staff,../ledger_methods/prior.csv,21,arithmetic only
+104,A04,36,6,161,projects/HW-01/results/cohorts_summary.csv,7,yes,../ledger_methods/prior.csv,22,arithmetic only
+105,A04,36,6,350,projects/HW-01/results/cohorts_summary.csv,7,respondents,../ledger_methods/prior.csv,23,arithmetic only
+106,A04,36,7,32.2,projects/HW-01/results/cohorts_summary.csv,7,low_pct,../ledger_methods/prior.csv,24,arithmetic only
+107,A04,36,7,62.2,projects/HW-01/results/cohorts_summary.csv,7,high_pct,../ledger_methods/prior.csv,25,arithmetic only
+108,A04,42,2,-7,projects/HW-01/results/exit_grid.csv,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122,min gap,../ledger_methods/prior.csv,26,arithmetic only
+109,A04,42,2,+5,projects/HW-01/results/exit_grid.csv,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122,max gap,../ledger_methods/prior.csv,27,arithmetic only
+110,A04,42,3,45,projects/HW-01/results/exit_grid.csv,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122,sum reversal,../ledger_methods/prior.csv,28,arithmetic only
+111,A04,42,3,121,projects/HW-01/results/exit_grid.csv,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122,rows,../ledger_methods/prior.csv,29,arithmetic only
+112,A04,42,4,0,projects/HW-01/results/exit_grid.csv,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122,ties,../ledger_methods/prior.csv,30,arithmetic only
+113,A04,43,2,-6,projects/HW-01/results/exit_grid.csv,123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243,min gap,../ledger_methods/prior.csv,31,arithmetic only
+114,A04,43,2,+6,projects/HW-01/results/exit_grid.csv,123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243,max gap,../ledger_methods/prior.csv,32,arithmetic only
+115,A04,43,3,0,projects/HW-01/results/exit_grid.csv,123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243,sum reversal,../ledger_methods/prior.csv,33,arithmetic only
+116,A04,43,3,121,projects/HW-01/results/exit_grid.csv,123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243,rows,../ledger_methods/prior.csv,34,arithmetic only
+117,A04,43,4,11,projects/HW-01/results/exit_grid.csv,123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243,ties,../ledger_methods/prior.csv,35,arithmetic only
+118,A04,44,2,-5,projects/HW-01/results/exit_grid.csv,244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364,min gap,../ledger_methods/prior.csv,36,arithmetic only
+119,A04,44,2,+7,projects/HW-01/results/exit_grid.csv,244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364,max gap,../ledger_methods/prior.csv,37,arithmetic only
+120,A04,44,3,45,projects/HW-01/results/exit_grid.csv,244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364,sum reversal,../ledger_methods/prior.csv,38,arithmetic only
+121,A04,44,3,121,projects/HW-01/results/exit_grid.csv,244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364,rows,../ledger_methods/prior.csv,39,arithmetic only
+122,A04,44,4,0,projects/HW-01/results/exit_grid.csv,244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364,ties,../ledger_methods/prior.csv,40,arithmetic only
+123,QI01,37,2,96,projects/HQ-05/results/phases.csv,2,complete,../ledger_methods/prior.csv,175,arithmetic only
+124,QI01,37,2,120,projects/HQ-05/results/phases.csv,2,eligible,../ledger_methods/prior.csv,176,arithmetic only
+125,QI01,37,3,80.00,projects/HQ-05/results/phases.csv,2,complete_pct,../ledger_methods/prior.csv,177,arithmetic only
+126,QI01,37,4,1560,projects/HQ-05/results/phases.csv,2,mean_min × eligible,../ledger_methods/prior.csv,178,arithmetic only
+127,QI01,37,5,13.0,projects/HQ-05/results/phases.csv,2,mean_min,../ledger_methods/prior.csv,179,arithmetic only
+128,QI01,38,2,114,projects/HQ-05/results/phases.csv,3,complete,../ledger_methods/prior.csv,180,arithmetic only
+129,QI01,38,2,120,projects/HQ-05/results/phases.csv,3,eligible,../ledger_methods/prior.csv,181,arithmetic only
+130,QI01,38,3,95.00,projects/HQ-05/results/phases.csv,3,complete_pct,../ledger_methods/prior.csv,182,arithmetic only
+131,QI01,38,4,1980,projects/HQ-05/results/phases.csv,3,mean_min × eligible,../ledger_methods/prior.csv,183,arithmetic only
+132,QI01,38,5,16.5,projects/HQ-05/results/phases.csv,3,mean_min,../ledger_methods/prior.csv,184,arithmetic only
+133,QI01,39,2,114,projects/HQ-05/results/phases.csv,4,complete,../ledger_methods/prior.csv,185,arithmetic only
+134,QI01,39,2,120,projects/HQ-05/results/phases.csv,4,eligible,../ledger_methods/prior.csv,186,arithmetic only
+135,QI01,39,3,95.00,projects/HQ-05/results/phases.csv,4,complete_pct,../ledger_methods/prior.csv,187,arithmetic only
+136,QI01,39,4,1680,projects/HQ-05/results/phases.csv,4,mean_min × eligible,../ledger_methods/prior.csv,188,arithmetic only
+137,QI01,39,5,14.0,projects/HQ-05/results/phases.csv,4,mean_min,../ledger_methods/prior.csv,189,arithmetic only
+138,QI01,40,2,116,projects/HQ-05/results/phases.csv,5,complete,../ledger_methods/prior.csv,190,arithmetic only
+139,QI01,40,2,120,projects/HQ-05/results/phases.csv,5,eligible,../ledger_methods/prior.csv,191,arithmetic only
+140,QI01,40,3,96.67,projects/HQ-05/results/phases.csv,5,complete_pct,../ledger_methods/prior.csv,192,arithmetic only
+141,QI01,40,4,1620,projects/HQ-05/results/phases.csv,5,mean_min × eligible,../ledger_methods/prior.csv,193,arithmetic only
+142,QI01,40,5,13.5,projects/HQ-05/results/phases.csv,5,mean_min,../ledger_methods/prior.csv,194,arithmetic only
+143,QI01,46,2,2,projects/HQ-05/results/thresholds.csv,2 3 4 5 6 7 8 9 10 11 12 13,sum meets_both,../ledger_methods/prior.csv,195,arithmetic only
+144,QI01,46,2,12,projects/HQ-05/results/thresholds.csv,2 3 4 5 6 7 8 9 10 11 12 13,rows,../ledger_methods/prior.csv,196,arithmetic only
+145,QI01,46,3,4,projects/HQ-05/results/thresholds.csv,14 15 16 17 18 19 20 21 22 23 24 25,sum meets_both,../ledger_methods/prior.csv,197,arithmetic only
+146,QI01,46,3,12,projects/HQ-05/results/thresholds.csv,14 15 16 17 18 19 20 21 22 23 24 25,rows,../ledger_methods/prior.csv,198,arithmetic only
+147,QI01,46,4,6,projects/HQ-05/results/thresholds.csv,26 27 28 29 30 31 32 33 34 35 36 37,sum meets_both,../ledger_methods/prior.csv,199,arithmetic only
+148,QI01,46,4,12,projects/HQ-05/results/thresholds.csv,26 27 28 29 30 31 32 33 34 35 36 37,rows,../ledger_methods/prior.csv,200,arithmetic only
+149,QI01,47,2,0,projects/HQ-05/results/omissions.csv,2 3 4 5 6 7 8 9,sum meets_both,../ledger_methods/prior.csv,201,arithmetic only
+150,QI01,47,2,8,projects/HQ-05/results/omissions.csv,2 3 4 5 6 7 8 9,rows,../ledger_methods/prior.csv,202,arithmetic only
+151,QI01,47,3,5,projects/HQ-05/results/omissions.csv,10 11 12 13 14 15 16 17,sum meets_both,../ledger_methods/prior.csv,203,arithmetic only
+152,QI01,47,3,8,projects/HQ-05/results/omissions.csv,10 11 12 13 14 15 16 17,rows,../ledger_methods/prior.csv,204,arithmetic only
+153,QI01,47,4,8,projects/HQ-05/results/omissions.csv,18 19 20 21 22 23 24 25,sum meets_both,../ledger_methods/prior.csv,205,arithmetic only
+154,QI01,47,4,8,projects/HQ-05/results/omissions.csv,18 19 20 21 22 23 24 25,rows,../ledger_methods/prior.csv,206,arithmetic only
+155,QI01,48,2,0,projects/HQ-05/results/audit_sensitivity.csv,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31,sum meets_both,../ledger_methods/prior.csv,207,arithmetic only
+156,QI01,48,2,30,projects/HQ-05/results/audit_sensitivity.csv,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31,rows,../ledger_methods/prior.csv,208,arithmetic only
+157,QI01,48,3,1,projects/HQ-05/results/audit_sensitivity.csv,32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61,sum meets_both,../ledger_methods/prior.csv,209,arithmetic only
+158,QI01,48,3,30,projects/HQ-05/results/audit_sensitivity.csv,32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61,rows,../ledger_methods/prior.csv,210,arithmetic only
+159,QI01,48,4,9,projects/HQ-05/results/audit_sensitivity.csv,62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91,sum meets_both,../ledger_methods/prior.csv,211,arithmetic only
+160,QI01,48,4,30,projects/HQ-05/results/audit_sensitivity.csv,62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91,rows,../ledger_methods/prior.csv,212,arithmetic only
+161,F01,67,3,60,projects/DH-01/results/summary.csv,31,reviews,../ledger_methods/prior.csv,145,arithmetic only
+162,F01,67,4,3150,projects/DH-01/results/summary.csv,31,work_sec,../ledger_methods/prior.csv,146,arithmetic only
+163,F01,67,5,54.46,projects/DH-01/results/summary.csv,31,mean_lag_sec,../ledger_methods/prior.csv,147,arithmetic only
+164,F01,67,6,75,projects/DH-01/results/summary.csv,31,worst_hold_sec,../ledger_methods/prior.csv,148,arithmetic only
+165,F01,67,7,0,projects/DH-01/results/summary.csv,31,breach_pct,../ledger_methods/prior.csv,149,arithmetic only
+166,F01,68,3,30,projects/DH-01/results/summary.csv,34,reviews,../ledger_methods/prior.csv,150,arithmetic only
+167,F01,68,4,1800,projects/DH-01/results/summary.csv,34,work_sec,../ledger_methods/prior.csv,151,arithmetic only
+168,F01,68,5,90.00,projects/DH-01/results/summary.csv,34,mean_lag_sec,../ledger_methods/prior.csv,152,arithmetic only
+169,F01,68,6,140,projects/DH-01/results/summary.csv,34,worst_hold_sec,../ledger_methods/prior.csv,153,arithmetic only
+170,F01,68,7,0,projects/DH-01/results/summary.csv,34,breach_pct,../ledger_methods/prior.csv,154,arithmetic only
+171,F01,69,3,15,projects/DH-01/results/summary.csv,37,reviews,../ledger_methods/prior.csv,155,arithmetic only
+172,F01,69,4,1125,projects/DH-01/results/summary.csv,37,work_sec,../ledger_methods/prior.csv,156,arithmetic only
+173,F01,69,5,165.00,projects/DH-01/results/summary.csv,37,mean_lag_sec,../ledger_methods/prior.csv,157,arithmetic only
+174,F01,69,6,270,projects/DH-01/results/summary.csv,37,worst_hold_sec,../ledger_methods/prior.csv,158,arithmetic only
+175,F01,69,7,50.00,projects/DH-01/results/summary.csv,37,breach_pct,../ledger_methods/prior.csv,159,arithmetic only
+176,F01,70,3,60,projects/DH-01/results/summary.csv,49,reviews,../ledger_methods/prior.csv,160,arithmetic only
+177,F01,70,4,3150,projects/DH-01/results/summary.csv,49,work_sec,../ledger_methods/prior.csv,161,arithmetic only
+178,F01,70,5,62.73,projects/DH-01/results/summary.csv,49,mean_lag_sec,../ledger_methods/prior.csv,162,arithmetic only
+179,F01,70,6,150,projects/DH-01/results/summary.csv,49,worst_hold_sec,../ledger_methods/prior.csv,163,arithmetic only
+180,F01,70,7,0,projects/DH-01/results/summary.csv,49,breach_pct,../ledger_methods/prior.csv,164,arithmetic only
+181,F01,71,3,30,projects/DH-01/results/summary.csv,52,reviews,../ledger_methods/prior.csv,165,arithmetic only
+182,F01,71,4,1800,projects/DH-01/results/summary.csv,52,work_sec,../ledger_methods/prior.csv,166,arithmetic only
+183,F01,71,5,90.00,projects/DH-01/results/summary.csv,52,mean_lag_sec,../ledger_methods/prior.csv,167,arithmetic only
+184,F01,71,6,165,projects/DH-01/results/summary.csv,52,worst_hold_sec,../ledger_methods/prior.csv,168,arithmetic only
+185,F01,71,7,0,projects/DH-01/results/summary.csv,52,breach_pct,../ledger_methods/prior.csv,169,arithmetic only
+186,F01,72,3,15,projects/DH-01/results/summary.csv,55,reviews,../ledger_methods/prior.csv,170,arithmetic only
+187,F01,72,4,1125,projects/DH-01/results/summary.csv,55,work_sec,../ledger_methods/prior.csv,171,arithmetic only
+188,F01,72,5,165.00,projects/DH-01/results/summary.csv,55,mean_lag_sec,../ledger_methods/prior.csv,172,arithmetic only
+189,F01,72,6,345,projects/DH-01/results/summary.csv,55,worst_hold_sec,../ledger_methods/prior.csv,173,arithmetic only
+190,F01,72,7,70.83,projects/DH-01/results/summary.csv,55,breach_pct,../ledger_methods/prior.csv,174,arithmetic only
+191,D02,45,2,195130,projects/PH-01/results/areas.csv,3,households,../ledger_access/results/prior.csv,2,arithmetic only
+192,D02,45,3,14036,projects/PH-01/results/areas.csv,3,no_vehicle,../ledger_access/results/prior.csv,3,arithmetic only
+193,D02,45,3,1079,projects/PH-01/results/areas.csv,3,no_vehicle_moe,../ledger_access/results/prior.csv,4,arithmetic only
+194,D02,45,4,7.19,projects/PH-01/results/areas.csv,3,no_vehicle_pct,../ledger_access/results/prior.csv,5,arithmetic only
+195,D02,45,4,0.55,projects/PH-01/results/areas.csv,3,moe_pp,../ledger_access/results/prior.csv,6,arithmetic only
+196,D02,45,5,7.14,projects/PH-01/results/areas.csv,3,standardized_pct,../ledger_access/results/prior.csv,7,arithmetic only
+197,D02,46,2,68639,projects/PH-01/results/areas.csv,4,households,../ledger_access/results/prior.csv,8,arithmetic only
+198,D02,46,3,2320,projects/PH-01/results/areas.csv,4,no_vehicle,../ledger_access/results/prior.csv,9,arithmetic only
+199,D02,46,3,466,projects/PH-01/results/areas.csv,4,no_vehicle_moe,../ledger_access/results/prior.csv,10,arithmetic only
+200,D02,46,4,3.38,projects/PH-01/results/areas.csv,4,no_vehicle_pct,../ledger_access/results/prior.csv,11,arithmetic only
+201,D02,46,4,0.68,projects/PH-01/results/areas.csv,4,moe_pp,../ledger_access/results/prior.csv,12,arithmetic only
+202,D02,46,5,3.51,projects/PH-01/results/areas.csv,4,standardized_pct,../ledger_access/results/prior.csv,13,arithmetic only
+203,D02,47,2,43633,projects/PH-01/results/areas.csv,5,households,../ledger_access/results/prior.csv,14,arithmetic only
+204,D02,47,3,2079,projects/PH-01/results/areas.csv,5,no_vehicle,../ledger_access/results/prior.csv,15,arithmetic only
+205,D02,47,3,383,projects/PH-01/results/areas.csv,5,no_vehicle_moe,../ledger_access/results/prior.csv,16,arithmetic only
+206,D02,47,4,4.76,projects/PH-01/results/areas.csv,5,no_vehicle_pct,../ledger_access/results/prior.csv,17,arithmetic only
+207,D02,47,4,0.88,projects/PH-01/results/areas.csv,5,moe_pp,../ledger_access/results/prior.csv,18,arithmetic only
+208,D02,47,5,4.69,projects/PH-01/results/areas.csv,5,standardized_pct,../ledger_access/results/prior.csv,19,arithmetic only
+209,D02,48,2,1160205,projects/PH-01/results/areas.csv,2,households,../ledger_access/results/prior.csv,20,arithmetic only
+210,D02,48,3,308497,projects/PH-01/results/areas.csv,2,no_vehicle,../ledger_access/results/prior.csv,21,arithmetic only
+211,D02,48,3,5194,projects/PH-01/results/areas.csv,2,no_vehicle_moe,../ledger_access/results/prior.csv,22,arithmetic only
+212,D02,48,4,26.59,projects/PH-01/results/areas.csv,2,no_vehicle_pct,../ledger_access/results/prior.csv,23,arithmetic only
+213,D02,48,4,0.44,projects/PH-01/results/areas.csv,2,moe_pp,../ledger_access/results/prior.csv,24,arithmetic only
+214,D02,48,5,23.41,projects/PH-01/results/areas.csv,2,standardized_pct,../ledger_access/results/prior.csv,25,arithmetic only
+215,D02,56,2,188,projects/PH-01/results/scenarios.csv,3,eligible_tracts,../ledger_access/results/prior.csv,26,arithmetic only
+216,D02,56,3,283565,projects/PH-01/results/scenarios.csv,3,households,../ledger_access/results/prior.csv,27,arithmetic only
+217,D02,56,4,92.25,projects/PH-01/results/scenarios.csv,3,household_coverage_pct,../ledger_access/results/prior.csv,28,arithmetic only
+218,D02,56,5,17636,projects/PH-01/results/scenarios.csv,3,no_vehicle,../ledger_access/results/prior.csv,29,arithmetic only
+219,D02,56,6,95.67,projects/PH-01/results/scenarios.csv,3,no_vehicle_coverage_pct,../ledger_access/results/prior.csv,30,arithmetic only
+220,D02,57,2,40,projects/PH-01/results/scenarios.csv,7,eligible_tracts,../ledger_access/results/prior.csv,31,arithmetic only
+221,D02,57,3,71764,projects/PH-01/results/scenarios.csv,7,households,../ledger_access/results/prior.csv,32,arithmetic only
+222,D02,57,4,23.35,projects/PH-01/results/scenarios.csv,7,household_coverage_pct,../ledger_access/results/prior.csv,33,arithmetic only
+223,D02,57,5,3283,projects/PH-01/results/scenarios.csv,7,no_vehicle,../ledger_access/results/prior.csv,34,arithmetic only
+224,D02,57,6,17.81,projects/PH-01/results/scenarios.csv,7,no_vehicle_coverage_pct,../ledger_access/results/prior.csv,35,arithmetic only
+225,D02,58,2,6,projects/PH-01/results/scenarios.csv,11,eligible_tracts,../ledger_access/results/prior.csv,36,arithmetic only
+226,D02,58,3,12205,projects/PH-01/results/scenarios.csv,11,households,../ledger_access/results/prior.csv,37,arithmetic only
+227,D02,58,4,3.97,projects/PH-01/results/scenarios.csv,11,household_coverage_pct,../ledger_access/results/prior.csv,38,arithmetic only
+228,D02,58,5,462,projects/PH-01/results/scenarios.csv,11,no_vehicle,../ledger_access/results/prior.csv,39,arithmetic only
+229,D02,58,6,2.51,projects/PH-01/results/scenarios.csv,11,no_vehicle_coverage_pct,../ledger_access/results/prior.csv,40,arithmetic only
+230,B05,41,2,3.895,projects/AI-01/results/summary.csv,2,mae,../ledger_methods/prior.csv,89,arithmetic only
+231,B05,41,3,203,projects/AI-01/results/summary.csv,2,under_days,../ledger_methods/prior.csv,90,arithmetic only
+232,B05,41,3,448,projects/AI-01/results/summary.csv,2,days,../ledger_methods/prior.csv,91,arithmetic only
+233,B05,41,4,925.00,projects/AI-01/results/summary.csv,2,shortfall,../ledger_methods/prior.csv,92,arithmetic only
+234,B05,41,5,19.05,projects/AI-01/results/summary.csv,6,shortfall_pct,../ledger_methods/prior.csv,93,arithmetic only
+235,B05,41,6,5.10,projects/AI-01/results/summary.csv,10,shortfall_pct,../ledger_methods/prior.csv,94,arithmetic only
+236,B05,42,2,5.486,projects/AI-01/results/summary.csv,3,mae,../ledger_methods/prior.csv,95,arithmetic only
+237,B05,42,3,232,projects/AI-01/results/summary.csv,3,under_days,../ledger_methods/prior.csv,96,arithmetic only
+238,B05,42,3,448,projects/AI-01/results/summary.csv,3,days,../ledger_methods/prior.csv,97,arithmetic only
+239,B05,42,4,1267.14,projects/AI-01/results/summary.csv,3,shortfall,../ledger_methods/prior.csv,98,arithmetic only
+240,B05,42,5,17.46,projects/AI-01/results/summary.csv,7,shortfall_pct,../ledger_methods/prior.csv,99,arithmetic only
+241,B05,42,6,7.96,projects/AI-01/results/summary.csv,11,shortfall_pct,../ledger_methods/prior.csv,100,arithmetic only
+242,B05,43,2,3.654,projects/AI-01/results/summary.csv,4,mae,../ledger_methods/prior.csv,101,arithmetic only
+243,B05,43,3,221,projects/AI-01/results/summary.csv,4,under_days,../ledger_methods/prior.csv,102,arithmetic only
+244,B05,43,3,448,projects/AI-01/results/summary.csv,4,days,../ledger_methods/prior.csv,103,arithmetic only
+245,B05,43,4,898.25,projects/AI-01/results/summary.csv,4,shortfall,../ledger_methods/prior.csv,104,arithmetic only
+246,B05,43,5,18.67,projects/AI-01/results/summary.csv,8,shortfall_pct,../ledger_methods/prior.csv,105,arithmetic only
+247,B05,43,6,4.94,projects/AI-01/results/summary.csv,12,shortfall_pct,../ledger_methods/prior.csv,106,arithmetic only
+248,B05,44,2,3.575,projects/AI-01/results/summary.csv,5,mae,../ledger_methods/prior.csv,107,arithmetic only
+249,B05,44,3,228,projects/AI-01/results/summary.csv,5,under_days,../ledger_methods/prior.csv,108,arithmetic only
+250,B05,44,3,448,projects/AI-01/results/summary.csv,5,days,../ledger_methods/prior.csv,109,arithmetic only
+251,B05,44,4,940.00,projects/AI-01/results/summary.csv,5,shortfall,../ledger_methods/prior.csv,110,arithmetic only
+252,B05,44,5,19.19,projects/AI-01/results/summary.csv,9,shortfall_pct,../ledger_methods/prior.csv,111,arithmetic only
+253,B05,44,6,5.21,projects/AI-01/results/summary.csv,13,shortfall_pct,../ledger_methods/prior.csv,112,arithmetic only
+254,B05,50,2,3.732,projects/AI-01/results/windows.csv,2,mae,../ledger_methods/prior.csv,113,arithmetic only
+255,B05,50,3,5.849,projects/AI-01/results/windows.csv,6,mae,../ledger_methods/prior.csv,114,arithmetic only
+256,B05,50,4,3.025,projects/AI-01/results/windows.csv,10,mae,../ledger_methods/prior.csv,115,arithmetic only
+257,B05,50,5,3.024,projects/AI-01/results/windows.csv,14,mae,../ledger_methods/prior.csv,116,arithmetic only
+258,B05,51,2,4.188,projects/AI-01/results/windows.csv,3,mae,../ledger_methods/prior.csv,117,arithmetic only
+259,B05,51,3,5.633,projects/AI-01/results/windows.csv,7,mae,../ledger_methods/prior.csv,118,arithmetic only
+260,B05,51,4,3.766,projects/AI-01/results/windows.csv,11,mae,../ledger_methods/prior.csv,119,arithmetic only
+261,B05,51,5,3.914,projects/AI-01/results/windows.csv,15,mae,../ledger_methods/prior.csv,120,arithmetic only
+262,B05,52,2,3.777,projects/AI-01/results/windows.csv,4,mae,../ledger_methods/prior.csv,121,arithmetic only
+263,B05,52,3,5.518,projects/AI-01/results/windows.csv,8,mae,../ledger_methods/prior.csv,122,arithmetic only
+264,B05,52,4,4.025,projects/AI-01/results/windows.csv,12,mae,../ledger_methods/prior.csv,123,arithmetic only
+265,B05,52,5,3.339,projects/AI-01/results/windows.csv,16,mae,../ledger_methods/prior.csv,124,arithmetic only
+266,B05,53,2,3.884,projects/AI-01/results/windows.csv,5,mae,../ledger_methods/prior.csv,125,arithmetic only
+267,B05,53,3,4.944,projects/AI-01/results/windows.csv,9,mae,../ledger_methods/prior.csv,126,arithmetic only
+268,B05,53,4,3.801,projects/AI-01/results/windows.csv,13,mae,../ledger_methods/prior.csv,127,arithmetic only
+269,B05,53,5,4.024,projects/AI-01/results/windows.csv,17,mae,../ledger_methods/prior.csv,128,arithmetic only
+270,G03,52,2,56.91,projects/HW-02/results/summary.csv,4,mean_wait_min,../ledger_ops/results/prior.csv,42,arithmetic only
+271,G03,52,3,220.71,projects/HW-02/results/summary.csv,4,overtime_usd,../ledger_ops/results/prior.csv,43,arithmetic only
+272,G03,52,4,45.27,projects/HW-02/results/summary.csv,40,mean_wait_min,../ledger_ops/results/prior.csv,44,arithmetic only
+273,G03,52,5,244.29,projects/HW-02/results/summary.csv,40,overtime_usd,../ledger_ops/results/prior.csv,45,arithmetic only
+274,G03,53,2,14.53,projects/HW-02/results/summary.csv,7,mean_wait_min,../ledger_ops/results/prior.csv,46,arithmetic only
+275,G03,53,3,32.14,projects/HW-02/results/summary.csv,7,overtime_usd,../ledger_ops/results/prior.csv,47,arithmetic only
+276,G03,53,4,17.14,projects/HW-02/results/summary.csv,43,mean_wait_min,../ledger_ops/results/prior.csv,48,arithmetic only
+277,G03,53,5,154.29,projects/HW-02/results/summary.csv,43,overtime_usd,../ledger_ops/results/prior.csv,49,arithmetic only
+278,G03,54,2,47.23,projects/HW-02/results/summary.csv,10,mean_wait_min,../ledger_ops/results/prior.csv,50,arithmetic only
+279,G03,54,3,25.71,projects/HW-02/results/summary.csv,10,overtime_usd,../ledger_ops/results/prior.csv,51,arithmetic only
+280,G03,54,4,2.78,projects/HW-02/results/summary.csv,46,mean_wait_min,../ledger_ops/results/prior.csv,52,arithmetic only
+281,G03,54,5,0.00,projects/HW-02/results/summary.csv,46,overtime_usd,../ledger_ops/results/prior.csv,53,arithmetic only
+282,G03,55,2,38.92,projects/HW-02/results/summary.csv,13,mean_wait_min,../ledger_ops/results/prior.csv,54,arithmetic only
+283,G03,55,3,25.71,projects/HW-02/results/summary.csv,13,overtime_usd,../ledger_ops/results/prior.csv,55,arithmetic only
+284,G03,55,4,31.06,projects/HW-02/results/summary.csv,49,mean_wait_min,../ledger_ops/results/prior.csv,56,arithmetic only
+285,G03,55,5,109.29,projects/HW-02/results/summary.csv,49,overtime_usd,../ledger_ops/results/prior.csv,57,arithmetic only
+286,G03,56,2,29.58,projects/HW-02/results/summary.csv,16,mean_wait_min,../ledger_ops/results/prior.csv,58,arithmetic only
+287,G03,56,3,64.29,projects/HW-02/results/summary.csv,16,overtime_usd,../ledger_ops/results/prior.csv,59,arithmetic only
+288,G03,56,4,82.12,projects/HW-02/results/summary.csv,52,mean_wait_min,../ledger_ops/results/prior.csv,60,arithmetic only
+289,G03,56,5,233.57,projects/HW-02/results/summary.csv,52,overtime_usd,../ledger_ops/results/prior.csv,61,arithmetic only
+290,G03,57,2,77.73,projects/HW-02/results/summary.csv,19,mean_wait_min,../ledger_ops/results/prior.csv,62,arithmetic only
+291,G03,57,3,257.14,projects/HW-02/results/summary.csv,19,overtime_usd,../ledger_ops/results/prior.csv,63,arithmetic only
+292,G03,57,4,15.70,projects/HW-02/results/summary.csv,55,mean_wait_min,../ledger_ops/results/prior.csv,64,arithmetic only
+293,G03,57,5,124.29,projects/HW-02/results/summary.csv,55,overtime_usd,../ledger_ops/results/prior.csv,65,arithmetic only
+294,G01,45,3,97.89,projects/SC-01/results/policies.csv,28,fill_pct,../ledger_finance/results/prior.csv,44,arithmetic only
+295,G01,45,4,2.08,projects/SC-01/results/policies.csv,28,mean_shortage_days,../ledger_finance/results/prior.csv,45,arithmetic only
+296,G01,45,5,126.62,projects/SC-01/results/policies.csv,28,mean_holding_usd,../ledger_finance/results/prior.csv,46,arithmetic only
+297,G01,46,3,98.94,projects/SC-01/results/policies.csv,29,fill_pct,../ledger_finance/results/prior.csv,47,arithmetic only
+298,G01,46,4,1.34,projects/SC-01/results/policies.csv,29,mean_shortage_days,../ledger_finance/results/prior.csv,48,arithmetic only
+299,G01,46,5,120.57,projects/SC-01/results/policies.csv,29,mean_holding_usd,../ledger_finance/results/prior.csv,49,arithmetic only
+300,G01,47,3,99.48,projects/SC-01/results/policies.csv,30,fill_pct,../ledger_finance/results/prior.csv,50,arithmetic only
+301,G01,47,4,0.76,projects/SC-01/results/policies.csv,30,mean_shortage_days,../ledger_finance/results/prior.csv,51,arithmetic only
+302,G01,47,5,168.03,projects/SC-01/results/policies.csv,30,mean_holding_usd,../ledger_finance/results/prior.csv,52,arithmetic only
+303,G01,48,3,99.23,projects/SC-01/results/policies.csv,31,fill_pct,../ledger_finance/results/prior.csv,53,arithmetic only
+304,G01,48,4,0.72,projects/SC-01/results/policies.csv,31,mean_shortage_days,../ledger_finance/results/prior.csv,54,arithmetic only
+305,G01,48,5,160.99,projects/SC-01/results/policies.csv,31,mean_holding_usd,../ledger_finance/results/prior.csv,55,arithmetic only
+306,G01,49,3,97.89,projects/SC-01/results/policies.csv,38,fill_pct,../ledger_finance/results/prior.csv,56,arithmetic only
+307,G01,49,4,2.08,projects/SC-01/results/policies.csv,38,mean_shortage_days,../ledger_finance/results/prior.csv,57,arithmetic only
+308,G01,49,5,126.62,projects/SC-01/results/policies.csv,38,mean_holding_usd,../ledger_finance/results/prior.csv,58,arithmetic only
+309,G01,50,3,97.58,projects/SC-01/results/policies.csv,39,fill_pct,../ledger_finance/results/prior.csv,59,arithmetic only
+310,G01,50,4,2.43,projects/SC-01/results/policies.csv,39,mean_shortage_days,../ledger_finance/results/prior.csv,60,arithmetic only
+311,G01,50,5,124.62,projects/SC-01/results/policies.csv,39,mean_holding_usd,../ledger_finance/results/prior.csv,61,arithmetic only
+312,G01,51,3,99.48,projects/SC-01/results/policies.csv,40,fill_pct,../ledger_finance/results/prior.csv,62,arithmetic only
+313,G01,51,4,0.76,projects/SC-01/results/policies.csv,40,mean_shortage_days,../ledger_finance/results/prior.csv,63,arithmetic only
+314,G01,51,5,168.03,projects/SC-01/results/policies.csv,40,mean_holding_usd,../ledger_finance/results/prior.csv,64,arithmetic only
+315,G01,52,3,98.88,projects/SC-01/results/policies.csv,41,fill_pct,../ledger_finance/results/prior.csv,65,arithmetic only
+316,G01,52,4,1.36,projects/SC-01/results/policies.csv,41,mean_shortage_days,../ledger_finance/results/prior.csv,66,arithmetic only
+317,G01,52,5,162.93,projects/SC-01/results/policies.csv,41,mean_holding_usd,../ledger_finance/results/prior.csv,67,arithmetic only
+318,B02,67,2,12,projects/HI-05/results/roundtrip.csv,2 3 4 5 6 7 8 9 10 11 12 13,rows,../ledger_methods/prior.csv,41,arithmetic only
+319,B02,67,3,9,projects/HI-05/results/roundtrip.csv,2 3 4 5 6 7 8 9 10 11 12 13,state positive,../ledger_methods/prior.csv,42,arithmetic only
+320,B02,67,4,2,projects/HI-05/results/roundtrip.csv,2 3 4 5 6 7 8 9 10 11 12 13,state zero,../ledger_methods/prior.csv,43,arithmetic only
+321,B02,67,5,1,projects/HI-05/results/roundtrip.csv,2 3 4 5 6 7 8 9 10 11 12 13,state missing,../ledger_methods/prior.csv,44,arithmetic only
+322,B02,67,6,12,projects/HI-05/results/roundtrip.csv,2 3 4 5 6 7 8 9 10 11 12 13,sum matched,../ledger_methods/prior.csv,45,arithmetic only
+323,B02,68,2,12,projects/HI-05/results/roundtrip.csv,14 15 16 17 18 19 20 21 22 23 24 25,rows,../ledger_methods/prior.csv,46,arithmetic only
+324,B02,68,3,9,projects/HI-05/results/roundtrip.csv,14 15 16 17 18 19 20 21 22 23 24 25,state positive,../ledger_methods/prior.csv,47,arithmetic only
+325,B02,68,4,2,projects/HI-05/results/roundtrip.csv,14 15 16 17 18 19 20 21 22 23 24 25,state zero,../ledger_methods/prior.csv,48,arithmetic only
+326,B02,68,5,1,projects/HI-05/results/roundtrip.csv,14 15 16 17 18 19 20 21 22 23 24 25,state missing,../ledger_methods/prior.csv,49,arithmetic only
+327,B02,68,6,12,projects/HI-05/results/roundtrip.csv,14 15 16 17 18 19 20 21 22 23 24 25,sum matched,../ledger_methods/prior.csv,50,arithmetic only
+328,B02,69,2,12,projects/HI-05/results/roundtrip.csv,26 27 28 29 30 31 32 33 34 35 36 37,rows,../ledger_methods/prior.csv,51,arithmetic only
+329,B02,69,3,9,projects/HI-05/results/roundtrip.csv,26 27 28 29 30 31 32 33 34 35 36 37,state positive,../ledger_methods/prior.csv,52,arithmetic only
+330,B02,69,4,2,projects/HI-05/results/roundtrip.csv,26 27 28 29 30 31 32 33 34 35 36 37,state zero,../ledger_methods/prior.csv,53,arithmetic only
+331,B02,69,5,1,projects/HI-05/results/roundtrip.csv,26 27 28 29 30 31 32 33 34 35 36 37,state missing,../ledger_methods/prior.csv,54,arithmetic only
+332,B02,69,6,12,projects/HI-05/results/roundtrip.csv,26 27 28 29 30 31 32 33 34 35 36 37,sum matched,../ledger_methods/prior.csv,55,arithmetic only
+333,B02,70,2,12,projects/HI-05/results/roundtrip.csv,38 39 40 41 42 43 44 45 46 47 48 49,rows,../ledger_methods/prior.csv,56,arithmetic only
+334,B02,70,3,9,projects/HI-05/results/roundtrip.csv,38 39 40 41 42 43 44 45 46 47 48 49,state positive,../ledger_methods/prior.csv,57,arithmetic only
+335,B02,70,4,2,projects/HI-05/results/roundtrip.csv,38 39 40 41 42 43 44 45 46 47 48 49,state zero,../ledger_methods/prior.csv,58,arithmetic only
+336,B02,70,5,1,projects/HI-05/results/roundtrip.csv,38 39 40 41 42 43 44 45 46 47 48 49,state missing,../ledger_methods/prior.csv,59,arithmetic only
+337,B02,70,6,12,projects/HI-05/results/roundtrip.csv,38 39 40 41 42 43 44 45 46 47 48 49,sum matched,../ledger_methods/prior.csv,60,arithmetic only
+338,B02,78,2,2,projects/HI-05/results/mutations.csv,2 3 21 22 40 41 59 60,distinct trials,../ledger_methods/prior.csv,61,arithmetic only
+339,B02,78,3,8,projects/HI-05/results/mutations.csv,2 3 21 22 40 41 59 60,cases,../ledger_methods/prior.csv,62,arithmetic only
+340,B02,79,2,2,projects/HI-05/results/mutations.csv,4 5 23 24 42 43 61 62,distinct trials,../ledger_methods/prior.csv,63,arithmetic only
+341,B02,79,3,8,projects/HI-05/results/mutations.csv,4 5 23 24 42 43 61 62,cases,../ledger_methods/prior.csv,64,arithmetic only
+342,B02,80,2,3,projects/HI-05/results/mutations.csv,6 7 8 25 26 27 44 45 46 63 64 65,distinct trials,../ledger_methods/prior.csv,65,arithmetic only
+343,B02,80,3,12,projects/HI-05/results/mutations.csv,6 7 8 25 26 27 44 45 46 63 64 65,cases,../ledger_methods/prior.csv,66,arithmetic only
+344,B02,81,2,2,projects/HI-05/results/mutations.csv,9 10 28 29 47 48 66 67,distinct trials,../ledger_methods/prior.csv,67,arithmetic only
+345,B02,81,3,8,projects/HI-05/results/mutations.csv,9 10 28 29 47 48 66 67,cases,../ledger_methods/prior.csv,68,arithmetic only
+346,B02,82,2,2,projects/HI-05/results/mutations.csv,11 12 30 31 49 50 68 69,distinct trials,../ledger_methods/prior.csv,69,arithmetic only
+347,B02,82,3,8,projects/HI-05/results/mutations.csv,11 12 30 31 49 50 68 69,cases,../ledger_methods/prior.csv,70,arithmetic only
+348,B02,83,2,4,projects/HI-05/results/mutations.csv,13 14 15 16 32 33 34 35 51 52 53 54 70 71 72 73,distinct trials,../ledger_methods/prior.csv,71,arithmetic only
+349,B02,83,3,16,projects/HI-05/results/mutations.csv,13 14 15 16 32 33 34 35 51 52 53 54 70 71 72 73,cases,../ledger_methods/prior.csv,72,arithmetic only
+350,B02,84,2,2,projects/HI-05/results/mutations.csv,17 18 36 37 55 56 74 75,distinct trials,../ledger_methods/prior.csv,73,arithmetic only
+351,B02,84,3,8,projects/HI-05/results/mutations.csv,17 18 36 37 55 56 74 75,cases,../ledger_methods/prior.csv,74,arithmetic only
+352,B02,85,2,2,projects/HI-05/results/mutations.csv,19 20 38 39 57 58 76 77,distinct trials,../ledger_methods/prior.csv,75,arithmetic only
+353,B02,85,3,8,projects/HI-05/results/mutations.csv,19 20 38 39 57 58 76 77,cases,../ledger_methods/prior.csv,76,arithmetic only
+354,G09,43,2,40000,projects/CP-02/results/plans.csv,36,cost_usd,../ledger_access/results/prior.csv,41,arithmetic only
+355,G09,43,3,3055,projects/CP-02/results/plans.csv,36,added_no_vehicle,../ledger_access/results/prior.csv,42,arithmetic only
+356,G09,43,4,763.75,projects/CP-02/results/plans.csv,36,per_10k,../ledger_access/results/prior.csv,43,arithmetic only
+357,G09,43,5,23.71,projects/CP-02/results/plans.csv,36,floor_pct,../ledger_access/results/prior.csv,44,arithmetic only
+358,G09,44,2,75000,projects/CP-02/results/plans.csv,44,cost_usd,../ledger_access/results/prior.csv,45,arithmetic only
+359,G09,44,3,4664,projects/CP-02/results/plans.csv,44,added_no_vehicle,../ledger_access/results/prior.csv,46,arithmetic only
+360,G09,44,4,621.87,projects/CP-02/results/plans.csv,44,per_10k,../ledger_access/results/prior.csv,47,arithmetic only
+361,G09,44,5,23.71,projects/CP-02/results/plans.csv,44,floor_pct,../ledger_access/results/prior.csv,48,arithmetic only
+362,G09,45,2,90000,projects/CP-02/results/plans.csv,41,cost_usd,../ledger_access/results/prior.csv,49,arithmetic only
+363,G09,45,3,5608,projects/CP-02/results/plans.csv,41,added_no_vehicle,../ledger_access/results/prior.csv,50,arithmetic only
+364,G09,45,4,623.11,projects/CP-02/results/plans.csv,41,per_10k,../ledger_access/results/prior.csv,51,arithmetic only
+365,G09,45,5,23.71,projects/CP-02/results/plans.csv,41,floor_pct,../ledger_access/results/prior.csv,52,arithmetic only
+366,G09,46,2,85000,projects/CP-02/results/plans.csv,43,cost_usd,../ledger_access/results/prior.csv,53,arithmetic only
+367,G09,46,3,4991,projects/CP-02/results/plans.csv,43,added_no_vehicle,../ledger_access/results/prior.csv,54,arithmetic only
+368,G09,46,4,587.18,projects/CP-02/results/plans.csv,43,per_10k,../ledger_access/results/prior.csv,55,arithmetic only
+369,G09,46,5,38.06,projects/CP-02/results/plans.csv,43,floor_pct,../ledger_access/results/prior.csv,56,arithmetic only
+370,A01,43,2,3200,projects/EX-01/results/summary.csv,10,payroll_usd,../ledger_ops/results/prior.csv,66,arithmetic only
+371,A01,43,3,52.56,projects/EX-01/results/summary.csv,10,wait_min,../ledger_ops/results/prior.csv,67,arithmetic only
+372,A01,43,4,89.30,projects/EX-01/results/summary.csv,14,wait_min,../ledger_ops/results/prior.csv,68,arithmetic only
+373,A01,43,5,160.24,projects/EX-01/results/summary.csv,14,overrun_min,../ledger_ops/results/prior.csv,69,arithmetic only
+374,A01,44,2,3500,projects/EX-01/results/summary.csv,11,payroll_usd,../ledger_ops/results/prior.csv,70,arithmetic only
+375,A01,44,3,50.10,projects/EX-01/results/summary.csv,11,wait_min,../ledger_ops/results/prior.csv,71,arithmetic only
+376,A01,44,4,87.64,projects/EX-01/results/summary.csv,15,wait_min,../ledger_ops/results/prior.csv,72,arithmetic only
+377,A01,44,5,158.71,projects/EX-01/results/summary.csv,15,overrun_min,../ledger_ops/results/prior.csv,73,arithmetic only
+378,A01,45,2,3600,projects/EX-01/results/summary.csv,12,payroll_usd,../ledger_ops/results/prior.csv,74,arithmetic only
+379,A01,45,3,31.99,projects/EX-01/results/summary.csv,12,wait_min,../ledger_ops/results/prior.csv,75,arithmetic only
+380,A01,45,4,75.58,projects/EX-01/results/summary.csv,16,wait_min,../ledger_ops/results/prior.csv,76,arithmetic only
+381,A01,45,5,149.25,projects/EX-01/results/summary.csv,16,overrun_min,../ledger_ops/results/prior.csv,77,arithmetic only
+382,A01,46,2,3400,projects/EX-01/results/summary.csv,13,payroll_usd,../ledger_ops/results/prior.csv,78,arithmetic only
+383,A01,46,3,52.56,projects/EX-01/results/summary.csv,13,wait_min,../ledger_ops/results/prior.csv,79,arithmetic only
+384,A01,46,4,55.38,projects/EX-01/results/summary.csv,17,wait_min,../ledger_ops/results/prior.csv,80,arithmetic only
+385,A01,46,5,72.74,projects/EX-01/results/summary.csv,17,overrun_min,../ledger_ops/results/prior.csv,81,arithmetic only
+386,A01,54,5,0.00,projects/EX-01/results/decisions.csv,2,saved_min,../ledger_ops/results/prior.csv,82,arithmetic only
+387,A01,54,6,0.00,projects/EX-01/results/decisions.csv,2,paired_se,../ledger_ops/results/prior.csv,83,arithmetic only
+388,A01,54,7,0,projects/EX-01/results/decisions.csv,2,lower_days,../ledger_ops/results/prior.csv,84,arithmetic only
+389,A01,54,7,40,projects/EX-01/results/summary.csv,6,days,../ledger_ops/results/prior.csv,85,arithmetic only
+390,A01,55,5,20.20,projects/EX-01/results/decisions.csv,3,saved_min,../ledger_ops/results/prior.csv,86,arithmetic only
+391,A01,55,6,2.37,projects/EX-01/results/decisions.csv,3,paired_se,../ledger_ops/results/prior.csv,87,arithmetic only
+392,A01,55,7,38,projects/EX-01/results/decisions.csv,3,lower_days,../ledger_ops/results/prior.csv,88,arithmetic only
+393,A01,55,7,40,projects/EX-01/results/summary.csv,14,days,../ledger_ops/results/prior.csv,89,arithmetic only
+394,A01,56,5,69.24,projects/EX-01/results/decisions.csv,4,saved_min,../ledger_ops/results/prior.csv,90,arithmetic only
+395,A01,56,6,5.09,projects/EX-01/results/decisions.csv,4,paired_se,../ledger_ops/results/prior.csv,91,arithmetic only
+396,A01,56,7,40,projects/EX-01/results/decisions.csv,4,lower_days,../ledger_ops/results/prior.csv,92,arithmetic only
+397,A01,56,7,40,projects/EX-01/results/summary.csv,22,days,../ledger_ops/results/prior.csv,93,arithmetic only
+398,A01,57,5,0.00,projects/EX-01/results/decisions.csv,5,saved_min,../ledger_ops/results/prior.csv,94,arithmetic only
+399,A01,57,6,0.00,projects/EX-01/results/decisions.csv,5,paired_se,../ledger_ops/results/prior.csv,95,arithmetic only
+400,A01,57,7,0,projects/EX-01/results/decisions.csv,5,lower_days,../ledger_ops/results/prior.csv,96,arithmetic only
+401,A01,57,7,40,projects/EX-01/results/summary.csv,30,days,../ledger_ops/results/prior.csv,97,arithmetic only
+402,A01,58,5,35.59,projects/EX-01/results/decisions.csv,6,saved_min,../ledger_ops/results/prior.csv,98,arithmetic only
+403,A01,58,6,2.75,projects/EX-01/results/decisions.csv,6,paired_se,../ledger_ops/results/prior.csv,99,arithmetic only
+404,A01,58,7,40,projects/EX-01/results/decisions.csv,6,lower_days,../ledger_ops/results/prior.csv,100,arithmetic only
+405,A01,58,7,40,projects/EX-01/results/summary.csv,38,days,../ledger_ops/results/prior.csv,101,arithmetic only
+406,A01,59,5,106.51,projects/EX-01/results/decisions.csv,7,saved_min,../ledger_ops/results/prior.csv,102,arithmetic only
+407,A01,59,6,5.60,projects/EX-01/results/decisions.csv,7,paired_se,../ledger_ops/results/prior.csv,103,arithmetic only
+408,A01,59,7,40,projects/EX-01/results/decisions.csv,7,lower_days,../ledger_ops/results/prior.csv,104,arithmetic only
+409,A01,59,7,40,projects/EX-01/results/summary.csv,46,days,../ledger_ops/results/prior.csv,105,arithmetic only
+410,C01,61,2,23.23,projects/WR-01/results/stability.csv,162,median_pct,../ledger_methods/prior.csv,129,arithmetic only
+411,C01,61,3,33.68,projects/WR-01/results/stability.csv,162,worst_pct,../ledger_methods/prior.csv,130,arithmetic only
+412,C01,61,4,16.50,projects/WR-01/results/stability.csv,166,median_pct,../ledger_methods/prior.csv,131,arithmetic only
+413,C01,61,5,84.64,projects/WR-01/results/stability.csv,166,worst_pct,../ledger_methods/prior.csv,132,arithmetic only
+414,C01,62,2,4.22,projects/WR-01/results/stability.csv,163,median_pct,../ledger_methods/prior.csv,133,arithmetic only
+415,C01,62,3,11.58,projects/WR-01/results/stability.csv,163,worst_pct,../ledger_methods/prior.csv,134,arithmetic only
+416,C01,62,4,11.33,projects/WR-01/results/stability.csv,167,median_pct,../ledger_methods/prior.csv,135,arithmetic only
+417,C01,62,5,79.52,projects/WR-01/results/stability.csv,167,worst_pct,../ledger_methods/prior.csv,136,arithmetic only
+418,C01,63,2,0.00,projects/WR-01/results/stability.csv,164,median_pct,../ledger_methods/prior.csv,137,arithmetic only
+419,C01,63,3,1.48,projects/WR-01/results/stability.csv,164,worst_pct,../ledger_methods/prior.csv,138,arithmetic only
+420,C01,63,4,0.00,projects/WR-01/results/stability.csv,168,median_pct,../ledger_methods/prior.csv,139,arithmetic only
+421,C01,63,5,94.90,projects/WR-01/results/stability.csv,168,worst_pct,../ledger_methods/prior.csv,140,arithmetic only
+422,C01,64,2,5.95,projects/WR-01/results/stability.csv,165,median_pct,../ledger_methods/prior.csv,141,arithmetic only
+423,C01,64,3,23.71,projects/WR-01/results/stability.csv,165,worst_pct,../ledger_methods/prior.csv,142,arithmetic only
+424,C01,64,4,12.23,projects/WR-01/results/stability.csv,169,median_pct,../ledger_methods/prior.csv,143,arithmetic only
+425,C01,64,5,99.44,projects/WR-01/results/stability.csv,169,worst_pct,../ledger_methods/prior.csv,144,arithmetic only
+426,B03,58,2,36,projects/HI-03/results/quality.csv,137,released,../ledger_methods/prior.csv,77,arithmetic only
+427,B03,58,3,18,projects/HI-03/results/quality.csv,137,correct_release,../ledger_methods/prior.csv,78,arithmetic only
+428,B03,58,4,18,projects/HI-03/results/quality.csv,137,false_release,../ledger_methods/prior.csv,79,arithmetic only
+429,B03,58,5,0,projects/HI-03/results/quality.csv,137,false_hold,../ledger_methods/prior.csv,80,arithmetic only
+430,B03,59,2,7,projects/HI-03/results/quality.csv,140,released,../ledger_methods/prior.csv,81,arithmetic only
+431,B03,59,3,7,projects/HI-03/results/quality.csv,140,correct_release,../ledger_methods/prior.csv,82,arithmetic only
+432,B03,59,4,0,projects/HI-03/results/quality.csv,140,false_release,../ledger_methods/prior.csv,83,arithmetic only
+433,B03,59,5,11,projects/HI-03/results/quality.csv,140,false_hold,../ledger_methods/prior.csv,84,arithmetic only
+434,B03,60,2,21,projects/HI-03/results/quality.csv,143,released,../ledger_methods/prior.csv,85,arithmetic only
+435,B03,60,3,18,projects/HI-03/results/quality.csv,143,correct_release,../ledger_methods/prior.csv,86,arithmetic only
+436,B03,60,4,3,projects/HI-03/results/quality.csv,143,false_release,../ledger_methods/prior.csv,87,arithmetic only
+437,B03,60,5,0,projects/HI-03/results/quality.csv,143,false_hold,../ledger_methods/prior.csv,88,arithmetic only
+438,D01,55,2,131,projects/PH-02/results/regions.csv,2,included,../ledger_access/results/prior.csv,57,arithmetic only
+439,D01,55,3,195130,projects/PH-02/results/regions.csv,2,households,../ledger_access/results/prior.csv,58,arithmetic only
+440,D01,55,4,10.34,projects/PH-02/results/regions.csv,2,broadband_pct,../ledger_access/results/prior.csv,59,arithmetic only
+441,D01,55,5,5.91,projects/PH-02/results/regions.csv,2,device_pct,../ledger_access/results/prior.csv,60,arithmetic only
+442,D01,55,6,54,projects/PH-02/results/regions.csv,2,point_above,../ledger_access/results/prior.csv,61,arithmetic only
+443,D01,56,2,40,projects/PH-02/results/regions.csv,3,included,../ledger_access/results/prior.csv,62,arithmetic only
+444,D01,56,3,68639,projects/PH-02/results/regions.csv,3,households,../ledger_access/results/prior.csv,63,arithmetic only
+445,D01,56,4,7.05,projects/PH-02/results/regions.csv,3,broadband_pct,../ledger_access/results/prior.csv,64,arithmetic only
+446,D01,56,5,3.66,projects/PH-02/results/regions.csv,3,device_pct,../ledger_access/results/prior.csv,65,arithmetic only
+447,D01,56,6,3,projects/PH-02/results/regions.csv,3,point_above,../ledger_access/results/prior.csv,66,arithmetic only
+448,D01,57,2,30,projects/PH-02/results/regions.csv,4,included,../ledger_access/results/prior.csv,67,arithmetic only
+449,D01,57,3,43633,projects/PH-02/results/regions.csv,4,households,../ledger_access/results/prior.csv,68,arithmetic only
+450,D01,57,4,9.84,projects/PH-02/results/regions.csv,4,broadband_pct,../ledger_access/results/prior.csv,69,arithmetic only
+451,D01,57,5,5.48,projects/PH-02/results/regions.csv,4,device_pct,../ledger_access/results/prior.csv,70,arithmetic only
+452,D01,57,6,8,projects/PH-02/results/regions.csv,4,point_above,../ledger_access/results/prior.csv,71,arithmetic only
+453,D01,58,2,201,projects/PH-02/results/regions.csv,5,included,../ledger_access/results/prior.csv,72,arithmetic only
+454,D01,58,3,307402,projects/PH-02/results/regions.csv,5,households,../ledger_access/results/prior.csv,73,arithmetic only
+455,D01,58,4,9.53,projects/PH-02/results/regions.csv,5,broadband_pct,../ledger_access/results/prior.csv,74,arithmetic only
+456,D01,58,5,5.35,projects/PH-02/results/regions.csv,5,device_pct,../ledger_access/results/prior.csv,75,arithmetic only
+457,D01,58,6,65,projects/PH-02/results/regions.csv,5,point_above,../ledger_access/results/prior.csv,76,arithmetic only
+458,D01,70,2,5,projects/PH-02/results/sensitivity.csv,2,joint_point,../ledger_access/results/prior.csv,77,arithmetic only
+459,D01,70,3,5,projects/PH-02/results/sensitivity.csv,3,joint_point,../ledger_access/results/prior.csv,78,arithmetic only
+460,D01,70,4,3,projects/PH-02/results/sensitivity.csv,7,joint_point,../ledger_access/results/prior.csv,79,arithmetic only
+461,D01,70,5,4,projects/PH-02/results/sensitivity.csv,10,joint_point,../ledger_access/results/prior.csv,80,arithmetic only
+462,D01,71,2,7,projects/PH-02/results/sensitivity.csv,11,joint_point,../ledger_access/results/prior.csv,81,arithmetic only
+463,D01,71,3,8,projects/PH-02/results/sensitivity.csv,12,joint_point,../ledger_access/results/prior.csv,82,arithmetic only
+464,D01,71,4,6,projects/PH-02/results/sensitivity.csv,16,joint_point,../ledger_access/results/prior.csv,83,arithmetic only
+465,D01,71,5,8,projects/PH-02/results/sensitivity.csv,19,joint_point,../ledger_access/results/prior.csv,84,arithmetic only
+466,D01,72,2,15,projects/PH-02/results/sensitivity.csv,20,joint_point,../ledger_access/results/prior.csv,85,arithmetic only
+467,D01,72,3,17,projects/PH-02/results/sensitivity.csv,21,joint_point,../ledger_access/results/prior.csv,86,arithmetic only
+468,D01,72,4,10,projects/PH-02/results/sensitivity.csv,25,joint_point,../ledger_access/results/prior.csv,87,arithmetic only
+469,D01,72,5,16,projects/PH-02/results/sensitivity.csv,28,joint_point,../ledger_access/results/prior.csv,88,arithmetic only
+470,G05,57,3,286,projects/OR-01/results/frontier.csv,2,cancelled,../ledger_ops/results/prior.csv,106,arithmetic only
+471,G05,57,4,1153,projects/OR-01/results/frontier.csv,2,overtime,../ledger_ops/results/prior.csv,107,arithmetic only
+472,G05,57,5,17.90,projects/OR-01/results/frontier.csv,2,score60,../ledger_ops/results/prior.csv,108,arithmetic only
+473,G05,58,3,257,projects/OR-01/results/frontier.csv,4,cancelled,../ledger_ops/results/prior.csv,109,arithmetic only
+474,G05,58,4,1774,projects/OR-01/results/frontier.csv,4,overtime,../ledger_ops/results/prior.csv,110,arithmetic only
+475,G05,58,5,16.81,projects/OR-01/results/frontier.csv,4,score60,../ledger_ops/results/prior.csv,111,arithmetic only
+476,G05,59,3,252,projects/OR-01/results/frontier.csv,5,cancelled,../ledger_ops/results/prior.csv,112,arithmetic only
+477,G05,59,4,1990,projects/OR-01/results/frontier.csv,5,overtime,../ledger_ops/results/prior.csv,113,arithmetic only
+478,G05,59,5,16.73,projects/OR-01/results/frontier.csv,5,score60,../ledger_ops/results/prior.csv,114,arithmetic only
+479,G05,60,3,251,projects/OR-01/results/frontier.csv,6,cancelled,../ledger_ops/results/prior.csv,115,arithmetic only
+480,G05,60,4,2211,projects/OR-01/results/frontier.csv,6,overtime,../ledger_ops/results/prior.csv,116,arithmetic only
+481,G05,60,5,16.88,projects/OR-01/results/frontier.csv,6,score60,../ledger_ops/results/prior.csv,117,arithmetic only
+482,G05,61,3,119,projects/OR-01/results/frontier.csv,8,cancelled,../ledger_ops/results/prior.csv,118,arithmetic only
+483,G05,61,4,329,projects/OR-01/results/frontier.csv,8,overtime,../ledger_ops/results/prior.csv,119,arithmetic only
+484,G05,61,5,7.30,projects/OR-01/results/frontier.csv,8,score60,../ledger_ops/results/prior.csv,120,arithmetic only
+485,G05,62,3,95,projects/OR-01/results/frontier.csv,10,cancelled,../ledger_ops/results/prior.csv,121,arithmetic only
+486,G05,62,4,222,projects/OR-01/results/frontier.csv,10,overtime,../ledger_ops/results/prior.csv,122,arithmetic only
+487,G05,62,5,5.79,projects/OR-01/results/frontier.csv,10,score60,../ledger_ops/results/prior.csv,123,arithmetic only
+488,G05,63,3,90,projects/OR-01/results/frontier.csv,11,cancelled,../ledger_ops/results/prior.csv,124,arithmetic only
+489,G05,63,4,775,projects/OR-01/results/frontier.csv,11,overtime,../ledger_ops/results/prior.csv,125,arithmetic only
+490,G05,63,5,6.04,projects/OR-01/results/frontier.csv,11,score60,../ledger_ops/results/prior.csv,126,arithmetic only
+491,G05,64,3,223,projects/OR-01/results/frontier.csv,13,cancelled,../ledger_ops/results/prior.csv,127,arithmetic only
+492,G05,64,4,0,projects/OR-01/results/frontier.csv,13,overtime,../ledger_ops/results/prior.csv,128,arithmetic only
+493,G05,64,5,13.08,projects/OR-01/results/frontier.csv,13,score60,../ledger_ops/results/prior.csv,129,arithmetic only
+494,G05,65,3,95,projects/OR-01/results/frontier.csv,16,cancelled,../ledger_ops/results/prior.csv,130,arithmetic only
+495,G05,65,4,221,projects/OR-01/results/frontier.csv,16,overtime,../ledger_ops/results/prior.csv,131,arithmetic only
+496,G05,65,5,5.79,projects/OR-01/results/frontier.csv,16,score60,../ledger_ops/results/prior.csv,132,arithmetic only
+497,G04,61,2,6000.00,projects/VC-01/results/summary.csv,2,margin,../ledger_finance/results/prior.csv,68,arithmetic only
+498,G04,61,3,20600.00,projects/VC-01/results/summary.csv,2,close12,../ledger_finance/results/prior.csv,69,arithmetic only
+499,G04,61,4,15400.00,projects/VC-01/results/summary.csv,2,pending12,../ledger_finance/results/prior.csv,70,arithmetic only
+500,G04,61,5,16225.00,projects/VC-01/results/summary.csv,2,low_cash,../ledger_finance/results/prior.csv,71,arithmetic only
+501,G04,62,2,10131.20,projects/VC-01/results/summary.csv,7,margin,../ledger_finance/results/prior.csv,72,arithmetic only
+502,G04,62,3,37131.20,projects/VC-01/results/summary.csv,7,close12,../ledger_finance/results/prior.csv,73,arithmetic only
+503,G04,62,4,3000.00,projects/VC-01/results/summary.csv,7,pending12,../ledger_finance/results/prior.csv,74,arithmetic only
+504,G04,62,5,30421.20,projects/VC-01/results/summary.csv,7,low_cash,../ledger_finance/results/prior.csv,75,arithmetic only
+505,G04,63,2,10131.20,projects/VC-01/results/summary.csv,16,margin,../ledger_finance/results/prior.csv,76,arithmetic only
+506,G04,63,3,23960.00,projects/VC-01/results/summary.csv,16,close12,../ledger_finance/results/prior.csv,77,arithmetic only
+507,G04,63,4,16171.20,projects/VC-01/results/summary.csv,16,pending12,../ledger_finance/results/prior.csv,78,arithmetic only
+508,G04,63,5,17250.00,projects/VC-01/results/summary.csv,16,low_cash,../ledger_finance/results/prior.csv,79,arithmetic only
+509,G04,64,2,10131.20,projects/VC-01/results/summary.csv,25,margin,../ledger_finance/results/prior.csv,80,arithmetic only
+510,G04,64,3,-3894.40,projects/VC-01/results/summary.csv,25,close12,../ledger_finance/results/prior.csv,81,arithmetic only
+511,G04,64,4,44025.60,projects/VC-01/results/summary.csv,25,pending12,../ledger_finance/results/prior.csv,82,arithmetic only
+512,G04,64,5,-9703.80,projects/VC-01/results/summary.csv,25,low_cash,../ledger_finance/results/prior.csv,83,arithmetic only
+513,G04,74,2,14400.00,projects/VC-01/results/summary.csv,24,adjustment,../ledger_finance/results/prior.csv,84,arithmetic only
+514,G04,74,3,21531.20,projects/VC-01/results/summary.csv,24,margin,../ledger_finance/results/prior.csv,85,arithmetic only
+515,G04,74,4,51531.20,projects/VC-01/results/summary.csv,24,close16,../ledger_finance/results/prior.csv,86,arithmetic only
+516,G04,75,2,3000.00,projects/VC-01/results/summary.csv,25,adjustment,../ledger_finance/results/prior.csv,87,arithmetic only
+517,G04,75,3,10131.20,projects/VC-01/results/summary.csv,25,margin,../ledger_finance/results/prior.csv,88,arithmetic only
+518,G04,75,4,40131.20,projects/VC-01/results/summary.csv,25,close16,../ledger_finance/results/prior.csv,89,arithmetic only
+519,G04,76,2,-8400.00,projects/VC-01/results/summary.csv,26,adjustment,../ledger_finance/results/prior.csv,90,arithmetic only
+520,G04,76,3,-1268.80,projects/VC-01/results/summary.csv,26,margin,../ledger_finance/results/prior.csv,91,arithmetic only
+521,G04,76,4,28731.20,projects/VC-01/results/summary.csv,26,close16,../ledger_finance/results/prior.csv,92,arithmetic only
+522,G13,45,4,138,projects/RA-02/results/decisions.csv,38,eligible,../ledger_finance/results/prior.csv,93,arithmetic only
+523,G13,45,5,785000,projects/RA-02/results/decisions.csv,38,award_usd,../ledger_finance/results/prior.csv,94,arithmetic only
+524,G13,45,6,1,projects/RA-02/results/decisions.csv,38,missed,../ledger_finance/results/prior.csv,95,arithmetic only
+525,G13,45,7,555000,projects/RA-02/results/decisions.csv,38,retained_usd,../ledger_finance/results/prior.csv,96,arithmetic only
+526,G13,46,4,138,projects/RA-02/results/decisions.csv,39,eligible,../ledger_finance/results/prior.csv,97,arithmetic only
+527,G13,46,5,785000,projects/RA-02/results/decisions.csv,39,award_usd,../ledger_finance/results/prior.csv,98,arithmetic only
+528,G13,46,6,1,projects/RA-02/results/decisions.csv,39,missed,../ledger_finance/results/prior.csv,99,arithmetic only
+529,G13,46,7,555000,projects/RA-02/results/decisions.csv,39,retained_usd,../ledger_finance/results/prior.csv,100,arithmetic only
+530,G13,47,4,136,projects/RA-02/results/decisions.csv,40,eligible,../ledger_finance/results/prior.csv,101,arithmetic only
+531,G13,47,5,770000,projects/RA-02/results/decisions.csv,40,award_usd,../ledger_finance/results/prior.csv,102,arithmetic only
+532,G13,47,6,0,projects/RA-02/results/decisions.csv,40,missed,../ledger_finance/results/prior.csv,103,arithmetic only
+533,G13,47,7,770000,projects/RA-02/results/decisions.csv,40,retained_usd,../ledger_finance/results/prior.csv,104,arithmetic only
+534,G13,58,2,78,projects/RA-02/results/decisions.csv,40,m1,../ledger_finance/results/prior.csv,105,arithmetic only
+535,G13,58,3,56,projects/RA-02/results/decisions.csv,40,m2,../ledger_finance/results/prior.csv,106,arithmetic only
+536,G13,58,4,50,projects/RA-02/results/decisions.csv,40,m3,../ledger_finance/results/prior.csv,107,arithmetic only
+537,G13,58,5,127000,projects/RA-02/results/decisions.csv,40,internal_usd,../ledger_finance/results/prior.csv,108,arithmetic only
+538,G13,58,6,5,projects/RA-02/results/decisions.csv,40,priorities,../ledger_finance/results/prior.csv,109,arithmetic only
+539,G13,48,4,138,projects/RA-02/results/decisions.csv,41,eligible,../ledger_finance/results/prior.csv,110,arithmetic only
+540,G13,48,5,785000,projects/RA-02/results/decisions.csv,41,award_usd,../ledger_finance/results/prior.csv,111,arithmetic only
+541,G13,48,6,1,projects/RA-02/results/decisions.csv,41,missed,../ledger_finance/results/prior.csv,112,arithmetic only
+542,G13,48,7,575000,projects/RA-02/results/decisions.csv,41,retained_usd,../ledger_finance/results/prior.csv,113,arithmetic only
+543,G13,49,4,138,projects/RA-02/results/decisions.csv,42,eligible,../ledger_finance/results/prior.csv,114,arithmetic only
+544,G13,49,5,785000,projects/RA-02/results/decisions.csv,42,award_usd,../ledger_finance/results/prior.csv,115,arithmetic only
+545,G13,49,6,1,projects/RA-02/results/decisions.csv,42,missed,../ledger_finance/results/prior.csv,116,arithmetic only
+546,G13,49,7,575000,projects/RA-02/results/decisions.csv,42,retained_usd,../ledger_finance/results/prior.csv,117,arithmetic only
+547,G13,50,4,111,projects/RA-02/results/decisions.csv,43,eligible,../ledger_finance/results/prior.csv,118,arithmetic only
+548,G13,50,5,755000,projects/RA-02/results/decisions.csv,43,award_usd,../ledger_finance/results/prior.csv,119,arithmetic only
+549,G13,50,6,0,projects/RA-02/results/decisions.csv,43,missed,../ledger_finance/results/prior.csv,120,arithmetic only
+550,G13,50,7,755000,projects/RA-02/results/decisions.csv,43,retained_usd,../ledger_finance/results/prior.csv,121,arithmetic only
+551,G13,59,2,84,projects/RA-02/results/decisions.csv,43,m1,../ledger_finance/results/prior.csv,122,arithmetic only
+552,G13,59,3,56,projects/RA-02/results/decisions.csv,43,m2,../ledger_finance/results/prior.csv,123,arithmetic only
+553,G13,59,4,36,projects/RA-02/results/decisions.csv,43,m3,../ledger_finance/results/prior.csv,124,arithmetic only
+554,G13,59,5,128000,projects/RA-02/results/decisions.csv,43,internal_usd,../ledger_finance/results/prior.csv,125,arithmetic only
+555,G13,59,6,5,projects/RA-02/results/decisions.csv,43,priorities,../ledger_finance/results/prior.csv,126,arithmetic only

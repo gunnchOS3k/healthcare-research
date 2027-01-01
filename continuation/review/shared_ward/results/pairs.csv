@@ -1,0 +1,4 @@
+left,right,common_projects,left_ward_projects,right_ward_projects,left_lines,right_lines,shared_lines,identical_directed_pairs,unique_lines,file,sha256
+G02,A02,0,FS-02|HA-04,HA-03,294|295|297,290|294,294,0,4,review/ward_chain/results/comparison.csv,71acd1dd8ade086ea4b9b82320d70c55727ce5ad810e67d98477acfc5afef293
+G02,G05,0,FS-02|HA-04,HA-03,294|295|297,290|294,294,0,4,review/ward_chain/results/comparison.csv,71acd1dd8ade086ea4b9b82320d70c55727ce5ad810e67d98477acfc5afef293
+G02,G18,0,FS-02|HA-04,HA-03,294|295|297,290|294,294,0,4,review/ward_chain/results/comparison.csv,71acd1dd8ade086ea4b9b82320d70c55727ce5ad810e67d98477acfc5afef293

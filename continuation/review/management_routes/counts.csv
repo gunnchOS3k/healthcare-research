@@ -1,0 +1,25 @@
+candidate,check,source,unit,total,subset,denominator,outcome,numerator
+A04,A04_exit_definition,reading_a04/results/scenarios.csv,exit allocation,25,all,25,sign_flip,10
+A04,A04_pool,reading_a04/results/scenarios.csv,exit allocation,25,sign_flip,10,pooled_nonnegative,10
+A05,A05_all,reading_a05/results/paired.csv,authorization setting,138,all,138,overstatement,55
+A05,A05_two,reading_a05/results/paired.csv,authorization setting,138,two_gains,55,overstatement,55
+A06,A06_faster,reading_a06/results/comparisons.csv,weighted profile-setting,7920,same_at_two,3250,faster_at_three,3250
+A06,A06_slower,reading_a06/results/comparisons.csv,weighted profile-setting,7920,same_at_two,3250,slower_at_three,0
+A07,A07_change,reading_a07/contracts.csv,forecast pair,42,all,42,changed,28
+A07,A07_forced,reading_a07/contracts.csv,forecast pair,42,changed,28,disjoint,20
+G04,G04_close,payment_windows/results/VC-02.csv,withholding pair,96,all,96,sign_flip,40
+G04,G04_trough,payment_windows/results/VC-02.csv,withholding pair,96,sign_flip,40,trough_changed,0
+G08,G08_ownership,reading_g08/results/adjacent.csv,adjacent staffing comparison,216,early_tie,114,worse,13
+G11,G11_lost,reading_g11/results/comparison.csv,floor pair,96,lower_fits,96,lost,12
+G11,G11_mass,reading_g11/results/comparison.csv,floor pair,96,both_fit,84,heavier,32
+G12,G12_available,reading_g12/results/windows.csv,procurement setting,216,all,216,available,120
+G12,G12_day,reading_g12/results/windows.csv,procurement setting,216,available,120,changed,18
+G12,G12_A,reading_g12/results/windows.csv,procurement setting,216,initial_A,18,changed,18
+G13,G13_options,reading_g13/results/comparison.csv,calendar setting,192,all,192,shrinks,115
+G13,G13_winner,reading_g13/results/comparison.csv,calendar setting,192,shrinks,115,winner_changes,17
+G14,G14_full,reading_g14/results/terms.csv,term pair,1008,all,1008,full,756
+G14,G14_gain,reading_g14/results/terms.csv,term pair,1008,full,756,gain,262
+G14,G14_reversal,reading_g14/results/terms.csv,term pair,1008,gain,262,loss,111
+G17,G17_form,reading_g17/forms.csv,distinct form,432,accepted,228,may_fail,228
+G17,G17_no_pass,reading_g17/forms.csv,distinct form,432,accepted,228,only_fails,156
+G17,G17_views,reading_g17/forms.csv,complete-response view,1152,accepted,528,incorrect,456

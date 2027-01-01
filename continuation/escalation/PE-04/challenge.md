@@ -1,0 +1,4 @@
+# PE-04 | Route and recover
+Use only the fictional complaints. Process openings by minute then ID. One agent serves each unit. B is available from 0. A starts at 0, 60 or 120. Reserve noninterruptible work in order. Other-unit service adds 0, 15 or 30 minutes to the receiving agent's work. Due equals opening plus budget, inclusive. Drain the queue without a shift cutoff.
+
+Unit policy stays local. Central selects earliest completion, preferring local on ties. Rescue changes desks only if local completion would be late and the other desk is faster. Compare late counts, accumulated minutes overdue, longest response, staff minutes and redirections. List recovered and newly late IDs versus unit-only under the same availability. Design a process for following up missed responses. Separate responses from resolutions.

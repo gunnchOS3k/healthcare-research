@@ -1,0 +1,13 @@
+margins,scope,extreme,omitted_split_pairs,distinct_differences,a_calls,a_offers,b_calls,b_offers,a_minus_b_exact,percentage_points
+separate,one,minimum,1,1,225,34,131,17,629/29475,2.134012
+separate,one,maximum,1,1,225,34,131,17,629/29475,2.134012
+separate,at_most_two,minimum,521,70,229,32,127,19,-287/29083,-0.986831
+separate,at_most_two,maximum,521,70,215,35,141,16,299/6063,4.931552
+separate,free,minimum,146288,210,235,30,121,21,-261/5687,-4.589414
+separate,free,maximum,146288,210,205,35,151,16,401/6191,6.477144
+nested,one,minimum,1,1,225,34,131,17,629/29475,2.134012
+nested,one,maximum,1,1,225,34,131,17,629/29475,2.134012
+nested,at_most_two,minimum,360,70,229,32,127,19,-287/29083,-0.986831
+nested,at_most_two,maximum,360,70,215,35,141,16,299/6063,4.931552
+nested,free,minimum,62620,210,235,30,121,21,-261/5687,-4.589414
+nested,free,maximum,62620,210,205,35,151,16,401/6191,6.477144

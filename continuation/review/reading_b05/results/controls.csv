@@ -1,0 +1,5 @@
+source,rows,fields
+predictions.csv,1792,11
+seeds.csv,7680,11
+group_scores.csv,1680,13
+totals.csv,240,15

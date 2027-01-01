@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="570" viewBox="0 0 1120 570" role="img" aria-labelledby="title desc">
+<title id="title">The timing of a district guarantee changes available visits</title><desc id="desc">Two step plots of attainable visits as the weekly budget rises. With three staff hours lost, a floor of two visits each week in each district is impossible at any budget.</desc>
+<rect width="1120" height="570" fill="#f9f8f3"/>
+<g font-family="Arial, sans-serif" fill="#173247">
+<text x="44" y="64" text-anchor="start" font-size="31" font-weight="700" fill="#173247">The timing of a district guarantee changes available visits</text>
+<text x="44" y="30" text-anchor="start" font-size="13" font-weight="700" fill="#0a6868">HF-05   /   FICTIONAL SCHEDULES</text>
+<text x="44" y="98" text-anchor="start" font-size="18" font-weight="400" fill="#173247">Two visits per district per week or four in a two-week block. Three teaching hours protected each week.</text>
+<text x="44" y="139" text-anchor="start" font-size="16" font-weight="700" fill="#173247">Two-week visits</text>
+<text x="635" y="139" text-anchor="start" font-size="17" font-weight="700" fill="#9c4811">●  Weekly minimum</text>
+<text x="850" y="139" text-anchor="start" font-size="17" font-weight="700" fill="#08696b">■  Two-week minimum</text>
+<text x="86" y="181" text-anchor="start" font-size="21" font-weight="700" fill="#173247">No staffing loss</text>
+<path d="M86 402 L506.0 402" stroke="#c7d4da" stroke-width="1"/>
+<text x="73" y="407" text-anchor="end" font-size="15" font-weight="400" fill="#173247">12</text>
+<path d="M86 336 L506.0 336" stroke="#c7d4da" stroke-width="1"/>
+<text x="73" y="341" text-anchor="end" font-size="15" font-weight="400" fill="#173247">14</text>
+<path d="M86 270 L506.0 270" stroke="#c7d4da" stroke-width="1"/>
+<text x="73" y="275" text-anchor="end" font-size="15" font-weight="400" fill="#173247">16</text>
+<path d="M86 204 L506.0 204" stroke="#c7d4da" stroke-width="1"/>
+<text x="73" y="209" text-anchor="end" font-size="15" font-weight="400" fill="#173247">18</text>
+<text x="86.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">800</text>
+<text x="156.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">900</text>
+<text x="226.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1000</text>
+<text x="296.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1100</text>
+<text x="366.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1200</text>
+<text x="436.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1300</text>
+<text x="506.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1400</text>
+<path d="M86 435 L506.0 435" stroke="#173247" stroke-width="1"/>
+<path d="M156.0 402 H191.0 V369 H226.0 V336 H261.0 V303 H296.0 V270 H436.0 V237 H506.0" fill="none" stroke="#08696b" stroke-width="7"/>
+<rect x="149.0" y="395" width="14" height="14" fill="#08696b"/>
+<rect x="184.0" y="362" width="14" height="14" fill="#08696b"/>
+<rect x="219.0" y="329" width="14" height="14" fill="#08696b"/>
+<rect x="254.0" y="296" width="14" height="14" fill="#08696b"/>
+<rect x="289.0" y="263" width="14" height="14" fill="#08696b"/>
+<rect x="429.0" y="230" width="14" height="14" fill="#08696b"/>
+<path d="M156.0 402 H226.0 V336 H296.0 V270 H506.0" fill="none" stroke="#9c4811" stroke-width="3"/>
+<circle cx="156.0" cy="402" r="5" fill="#9c4811" stroke="white"/>
+<circle cx="226.0" cy="336" r="5" fill="#9c4811" stroke="white"/>
+<circle cx="296.0" cy="270" r="5" fill="#9c4811" stroke="white"/>
+<text x="636" y="181" text-anchor="start" font-size="21" font-weight="700" fill="#173247">Three hours lost in week two</text>
+<path d="M636 402 L1056.0 402" stroke="#c7d4da" stroke-width="1"/>
+<text x="623" y="407" text-anchor="end" font-size="15" font-weight="400" fill="#173247">12</text>
+<path d="M636 336 L1056.0 336" stroke="#c7d4da" stroke-width="1"/>
+<text x="623" y="341" text-anchor="end" font-size="15" font-weight="400" fill="#173247">14</text>
+<path d="M636 270 L1056.0 270" stroke="#c7d4da" stroke-width="1"/>
+<text x="623" y="275" text-anchor="end" font-size="15" font-weight="400" fill="#173247">16</text>
+<path d="M636 204 L1056.0 204" stroke="#c7d4da" stroke-width="1"/>
+<text x="623" y="209" text-anchor="end" font-size="15" font-weight="400" fill="#173247">18</text>
+<text x="636.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">800</text>
+<text x="706.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">900</text>
+<text x="776.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1000</text>
+<text x="846.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1100</text>
+<text x="916.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1200</text>
+<text x="986.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1300</text>
+<text x="1056.0" y="461" text-anchor="middle" font-size="14" font-weight="400" fill="#173247">1400</text>
+<path d="M636 435 L1056.0 435" stroke="#173247" stroke-width="1"/>
+<path d="M706.0 402 H776.0 V336 H1056.0" fill="none" stroke="#08696b" stroke-width="7"/>
+<rect x="699.0" y="395" width="14" height="14" fill="#08696b"/>
+<rect x="769.0" y="329" width="14" height="14" fill="#08696b"/>
+<text x="636" y="241" text-anchor="start" font-size="17" font-weight="700" fill="#9c4811">Weekly minimum infeasible</text>
+<text x="636" y="267" text-anchor="start" font-size="16" font-weight="400" fill="#173247">The second week has 10 hours for service.</text>
+<text x="636" y="289" text-anchor="start" font-size="16" font-weight="400" fill="#173247">The minimum requires 11 hours.</text>
+<text x="560" y="500" text-anchor="middle" font-size="18" font-weight="700" fill="#173247">Equal weekly spending limit (illustrative USD)</text>
+<text x="44" y="544" text-anchor="start" font-size="16" font-weight="400" fill="#173247">Lines begin at the first feasible budget. Blank space below it indicates infeasibility. Slots measure planned capacity.</text>
+</g></svg>

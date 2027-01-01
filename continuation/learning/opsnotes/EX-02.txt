@@ -1,0 +1,5 @@
+Reconstruction details
+
+For each hour consider every subset of jobs, including the empty set. Each service can run once in that hour. The sum of its selected kilowatts is also the energy spent in kilowatt-hours for this one-hour step. The numerical sum of selected IDs labels the subset.
+
+Start with zero energy and zero score. For each hour extend all surviving schedules by all allowed subsets, checking both limits. At the same cumulative energy retain the largest objective score, then the earliest smaller sequence of numeric ID sums. At the end compare all remaining energy levels by score, then lower energy, then smaller sequence. Add the unused objective as a separate reported measure.

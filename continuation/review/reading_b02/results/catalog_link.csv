@@ -1,0 +1,25 @@
+series,stream,trial,matching_hypothetical,matches_frozen
+original,A,clean,base,1
+extended,A,extra extension,base,1
+extended,A,zero fraction,base,1
+additional,A,+14:00,base,1
+additional,A,paired drop,loss,0
+original,A,reverse entries,base,1
+original,A,reverse components,base,1
+original,A,plausible speed edit,speed,0
+original,A,plausible count edit,count,0
+original,B,clean,base,1
+extended,B,extra extension,base,1
+extended,B,zero fraction,base,1
+additional,B,+14:00,base,1
+additional,B,paired drop,loss,0
+original,B,reverse entries,base,1
+original,B,reverse components,base,1
+original,B,plausible speed edit,speed,0
+original,B,plausible count edit,count,0
+original,visits,clean,base,1
+additional,visits,zero fractions,base,1
+additional,visits,shift both,time,0
+original,visits,reverse,base,1
+original,visits,flipped active,active,0
+original,visits,reassigned patient,subject,0

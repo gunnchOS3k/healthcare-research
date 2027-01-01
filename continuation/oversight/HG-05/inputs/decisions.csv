@@ -1,0 +1,13 @@
+brief,period,snapshot,build,reviewer,disposition,reason
+D01,M01,S1,V1,Desk,correct,figure
+D02,M01,S1,V1,Desk,accept,
+D03,M02,,V1,Lead,correct,scope
+D04,M02,S2,V1,,correct,figure
+D05,M03,S3,V1,Desk,accept,
+D06,M03,S3,V2,Lead,correct,
+D07,M04,S4,V2,Lead,hold,scope
+D08,M04,S4,V2,Desk,correct,figure
+D09,M05,S4,V3,Desk,accept,
+D10,M05,S5,V3,Desk,accept,
+D11,M06,S6,,Lead,correct,rule
+D12,M06,S6,V3,Lead,accept,

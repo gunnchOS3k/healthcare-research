@@ -1,0 +1,10 @@
+50c9be6705c8bb77b05dc9fe3c6b2ca7e77a0e83a99d980e5ec244dbbfed4735  design.md
+bd04614fc5b63c31cfcea94129436a8440c376198975e2f0266edf742bff587b  ../../energy/EX-05/challenge.md
+612f7913431fabfe50b3b6fccebd11bbfcec043f89b385e0851943b5a3cd47ed  ../../energy/EX-05/inputs/shocks.csv
+d17d87a89494dd23e470c08b161e37624ca292e77a84afa49d1137827da63efc  ../../energy/results/EX-05.csv
+49f363f5e71c78d4e0d4d986809964d43656014284997839dc7c0a1e50dfcc4f  ../../energy/results/EX-05-trace.csv
+6002ccb9f2fbe5e6324d9de016de883002947503d20853ac6d9cd066cce31653  ../continuity_costs/design.md
+a3356ef1c392efde931e103c6cf83b2d85c9be722c5480169986ffd6331987f1  ../continuity_costs/run.py
+2ea19985296f2b23565e10b8dbb2feac1c4896fd57e8081831141771508274c1  ../continuity_costs/results/EX-05.csv
+f28e03a4da0a90a888947b5a82aaf03843f912f0d24db68e4c20c128373552a5  ../continuity_costs/results/issues.csv
+8f65220967e1af46916be9ccdc0bcb3c7e846cfbb2c2b5b190d78e8288f2c755  ../continuity_costs/results/cohorts.csv

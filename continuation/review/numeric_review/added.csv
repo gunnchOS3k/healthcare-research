@@ -1,0 +1,89 @@
+inventory,document,line,scope,spans,source,human
+59,A04,1,document locator,1,../identifier_audit/lines.csv,open
+60,A04,5,scope,1,../line_context/results/lines.csv,open
+63,A04,19,external count,3,../line_context/results/lines.csv,open
+64,A04,21,citation,1,../line_context/results/lines.csv,open
+65,A04,25,partial,4,../line_context/results/lines.csv,open
+66,A04,27,replay,7,../line_context/results/lines.csv,open
+76,A04,56,scope,1,../line_context/results/lines.csv,open
+77,A04,60,partial,1,../line_context/results/lines.csv,open
+78,A04,64,publication fields,5,../identifier_audit/lines.csv,open
+79,A04,65,"agency, standard or product locator",4,../identifier_audit/lines.csv,open
+80,A04,66,publication fields,6,../identifier_audit/lines.csv,open
+119,B02,1,document locator,1,../identifier_audit/lines.csv,open
+122,B02,23,citation,9,../line_context/results/lines.csv,open
+124,B02,37,scope,1,../line_context/results/lines.csv,open
+125,B02,47,replay,1,../line_context/results/lines.csv,open
+126,B02,51,qualified,1,../line_context/results/lines.csv,open
+127,B02,57,partial,5,../line_context/results/lines.csv,open
+143,B02,91,replay,1,../line_context/results/lines.csv,open
+144,B02,93,partial,1,../line_context/results/lines.csv,open
+145,B02,95,scope,1,../line_context/results/lines.csv,open
+146,B02,107,"agency, standard or product locator",6,../identifier_audit/lines.csv,open
+147,B02,108,"agency, standard or product locator",5,../identifier_audit/lines.csv,open
+148,B02,109,"agency, standard or product locator",5,../identifier_audit/lines.csv,open
+149,B02,110,"agency, standard or product locator",5,../identifier_audit/lines.csv,open
+150,B02,111,"agency, standard or product locator",5,../identifier_audit/lines.csv,open
+151,B02,112,"agency, standard or product locator",2,../identifier_audit/lines.csv,open
+152,B03,1,document locator,1,../identifier_audit/lines.csv,open
+155,B03,21,citation,2,../line_context/results/lines.csv,open
+156,B03,29,replay,4,../line_context/results/lines.csv,open
+157,B03,31,replay,4,../line_context/results/lines.csv,open
+158,B03,37,partial,5,../line_context/results/lines.csv,open
+159,B03,38,replay,5,../line_context/results/lines.csv,open
+160,B03,39,partial,1,../line_context/results/lines.csv,open
+161,B03,40,partial,1,../line_context/results/lines.csv,open
+162,B03,46,replay,2,../line_context/results/lines.csv,open
+167,B03,62,replay,1,../line_context/results/lines.csv,open
+171,B03,84,publication fields,7,../identifier_audit/lines.csv,open
+172,B03,85,publication fields,7,../identifier_audit/lines.csv,open
+173,B05,1,document locator,1,../identifier_audit/lines.csv,open
+176,B05,19,citation,2,../line_context/results/lines.csv,open
+178,B05,27,replay,13,../line_context/results/lines.csv,open
+179,B05,29,replay,1,../line_context/results/lines.csv,open
+192,B05,71,publication fields,6,../identifier_audit/lines.csv,open
+193,B05,72,publication fields,6,../identifier_audit/lines.csv,open
+194,C01,1,document locator,1,../identifier_audit/lines.csv,open
+197,C01,21,citation,3,../line_context/results/lines.csv,open
+198,C01,27,replay,11,../line_context/results/lines.csv,open
+199,C01,29,replay,4,../line_context/results/lines.csv,open
+200,C01,33,replay,2,../line_context/results/lines.csv,open
+201,C01,34,replay,5,../line_context/results/lines.csv,open
+202,C01,35,replay,2,../line_context/results/lines.csv,open
+203,C01,39,replay,3,../line_context/results/lines.csv,open
+205,C01,45,replay,1,../line_context/results/lines.csv,open
+206,C01,49,replay,5,../line_context/results/lines.csv,open
+208,C01,57,replay,1,../line_context/results/lines.csv,open
+216,C01,88,publication fields,5,../identifier_audit/lines.csv,open
+217,C01,89,publication fields,7,../identifier_audit/lines.csv,open
+218,C01,90,publication fields,7,../identifier_audit/lines.csv,open
+277,F01,1,document locator,1,../identifier_audit/lines.csv,open
+278,F01,7,scope,1,../line_context/results/lines.csv,open
+281,F01,21,citation,1,../line_context/results/lines.csv,open
+282,F01,23,citation,4,../line_context/results/lines.csv,open
+284,F01,33,partial,2,../line_context/results/lines.csv,open
+285,F01,38,replay,6,../line_context/results/lines.csv,open
+286,F01,39,replay,2,../line_context/results/lines.csv,open
+287,F01,40,replay,1,../line_context/results/lines.csv,open
+288,F01,41,replay,3,../line_context/results/lines.csv,open
+289,F01,43,replay,6,../line_context/results/lines.csv,open
+290,F01,47,replay,5,../line_context/results/lines.csv,open
+291,F01,49,replay,1,../line_context/results/lines.csv,open
+295,F01,65,replay,2,../line_context/results/lines.csv,open
+305,F01,92,scope,1,../line_context/results/lines.csv,open
+306,F01,96,publication fields,6,../identifier_audit/lines.csv,open
+307,F01,97,"agency, standard or product locator",3,../identifier_audit/lines.csv,open
+308,F01,98,"agency, standard or product locator",5,../identifier_audit/lines.csv,open
+467,QI01,1,document locator,1,../identifier_audit/lines.csv,open
+468,QI01,5,scope,2,../line_context/results/lines.csv,open
+471,QI01,19,external count,2,../line_context/results/lines.csv,open
+472,QI01,21,citation,3,../line_context/results/lines.csv,open
+473,QI01,25,partial,9,../line_context/results/lines.csv,open
+474,QI01,29,replay,1,../line_context/results/lines.csv,open
+475,QI01,31,replay,12,../line_context/results/lines.csv,open
+486,QI01,62,document locator,1,../identifier_audit/lines.csv,open
+487,QI01,64,scope,2,../line_context/results/lines.csv,open
+488,QI01,68,partial,1,../line_context/results/lines.csv,open
+489,QI01,72,publication fields,6,../identifier_audit/lines.csv,open
+490,QI01,73,"agency, standard or product locator",1,../identifier_audit/lines.csv,open
+491,QI01,74,publication fields,7,../identifier_audit/lines.csv,open

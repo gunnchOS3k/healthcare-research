@@ -1,0 +1,13 @@
+test_all_document_transfers (test_office_limits.Office.test_all_document_transfers) ... ok
+test_all_setup_reservations (test_office_limits.Office.test_all_setup_reservations) ... ok
+test_backwards_all_rosters (test_office_limits.Office.test_backwards_all_rosters) ... ok
+test_document_tracker (test_office_limits.Office.test_document_tracker) ... ok
+test_edges (test_office_limits.Office.test_edges) ... ok
+test_input_only (test_office_limits.Office.test_input_only) ... ok
+test_pilots_and_bytes (test_office_limits.Office.test_pilots_and_bytes) ... ok
+test_small_complete_search (test_office_limits.Office.test_small_complete_search) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.255s
+
+OK

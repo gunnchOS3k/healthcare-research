@@ -1,0 +1,166 @@
+gate,omit,field,VA,Helsinki,paired,one_side,weaker
+strict,none,route,V1 V2,H1,1,0,0
+strict,none,fallback,V1,H1,1,0,0
+strict,none,organizer,V3,,0,1,0
+strict,none,review,,,0,0,0
+strict,none,funding,,,0,0,0
+strict,H1,route,V1 V2,,0,1,0
+strict,H1,fallback,V1,,0,1,0
+strict,H1,organizer,V3,,0,1,0
+strict,H1,review,,,0,0,0
+strict,H1,funding,,,0,0,0
+strict,H2,route,V1 V2,H1,1,0,0
+strict,H2,fallback,V1,H1,1,0,0
+strict,H2,organizer,V3,,0,1,0
+strict,H2,review,,,0,0,0
+strict,H2,funding,,,0,0,0
+strict,H3,route,V1 V2,H1,1,0,0
+strict,H3,fallback,V1,H1,1,0,0
+strict,H3,organizer,V3,,0,1,0
+strict,H3,review,,,0,0,0
+strict,H3,funding,,,0,0,0
+strict,H4,route,V1 V2,H1,1,0,0
+strict,H4,fallback,V1,H1,1,0,0
+strict,H4,organizer,V3,,0,1,0
+strict,H4,review,,,0,0,0
+strict,H4,funding,,,0,0,0
+strict,V1,route,V2,H1,1,0,0
+strict,V1,fallback,,H1,0,1,0
+strict,V1,organizer,V3,,0,1,0
+strict,V1,review,,,0,0,0
+strict,V1,funding,,,0,0,0
+strict,V2,route,V1,H1,1,0,0
+strict,V2,fallback,V1,H1,1,0,0
+strict,V2,organizer,V3,,0,1,0
+strict,V2,review,,,0,0,0
+strict,V2,funding,,,0,0,0
+strict,V3,route,V1 V2,H1,1,0,0
+strict,V3,fallback,V1,H1,1,0,0
+strict,V3,organizer,,,0,0,0
+strict,V3,review,,,0,0,0
+strict,V3,funding,,,0,0,0
+strict,V4,route,V1 V2,H1,1,0,0
+strict,V4,fallback,V1,H1,1,0,0
+strict,V4,organizer,V3,,0,1,0
+strict,V4,review,,,0,0,0
+strict,V4,funding,,,0,0,0
+strict,VA,route,,H1,0,1,0
+strict,VA,fallback,,H1,0,1,0
+strict,VA,organizer,,,0,0,0
+strict,VA,review,,,0,0,0
+strict,VA,funding,,,0,0,0
+strict,Helsinki,route,V1 V2,,0,1,0
+strict,Helsinki,fallback,V1,,0,1,0
+strict,Helsinki,organizer,V3,,0,1,0
+strict,Helsinki,review,,,0,0,0
+strict,Helsinki,funding,,,0,0,0
+process,none,route,V1 V2,H1,1,0,0
+process,none,fallback,V1,H1,1,0,0
+process,none,organizer,V3,,0,1,0
+process,none,review,V3,,0,1,0
+process,none,funding,,,0,0,0
+process,H1,route,V1 V2,,0,1,0
+process,H1,fallback,V1,,0,1,0
+process,H1,organizer,V3,,0,1,0
+process,H1,review,V3,,0,1,0
+process,H1,funding,,,0,0,0
+process,H2,route,V1 V2,H1,1,0,0
+process,H2,fallback,V1,H1,1,0,0
+process,H2,organizer,V3,,0,1,0
+process,H2,review,V3,,0,1,0
+process,H2,funding,,,0,0,0
+process,H3,route,V1 V2,H1,1,0,0
+process,H3,fallback,V1,H1,1,0,0
+process,H3,organizer,V3,,0,1,0
+process,H3,review,V3,,0,1,0
+process,H3,funding,,,0,0,0
+process,H4,route,V1 V2,H1,1,0,0
+process,H4,fallback,V1,H1,1,0,0
+process,H4,organizer,V3,,0,1,0
+process,H4,review,V3,,0,1,0
+process,H4,funding,,,0,0,0
+process,V1,route,V2,H1,1,0,0
+process,V1,fallback,,H1,0,1,0
+process,V1,organizer,V3,,0,1,0
+process,V1,review,V3,,0,1,0
+process,V1,funding,,,0,0,0
+process,V2,route,V1,H1,1,0,0
+process,V2,fallback,V1,H1,1,0,0
+process,V2,organizer,V3,,0,1,0
+process,V2,review,V3,,0,1,0
+process,V2,funding,,,0,0,0
+process,V3,route,V1 V2,H1,1,0,0
+process,V3,fallback,V1,H1,1,0,0
+process,V3,organizer,,,0,0,0
+process,V3,review,,,0,0,0
+process,V3,funding,,,0,0,0
+process,V4,route,V1 V2,H1,1,0,0
+process,V4,fallback,V1,H1,1,0,0
+process,V4,organizer,V3,,0,1,0
+process,V4,review,V3,,0,1,0
+process,V4,funding,,,0,0,0
+process,VA,route,,H1,0,1,0
+process,VA,fallback,,H1,0,1,0
+process,VA,organizer,,,0,0,0
+process,VA,review,,,0,0,0
+process,VA,funding,,,0,0,0
+process,Helsinki,route,V1 V2,,0,1,0
+process,Helsinki,fallback,V1,,0,1,0
+process,Helsinki,organizer,V3,,0,1,0
+process,Helsinki,review,V3,,0,1,0
+process,Helsinki,funding,,,0,0,0
+broad,none,route,V1 V2,H1,1,0,0
+broad,none,fallback,V1,H1,1,0,0
+broad,none,organizer,V3,H2,1,0,1
+broad,none,review,V3,H3,1,0,1
+broad,none,funding,V4,H4,1,0,1
+broad,H1,route,V1 V2,,0,1,0
+broad,H1,fallback,V1,,0,1,0
+broad,H1,organizer,V3,H2,1,0,1
+broad,H1,review,V3,H3,1,0,1
+broad,H1,funding,V4,H4,1,0,1
+broad,H2,route,V1 V2,H1,1,0,0
+broad,H2,fallback,V1,H1,1,0,0
+broad,H2,organizer,V3,,0,1,0
+broad,H2,review,V3,H3,1,0,1
+broad,H2,funding,V4,H4,1,0,1
+broad,H3,route,V1 V2,H1,1,0,0
+broad,H3,fallback,V1,H1,1,0,0
+broad,H3,organizer,V3,H2,1,0,1
+broad,H3,review,V3,,0,1,0
+broad,H3,funding,V4,H4,1,0,1
+broad,H4,route,V1 V2,H1,1,0,0
+broad,H4,fallback,V1,H1,1,0,0
+broad,H4,organizer,V3,H2,1,0,1
+broad,H4,review,V3,H3,1,0,1
+broad,H4,funding,V4,,0,1,0
+broad,V1,route,V2,H1,1,0,0
+broad,V1,fallback,,H1,0,1,0
+broad,V1,organizer,V3,H2,1,0,1
+broad,V1,review,V3,H3,1,0,1
+broad,V1,funding,V4,H4,1,0,1
+broad,V2,route,V1,H1,1,0,0
+broad,V2,fallback,V1,H1,1,0,0
+broad,V2,organizer,V3,H2,1,0,1
+broad,V2,review,V3,H3,1,0,1
+broad,V2,funding,V4,H4,1,0,1
+broad,V3,route,V1 V2,H1,1,0,0
+broad,V3,fallback,V1,H1,1,0,0
+broad,V3,organizer,,H2,0,1,0
+broad,V3,review,,H3,0,1,0
+broad,V3,funding,V4,H4,1,0,1
+broad,V4,route,V1 V2,H1,1,0,0
+broad,V4,fallback,V1,H1,1,0,0
+broad,V4,organizer,V3,H2,1,0,1
+broad,V4,review,V3,H3,1,0,1
+broad,V4,funding,,H4,0,1,0
+broad,VA,route,,H1,0,1,0
+broad,VA,fallback,,H1,0,1,0
+broad,VA,organizer,,H2,0,1,0
+broad,VA,review,,H3,0,1,0
+broad,VA,funding,,H4,0,1,0
+broad,Helsinki,route,V1 V2,,0,1,0
+broad,Helsinki,fallback,V1,,0,1,0
+broad,Helsinki,organizer,V3,,0,1,0
+broad,Helsinki,review,V3,,0,1,0
+broad,Helsinki,funding,V4,,0,1,0

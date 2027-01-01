@@ -1,0 +1,131 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:ambient AND TITLE_ABS:scribe AND TITLE_ABS:time AND TITLE_ABS:savings",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aambient+AND+TITLE_ABS%3Ascribe+AND+TITLE_ABS%3Atime+AND+TITLE_ABS%3Asavings&format=json&pageSize=6&resultType=core",
+ "total": 12,
+ "records": [
+  {
+   "pmid": "42456601",
+   "doi": "10.1016/j.ijmedinf.2026.106584",
+   "pmcid": null,
+   "title": "Deployment of an ambient AI scribe in emergency care: A 12-month evaluation in a large Spanish hospital network.",
+   "authorString": "Alcázar-Peral JM, Álvaro-de la Parra JA, Ciardo P, Marcano HJ, Calderón M, Villar C, Blanco D, Cristóbal I, Caramés C.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Multicenter Study",
+     "Journal Article",
+     "Observational Study"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "International journal of medical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40941470",
+   "doi": "10.3390/healthcare13172118",
+   "pmcid": "PMC12427878",
+   "title": "Ambient Artificial Intelligence Scribes: A Pilot Survey of Perspectives on the Utility and Documentation Burden in Palliative Medicine.",
+   "authorString": "Patterson J, Kovacs M, Lees C.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "brief-report",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43084571",
+   "doi": "10.1371/journal.pdig.0001857",
+   "pmcid": "PMC13805651",
+   "title": "Integrating AI scribes into clinical documentation workflows: Netnographic qualitative analysis of workflow challenges.",
+   "authorString": "Atiku SO, Owolanke K, Olakotan O.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "PLOS digital health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41875245",
+   "doi": "10.2196/83335",
+   "pmcid": "PMC13012219",
+   "title": "A Bilingual Arabic-English Ambient AI Scribe for Clinical Documentation: Prospective Evaluation Study.",
+   "authorString": "Khan UT, Khan AT, Aljaadi W, Alhadlaq R, Baqashmer Z, Alsafi Y, Alomran Y, Al Rusaiyes M, Radif M, Khan TN, Altamimi SAS.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR medical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41729180",
+   "doi": "10.1093/jamia/ocag018",
+   "pmcid": null,
+   "title": "Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies' impact on physician burnout.",
+   "authorString": "Chowdhury A, Casey M, Wilson J, Pollak KI, Goldstein BA, Bedoya A, Poon EG.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Comparative Study",
+     "Randomized Controlled Trial",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of the American Medical Informatics Association : JAMIA",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41917375",
+   "doi": "10.1007/s43678-026-01141-2",
+   "pmcid": null,
+   "title": "Human vs. artificial intelligence in medical charting: a comparative study in the simulated emergency medicine context.",
+   "authorString": "Lipinski M, Smith E, Vaillancourt C.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Comparative Study",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "CJEM",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:55.443753+00:00"
+}

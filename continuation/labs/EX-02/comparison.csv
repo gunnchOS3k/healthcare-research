@@ -1,0 +1,13 @@
+setting,service_hours,total_points,kWh
+regular 12kWh hours,9,14,12
+regular 12kWh points,3,21,12
+regular 20kWh hours,13,24,20
+regular 20kWh points,5,35,20
+regular 40kWh hours,18,36,30
+regular 40kWh points,14,60,37
+heat 12kWh hours,9,14,12
+heat 12kWh points,3,21,12
+heat 20kWh hours,13,25,20
+heat 20kWh points,6,34,20
+heat 40kWh hours,13,25,20
+heat 40kWh points,9,39,24

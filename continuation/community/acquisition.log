@@ -1,0 +1,14 @@
+https://www2.census.gov/programs-surveys/acs/replicate_estimates/2024/data/5-year/140/B28001_18.csv.zip
+https://www2.census.gov/programs-surveys/acs/replicate_estimates/2024/data/5-year/140/B28002_18.csv.zip
+https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b28001.dat
+https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b28002.dat
+https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20245YR.txt
+https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_gaz_tracts_18.txt
+https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b08201.dat
+518f06ef964386d68e862abd1c257a9f15a0294dd242876c57ce3cef77b64e23  ./2024_gaz_tracts_18.txt
+28af77bf040f7e315dfaf1e903a130626d4e4ccb7c827be5255cdcb6819ce817  ./B28001_18.csv.zip
+ce80733ed1f8912245f950206abb017f1f53540f7525514a0eaeb028db4e6a01  ./B28002_18.csv.zip
+b87a1d1a4db9f826d0d133d20cbf7d011932f9ec2cfa74eacf8c9cf387aea344  ./Geos20245YR.txt
+2f64e698223ba83f97b67dde4a34961a02f230e0359ffc69b9657b89a3df6b4d  ./acsdt5y2024-b08201.dat
+c9a43c129ebd109e810fbdcfbf3f8c8eecdf3e71400c169337d011e5827c682b  ./acsdt5y2024-b28001.dat
+12446ff0691b8818f5908cdc398817361772c5b3078c506d0409adc9c841840b  ./acsdt5y2024-b28002.dat

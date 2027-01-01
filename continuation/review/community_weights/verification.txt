@@ -1,0 +1,30 @@
+Fri Jan  1 10:50:36 UTC 2027
+Python 3.14.7
+design.md: OK
+../../community/tracts.csv: OK
+../../community/vehicles.csv: OK
+../../community/run.py: OK
+../../community/protocol.md: OK
+../../community/results/CP-01.csv: OK
+../../community/results/ranks.csv: OK
+../../labs/CP-01/comparison.csv: OK
+Matched 206 source rows, 201 positive origins, 1,809 prior scores, nine prior top tens and lab copy
+Matched comparison.csv 54 data rows
+Matched boundaries.csv 9 data rows
+Matched vertices.csv 46 data rows
+Independent support lines and vertices 260 6 area share 8849393115680476155815166609799/244618849617139632039681798375000 threshold 2266/155253
+test_all_witnesses (test_weights.Checks.test_all_witnesses) ... ok
+test_direct_polygon_certificate (test_weights.Checks.test_direct_polygon_certificate) ... ok
+test_legacy_and_table_shape (test_weights.Checks.test_legacy_and_table_shape) ... ok
+test_repeat_in_temporary_folder (test_weights.Checks.test_repeat_in_temporary_folder) ... ok
+test_small_group_choices (test_weights.Checks.test_small_group_choices) ... ok
+test_ties_and_mass (test_weights.Checks.test_ties_and_mass) ... ok
+test_triangle_and_degenerate (test_weights.Checks.test_triangle_and_degenerate) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.346s
+
+OK
+Created comparison.csv 54 data rows
+Created boundaries.csv 9 data rows
+Created vertices.csv 46 data rows

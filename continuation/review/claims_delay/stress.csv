@@ -1,0 +1,6 @@
+order,allowed_lags,precision_cents,schedules,count_groups,mixed_count_groups,groups,ambiguous,in_ambiguous,patterns,smallest_lists
+any,0 1 3,1,531441,91,53,413343,10005,23268,3,2+5 or 2+11 or 5+11
+any,0 1 3,10000,531441,91,53,383510,12752,31469,33,2+5+8 or 2+5+10 or 2+5+11 or 5+8+11 or 5+10+11
+any,0 1 3,100000,531441,91,53,150216,19708,154886,210,1+5+7+8+11 or 5+7+8+10+11
+ordered,0 1 3,1,8191,91,0,6655,0,0,0,none
+ordered,0 1 2 3,1,797161,455,120,621852,5582,15194,11,4+5

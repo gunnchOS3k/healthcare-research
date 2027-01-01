@@ -1,0 +1,108 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:FHIR AND TITLE_ABS:wearable AND TITLE_ABS:sensor AND TITLE_ABS:interoperability",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3AFHIR+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Asensor+AND+TITLE_ABS%3Ainteroperability&format=json&pageSize=6&resultType=core",
+ "total": 5,
+ "records": [
+  {
+   "pmid": "43152808",
+   "doi": "10.2196/105370",
+   "pmcid": "PMC13846654",
+   "title": "D4L Collect, a Multimodal Data Collection and Study Management Platform for Digital Health Research: Development and Deployment Study.",
+   "authorString": "Weese D, Kirsten K, Alsaeedi S, Bartnovskaja A, Helmchen F, Hillebrand L, Holst T, Huenges J, Kaynak N, Kennel V, Kos R, Lawes M, Leopold A, Nave A, Rodriguez L, Rückert L, Rygielska A, Sardadvar F, Schmidt F, Straus A, Uhlig A, Walz T, Woinar S, Illigens B, Arnrich B.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR formative research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43016812",
+   "doi": "10.3389/fdgth.2026.1943167",
+   "pmcid": "PMC13752112",
+   "title": "An interoperable and reusable research environment for digital medicine.",
+   "authorString": "Kohler S, Meyer-Eschenbach F, Schüßler L, Meixner M, Kärcher F, Kling A, Schubert V, Meyer Zum Büschenfelde D, Marschollek M, Eils R.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in digital health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40567682",
+   "doi": "10.7717/peerj-cs.2870",
+   "pmcid": "PMC12192955",
+   "title": "Enhancing healthcare data privacy and interoperability with federated learning.",
+   "authorString": "Akhmetov A, Latif Z, Tyler B, Yazici A.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "PeerJ. Computer science",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41018348",
+   "doi": "10.7759/cureus.91121",
+   "pmcid": "PMC12467467",
+   "title": "Integrating Wearable Sensor Data With an AI-Based, Protocol-Flexible Triage Platform to Accelerate Decision-Making During the Golden Hour of Combat Casualty Care.",
+   "authorString": "Alnuaimi MK.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Cureus",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "31013678",
+   "doi": "10.3390/s19081747",
+   "pmcid": "PMC6515291",
+   "title": "Meaningful Integration of Data from Heterogeneous Health Services and Home Environment Based on Ontology.",
+   "authorString": "Peng C, Goswami P.",
+   "pubYear": "2019",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:18.844044+00:00"
+}

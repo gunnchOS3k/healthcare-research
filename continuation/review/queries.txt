@@ -1,0 +1,50 @@
+A01 hospital digital twin bed capacity
+A02 patient flow discrete event simulation waiting time observation
+A03 hospital multiobjective resource allocation optimization
+A04 nurse turnover burnout voluntary exit
+A05 hospital return investment overtime technology
+A06 organizational readiness digital transformation hospital
+A07 healthcare leadership simulation training assessment
+B01 wearable sensor clinical workflow data
+B02 FHIR wearable sensor interoperability
+B03 wearable data quality missingness
+B04 hospital artificial intelligence governance oversight
+B05 healthcare demand forecasting equity bias
+C01 finger inertial sensor orientation movement
+C02 finger wearable tremor inertial sensor
+C03 rehabilitation wearable sensor occupational therapy
+C04 assistive gesture recognition disability wearable
+C05 ergonomic hand movement inertial sensor
+D01 broadband access telehealth census tract
+D02 spatial accessibility healthcare transportation Indiana
+D03 mental health digital resource directory access
+D04 digital health accessibility disability implementation
+E01 wearable edge computing privacy sensor
+E02 wearable packet loss healthcare monitoring
+E03 telemedicine minimum bandwidth rural
+E04 satellite telemedicine connectivity rural
+E05 downtime hospital operations resilience
+F01 wearable hospital implementation workflow barriers
+F02 ambient documentation hospital time cost
+F03 Finland United States health information exchange
+F04 hospital climate resilience simulation
+G01 hospital inventory supply disruption simulation
+G02 hospital bed cleaning patient discharge simulation
+G03 simulation staffing hospital overtime patient flow
+G04 value based payment hospital simulation risk
+G05 operating room scheduling recovery capacity uncertainty
+G06 patient journey process mining hospital waiting
+G07 maternal geographic equity resource allocation
+G08 geriatric care coordination transitions
+G09 community benefit hospital needs assessment allocation
+G10 hospital disaster capacity simulation planning
+G11 hospital sustainability optimization energy
+G12 medical technology procurement lifecycle cost
+G13 research coordinator workload trial activation
+G14 hospital turnover burnout cost nurse
+G15 socioeconomic digital health adoption portal disparities
+G16 mental health referral navigation completion
+G17 simulation healthcare management competency assessment
+G18 FHIR hospital decision support interoperability
+G19 ambient documentation workload usability hospital
+G20 healthcare simulation reproducibility open source

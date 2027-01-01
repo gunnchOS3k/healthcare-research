@@ -1,0 +1,4 @@
+project,candidates,line_a,line_b,control,a,b,field,value_a,value_b,reported_change_b_minus_a,wait_a,wait_b,wait_saved_a_minus_b,file,sha256
+HA-03,A02|G05|G18,290,294,reserve,0,2,wait_min,1365,3930,2565,1365,3930,-2565,review/ward_chain/results/comparison.csv,71acd1dd8ade086ea4b9b82320d70c55727ce5ad810e67d98477acfc5afef293
+HA-04,G02,294,295,cut_pct,0,50,departure_advance_min,0,230,230,3930,3748,182,review/ward_chain/results/comparison.csv,71acd1dd8ade086ea4b9b82320d70c55727ce5ad810e67d98477acfc5afef293
+FS-02,G02,295,297,clean_min,45,30,wait_min,3748,2826,-922,3748,2826,922,review/ward_chain/results/comparison.csv,71acd1dd8ade086ea4b9b82320d70c55727ce5ad810e67d98477acfc5afef293

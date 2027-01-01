@@ -1,0 +1,37 @@
+Fri Jan  1 16:41:48 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+ny_detail.csv: OK
+ny_summary.csv: OK
+../../community/codes.csv: OK
+../../community/directory.csv: OK
+../../community/protocol.md: OK
+../../community/results/PH-03.csv: OK
+../../labs/PH-03/comparison.csv: OK
+../directory_referral/design.md: OK
+../directory_referral/results/directory.csv: OK
+README.md: OK
+sources.md: OK
+check_d03.py: OK
+test_reading_d03.py: OK
+inputs.sha256: OK
+frozen.txt: OK
+lead_check.md: OK
+lead_freeze.txt: OK
+results/controls.csv: OK
+results/lead.csv: OK
+results/offers.csv: OK
+results/paired.csv: OK
+results/reconciliation.csv: OK
+results/repair.csv: OK
+test_contact_threshold (test_reading_d03.VerifyD03.test_contact_threshold) ... ok
+test_margins_by_plan_and_scenario (test_reading_d03.VerifyD03.test_margins_by_plan_and_scenario) ... ok
+test_paired_placements (test_reading_d03.VerifyD03.test_paired_placements) ... ok
+test_printed_denominators (test_reading_d03.VerifyD03.test_printed_denominators) ... ok
+test_rebuild (test_reading_d03.VerifyD03.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.031s
+
+OK

@@ -1,0 +1,5 @@
+# Relief shift exercise • synthetic
+
+Read the eight counts in each cell of days.csv as arrivals at hours 0 through 7. Replay every day unchanged and with two extra priority requests at hour 4. Compare no relief with one extra worker for four consecutive hours starting at hour 0, 1, 2, 3 or 4. Each hour arrivals join before the base and relief desks each take one waiting request, priority then routine, oldest first within class. The base desk continues until empty. Count whole hours to service start.
+
+Compare total waiting hours, both classes’ means, maxima, counts over two and sorted waits at position ceiling of 95% of class size. Pool records across days for these measures. Separately calculate mean reduction against no relief within each day, then average those reductions. Budget 40 dollars per relief hour even if unused. Recommend a start under a minimum priority 95th percentile rule, resolving ties by routine percentile, total wait then earliest start. Try the reverse order of classes. Show a hand example, a failure and a reason to reconsider.

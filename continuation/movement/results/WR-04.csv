@@ -1,0 +1,13 @@
+setting,commands,idle,activated,unintended,missed,latency_ms,evaluable
+full-0.45-once,60,60,60,60,0,0,1
+full-0.45-hold,60,60,54,22,6,183.333333,1
+full-0.45-twice,60,60,45,6,15,500,1
+full-0.75-once,60,60,60,60,0,8.333333,1
+full-0.75-hold,60,60,51,19,9,188.235294,1
+full-0.75-twice,60,60,43,6,17,501.162791,1
+small-0.45-once,60,60,57,60,3,16.666667,1
+small-0.45-hold,60,60,47,23,13,153.191489,1
+small-0.45-twice,60,60,41,7,19,495.121951,1
+small-0.75-once,60,60,0,58,60,-1,0
+small-0.75-hold,60,60,0,21,60,-1,0
+small-0.75-twice,60,60,0,6,60,-1,0

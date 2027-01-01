@@ -1,0 +1,38 @@
+Fri Jan  1 12:24:15 UTC 2027
+Python 3.14.7
+venues.md: OK
+evidence.md: OK
+design.md: OK
+windows.csv: OK
+../../inputs/handoff/control/papers_50.csv: OK
+../../extensions/people/itinerary.csv: OK
+../../extensions/people/results/areas.csv: OK
+../../extensions/people/results/PH-01.csv: OK
+../../labs/PH-01/comparison.csv: OK
+../transport_bound/design.md: OK
+../transport_bound/tables/minimum_wait.csv: OK
+../transport_bound/tables/settings.csv: OK
+../transport_bound/tables/windows.csv: OK
+../../../projects/PH-01/households.csv: OK
+../../../projects/PH-01/tracts.csv: OK
+../../../projects/PH-01/results.csv: OK
+../../../projects/PH-01/results/areas.csv: OK
+../../../projects/PH-02/tracts.csv: OK
+../access/B28003.csv: OK
+Summary, interval and candidate rows (80, 68, 11226)
+Tract and area checks (206, 4)
+test_all_cases (test_access.Audit.test_all_cases) ... ok
+test_all_tiny_tables (test_access.Audit.test_all_tiny_tables) ... ok
+test_continuous (test_access.Audit.test_continuous) ... ok
+test_controls (test_access.Audit.test_controls) ... ok
+test_failure_states (test_access.Audit.test_failure_states) ... ok
+test_interior (test_access.Audit.test_interior) ... ok
+test_packet (test_access.Audit.test_packet) ... ok
+test_rejections (test_access.Audit.test_rejections) ... ok
+test_reproduction (test_access.Audit.test_reproduction) ... ok
+test_time_and_choice (test_access.Audit.test_time_and_choice) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.499s
+
+OK

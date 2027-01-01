@@ -1,0 +1,8 @@
+weekday,opens_min,closes_min,source
+Mon,480,960,H1
+Tue,480,960,H1
+Wed,480,960,H1
+Thu,480,960,H1
+Fri,480,900,H1
+Sat,,,scenario
+Sun,,,scenario

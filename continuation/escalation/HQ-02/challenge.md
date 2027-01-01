@@ -1,0 +1,4 @@
+# HQ-02 | Who acknowledges the report?
+Use only the fictional administrative tickets and roster. In opened minute then ID order reserve the earliest feasible completion, preferring the unit lead on ties. One report per reviewer at a time. Work starts at the latest of opening, role availability and prior reserved finish. For the shared cover role, add a 0 or 30 minute delay to opening before finding that maximum. A role must finish within its own shift. Reserve just one role. Hold unassigned reports explicitly.
+
+Vary lead A's return across 0, 90 and 240. Compare no cover with cover starting at 0 or 60 and both delay rules. Report time from opening through acknowledgment. Due is opening plus budget. Count exact completion as timely. Report late acknowledgments, unresolved tickets, combined missed share, cover count, B misses and total occupied minutes. Design an exception route for the shift boundary and estimate what remains unknown.

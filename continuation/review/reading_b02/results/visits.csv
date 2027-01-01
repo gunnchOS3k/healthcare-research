@@ -1,0 +1,7 @@
+series,stream,trial,minutes,active_minutes,v2_start_epoch
+original,visits,clean,51,21,1777716900
+additional,visits,zero fractions,51,21,1777716900
+additional,visits,shift both,51,21,1777716960
+original,visits,reverse,51,21,1777716900
+original,visits,flipped active,51,51,1777716900
+original,visits,reassigned patient,51,1,1777716900

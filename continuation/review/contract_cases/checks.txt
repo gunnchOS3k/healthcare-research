@@ -1,0 +1,13 @@
+test_all_loss_shares (test_cases.Cases.test_all_loss_shares) ... ok
+test_backward_discount (test_cases.Cases.test_backward_discount) ... ok
+test_curve_dimensions (test_cases.Cases.test_curve_dimensions) ... ok
+test_exact_and_partial_exhaustion (test_cases.Cases.test_exact_and_partial_exhaustion) ... ok
+test_no_slot_and_completed_intake (test_cases.Cases.test_no_slot_and_completed_intake) ... ok
+test_pilot_and_reconstruction (test_cases.Cases.test_pilot_and_reconstruction) ... ok
+test_portable_inputs (test_cases.Cases.test_portable_inputs) ... ok
+test_queue_calendar_and_order (test_cases.Cases.test_queue_calendar_and_order) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.368s
+
+OK

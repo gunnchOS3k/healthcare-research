@@ -1,0 +1,139 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:rural AND TITLE_ABS:telehealth AND TITLE_ABS:bandwidth",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Arural+AND+TITLE_ABS%3Atelehealth+AND+TITLE_ABS%3Abandwidth&format=json&pageSize=6&resultType=core",
+ "total": 9,
+ "records": [
+  {
+   "pmid": "31108511",
+   "doi": "10.7326/m19-1200",
+   "pmcid": null,
+   "title": "Leveraging Telehealth to Improve Health Care Access in Rural America: It Takes More Than Bandwidth.",
+   "authorString": "Struminger BB, Arora S.",
+   "pubYear": "2019",
+   "pubTypeList": {
+    "pubType": [
+     "Comment",
+     "Editorial"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "MED",
+      "id": "31108509",
+      "reference": "Ann Intern Med. 2019 Sep 3;171(5):382-384. doi: 10.7326/M19-0283",
+      "type": "Comment on",
+      "orderIn": 1
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Annals of internal medicine",
+   "abstract_indexed": false
+  },
+  {
+   "pmid": "37368481",
+   "doi": "10.2196/44164",
+   "pmcid": "PMC10337359",
+   "title": "Hospital-Level Implementation Barriers, Facilitators, and Willingness to Use a New Regional Disaster Teleconsultation System: Cross-Sectional Survey Study.",
+   "authorString": "Boyle T, Boggs K, Gao J, McMahon M, Bedenbaugh R, Schmidt L, Zachrison KS, Goralnick E, Biddinger P, Camargo CA.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, U.S. Gov't, P.H.S.",
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR public health and surveillance",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "28777764",
+   "doi": "10.3233/wor-172579",
+   "pmcid": null,
+   "title": "A case study detailing key considerations for implementing a telehealth approach to office ergonomics.",
+   "authorString": "Ritchie CLW, Miller LL, Antle DM.",
+   "pubYear": "2017",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Work (Reading, Mass.)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "28918643",
+   "doi": "10.22605/rrh4225",
+   "pmcid": null,
+   "title": "Speech-language pathology telehealth in rural and remote schools: the experience of school executive and therapy assistants.",
+   "authorString": "Fairweather GC, Lincoln MA, Ramsden R.",
+   "pubYear": "2017",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Rural and remote health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "28886800",
+   "doi": "10.1016/j.det.2017.06.005",
+   "pmcid": null,
+   "title": "Temporal Image Comparison (Serial Imaging) in Assessing Pigmented Lesions.",
+   "authorString": "Drugge RJ, Drugge ED.",
+   "pubYear": "2017",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Dermatologic clinics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "21391447",
+   "doi": null,
+   "pmcid": null,
+   "title": "At the crossroads: NRTRC white paper examines trends driving the convergence of telehealth, EHRs and HIE.",
+   "authorString": "Thielst CB.",
+   "pubYear": "2010",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, U.S. Gov't, P.H.S.",
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "World hospitals and health services : the official journal of the International Hospital Federation",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:54.339125+00:00"
+}

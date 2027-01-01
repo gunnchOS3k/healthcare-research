@@ -1,0 +1,9 @@
+test_boundaries (test_review.Audit.test_boundaries) ... ok
+test_check_thresholds (test_review.Audit.test_check_thresholds) ... ok
+test_rebuild (test_review.Audit.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.007s
+
+OK
+exit 0

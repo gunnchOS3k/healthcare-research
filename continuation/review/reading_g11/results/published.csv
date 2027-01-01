@@ -1,0 +1,10 @@
+check,unit,published,recalculated,assessment
+set,gCO2e_per_instrument,52.4,52.4,sum reproduced
+single,gCO2e_per_instrument,145.4,145.4,sum reproduced
+same_change,percent,-41,-40.7942,rounding reproduced
+same_baseline,kWh_per_year,138500,4616.52,scale unresolved
+reduced_change,percent,19,18.8406,rounding reproduced
+reduced_baseline,kWh_per_year,69000,2308.26,scale unresolved
+same_continuous,kWh_per_year,138500,7148.16,above modeled 24-hour nameplate
+reduced_continuous,kWh_per_year,69000,3574.08,above modeled 24-hour nameplate
+tunable_continuous,kWh_per_year,82000,9530.88,above modeled 24-hour nameplate

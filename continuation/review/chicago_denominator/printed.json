@@ -1,0 +1,13 @@
+{
+  "doi": "10.3390/healthcare12151505",
+  "sample": 40852,
+  "table1": {
+    "Not Enrolled": {"total": 26870, "No Information": 9435, "Not Activated": 17435},
+    "Enrolled": {"total": 13982, "Before January 2021": 8165, "After January 2021": 5817}
+  },
+  "inactive_percent_results": {"pending": 43, "no information": 23, "other": 34},
+  "methods_missing": {"Biological Sex": 14, "Race/Ethnicity": 1522, "Language Spoken": 943, "Insurance type": 129, "Current smoker": 3285},
+  "model_sizes": {"Results": 34724, "Table 3": 34687},
+  "complete_pct_results": 37,
+  "restricted_pct_results": 46
+}

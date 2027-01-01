@@ -1,0 +1,4 @@
+measure,difference,unit,relative_pct,outside_one_scenario_sd
+under_four_hours,1,percentage points,1.2658,1
+length_of_stay,4,minutes,2.4390,1
+time_to_triage,0,minutes,0.0000,0

@@ -1,0 +1,1 @@
+Three hours at rate eight, USD 20 hourly and USD 6 benefit yields USD 21 net for flat demand with immediate startup. One hour of lag brings net to −27. Even immediate startup gives −39 for surge demand. Validate local demand timing, reach and reliability before considering a backup budget.

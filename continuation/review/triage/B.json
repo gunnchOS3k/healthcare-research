@@ -1,0 +1,80 @@
+{
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A42074830+OR+EXT_ID%3A43016812+OR+EXT_ID%3A41915671+OR+EXT_ID%3A42906928+OR+EXT_ID%3A42987178%29&format=json&pageSize=20&resultType=core",
+ "utc": "2026-12-27T20:20:33.866760+00:00",
+ "records": {
+  "B01": {
+   "pmid": "42074830",
+   "title": "Practical Use of Wearable Activity Measurement Devices in Orthopaedic Surgery: A Qualitative Analysis of Multidisciplinary Expert Experience.",
+   "pmcid": "PMC13116219",
+   "doi": "10.3390/jcm15083009",
+   "characters": 1762,
+   "description_digest": "0b06a08cf6f3c05bcdce19b365ba96fc66a5b9ab428fa12e73376e2b4009e905",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "B02": {
+   "pmid": "43016812",
+   "title": "An interoperable and reusable research environment for digital medicine.",
+   "pmcid": "PMC13752112",
+   "doi": "10.3389/fdgth.2026.1943167",
+   "characters": 2144,
+   "description_digest": "e818f90aa7d3230a7ddb98b3c2069d0b8d16eb70bf162d6d59c5315a91919d35",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "B03": {
+   "pmid": "41915671",
+   "title": "Determining a Likely Mechanism of Missingness in Repeated Measures Sleep Data From Wearable Fitness Trackers: Longitudinal Analysis.",
+   "pmcid": "PMC13037767",
+   "doi": "10.2196/81123",
+   "characters": 2504,
+   "description_digest": "bec78ccca05c57253337523c3ecc817fb87aff67fa73b7a3e8480c538148cbde",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "notices": null
+  },
+  "B04": {
+   "pmid": "42906928",
+   "title": "Governing artificial intelligence in Australian healthcare organisations - a qualitative study of staff perspectives.",
+   "pmcid": null,
+   "doi": "10.1071/ah26110",
+   "characters": 2055,
+   "description_digest": "7ad0b6b4fbbf0ae193b1573043c3d9d852d6f13b3dc73689f1d809892103da3b",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "B05": {
+   "pmid": "42987178",
+   "title": "Capturing Heterogeneous Patient Needs in Hospitals: A Machine Learning Approach to Predict Staffing Needs.",
+   "pmcid": null,
+   "doi": "10.1097/mlr.0000000000002393",
+   "characters": 1781,
+   "description_digest": "f05692258270616f379650a442763b080c91fbbea6bef256645c124522c81f32",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  }
+ }
+}

@@ -1,0 +1,14 @@
+test_all_tokens_have_line_and_position (test_ledger.Provenance.test_all_tokens_have_line_and_position) ... ok
+test_ex_elapsed_clock_from_arrivals (test_ledger.Provenance.test_ex_elapsed_clock_from_arrivals) ... ok
+test_flow_baseline_paired_means_from_original_daily (test_ledger.Provenance.test_flow_baseline_paired_means_from_original_daily) ... ok
+test_independent_bytes (test_ledger.Provenance.test_independent_bytes) ... ok
+test_original_ex_cost_conservation_and_lower_cap (test_ledger.Provenance.test_original_ex_cost_conservation_and_lower_cap) ... ok
+test_rebuild_or_all_lists (test_ledger.Provenance.test_rebuild_or_all_lists) ... ok
+test_reprice_hw_daily_from_raw_roles (test_ledger.Provenance.test_reprice_hw_daily_from_raw_roles) ... ok
+test_selected_comparisons_join_on_source_field (test_ledger.Provenance.test_selected_comparisons_join_on_source_field) ... ok
+test_wrong_sign_count_and_rounding (test_ledger.Provenance.test_wrong_sign_count_and_rounding) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.294s
+
+OK

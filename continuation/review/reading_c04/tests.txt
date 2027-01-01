@@ -1,0 +1,13 @@
+test_absolute_and_relative_error_bound (test_reading_c04.Confirm.test_absolute_and_relative_error_bound) ... ok
+test_lower_bound_with_independent_minimum_cost_table (test_reading_c04.Confirm.test_lower_bound_with_independent_minimum_cost_table) ... ok
+test_offline_practice (test_reading_c04.Confirm.test_offline_practice) ... ok
+test_pooled_test_only_no_label_leakage (test_reading_c04.Confirm.test_pooled_test_only_no_label_leakage) ... ok
+test_published_rates (test_reading_c04.Confirm.test_published_rates) ... ok
+test_rebuild_and_controls (test_reading_c04.Confirm.test_rebuild_and_controls) ... ok
+test_specific_false_activation_and_blocked_command (test_reading_c04.Confirm.test_specific_false_activation_and_blocked_command) ... ok
+test_stage_coverage_and_conditional_envelope (test_reading_c04.Confirm.test_stage_coverage_and_conditional_envelope) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.418s
+
+OK

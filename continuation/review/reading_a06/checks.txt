@@ -1,0 +1,32 @@
+Fri Jan  1 16:38:02 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+../../readiness/protocol.md: OK
+../../readiness/HS-03/inputs/teams.csv: OK
+../../readiness/HW-04/inputs/roster.csv: OK
+../../readiness/DH-04/inputs/network.csv: OK
+../../readiness/results/DH-04.csv: OK
+../../readiness/results/HS-03.csv: OK
+../../readiness/results/HW-04.csv: OK
+../../readiness/results/combined.csv: OK
+../../readiness/results/coverage.csv: OK
+../../readiness/results/scores.csv: OK
+../../labs/HS-03/comparison.csv: OK
+../../labs/HW-04/comparison.csv: OK
+../../labs/DH-04/comparison.csv: OK
+../launch_support/design.md: OK
+../launch_support/results/remediation.csv: OK
+../launch_support/results/scorecard.csv: OK
+../launch_support/results/profiles.csv: OK
+../launch_support/results/timeline.csv: OK
+test_count_summaries (test_night.Night.test_count_summaries) ... ok
+test_every_schedule_and_exact_optima (test_night.Night.test_every_schedule_and_exact_optima) ... ok
+test_inventory_reversal_and_steady_cover (test_night.Night.test_inventory_reversal_and_steady_cover) ... ok
+test_regeneration (test_night.Night.test_regeneration) ... ok
+test_reports_and_anchors (test_night.Night.test_reports_and_anchors) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.289s
+
+OK

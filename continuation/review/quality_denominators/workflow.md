@@ -1,0 +1,11 @@
+# HQ-02 · Fictional exception workflow
+
+Use only [the ten supplied tickets](../../escalation/HQ-02/inputs/reports.csv) and [three original roles](../../escalation/HQ-02/inputs/roster.csv). This simulation tests the receipt of a message. It conveys no real incident protocol or authority.
+
+1. Sort by opening minute and ticket ID. Compute due minute as opening plus its budget. For each accessible role find the earliest possible start after opening, roster availability and prior reservations. The lead for A returns at 0, 90 or 240. Optional shared cover opens at 0 and has no extra routing lag in the follow-on.
+2. Choose the earliest feasible finish within shift. Prefer the home lead on ties. Keep any completed assignment even if late. A ticket without a feasible role enters the exception queue with its original deadline.
+3. The next desk opens at minute 210, 230 or 240 for 40 paid minutes. It handles only previously unassigned tickets in their original order, beginning no earlier than each opening. One attempt consumes ten minutes plus zero or five minutes for confirmation. Reserve only intervals that can finish in the shift.
+4. In the failure exercise the first attempted confirmation does not arrive. Charge all elapsed minutes, preserve the outstanding ticket and try it once more immediately if the full interval fits. Record the acceptance minute only when confirmed. Never assign two owners. If the retry cannot fit, a blank acceptance time and unassigned status remain visible.
+5. Count acknowledgments no later than due as timely. Late and unassigned are mutually exclusive misses. Total occupied minutes include failed calls. Desk paid minutes include idle time and exclude earlier staff. These measures cannot be summed into a payroll estimate without additional information.
+
+**Boundary exercise.** With A absent until 240, no original cover and the new desk opening at 230, seven reports need a route. Four ten-minute slots provide four confirmed owners when every call succeeds. If the first confirmation fails, only three confirm and four remain without an owner. All seven original exceptions still miss their deadlines. Check [the attempt log](results/attempts.csv) before claiming a shorter late list reflects better service.

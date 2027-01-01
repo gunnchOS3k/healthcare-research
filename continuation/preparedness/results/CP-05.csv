@@ -1,0 +1,19 @@
+setting,largest_gap,worst_fraction,served,spent
+East x1 cap 45 gap,10,1.0,10,44
+East x1 cap 45 ratio,13,0.916667,5,43
+East x1 cap 45 volume,15,1.0,12,40
+East x1 cap 95 gap,7,0.7,19,95
+East x1 cap 95 ratio,9,0.6,19,95
+East x1 cap 95 volume,10,1.0,24,93
+East x1 cap 150 gap,3,0.375,33,149
+East x1 cap 150 ratio,4,0.3,33,148
+East x1 cap 150 volume,8,0.8,36,150
+East x2 cap 45 gap,10,1.0,10,44
+East x2 cap 45 ratio,15,1.0,12,40
+East x2 cap 45 volume,15,1.0,12,40
+East x2 cap 95 gap,8,1.0,19,93
+East x2 cap 95 ratio,10,0.666667,16,93
+East x2 cap 95 volume,10,1.0,24,93
+East x2 cap 150 gap,4,0.4,31,148
+East x2 cap 150 ratio,5,0.333333,31,149
+East x2 cap 150 volume,10,1.0,35,136

@@ -1,0 +1,35 @@
+Fri Jan  1 12:07:32 UTC 2027
+Python 3.14.7
+design.md: OK
+evidence.md: OK
+cards/requests.csv: OK
+cards/slots.csv: OK
+cards/visits.csv: OK
+../../inputs/handoff/control/projects_120.csv: OK
+../../comparison/GH-05/inputs/workforce.csv: OK
+../../comparison/results/GH-05.csv: OK
+../../comparison/protocol.md: OK
+../../training/HE-01/inputs/tasks.csv: OK
+../../training/results/HE-01.csv: OK
+../../training/results/map.csv: OK
+../../training/results/minutes.csv: OK
+../../training/protocol.md: OK
+../../labs/GH-05/comparison.csv: OK
+../../labs/HE-01/comparison.csv: OK
+Retention rows and evaluated count combinations (204, 282051)
+Skills, decisions and tied alternatives (192, 156, 210)
+test_archive (test_checks.Checks.test_archive) ... ok
+test_cards (test_checks.Checks.test_cards) ... ok
+test_clean_rebuild (test_checks.Checks.test_clean_rebuild) ... ok
+test_enumerate (test_checks.Checks.test_enumerate) ... ok
+test_exact_equality (test_checks.Checks.test_exact_equality) ... ok
+test_first_full_coverage (test_checks.Checks.test_first_full_coverage) ... ok
+test_held (test_checks.Checks.test_held) ... ok
+test_prior (test_checks.Checks.test_prior) ... ok
+test_priorities (test_checks.Checks.test_priorities) ... ok
+test_threshold (test_checks.Checks.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.091s
+
+OK

@@ -1,0 +1,16 @@
+setting,fields_shared,payload_bytes,rows,unavailable,incorrect,exact
+raw for mean,4,743,16,0,0,1
+raw for coverage,4,743,16,0,0,1
+raw for peak,4,743,16,0,0,1
+summary for mean,3,140,4,0,0,1
+summary for coverage,3,140,4,0,0,1
+summary for peak,3,140,4,4,0,0
+rounded for mean,3,133,4,0,2,0
+rounded for coverage,3,133,4,0,3,0
+rounded for peak,3,133,4,4,3,0
+mean for mean,2,100,4,0,0,1
+mean for coverage,2,100,4,5,0,0
+mean for peak,2,100,4,9,0,0
+with peak for mean,4,181,4,0,0,1
+with peak for coverage,4,181,4,0,0,1
+with peak for peak,4,181,4,0,0,1

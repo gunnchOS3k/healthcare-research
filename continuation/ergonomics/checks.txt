@@ -1,0 +1,9 @@
+test_rebuild (test_work.Study.test_rebuild) ... ok
+test_repair (test_work.Study.test_repair) ... ok
+test_rotation (test_work.Study.test_rotation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.070s
+
+OK
+exit 0

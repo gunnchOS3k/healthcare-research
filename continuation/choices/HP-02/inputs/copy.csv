@@ -1,0 +1,10 @@
+id,screen,wording,audience,proof
+1,log,Counts movements,self,count
+2,log,Counts movements exactly,self,count
+3,log,Counts movements exactly,team,count accuracy
+4,activity,Summarizes daily movement,self,count
+5,activity,Detects disorder X,self,count
+6,activity,Detects disorder X,team,count purpose
+7,alert,Reminds me to move,self,count
+8,alert,Prevents disorder X,self,count accuracy
+9,alert,Prevents disorder X,team,count purpose audience

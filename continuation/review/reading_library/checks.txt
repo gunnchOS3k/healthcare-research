@@ -1,0 +1,25 @@
+Fri Jan  1 15:46:19 UTC 2027
+Python 3.14.7
+library.csv: OK
+../primary/register.csv: OK
+../primary/leads.bib: OK
+../../../registry/sources.csv: OK
+../reading_a02/README.md: OK
+../reading_a02/sources.md: OK
+../reading_d02/README.md: OK
+../reading_d02/search.md: OK
+../reading_e05/README.md: OK
+../reading_e05/sources.md: OK
+../reading_g05/README.md: OK
+../reading_g05/search.md: OK
+Identifiers reconciled. Three BibTeX views checked or created.
+test_normalized_duplicates (test_library.Library.test_normalized_duplicates) ... ok
+test_parse_bibtex_views (test_library.Library.test_parse_bibtex_views) ... ok
+test_primary_source_tuples (test_library.Library.test_primary_source_tuples) ... ok
+test_rebuild (test_library.Library.test_rebuild) ... ok
+test_reconcile_and_access (test_library.Library.test_reconcile_and_access) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.056s
+
+OK

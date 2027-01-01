@@ -1,0 +1,22 @@
+series,stream,trial,status,source_rows,observed_rows,compared_fields,changed_fields,note,recurring_rows,missing_rows,extra_rows,missing_fields,extra_fields,expected,disagreement
+wire,visits,offset,equivalent,5,5,14,0,mapped fields agree,0,,,,,equivalent,0
+wire,A,reordered,equivalent,12,12,36,0,mapped fields agree,1,,,,,equivalent,0
+wire,A,swap,changed,12,12,36,2,mapped values differ,1,,,,,changed,0
+wire,visits,rename,unpaired,5,5,0,0,observed inventory differs,0,Encounter/v3,Encounter/v4,,,unpaired,0
+projection,B,recurring,equivalent,12,12,36,0,mapped fields agree,1,,,,,equivalent,0
+projection,A,unknown,changed,12,12,36,1,mapped values differ,1,,,,,changed,0
+projection,A,omitted,unpaired,12,12,0,0,observed inventory differs,1,,,7.speed,,unpaired,0
+projection,B,truncated,unpaired,12,11,0,0,observed inventory differs,1,10,,,,unpaired,0
+projection,B,extra,unpaired,12,13,0,0,observed inventory differs,1,,13,,,unpaired,0
+projection,A,same_key,ambiguous,12,13,0,0,observed identical duplicate key 2,1,,,,,ambiguous,0
+projection,visits,conflict,ambiguous,5,6,0,0,observed conflicting duplicate key Patient/sim-b,0,,,,,ambiguous,0
+projection,visits,boolean,changed,5,5,14,1,mapped values differ,0,,,,,changed,0
+projection,A,no_reply,unavailable,12,,0,0,no observed reply,1,,,,,unavailable,0
+reference,visits,orphan,source_gap,,,0,0,unresolved reference at v1,,,,,,source_gap,0
+reference,A,short,source_gap,,,0,0,incomplete window inventory,,,,,,source_gap,0
+reference,B,duplicate,ambiguous,,,0,0,source identical duplicate key 1,,,,,,ambiguous,0
+reference,visits,reused,ambiguous,,,0,0,source conflicting duplicate key v2,,,,,,ambiguous,0
+reference,visits,clock,source_gap,,,0,0,inconsistent duration at v1,,,,,,source_gap,0
+reference,A,session,source_gap,,,0,0,missing session.json,,,,,,source_gap,0
+reference,visits,missing_file,source_gap,,,0,0,missing people.csv,,,,,,source_gap,0
+reference,B,wrong_clock,source_gap,,,0,0,session path does not match local clock and device,,,,,,source_gap,0

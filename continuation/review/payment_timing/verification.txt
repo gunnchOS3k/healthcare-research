@@ -1,0 +1,32 @@
+Fri Jan  1 10:31:22 UTC 2027
+Python 3.14.7
+design.md: OK
+../../../projects/VC-01/months.csv: OK
+../../../projects/VC-01/run.py: OK
+../../../projects/VC-01/results/summary.csv: OK
+../../../projects/VC-01/results/cash.csv: OK
+../../extensions/people/protocol.md: OK
+../../extensions/people/results/VC-01.csv: OK
+../../labs/VC-01/comparison.csv: OK
+../dossiers/G04.md: OK
+Matched 28 summaries, 448 monthly records, 162 extension settings and their practice copy
+Matched extremes.csv 74 rows
+Matched frontier.csv 468 rows
+Matched primary.csv 4096 rows
+Matched trace.csv 183 rows
+Matched month_ends.csv 888 rows
+Daily replay matched primary calendars, daily balances evaluated and frontier rows 4096 2949120 13
+test_all_tables (test_timing.Tests.test_all_tables) ... ok
+test_all_timing_controls (test_timing.Tests.test_all_timing_controls) ... ok
+test_coincident_events (test_timing.Tests.test_coincident_events) ... ok
+test_hand_check_and_one_cent_boundary (test_timing.Tests.test_hand_check_and_one_cent_boundary) ... ok
+test_independent_daily_reconstruction (test_timing.Tests.test_independent_daily_reconstruction) ... ok
+test_invalid_month (test_timing.Tests.test_invalid_month) ... ok
+test_precedence_and_odd_cent (test_timing.Tests.test_precedence_and_odd_cent) ... ok
+test_rank_ties (test_timing.Tests.test_rank_ties) ... ok
+test_threshold_and_sign (test_timing.Tests.test_threshold_and_sign) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.033s
+
+OK

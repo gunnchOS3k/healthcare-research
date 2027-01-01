@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Confirmation desk · WR-04</title>
+<style>
+:root{color-scheme:light;--ink:#103450;--border:#b6c9d3;--teal:#08604f}
+*{box-sizing:border-box}body{margin:0;background:#f0f4f6;color:var(--ink);font:1.03rem/1.55 system-ui,sans-serif}
+main{width:min(55rem,95vw);margin:2rem auto 4rem}h1,h2,p{margin:.3rem 0 .8rem}h1{line-height:1.18;font-size:clamp(1.65rem,5vw,2.55rem)}h2{font-size:1.21rem}
+section{background:white;border:1px solid var(--border);border-radius:1rem;margin-top:1rem;padding:clamp(.9rem,3vw,1.55rem)}
+.controls{display:flex;flex-wrap:wrap;gap:.65rem;align-items:end}
+label{display:grid;font-weight:650;gap:.25rem;flex:auto}button,select{font:inherit;font-weight:600;padding:.7rem .95rem;min-height:3.2rem;border:1px solid var(--ink);background:white;color:var(--ink);border-radius:.45rem;cursor:pointer}
+button.primary{background:var(--ink);color:white}button:enabled:hover{background:var(--teal);color:white}button:disabled{opacity:.57;cursor:default}
+:focus-visible{outline:4px solid #9f4000;outline-offset:4px}
+#status{padding:1rem;border-left:.35rem solid var(--teal);background:#e1f3ed;font-weight:650;margin:1rem 0}
+#samples{overflow-wrap:anywhere;font:1rem/1.7 ui-monospace,monospace}
+small{font-size:.92rem}strong{color:var(--teal)}
+</style>
+<main>
+<strong>WR-04 · Synthetic exercise</strong>
+<h1>When should a second signal count?</h1>
+<p>Practice with a fictional control. No camera, sensor, timer, saved data or external command. Use Tab and Enter or the on-screen buttons. Work at your own pace.</p>
+<section aria-labelledby="rule">
+<h2 id="rule">1. Choose the confirmation rule</h2>
+<div class="controls">
+<label>Rule<select id="method"><option value="repeat">Second rise</option><option value="hold3">Hold 3</option><option value="hold5">Hold 5</option><option value="either3">Second rise or hold 3</option><option value="either5">Second rise or hold 5</option></select></label>
+<label>Threshold<select id="threshold"><option>0.45</option><option>0.75</option></select></label>
+<label>Window in ms<select id="windowMs"><option>350</option><option selected>500</option><option>700</option></select></label>
+</div>
+<p><small>Changing a setting clears the run. Each step advances the fictional clock by 50 ms. The first high starts the window. A second rise must follow two or more quiet samples. A hold must continue without interruption from the first high.</small></p>
+</section>
+<section aria-labelledby="step">
+<h2 id="step">2. Add a reading</h2>
+<div class="controls">
+<button class="primary" id="large">Add 0.90</button>
+<button class="primary" id="small">Add 0.55</button>
+<button id="quiet">Add 0.00</button>
+<button id="cancel">Cancel</button>
+<button id="reset">Reset</button>
+</div>
+<div id="status" role="status" aria-live="polite" aria-atomic="true">Ready. Waiting for a high reading.</div>
+<p id="samples">No readings yet.</p>
+<small>Try 0.55, two quiet steps, then 0.55. Reset and try the same sequence at the higher threshold. Compare which readings qualified. The run ends at confirmation, cutoff or 40 readings.</small>
+</section>
+<section aria-labelledby="alternative">
+<h2 id="alternative">3. Try the separate button path</h2>
+<p>Rehearse a two-step confirmation without entering a movement sequence. There is no time limit. Starting this path clears the signal attempt. Cancel or reset at any time.</p>
+<div class="controls">
+<button id="arm">Prepare example</button>
+<button id="accept" class="primary" disabled>Confirm example</button>
+<button id="cancelAlt">Cancel example</button>
+</div>
+<p id="alternate" role="status" aria-live="polite">No example pending.</p>
+</section>
+<p><small>The button path is separate from the error matrix. The exercise measures neither personal effort nor usability.</small></p>
+</main>
+<script id="engine">
+function decide(readings, threshold, milliseconds, mode, total=40) {
+  const high = readings.map(v => v >= threshold);
+  const first = high.indexOf(true);
+  const deadline = first < 0 ? -1 : Math.min(total-1, first+milliseconds/50);
+  let path = first < 0 ? (readings.length===total ? "no_attempt":"ready") :
+             (readings.length>deadline ? "expired":"open");
+  let trigger = -1;
+  let high_samples = 0;
+  let rises = 0;
+  if (first>=0) {
+    for (let i=first; i<high.length && i<=deadline; i++) {
+      if (!high[i]) continue;
+      high_samples++;
+      if (i===first || !high[i-1]) rises++;
+      const repeat = i>=first+3 && !high[i-1] && !high[i-2] && !mode.startsWith("hold");
+      const hold = mode!=="repeat" && (i-first+1)===Number(mode.slice(-1)) && high_samples===i-first+1;
+      if (repeat || hold) {
+        trigger=i;
+        path=repeat?"repeat":"hold";
+        break;
+      }
+    }
+  }
+  return {first,deadline,trigger,path,high_samples,rises};
+}
+</script>
+<script id="panel">
+const item = name => document.getElementById(name);
+const buttons = ["large","small","quiet"];
+let sequence = [];
+function stop(value) {buttons.forEach(name=>item(name).disabled=value);}
+function resetPanel() {
+  sequence=[];
+  item("status").textContent="Ready. Waiting for a high reading.";
+  item("samples").textContent="No readings yet.";
+  item("alternate").textContent="No example pending.";
+  item("accept").disabled=true;
+  stop(false);
+}
+function addReading(x) {
+  if (sequence.length>=40 || item("quiet").disabled) return;
+  sequence.push(x);
+  const r=decide(sequence,Number(item("threshold").value),Number(item("windowMs").value),item("method").value);
+  const time=(sequence.length-1)*50;
+  const message={
+    open:"Waiting for confirmation through "+r.deadline*50+" ms.",
+    ready:"Waiting for a high reading.",
+    expired:"Expired. No confirmation.",
+    no_attempt:"The window ended without a high reading.",
+    repeat:"Confirmed in the simulation by a second rise.",
+    hold:"Confirmed in the simulation by holding."
+  };
+  item("status").textContent="Sample "+(sequence.length-1)+" at "+time+" ms. "+message[r.path]+" High readings "+r.high_samples+".";
+  item("samples").textContent=sequence.map(x=>x.toFixed(2)).join(" · ");
+  stop(!["ready","open"].includes(r.path));
+}
+[0.90,0.55,0.00].forEach((v,i)=>item(buttons[i]).onclick=()=>addReading(v));
+["method","threshold","windowMs"].forEach(name=>item(name).onchange=resetPanel);
+item("reset").onclick=resetPanel;
+item("cancel").onclick=item("cancelAlt").onclick=()=>{
+  resetPanel();
+  item("status").textContent="Canceled. Start another run when ready.";
+  item("alternate").textContent="Canceled. No pending example.";
+};
+item("arm").onclick=()=>{
+  resetPanel();
+  stop(true);
+  item("status").textContent="Signal attempt cleared. Reset to resume.";
+  item("accept").disabled=false;
+  item("alternate").textContent="Example pending. Choose Confirm example or Cancel example.";
+};
+item("accept").onclick=()=>{
+  if (item("accept").disabled) return;
+  item("accept").disabled=true;
+  item("alternate").textContent="Button example confirmed locally. No action sent.";
+};
+</script>
+</html>

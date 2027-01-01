@@ -1,0 +1,14 @@
+test_annual (test_payroll.Payroll.test_annual) ... ok
+test_controls_and_ties (test_payroll.Payroll.test_controls_and_ties) ... ok
+test_distinct_relaxations (test_payroll.Payroll.test_distinct_relaxations) ... ok
+test_distributions (test_payroll.Payroll.test_distributions) ... ok
+test_micro_enumeration (test_payroll.Payroll.test_micro_enumeration) ... ok
+test_npv_and_permissions (test_payroll.Payroll.test_npv_and_permissions) ... ok
+test_post_run_first_year_boundary (test_payroll.Payroll.test_post_run_first_year_boundary) ... ok
+test_regeneration (test_payroll.Payroll.test_regeneration) ... ok
+test_reject_bad_inputs (test_payroll.Payroll.test_reject_bad_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.032s
+
+OK

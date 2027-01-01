@@ -1,0 +1,14 @@
+test_all_oracles (test_timing.Timing.test_all_oracles) ... ok
+test_controls (test_timing.Timing.test_controls) ... ok
+test_failures (test_timing.Timing.test_failures) ... ok
+test_holds (test_timing.Timing.test_holds) ... ok
+test_regeneration (test_timing.Timing.test_regeneration) ... ok
+test_small_exact_search (test_timing.Timing.test_small_exact_search) ... ok
+test_trace (test_timing.Timing.test_trace) ... ok
+test_window_evidence (test_timing.Timing.test_window_evidence) ... ok
+test_work_and_deadlines (test_timing.Timing.test_work_and_deadlines) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.713s
+
+OK

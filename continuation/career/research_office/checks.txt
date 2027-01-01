@@ -1,0 +1,46 @@
+Fri Jan  1 18:12:08 UTC 2027
+Python 3.14.7
+design.md: OK
+case/START.md: OK
+case/board.md: OK
+case/practice-log.md: OK
+case/opening.csv: OK
+case/recommendation.csv: OK
+case/settings.csv: OK
+case/worksheet.csv: OK
+case/01/activity.csv: OK
+case/01/statement.csv: OK
+case/02/activity.csv: OK
+case/02/statement.csv: OK
+case/03/activity.csv: OK
+case/03/statement.csv: OK
+case/04/activity.csv: OK
+case/04/statement.csv: OK
+../../../projects/RA-02/Grant-budget.xlsx: OK
+../../../projects/RA-02/limits.json: OK
+../../../projects/RA-02/proposals.csv: OK
+../../../projects/RA-02/results/decisions.csv: OK
+../../../projects/RA-02/results/feasible.csv: OK
+../../../projects/RA-02/results/stress.csv: OK
+../../audit/desktop/inputs.sha256: OK
+../../audit/desktop/receipt.json: OK
+../../extensions/ops/results/RA-02.csv: OK
+../../labs/RA-02/comparison.csv: OK
+../../review/grant_calendar/results/decisions.csv: OK
+../../review/grant_calendar/results/commitments.csv: OK
+../../review/reading_g13/results/witness.csv: OK
+../../review/reading_g13/results/comparison.csv: OK
+test_alternative_prices_and_recording_errors (test_office.Office.test_alternative_prices_and_recording_errors) ... ok
+test_calendar_universe_from_learner_inputs (test_office.Office.test_calendar_universe_from_learner_inputs) ... ok
+test_conflicts_and_broken_controls_stop (test_office.Office.test_conflicts_and_broken_controls_stop) ... ok
+test_hand_totals_and_bridges (test_office.Office.test_hand_totals_and_bridges) ... ok
+test_independent_account_query_on_all_evidence (test_office.Office.test_independent_account_query_on_all_evidence) ... ok
+test_packet_and_blank_responses (test_office.Office.test_packet_and_blank_responses) ... ok
+test_rebuild (test_office.Office.test_rebuild) ... ok
+test_secondary_control_keys (test_office.Office.test_secondary_control_keys) ... ok
+test_visibility_invariance_and_trace (test_office.Office.test_visibility_invariance_and_trace) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.130s
+
+OK

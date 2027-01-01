@@ -1,0 +1,10 @@
+0c0b412368641be541001a72b1926adf04093ffc0bb616132eeb976201356e3f  design.md
+b891d6dbcb47cb097f7d53a1b910685d3ac54fb8cddf4dcae433980356525597  ../../../projects/WR-01/generate.py
+a7df795a4fdebc611888f10ee693cf88552c3cd82cff4bb77702942467943274  ../../../projects/WR-01/traces.csv
+b674ffb188446d348a6a180cb36e13156811290d85c939db4df0c5ff692bad11  ../../../projects/WR-01/masks.csv
+270506be9ebebde66becb8123838c5f5b20ed6b0bcdae0aeba6e0fefcb67625c  ../../../projects/WR-01/results/features.csv
+ee7965ab900c9ef566c9b71c913cc72964f8055d39e2aba553c7b9b98e650ad9  ../../../projects/HI-03/clean.csv
+36f0cefae2c7c02cf58d4ef2426f727c262cf3f872e51d5d51e749bb7a676ae5  ../../../projects/HI-03/faults.csv
+625037741ddc9492b3423c186667c8d4952837a94a6e73bacf0b19836eb01427  ../../../projects/HI-03/run.py
+46a56b09e2d1b49ed20b5ec1733f90646eb34c82ced006c0fe179afa07f41f67  ../../../projects/HI-03/results/quality.csv
+20ceb823b1cf58d73a70dc23b11557ee7ebcdd9f93d052ef79fc4d81a812d575  ../../extensions/tech/design.md

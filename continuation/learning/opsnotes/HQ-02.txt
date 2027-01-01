@@ -1,0 +1,5 @@
+Reconstruction details
+
+Each role can serve its listed unit or both if designated. Use the later of roster start and the scenario’s return or start. A changed start does not move shift end. Ignore both cover settings when cover is absent. Reserve service even if late, provided the role can finish by shift end. Leave completion blank for unassigned tickets.
+
+Report missed percentage as 100 times late plus unassigned counts taken together, divided by all reports. Count both kinds of miss for B using original unit. Sum occupied service minutes only. Cover delay and waiting do not occupy a reviewer.

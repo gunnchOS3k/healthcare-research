@@ -1,0 +1,5 @@
+reference	quantity	value	unit
+PNNL-26606_p16	high_share	74	percent
+PNNL-26606_p16	high_hours	6	h_per_day
+PNNL-27821_S4_16-S44A-D	full_min	28.3	W
+PNNL-27821_S4_16-S44A-D	full_max	29.7	W

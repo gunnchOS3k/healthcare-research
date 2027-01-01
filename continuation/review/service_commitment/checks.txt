@@ -1,0 +1,10 @@
+test_both_archived_controls_and_byte_replay (test_commitment.Check.test_both_archived_controls_and_byte_replay) ... ok
+test_independent_clinic_and_closures (test_commitment.Check.test_independent_clinic_and_closures) ... ok
+test_ranking_and_bad_inputs (test_commitment.Check.test_ranking_and_bad_inputs) ... ok
+test_vendor_gates_and_independent_costs (test_commitment.Check.test_vendor_gates_and_independent_costs) ... ok
+test_vendor_rejections_and_ties (test_commitment.Check.test_vendor_rejections_and_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.188s
+
+OK

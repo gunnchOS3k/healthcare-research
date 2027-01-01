@@ -1,0 +1,17 @@
+pack,item,revision,zone,slot,status
+practice,A,1,east,09,planned
+practice,B,1,east,10,attended
+practice,C,1,east,11,attended
+practice,C,2,east,12,canceled
+practice,D,1,west,13,attended
+practice,E,1,east,14,attended
+practice,E,1,east,14,canceled
+assessment,P,1,west,08,planned
+assessment,Q,1,east,09,canceled
+assessment,Q,2,east,10,attended
+assessment,R,1,west,11,attended
+assessment,S,1,west,12,attended
+assessment,S,2,west,13,canceled
+assessment,T,1,east,14,canceled
+assessment,T,1,east,14,attended
+assessment,U,1,west,15,attended

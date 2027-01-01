@@ -1,0 +1,70 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:mental AND TITLE_ABS:health AND TITLE_ABS:digital AND TITLE_ABS:resource AND TITLE_ABS:directory AND TITLE_ABS:access",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Amental+AND+TITLE_ABS%3Ahealth+AND+TITLE_ABS%3Adigital+AND+TITLE_ABS%3Aresource+AND+TITLE_ABS%3Adirectory+AND+TITLE_ABS%3Aaccess&format=json&pageSize=6&resultType=core",
+ "total": 3,
+ "records": [
+  {
+   "pmid": "42975549",
+   "doi": "10.2196/104833",
+   "pmcid": "PMC13870778",
+   "title": "Exploring Emergency Department-to-Community Mental Health Transition Workflows and Considerations for Digital and AI-Supported Tools: Exploratory Key Informant Study Using Rapid Qualitative Analysis.",
+   "authorString": "Voorheis P, Rosen B, Wright V.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR formative research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "39584574",
+   "doi": "10.2196/60079",
+   "pmcid": "PMC11612577",
+   "title": "Mental Health Care Navigation Tools in Australia: Infoveillance Study.",
+   "authorString": "Woods CE, Furst MA, Dissanayake M, Koerner J, de Miquel C, Lukersmith S, Rosenberg S, Salvador-Carulla L.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR public health and surveillance",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "38551632",
+   "doi": "10.2196/56002",
+   "pmcid": "PMC11015371",
+   "title": "Preferences for mHealth Intervention to Address Mental Health Challenges Among Men Who Have Sex With Men in Nepal: Qualitative Study.",
+   "authorString": "Gautam K, Aguilar C, Paudel K, Dhakal M, Wickersham JA, Acharya B, Sapkota S, Deuba K, Shrestha R.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR human factors",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:31.653758+00:00"
+}

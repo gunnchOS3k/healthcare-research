@@ -1,0 +1,10 @@
+candidate	venue	fit_check	next_human_check
+E01	IEEE Internet of Things Journal	Can a logger and recipient resolve a partial retention change without observing an unavailable slot?	Check amendment ordering across copies, storage and actual link overhead. Do not assert confidentiality.
+E01	IEEE Access	Can the correction test preserve both sum and count across every retained interval?	Validate the reference grant, amendment rule and hold outcome beyond one tiny trace.
+E02	IEEE Internet of Things Journal	Does a retry rule still help under delayed feedback and slot failures?	Check offered load, buffer, latency and energy against traces independent of this circular construction.
+E02	IEEE Access	Can the same report gain be traced to the same impairment and notification phase?	Justify the deadline and test a separately defended baseline before generalizing from the finite frame.
+E03	IEEE Access	Can the receiver distinguish competing visits and repeated deliveries within a review budget?	Verify visit semantics, actual closure, framing overhead and what a held case costs.
+E03	IEEE Internet of Things Journal	Does device synchronization add a networking contribution beyond the booking rule?	Require an endpoint design and timing benchmark. Record-level examples alone leave fit open.
+E04	IEEE Internet of Things Journal	Does link scheduling preserve priority deadlines when both links are impaired?	Verify restore behavior, shared outages and dispatch feasibility with independent evidence.
+E04	IEEE Access	Which exact outage assignments yield positive incremental net under a fixed alternative?	Check prices and timeliness values separately. Reassess against relay before a contract comparison.
+E05	IEEE Access	Can a restored list remain current when desk capacity and edit timing interact?	Independently adjudicate edit visibility and review completion. Verify that a workflow result addresses a technical recovery question.

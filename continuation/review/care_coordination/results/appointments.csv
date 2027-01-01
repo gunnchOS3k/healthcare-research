@@ -1,0 +1,577 @@
+windows,duration,bus_delay,move_limit,plan,family,mode,earliest,latest,feasible,original,final,status,return_at,home_by
+early_middle,45,0,0,historical,F1,bus,20,75,early,early,early,kept,125,140
+early_middle,45,0,0,historical,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,0,0,historical,F3,bus,100,195,middle,middle,middle,kept,195,270
+early_middle,45,0,0,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,0,0,historical,F5,bus,35,105,early,early,early,kept,135,180
+early_middle,45,0,0,historical,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,0,0,historical,F7,bus,115,205,middle,middle,middle,kept,190,275
+early_middle,45,0,0,historical,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,0,0,robust,F1,bus,20,75,early,early,early,kept,125,140
+early_middle,45,0,0,robust,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,0,0,robust,F3,bus,100,195,middle,middle,middle,kept,195,270
+early_middle,45,0,0,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,0,0,robust,F5,bus,35,105,early,early,early,kept,135,180
+early_middle,45,0,0,robust,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,0,0,robust,F7,bus,115,205,middle,middle,middle,kept,190,275
+early_middle,45,0,0,robust,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,20,0,historical,F1,bus,40,75,early,early,early,kept,125,140
+early_middle,45,20,0,historical,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,20,0,historical,F3,bus,120,195,middle,middle,middle,kept,195,270
+early_middle,45,20,0,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,20,0,historical,F5,bus,55,105,early,early,early,kept,135,180
+early_middle,45,20,0,historical,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,20,0,historical,F7,bus,135,205,none,middle,unplaced,lost,,275
+early_middle,45,20,0,historical,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,20,0,robust,F1,bus,40,75,early,early,early,kept,125,140
+early_middle,45,20,0,robust,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,20,0,robust,F3,bus,120,195,middle,middle,middle,kept,195,270
+early_middle,45,20,0,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,20,0,robust,F5,bus,55,105,early,early,early,kept,135,180
+early_middle,45,20,0,robust,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,20,0,robust,F7,bus,135,205,none,middle,unplaced,lost,,275
+early_middle,45,20,0,robust,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,45,0,historical,F1,bus,65,75,none,early,unplaced,lost,,140
+early_middle,45,45,0,historical,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,45,0,historical,F3,bus,145,195,none,middle,unplaced,lost,,270
+early_middle,45,45,0,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,45,0,historical,F5,bus,80,105,none,early,unplaced,lost,,180
+early_middle,45,45,0,historical,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,45,0,historical,F7,bus,160,205,none,middle,unplaced,lost,,275
+early_middle,45,45,0,historical,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,45,0,robust,F1,bus,65,75,none,early,unplaced,lost,,140
+early_middle,45,45,0,robust,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,45,0,robust,F3,bus,145,195,none,middle,unplaced,lost,,270
+early_middle,45,45,0,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,45,0,robust,F5,bus,80,105,none,early,unplaced,lost,,180
+early_middle,45,45,0,robust,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,45,0,robust,F7,bus,160,205,none,middle,unplaced,lost,,275
+early_middle,45,45,0,robust,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,0,1,historical,F1,bus,20,75,early,early,early,kept,125,140
+early_middle,45,0,1,historical,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,0,1,historical,F3,bus,100,195,middle,middle,middle,kept,195,270
+early_middle,45,0,1,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,0,1,historical,F5,bus,35,105,early,early,early,kept,135,180
+early_middle,45,0,1,historical,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,0,1,historical,F7,bus,115,205,middle,middle,middle,kept,190,275
+early_middle,45,0,1,historical,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,0,1,robust,F1,bus,20,75,early,early,early,kept,125,140
+early_middle,45,0,1,robust,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,0,1,robust,F3,bus,100,195,middle,middle,middle,kept,195,270
+early_middle,45,0,1,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,0,1,robust,F5,bus,35,105,early,early,early,kept,135,180
+early_middle,45,0,1,robust,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,0,1,robust,F7,bus,115,205,middle,middle,middle,kept,190,275
+early_middle,45,0,1,robust,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,20,1,historical,F1,bus,40,75,early,early,early,kept,125,140
+early_middle,45,20,1,historical,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,20,1,historical,F3,bus,120,195,middle,middle,middle,kept,195,270
+early_middle,45,20,1,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,20,1,historical,F5,bus,55,105,early,early,early,kept,135,180
+early_middle,45,20,1,historical,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,20,1,historical,F7,bus,135,205,none,middle,unplaced,lost,,275
+early_middle,45,20,1,historical,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,20,1,robust,F1,bus,40,75,early,early,early,kept,125,140
+early_middle,45,20,1,robust,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,20,1,robust,F3,bus,120,195,middle,middle,middle,kept,195,270
+early_middle,45,20,1,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,20,1,robust,F5,bus,55,105,early,early,early,kept,135,180
+early_middle,45,20,1,robust,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,20,1,robust,F7,bus,135,205,none,middle,unplaced,lost,,275
+early_middle,45,20,1,robust,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,45,1,historical,F1,bus,65,75,none,early,unplaced,lost,,140
+early_middle,45,45,1,historical,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,45,1,historical,F3,bus,145,195,none,middle,unplaced,lost,,270
+early_middle,45,45,1,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,45,1,historical,F5,bus,80,105,none,early,unplaced,lost,,180
+early_middle,45,45,1,historical,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,45,1,historical,F7,bus,160,205,none,middle,unplaced,lost,,275
+early_middle,45,45,1,historical,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,45,45,1,robust,F1,bus,65,75,none,early,unplaced,lost,,140
+early_middle,45,45,1,robust,F2,car,60,165,early middle,early,early,kept,125,230
+early_middle,45,45,1,robust,F3,bus,145,195,none,middle,unplaced,lost,,270
+early_middle,45,45,1,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_middle,45,45,1,robust,F5,bus,80,105,none,early,unplaced,lost,,180
+early_middle,45,45,1,robust,F6,car,90,185,middle,middle,middle,kept,175,240
+early_middle,45,45,1,robust,F7,bus,160,205,none,middle,unplaced,lost,,275
+early_middle,45,45,1,robust,F8,car,30,135,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,0,0,historical,F1,bus,20,60,early,early,early,kept,140,140
+early_middle,60,0,0,historical,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,0,0,historical,F3,bus,100,180,middle,middle,middle,kept,210,270
+early_middle,60,0,0,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,0,0,historical,F5,bus,35,90,early,early,early,kept,150,180
+early_middle,60,0,0,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,0,0,historical,F7,bus,115,190,middle,middle,middle,kept,205,275
+early_middle,60,0,0,historical,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,0,0,robust,F1,bus,20,60,early,early,early,kept,140,140
+early_middle,60,0,0,robust,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,0,0,robust,F3,bus,100,180,middle,middle,middle,kept,210,270
+early_middle,60,0,0,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,0,0,robust,F5,bus,35,90,early,early,early,kept,150,180
+early_middle,60,0,0,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,0,0,robust,F7,bus,115,190,middle,middle,middle,kept,205,275
+early_middle,60,0,0,robust,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,20,0,historical,F1,bus,40,60,early,early,early,kept,140,140
+early_middle,60,20,0,historical,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,20,0,historical,F3,bus,120,180,middle,middle,middle,kept,210,270
+early_middle,60,20,0,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,20,0,historical,F5,bus,55,90,early,early,early,kept,150,180
+early_middle,60,20,0,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,20,0,historical,F7,bus,135,190,none,middle,unplaced,lost,,275
+early_middle,60,20,0,historical,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,20,0,robust,F1,bus,40,60,early,early,early,kept,140,140
+early_middle,60,20,0,robust,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,20,0,robust,F3,bus,120,180,middle,middle,middle,kept,210,270
+early_middle,60,20,0,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,20,0,robust,F5,bus,55,90,early,early,early,kept,150,180
+early_middle,60,20,0,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,20,0,robust,F7,bus,135,190,none,middle,unplaced,lost,,275
+early_middle,60,20,0,robust,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,45,0,historical,F1,bus,65,60,none,early,unplaced,lost,,140
+early_middle,60,45,0,historical,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,45,0,historical,F3,bus,145,180,none,middle,unplaced,lost,,270
+early_middle,60,45,0,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,45,0,historical,F5,bus,80,90,none,early,unplaced,lost,,180
+early_middle,60,45,0,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,45,0,historical,F7,bus,160,190,none,middle,unplaced,lost,,275
+early_middle,60,45,0,historical,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,45,0,robust,F1,bus,65,60,none,early,unplaced,lost,,140
+early_middle,60,45,0,robust,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,45,0,robust,F3,bus,145,180,none,middle,unplaced,lost,,270
+early_middle,60,45,0,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,45,0,robust,F5,bus,80,90,none,early,unplaced,lost,,180
+early_middle,60,45,0,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,45,0,robust,F7,bus,160,190,none,middle,unplaced,lost,,275
+early_middle,60,45,0,robust,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,0,1,historical,F1,bus,20,60,early,early,early,kept,140,140
+early_middle,60,0,1,historical,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,0,1,historical,F3,bus,100,180,middle,middle,middle,kept,210,270
+early_middle,60,0,1,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,0,1,historical,F5,bus,35,90,early,early,early,kept,150,180
+early_middle,60,0,1,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,0,1,historical,F7,bus,115,190,middle,middle,middle,kept,205,275
+early_middle,60,0,1,historical,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,0,1,robust,F1,bus,20,60,early,early,early,kept,140,140
+early_middle,60,0,1,robust,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,0,1,robust,F3,bus,100,180,middle,middle,middle,kept,210,270
+early_middle,60,0,1,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,0,1,robust,F5,bus,35,90,early,early,early,kept,150,180
+early_middle,60,0,1,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,0,1,robust,F7,bus,115,190,middle,middle,middle,kept,205,275
+early_middle,60,0,1,robust,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,20,1,historical,F1,bus,40,60,early,early,early,kept,140,140
+early_middle,60,20,1,historical,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,20,1,historical,F3,bus,120,180,middle,middle,middle,kept,210,270
+early_middle,60,20,1,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,20,1,historical,F5,bus,55,90,early,early,early,kept,150,180
+early_middle,60,20,1,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,20,1,historical,F7,bus,135,190,none,middle,unplaced,lost,,275
+early_middle,60,20,1,historical,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,20,1,robust,F1,bus,40,60,early,early,early,kept,140,140
+early_middle,60,20,1,robust,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,20,1,robust,F3,bus,120,180,middle,middle,middle,kept,210,270
+early_middle,60,20,1,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,20,1,robust,F5,bus,55,90,early,early,early,kept,150,180
+early_middle,60,20,1,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,20,1,robust,F7,bus,135,190,none,middle,unplaced,lost,,275
+early_middle,60,20,1,robust,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,45,1,historical,F1,bus,65,60,none,early,unplaced,lost,,140
+early_middle,60,45,1,historical,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,45,1,historical,F3,bus,145,180,none,middle,unplaced,lost,,270
+early_middle,60,45,1,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,45,1,historical,F5,bus,80,90,none,early,unplaced,lost,,180
+early_middle,60,45,1,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,45,1,historical,F7,bus,160,190,none,middle,unplaced,lost,,275
+early_middle,60,45,1,historical,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_middle,60,45,1,robust,F1,bus,65,60,none,early,unplaced,lost,,140
+early_middle,60,45,1,robust,F2,car,60,150,early middle,early,early,kept,140,230
+early_middle,60,45,1,robust,F3,bus,145,180,none,middle,unplaced,lost,,270
+early_middle,60,45,1,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_middle,60,45,1,robust,F5,bus,80,90,none,early,unplaced,lost,,180
+early_middle,60,45,1,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+early_middle,60,45,1,robust,F7,bus,160,190,none,middle,unplaced,lost,,275
+early_middle,60,45,1,robust,F8,car,30,120,early middle,unplaced,unplaced,outside initial,,200
+early_late,45,0,0,historical,F1,bus,20,75,early,early,early,kept,125,140
+early_late,45,0,0,historical,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,0,0,historical,F3,bus,100,195,late,late,late,kept,255,270
+early_late,45,0,0,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,0,0,historical,F5,bus,35,105,early,early,early,kept,135,180
+early_late,45,0,0,historical,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,0,0,historical,F7,bus,115,205,late,late,late,kept,250,275
+early_late,45,0,0,historical,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,0,0,robust,F1,bus,20,75,early,early,early,kept,125,140
+early_late,45,0,0,robust,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,0,0,robust,F3,bus,100,195,late,late,late,kept,255,270
+early_late,45,0,0,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,0,0,robust,F5,bus,35,105,early,early,early,kept,135,180
+early_late,45,0,0,robust,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,0,0,robust,F7,bus,115,205,late,late,late,kept,250,275
+early_late,45,0,0,robust,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,20,0,historical,F1,bus,40,75,early,early,early,kept,125,140
+early_late,45,20,0,historical,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,20,0,historical,F3,bus,120,195,late,late,late,kept,255,270
+early_late,45,20,0,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,20,0,historical,F5,bus,55,105,early,early,early,kept,135,180
+early_late,45,20,0,historical,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,20,0,historical,F7,bus,135,205,late,late,late,kept,250,275
+early_late,45,20,0,historical,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,20,0,robust,F1,bus,40,75,early,early,early,kept,125,140
+early_late,45,20,0,robust,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,20,0,robust,F3,bus,120,195,late,late,late,kept,255,270
+early_late,45,20,0,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,20,0,robust,F5,bus,55,105,early,early,early,kept,135,180
+early_late,45,20,0,robust,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,20,0,robust,F7,bus,135,205,late,late,late,kept,250,275
+early_late,45,20,0,robust,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,45,0,historical,F1,bus,65,75,none,early,unplaced,lost,,140
+early_late,45,45,0,historical,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,45,0,historical,F3,bus,145,195,late,late,late,kept,255,270
+early_late,45,45,0,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,45,0,historical,F5,bus,80,105,none,early,unplaced,lost,,180
+early_late,45,45,0,historical,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,45,0,historical,F7,bus,160,205,late,late,late,kept,250,275
+early_late,45,45,0,historical,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,45,0,robust,F1,bus,65,75,none,early,unplaced,lost,,140
+early_late,45,45,0,robust,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,45,0,robust,F3,bus,145,195,late,late,late,kept,255,270
+early_late,45,45,0,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,45,0,robust,F5,bus,80,105,none,early,unplaced,lost,,180
+early_late,45,45,0,robust,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,45,0,robust,F7,bus,160,205,late,late,late,kept,250,275
+early_late,45,45,0,robust,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,0,1,historical,F1,bus,20,75,early,early,early,kept,125,140
+early_late,45,0,1,historical,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,0,1,historical,F3,bus,100,195,late,late,late,kept,255,270
+early_late,45,0,1,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,0,1,historical,F5,bus,35,105,early,early,early,kept,135,180
+early_late,45,0,1,historical,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,0,1,historical,F7,bus,115,205,late,late,late,kept,250,275
+early_late,45,0,1,historical,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,0,1,robust,F1,bus,20,75,early,early,early,kept,125,140
+early_late,45,0,1,robust,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,0,1,robust,F3,bus,100,195,late,late,late,kept,255,270
+early_late,45,0,1,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,0,1,robust,F5,bus,35,105,early,early,early,kept,135,180
+early_late,45,0,1,robust,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,0,1,robust,F7,bus,115,205,late,late,late,kept,250,275
+early_late,45,0,1,robust,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,20,1,historical,F1,bus,40,75,early,early,early,kept,125,140
+early_late,45,20,1,historical,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,20,1,historical,F3,bus,120,195,late,late,late,kept,255,270
+early_late,45,20,1,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,20,1,historical,F5,bus,55,105,early,early,early,kept,135,180
+early_late,45,20,1,historical,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,20,1,historical,F7,bus,135,205,late,late,late,kept,250,275
+early_late,45,20,1,historical,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,20,1,robust,F1,bus,40,75,early,early,early,kept,125,140
+early_late,45,20,1,robust,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,20,1,robust,F3,bus,120,195,late,late,late,kept,255,270
+early_late,45,20,1,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,20,1,robust,F5,bus,55,105,early,early,early,kept,135,180
+early_late,45,20,1,robust,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,20,1,robust,F7,bus,135,205,late,late,late,kept,250,275
+early_late,45,20,1,robust,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,45,1,historical,F1,bus,65,75,none,early,unplaced,lost,,140
+early_late,45,45,1,historical,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,45,1,historical,F3,bus,145,195,late,late,late,kept,255,270
+early_late,45,45,1,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,45,1,historical,F5,bus,80,105,none,early,unplaced,lost,,180
+early_late,45,45,1,historical,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,45,1,historical,F7,bus,160,205,late,late,late,kept,250,275
+early_late,45,45,1,historical,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,45,45,1,robust,F1,bus,65,75,none,early,unplaced,lost,,140
+early_late,45,45,1,robust,F2,car,60,165,early,early,early,kept,125,230
+early_late,45,45,1,robust,F3,bus,145,195,late,late,late,kept,255,270
+early_late,45,45,1,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+early_late,45,45,1,robust,F5,bus,80,105,none,early,unplaced,lost,,180
+early_late,45,45,1,robust,F6,car,90,185,late,late,late,kept,235,240
+early_late,45,45,1,robust,F7,bus,160,205,late,late,late,kept,250,275
+early_late,45,45,1,robust,F8,car,30,135,early,unplaced,unplaced,outside initial,,200
+early_late,60,0,0,historical,F1,bus,20,60,early,early,early,kept,140,140
+early_late,60,0,0,historical,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,0,0,historical,F3,bus,100,180,late,late,late,kept,270,270
+early_late,60,0,0,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,0,0,historical,F5,bus,35,90,early,early,early,kept,150,180
+early_late,60,0,0,historical,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,0,0,historical,F7,bus,115,190,late,late,late,kept,265,275
+early_late,60,0,0,historical,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,0,0,robust,F1,bus,20,60,early,early,early,kept,140,140
+early_late,60,0,0,robust,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,0,0,robust,F3,bus,100,180,late,late,late,kept,270,270
+early_late,60,0,0,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,0,0,robust,F5,bus,35,90,early,early,early,kept,150,180
+early_late,60,0,0,robust,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,0,0,robust,F7,bus,115,190,late,late,late,kept,265,275
+early_late,60,0,0,robust,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,20,0,historical,F1,bus,40,60,early,early,early,kept,140,140
+early_late,60,20,0,historical,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,20,0,historical,F3,bus,120,180,late,late,late,kept,270,270
+early_late,60,20,0,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,20,0,historical,F5,bus,55,90,early,early,early,kept,150,180
+early_late,60,20,0,historical,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,20,0,historical,F7,bus,135,190,late,late,late,kept,265,275
+early_late,60,20,0,historical,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,20,0,robust,F1,bus,40,60,early,early,early,kept,140,140
+early_late,60,20,0,robust,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,20,0,robust,F3,bus,120,180,late,late,late,kept,270,270
+early_late,60,20,0,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,20,0,robust,F5,bus,55,90,early,early,early,kept,150,180
+early_late,60,20,0,robust,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,20,0,robust,F7,bus,135,190,late,late,late,kept,265,275
+early_late,60,20,0,robust,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,45,0,historical,F1,bus,65,60,none,early,unplaced,lost,,140
+early_late,60,45,0,historical,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,45,0,historical,F3,bus,145,180,late,late,late,kept,270,270
+early_late,60,45,0,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,45,0,historical,F5,bus,80,90,none,early,unplaced,lost,,180
+early_late,60,45,0,historical,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,45,0,historical,F7,bus,160,190,late,late,late,kept,265,275
+early_late,60,45,0,historical,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,45,0,robust,F1,bus,65,60,none,early,unplaced,lost,,140
+early_late,60,45,0,robust,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,45,0,robust,F3,bus,145,180,late,late,late,kept,270,270
+early_late,60,45,0,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,45,0,robust,F5,bus,80,90,none,early,unplaced,lost,,180
+early_late,60,45,0,robust,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,45,0,robust,F7,bus,160,190,late,late,late,kept,265,275
+early_late,60,45,0,robust,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,0,1,historical,F1,bus,20,60,early,early,early,kept,140,140
+early_late,60,0,1,historical,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,0,1,historical,F3,bus,100,180,late,late,late,kept,270,270
+early_late,60,0,1,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,0,1,historical,F5,bus,35,90,early,early,early,kept,150,180
+early_late,60,0,1,historical,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,0,1,historical,F7,bus,115,190,late,late,late,kept,265,275
+early_late,60,0,1,historical,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,0,1,robust,F1,bus,20,60,early,early,early,kept,140,140
+early_late,60,0,1,robust,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,0,1,robust,F3,bus,100,180,late,late,late,kept,270,270
+early_late,60,0,1,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,0,1,robust,F5,bus,35,90,early,early,early,kept,150,180
+early_late,60,0,1,robust,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,0,1,robust,F7,bus,115,190,late,late,late,kept,265,275
+early_late,60,0,1,robust,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,20,1,historical,F1,bus,40,60,early,early,early,kept,140,140
+early_late,60,20,1,historical,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,20,1,historical,F3,bus,120,180,late,late,late,kept,270,270
+early_late,60,20,1,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,20,1,historical,F5,bus,55,90,early,early,early,kept,150,180
+early_late,60,20,1,historical,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,20,1,historical,F7,bus,135,190,late,late,late,kept,265,275
+early_late,60,20,1,historical,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,20,1,robust,F1,bus,40,60,early,early,early,kept,140,140
+early_late,60,20,1,robust,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,20,1,robust,F3,bus,120,180,late,late,late,kept,270,270
+early_late,60,20,1,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,20,1,robust,F5,bus,55,90,early,early,early,kept,150,180
+early_late,60,20,1,robust,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,20,1,robust,F7,bus,135,190,late,late,late,kept,265,275
+early_late,60,20,1,robust,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,45,1,historical,F1,bus,65,60,none,early,unplaced,lost,,140
+early_late,60,45,1,historical,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,45,1,historical,F3,bus,145,180,late,late,late,kept,270,270
+early_late,60,45,1,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,45,1,historical,F5,bus,80,90,none,early,unplaced,lost,,180
+early_late,60,45,1,historical,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,45,1,historical,F7,bus,160,190,late,late,late,kept,265,275
+early_late,60,45,1,historical,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+early_late,60,45,1,robust,F1,bus,65,60,none,early,unplaced,lost,,140
+early_late,60,45,1,robust,F2,car,60,150,early,early,early,kept,140,230
+early_late,60,45,1,robust,F3,bus,145,180,late,late,late,kept,270,270
+early_late,60,45,1,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+early_late,60,45,1,robust,F5,bus,80,90,none,early,unplaced,lost,,180
+early_late,60,45,1,robust,F6,car,90,170,none,unplaced,unplaced,outside initial,,240
+early_late,60,45,1,robust,F7,bus,160,190,late,late,late,kept,265,275
+early_late,60,45,1,robust,F8,car,30,120,early,unplaced,unplaced,outside initial,,200
+middle_late,45,0,0,historical,F1,bus,20,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,0,0,historical,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,0,0,historical,F3,bus,100,195,middle late,middle,middle,kept,195,270
+middle_late,45,0,0,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,0,0,historical,F5,bus,35,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,0,0,historical,F6,car,90,185,middle late,late,late,kept,235,240
+middle_late,45,0,0,historical,F7,bus,115,205,middle late,late,late,kept,250,275
+middle_late,45,0,0,historical,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,0,0,robust,F1,bus,20,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,0,0,robust,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,0,0,robust,F3,bus,100,195,middle late,late,late,kept,255,270
+middle_late,45,0,0,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,0,0,robust,F5,bus,35,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,0,0,robust,F6,car,90,185,middle late,middle,middle,kept,175,240
+middle_late,45,0,0,robust,F7,bus,115,205,middle late,late,late,kept,250,275
+middle_late,45,0,0,robust,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,20,0,historical,F1,bus,40,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,20,0,historical,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,20,0,historical,F3,bus,120,195,middle late,middle,middle,kept,195,270
+middle_late,45,20,0,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,20,0,historical,F5,bus,55,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,20,0,historical,F6,car,90,185,middle late,late,late,kept,235,240
+middle_late,45,20,0,historical,F7,bus,135,205,late,late,late,kept,250,275
+middle_late,45,20,0,historical,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,20,0,robust,F1,bus,40,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,20,0,robust,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,20,0,robust,F3,bus,120,195,middle late,late,late,kept,255,270
+middle_late,45,20,0,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,20,0,robust,F5,bus,55,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,20,0,robust,F6,car,90,185,middle late,middle,middle,kept,175,240
+middle_late,45,20,0,robust,F7,bus,135,205,late,late,late,kept,250,275
+middle_late,45,20,0,robust,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,45,0,historical,F1,bus,65,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,45,0,historical,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,45,0,historical,F3,bus,145,195,late,middle,unplaced,lost,,270
+middle_late,45,45,0,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,45,0,historical,F5,bus,80,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,45,0,historical,F6,car,90,185,middle late,late,late,kept,235,240
+middle_late,45,45,0,historical,F7,bus,160,205,late,late,late,kept,250,275
+middle_late,45,45,0,historical,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,45,0,robust,F1,bus,65,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,45,0,robust,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,45,0,robust,F3,bus,145,195,late,late,late,kept,255,270
+middle_late,45,45,0,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,45,0,robust,F5,bus,80,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,45,0,robust,F6,car,90,185,middle late,middle,middle,kept,175,240
+middle_late,45,45,0,robust,F7,bus,160,205,late,late,late,kept,250,275
+middle_late,45,45,0,robust,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,0,1,historical,F1,bus,20,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,0,1,historical,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,0,1,historical,F3,bus,100,195,middle late,middle,middle,kept,195,270
+middle_late,45,0,1,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,0,1,historical,F5,bus,35,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,0,1,historical,F6,car,90,185,middle late,late,late,kept,235,240
+middle_late,45,0,1,historical,F7,bus,115,205,middle late,late,late,kept,250,275
+middle_late,45,0,1,historical,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,0,1,robust,F1,bus,20,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,0,1,robust,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,0,1,robust,F3,bus,100,195,middle late,late,late,kept,255,270
+middle_late,45,0,1,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,0,1,robust,F5,bus,35,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,0,1,robust,F6,car,90,185,middle late,middle,middle,kept,175,240
+middle_late,45,0,1,robust,F7,bus,115,205,middle late,late,late,kept,250,275
+middle_late,45,0,1,robust,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,20,1,historical,F1,bus,40,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,20,1,historical,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,20,1,historical,F3,bus,120,195,middle late,middle,middle,kept,195,270
+middle_late,45,20,1,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,20,1,historical,F5,bus,55,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,20,1,historical,F6,car,90,185,middle late,late,late,kept,235,240
+middle_late,45,20,1,historical,F7,bus,135,205,late,late,late,kept,250,275
+middle_late,45,20,1,historical,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,20,1,robust,F1,bus,40,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,20,1,robust,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,20,1,robust,F3,bus,120,195,middle late,late,late,kept,255,270
+middle_late,45,20,1,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,20,1,robust,F5,bus,55,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,20,1,robust,F6,car,90,185,middle late,middle,middle,kept,175,240
+middle_late,45,20,1,robust,F7,bus,135,205,late,late,late,kept,250,275
+middle_late,45,20,1,robust,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,45,1,historical,F1,bus,65,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,45,1,historical,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,45,1,historical,F3,bus,145,195,late,middle,late,moved,255,270
+middle_late,45,45,1,historical,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,45,1,historical,F5,bus,80,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,45,1,historical,F6,car,90,185,middle late,late,late,kept,235,240
+middle_late,45,45,1,historical,F7,bus,160,205,late,late,late,kept,250,275
+middle_late,45,45,1,historical,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,45,45,1,robust,F1,bus,65,75,none,unplaced,unplaced,outside initial,,140
+middle_late,45,45,1,robust,F2,car,60,165,middle,middle,middle,kept,185,230
+middle_late,45,45,1,robust,F3,bus,145,195,late,late,late,kept,255,270
+middle_late,45,45,1,robust,F4,car,0,45,none,unplaced,unplaced,outside initial,,105
+middle_late,45,45,1,robust,F5,bus,80,105,none,unplaced,unplaced,outside initial,,180
+middle_late,45,45,1,robust,F6,car,90,185,middle late,middle,middle,kept,175,240
+middle_late,45,45,1,robust,F7,bus,160,205,late,late,late,kept,250,275
+middle_late,45,45,1,robust,F8,car,30,135,middle,middle,middle,kept,185,200
+middle_late,60,0,0,historical,F1,bus,20,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,0,0,historical,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,0,0,historical,F3,bus,100,180,middle late,late,late,kept,270,270
+middle_late,60,0,0,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,0,0,historical,F5,bus,35,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,0,0,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,0,0,historical,F7,bus,115,190,middle late,late,late,kept,265,275
+middle_late,60,0,0,historical,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,0,0,robust,F1,bus,20,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,0,0,robust,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,0,0,robust,F3,bus,100,180,middle late,late,late,kept,270,270
+middle_late,60,0,0,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,0,0,robust,F5,bus,35,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,0,0,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,0,0,robust,F7,bus,115,190,middle late,late,late,kept,265,275
+middle_late,60,0,0,robust,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,20,0,historical,F1,bus,40,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,20,0,historical,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,20,0,historical,F3,bus,120,180,middle late,late,late,kept,270,270
+middle_late,60,20,0,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,20,0,historical,F5,bus,55,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,20,0,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,20,0,historical,F7,bus,135,190,late,late,late,kept,265,275
+middle_late,60,20,0,historical,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,20,0,robust,F1,bus,40,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,20,0,robust,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,20,0,robust,F3,bus,120,180,middle late,late,late,kept,270,270
+middle_late,60,20,0,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,20,0,robust,F5,bus,55,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,20,0,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,20,0,robust,F7,bus,135,190,late,late,late,kept,265,275
+middle_late,60,20,0,robust,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,45,0,historical,F1,bus,65,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,45,0,historical,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,45,0,historical,F3,bus,145,180,late,late,late,kept,270,270
+middle_late,60,45,0,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,45,0,historical,F5,bus,80,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,45,0,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,45,0,historical,F7,bus,160,190,late,late,late,kept,265,275
+middle_late,60,45,0,historical,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,45,0,robust,F1,bus,65,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,45,0,robust,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,45,0,robust,F3,bus,145,180,late,late,late,kept,270,270
+middle_late,60,45,0,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,45,0,robust,F5,bus,80,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,45,0,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,45,0,robust,F7,bus,160,190,late,late,late,kept,265,275
+middle_late,60,45,0,robust,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,0,1,historical,F1,bus,20,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,0,1,historical,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,0,1,historical,F3,bus,100,180,middle late,late,late,kept,270,270
+middle_late,60,0,1,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,0,1,historical,F5,bus,35,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,0,1,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,0,1,historical,F7,bus,115,190,middle late,late,late,kept,265,275
+middle_late,60,0,1,historical,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,0,1,robust,F1,bus,20,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,0,1,robust,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,0,1,robust,F3,bus,100,180,middle late,late,late,kept,270,270
+middle_late,60,0,1,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,0,1,robust,F5,bus,35,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,0,1,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,0,1,robust,F7,bus,115,190,middle late,late,late,kept,265,275
+middle_late,60,0,1,robust,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,20,1,historical,F1,bus,40,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,20,1,historical,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,20,1,historical,F3,bus,120,180,middle late,late,late,kept,270,270
+middle_late,60,20,1,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,20,1,historical,F5,bus,55,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,20,1,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,20,1,historical,F7,bus,135,190,late,late,late,kept,265,275
+middle_late,60,20,1,historical,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,20,1,robust,F1,bus,40,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,20,1,robust,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,20,1,robust,F3,bus,120,180,middle late,late,late,kept,270,270
+middle_late,60,20,1,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,20,1,robust,F5,bus,55,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,20,1,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,20,1,robust,F7,bus,135,190,late,late,late,kept,265,275
+middle_late,60,20,1,robust,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,45,1,historical,F1,bus,65,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,45,1,historical,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,45,1,historical,F3,bus,145,180,late,late,late,kept,270,270
+middle_late,60,45,1,historical,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,45,1,historical,F5,bus,80,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,45,1,historical,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,45,1,historical,F7,bus,160,190,late,late,late,kept,265,275
+middle_late,60,45,1,historical,F8,car,30,120,middle,middle,middle,kept,200,200
+middle_late,60,45,1,robust,F1,bus,65,60,none,unplaced,unplaced,outside initial,,140
+middle_late,60,45,1,robust,F2,car,60,150,middle,middle,middle,kept,200,230
+middle_late,60,45,1,robust,F3,bus,145,180,late,late,late,kept,270,270
+middle_late,60,45,1,robust,F4,car,0,30,none,unplaced,unplaced,outside initial,,105
+middle_late,60,45,1,robust,F5,bus,80,90,none,unplaced,unplaced,outside initial,,180
+middle_late,60,45,1,robust,F6,car,90,170,middle,middle,middle,kept,190,240
+middle_late,60,45,1,robust,F7,bus,160,190,late,late,late,kept,265,275
+middle_late,60,45,1,robust,F8,car,30,120,middle,middle,middle,kept,200,200

@@ -1,0 +1,5 @@
+Reconstruction details
+
+Keep all amounts in thousands of dollars. A deferred phase stays first in line. The balance test applies after this year’s incoming funds and prior commitments. Buffer requires the 20 cash reserve plus all next-year commitments after paying capital. Leave reserves in cash. Legacy ignores recurring costs for both cash and commitments.
+
+Count all closing years below 20 even if no phase was bought. Carry the full balance forward without topping it up. Keep the funding year for each phase, using zero for unfunded phases. Report next-year commitments after the fifth year even for a phase opened that year.

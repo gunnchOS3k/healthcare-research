@@ -1,0 +1,7 @@
+slot,booking,encounter,imported_visit_flag
+s1,booked,v1,1
+s2,booked,v2,0
+s3,booked,v3,1
+s4,booked,,1
+s5,cancelled,,0
+s6,open,,0

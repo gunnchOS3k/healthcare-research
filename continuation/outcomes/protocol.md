@@ -1,0 +1,13 @@
+# Outcome ascertainment and survey weighting • local protocol 1
+
+27 December 2026. Prerecorded after reading the original synthetic exercises and setting the new inputs, before running the extensions. These are deterministic illustrations of uncertainty from missing records. They use no actual records, causal inference, sampling distributions, clinical definitions or treatment recommendations. Exhaust the grids once. Reject duplicate keys, absent groups, improper counts and any missing denominator. The source counts are fixed. Sensitivities are possible assignments or fractional expectations, never posterior probabilities.
+
+## HQ-03
+
+Each group of screened records is disjoint by initial administrative contact channel and assigned program. Remove repeats first, then unique records without thirty calendar days of possible follow-up by the fixed extraction cutoff. Each retained first discharge contributes a binary flag for any recorded return admission on days 1–30 inclusive. Additional events in that interval do not count again. Confirmation of a nonevent requires complete status through day 30. Unresolved status stays unknown. Later reconciliation recovers a subset of statuses within the original window, with no new days of follow-up. Compare initial and reconciled extracts, pooled and within channel.
+
+Compare A minus B on observed denominators and the full-cohort gap under each pair of missing event shares 0, 25%, 50%, 75%, 100%. Find sharp unrestricted missingness bounds from the counts and enumerate each possible integer count pair to verify reversals and exact ties. Plot pooled gaps over the grid. Lower values indicate fewer recorded events, with no quality ranking intended. The legacy initial pool supplies an arithmetic anchor. Separate attrition from administrative exclusion. Any clinical outcome interpretation would require validated capture and a different design.
+
+## PE-01
+
+One fictional binary survey per invitation. Compare wave one, wave two and pooled counts. Unit and wave assignments are exclusive. Compare site A minus B using equal unit weights and pooled responses. Under imputations, pool invitations for the latter. Use returned answers alone then assign 0, 25%, 50%, 75% or 100% favorable separately by site among nonrespondents, constant across units within each site. These proportional expectations need not be integers. Include sharp all-missing extremes and identify strict sign reversals versus the same method on returns. Separately compare the two weighting methods. Preserve response rates by unit and each unit's contribution to the site denominator. These are hypothetical administrative contrasts. No satisfaction or accessibility effect can be inferred. Wave one matches the legacy feedback exercise.

@@ -1,0 +1,17 @@
+setting,new_hours,priority_hours,price_usd,River,Hill,Park,Bridge,East,West
+End 21 USD 240 Total pick Bridge,5,5,210,0,2,3,1,0,0
+End 21 USD 240 Priority pick Bridge,5,5,210,0,2,3,1,0,0
+End 21 USD 300 Total pick Bridge,5,5,210,0,2,3,1,0,0
+End 21 USD 300 Priority pick Bridge,5,5,210,0,2,3,1,0,0
+End 21 USD 510 Total pick Bridge+East,8,7,510,1,4,3,1,1,0
+End 21 USD 510 Priority pick Bridge+East,8,7,510,1,4,3,1,1,0
+End 21 USD 750 Total pick Bridge+East+West,9,8,750,1,4,4,1,1,1
+End 21 USD 750 Priority pick Bridge+East+West,9,8,750,1,4,4,1,1,1
+End 20 USD 240 Total pick Bridge,4,4,210,0,1,3,1,0,0
+End 20 USD 240 Priority pick Bridge,4,4,210,0,1,3,1,0,0
+End 20 USD 300 Total pick Bridge,4,4,210,0,1,3,1,0,0
+End 20 USD 300 Priority pick Bridge,4,4,210,0,1,3,1,0,0
+End 20 USD 510 Total pick Bridge+East,6,6,510,0,3,3,1,1,0
+End 20 USD 510 Priority pick Bridge+East,6,6,510,0,3,3,1,1,0
+End 20 USD 750 Total pick Bridge+East,6,6,510,0,3,3,1,1,0
+End 20 USD 750 Priority pick Bridge+East,6,6,510,0,3,3,1,1,0

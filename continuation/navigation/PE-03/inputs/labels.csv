@@ -1,0 +1,6 @@
+step,english,spanish,arabic,missing_spanish,missing_arabic
+1,Find a location,Buscar un lugar,البحث عن موقع,0,1
+2,Choose a time,Elegir una hora,اختيار وقت,1,1
+3,Review appointment,Revisar la cita,مراجعة الموعد,0,1
+4,Review consent information,Revisar la información de consentimiento,مراجعة معلومات الموافقة,1,0
+5,Confirm selection,Confirmar la selección,تأكيد الاختيار,0,1

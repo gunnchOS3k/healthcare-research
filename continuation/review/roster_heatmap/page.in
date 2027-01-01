@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>HW-02 · Shift coverage and queue comparison</title>
+<style>
+:root{--ink:#112e39;--quiet:#415964;--paper:#f4f4ed;--edge:#c9d4d0;--teal:#006156;--warm:#904020;--white:#fff;--navy:#103542}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.48 system-ui,sans-serif;background:var(--paper);color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+a{color:#005b63;text-underline-offset:3px}
+main,header>div,footer{width:min(1150px,94%);margin:auto}
+h1,h2,h3,p{margin:0} h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.07;letter-spacing:-.025em}
+h1{font-size:clamp(2.1rem,4.4vw,3.9rem);margin:.35em 0 .27em}
+h2{font-size:clamp(1.7rem,3.4vw,2.35rem)} h3{font-size:1rem}
+header{background:var(--navy);color:white;padding:1.45rem 0 1.7rem}
+header p{max-width:72ch;color:#d4e9ea}
+.kicker{font-weight:730;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+header .kicker{display:flex;gap:1em;flex-wrap:wrap;justify-content:space-between;color:#8ae1d0}
+.strip{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+.skip{position:absolute;left:1rem;top:-10rem;padding:1rem;background:white;z-index:1}.skip:focus{top:.4rem}
+button,select{appearance:auto;border:1px solid #8caaa7;border-radius:7px;font:inherit;font-weight:620;background:white;color:var(--ink);min-height:44px;cursor:pointer;padding:.55em .8em;max-width:100%}
+button:hover,select:hover{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+:focus-visible{outline:3px solid #af4100;outline-offset:3px;box-shadow:0 0 0 3px white}
+label{display:grid;gap:.25rem;font-size:.87rem;font-weight:650}
+select{width:100%;font-size:1rem}
+.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:1rem;align-items:end;margin:1.4rem 0 .85rem}
+#flip,.dark{background:var(--teal);color:white;border-color:var(--teal)}
+.examples{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:.9rem}
+.examples button{border-radius:100px;font-weight:530;font-size:.88rem}
+.note{font-size:.91rem;color:var(--quiet);max-width:90ch}
+section{margin:1.15rem auto;background:white;padding:clamp(.84rem,2.5vw,1.75rem);border-radius:14px;border:1px solid var(--edge)}
+section h2+.note{margin-top:.6rem}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin:1rem 0}
+.metrics article{background:#eff5f4;padding:.85rem;border-radius:10px;border-left:5px solid var(--teal)}
+.metrics article.up{background:#fcf0e6;border-color:var(--warm)}
+.metrics article.equal{background:#eef0f2;border-color:#778688}
+.metrics strong{display:block;font-size:clamp(1.45rem,3vw,2.05rem);letter-spacing:-.04em;line-height:1.3}
+.metrics small{font-size:.91rem} .metrics b{display:block;color:var(--teal);font-size:.94rem}.metrics .up b{color:var(--warm)}
+.metrics .equal b{color:var(--quiet)}
+#status{margin-top:.3rem}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-top:.8rem;align-items:center;font-size:.85rem}
+.swatch{width:1.5rem;height:1.1rem;display:inline-block;margin-right:.35rem;vertical-align:middle;border:1px solid #98aaa6;border-radius:4px}
+.map{padding-top:1rem;margin-top:1rem;border-top:1px solid var(--edge)}
+.hours{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin-top:.65rem}
+.cell{font-weight:630;display:grid;grid-template-columns:minmax(0,1fr);padding:3px;gap:3px;border:2px solid #e4eae8}
+.cell[aria-pressed=true]{border-color:#0c3645;background:#0c3645;color:white}
+.cell span{display:flex;justify-content:space-between;align-items:center;gap:2px;padding:7px 4px;border-radius:3px;line-height:1;font-size:.91rem}
+.cell small{font-size:.76rem;letter-spacing:.01em}
+.c0{background:#f0f3ef;color:#385450}.c1{background:#c9e8df;color:#11322c}.c2{background:#7ac3b1;color:#0d3028}.c3{background:#19786b;color:white}.c4{background:#073f44;color:white}
+.detail{background:#f7f8f5;margin:1rem 0 0;padding:1rem;border-radius:8px}
+.detail h3{font-size:1.15rem}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:.6rem}
+.pairs article{border-top:2px solid var(--teal);padding-top:8px}
+.pairs p{font-size:.94rem;margin-top:.6rem}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:.94rem;margin:1rem 0}
+caption{text-align:left;padding-bottom:.5rem;color:var(--quiet)}
+th,td{border-bottom:1px solid var(--edge);padding:.72rem .38rem}
+th:first-child{text-align:left} thead{color:var(--quiet);font-size:.86rem}
+tr.pinned{background:#eef5f3}
+td.best{background:#cfebe2;color:#003e37;font-weight:bold}
+.finding{display:block;padding:.8rem 1rem;background:#eff5f4;border-radius:8px;margin-top:1rem}
+#sources p{margin-top:.65rem}footer{padding:.25rem 0 2rem}
+@media(max-width:1050px){.hours{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:800px){
+.picks{grid-template-columns:1fr 1fr;gap:.6rem}.picks button{grid-column:1/-1}
+.metrics{grid-template-columns:1fr;gap:.45rem}
+.metrics article{padding:.55rem .7rem;display:flex;flex-wrap:wrap;gap:.2rem .65rem;align-items:baseline;justify-content:space-between}
+.metrics b{width:100%}.metrics strong{font-size:1.4rem}
+.pairs{grid-template-columns:1fr}.hours{grid-template-columns:repeat(4,minmax(0,1fr))}
+table,thead,tbody,tr,th,td{display:block;text-align:left}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+tbody tr{border:1px solid var(--edge);border-radius:8px;margin-bottom:.75rem;padding:.5rem}
+tbody td{display:flex;justify-content:space-between;gap:.3em}
+tbody td::before{content:attr(data-unit);font-weight:400;color:var(--quiet)}
+tbody td:last-child{border-bottom:none} th,td{padding:.4rem .35rem}
+}
+@media(max-width:480px){.hours{grid-template-columns:repeat(3,minmax(0,1fr))}.detail{padding:.65rem}.strip label{width:100%}.examples{align-items:stretch}.examples button{flex:1 1 auto}.picks{gap:8px}.picks select{padding:.45rem .2rem}}
+@media(max-width:310px){.picks{grid-template-columns:1fr}.hours{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(forced-colors:active){.cell[aria-pressed=true]{border:4px double Highlight}.best{text-decoration:underline}}
+</style>
+</head>
+<body>
+<a href="#comparison" class="skip">Skip to all six schedules</a>
+<header><div>
+<div class="kicker"><span>HW-02 &nbsp; / &nbsp; Workforce planning</span><span>Fictional exercise · Offline</span></div>
+<h1>Who waits when shifts move?</h1>
+<p>Compare two schedules against the same 14 days of tasks. Each costs $1,040 per day before overtime. A shorter queue for one role can conceal a longer wait for the other.</p>
+</div></header>
+<main>
+<noscript>This comparison needs JavaScript enabled. The original coverage and roster tables are linked below.</noscript>
+<div class="picks">
+<label>Department<select id="dept"><option>East</option><option>West</option></select></label>
+<label>Demand<select id="wave"><option value="base">Base</option><option value="late wave">Late wave</option></select></label>
+<label>A · Starting roster<select id="a"></select></label>
+<label>B · Alternative<select id="b"></select></label>
+<button type="button" id="flip">Swap A and B</button>
+</div>
+<div class="examples"><span class="kicker">Try a comparison</span>
+<button id="trade">An average hides a delay</button>
+<button id="carry">A queue with no new gap</button>
+<button id="relief">Both roles improve</button></div>
+<p class="note" id="scenario"></p>
+<section aria-labelledby="headline">
+<p class="kicker">Whole day · Minutes deferred per arriving task</p>
+<div id="status" role="status" aria-atomic="true"><h2 id="headline"></h2><div class="metrics" id="cards"></div></div>
+<p class="note">Each unfinished task adds an hour of deferral at each hour boundary until cleared, including overtime. The pooled rate weights roles by their task counts. A task stays in its own role's queue.</p>
+</section>
+<section aria-labelledby="clock">
+<div class="strip"><div><p class="kicker">Hourly heatmap · Mean of 14 days</p><h2 id="clock">Where does work build up?</h2></div>
+<label>Color by<select id="field"><option value="gap">New gap · labor hours</option><option value="queue">Queue · tasks left</option><option value="slots">Capacity · task slots</option></select></label></div>
+<p id="unit" class="note"></p><div class="legend" id="legend"></div>
+<div id="maps"></div>
+<p class="note" style="margin-top:1rem">Select any hour to inspect both roles below. Use Tab to enter a map, then arrow keys, Home or End. H1 is the first hour of the fictional workday.</p>
+<div class="detail">
+<div class="strip"><h3 id="readout"></h3>
+<label>Inspect original days<select id="day"><option value="0">14-day mean</option></select></label></div>
+<div id="calc" class="pairs" aria-live="polite" aria-atomic="true"></div>
+<p class="note" style="margin-top:.9rem" id="explain"></p>
+</div>
+</section>
+<section id="comparison" aria-labelledby="six">
+<p class="kicker">Daily averages · All schedules</p>
+<h2 id="six">Which roster covers new work?</h2>
+<p id="minima" class="finding"></p>
+<table role="table">
+<caption id="caption"></caption>
+<thead role="rowgroup"><tr role="row" id="labels"></tr></thead>
+<tbody role="rowgroup" id="rows"></tbody>
+</table>
+<p class="note">Gaps are uncovered labor hours per day. Waits are minutes deferred per arriving task. Closing counts tasks left at hour 12 across both queues. Overtime is mean extra payroll in dollars per day across both roles. Add $1,040 to recover total daily payroll. Minima use unrounded values. A star marks each smallest gap.</p>
+</section>
+<section id="sources">
+<h2>Rebuild a day</h2>
+<p>One registered nurse (RN) and one patient care technician (PCT) each have four task slots every open hour. Each additional block lasts four hours, including the listed start hour. Repeated starts add simultaneous workers.</p>
+<p>Every day starts empty. Add new tasks to the prior queue, then finish as many as slots allow. The rest wait. Count the new gap separately by subtracting slots from new arrivals, keeping only positive differences and dividing by four. Repeat for all 12 hours before computing daily averages.</p>
+<p>After close, one worker per nonempty role clears up to four tasks per started overtime hour. Scheduled hourly rates are $40 for RN and $20 for PCT. Overtime costs 1.5 times each rate. The model skips within-hour timing, breaks, clinical duties and individual availability. These simulated tasks cannot establish staffing needs or actual patient waits.</p>
+<p>Original files in the private project folder &nbsp;·&nbsp; <a href="../../../projects/HW-02/arrivals.csv">336 arrival rows</a> &nbsp;·&nbsp; <a href="../../../projects/HW-02/rosters.csv">Block starts</a> &nbsp;·&nbsp; <a href="../../../projects/HW-02/results/coverage.csv">Hourly coverage</a> &nbsp;·&nbsp; <a href="../../../projects/HW-02/results/day_one.csv">Day 1</a> &nbsp;·&nbsp; <a href="../../../projects/HW-02/results/daily.csv">Daily ledger</a> &nbsp;·&nbsp; <a href="../../../projects/HW-02/results/summary.csv">Roster summary</a></p>
+</section>
+</main>
+<footer class="note">All calculations are included in this page. The source links require the original folder structure. Selections reset when you reopen the file.</footer>
+<script type="application/json" id="payload">@@PAYLOAD@@</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const dataset=JSON.parse(el('payload').textContent);
+const roles=['RN','PCT'], names=Object.keys(dataset.East.base), labels={RN:'Registered nurse',PCT:'Patient care technician',both:'Both roles'};
+const fmt=(n,d=2)=>n.toFixed(d);
+for(const name of names)for(const id of ['a','b'])el(id).add(new Option(name,name));
+for(let d=1;d<=14;d++)el('day').add(new Option('Day '+d,d));
+const fields={
+ gap:{i:5,scale:4,cut:[0,.25,.5,1],unit:'uncovered labor hours',text:'The gap counts only new work beyond the available slots. Darker cells show larger gaps. A prior queue can remain even at zero.'},
+ queue:{i:4,scale:1,cut:[0,2,5,10],unit:'tasks left',text:'The queue counts all unfinished tasks at the end of each hour, including older work. Darker cells mean more tasks left.'},
+ slots:{i:2,scale:1,cut:[4,8],unit:'task slots',text:'Each worker supplies four slots per open hour. Darker cells represent greater capacity. Both roles work independently.'}
+};
+let selected=8;
+const state=()=>dataset[el('dept').value][el('wave').value];
+const pair=()=>[el('a').value,el('b').value];
+const context=()=>el('dept').value+' · '+el('wave').value;
+function preset(dept,a,b,field,h){
+ el('dept').value=dept; el('wave').value='base';el('a').value=a; el('b').value=b;
+ el('field').value=field;el('day').value='0';selected=h;render();
+}
+function cards(data,[a,b]){
+ const changes=[];
+ el('cards').innerHTML=[...roles,'both'].map(role=>{
+  const x=data[a][role].mean_wait_min,y=data[b][role].mean_wait_min,d=y-x;
+  changes.push(Math.sign(d));
+  const m=d===0?'Unchanged':fmt(Math.abs(d))+(d>0?' min longer':' min shorter');
+  return '<article class="'+(d>0?'up':d===0?'equal':'')+'"><h3>'+labels[role]+'</h3><strong><small>A</small> '+fmt(x)+' → <small>B</small> '+fmt(y)+'</strong><b>'+m+'</b></article>';
+ }).join('');
+ const [rn,pct,all]=changes;
+ let title=rn*pct<0?'A trade-off between roles':rn<0&&pct<0?'Shorter waits in both queues':rn>0&&pct>0?'Longer waits in both queues':rn===0&&pct===0?(a===b?'Same roster on both sides':'Both waits are unchanged'):(rn===0?'RN':'PCT')+' wait stays level';
+ if(rn*pct<0&&all<0)title='Less delay overall, more for '+(rn>0?'RN':'PCT');
+ el('headline').textContent=title;
+}
+function showHour(){
+ const data=state(),plans=pair(),day=+el('day').value;
+ for(const b of document.querySelectorAll('.cell')){
+  const on=+b.dataset.hr===selected;
+  b.tabIndex=on?0:-1; b.setAttribute('aria-pressed',String(on));
+ }
+ el('readout').textContent='Hour '+selected+' · '+(day?'Day '+day:'All days, averaged');
+ el('calc').innerHTML=roles.map(role=>'<article><h3>'+labels[role]+'</h3>'+plans.map((name,i)=>{
+   const [prior,fresh,slots,done,q,u]=data[name][role].hours[selected-1][day];
+   const n=x=>fmt(x,day?0:2);
+   return '<p><b>'+('AB'[i])+' · '+name+' · '+slots+' slots</b><br>'+n(prior)+' entering + '+n(fresh)+' new − '+n(done)+' done ≈ <b>'+n(q)+' left</b><br>New gap <b>'+fmt(u/4)+' labor hours</b></p>';
+ }).join('')+'</article>').join('');
+ el('explain').textContent=day?'Each displayed count comes from one synthetic day. The heatmap above still shows the mean over 14 days.':'Each daily gap uses that day’s new tasks and slots before averaging. Rounded means may not add exactly.';
+}
+function map(data,plans){
+ const key=el('field').value,config=fields[key],limits=config.cut;
+ el('unit').textContent=config.text;
+ const bands=key==='gap'?['0','>0 to 0.25','>0.25 to 0.5','>0.5 to 1','>1']:key==='queue'?['0','>0 to 2','>2 to 5','>5 to 10','>10']:['4','8','12'];
+ el('legend').innerHTML=bands.map((s,i)=>'<span><i class="swatch c'+i+'"></i>'+s+'</span>').join('');
+ el('maps').innerHTML=roles.map(role=>{
+  const starts=plans.map((p,i)=>'AB'[i]+' · '+p+' starts '+(data[p][role].blocks.join(', ')||'no extra blocks'));
+  const cells=Array.from({length:12},(_,j)=>{
+   let aria=role+' hour '+(j+1);
+   const stripes=plans.map((p,i)=>{
+    const v=data[p][role].hours[j][0][config.i]/config.scale;
+    const n=fmt(v,key==='slots'?0:2);
+    aria+=', '+'AB'[i]+' '+p+' '+n+' '+config.unit;
+    return '<span class="c'+limits.filter(t=>v>t).length+'"><small>'+'AB'[i]+'</small>'+n+'</span>';
+   }).join('');
+   return '<button class="cell" aria-label="'+aria+'" data-hr="'+(j+1)+'"><small>H'+(j+1)+'</small>'+stripes+'</button>';
+  }).join('');
+  return '<div class="map"><div class="strip"><h3>'+labels[role]+' · '+role+'</h3><span class="note">'+starts.join(' / ')+'</span></div><div role="group" aria-label="'+role+' hour selection" class="hours">'+cells+'</div></div>';
+ }).join('');
+ showHour();
+}
+const cols=['Roster','RN gap (h)','PCT gap (h)','Total gap (h)','RN wait (min)','PCT wait (min)','Pooled (min)','Closing tasks','Overtime ($)'];
+el('labels').innerHTML=cols.map(c=>'<th role="columnheader" scope="col">'+c+'</th>').join('');
+function table(data,plans){
+ const r=[...roles,'both'];
+ const winning=r.map(role=>{
+  const m=Math.min(...names.map(p=>data[p][role].gap_hours));
+  return names.filter(p=>data[p][role].gap_hours===m);
+ });
+ const joint=winning[0].filter(p=>winning[1].includes(p));
+ el('minima').textContent='Smallest gaps — RN · '+winning[0].join(', ')+' / PCT · '+winning[1].join(', ')+' / Combined · '+winning[2].join(', ')+'. '+(joint.length?'Both roles attain their minima under '+joint.join(', ')+'.':'No single roster minimizes both role gaps.');
+ el('caption').textContent=context()+' · 14 days per roster. Highlighted rows mark the selected pair.';
+ el('rows').innerHTML=names.map(name=>{
+  const row=data[name],mark=plans.map((p,i)=>p===name?'AB'[i]:'').join('');
+  const values=[...r.map(k=>row[k].gap_hours),...r.map(k=>row[k].mean_wait_min),row.both.closing,row.both.overtime_usd];
+  const cells=values.map((v,i)=>{
+   const best=i<3&&winning[i].includes(name);
+   return '<td role="cell" data-unit="'+cols[i+1]+'" class="'+(best?'best':'')+'">'+(best?'★ ':'')+fmt(v)+'</td>';
+  }).join('');
+  return '<tr role="row" class="'+(mark?'pinned':'')+'"><th scope="row" role="rowheader">'+(mark?mark+' · ':'')+name+'</th>'+cells+'</tr>';
+ }).join('');
+}
+function render(){
+ const data=state(),plans=pair();
+ el('scenario').textContent=context()+' · '+(el('wave').value==='base'?'Original simulated arrivals.':'Same arrivals plus two tasks per role in each of hours 11 and 12.')+' A and B use identical demand. No observed workforce data.';
+ cards(data,plans);map(data,plans);table(data,plans);
+}
+for(const id of ['dept','wave','a','b'])el(id).onchange=render;
+el('field').onchange=()=>map(state(),pair());
+el('day').onchange=showHour;
+el('flip').onclick=()=>{const [a,b]=pair();el('a').value=b;el('b').value=a;render()};
+el('trade').onclick=()=>preset('East','middle','PCT focus','gap',8);
+el('carry').onclick=()=>preset('West','middle','RN focus','queue',8);
+el('relief').onclick=()=>preset('East','middle','late','queue',12);
+el('maps').onclick=e=>{const b=e.target.closest('button');if(b){selected=+b.dataset.hr;showHour()}};
+el('maps').onkeydown=e=>{
+ const b=e.target.closest('button');
+ if(!b)return;
+ const target={ArrowLeft:selected-1,ArrowRight:selected+1,ArrowUp:selected-1,ArrowDown:selected+1,Home:1,End:12}[e.key];
+ if(target===undefined)return;
+ e.preventDefault();selected=Math.min(12,Math.max(1,target));showHour();
+ b.parentElement.children[selected-1].focus();
+};
+el('trade').click();
+</script>
+</body>
+</html>

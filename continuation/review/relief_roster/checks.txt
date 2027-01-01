@@ -1,0 +1,12 @@
+test_archive_original_all_daily_rows (test_roster.Audit.test_archive_original_all_daily_rows) ... ok
+test_archive_supplement_no_overtime (test_roster.Audit.test_archive_supplement_no_overtime) ... ok
+test_coverage_and_every_score (test_roster.Audit.test_coverage_and_every_score) ... ok
+test_hand_calculations_and_rejections (test_roster.Audit.test_hand_calculations_and_rejections) ... ok
+test_independent_paths_and_group_totals (test_roster.Audit.test_independent_paths_and_group_totals) ... ok
+test_paired_direction_and_capacity_floor (test_roster.Audit.test_paired_direction_and_capacity_floor) ... ok
+test_replay (test_roster.Audit.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.692s
+
+OK

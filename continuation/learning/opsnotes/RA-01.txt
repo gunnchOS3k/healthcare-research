@@ -1,0 +1,7 @@
+Reconstruction details
+
+The three documents are protocol, rights and route. Advance them together in the document scenario. In the worksheet scenario advance the worksheet alone. Never fill a missing date. Let D be the latest document date and W the worksheet date after adjustment. Work can begin on the later date itself.
+
+Prerequisite overlap is the earlier date minus one. Extra document delay is the positive part of D minus W and extra worksheet delay is the positive part of W minus D. Queue delay runs from readiness to start. The first working day counts as one setup day. A closure blocks all starts and work that day. Count it as a pause only for a packet already in progress, otherwise any delay after readiness is in its queue time.
+
+A worker becomes available the day after finishing. Include completions on the deadline as timely. Exclude held files from time totals. Compare the change in timely count against the unaccelerated run with identical staffing, priority and closure. Sum paid setup hours only on work days and report the latest finishing day.

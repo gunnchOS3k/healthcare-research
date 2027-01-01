@@ -1,0 +1,23 @@
+# C02 • Can eight one-tick moves protect a frequency choice?
+
+Private local pre-analysis record, 1 January 2027 UTC. The WR-02 design, scripts, labels, prior decisions and source leads were visible. These are exploratory checks of a small known synthetic fixture. No external registration, new signals, hardware, people, diagnoses or clinical claims.
+
+## Reconcile first
+
+Use the original 40 dimensionless traces of 320 values at 80 Hz. Recompute all 12 WR-02 estimates and their 480 trace results. Reproduce the later 54 summary rows and all 2,160 candidate lists using fresh centered projections, prior grid bounds, masks, tie rule, offsets and 8-decimal power rounding. Preserve original ordering only for checking. Frequencies encoded in IDs or labels never enter fitting, design selection or abstention. The original 3, 5, 7, 9 and 13 Hz groups and eight phases per group are known and scored after predictions.
+
+## Choose without seeing outcomes
+
+Fix 32 scheduled slots j = 0…31 at original tick 10j in four seconds. Each contender moves eight slots by exactly one tick. Within each repeated eight-slot block pick two distinct residues r < s. Shift r one tick later, s one tick earlier or later. This makes 56 plans. All indices remain in range. The old sparse plan is r = 2, s = 6, both late. Include a regular reference and the earlier odd-late plan (16 moves), labeled separately. No claim that shifting more samples costs any particular amount.
+
+Use five masks, no loss and each possible loss of all j in one residue class modulo 4. The latter four each retain 24 readings. Do not relabel times. For each schedule and mask, compute the normalized squared magnitude of the sum of unit phasors at d × 0.25 Hz using actual times, for d = 1 through 158. This covers differences between positive and negative search bins. Divide by the square of retained count. A score of one signals exactly coincident complex waves up to phase. Smaller scores can still hide ambiguities for real waves with unknown phase and offset.
+
+For each schedule minimize its worst such score, then the sum of the five mask maxima, then the sum of squared scores over all masks and offsets. Round each criterion to ten decimals before ranking. Prefer earlier r then earlier s then earlier movement at s on ties. Report the number of plans tying before that last rule. This spectral-window heuristic uses only slots. Freeze the selected schedule before loading amplitudes or labels.
+
+## Matched tests
+
+* **Primary.** Old sparse schedule versus selected eight-move plan. No missing readings, actual times. Cross each with the earlier projection and an equally weighted fit of a constant, sine and cosine. Report unique hits within 0.25 Hz inclusive, unique errors and ties on the full grid from 0.25 to 19.75 Hz in increments of 0.25. Keep weaker results. Compare both on identical values for each schedule. Different schedules draw different samples of the same stored array.
+* **Estimator.** Project centered readings onto centered, orthonormalized sine and cosine columns. Include the intercept through centering. Ignore directions with residual Euclidean length below 1e-10. Score the residual root mean square distance to each fitted space. Count all minimizers within 1e-9 of the lowest distance. Keep deficient ranks visible. A single maximum of the older projection need not give the best fit.
+* **Timing.** Score the two primary schedules and both references under every mask. Keep the values fixed. Use nominal clock with no corrections, half, exact or one-and-a-half times the actual signed one-tick displacement. No resampling or interpolation. Compare estimates under the separate clocks and a policy requiring the same single full-rank winner under the three nonzero corrections.
+* **Perturbation check.** Require the difference between runner-up and winning fit distances to exceed twice the additional RMS amplitude budget plus 1e-9 under every included clock. Assess 0, 0.02, 0.05 and 0.10 in dimensionless units under the exact clock alone and all three nonzero clocks. Use 0.05 as the worked sensitivity. These are extra worst-case perturbations to existing scripts, with no implied noise distribution. Report correct releases, incorrect releases and holds over all 40. Neither agreement nor stability implies truth.
+* **Independent checks.** Recompute the window using time differences, fit by a separate small linear system, check rank and ties, follow each clock and threshold, verify matched rows, all masks, candidate coverage and temporary byte rebuild. Retain negative results. Do not tune schedule, perturbations or denominators from recovery rates.

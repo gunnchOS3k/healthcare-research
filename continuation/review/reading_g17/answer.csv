@@ -1,0 +1,13 @@
+case,baseline,day,remaining,second,strict,restricted,restricted_question
+R01,correct,unknown,unknown,unknown,hold,pass,
+R02,correct,correct,error,correct,fail,fail,
+R03,correct,correct,correct,error,fail,fail,
+R04,correct,unknown,unknown,unknown,hold,fail,
+R05,correct,correct,correct,correct,pass,pass,
+R06,correct,unknown,unknown,unknown,hold,hold,day
+R07,correct,correct,unknown,correct,hold,hold,remaining
+R08,error,unknown,unknown,correct,fail,fail,
+R09,unknown,unknown,unknown,unknown,hold,fail,
+R10,correct,correct,correct,correct,pass,pass,
+R11,unknown,unknown,error,correct,fail,fail,
+R12,unknown,correct,unknown,correct,hold,hold,baseline

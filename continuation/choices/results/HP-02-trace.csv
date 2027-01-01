@@ -1,0 +1,55 @@
+setting,id,screen,wording,audience,proof,requests,missing
+count lost none,1,log,Counts movements,self,count,count,
+count lost none,2,log,Counts movements exactly,self,count,count,
+count lost none,3,log,Counts movements exactly,team,count accuracy,count,
+count lost none,4,activity,Summarizes daily movement,self,count,count,
+count lost none,5,activity,Detects disorder X,self,count,count,
+count lost none,6,activity,Detects disorder X,team,count purpose,count,
+count lost none,7,alert,Reminds me to move,self,count,count,
+count lost none,8,alert,Prevents disorder X,self,count accuracy,count,
+count lost none,9,alert,Prevents disorder X,team,count purpose audience,count,
+count lost accuracy,1,log,Counts movements,self,count,count,
+count lost accuracy,2,log,Counts movements exactly,self,count,count,
+count lost accuracy,3,log,Counts movements exactly,team,count accuracy,count,
+count lost accuracy,4,activity,Summarizes daily movement,self,count,count,
+count lost accuracy,5,activity,Detects disorder X,self,count,count,
+count lost accuracy,6,activity,Detects disorder X,team,count purpose,count,
+count lost accuracy,7,alert,Reminds me to move,self,count,count,
+count lost accuracy,8,alert,Prevents disorder X,self,count accuracy,count,
+count lost accuracy,9,alert,Prevents disorder X,team,count purpose audience,count,
+full lost none,1,log,Counts movements,self,count,count,
+full lost none,2,log,Counts movements exactly,self,count,accuracy count,accuracy
+full lost none,3,log,Counts movements exactly,team,count accuracy,accuracy audience count,audience
+full lost none,4,activity,Summarizes daily movement,self,count,count,
+full lost none,5,activity,Detects disorder X,self,count,accuracy count purpose,accuracy purpose
+full lost none,6,activity,Detects disorder X,team,count purpose,accuracy audience count purpose,accuracy audience
+full lost none,7,alert,Reminds me to move,self,count,count,
+full lost none,8,alert,Prevents disorder X,self,count accuracy,accuracy count purpose,purpose
+full lost none,9,alert,Prevents disorder X,team,count purpose audience,accuracy audience count purpose,accuracy
+full lost accuracy,1,log,Counts movements,self,count,count,
+full lost accuracy,2,log,Counts movements exactly,self,count,accuracy count,accuracy
+full lost accuracy,3,log,Counts movements exactly,team,count accuracy,accuracy audience count,accuracy audience
+full lost accuracy,4,activity,Summarizes daily movement,self,count,count,
+full lost accuracy,5,activity,Detects disorder X,self,count,accuracy count purpose,accuracy purpose
+full lost accuracy,6,activity,Detects disorder X,team,count purpose,accuracy audience count purpose,accuracy audience
+full lost accuracy,7,alert,Reminds me to move,self,count,count,
+full lost accuracy,8,alert,Prevents disorder X,self,count accuracy,accuracy count purpose,accuracy purpose
+full lost accuracy,9,alert,Prevents disorder X,team,count purpose audience,accuracy audience count purpose,accuracy
+broad lost none,1,log,Counts movements,self,count,audience count,audience
+broad lost none,2,log,Counts movements exactly,self,count,accuracy audience count,accuracy audience
+broad lost none,3,log,Counts movements exactly,team,count accuracy,accuracy audience count,audience
+broad lost none,4,activity,Summarizes daily movement,self,count,audience count,audience
+broad lost none,5,activity,Detects disorder X,self,count,accuracy audience count purpose,accuracy audience purpose
+broad lost none,6,activity,Detects disorder X,team,count purpose,accuracy audience count purpose,accuracy audience
+broad lost none,7,alert,Reminds me to move,self,count,audience count,audience
+broad lost none,8,alert,Prevents disorder X,self,count accuracy,accuracy audience count purpose,audience purpose
+broad lost none,9,alert,Prevents disorder X,team,count purpose audience,accuracy audience count purpose,accuracy
+broad lost accuracy,1,log,Counts movements,self,count,audience count,audience
+broad lost accuracy,2,log,Counts movements exactly,self,count,accuracy audience count,accuracy audience
+broad lost accuracy,3,log,Counts movements exactly,team,count accuracy,accuracy audience count,accuracy audience
+broad lost accuracy,4,activity,Summarizes daily movement,self,count,audience count,audience
+broad lost accuracy,5,activity,Detects disorder X,self,count,accuracy audience count purpose,accuracy audience purpose
+broad lost accuracy,6,activity,Detects disorder X,team,count purpose,accuracy audience count purpose,accuracy audience
+broad lost accuracy,7,alert,Reminds me to move,self,count,audience count,audience
+broad lost accuracy,8,alert,Prevents disorder X,self,count accuracy,accuracy audience count purpose,accuracy audience purpose
+broad lost accuracy,9,alert,Prevents disorder X,team,count purpose audience,accuracy audience count purpose,accuracy

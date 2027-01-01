@@ -1,0 +1,13 @@
+brief,period,area,registered_late,registered_scheduled,brief_late,brief_scheduled,source_scope,brief_scope,expected,reported,from_brief,correct_fields,wrong_action,masked,scope_gap,faulty
+D01,M01,East,18,120,81,120,pilot,pilot,monitor,review,review,2,1,1,0,1
+D02,M01,West,15,60,15,60,pilot,pilot,review,review,review,4,0,0,0,0
+D03,M02,East,10,105,10,105,partial,missing,monitor,monitor,monitor,3,0,0,1,1
+D04,M02,West,14,98,14,89,partial,partial,monitor,monitor,monitor,3,0,0,0,1
+D05,M03,East,9,90,9,90,complete,complete,monitor,monitor,monitor,4,0,0,0,0
+D06,M03,West,16,80,16,80,complete,complete,review,monitor,review,3,1,0,0,1
+D07,M04,East,31,150,31,150,partial,missing,review,review,review,3,0,0,1,1
+D08,M04,West,19,95,9,95,pilot,pilot,review,monitor,monitor,2,1,1,0,1
+D09,M05,East,20,180,20,180,pilot,complete,monitor,monitor,monitor,3,0,0,1,1
+D10,M05,West,22,110,22,110,complete,complete,review,review,review,4,0,0,0,0
+D11,M06,East,21,175,21,175,complete,complete,monitor,review,monitor,3,1,0,0,1
+D12,M06,West,13,140,13,140,partial,partial,monitor,monitor,monitor,4,0,0,0,0

@@ -1,0 +1,97 @@
+setting,id,action,recorded,shown,channels,usable,final_reason,reached,reason_gap,channel_gap,either
+recover 0 add-phone 0 down none,a,hold,full,full,web,web,full,web,0,0,0
+recover 0 add-phone 0 down none,b,move,time,time,web,phone,time,,0,1,1
+recover 0 add-phone 0 down none,c,move,time,full,phone,phone,full,phone,1,0,1
+recover 0 add-phone 0 down none,d,hold,full,,phone,web phone,,phone,1,0,1
+recover 0 add-phone 0 down none,e,move,time,time,,web,time,,0,1,1
+recover 0 add-phone 0 down none,f,hold,,automated,web,phone,automated,,1,1,1
+recover 0 add-phone 0 down none,g,hold,full,full,web phone,web phone,full,phone web,0,0,0
+recover 0 add-phone 0 down none,h,move,,time,,phone,time,,1,1,1
+recover 0 add-phone 0 down phone,a,hold,full,full,web,web,full,web,0,0,0
+recover 0 add-phone 0 down phone,b,move,time,time,web,phone,time,,0,1,1
+recover 0 add-phone 0 down phone,c,move,time,full,phone,phone,full,,1,1,1
+recover 0 add-phone 0 down phone,d,hold,full,,phone,web phone,,,1,1,1
+recover 0 add-phone 0 down phone,e,move,time,time,,web,time,,0,1,1
+recover 0 add-phone 0 down phone,f,hold,,automated,web,phone,automated,,1,1,1
+recover 0 add-phone 0 down phone,g,hold,full,full,web phone,web phone,full,web,0,0,0
+recover 0 add-phone 0 down phone,h,move,,time,,phone,time,,1,1,1
+recover 0 add-phone 0 down web,a,hold,full,full,web,web,full,,0,1,1
+recover 0 add-phone 0 down web,b,move,time,time,web,phone,time,,0,1,1
+recover 0 add-phone 0 down web,c,move,time,full,phone,phone,full,phone,1,0,1
+recover 0 add-phone 0 down web,d,hold,full,,phone,web phone,,phone,1,0,1
+recover 0 add-phone 0 down web,e,move,time,time,,web,time,,0,1,1
+recover 0 add-phone 0 down web,f,hold,,automated,web,phone,automated,,1,1,1
+recover 0 add-phone 0 down web,g,hold,full,full,web phone,web phone,full,phone,0,0,0
+recover 0 add-phone 0 down web,h,move,,time,,phone,time,,1,1,1
+recover 0 add-phone 1 down none,a,hold,full,full,web,web,full,web,0,0,0
+recover 0 add-phone 1 down none,b,move,time,time,web,phone,time,phone,0,0,0
+recover 0 add-phone 1 down none,c,move,time,full,phone,phone,full,phone,1,0,1
+recover 0 add-phone 1 down none,d,hold,full,,phone,web phone,,phone,1,0,1
+recover 0 add-phone 1 down none,e,move,time,time,,web,time,,0,1,1
+recover 0 add-phone 1 down none,f,hold,,automated,web,phone,automated,phone,1,0,1
+recover 0 add-phone 1 down none,g,hold,full,full,web phone,web phone,full,phone web,0,0,0
+recover 0 add-phone 1 down none,h,move,,time,,phone,time,phone,1,0,1
+recover 0 add-phone 1 down phone,a,hold,full,full,web,web,full,web,0,0,0
+recover 0 add-phone 1 down phone,b,move,time,time,web,phone,time,,0,1,1
+recover 0 add-phone 1 down phone,c,move,time,full,phone,phone,full,,1,1,1
+recover 0 add-phone 1 down phone,d,hold,full,,phone,web phone,,,1,1,1
+recover 0 add-phone 1 down phone,e,move,time,time,,web,time,,0,1,1
+recover 0 add-phone 1 down phone,f,hold,,automated,web,phone,automated,,1,1,1
+recover 0 add-phone 1 down phone,g,hold,full,full,web phone,web phone,full,web,0,0,0
+recover 0 add-phone 1 down phone,h,move,,time,,phone,time,,1,1,1
+recover 0 add-phone 1 down web,a,hold,full,full,web,web,full,,0,1,1
+recover 0 add-phone 1 down web,b,move,time,time,web,phone,time,phone,0,0,0
+recover 0 add-phone 1 down web,c,move,time,full,phone,phone,full,phone,1,0,1
+recover 0 add-phone 1 down web,d,hold,full,,phone,web phone,,phone,1,0,1
+recover 0 add-phone 1 down web,e,move,time,time,,web,time,,0,1,1
+recover 0 add-phone 1 down web,f,hold,,automated,web,phone,automated,phone,1,0,1
+recover 0 add-phone 1 down web,g,hold,full,full,web phone,web phone,full,phone,0,0,0
+recover 0 add-phone 1 down web,h,move,,time,,phone,time,phone,1,0,1
+recover 1 add-phone 0 down none,a,hold,full,full,web,web,full,web,0,0,0
+recover 1 add-phone 0 down none,b,move,time,time,web,phone,time,,0,1,1
+recover 1 add-phone 0 down none,c,move,time,full,phone,phone,time,phone,0,0,0
+recover 1 add-phone 0 down none,d,hold,full,,phone,web phone,full,phone,0,0,0
+recover 1 add-phone 0 down none,e,move,time,time,,web,time,,0,1,1
+recover 1 add-phone 0 down none,f,hold,,automated,web,phone,automated,,1,1,1
+recover 1 add-phone 0 down none,g,hold,full,full,web phone,web phone,full,phone web,0,0,0
+recover 1 add-phone 0 down none,h,move,,time,,phone,time,,1,1,1
+recover 1 add-phone 0 down phone,a,hold,full,full,web,web,full,web,0,0,0
+recover 1 add-phone 0 down phone,b,move,time,time,web,phone,time,,0,1,1
+recover 1 add-phone 0 down phone,c,move,time,full,phone,phone,time,,0,1,1
+recover 1 add-phone 0 down phone,d,hold,full,,phone,web phone,full,,0,1,1
+recover 1 add-phone 0 down phone,e,move,time,time,,web,time,,0,1,1
+recover 1 add-phone 0 down phone,f,hold,,automated,web,phone,automated,,1,1,1
+recover 1 add-phone 0 down phone,g,hold,full,full,web phone,web phone,full,web,0,0,0
+recover 1 add-phone 0 down phone,h,move,,time,,phone,time,,1,1,1
+recover 1 add-phone 0 down web,a,hold,full,full,web,web,full,,0,1,1
+recover 1 add-phone 0 down web,b,move,time,time,web,phone,time,,0,1,1
+recover 1 add-phone 0 down web,c,move,time,full,phone,phone,time,phone,0,0,0
+recover 1 add-phone 0 down web,d,hold,full,,phone,web phone,full,phone,0,0,0
+recover 1 add-phone 0 down web,e,move,time,time,,web,time,,0,1,1
+recover 1 add-phone 0 down web,f,hold,,automated,web,phone,automated,,1,1,1
+recover 1 add-phone 0 down web,g,hold,full,full,web phone,web phone,full,phone,0,0,0
+recover 1 add-phone 0 down web,h,move,,time,,phone,time,,1,1,1
+recover 1 add-phone 1 down none,a,hold,full,full,web,web,full,web,0,0,0
+recover 1 add-phone 1 down none,b,move,time,time,web,phone,time,phone,0,0,0
+recover 1 add-phone 1 down none,c,move,time,full,phone,phone,time,phone,0,0,0
+recover 1 add-phone 1 down none,d,hold,full,,phone,web phone,full,phone,0,0,0
+recover 1 add-phone 1 down none,e,move,time,time,,web,time,,0,1,1
+recover 1 add-phone 1 down none,f,hold,,automated,web,phone,automated,phone,1,0,1
+recover 1 add-phone 1 down none,g,hold,full,full,web phone,web phone,full,phone web,0,0,0
+recover 1 add-phone 1 down none,h,move,,time,,phone,time,phone,1,0,1
+recover 1 add-phone 1 down phone,a,hold,full,full,web,web,full,web,0,0,0
+recover 1 add-phone 1 down phone,b,move,time,time,web,phone,time,,0,1,1
+recover 1 add-phone 1 down phone,c,move,time,full,phone,phone,time,,0,1,1
+recover 1 add-phone 1 down phone,d,hold,full,,phone,web phone,full,,0,1,1
+recover 1 add-phone 1 down phone,e,move,time,time,,web,time,,0,1,1
+recover 1 add-phone 1 down phone,f,hold,,automated,web,phone,automated,,1,1,1
+recover 1 add-phone 1 down phone,g,hold,full,full,web phone,web phone,full,web,0,0,0
+recover 1 add-phone 1 down phone,h,move,,time,,phone,time,,1,1,1
+recover 1 add-phone 1 down web,a,hold,full,full,web,web,full,,0,1,1
+recover 1 add-phone 1 down web,b,move,time,time,web,phone,time,phone,0,0,0
+recover 1 add-phone 1 down web,c,move,time,full,phone,phone,time,phone,0,0,0
+recover 1 add-phone 1 down web,d,hold,full,,phone,web phone,full,phone,0,0,0
+recover 1 add-phone 1 down web,e,move,time,time,,web,time,,0,1,1
+recover 1 add-phone 1 down web,f,hold,,automated,web,phone,automated,phone,1,0,1
+recover 1 add-phone 1 down web,g,hold,full,full,web phone,web phone,full,phone,0,0,0
+recover 1 add-phone 1 down web,h,move,,time,,phone,time,phone,1,0,1

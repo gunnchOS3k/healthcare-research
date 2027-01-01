@@ -1,0 +1,63 @@
+project	candidates	basis	kind	continuation_result	selector	selected_rows	file_rows	sha256
+AI-01	B05	Synthetic exercise	reference extension	extensions/tech/results/AI-01.csv	whole table	196	196	2d58d5800996f5947a2719495c56e9b82acf75cfb71a968e3c32935c01e3a803
+AI-03	B05	Synthetic exercise	applied	forecast/results/AI-03.csv	whole table	16	16	1892809d65a3796960d48a4f215048d7de7e020745d22ff7294cf31b3e1fd9c9
+AI-05	B05	Synthetic exercise	applied	oversight/results/AI-05.csv	whole table	9	9	6abe9f87baabce676805ca3a55178c82428932f72e14450ffe403c6f1e576e7a
+CP-03	G16	Synthetic exercise	applied	outreach/results/CP-03.csv	whole table	14	14	f7d08eb05cf83402c9ff84842fb0c2844f7fce2745f1b09154197afbe554e144
+CP-04	G16	Synthetic exercise	applied	community/results/CP-04.csv	whole table	6	6	d5dbfa0ce11ea283780a63768fd3dd090556783d51d5827ae6553a6d97d9913d
+CP-05	G10	Synthetic exercise	applied	preparedness/results/CP-05.csv	whole table	18	18	1cb5db2f75fd31ab6ba9f8652181b78c364e33dcde114aa0d018a0e8fff128f1
+DH-04	A06	Synthetic exercise	applied	readiness/results/DH-04.csv	whole table	72	72	b760857f23422f68390fd689e6cce46695f707d3921fca748b7b9fbb92da4d55
+EX-01	A01|F04|G20	Synthetic exercise	reference extension	extensions/ops/results/EX-01.csv	whole table	24	24	36504cf7d323439f286977eb886f370e215a8d755934c91745c3b4909f465806
+EX-02	F04	Synthetic exercise	applied	energy/results/EX-02.csv	whole table	12	12	a3f2aa4f1f9fc1e3190a82a6b2e4a99d30cc0cfe182569b750e7a93d38e43d65
+EX-03	F02	Synthetic exercise	applied	ergonomics/results/EX-03.csv	whole table	36	36	a672180109f5c35d77ad272e6e6c2afaae2af28f1bbb315193e3e70049708766
+EX-05	G10	Synthetic exercise	applied	energy/results/EX-05.csv	whole table	12	12	d17d87a89494dd23e470c08b161e37624ca292e77a84afa49d1137827da63efc
+FS-01	G02	Synthetic exercise	applied	facility/results/FS-01.csv	whole table	12	12	34293b8c12471805569888765396f8aaddd295ee7f3054d207774a14e372b62c
+FS-02	G02	Synthetic exercise	applied	operations/FS-02/results.csv	whole table	12	12	8d1d4dfaa07bfb836e61fcf85e25802d21ef0700d310833a0a631cc1b83f386f
+FS-03	G11	Synthetic exercise	applied	energy/results/FS-03.csv	whole table	9	9	a0ba7be0b0fe54466ce3940337452ee4787e971ec2e670727a0fde8bc42db45f
+FS-04	F04|G11	Synthetic exercise	applied	energy/results/FS-04.csv	whole table	12	12	54415b98a7e2b5e3fb9827c8cbac002fc047f8301e42b868f3651d323eedd390
+FS-05	G02	Synthetic exercise	applied	facility/results/FS-05.csv	whole table	20	20	b2f6cc9e599ebf54d526d8e27bf9a14f544140758672b1941adabbd1497d6c20
+HA-01	A01|A02|G03|G20	Synthetic exercise	reference extension	operations/HA-01/results.csv	whole table	12	12	d5710077f3779e10fb4bdc29daa8371ba05a1d2b746dfa98379bc257a39aeb0a
+HA-02	A02	Synthetic exercise	applied	accessflow/results/HA-02.csv	whole table	12	12	5b7b8581915552b4d38cf61427f8452c7ad701f4c51a9f304d8030f237d8a5a9
+HA-03	A02|G05|G18	Synthetic exercise	applied	operations/HA-03/results.csv	whole table	68	68	3095ce855d053d4a30471feb5d7fa9cf5916b1153b1e86a21c335bae7732898d
+HA-04	G02	Synthetic exercise	applied	operations/HA-04/results.csv	whole table	9	9	a1726a79949fffd4380b41bf1b475be2d8eb5a1b28d9bc9b576c72dc95df3a43
+HA-05	G03	Synthetic exercise	applied	accessflow/results/HA-05.csv	whole table	72	72	140d1ad00b90491fc62a5bc6fcf2ad62b99721b66de84f231b03ed753110e6bb
+HC-02	E05	Synthetic exercise	applied	transport/results/HC-02.csv	whole table	36	36	d62961faf4260769ca2b5d6bb35b1ad296066223ab740c428f6f0d0191bd5209
+HE-03	A06	Synthetic exercise	applied	training/results/HE-03.csv	whole table	256	256	717cc39d35e5094c3386e9ac1dcca1374f9c564af7c39795529ed2efda32c1fd
+HF-01	A01|G03	Synthetic exercise	reference extension	finance/results/HF-01.csv	whole table	384	384	44037ca6003890c4c041e142608ea55b5733ce3ad8f166fbc4b79f6dede21b60
+HF-02	F02	Synthetic exercise	applied	finance/results/HF-02.csv	whole table	144	144	7602ae22529ab240928dce2660b142653378e282cd6b1f0daef52cd0f8194529
+HF-05	A03|G11	Synthetic exercise	applied	planning/results/HF-05.csv	whole table	48	48	6448a14cb5c581aa27b8a8d54de720970cab26864484dd95a146e0d28050ba93
+HG-03	E05	Synthetic exercise	applied	continuity/results/HG-03.csv	whole table	16	16	54d0873ebdaeb4851d97334b5f16d3a62adc15fbb9050826e86b113a5e871de4
+HG-04	E05	Synthetic exercise	applied	permissions/results/HG-04.csv	whole table	36	36	548098d6f9ca3bdfbf824657b4ea3e76a406fa0748978b9da0febca1b3260c8f
+HI-02	G18	Synthetic exercise	applied	informatics/results/trials.csv	project=HI-02	11	51	34edbf5d16d486a9881509fe6a380b5b96bff76bf73b959b8afaf2ecac0d4279
+HI-03	G20	Synthetic exercise	reference extension	extensions/tech/results/HI-03.csv	whole table	32	32	42686f1fc784cee0b38074b07513814843be48e46d8216e5f9d741195c2c09c0
+HI-04	F02|G06	Synthetic exercise	applied	informatics/results/audit.csv	project=HI-04	16	21	906bb3a9affc92828ead1448fc83e90817e6b44be4035eaa931d7776c3f20d3c
+HQ-03	G08	Synthetic exercise	applied	outcomes/results/HQ-03.csv	whole table	150	150	c2a647c94597240456b2281dddb66bc097791044fde8071b690a52725d72c69f
+HQ-04	G08	Synthetic exercise	applied	transfers/results/HQ-04.csv	whole table	5	5	f8d736ccba5198a6fbeb0c1891aa936a5d1ac2c224412380a3d06f6088f7ee6e
+HQ-05	G20	Synthetic exercise	reference extension	extensions/people/results/HQ-05.csv	whole table	9	9	9b828197791307a2197e42a40e99093b66265f88fa0af0cebc4c539b5bb57985
+HS-01	A03	Synthetic exercise	applied	planning/results/HS-01.csv	whole table	27	27	96fc2da1c21bc6d895ddbf162d282dae882210717e2214af2bd1cf4526377a2e
+HS-02	A03	Synthetic exercise	applied	growth/results/HS-02.csv	whole table	16	16	7184d6e798190adb041c1e8a0ddf70a915cf9097964833202815e37eb520d17b
+HS-03	A06	Synthetic exercise	applied	readiness/results/HS-03.csv	whole table	54	54	1b99276dcaf4433c754a09aa362b83b8148d44337e63ba214f461939b23e0ef1
+HS-05	G10|G18	Synthetic exercise	applied	escalation/results/HS-05.csv	whole table	14	14	bc6282fe08eb69d7144faf654619faddd0858fc3db17341a3fb03b9773e71a7b
+HW-02	A01|G03|G05	Synthetic exercise	reference extension	extensions/ops/results/HW-02.csv	whole table	48	48	f5afb741728485856588d306046394043bdf925e7551503ef9cbffe919fdc51c
+HW-04	A06	Synthetic exercise	applied	readiness/results/HW-04.csv	whole table	48	48	6e0840533622eed8b8eb9530545de011c409c3afa736999f012d81e029c6f43c
+OR-01	G05	Synthetic exercise	reference extension	extensions/ops/results/OR-01.csv	whole table	24	24	49f3e2afe06938dec7ace1ed56eb11a12d24143b2f09fe0e0cdfe5c2e27c046b
+OR-02	A01	Synthetic exercise	applied	queues/results/OR-02.csv	whole table	8	8	1e82f924cef8b4b56c7e637d64961e2643509ec18813921aa5d31b0dfaad3497
+OR-03	G06	Synthetic exercise	applied	queues/results/OR-03.csv	whole table	45	45	18caf5efe6c82d38df51a8ca15d62a6185565b892a1150fa0b3c48e8573ccd79
+OR-04	G10	Synthetic exercise	applied	preparedness/results/OR-04.csv	whole table	12	12	f6a5d76d2a3161ed54049efb232c42be1c2c17d146f893555cd6faa4b4ce8ec1
+OR-05	G10|G18	Synthetic exercise	applied	preparedness/results/OR-05.csv	whole table	24	24	e52ee6bb51194a5e652bd279d461f97e483704ff1adfb4fbb58bc29951b3da73
+PE-01	G06	Synthetic exercise	applied	outcomes/results/PE-01.csv	whole table	156	156	0b57b708203aa44203b8060633efe9b306a979c79195b73e86a1e5d84028d197
+PE-02	G06	Synthetic exercise	applied	queues/results/PE-02.csv	whole table	8	8	ddd1477e92d2748fd7bb9ffad8dc89c01552d8d62a3f6e9bc589c3e808e09664
+PH-03	G16	Public directory pages	applied	community/results/PH-03.csv	whole table	12	12	28068b0244fb7a72e4c39c4d012cf8f9fd830db9bd0605906de4b31db0f1f7a3
+PH-04	G07	Synthetic exercise	applied	outreach/results/PH-04.csv	whole table	45	45	80bedf7b5f127f1fc2563801f5907d7d5761cc191fae27fc78493de163fbebb0
+RA-01	G13	Synthetic exercise	applied	researchoffice/results/RA-01.csv	whole table	24	24	61b4984140ad02a9d756d137a159067edc9ff3cbf7919b49986731765af03d0b
+RA-02	G13	Synthetic exercise	reference extension	extensions/ops/results/RA-02.csv	whole table	18	18	7046676ab2ac8e1af40eb87282f1b98d14b84baa1c738dac6e19b85464620c29
+RA-03	A03|G13	Synthetic exercise	applied	researchoffice/results/RA-03.csv	whole table	12	12	a353960c185e013f718f55ad2669f86a07f69f0168dea948c5232ff7bcf9c813
+RA-04	G13	Synthetic exercise	applied	researchoffice/results/RA-04.csv	whole table	10	10	815875c180cd7c9918611d909a79821165de46fba584e169cacbc45efedec7bc
+SC-01	G01	Synthetic exercise	reference extension	extensions/ops/results/SC-01.csv	whole table	18	18	21e8de9600ee3581ffb3ca51b78814f44f2c90ee5dc97383affc632ca116d3d3
+SC-02	G01	Synthetic exercise	applied	supplies/results/SC-02.csv	whole table	18	18	8213cd4aeda9764b38f4139d1ca10d0363c55257a19c6f749adb5e3dd8920c0f
+SC-04	G01	Synthetic exercise	applied	supplies/results/SC-04.csv	whole table	36	36	56a2dbd84db89562ce14d9f8ca984df720483d6acbfe11054d0ce6867c64fe9a
+SC-05	G11	Synthetic exercise	applied	supplies/results/SC-05.csv	whole table	12	12	93c08f7c85f14c3a60e223addcb6fa87afe4815a25e658a41890309e3eb2659a
+SP-01	G07	Synthetic exercise	applied	populations/results/SP-01.csv	whole table	12	12	706dbb90477293b91f79689f1d5a62a9664421e8bf83b2e6e1285bab89ff1d16
+SP-02	G07	Synthetic exercise	applied	populations/results/SP-02.csv	whole table	4	4	f56d54a885eca437ea77f61898de97ca0e0e1034c636616268c44d4ece05252e
+SP-03	G08	Synthetic exercise	applied	coordination/results/SP-03.csv	whole table	5	5	ba5c07948cec66726ea0db17fb5a0df2ce54e51ba4c7790471d3abc65ab0aed0
+SP-04	G08	Synthetic exercise	applied	populations/results/SP-04.csv	whole table	12	12	a05d066875976d0ac86521c1b1989aa00c40393e86d5d5bb61dd908279bca02d
+SP-05	G07	Synthetic exercise	applied	coordination/results/SP-05.csv	whole table	18	18	fdb8ca298ca9c947c8b175a530e1799334d98648accdfc22a870e539c5ba8352

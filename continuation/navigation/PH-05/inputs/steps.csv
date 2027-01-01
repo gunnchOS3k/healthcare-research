@@ -1,0 +1,5 @@
+step,action,keyboard,reader,zoom,repair_h
+1,Identify the location field,0,1,0,1
+2,Open schedule,1,0,1,3
+3,Read selection,0,1,1,2
+4,Submit request,1,0,0,1

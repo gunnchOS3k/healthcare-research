@@ -1,0 +1,73 @@
+setting,gate,evidence,qualifying_records,passed,strict_gap
+v1 stage 1 naive,G1,repeatability,E1,1,
+v1 stage 1 naive,G2,comparison,,0,role
+v1 stage 1 naive,G3,harms review,,0,unverified
+v1 stage 1 naive,G4,accessibility,E4,1,
+v1 stage 1 naive,G5,privacy assessment,E5,1,
+v1 stage 1 naive,G6,monitoring and stop,E6,1,
+v1 stage 1 versioned,G1,repeatability,E1,1,
+v1 stage 1 versioned,G2,comparison,,0,role
+v1 stage 1 versioned,G3,harms review,,0,unverified
+v1 stage 1 versioned,G4,accessibility,E4,1,
+v1 stage 1 versioned,G5,privacy assessment,E5,1,
+v1 stage 1 versioned,G6,monitoring and stop,E6,1,
+v1 stage 2 naive,G1,repeatability,E1,1,
+v1 stage 2 naive,G2,comparison,E7,1,
+v1 stage 2 naive,G3,harms review,E8,1,
+v1 stage 2 naive,G4,accessibility,E4,1,
+v1 stage 2 naive,G5,privacy assessment,E5,1,
+v1 stage 2 naive,G6,monitoring and stop,E6,1,
+v1 stage 2 versioned,G1,repeatability,E1,1,
+v1 stage 2 versioned,G2,comparison,E7,1,
+v1 stage 2 versioned,G3,harms review,E8,1,
+v1 stage 2 versioned,G4,accessibility,E4,1,
+v1 stage 2 versioned,G5,privacy assessment,E5,1,
+v1 stage 2 versioned,G6,monitoring and stop,E6,1,
+v1 stage 3 naive,G1,repeatability,E1 E9,1,
+v1 stage 3 naive,G2,comparison,E7 E10,1,
+v1 stage 3 naive,G3,harms review,E8,1,
+v1 stage 3 naive,G4,accessibility,E4 E11,1,
+v1 stage 3 naive,G5,privacy assessment,E5,1,
+v1 stage 3 naive,G6,monitoring and stop,E6 E12,1,
+v1 stage 3 versioned,G1,repeatability,E1,1,
+v1 stage 3 versioned,G2,comparison,E7,1,
+v1 stage 3 versioned,G3,harms review,E8,1,
+v1 stage 3 versioned,G4,accessibility,E4,1,
+v1 stage 3 versioned,G5,privacy assessment,E5,1,
+v1 stage 3 versioned,G6,monitoring and stop,E6,1,
+v2 stage 1 naive,G1,repeatability,E1,1,version
+v2 stage 1 naive,G2,comparison,,0,role
+v2 stage 1 naive,G3,harms review,,0,unverified
+v2 stage 1 naive,G4,accessibility,E4,1,version
+v2 stage 1 naive,G5,privacy assessment,E5,1,
+v2 stage 1 naive,G6,monitoring and stop,E6,1,version
+v2 stage 1 versioned,G1,repeatability,,0,version
+v2 stage 1 versioned,G2,comparison,,0,role
+v2 stage 1 versioned,G3,harms review,,0,unverified
+v2 stage 1 versioned,G4,accessibility,,0,version
+v2 stage 1 versioned,G5,privacy assessment,E5,1,
+v2 stage 1 versioned,G6,monitoring and stop,,0,version
+v2 stage 2 naive,G1,repeatability,E1,1,version
+v2 stage 2 naive,G2,comparison,E7,1,version
+v2 stage 2 naive,G3,harms review,E8,1,version
+v2 stage 2 naive,G4,accessibility,E4,1,version
+v2 stage 2 naive,G5,privacy assessment,E5,1,
+v2 stage 2 naive,G6,monitoring and stop,E6,1,version
+v2 stage 2 versioned,G1,repeatability,,0,version
+v2 stage 2 versioned,G2,comparison,,0,version
+v2 stage 2 versioned,G3,harms review,,0,version
+v2 stage 2 versioned,G4,accessibility,,0,version
+v2 stage 2 versioned,G5,privacy assessment,E5,1,
+v2 stage 2 versioned,G6,monitoring and stop,,0,version
+v2 stage 3 naive,G1,repeatability,E1 E9,1,
+v2 stage 3 naive,G2,comparison,E7 E10,1,
+v2 stage 3 naive,G3,harms review,E8,1,version
+v2 stage 3 naive,G4,accessibility,E4 E11,1,
+v2 stage 3 naive,G5,privacy assessment,E5,1,
+v2 stage 3 naive,G6,monitoring and stop,E6 E12,1,
+v2 stage 3 versioned,G1,repeatability,E9,1,
+v2 stage 3 versioned,G2,comparison,E10,1,
+v2 stage 3 versioned,G3,harms review,,0,version
+v2 stage 3 versioned,G4,accessibility,E11,1,
+v2 stage 3 versioned,G5,privacy assessment,E5,1,
+v2 stage 3 versioned,G6,monitoring and stop,E12,1,

@@ -1,0 +1,14 @@
+test_agreement_independent (test_c03.Check.test_agreement_independent) ... ok
+test_all_centers_reference_decoder (test_c03.Check.test_all_centers_reference_decoder)
+Rebuild every read outcome and width. Direct union of two clipped index sets. ... ok
+test_budgets (test_c03.Check.test_budgets) ... ok
+test_byte_regeneration (test_c03.Check.test_byte_regeneration) ... ok
+test_drifts_outside_rule (test_c03.Check.test_drifts_outside_rule) ... ok
+test_learner_witnesses (test_c03.Check.test_learner_witnesses) ... ok
+test_published_aggregate_denominators (test_c03.Check.test_published_aggregate_denominators) ... ok
+test_reference_without_seed_or_threshold (test_c03.Check.test_reference_without_seed_or_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 7.145s
+
+OK

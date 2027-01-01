@@ -1,0 +1,5 @@
+Reconstruction details
+
+Reset all servers to minute zero for every day and use the same requests in each replay. For each arrival pattern run unchanged staffing and separately add one server at each stage. For each day sort total elapsed times from shortest to longest and use the observation at position ceiling of 0.95 times the count, starting at position one.
+
+For the four slowest jobs, average each stage’s wait and work minutes separately, then average each daily component across days. Subtract the unchanged batched daily percentile from each matching daily percentile. Report the mean difference plus and minus 1.96 times the sample standard deviation of daily differences divided by the square root of the day count. Also report the mean difference from unchanged staffing with the same arrival pattern.

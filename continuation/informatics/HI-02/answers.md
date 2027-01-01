@@ -1,0 +1,3 @@
+Two controls preserve all mapped fields regardless of order. False is a recorded status for sim-b. Seven trials fail local checks. Changing the status or redirecting v1 to sim-b survives local rules but disagrees with the source. A coherent period change could likewise survive. External schema rejection occurred for missing class and missing offset. The external parser rejected missing class only.
+
+**Instructor score** Award one point each for accurate arithmetic, traceable fields, a tested failure and a bounded recommendation. Rework any missed dimension with a new example before recording a human assessment.

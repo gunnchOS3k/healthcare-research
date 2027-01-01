@@ -1,0 +1,7 @@
+column_for_43,column_for_23,column_for_34,numeric_matches
+No Information,Not Activated,Enrolled,1
+No Information,Enrolled,Not Activated,0
+Not Activated,No Information,Enrolled,3
+Not Activated,Enrolled,No Information,1
+Enrolled,No Information,Not Activated,1
+Enrolled,Not Activated,No Information,0

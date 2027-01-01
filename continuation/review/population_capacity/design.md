@@ -1,0 +1,29 @@
+# Three population service calendars · Exploratory design
+
+Use the existing hand-built route table and two fictional scheduling fixtures. All pilot results have already been visible. Freeze these rules before computing extensions. Rebuild the six original summary and detail tables independently from the existing synthetic inputs. No new populations, clinical duties, staffing guidance, service claims or real-world estimates.
+
+## 73 · SP-01 · Finite session slots and a geographic minimum
+
+Retain the three outreach sites, zero or 20 minutes of disruption on all routes from the north row and priority status for the six zones with no alternate route. Compare 30, 45 and 60 one-way minutes inclusive and 20, 36, 60 or 108 identical outreach slots. Keep all requests. Send a request with a within-limit alternative to that alternative outside the outreach pool, even if a shorter session route exists. This differs from the unlimited pilot. No second journey or actual attendance is modeled.
+
+Only requests without a usable alternative and within the session travel limit compete for slots. Allocate to the original priority group first. Compare shortest trip first with a zone minimum. The latter maximizes the smallest fraction of requests served across reachable priority zones, using whole requests. Find the largest candidate fraction k divided by that zone's request count for which the sum of rounded-up minimum assignments across those zones fits. Give remaining slots to the shortest trips. Resolve travel ties by zone ID. Allocate any remaining slots to qualifying nonpriority zones without usable alternatives by the same travel order.
+
+Report reachability, assignment, exclusion for distance, capacity losses and total one-way assigned minutes separately. Preserve both the minimum over reachable priority zones and the minimum over all six, counting a disconnected zone as zero. The former is undefined when none are reachable. Do not interpret the shorter travel total for a smaller served group as an improvement. Map all three sites with both allocation rules at 45 minutes, 36 slots and no disruption. Quantify the travel cost and changes in coverage versus shortest-first at matched controls.
+
+## 74 · SP-02 · Move a fixed block of seasonal inventory
+
+Use the original 120 ordered request lists, eight initial occupants, 16 physical spaces, release before admission and no waiting list. Original pilot controls use 12 and 15 staffed beds on all days, with zero or six physical closures on days 51–60. For the extension use 12 staffed places as the base on every day. Compare the base against 23 fixed-budget schedules. Each adds exactly 60 staffed bed-days within days 41–80. Start a continuous 20-day addition of three places on any day 41–61 inclusive, or alternate one and two added places across the entire peak starting with either amount. Compare all schedules with and without closure. Use the same requests and stay lengths for every replay.
+
+Respect the lower staffed and physical ceiling for new work. Keep all prior occupants even when the new ceiling falls. Count each unavailable place once. Record pre-admission free spaces, carried occupancy over the limit, attempted placements, admissions, unplaced requests and days with gaps. Separate the peak, days 81–120 and whole-season effects. Follow occupancy to drain on day 124. Track the added staffed capacity lost behind the physical ceiling and the individual requests regained or displaced versus base. Compare demand left unplaced through day 120 first, then peak unplaced and above-limit occupant-days through day 120. Preserve exact ties. Plot peak and full-season unplaced requests across the continuous starts, with the two spread schedules as references. These are hypothetical inventory limits, never clinical staffing standards.
+
+## 76 · SP-04 · Transferring unfinished administrative work
+
+Use all 84 early and late shifts in the same 84-day calendar. Keep the original 3/1 or 2/2 staffing, listed, absent-free or paired disruptions and 0 or 15 minutes of added documentation per task. Each available worker has 90 administrative minutes. Preserve the original indivisible, ascending-ID, most-remaining-time assignment with lower worker number breaking ties. Original unmatched tasks expire.
+
+For new comparisons permit one same-day handoff of any unassigned early task to the late desk. Compare no handoff against processing all waiting early tasks before or after the original late list. Keep ID order within each list. Add 0, 10 or 20 receiving minutes to each accepted handoff. Test the full required time before assigning. No charge for an unsuccessful attempt. A failed transfer expires at the end of that day and there is no next-day carry. This assumes zero sending cost and no overlap between workers. A received assignment has no verified completion time.
+
+Retain every original task ID, assigned desk, worker, original minutes including documentation, transfer cost, original outcome and final gap. Count rescued early tasks, displaced and newly covered late tasks versus the no-transfer roster under the same absences and documentation. Count gaps by originating shift and uncovered minutes excluding transfer charges. Reconcile paid available time, assigned task minutes, handoff effort and unused minutes. Compare both the number and duration of gaps. Do not treat an owner as proof of task execution.
+
+## Validation
+
+Use a different allocation construction, an independent calendar replay and a task-level capacity check, edge cases, full control reconstruction and byte-exact regeneration. Preserve adverse changes. Provide worked figures, an exercise-only archive and separate answer key. Never merge area, admission and support counts into a shared outcome. Shared budget, observed demand, acceptance of late work, real costs and cross-service permissions remain unknown.

@@ -1,0 +1,44 @@
+rank	pmid	page	relation	notice_pmid	decision	rationale	record
+1	41075300	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41075300/
+2	41086139	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41086139/
+3	41086133	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41086133/
+4	41082312	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41082312/
+5	41082315	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41082315/
+6	41066160	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41066160/
+7	41065503	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41065503/
+8	41055050	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41055050/
+9	41051358	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41051358/
+10	41025637	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41025637/
+11	41020342	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41020342/
+12	41014033	original	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41014033/
+13	41004350	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/41004350/
+14	40985364	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40985364/
+15	40970872	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40970872/
+16	40990717	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40990717/
+17	40974607	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40974607/
+18	40970943	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40970943/
+19	40961412	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40961412/
+20	40952061	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40952061/
+21	40929302	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40929302/
+22	40911624	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40911624/
+23	40913779	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40913779/
+24	40625119	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40625119/
+25	40888915	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40888915/
+26	40838771	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40838771/
+27	40824000	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40824000/
+28	40831395	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40831395/
+29	40747838	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40747838/
+30	40677120	additional	Retraction in	41640236	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/40677120/
+31	42288698	additional	none returned	none	exclude	Alphabet images and sign recognition. No decision after detection in abstract.	https://pubmed.ncbi.nlm.nih.gov/42288698/
+32	41571746	additional	none returned	none	exclude	Emotion classification. No confirmation endpoint in abstract.	https://pubmed.ncbi.nlm.nih.gov/41571746/
+33	41915902	additional	none returned	none	retain methods	Vocal switch game distinguishes intentional and unintended inputs. See Figures 3 and 4.	https://pubmed.ncbi.nlm.nih.gov/41915902/
+34	40833802	additional	none returned	none	exclude	Transliteration into Braille. Different task.	https://pubmed.ncbi.nlm.nih.gov/40833802/
+35	36679717	additional	none returned	none	exclude	Radio-based alphabet classifier. Abstract reports recognition across domains.	https://pubmed.ncbi.nlm.nih.gov/36679717/
+36	34866955	additional	Erratum in	34916864	exclude	Corrected smartphone accessibility review. Secondary evidence.	https://pubmed.ncbi.nlm.nih.gov/34866955/
+37	32698482	additional	none returned	none	exclude	Contactless sign classification. Recognition accuracy alone.	https://pubmed.ncbi.nlm.nih.gov/32698482/
+38	33198083	additional	none returned	none	context	Hand gesture game. No post-selection response split in abstract.	https://pubmed.ncbi.nlm.nih.gov/33198083/
+39	35237390	additional	Retraction in	38125707	exclude retracted	Forward and reverse notice identifiers agree.	https://pubmed.ncbi.nlm.nih.gov/35237390/
+40	35776428	additional	none returned	none	exclude	Scoping review of smartphone support. Secondary evidence.	https://pubmed.ncbi.nlm.nih.gov/35776428/
+41	24796438	additional	none returned	none	context	Leisure and communication activities. No error denominator in abstract.	https://pubmed.ncbi.nlm.nih.gov/24796438/
+42	32100583	additional	none returned	none	context	Gaze feedback and choice accuracy. No independent approval rate in abstract.	https://pubmed.ncbi.nlm.nih.gov/32100583/
+43	30646915	additional	none returned	none	retain methods	Explicit selection, confirmation and return paths in simulated tasks. See Figure 3.	https://pubmed.ncbi.nlm.nih.gov/30646915/

@@ -1,0 +1,5 @@
+Reconstruction details
+
+Treat a row as a single indivisible upgrade. Its capital amount covers the entire row. The ID sum labels the chosen set, including zero for no upgrades. Apply each hours reduction only to its named area. For each selected area multiply lamp count by the per-lamp wattage difference and operating hours, then convert total watt-hours to kilowatt-hours by dividing by 1,000.
+
+Check total capital against the ceiling before ranking. Use total kilowatt-hours saved times 15 for the annual charge avoided in cents. Divide cents by 100 only when reporting dollars. Keep that gross amount separate from capital.

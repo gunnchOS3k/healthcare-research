@@ -1,0 +1,15 @@
+history_gap,repair,documented,accepted_matches,unverified_corrections,residual_fields,conditional_matches
+none,reason_only,5,3,2,2,3
+M01,reason_only,3,2,1,1,2
+M02,reason_only,5,3,2,2,3
+M03,reason_only,5,3,2,2,3
+M04,reason_only,4,3,1,1,3
+M05,reason_only,4,2,2,2,2
+M06,reason_only,4,2,2,2,2
+none,plus_rule,5,3,2,0,5
+M01,plus_rule,3,2,1,0,3
+M02,plus_rule,5,3,2,0,5
+M03,plus_rule,5,3,2,0,5
+M04,plus_rule,4,3,1,0,4
+M05,plus_rule,4,2,2,0,4
+M06,plus_rule,4,2,2,0,4

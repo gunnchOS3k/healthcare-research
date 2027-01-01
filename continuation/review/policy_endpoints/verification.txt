@@ -1,0 +1,51 @@
+Fri Jan  1 12:01:13 UTC 2027
+Python 3.14.7
+design.md: OK
+sources.md: OK
+../../inputs/handoff/control/projects_120.csv: OK
+../../comparison/protocol.md: OK
+../../comparison/GH-04/inputs/itineraries.csv: OK
+../../comparison/HP-01/inputs/reviews.csv: OK
+../../comparison/HP-04/inputs/demand.csv: OK
+../../comparison/results/GH-04.csv: OK
+../../comparison/results/HP-01.csv: OK
+../../comparison/results/HP-04.csv: OK
+../../comparison/results/payments.csv: OK
+../../labs/GH-04/comparison.csv: OK
+../../labs/HP-01/comparison.csv: OK
+../../labs/HP-04/comparison.csv: OK
+Calendar and subset checks 84
+Manual evidence map by setting and item (36, 576)
+Integer threshold searches by setting and settlement (108, 324)
+Fictional example in USD. No tariff or coverage interpretation.
+demand_pct 100
+denial_pct 20
+support_usd 0
+period_months 3
+floor_usd 60.00
+impossible_periods 0
+uncovered_at_45 1
+shortfall_at_45_usd 2400.00
+net_at_45_usd -2400.00
+min_support_at_45_usd 800.00
+visits 500
+paid 400
+cost_usd 20400.00
+period | paid | cost | residual | fee floor | balance at 45
+1-3 | 240 | 10800.00 | 10800.00 | 45.00 | 0.00
+4-6 | 160 | 9600.00 | 9600.00 | 60.00 | -2400.00
+test_bytes (test_endpoints.Endpoints.test_bytes) ... ok
+test_channel (test_endpoints.Endpoints.test_channel) ... ok
+test_fees (test_endpoints.Endpoints.test_fees) ... ok
+test_measure (test_endpoints.Endpoints.test_measure) ... ok
+test_nonpayment_and_idle (test_endpoints.Endpoints.test_nonpayment_and_idle) ... ok
+test_practice (test_endpoints.Endpoints.test_practice) ... ok
+test_prior_and_labs (test_endpoints.Endpoints.test_prior_and_labs) ... ok
+test_reject (test_endpoints.Endpoints.test_reject) ... ok
+test_rolling_week (test_endpoints.Endpoints.test_rolling_week) ... ok
+test_version (test_endpoints.Endpoints.test_version) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.041s
+
+OK

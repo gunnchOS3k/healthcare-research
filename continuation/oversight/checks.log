@@ -1,0 +1,12 @@
+test_fact (test_oversight.Oversight.test_fact) ... ok
+test_matrix (test_oversight.Oversight.test_matrix) ... ok
+test_provenance (test_oversight.Oversight.test_provenance) ... ok
+test_rebuild (test_oversight.Oversight.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK
+AI-04 9 72
+AI-05 9 108
+HG-05 8 96

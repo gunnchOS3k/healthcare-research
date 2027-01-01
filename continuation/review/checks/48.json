@@ -1,0 +1,96 @@
+{
+ "utc": "2026-12-27T19:50:42.176450+00:00",
+ "lookup": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=41135583,41476903,41477957,41492532,41528769,41570085,41726443,41780434,41797528,41915671,42074830,42131597",
+ "records": {
+  "41135583": {
+   "title": "Electronic Health Record Downtime Events of a Hospital: A Retrospective Analysis from Adverse Event Reports.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "41476903": {
+   "title": "Strategies to Evaluate New Models of Nursing Care to Meet Hospital Staffing and Patient Care Needs.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "41477957": {
+   "title": "A real-time dashboard for optimizing blood product utilization through a FHIR-based data integration pipeline.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "41492532": {
+   "title": "A hybrid approach for real-time hand tracking using fiducial markers and inertial sensors.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "41528769": {
+   "title": "A Systematized Review of Prioritization Methods Utilized in Community Health Needs Assessments Among Nonprofit Hospital Systems in the US.",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "links": []
+  },
+  "41570085": {
+   "title": "Development of an acuity scoring system to proactively address drug shortages and increase supply chain resiliency.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "41726443": {
+   "title": "Time-series Machine Learning Models to Support Emergency Department Operational Planning.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "41780434": {
+   "title": "Temporal influences on accessibility to healthcare, using the example of pediatricians in Bavaria, Germany.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "41797528": {
+   "title": "Deployment of Low-Latency Satellite Technology for Telemedicine: A Backhaul Solution for Improving Rural Health Care Connectivity in Developing Countries.",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "links": []
+  },
+  "41915671": {
+   "title": "Determining a Likely Mechanism of Missingness in Repeated Measures Sleep Data From Wearable Fitness Trackers: Longitudinal Analysis.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "links": []
+  },
+  "42074830": {
+   "title": "Practical Use of Wearable Activity Measurement Devices in Orthopaedic Surgery: A Qualitative Analysis of Multidisciplinary Expert Experience.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "42131597": {
+   "title": "Non-technical skills in acute care: an umbrella review of assessment, training, and implications for emergency department practice.",
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "links": []
+  }
+ }
+}

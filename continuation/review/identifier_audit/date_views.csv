@@ -1,0 +1,5 @@
+checked_utc,view,pmid,pmcid,volume_or_collection,article_date,pages,source,method,human
+2027-01-01,B05 line 72,41726443,PMC12919617,2025,2026-02,919-928,../../../projects/AI-01/B05.md,preserved historical line,open
+2027-01-01,PMC article display,41726443,PMC12919617,2025,2026-02-14,919-928,https://pmc.ncbi.nlm.nih.gov/articles/PMC12919617/,cached front matter and collection date. Indexed copy reported as crawled four months earlier. Refresh directly before relying on it.,open
+2027-01-01,PubMed XML,41726443,PMC12919617,2024,2025-05-22,919-928,https://pubmed.ncbi.nlm.nih.gov/41726443/,"primary ArticleIdList and article fields, see requests.csv",open
+2027-01-01,PMC summary,41726443,PMC12919617,2024,2025-05-22,919-928,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=12919617&retmode=json,epubdate and volume from response SHA-256 28b55931db22ed1cafd3f67a8eb9756009befb8ec47c37122c7f319f58b862ac,open

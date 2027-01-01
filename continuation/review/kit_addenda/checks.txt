@@ -1,0 +1,11 @@
+test_exact_rebuild (test_kits.Standalone.test_exact_rebuild) ... ok
+test_forecast_generation_and_draws (test_kits.Standalone.test_forecast_generation_and_draws) ... ok
+test_input_equivalence_and_inventory (test_kits.Standalone.test_input_equivalence_and_inventory) ... ok
+test_no_external_or_answer_links (test_kits.Standalone.test_no_external_or_answer_links) ... ok
+test_office_controls (test_kits.Standalone.test_office_controls) ... ok
+test_population_chronology_and_absence (test_kits.Standalone.test_population_chronology_and_absence) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.036s
+
+OK

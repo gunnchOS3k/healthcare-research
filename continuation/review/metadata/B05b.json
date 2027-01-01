@@ -1,0 +1,137 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:demand AND TITLE_ABS:forecasting",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Ademand+AND+TITLE_ABS%3Aforecasting&format=json&pageSize=6&resultType=core",
+ "total": 190,
+ "records": [
+  {
+   "pmid": "42871385",
+   "doi": "10.3389/fphar.2026.1937185",
+   "pmcid": "PMC13658556",
+   "title": "Comparative performance of multiple predictive models constructed for budesonide nebulized formulation requirements.",
+   "authorString": "Chen J, Yu X, Li T, Shen S, Guo R, He J, Wang Z, Chen J, Zeng W.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in pharmacology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42987178",
+   "doi": "10.1097/mlr.0000000000002393",
+   "pmcid": null,
+   "title": "Capturing Heterogeneous Patient Needs in Hospitals: A Machine Learning Approach to Predict Staffing Needs.",
+   "authorString": "Hutfluss R, Schiller E, Ebertsch K, Brandes T, Brunner JO, Steghöfer JP, Schiffels S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Medical care",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42602843",
+   "doi": "10.1136/bmjph-2025-004559",
+   "pmcid": "PMC13475132",
+   "title": "Forecasting tool of hospital demand during heat periods: a time-series regression study in Bern, Switzerland.",
+   "authorString": "Di Domenico L, Wohlfender MS, Hautz WE, Vicedo-Cabrera AM, Althaus C.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "PPR",
+      "id": "PPR1118995",
+      "type": "Preprint in",
+      "note": "CrossRef Pre-print loader",
+      "orderIn": 10002
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMJ public health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41857156",
+   "doi": "10.1038/s41598-026-44754-4",
+   "pmcid": "PMC13168517",
+   "title": "Feasibility of short-term hospital mask demand forecasting using a backpropagation neural network under data scarcity.",
+   "authorString": "Wang Y, Han Y, Wang S, Guan Z, Chang C.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Scientific reports",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42031953",
+   "doi": "10.1038/s41598-026-48590-4",
+   "pmcid": "PMC13109410",
+   "title": "A hybrid grey wolf optimized eXtreme gradient boosting-based machine learning model for hospital pharmaceutical demand forecasting.",
+   "authorString": "Samniang W, Shah SMT, Tun YM, Munawar A, K C S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Scientific reports",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43052514",
+   "doi": "10.1007/s11356-026-38406-3",
+   "pmcid": "PMC13830393",
+   "title": "Forecasting pneumonia hospitalizations under climate change scenarios in Southern Brazil using neural networks.",
+   "authorString": "Fernandes RC, Adamatti DF, Correia Filho WLF, da Silva Bonifácio A, da Silva Freitas L, Neves RG, Saes-Silva E, Melo MRP, Tavella RA, de Lima Brum R, Machado RA, Scursone GF, Brum AN, da Silva Júnior FMR.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Environmental science and pollution research international",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:48.257647+00:00"
+}

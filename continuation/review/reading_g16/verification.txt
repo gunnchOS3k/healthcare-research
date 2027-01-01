@@ -1,0 +1,43 @@
+Fri Jan  1 16:50:18 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+cohort.csv: OK
+../../community/protocol.md: OK
+../../community/referrals.csv: OK
+../../community/routing.csv: OK
+../../community/results/CP-04.csv: OK
+../../community/results/trace.csv: OK
+../../labs/CP-04/comparison.csv: OK
+../directory_referral/design.md: OK
+../directory_referral/results/comparison.csv: OK
+../directory_referral/results/dispatch.csv: OK
+practice_check.md: OK
+practice_time.txt: OK
+practice_counts.csv: OK
+README.md: OK
+sources.md: OK
+run_g16.py: OK
+test_reading_g16.py: OK
+inputs.sha256: OK
+practice_inputs.sha256: OK
+frozen.txt: OK
+results/cohort.csv: OK
+results/comparison.csv: OK
+results/controls.csv: OK
+results/example.csv: OK
+results/intervals.csv: OK
+results/practice.csv: OK
+results/stress.csv: OK
+test_cohort_rounding (test_reading_g16.G16Tests.test_cohort_rounding) ... ok
+test_exact_rebuild (test_reading_g16.G16Tests.test_exact_rebuild) ... ok
+test_independent_choices_all_lags_and_sizes (test_reading_g16.G16Tests.test_independent_choices_all_lags_and_sizes) ... ok
+test_information_barrier (test_reading_g16.G16Tests.test_information_barrier) ... ok
+test_matched_wins (test_reading_g16.G16Tests.test_matched_wins) ... ok
+test_practice_sums (test_reading_g16.G16Tests.test_practice_sums) ... ok
+test_primary_and_posting (test_reading_g16.G16Tests.test_primary_and_posting) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.808s
+
+OK

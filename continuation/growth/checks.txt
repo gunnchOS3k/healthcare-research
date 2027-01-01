@@ -1,0 +1,9 @@
+test_clinic (test_growth.Pilots.test_clinic) ... ok
+test_fresh (test_growth.Pilots.test_fresh) ... ok
+test_staff (test_growth.Pilots.test_staff) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.517s
+
+OK
+exit 0

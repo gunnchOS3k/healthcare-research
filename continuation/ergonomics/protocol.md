@@ -1,0 +1,13 @@
+# Shift and entry replays · 27 December 2026
+
+Separate fictional administrative scenarios. Prior miniature calculations known. Freeze before generating the pilot results. Exhaust the finite grids without fitting parameters or assuming real working conditions. No interpretation of injury, safety, clinical risk or actual cash savings.
+
+## HW-05
+
+One eight-hour shift in 32 fifteen-minute blocks. One operator handles a repetitive scheduling queue and a second handles a separate review queue. Breaks at blocks 9, 17, 18 and 26 interrupt both assignments. Compare no rotation with rotation after every 2, 4 or 8 productive blocks. Do not reset the rotation counter on breaks. Count a change in assigned operator between consecutive productive blocks as one handoff event even across a break. Each operator loses zero, two or five minutes at each handoff. Assume one task per minute in either queue and no processing on breaks. Arrivals precede work. Carry excess workload only within each queue to the next block. No unplanned overtime. Compare the longest consecutive repetitive assignment interval, excluding handoff and break times but counting the entire available window even if demand is low. Also report completed repetitive work in minutes, left-over tasks and total handoff labor in person-minutes. No physiological measurement.
+
+## EX-03
+
+Generate 2,400 scripted scheduling entries in twelve months. Baseline manual time and hands-free time vary by entry. Adoption ceiling 0, 50 or 100 percent determined by each entry's fixed 1–100 draw. At simulated outages use manual entry regardless of draw, with no added cost. Every successful hands-free entry requires the same verification time. An injected mismatch is always corrected before saving. Apply correction times of 20, 60 or 180 seconds each. Use one-time 4-hour paid training for any adoption and licensing of $0 or $300 annually if adopted. Compare no paid conversion and 50% of positive time savings at $36/hour. Charge negative time at full hourly rate as additional work. This is a budget stress calculation and does not measure salary reductions. A mismatch adds a separate repair after verification. No live audio, accounts, patients or contacts.
+
+Report annual net staff minutes after training, fee and budget balance, and correction seconds per mismatch at which net time saving reaches zero. If zero errors report undefined threshold with a separate flag. Do not confuse a time threshold with fee recovery. Report interruption and correction events separately. This captures automatic fallback and a single repair path without establishing usability, privacy compliance or an overall economic evaluation.

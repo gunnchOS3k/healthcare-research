@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>Before the vote · Four evidence checks</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:#18353b;font:16px/1.5 system-ui,sans-serif}main{max-width:1080px;padding:clamp(14px,3.4vw,40px);margin:auto}
+header,nav,.row,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}header{border-top:4px solid #184848;border-bottom:1px solid #afc1bb;padding:14px 0}
+header,.tag,.eyebrow{font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase}.eyebrow{color:#a8441c}.tag{color:#09645b}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.12;margin:11px 0}h1{font-size:clamp(39px,6vw,65px);margin-top:24px}h2{font-size:clamp(30px,4.6vw,42px);max-width:31ch}h3{font-size:25px}p{max-width:74ch;margin:8px 0 15px}
+a{color:#09645b;text-underline-offset:4px}button,input{font:inherit;padding:11px 14px;border:1px solid #aac2b7;border-radius:5px;min-height:44px;background:#fff;color:inherit;min-width:0}
+button{cursor:pointer;font-weight:630}button:hover{border-color:#064c43}button[aria-pressed=true],.solid{background:#164c49;color:#fff}button:disabled{opacity:.55;cursor:default}:focus-visible{outline:3px solid #bd591b;outline-offset:3px}
+nav{margin:21px 0 26px}nav button{flex:1 1 154px;text-align:left;font-size:15px}
+section{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:start;margin:22px 0}
+aside,form{padding:clamp(16px,2.5vw,28px);background:white;border-radius:10px;border:1px solid #c8d5cf;min-width:0}
+aside{background:#e6efea;border-color:#bfd2cc}
+dl{margin:14px 0}dt{color:#385253;border-top:1px solid #c3d3ce;padding-top:10px;font-size:14px}dd{font-size:21px;font-family:Georgia,serif;margin:4px 0 11px}
+#context,.small{font-size:14px;color:#395252}.answer{display:grid;font-weight:620;gap:5px;margin:14px 0}.answer input{width:100%;font-size:17px;font-weight:450}
+fieldset{margin:22px 0 14px;border:0;padding:0;min-width:0}legend{font-weight:680;margin-bottom:8px}
+.option{display:flex;gap:12px;padding:9px 0;align-items:flex-start;cursor:pointer}.option input{min-height:0;width:18px;height:18px;flex:none;margin:3px 0;accent-color:#164c49}
+#feedback{padding:14px 20px;background:white;border-left:4px solid #15635b;margin:15px 0}
+#feedback div{margin:9px 0}#feedback p:last-child{margin-bottom:0}.miss{color:#8a351c;font-weight:620}.hit{color:#005b48;font-weight:620}#defend{border-block:1px solid #b9c8bf;padding:15px 0;margin:20px 0}
+footer{justify-content:flex-start;gap:18px;padding:15px 0;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:745px){section{grid-template-columns:1fr}nav button{flex-basis:42%;padding:10px;font-size:14px}}
+@media print{nav,button,footer{display:none}section{display:block}form,aside,#feedback{break-inside:avoid}body{background:white;font-size:11pt}}
+</style></head>
+<body><main>
+<header><span>Administrative fellowship &nbsp; / &nbsp; Rehearsal</span><span>Private · Offline</span></header>
+<h1>Before the vote</h1>
+<p>Check two numbers and choose a response. Give your reasoning aloud before checking the decision. Switching cases keeps your answers until you close or refresh the page.</p>
+<nav id="tabs" aria-label="Case selection"></nav>
+<div class="eyebrow" id="kind"></div><h2 id="title"></h2><p id="prompt"></p>
+<section>
+<aside><div class="tag">Case file</div><dl id="facts"></dl><p id="context"></p></aside>
+<form id="entry" novalidate>
+<div class="tag">Your check</div>
+<label class="answer"><span id="q0"></span><input id="a0" inputmode="decimal" autocomplete="off" maxlength="18"></label>
+<label class="answer"><span id="q1"></span><input id="a1" inputmode="decimal" autocomplete="off" maxlength="18"></label>
+<p class="small">Enter numbers only. Use a decimal point when needed.</p>
+<fieldset><legend>How would you respond?</legend><div id="options"></div></fieldset>
+<div class="row"><button type="submit" class="solid">Check my reasoning</button><button type="button" id="reset">Clear this case</button></div>
+</form></section>
+<div role="status" aria-live="polite"><div id="feedback" hidden></div></div>
+<div id="defend"><div class="tag">Defend your decision</div><h3 id="question"></h3></div>
+<div class="row"><a id="evidence">Open the evidence after your attempt</a><button id="next">Next case</button></div>
+<footer><a href="First-attempt.zip" download>Blank packet ↓</a><a href="README.md">Instructor guide</a></footer>
+<p class="small">Use only the supplied examples. Inputs stay in this page and are never submitted or used for certification.</p>
+</main><script>
+const cases=/*CASES*/,$=id=>document.getElementById(id)
+const make=(p,k,t,cls='')=>{let n=document.createElement(k);n.textContent=t;n.className=cls;p.append(n);return n}
+let current=-1
+const clear=()=>({a:['',''],choice:'',checked:false})
+const notes=cases.map(clear)
+function save(){
+ if(current<0)return
+ let n=notes[current];n.a=[$('a0').value,$('a1').value];n.choice=document.querySelector('input[name=reply]:checked')?.value||''
+}
+function check(){
+ save()
+ let n=notes[current],c=cases[current],box=$('feedback')
+ box.hidden=false;box.replaceChildren()
+ if(n.a.some(x=>!/^[-+]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(x.trim())||!Number.isFinite(Number(x)))||n.choice===''){
+  make(box,'p','Enter both numbers and select a response before checking. Use a decimal point and omit units.','miss')
+  return
+ }
+ n.checked=true
+ make(box,'h3','Review your reasoning')
+ for(let i=0;i<2;i++){
+  let [q,a,places,why]=c.questions[i],good=Math.abs(+n.a[i]-a)<1e-8
+  let v=make(box,'div','');make(v,'span',(good?'Matched':'Revisit')+' · '+a.toFixed(places)+'  ',good?'hit':'miss')
+  v.append(why)
+ }
+ let ok=+n.choice===c.choice
+ make(box,'p',(ok?'Supported choice':'Reconsider')+' · '+c.choices[c.choice],ok?'hit':'miss')
+ make(box,'p',c.reason)
+}
+function show(i,keep=true){
+ if(keep)save()
+ current=i;let c=cases[i],n=notes[i]
+ for(let [j,b] of [...$('tabs').children].entries())b.setAttribute('aria-pressed',i===j)
+ for(let f of ['title','kind','prompt','context'])$(f).textContent=c[f]
+ $('facts').replaceChildren()
+ for(let [k,v] of c.facts){make($('facts'),'dt',k);make($('facts'),'dd',v)}
+ $('options').replaceChildren()
+ for(let k=0;k<2;k++){$('q'+k).textContent=c.questions[k][0];$('a'+k).value=n.a[k]}
+ c.choices.forEach((s,j)=>{let l=make($('options'),'label','','option'),radio=make(l,'input','');radio.type='radio';radio.name='reply';radio.value=String(j);radio.checked=String(j)===n.choice;make(l,'span',s)})
+ $('question').textContent=c.extension;$('evidence').href='../../review/'+c.source
+ $('feedback').replaceChildren();$('feedback').hidden=true
+ $('next').textContent=i===cases.length-1?'Return to first case':'Next case'
+ if(n.checked)check()
+}
+$('entry').onsubmit=e=>{e.preventDefault();check()}
+$('entry').oninput=()=>{notes[current].checked=false;$('feedback').hidden=true;save()}
+$('reset').onclick=()=>{notes[current]=clear();show(current,false);$('a0').focus()}
+$('next').onclick=()=>{show((current+1)%cases.length);$('tabs').children[current].focus()}
+cases.forEach((x,i)=>{let b=make($('tabs'),'button',x.id+' · '+x.area);b.onclick=()=>show(i)})
+show(0)
+</script></body></html>

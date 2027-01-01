@@ -1,0 +1,21 @@
+local_minutes,scope,min_width,feasible_widths,choice,worst_bytes
+0,all,1,1,1,498
+0,all,2,,none,
+0,minute_boundaries,1,4 2 1,4,130
+0,minute_boundaries,2,4 2,4,130
+1,all,1,1,1,498
+1,all,2,,none,
+1,minute_boundaries,1,4 2 1,4,130
+1,minute_boundaries,2,4 2,4,130
+2,all,1,1,1,498
+2,all,2,,none,
+2,minute_boundaries,1,4 2 1,4,130
+2,minute_boundaries,2,4 2,4,130
+3,all,1,1,1,498
+3,all,2,,none,
+3,minute_boundaries,1,4 2 1,4,130
+3,minute_boundaries,2,4 2,4,130
+4,all,1,16 8 4 2 1,16,73
+4,all,2,16 8 4 2,16,73
+4,minute_boundaries,1,16 4 8 2 1,16,73
+4,minute_boundaries,2,16 4 8 2,16,73

@@ -1,0 +1,25 @@
+Fri Jan  1 17:07:08 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+bench.csv: OK
+sensitivity.csv: OK
+../../../projects/WR-01/generate.py: OK
+../../../projects/WR-01/traces.csv: OK
+../../../projects/WR-01/rotations.csv: OK
+../../../projects/WR-01/masks.csv: OK
+../../../projects/WR-01/results/features.csv: OK
+../../../projects/WR-01/results/comparisons.csv: OK
+../../../projects/WR-01/results/stability.csv: OK
+test_cartesian_reconstruction (test_replay.Study.test_cartesian_reconstruction) ... ok
+test_chart_points (test_replay.Study.test_chart_points) ... ok
+test_matched_counts_and_threshold (test_replay.Study.test_matched_counts_and_threshold) ... ok
+test_printed_bench_and_envelopes (test_replay.Study.test_printed_bench_and_envelopes) ... ok
+test_rebuild (test_replay.Study.test_rebuild) ... ok
+test_reference_integrals_and_historical (test_replay.Study.test_reference_integrals_and_historical) ... ok
+test_worked_point_and_fixed_cases (test_replay.Study.test_worked_point_and_fixed_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.669s
+
+OK

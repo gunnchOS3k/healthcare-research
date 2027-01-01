@@ -1,0 +1,1 @@
+An extra B offsets missing C in a row count. Ask the coordinator to compare appointment lists even on days with expected totals. Keep unresolved mixed statuses visible. Avoid understating service for people returning twice.

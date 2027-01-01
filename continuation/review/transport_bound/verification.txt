@@ -1,0 +1,31 @@
+Fri Jan  1 10:26:40 UTC 2027
+Python 3.14.7
+design.md: OK
+../../extensions/people/itinerary.csv: OK
+../../extensions/people/protocol.md: OK
+../../extensions/people/README.md: OK
+../../extensions/people/results/areas.csv: OK
+../../extensions/people/results/PH-01.csv: OK
+../../labs/PH-01/comparison.csv: OK
+../../../projects/PH-01/households.csv: OK
+../community/README.md: OK
+../dossiers/D02.md: OK
+../dossiers/G09.md: OK
+Reproduced four area rows and 24 prior timing settings including linked practice rows
+Reproduced settings.csv 258 rows
+Reproduced windows.csv 640 rows
+Reproduced minimum_wait.csv 32 rows
+Verified minute sets, minimum wait thresholds and scenario summaries 640 32 258
+test_all_uncertainty_corners_and_nearby_minutes (test_timing.TimingTests.test_all_uncertainty_corners_and_nearby_minutes) ... ok
+test_earliest_tie (test_timing.TimingTests.test_earliest_tie) ... ok
+test_empty_cases_and_outages (test_timing.TimingTests.test_empty_cases_and_outages) ... ok
+test_monotone_constraints (test_timing.TimingTests.test_monotone_constraints) ... ok
+test_regeneration (test_timing.TimingTests.test_regeneration) ... ok
+test_reject_invalid (test_timing.TimingTests.test_reject_invalid) ... ok
+test_separate_enumeration (test_timing.TimingTests.test_separate_enumeration) ... ok
+test_wait_and_drift_edges (test_timing.TimingTests.test_wait_and_drift_edges) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.155s
+
+OK

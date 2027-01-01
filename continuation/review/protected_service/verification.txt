@@ -1,0 +1,36 @@
+Fri Jan  1 12:34:37 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+challenge.md: OK
+../../inputs/handoff/control/papers_50.csv: OK
+../../planning/HF-05/inputs/districts.csv: OK
+../../planning/results/HF-05.csv: OK
+../../planning/results/allocations.csv: OK
+../../planning/results/frontier.csv: OK
+../../researchoffice/RA-03/inputs/quarter.csv: OK
+../../researchoffice/results/RA-03.csv: OK
+../../researchoffice/results/calendar.csv: OK
+../../labs/HF-05/comparison.csv: OK
+../../labs/RA-03/comparison.csv: OK
+../allocation/design.md: OK
+../allocation/results/HF-05.csv: OK
+../office_limits/design.md: OK
+../office_limits/results/RA-03.csv: OK
+../office_limits/results/weeks.csv: OK
+Exact targets, feasible, efficient, unique supporting weight, decisions, feasible decisions, weekly rows
+(24960, 6440, 863, 616, 1152, 288, 3744)
+test_all (test_service.Service.test_all) ... ok
+test_capacity_proof (test_service.Service.test_capacity_proof) ... ok
+test_direct_enumeration (test_service.Service.test_direct_enumeration) ... ok
+test_failures (test_service.Service.test_failures) ... ok
+test_original (test_service.Service.test_original) ... ok
+test_pack (test_service.Service.test_pack) ... ok
+test_regenerate (test_service.Service.test_regenerate) ... ok
+test_schedule_order (test_service.Service.test_schedule_order) ... ok
+test_support (test_service.Service.test_support) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.338s
+
+OK

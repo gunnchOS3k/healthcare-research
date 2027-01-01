@@ -1,0 +1,3 @@
+# Separate Table 4 arithmetic check
+
+This local addition followed the synthetic exercise, after the printed practice and total rows appeared inconsistent. Before calculating, retain only counts of referrals and closed records from [Ramelson et al., Table 4](https://doi.org/10.1093/jamia/ocy004) in the order of practices 1–6, followed by the total. Re-sum practice counts under a disjoint, identical-unit assumption. Contrast their weighted closure percentage with the reported aggregate counts. Compare no other endpoints quantitatively. If the counted units differ, leave the discrepancy unresolved. No correction or inference of attendance.

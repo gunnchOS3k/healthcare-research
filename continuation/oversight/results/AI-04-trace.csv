@@ -1,0 +1,73 @@
+setting,brief,errors,expected,faulty,number_errors,scope_errors,decision_errors,caught,missed
+all numbers,D01,late rule,monitor,1,1,0,1,1,0
+all numbers,D02,,review,0,0,0,0,0,0
+all numbers,D03,scope,monitor,1,0,1,0,0,1
+all numbers,D04,scheduled,monitor,1,1,0,0,1,0
+all numbers,D05,,monitor,0,0,0,0,0,0
+all numbers,D06,rule,review,1,0,0,1,0,1
+all numbers,D07,scope,review,1,0,1,0,0,1
+all numbers,D08,late rule,review,1,1,0,1,1,0
+all numbers,D09,scope,monitor,1,0,1,0,0,1
+all numbers,D10,,review,0,0,0,0,0,0
+all numbers,D11,rule,monitor,1,0,0,1,0,1
+all numbers,D12,,monitor,0,0,0,0,0,0
+all plus scope,D01,late rule,monitor,1,1,0,1,1,0
+all plus scope,D02,,review,0,0,0,0,0,0
+all plus scope,D03,scope,monitor,1,0,1,0,1,0
+all plus scope,D04,scheduled,monitor,1,1,0,0,1,0
+all plus scope,D05,,monitor,0,0,0,0,0,0
+all plus scope,D06,rule,review,1,0,0,1,0,1
+all plus scope,D07,scope,review,1,0,1,0,1,0
+all plus scope,D08,late rule,review,1,1,0,1,1,0
+all plus scope,D09,scope,monitor,1,0,1,0,1,0
+all plus scope,D10,,review,0,0,0,0,0,0
+all plus scope,D11,rule,monitor,1,0,0,1,0,1
+all plus scope,D12,,monitor,0,0,0,0,0,0
+all full,D01,late rule,monitor,1,1,0,1,1,0
+all full,D02,,review,0,0,0,0,0,0
+all full,D03,scope,monitor,1,0,1,0,1,0
+all full,D04,scheduled,monitor,1,1,0,0,1,0
+all full,D05,,monitor,0,0,0,0,0,0
+all full,D06,rule,review,1,0,0,1,1,0
+all full,D07,scope,review,1,0,1,0,1,0
+all full,D08,late rule,review,1,1,0,1,1,0
+all full,D09,scope,monitor,1,0,1,0,1,0
+all full,D10,,review,0,0,0,0,0,0
+all full,D11,rule,monitor,1,0,0,1,1,0
+all full,D12,,monitor,0,0,0,0,0,0
+East numbers,D01,late rule,monitor,1,1,0,1,1,0
+East numbers,D03,scope,monitor,1,0,1,0,0,1
+East numbers,D05,,monitor,0,0,0,0,0,0
+East numbers,D07,scope,review,1,0,1,0,0,1
+East numbers,D09,scope,monitor,1,0,1,0,0,1
+East numbers,D11,rule,monitor,1,0,0,1,0,1
+East plus scope,D01,late rule,monitor,1,1,0,1,1,0
+East plus scope,D03,scope,monitor,1,0,1,0,1,0
+East plus scope,D05,,monitor,0,0,0,0,0,0
+East plus scope,D07,scope,review,1,0,1,0,1,0
+East plus scope,D09,scope,monitor,1,0,1,0,1,0
+East plus scope,D11,rule,monitor,1,0,0,1,0,1
+East full,D01,late rule,monitor,1,1,0,1,1,0
+East full,D03,scope,monitor,1,0,1,0,1,0
+East full,D05,,monitor,0,0,0,0,0,0
+East full,D07,scope,review,1,0,1,0,1,0
+East full,D09,scope,monitor,1,0,1,0,1,0
+East full,D11,rule,monitor,1,0,0,1,1,0
+West numbers,D02,,review,0,0,0,0,0,0
+West numbers,D04,scheduled,monitor,1,1,0,0,1,0
+West numbers,D06,rule,review,1,0,0,1,0,1
+West numbers,D08,late rule,review,1,1,0,1,1,0
+West numbers,D10,,review,0,0,0,0,0,0
+West numbers,D12,,monitor,0,0,0,0,0,0
+West plus scope,D02,,review,0,0,0,0,0,0
+West plus scope,D04,scheduled,monitor,1,1,0,0,1,0
+West plus scope,D06,rule,review,1,0,0,1,0,1
+West plus scope,D08,late rule,review,1,1,0,1,1,0
+West plus scope,D10,,review,0,0,0,0,0,0
+West plus scope,D12,,monitor,0,0,0,0,0,0
+West full,D02,,review,0,0,0,0,0,0
+West full,D04,scheduled,monitor,1,1,0,0,1,0
+West full,D06,rule,review,1,0,0,1,1,0
+West full,D08,late rule,review,1,1,0,1,1,0
+West full,D10,,review,0,0,0,0,0,0
+West full,D12,,monitor,0,0,0,0,0,0

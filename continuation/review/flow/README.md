@@ -1,0 +1,9 @@
+# A02 • Does the unit of averaging change the purchase decision?
+
+This is a post hoc precision check of synthetic output, with its own [analysis plan](design.md). It does not replace the original estimates. Run `python3 -B -m unittest -v` here. The [paired days](../../operations/HA-01/daily.csv) provide six-decimal outputs. See [all 12 cells](weighted.csv) and the [STRESS review](../../benchmark/STRESS.md).
+
+In the primary setting, equal weighting of each day gives a bay-minus-desk difference of −11.04 minutes. Dividing estimated total minutes by 35,756 visits gives −12.31 minutes. At 80% duration the corresponding differences are +0.076 and −0.226 minute. This change of sign does not establish a preferred option. The wider visit-based screen spans −0.768 to +0.316 minute. Both summaries put this case within the ±3 minute teaching band.
+
+The 12 classifications agree between the original day summary and the visit-weighted simultaneous screen. Five favor the bay on mean wait, four favor intake, two lie within the band and one is unresolved. In the unresolved high-demand mixed case at 80% duration the visit-weighted mean is −2.95, with limits −4.19 and −1.72. That interval excludes zero but crosses the decision threshold. The administrators would still need a defensible real-world threshold and costs. Class counts are a property of this grid. The scenarios share random inputs.
+
+Each setting reuses paired demand. Days, not individual waiting times, supply simulation precision. The table includes linearization and jackknife Monte Carlo standard errors. The larger sets the displayed simultaneous normal bounds. Rounding the input means contributes at most about one millionth of a minute to the difference. The long-wait column uses the strict 60-minute rule. The overrun column measures daily elapsed time, not billed labor. No human or external validation. Do not convert the point estimates into staff-hour savings.

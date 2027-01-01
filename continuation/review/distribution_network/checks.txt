@@ -1,0 +1,12 @@
+test_all_reservations_from_committed_history (test_distribution_network.NetworkTests.test_all_reservations_from_committed_history) ... ok
+test_allocations_by_explicit_five_state_enumeration (test_distribution_network.NetworkTests.test_allocations_by_explicit_five_state_enumeration) ... ok
+test_byte_regeneration (test_distribution_network.NetworkTests.test_byte_regeneration) ... ok
+test_each_order_using_token_timelines (test_distribution_network.NetworkTests.test_each_order_using_token_timelines) ... ok
+test_earlier_pilots (test_distribution_network.NetworkTests.test_earlier_pilots) ... ok
+test_equal_finish_and_exact_message_deadline (test_distribution_network.NetworkTests.test_equal_finish_and_exact_message_deadline) ... ok
+test_maps (test_distribution_network.NetworkTests.test_maps) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.261s
+
+OK

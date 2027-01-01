@@ -1,0 +1,481 @@
+checks,unknown,id,gaps,missing,admitted,mismatch,documented,unverified
+empty,none,CA-public,action frame boundary,1,0,0,0,0
+empty,none,test-a,year,0,1,1,0,0
+empty,none,test-b,action,0,1,1,0,0
+empty,none,test-c,frame,0,1,1,0,0
+empty,none,test-d,,0,1,0,1,0
+empty,none,test-e,,1,0,0,0,0
+empty,year,CA-public,action frame boundary,1,0,0,0,0
+empty,year,test-a,year,0,1,1,0,1
+empty,year,test-b,action,0,1,1,0,1
+empty,year,test-c,frame,0,1,1,0,1
+empty,year,test-d,,0,1,0,0,1
+empty,year,test-e,,1,0,0,0,0
+empty,action,CA-public,action frame boundary,1,0,0,0,0
+empty,action,test-a,year,0,1,1,0,1
+empty,action,test-b,action,0,1,1,0,1
+empty,action,test-c,frame,0,1,1,0,1
+empty,action,test-d,,0,1,0,0,1
+empty,action,test-e,,1,0,0,0,0
+empty,frame,CA-public,action frame boundary,1,0,0,0,0
+empty,frame,test-a,year,0,1,1,0,1
+empty,frame,test-b,action,0,1,1,0,1
+empty,frame,test-c,frame,0,1,1,0,1
+empty,frame,test-d,,0,1,0,0,1
+empty,frame,test-e,,1,0,0,0,0
+empty,boundary,CA-public,action frame boundary,1,0,0,0,0
+empty,boundary,test-a,year,0,1,1,0,1
+empty,boundary,test-b,action,0,1,1,0,1
+empty,boundary,test-c,frame,0,1,1,0,1
+empty,boundary,test-d,,0,1,0,0,1
+empty,boundary,test-e,,1,0,0,0,0
+boundary,none,CA-public,action frame boundary,1,0,0,0,0
+boundary,none,test-a,year,0,1,1,0,0
+boundary,none,test-b,action,0,1,1,0,0
+boundary,none,test-c,frame,0,1,1,0,0
+boundary,none,test-d,,0,1,0,1,0
+boundary,none,test-e,,1,0,0,0,0
+boundary,year,CA-public,action frame boundary,1,0,0,0,0
+boundary,year,test-a,year,0,1,1,0,1
+boundary,year,test-b,action,0,1,1,0,1
+boundary,year,test-c,frame,0,1,1,0,1
+boundary,year,test-d,,0,1,0,0,1
+boundary,year,test-e,,1,0,0,0,0
+boundary,action,CA-public,action frame boundary,1,0,0,0,0
+boundary,action,test-a,year,0,1,1,0,1
+boundary,action,test-b,action,0,1,1,0,1
+boundary,action,test-c,frame,0,1,1,0,1
+boundary,action,test-d,,0,1,0,0,1
+boundary,action,test-e,,1,0,0,0,0
+boundary,frame,CA-public,action frame boundary,1,0,0,0,0
+boundary,frame,test-a,year,0,1,1,0,1
+boundary,frame,test-b,action,0,1,1,0,1
+boundary,frame,test-c,frame,0,1,1,0,1
+boundary,frame,test-d,,0,1,0,0,1
+boundary,frame,test-e,,1,0,0,0,0
+boundary,boundary,CA-public,action frame boundary,1,0,0,0,0
+boundary,boundary,test-a,year,0,0,0,0,0
+boundary,boundary,test-b,action,0,0,0,0,0
+boundary,boundary,test-c,frame,0,0,0,0,0
+boundary,boundary,test-d,,0,0,0,0,0
+boundary,boundary,test-e,,1,0,0,0,0
+frame,none,CA-public,action frame boundary,1,0,0,0,0
+frame,none,test-a,year,0,1,1,0,0
+frame,none,test-b,action,0,1,1,0,0
+frame,none,test-c,frame,0,0,0,0,0
+frame,none,test-d,,0,1,0,1,0
+frame,none,test-e,,1,0,0,0,0
+frame,year,CA-public,action frame boundary,1,0,0,0,0
+frame,year,test-a,year,0,1,1,0,1
+frame,year,test-b,action,0,1,1,0,1
+frame,year,test-c,frame,0,0,0,0,0
+frame,year,test-d,,0,1,0,0,1
+frame,year,test-e,,1,0,0,0,0
+frame,action,CA-public,action frame boundary,1,0,0,0,0
+frame,action,test-a,year,0,1,1,0,1
+frame,action,test-b,action,0,1,1,0,1
+frame,action,test-c,frame,0,0,0,0,0
+frame,action,test-d,,0,1,0,0,1
+frame,action,test-e,,1,0,0,0,0
+frame,frame,CA-public,action frame boundary,1,0,0,0,0
+frame,frame,test-a,year,0,0,0,0,0
+frame,frame,test-b,action,0,0,0,0,0
+frame,frame,test-c,frame,0,0,0,0,0
+frame,frame,test-d,,0,0,0,0,0
+frame,frame,test-e,,1,0,0,0,0
+frame,boundary,CA-public,action frame boundary,1,0,0,0,0
+frame,boundary,test-a,year,0,1,1,0,1
+frame,boundary,test-b,action,0,1,1,0,1
+frame,boundary,test-c,frame,0,0,0,0,0
+frame,boundary,test-d,,0,1,0,0,1
+frame,boundary,test-e,,1,0,0,0,0
+frame+boundary,none,CA-public,action frame boundary,1,0,0,0,0
+frame+boundary,none,test-a,year,0,1,1,0,0
+frame+boundary,none,test-b,action,0,1,1,0,0
+frame+boundary,none,test-c,frame,0,0,0,0,0
+frame+boundary,none,test-d,,0,1,0,1,0
+frame+boundary,none,test-e,,1,0,0,0,0
+frame+boundary,year,CA-public,action frame boundary,1,0,0,0,0
+frame+boundary,year,test-a,year,0,1,1,0,1
+frame+boundary,year,test-b,action,0,1,1,0,1
+frame+boundary,year,test-c,frame,0,0,0,0,0
+frame+boundary,year,test-d,,0,1,0,0,1
+frame+boundary,year,test-e,,1,0,0,0,0
+frame+boundary,action,CA-public,action frame boundary,1,0,0,0,0
+frame+boundary,action,test-a,year,0,1,1,0,1
+frame+boundary,action,test-b,action,0,1,1,0,1
+frame+boundary,action,test-c,frame,0,0,0,0,0
+frame+boundary,action,test-d,,0,1,0,0,1
+frame+boundary,action,test-e,,1,0,0,0,0
+frame+boundary,frame,CA-public,action frame boundary,1,0,0,0,0
+frame+boundary,frame,test-a,year,0,0,0,0,0
+frame+boundary,frame,test-b,action,0,0,0,0,0
+frame+boundary,frame,test-c,frame,0,0,0,0,0
+frame+boundary,frame,test-d,,0,0,0,0,0
+frame+boundary,frame,test-e,,1,0,0,0,0
+frame+boundary,boundary,CA-public,action frame boundary,1,0,0,0,0
+frame+boundary,boundary,test-a,year,0,0,0,0,0
+frame+boundary,boundary,test-b,action,0,0,0,0,0
+frame+boundary,boundary,test-c,frame,0,0,0,0,0
+frame+boundary,boundary,test-d,,0,0,0,0,0
+frame+boundary,boundary,test-e,,1,0,0,0,0
+action,none,CA-public,action frame boundary,1,0,0,0,0
+action,none,test-a,year,0,1,1,0,0
+action,none,test-b,action,0,0,0,0,0
+action,none,test-c,frame,0,1,1,0,0
+action,none,test-d,,0,1,0,1,0
+action,none,test-e,,1,0,0,0,0
+action,year,CA-public,action frame boundary,1,0,0,0,0
+action,year,test-a,year,0,1,1,0,1
+action,year,test-b,action,0,0,0,0,0
+action,year,test-c,frame,0,1,1,0,1
+action,year,test-d,,0,1,0,0,1
+action,year,test-e,,1,0,0,0,0
+action,action,CA-public,action frame boundary,1,0,0,0,0
+action,action,test-a,year,0,0,0,0,0
+action,action,test-b,action,0,0,0,0,0
+action,action,test-c,frame,0,0,0,0,0
+action,action,test-d,,0,0,0,0,0
+action,action,test-e,,1,0,0,0,0
+action,frame,CA-public,action frame boundary,1,0,0,0,0
+action,frame,test-a,year,0,1,1,0,1
+action,frame,test-b,action,0,0,0,0,0
+action,frame,test-c,frame,0,1,1,0,1
+action,frame,test-d,,0,1,0,0,1
+action,frame,test-e,,1,0,0,0,0
+action,boundary,CA-public,action frame boundary,1,0,0,0,0
+action,boundary,test-a,year,0,1,1,0,1
+action,boundary,test-b,action,0,0,0,0,0
+action,boundary,test-c,frame,0,1,1,0,1
+action,boundary,test-d,,0,1,0,0,1
+action,boundary,test-e,,1,0,0,0,0
+action+boundary,none,CA-public,action frame boundary,1,0,0,0,0
+action+boundary,none,test-a,year,0,1,1,0,0
+action+boundary,none,test-b,action,0,0,0,0,0
+action+boundary,none,test-c,frame,0,1,1,0,0
+action+boundary,none,test-d,,0,1,0,1,0
+action+boundary,none,test-e,,1,0,0,0,0
+action+boundary,year,CA-public,action frame boundary,1,0,0,0,0
+action+boundary,year,test-a,year,0,1,1,0,1
+action+boundary,year,test-b,action,0,0,0,0,0
+action+boundary,year,test-c,frame,0,1,1,0,1
+action+boundary,year,test-d,,0,1,0,0,1
+action+boundary,year,test-e,,1,0,0,0,0
+action+boundary,action,CA-public,action frame boundary,1,0,0,0,0
+action+boundary,action,test-a,year,0,0,0,0,0
+action+boundary,action,test-b,action,0,0,0,0,0
+action+boundary,action,test-c,frame,0,0,0,0,0
+action+boundary,action,test-d,,0,0,0,0,0
+action+boundary,action,test-e,,1,0,0,0,0
+action+boundary,frame,CA-public,action frame boundary,1,0,0,0,0
+action+boundary,frame,test-a,year,0,1,1,0,1
+action+boundary,frame,test-b,action,0,0,0,0,0
+action+boundary,frame,test-c,frame,0,1,1,0,1
+action+boundary,frame,test-d,,0,1,0,0,1
+action+boundary,frame,test-e,,1,0,0,0,0
+action+boundary,boundary,CA-public,action frame boundary,1,0,0,0,0
+action+boundary,boundary,test-a,year,0,0,0,0,0
+action+boundary,boundary,test-b,action,0,0,0,0,0
+action+boundary,boundary,test-c,frame,0,0,0,0,0
+action+boundary,boundary,test-d,,0,0,0,0,0
+action+boundary,boundary,test-e,,1,0,0,0,0
+action+frame,none,CA-public,action frame boundary,1,0,0,0,0
+action+frame,none,test-a,year,0,1,1,0,0
+action+frame,none,test-b,action,0,0,0,0,0
+action+frame,none,test-c,frame,0,0,0,0,0
+action+frame,none,test-d,,0,1,0,1,0
+action+frame,none,test-e,,1,0,0,0,0
+action+frame,year,CA-public,action frame boundary,1,0,0,0,0
+action+frame,year,test-a,year,0,1,1,0,1
+action+frame,year,test-b,action,0,0,0,0,0
+action+frame,year,test-c,frame,0,0,0,0,0
+action+frame,year,test-d,,0,1,0,0,1
+action+frame,year,test-e,,1,0,0,0,0
+action+frame,action,CA-public,action frame boundary,1,0,0,0,0
+action+frame,action,test-a,year,0,0,0,0,0
+action+frame,action,test-b,action,0,0,0,0,0
+action+frame,action,test-c,frame,0,0,0,0,0
+action+frame,action,test-d,,0,0,0,0,0
+action+frame,action,test-e,,1,0,0,0,0
+action+frame,frame,CA-public,action frame boundary,1,0,0,0,0
+action+frame,frame,test-a,year,0,0,0,0,0
+action+frame,frame,test-b,action,0,0,0,0,0
+action+frame,frame,test-c,frame,0,0,0,0,0
+action+frame,frame,test-d,,0,0,0,0,0
+action+frame,frame,test-e,,1,0,0,0,0
+action+frame,boundary,CA-public,action frame boundary,1,0,0,0,0
+action+frame,boundary,test-a,year,0,1,1,0,1
+action+frame,boundary,test-b,action,0,0,0,0,0
+action+frame,boundary,test-c,frame,0,0,0,0,0
+action+frame,boundary,test-d,,0,1,0,0,1
+action+frame,boundary,test-e,,1,0,0,0,0
+action+frame+boundary,none,CA-public,action frame boundary,1,0,0,0,0
+action+frame+boundary,none,test-a,year,0,1,1,0,0
+action+frame+boundary,none,test-b,action,0,0,0,0,0
+action+frame+boundary,none,test-c,frame,0,0,0,0,0
+action+frame+boundary,none,test-d,,0,1,0,1,0
+action+frame+boundary,none,test-e,,1,0,0,0,0
+action+frame+boundary,year,CA-public,action frame boundary,1,0,0,0,0
+action+frame+boundary,year,test-a,year,0,1,1,0,1
+action+frame+boundary,year,test-b,action,0,0,0,0,0
+action+frame+boundary,year,test-c,frame,0,0,0,0,0
+action+frame+boundary,year,test-d,,0,1,0,0,1
+action+frame+boundary,year,test-e,,1,0,0,0,0
+action+frame+boundary,action,CA-public,action frame boundary,1,0,0,0,0
+action+frame+boundary,action,test-a,year,0,0,0,0,0
+action+frame+boundary,action,test-b,action,0,0,0,0,0
+action+frame+boundary,action,test-c,frame,0,0,0,0,0
+action+frame+boundary,action,test-d,,0,0,0,0,0
+action+frame+boundary,action,test-e,,1,0,0,0,0
+action+frame+boundary,frame,CA-public,action frame boundary,1,0,0,0,0
+action+frame+boundary,frame,test-a,year,0,0,0,0,0
+action+frame+boundary,frame,test-b,action,0,0,0,0,0
+action+frame+boundary,frame,test-c,frame,0,0,0,0,0
+action+frame+boundary,frame,test-d,,0,0,0,0,0
+action+frame+boundary,frame,test-e,,1,0,0,0,0
+action+frame+boundary,boundary,CA-public,action frame boundary,1,0,0,0,0
+action+frame+boundary,boundary,test-a,year,0,0,0,0,0
+action+frame+boundary,boundary,test-b,action,0,0,0,0,0
+action+frame+boundary,boundary,test-c,frame,0,0,0,0,0
+action+frame+boundary,boundary,test-d,,0,0,0,0,0
+action+frame+boundary,boundary,test-e,,1,0,0,0,0
+year,none,CA-public,action frame boundary,1,0,0,0,0
+year,none,test-a,year,0,0,0,0,0
+year,none,test-b,action,0,1,1,0,0
+year,none,test-c,frame,0,1,1,0,0
+year,none,test-d,,0,1,0,1,0
+year,none,test-e,,1,0,0,0,0
+year,year,CA-public,action frame boundary,1,0,0,0,0
+year,year,test-a,year,0,0,0,0,0
+year,year,test-b,action,0,0,0,0,0
+year,year,test-c,frame,0,0,0,0,0
+year,year,test-d,,0,0,0,0,0
+year,year,test-e,,1,0,0,0,0
+year,action,CA-public,action frame boundary,1,0,0,0,0
+year,action,test-a,year,0,0,0,0,0
+year,action,test-b,action,0,1,1,0,1
+year,action,test-c,frame,0,1,1,0,1
+year,action,test-d,,0,1,0,0,1
+year,action,test-e,,1,0,0,0,0
+year,frame,CA-public,action frame boundary,1,0,0,0,0
+year,frame,test-a,year,0,0,0,0,0
+year,frame,test-b,action,0,1,1,0,1
+year,frame,test-c,frame,0,1,1,0,1
+year,frame,test-d,,0,1,0,0,1
+year,frame,test-e,,1,0,0,0,0
+year,boundary,CA-public,action frame boundary,1,0,0,0,0
+year,boundary,test-a,year,0,0,0,0,0
+year,boundary,test-b,action,0,1,1,0,1
+year,boundary,test-c,frame,0,1,1,0,1
+year,boundary,test-d,,0,1,0,0,1
+year,boundary,test-e,,1,0,0,0,0
+year+boundary,none,CA-public,action frame boundary,1,0,0,0,0
+year+boundary,none,test-a,year,0,0,0,0,0
+year+boundary,none,test-b,action,0,1,1,0,0
+year+boundary,none,test-c,frame,0,1,1,0,0
+year+boundary,none,test-d,,0,1,0,1,0
+year+boundary,none,test-e,,1,0,0,0,0
+year+boundary,year,CA-public,action frame boundary,1,0,0,0,0
+year+boundary,year,test-a,year,0,0,0,0,0
+year+boundary,year,test-b,action,0,0,0,0,0
+year+boundary,year,test-c,frame,0,0,0,0,0
+year+boundary,year,test-d,,0,0,0,0,0
+year+boundary,year,test-e,,1,0,0,0,0
+year+boundary,action,CA-public,action frame boundary,1,0,0,0,0
+year+boundary,action,test-a,year,0,0,0,0,0
+year+boundary,action,test-b,action,0,1,1,0,1
+year+boundary,action,test-c,frame,0,1,1,0,1
+year+boundary,action,test-d,,0,1,0,0,1
+year+boundary,action,test-e,,1,0,0,0,0
+year+boundary,frame,CA-public,action frame boundary,1,0,0,0,0
+year+boundary,frame,test-a,year,0,0,0,0,0
+year+boundary,frame,test-b,action,0,1,1,0,1
+year+boundary,frame,test-c,frame,0,1,1,0,1
+year+boundary,frame,test-d,,0,1,0,0,1
+year+boundary,frame,test-e,,1,0,0,0,0
+year+boundary,boundary,CA-public,action frame boundary,1,0,0,0,0
+year+boundary,boundary,test-a,year,0,0,0,0,0
+year+boundary,boundary,test-b,action,0,0,0,0,0
+year+boundary,boundary,test-c,frame,0,0,0,0,0
+year+boundary,boundary,test-d,,0,0,0,0,0
+year+boundary,boundary,test-e,,1,0,0,0,0
+year+frame,none,CA-public,action frame boundary,1,0,0,0,0
+year+frame,none,test-a,year,0,0,0,0,0
+year+frame,none,test-b,action,0,1,1,0,0
+year+frame,none,test-c,frame,0,0,0,0,0
+year+frame,none,test-d,,0,1,0,1,0
+year+frame,none,test-e,,1,0,0,0,0
+year+frame,year,CA-public,action frame boundary,1,0,0,0,0
+year+frame,year,test-a,year,0,0,0,0,0
+year+frame,year,test-b,action,0,0,0,0,0
+year+frame,year,test-c,frame,0,0,0,0,0
+year+frame,year,test-d,,0,0,0,0,0
+year+frame,year,test-e,,1,0,0,0,0
+year+frame,action,CA-public,action frame boundary,1,0,0,0,0
+year+frame,action,test-a,year,0,0,0,0,0
+year+frame,action,test-b,action,0,1,1,0,1
+year+frame,action,test-c,frame,0,0,0,0,0
+year+frame,action,test-d,,0,1,0,0,1
+year+frame,action,test-e,,1,0,0,0,0
+year+frame,frame,CA-public,action frame boundary,1,0,0,0,0
+year+frame,frame,test-a,year,0,0,0,0,0
+year+frame,frame,test-b,action,0,0,0,0,0
+year+frame,frame,test-c,frame,0,0,0,0,0
+year+frame,frame,test-d,,0,0,0,0,0
+year+frame,frame,test-e,,1,0,0,0,0
+year+frame,boundary,CA-public,action frame boundary,1,0,0,0,0
+year+frame,boundary,test-a,year,0,0,0,0,0
+year+frame,boundary,test-b,action,0,1,1,0,1
+year+frame,boundary,test-c,frame,0,0,0,0,0
+year+frame,boundary,test-d,,0,1,0,0,1
+year+frame,boundary,test-e,,1,0,0,0,0
+year+frame+boundary,none,CA-public,action frame boundary,1,0,0,0,0
+year+frame+boundary,none,test-a,year,0,0,0,0,0
+year+frame+boundary,none,test-b,action,0,1,1,0,0
+year+frame+boundary,none,test-c,frame,0,0,0,0,0
+year+frame+boundary,none,test-d,,0,1,0,1,0
+year+frame+boundary,none,test-e,,1,0,0,0,0
+year+frame+boundary,year,CA-public,action frame boundary,1,0,0,0,0
+year+frame+boundary,year,test-a,year,0,0,0,0,0
+year+frame+boundary,year,test-b,action,0,0,0,0,0
+year+frame+boundary,year,test-c,frame,0,0,0,0,0
+year+frame+boundary,year,test-d,,0,0,0,0,0
+year+frame+boundary,year,test-e,,1,0,0,0,0
+year+frame+boundary,action,CA-public,action frame boundary,1,0,0,0,0
+year+frame+boundary,action,test-a,year,0,0,0,0,0
+year+frame+boundary,action,test-b,action,0,1,1,0,1
+year+frame+boundary,action,test-c,frame,0,0,0,0,0
+year+frame+boundary,action,test-d,,0,1,0,0,1
+year+frame+boundary,action,test-e,,1,0,0,0,0
+year+frame+boundary,frame,CA-public,action frame boundary,1,0,0,0,0
+year+frame+boundary,frame,test-a,year,0,0,0,0,0
+year+frame+boundary,frame,test-b,action,0,0,0,0,0
+year+frame+boundary,frame,test-c,frame,0,0,0,0,0
+year+frame+boundary,frame,test-d,,0,0,0,0,0
+year+frame+boundary,frame,test-e,,1,0,0,0,0
+year+frame+boundary,boundary,CA-public,action frame boundary,1,0,0,0,0
+year+frame+boundary,boundary,test-a,year,0,0,0,0,0
+year+frame+boundary,boundary,test-b,action,0,0,0,0,0
+year+frame+boundary,boundary,test-c,frame,0,0,0,0,0
+year+frame+boundary,boundary,test-d,,0,0,0,0,0
+year+frame+boundary,boundary,test-e,,1,0,0,0,0
+year+action,none,CA-public,action frame boundary,1,0,0,0,0
+year+action,none,test-a,year,0,0,0,0,0
+year+action,none,test-b,action,0,0,0,0,0
+year+action,none,test-c,frame,0,1,1,0,0
+year+action,none,test-d,,0,1,0,1,0
+year+action,none,test-e,,1,0,0,0,0
+year+action,year,CA-public,action frame boundary,1,0,0,0,0
+year+action,year,test-a,year,0,0,0,0,0
+year+action,year,test-b,action,0,0,0,0,0
+year+action,year,test-c,frame,0,0,0,0,0
+year+action,year,test-d,,0,0,0,0,0
+year+action,year,test-e,,1,0,0,0,0
+year+action,action,CA-public,action frame boundary,1,0,0,0,0
+year+action,action,test-a,year,0,0,0,0,0
+year+action,action,test-b,action,0,0,0,0,0
+year+action,action,test-c,frame,0,0,0,0,0
+year+action,action,test-d,,0,0,0,0,0
+year+action,action,test-e,,1,0,0,0,0
+year+action,frame,CA-public,action frame boundary,1,0,0,0,0
+year+action,frame,test-a,year,0,0,0,0,0
+year+action,frame,test-b,action,0,0,0,0,0
+year+action,frame,test-c,frame,0,1,1,0,1
+year+action,frame,test-d,,0,1,0,0,1
+year+action,frame,test-e,,1,0,0,0,0
+year+action,boundary,CA-public,action frame boundary,1,0,0,0,0
+year+action,boundary,test-a,year,0,0,0,0,0
+year+action,boundary,test-b,action,0,0,0,0,0
+year+action,boundary,test-c,frame,0,1,1,0,1
+year+action,boundary,test-d,,0,1,0,0,1
+year+action,boundary,test-e,,1,0,0,0,0
+year+action+boundary,none,CA-public,action frame boundary,1,0,0,0,0
+year+action+boundary,none,test-a,year,0,0,0,0,0
+year+action+boundary,none,test-b,action,0,0,0,0,0
+year+action+boundary,none,test-c,frame,0,1,1,0,0
+year+action+boundary,none,test-d,,0,1,0,1,0
+year+action+boundary,none,test-e,,1,0,0,0,0
+year+action+boundary,year,CA-public,action frame boundary,1,0,0,0,0
+year+action+boundary,year,test-a,year,0,0,0,0,0
+year+action+boundary,year,test-b,action,0,0,0,0,0
+year+action+boundary,year,test-c,frame,0,0,0,0,0
+year+action+boundary,year,test-d,,0,0,0,0,0
+year+action+boundary,year,test-e,,1,0,0,0,0
+year+action+boundary,action,CA-public,action frame boundary,1,0,0,0,0
+year+action+boundary,action,test-a,year,0,0,0,0,0
+year+action+boundary,action,test-b,action,0,0,0,0,0
+year+action+boundary,action,test-c,frame,0,0,0,0,0
+year+action+boundary,action,test-d,,0,0,0,0,0
+year+action+boundary,action,test-e,,1,0,0,0,0
+year+action+boundary,frame,CA-public,action frame boundary,1,0,0,0,0
+year+action+boundary,frame,test-a,year,0,0,0,0,0
+year+action+boundary,frame,test-b,action,0,0,0,0,0
+year+action+boundary,frame,test-c,frame,0,1,1,0,1
+year+action+boundary,frame,test-d,,0,1,0,0,1
+year+action+boundary,frame,test-e,,1,0,0,0,0
+year+action+boundary,boundary,CA-public,action frame boundary,1,0,0,0,0
+year+action+boundary,boundary,test-a,year,0,0,0,0,0
+year+action+boundary,boundary,test-b,action,0,0,0,0,0
+year+action+boundary,boundary,test-c,frame,0,0,0,0,0
+year+action+boundary,boundary,test-d,,0,0,0,0,0
+year+action+boundary,boundary,test-e,,1,0,0,0,0
+year+action+frame,none,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame,none,test-a,year,0,0,0,0,0
+year+action+frame,none,test-b,action,0,0,0,0,0
+year+action+frame,none,test-c,frame,0,0,0,0,0
+year+action+frame,none,test-d,,0,1,0,1,0
+year+action+frame,none,test-e,,1,0,0,0,0
+year+action+frame,year,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame,year,test-a,year,0,0,0,0,0
+year+action+frame,year,test-b,action,0,0,0,0,0
+year+action+frame,year,test-c,frame,0,0,0,0,0
+year+action+frame,year,test-d,,0,0,0,0,0
+year+action+frame,year,test-e,,1,0,0,0,0
+year+action+frame,action,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame,action,test-a,year,0,0,0,0,0
+year+action+frame,action,test-b,action,0,0,0,0,0
+year+action+frame,action,test-c,frame,0,0,0,0,0
+year+action+frame,action,test-d,,0,0,0,0,0
+year+action+frame,action,test-e,,1,0,0,0,0
+year+action+frame,frame,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame,frame,test-a,year,0,0,0,0,0
+year+action+frame,frame,test-b,action,0,0,0,0,0
+year+action+frame,frame,test-c,frame,0,0,0,0,0
+year+action+frame,frame,test-d,,0,0,0,0,0
+year+action+frame,frame,test-e,,1,0,0,0,0
+year+action+frame,boundary,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame,boundary,test-a,year,0,0,0,0,0
+year+action+frame,boundary,test-b,action,0,0,0,0,0
+year+action+frame,boundary,test-c,frame,0,0,0,0,0
+year+action+frame,boundary,test-d,,0,1,0,0,1
+year+action+frame,boundary,test-e,,1,0,0,0,0
+year+action+frame+boundary,none,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame+boundary,none,test-a,year,0,0,0,0,0
+year+action+frame+boundary,none,test-b,action,0,0,0,0,0
+year+action+frame+boundary,none,test-c,frame,0,0,0,0,0
+year+action+frame+boundary,none,test-d,,0,1,0,1,0
+year+action+frame+boundary,none,test-e,,1,0,0,0,0
+year+action+frame+boundary,year,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame+boundary,year,test-a,year,0,0,0,0,0
+year+action+frame+boundary,year,test-b,action,0,0,0,0,0
+year+action+frame+boundary,year,test-c,frame,0,0,0,0,0
+year+action+frame+boundary,year,test-d,,0,0,0,0,0
+year+action+frame+boundary,year,test-e,,1,0,0,0,0
+year+action+frame+boundary,action,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame+boundary,action,test-a,year,0,0,0,0,0
+year+action+frame+boundary,action,test-b,action,0,0,0,0,0
+year+action+frame+boundary,action,test-c,frame,0,0,0,0,0
+year+action+frame+boundary,action,test-d,,0,0,0,0,0
+year+action+frame+boundary,action,test-e,,1,0,0,0,0
+year+action+frame+boundary,frame,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame+boundary,frame,test-a,year,0,0,0,0,0
+year+action+frame+boundary,frame,test-b,action,0,0,0,0,0
+year+action+frame+boundary,frame,test-c,frame,0,0,0,0,0
+year+action+frame+boundary,frame,test-d,,0,0,0,0,0
+year+action+frame+boundary,frame,test-e,,1,0,0,0,0
+year+action+frame+boundary,boundary,CA-public,action frame boundary,1,0,0,0,0
+year+action+frame+boundary,boundary,test-a,year,0,0,0,0,0
+year+action+frame+boundary,boundary,test-b,action,0,0,0,0,0
+year+action+frame+boundary,boundary,test-c,frame,0,0,0,0,0
+year+action+frame+boundary,boundary,test-d,,0,0,0,0,0
+year+action+frame+boundary,boundary,test-e,,1,0,0,0,0

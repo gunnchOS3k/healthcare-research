@@ -1,0 +1,8 @@
+id,title_line_chars,abstract_tokens,text_proxy,research_excess,note_excess,abstract_labels,table_header_lines,before_discussion,caption_lines,body_table_number_lines,images,local_links,local_data_links,repo_url_lines,byline_lines,ai_markers,contact_lines,keywords,takeaways,conclusion,background,lay,dedicated_statements,project_word_tex
+B02,79,198,1185,no proxy excess,abstract|tables,objective|methods|results|conclusion,37|65|76,3,,,0,9,6,,3,7,,,,,,,,
+B03,81,188,1178,no proxy excess,abstract,objective|methods|results|conclusion,35|56,2,,,0,8,5,,3,5|80,,,,,,,,
+B05,102,183,966,no proxy excess,abstract,objective|methods|results|conclusion,39|48,2,,,0,8,5,,3,5|67,,,,,,,,
+D01,68,151,1869,no proxy excess,,none detected,53|68,2,51|66,49,0,6,3,,3,5|94,,,,88,,,,
+D02,87,174,1616,no proxy excess,,objective|design|results|conclusion,43|54,2,41|52,,0,8,4,,3,5,,,,,,,,
+F01,46,185,1202,no proxy excess,abstract,objective|design|results|conclusion,35|65,2,,,0,8,5,,3,7|92,,,,,,,,
+G09,72,129,1296,no proxy excess,,none detected,41,1,,,0,6,4,,3,5|70,,,,64,,,,

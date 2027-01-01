@@ -1,0 +1,9 @@
+cap,objective,end21,end20,choice_changed,new_hours_21,new_hours_20_fixed,new_hours_20_optimal,new_hours_delta,priority_hours_21,priority_hours_20_fixed,priority_hours_20_optimal,priority_hours_delta,price_usd_21,price_usd_20_fixed,price_usd_20_optimal,price_usd_delta
+240,Total,Bridge,Bridge,0,5,4,4,-1,5,4,4,-1,210,210,210,0
+240,Priority,Bridge,Bridge,0,5,4,4,-1,5,4,4,-1,210,210,210,0
+300,Total,Bridge,Bridge,0,5,4,4,-1,5,4,4,-1,210,210,210,0
+300,Priority,Bridge,Bridge,0,5,4,4,-1,5,4,4,-1,210,210,210,0
+510,Total,Bridge+East,Bridge+East,0,8,6,6,-2,7,6,6,-1,510,510,510,0
+510,Priority,Bridge+East,Bridge+East,0,8,6,6,-2,7,6,6,-1,510,510,510,0
+750,Total,Bridge+East+West,Bridge+East,1,9,6,6,-3,8,6,6,-2,750,750,510,-240
+750,Priority,Bridge+East+West,Bridge+East,1,9,6,6,-3,8,6,6,-2,750,750,510,-240

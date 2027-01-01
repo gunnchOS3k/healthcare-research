@@ -1,0 +1,68 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:wearable AND TITLE_ABS:packet AND TITLE_ABS:loss AND TITLE_ABS:healthcare AND TITLE_ABS:monitoring",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Apacket+AND+TITLE_ABS%3Aloss+AND+TITLE_ABS%3Ahealthcare+AND+TITLE_ABS%3Amonitoring&format=json&pageSize=6&resultType=core",
+ "total": 3,
+ "records": [
+  {
+   "pmid": "34884048",
+   "doi": "10.3390/s21238039",
+   "pmcid": "PMC8659796",
+   "title": "AI-Enabled Framework for Fog Computing Driven E-Healthcare Applications.",
+   "authorString": "Sodhro AH, Zahid N.",
+   "pubYear": "2021",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "29558433",
+   "doi": "10.3390/s18030923",
+   "pmcid": "PMC5876517",
+   "title": "An Energy-Efficient Algorithm for Wearable Electrocardiogram Signal Processing in Ubiquitous Healthcare Applications.",
+   "authorString": "Sodhro AH, Sangaiah AK, Sodhro GH, Lohano S, Pirbhulal S.",
+   "pubYear": "2018",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "26609417",
+   "doi": "10.1049/htl.2015.0028",
+   "pmcid": "PMC4625833",
+   "title": "Optical wireless connected objects for healthcare.",
+   "authorString": "Toumieux P, Chevalier L, Sahuguède S, Julien-Vergonjanne A.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Healthcare technology letters",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:35.211341+00:00"
+}

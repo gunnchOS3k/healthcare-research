@@ -1,0 +1,138 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:maternal AND TITLE_ABS:geographic AND TITLE_ABS:equity AND TITLE_ABS:resource AND TITLE_ABS:allocation",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Amaternal+AND+TITLE_ABS%3Ageographic+AND+TITLE_ABS%3Aequity+AND+TITLE_ABS%3Aresource+AND+TITLE_ABS%3Aallocation&format=json&pageSize=6&resultType=core",
+ "total": 9,
+ "records": [
+  {
+   "pmid": "43040463",
+   "doi": "10.1186/s12889-026-29118-x",
+   "pmcid": "PMC13772249",
+   "title": "Equity analysis of public health human resource allocation: evidence from China 2015-2024.",
+   "authorString": "He W, Ren H, Chen Y, Xian G.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC public health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42374561",
+   "doi": "10.1186/s13690-026-02001-2",
+   "pmcid": "PMC13584368",
+   "title": "Toward maternal health equity in Iran: nationwide analysis of spatial and resource distribution in primary healthcare.",
+   "authorString": "Mohamadi E, Ghavidel F, Khosravi A, Ebrahimi E, Jafarzadeh J, Mostafavi H, Bakhtiari A, Yaftian F, Mohamadi S, Takian A, Olyaeemanesh A.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Archives of public health = Archives belges de sante publique",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40247304",
+   "doi": "10.1186/s12889-025-22567-w",
+   "pmcid": "PMC12004793",
+   "title": "A study on equity in the allocation of health human resources in maternal and child health institutions in China (2002-2021) and forecasting the five-year future trends (2022-2026).",
+   "authorString": "Zhu L, Lu H, Li W, Chang J, Ma G.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC public health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "39184816",
+   "doi": "10.2147/rmhp.s466680",
+   "pmcid": "PMC11342946",
+   "title": "Trend and Equity in Maternal and Child Health Resource Allocation in China Since the New Health System Reform: A Nationwide Study from 2008 to 2020.",
+   "authorString": "Zhou Y, Han L, Zhang W, Fan Y, Liu W, Liu M, Fan Y, Qu X.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Risk management and healthcare policy",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41479241",
+   "doi": "10.1017/s146342362510073x",
+   "pmcid": "PMC12780421",
+   "title": "District-level maternal and child health index in Uttar Pradesh: a GIS-based analysis using AHP-TOPSIS on NFHS-5 data.",
+   "authorString": "Ahmed A, Venkatesh U, Bera OP, Grover A.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Primary health care research & development",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42266554",
+   "doi": "10.3390/women4040028",
+   "pmcid": "PMC13246157",
+   "title": "Identifying Geographic Inequities in Family Planning Service Uptake in Pakistan: A Comparative Study of PDHS 2006 and 2017 Using Cluster Hotspot Analysis.",
+   "authorString": "Baig K, Okoye E, Shaw M.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "PPR",
+      "id": "PPR877311",
+      "type": "Preprint in",
+      "note": "CrossRef Pre-print loader",
+      "orderIn": 10002
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Women",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:51.701007+00:00"
+}

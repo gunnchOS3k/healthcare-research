@@ -1,0 +1,7 @@
+step,action,design,defect,repair_h
+1,Choose a visit,Generic,Missing action name,1
+1,Choose a visit,Descriptive,None,0
+2,Pick a new time,Pointer,Keyboard cannot choose,3
+2,Pick a new time,Keyboard,None,0
+3,Return and confirm,Trap,Focus cannot move back,2
+3,Return and confirm,Clear,None,0

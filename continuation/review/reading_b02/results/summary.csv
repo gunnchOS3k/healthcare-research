@@ -1,0 +1,17 @@
+schema,current_vs_export,rule,trials,agreements_due,disagreements_due,false_agreements,false_disagreements,novel_composites_accepted
+motion,different,any_field,60,12,48,48,0,12
+motion,different,any_row,60,12,48,36,0,0
+motion,different,any_snapshot,60,12,48,36,0,0
+motion,different,current,60,12,48,12,12,0
+motion,same,any_field,20,4,16,16,0,4
+motion,same,any_row,20,4,16,12,0,0
+motion,same,any_snapshot,20,4,16,12,0,0
+motion,same,current,20,4,16,0,0,0
+visits,different,any_field,96,12,84,84,0,48
+visits,different,any_row,96,12,84,84,0,48
+visits,different,any_snapshot,96,12,84,36,0,0
+visits,different,current,96,12,84,12,12,0
+visits,same,any_field,32,4,28,28,0,16
+visits,same,any_row,32,4,28,28,0,16
+visits,same,any_snapshot,32,4,28,12,0,0
+visits,same,current,32,4,28,0,0,0

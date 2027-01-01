@@ -1,0 +1,91 @@
+{
+ "utc": "2026-12-27T19:50:40.752239+00:00",
+ "lookup": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=37140977,38265848,38856785,39449992,39584574,39943395,39989918,40200466,40369547,40636942,40959662,41048154",
+ "records": {
+  "37140977": {
+   "title": "Process Evaluation of a Wireless Wearable Continuous Vital Signs Monitoring Intervention in 2 General Hospital Wards: Mixed Methods Study.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "38265848": {
+   "title": "Value of Electronic Health Records Measured Using Financial and Clinical Outcomes: Quantitative Study.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "38856785": {
+   "title": "Managing low-acuity patients in an Emergency Department through simulation-based multiobjective optimization using a neural network metamodel.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "39449992": {
+   "title": "Simulation-Based Evaluation of Methods for Handling Nonwear Time in Accelerometer Studies of Physical Activity.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "39584574": {
+   "title": "Mental Health Care Navigation Tools in Australia: Infoveillance Study.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "39943395": {
+   "title": "High-Accuracy Clock Synchronization in Low-Power Wireless sEMG Sensors.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "39989918": {
+   "title": "A simple and practical approach to improving the cost effectiveness of surgical inventory management.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "40200466": {
+   "title": "Business Process Mining in Healthcare with State-of-the-Art Open Source Tools.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "40369547": {
+   "title": "Keeping healthcare afloat: a protocol for a 5-year multi-sited interdisciplinary research project into preparedness of healthcare for floods in the Netherlands.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "40636942": {
+   "title": "Development of a pain management competency assessment for physiotherapy students: Integrating simulation and written assessments.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "40959662": {
+   "title": "Design and refinement of a clinical trial staffing model within the evolving landscape of oncology clinical trials.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "41048154": {
+   "title": "Health Ratings and Unmet Transportation Needs in Indiana's Aged and Disabled Home and Community-Based Services Waiver Program.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  }
+ }
+}

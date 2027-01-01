@@ -1,0 +1,37 @@
+Fri Jan  1 18:21:33 UTC 2027
+Python 3.14.7
+design.md: OK
+../research_office/inputs.sha256: OK
+../research_office/proof.sha256: OK
+../research_office/case/settings.csv: OK
+../research_office/case/01/activity.csv: OK
+../research_office/case/02/activity.csv: OK
+../research_office/case/03/activity.csv: OK
+../research_office/case/04/activity.csv: OK
+../research_office/case/01/statement.csv: OK
+../research_office/case/02/statement.csv: OK
+../research_office/case/03/statement.csv: OK
+../research_office/case/04/statement.csv: OK
+../research_office/results/accounts.csv: OK
+../research_office/results/decisions.csv: OK
+../research_office/results/feed.csv: OK
+test_hand_balances_and_receipt_days (test_rehearsal.Rehearsal.test_hand_balances_and_receipt_days) ... ok
+test_independent_packet_to_page (test_rehearsal.Rehearsal.test_independent_packet_to_page) ... ok
+test_keyboard_structure (test_rehearsal.Rehearsal.test_keyboard_structure) ... ok
+test_offline_guard_and_digest_binding (test_rehearsal.Rehearsal.test_offline_guard_and_digest_binding) ... ok
+test_rebuild (test_rehearsal.Rehearsal.test_rebuild) ... ok
+test_stop_on_malformed_result_or_wrong_referral (test_rehearsal.Rehearsal.test_stop_on_malformed_result_or_wrong_referral) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK
+
+Browser check on 1 January 2027 UTC, node browser.cjs
+Chrome 159.0.8154.113
+1366 px | four reports, retry, 52 manual prices, 12 presets, guards, keyboard, reset, offline OK
+390 px | four reports, retry, 52 manual prices, 12 presets, guards, keyboard, reset, offline OK
+320 px | four reports, retry, 52 manual prices, 12 presets, guards, keyboard, reset, offline OK
+
+Additional overflow checks at 651, 960, 961, 1080 and 1081 px.
+The first isolated browser launch exited before loading the page. The authorized headless local run used a temporary profile, disabled network on each page and succeeded. Repeated after adding the compact account reference. The two phone widths were simulated. No actual device, third-party page or user data was involved.

@@ -1,0 +1,21 @@
+review,schedule,reviewers,m1,m2,m3,assignments,month,projects,available,shortage
+full,B1 C2 E3 G1,BY CY EX GX,78,56,50,2,,,,0
+full,B1 C2 E3 G2,BX CY EX GX,52,82,50,4,,,,0
+full,B2 C1 E3 G1,BX CY EX GX,82,52,50,4,,,,0
+full,B2 C1 E3 G2,BY CY EX GX,56,78,50,2,,,,0
+conflict,B1 C2 E3 G1,B- C- E- G-,78,56,50,0,1,BG,X,1
+conflict,B1 C2 E3 G2,BX CY EX GX,52,82,50,2,,,,0
+conflict,B2 C1 E3 G1,BX CY EX GX,82,52,50,2,,,,0
+conflict,B2 C1 E3 G2,B- C- E- G-,56,78,50,0,2,BG,X,1
+absence,B1 C2 E3 G1,B- C- E- G-,78,56,50,0,1,BG,Y,1
+absence,B1 C2 E3 G2,BY CY EX GX,52,82,50,2,,,,0
+absence,B2 C1 E3 G1,B- C- E- G-,82,52,50,0,1,CG,Y,1
+absence,B2 C1 E3 G2,BY CY EX GX,56,78,50,2,,,,0
+joint,B1 C2 E3 G1,B- C- E- G-,78,56,50,0,1,BG,none,2
+joint,B1 C2 E3 G2,B- C- E- G-,52,82,50,0,1,B,none,1
+joint,B2 C1 E3 G1,B- C- E- G-,82,52,50,0,1,CG,Y,1
+joint,B2 C1 E3 G2,B- C- E- G-,56,78,50,0,2,BG,X,1
+alternate,B1 C2 E3 G1,B- C- E- G-,78,56,50,0,1,BG,X,1
+alternate,B1 C2 E3 G2,BX CY EX GX,52,82,50,2,,,,0
+alternate,B2 C1 E3 G1,B- C- E- G-,82,52,50,0,1,C,none,1
+alternate,B2 C1 E3 G2,B- C- E- G-,56,78,50,0,1,C,none,1

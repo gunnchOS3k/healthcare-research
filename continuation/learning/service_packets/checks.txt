@@ -1,0 +1,19 @@
+test_compare_with_original_data_without_builder (test_service_packets.Packets.test_compare_with_original_data_without_builder) ... ok
+test_regeneration (test_service_packets.Packets.test_regeneration) ... ok
+test_whitelist_and_no_spoilers (test_service_packets.Packets.test_whitelist_and_no_spoilers) ... ok
+test_arrivals_HA02_HA05 (test_service_packets.Rebuild.test_arrivals_HA02_HA05) ... ok
+test_commitment_HS02_DH02 (test_service_packets.Rebuild.test_commitment_HS02_DH02) ... ok
+test_community_CP01 (test_service_packets.Rebuild.test_community_CP01) ... ok
+test_continuity_HW03_HQ04 (test_service_packets.Rebuild.test_continuity_HW03_HQ04) ... ok
+test_contract_VC03_VC04_VC05 (test_service_packets.Rebuild.test_contract_VC03_VC04_VC05) ... ok
+test_directory_PH03_CP04 (test_service_packets.Rebuild.test_directory_PH03_CP04) ... ok
+test_order_PE02_HI04 (test_service_packets.Rebuild.test_order_PE02_HI04) ... ok
+test_payment_HF03_HF04_VC02 (test_service_packets.Rebuild.test_payment_HF03_HF04_VC02) ... ok
+test_quality_HQ01_HQ02_HQ03 (test_service_packets.Rebuild.test_quality_HQ01_HQ02_HQ03) ... ok
+test_resources_OR02_OR03 (test_service_packets.Rebuild.test_resources_OR02_OR03) ... ok
+test_voice_PE01_PE04_HS05 (test_service_packets.Rebuild.test_voice_PE01_PE04_HS05) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.145s
+
+OK

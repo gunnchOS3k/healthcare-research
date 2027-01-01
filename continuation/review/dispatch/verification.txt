@@ -1,0 +1,45 @@
+Fri Jan  1 18:10:36 UTC 2027
+Python 3.14.7
+design.md: OK
+../../escalation/PE-04/inputs/complaints.csv: OK
+../../escalation/results/PE-04-trace.csv: OK
+../voice_response/results/cases.csv: OK
+../resolution/frozen.txt: OK
+../resolution/design.md: OK
+../resolution/inputs.sha256: OK
+../resolution/scripts.csv: OK
+../resolution/study.py: OK
+../resolution/page.html.in: OK
+../resolution/audit.sha256: OK
+../resolution/results/cases.csv: OK
+../resolution/results/decisions.csv: OK
+../resolution/results/work.csv: OK
+../resolution/results/index.html: OK
+channels.md: OK
+learn.md: OK
+incidents.csv: OK
+README.md: OK
+answers.md: OK
+inputs.sha256: OK
+plans.sha256: OK
+frozen.txt: OK
+rehearse.py: OK
+test_dispatch.py: OK
+results/checks.csv: OK
+results/dependencies.csv: OK
+results/figures.csv: OK
+results/impact.csv: OK
+results/inventory.json: OK
+results/practice.zip: OK
+internal rehearsal only
+test_clean_rebuild_and_incomplete_archive (test_dispatch.DispatchTest.test_clean_rebuild_and_incomplete_archive) ... ok
+test_fifty_two_exact_locators_and_denominators (test_dispatch.DispatchTest.test_fifty_two_exact_locators_and_denominators) ... ok
+test_learner_inputs_and_minute_ledger (test_dispatch.DispatchTest.test_learner_inputs_and_minute_ledger) ... ok
+test_reach_using_reverse_paths_from_every_asset (test_dispatch.DispatchTest.test_reach_using_reverse_paths_from_every_asset) ... ok
+test_versions_and_mutations (test_dispatch.DispatchTest.test_versions_and_mutations) ... ok
+test_wrong_source_bytes_stop_before_reconciliation (test_dispatch.DispatchTest.test_wrong_source_bytes_stop_before_reconciliation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.694s
+
+OK

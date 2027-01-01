@@ -1,0 +1,11 @@
+# Practice • Was the saving still cancellable?
+
+Work independently with the [prior terms](../../../projects/HF-01/inputs.json), [calendar](../finance/realization/results/calendar.csv) and [rules](design.md). Start with one-hour blocks, both roles aligned with paid work and both authorities at their higher limit. Do the arithmetic before opening the [answer key](answers.md).
+
+1. **Choose the unit.** Draw the ten shifts and the paid role on each. Annotate how many times they repeat. Count opportunities to miss a cutoff in year 1 and in five years. Explain why including the unpaid role again changes the denominator.
+2. **Rebuild one shift.** For shift 1 read the aligned paid-role entries at 30%, 50% and 80% adoption. Convert units to minutes, limit by paid time and discard incomplete one-hour blocks. Repeat across shifts. Multiply by 25 to recover annual credited hours.
+3. **Authorize first.** Write each offer's upfront, annual fee and training charge. Test $90,000 capital and $35,000 annual authority. Change just the latter to $30,000. Restore the higher limits for the remaining steps.
+4. **Price the choice.** Multiply cancelled hours by $50, subtract applicable annual costs, discount year-end balances at 5% and subtract the time-zero charge once. Keep all digits. Order the two values and manual work.
+5. **Find a purchase-only reversal.** Find the year with the largest dollar loss for one missed shift. Divide the starting lead by that loss, then check counts on either side of the crossing. Repeat using only the first year. State why the count is a possibility bound.
+6. **Challenge the interpretation.** Charge both contracts for the same misses. Identify which alternative could win, then find the smallest count. Next shift payment one annual interval, comparing full recovery with a cutoff after year 5. Verify using the two tables, grouping witness rows by all eight controls.
+7. **Defend the result.** Rebuild offline with the commands in the README. Explain why a small number of irreversible missed deadlines and the same number of late adjustments can yield opposite decisions. Name the minimum evidence a human would need before treating any offset as cash. Describe one operational constraint that could invalidate the worst-case sequence.

@@ -1,0 +1,1 @@
+Choose one design per step. A listed defect blocks progress. Test each combination with and without interruption after completing step two and with and without restoration. Losing a reached selection blocks step three. Count static defects, potential loss when reached, completed prefix, finish and remaining static repair hours.

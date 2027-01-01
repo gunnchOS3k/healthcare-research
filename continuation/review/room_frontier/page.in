@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Room scheduling · Compare two clocks</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192f40;--deep:#102e40;--blue:#135870;--light:#eef3f3;--green:#006451;--mint:#d9f2e8;--rust:#933d21;--peach:#ffe1ce;--muted:#466172;--border:#c3d1d5}
+body{margin:0;background:#f3f5f4;color:var(--ink);font:1rem/1.47 system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+main,header>div,footer{width:min(93%,1140px);margin:auto}
+header{background:var(--deep);color:white;padding:1.4rem 0 2rem}
+header p{color:#deedf1;max-width:72ch}
+h1,h2,h3,p{margin:0} h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.1;letter-spacing:-.027em}
+h1{font-size:clamp(2.1rem,4.6vw,3.8rem);margin:.5em 0 .25em}
+h2{font-size:clamp(1.7rem,3.3vw,2.3rem);margin:0 0 .4em}
+h3{font-size:1.05rem} a{color:#095a71;text-underline-offset:3px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.tag{text-transform:uppercase;font-size:.76rem;letter-spacing:.11em;font-weight:bold;color:var(--blue)}header .tag{color:#99e5ca}
+.skip{position:absolute;top:-15rem;padding:.8rem;background:#fff}.skip:focus{top:1rem}
+button,select,input{color:var(--ink);font:inherit;font-weight:600;border:1px solid #7495a1;background:#fff;min-height:44px;padding:.45rem .7rem;max-width:100%;border-radius:7px;cursor:pointer}
+select,input{font-size:1rem;width:100%}
+button:hover,select:hover{border-color:var(--deep);box-shadow:0 0 0 1px var(--deep)}
+button[aria-pressed=true]{background:var(--deep);color:white;border-color:var(--deep)}
+:focus-visible{outline:3px solid #b03a08;outline-offset:3px;box-shadow:0 0 0 3px white}
+label{display:grid;gap:4px;font-weight:650;font-size:.89rem}
+input[type=range]{padding:0;margin:0;accent-color:var(--blue);background:transparent}
+input[type=number]{cursor:text}
+section{margin:1.1rem 0;padding:clamp(.8rem,2.3vw,1.6rem);background:#fff;border:1px solid var(--border);border-radius:15px}
+.picks,.weights,.pair,.tiles,.segments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.picks{margin:1.3rem 0 .7rem}
+.weights{grid-template-columns:1.2fr 1fr 1fr;align-items:end}
+#cval{color:var(--green)}
+.presets{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.9rem 0}
+.presets button{border-radius:100px;font-size:.9rem;font-weight:530}
+.note,small{font-size:.91rem;color:var(--muted)}
+p+p{margin-top:.65rem}
+.pair{grid-template-columns:1fr 1fr;margin:.9rem 0}
+.pair article{border-radius:10px;background:var(--mint);padding:1rem;color:#05483e}
+.pair article+article{background:#fce9dd;color:#793315}
+.pair strong{display:block;font-size:clamp(1.6rem,3.5vw,2.3rem);letter-spacing:-.04em;margin:.2em 0}
+.pair p{font-size:.94rem}
+.boundary{display:grid;grid-template-columns:5.6rem minmax(0,1fr) 11rem;gap:1rem;align-items:center;padding:.45rem .25rem;border-bottom:1px solid #dee5e8}
+.axis{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem}
+.track{position:relative;height:1.45rem;border-radius:4px;background:repeating-linear-gradient(to right,#e9efef 0,#e9efef calc(25% - 1px),#b7c6cb calc(25% - 1px),#b7c6cb 25%)}
+.track i,.track em{position:absolute;display:block;inset-block:0}
+.track i{background:var(--green);min-width:2px;border-radius:3px}
+.track em{width:3px;transform:translateX(-1px);background:#b44314;outline:1px solid white;inset-block:-4px}
+.boundary.selected{background:#eff8f6}.bound{font-size:.87rem}
+#guide{font-size:.95rem;background:var(--light);padding:.85rem;border-radius:7px;margin-top:1rem}
+table{width:100%;text-align:right;border-collapse:collapse;font-size:.93rem}
+caption{text-align:left;color:var(--muted);padding:.6rem 0}
+th,td{padding:.65rem .35rem;border-bottom:1px solid var(--border)}
+th:first-child{text-align:left}
+thead th{font-size:.85rem;color:var(--muted)}
+tr.winner{background:var(--mint)}.chosen td:last-child{font-weight:750}
+td.score{font-weight:bold}
+.tiles{margin:1rem 0;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tiles div{background:var(--light);border-radius:8px;padding:.75rem}
+.tiles strong{display:block;font-size:1.5rem}
+#match{border-left:4px solid var(--blue);padding-left:.9rem;margin:1rem 0}
+#inspect{margin:.75rem 0 0}
+#inspect label{min-width:9rem;flex:1}
+#trace{display:grid;gap:.75rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.event{border:1px solid var(--border);padding:.9rem;border-radius:10px}
+.event h3{display:flex;gap:.5rem;justify-content:space-between;flex-wrap:wrap}
+.event h3 span{color:var(--green)}.cancel h3 span{color:var(--rust)}
+.event p{font-size:.91rem;margin-top:.45rem}
+.mini{height:.85rem;position:relative;background:#e6e9e9;border-radius:4px;margin:.9rem 0}
+.mini i{display:block;position:absolute;inset-block:0}
+.procedure{background:#16617b}.block{background:#ae4a2a}.clean{background:#297962}
+.mini .tick{min-width:2px;inset-block:-5px;background:#162a34}
+.legend{display:flex;gap:.75rem;flex-wrap:wrap;font-size:.85rem;margin:.7rem 0}
+.legend i{display:inline-block;width:.9rem;height:.9rem;vertical-align:middle;margin-right:4px;border-radius:2px}
+#how p{font-size:.95rem}footer{margin:1rem auto 2.4rem}
+@media(max-width:920px){
+ #trace{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .weights{grid-template-columns:1fr 1fr}.weights label:first-child{grid-column:1/-1}
+}
+@media(max-width:810px){
+ table,thead,tbody,tr,td,th{display:block;text-align:left}
+ thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+ tbody tr{margin:.7rem 0;border:1px solid var(--border);border-radius:10px;padding:.5rem}
+ tbody td{display:flex;justify-content:space-between;gap:.25rem}
+ tbody td:before{content:attr(data-label);font-weight:normal;color:var(--muted)}
+ tbody td:last-child{border-bottom:none}td,th{padding:.42rem .25rem}
+}
+@media(max-width:670px){
+ .pair,#trace{grid-template-columns:1fr}
+ .boundary{grid-template-columns:5rem minmax(0,1fr);gap:.25rem .65rem}
+ .boundary button{grid-row:span 2}
+ .bound{grid-column:2}
+ .picks{grid-template-columns:1fr 1fr}.picks label:first-child{grid-column:1/-1}
+ .presets button{flex-grow:1}
+ .row label{width:100%}
+ .pair article{padding:.75rem}
+}
+@media(max-width:470px){
+ .weights{grid-template-columns:1fr}.tiles{gap:.5rem}.tiles div{padding:.55rem}
+ .axis{font-size:.74rem}select{padding:.45rem .22rem}.tiles strong{font-size:1.25rem}
+}
+@media(max-width:320px){.tiles,.picks{grid-template-columns:1fr}}
+@media(forced-colors:active){.track i{border:2px solid CanvasText}.track em{border:2px solid Highlight}button[aria-pressed=true]{border:4px double Highlight}}
+</style>
+</head>
+<body>
+<a class="skip" href="#sim">Skip to the day simulator</a>
+<header><div>
+<div class="row tag"><span>OR-01 &nbsp; / &nbsp; Operations research</span><span>Fictional lists · Offline</span></div>
+<h1>Did the room start sooner?</h1>
+<p>Spacing appointments farther apart can reduce lateness while moving actual starts later. Keep the booking list fixed and see how the choice changes when you change the clock.</p>
+</div></header>
+<main>
+<noscript>Enable JavaScript for the local replay. The results tables linked below remain available without it.</noscript>
+<div class="picks">
+<label>Booking lists<select id="sample"><option value="original">Original · 1,023 bookings</option><option value="new">New · 1,003 bookings</option></select></label>
+<label>Recovery times<select id="pairing"><option value="linked">Linked</option><option value="rotated">Rotated</option></select></label>
+<label>Recovery beds<select id="beds"><option>1</option><option>2</option><option>3</option></select></label>
+</div>
+<p class="note">Each sample has 200 simulated days. Linked preserves procedure–recovery pairs. Rotated moves every recovery duration one place earlier in the day, wrapping the first to the last booking.</p>
+<section aria-labelledby="question">
+<h2 id="question">What should count?</h2>
+<div class="weights">
+<label><span>Points per cancellation &nbsp; <output id="cval" for="cancel">60</output></span><input type="range" id="cancel" min="0" max="240" value="60" step="1"></label>
+<label>Per blocked minute<select id="block"><option value="0">0 points</option><option value="1">0.25 points</option><option value="4">1 point</option></select></label>
+<label>Per minute of start delay<select id="start"><option value="0">0 points</option><option value="1" selected>0.25 points</option><option value="4">1 point</option></select></label>
+</div>
+<div class="presets"><span class="tag">Try</span><button id="reset">Compare clocks</button><button id="original">Original weights</button><button id="blocked">Count blocking</button><button id="tie">Find a tie</button></div>
+<p class="note">Each room overtime minute costs one point. These weights express preferences. Blocking can overlap overtime and cause later starts, so the sum is neither money nor elapsed time.</p>
+<div role="status" aria-atomic="true"><div class="pair" id="dual"></div><p id="shift"></p></div>
+</section>
+<section aria-labelledby="boundary">
+<div class="row"><div><p class="tag">Six buffers · Lowest score wins</p><h2 id="boundary">When does the choice change?</h2></div>
+<label>Timing reference<select id="clock"><option value="delay">Buffered appointment</option><option value="displacement">Fixed 80-minute grid</option></select></label></div>
+<p class="note">Each bar covers the cancellation weights for which its buffer has the lowest score. Shared endpoints are ties. The vertical mark is your weight. Choose a buffer to inspect its day below.</p>
+<div class="boundary" aria-hidden="true"><b>Buffer</b><div class="axis"><span>0</span><span>60</span><span>120</span><span>180</span><span>240</span></div><b class="bound">Winning range</b></div>
+<div id="ranges"></div>
+<p id="guide" aria-live="polite"></p>
+</section>
+<section aria-labelledby="costs">
+<h2 id="costs">What the score leaves out</h2>
+<p class="note">Compare raw burden across the same bookings. Only completed cases have start times. The score divides all weighted totals by every scheduled booking, including cancellations. A star identifies a current minimum.</p>
+<table role="table">
+<caption id="cap"></caption>
+<thead role="rowgroup"><tr id="cols" role="row"></tr></thead><tbody id="body" role="rowgroup"></tbody>
+</table>
+<p class="note" style="margin-top:.6rem">Frontier membership means no other buffer is as good on every listed burden and strictly better on at least one. The two-burden test uses overtime and cancellations. Four adds blocking and start delay on the selected clock, even when their weights are zero.</p>
+<p id="match"></p>
+<p id="transfer"></p>
+</section>
+<section id="sim" aria-labelledby="simtitle">
+<p class="tag">Case-by-case replay</p><h2 id="simtitle">Follow a single list</h2>
+<p class="note">Move through 200 days or change spacing to recalculate every event. The timing reference changes the score alone. The 45-minute lateness rule always uses the buffered appointment.</p>
+<div class="row" id="inspect">
+<label>Simulated day<select id="day"></select></label>
+<label>Buffer in minutes<select id="buffer"></select></label>
+<button id="winner">Inspect lowest score</button>
+</div>
+<div class="tiles" id="daily" role="status"></div>
+<div class="legend"><span><i class="procedure"></i>Procedure</span><span><i class="block"></i>Blocked for bed</span><span><i class="clean"></i>Room cleaning</span></div>
+<p id="scale" class="note" style="margin-bottom:1rem"></p>
+<div id="trace"></div>
+</section>
+<section id="how"><h2>Reconstruct the clocks</h2>
+<p>All times are minutes since opening. Booking 1 starts at zero. Each following appointment advances by 80 minutes plus your buffer. The candidate start is the later of the appointment and room readiness. Cancel first for a candidate past 410, otherwise for lateness over 45 minutes. Equality passes. Canceled cases occupy no resources.</p>
+<p>Completed procedures use the first available recovery bed. Break ties by earliest release and then lower bed number. At transfer, recovery begins separately and room cleaning takes 10 minutes, including after the final procedure. Room overtime starts past 480. Every list starts empty, with no retry.</p>
+<p>Lateness is actual start minus the current appointment. Displacement is actual start minus the original zero-buffer slot. Neither measures arrival-to-service time. The fixed grid is a comparison clock, with no evidence that anyone was promised that time.</p>
+<p>All scenarios use invented schedules and constraints. No clinical, staffing or scheduling guidance follows. Source links work inside the original folder. The simulator itself is self-contained.</p>
+<p><a href="../../../projects/OR-01/cases.csv">Original cases</a> · <a href="results/new_cases.csv">New cases</a> · <a href="results/totals.csv">Totals</a> · <a href="results/thresholds.csv">Exact boundaries</a> · <a href="results/transfer.csv">Transfer checks</a> · <a href="learn.md">Exercise</a></p>
+</section>
+</main><footer class="note">Private teaching exercise · No saved selections or external requests</footer>
+<script id="payload" type="application/json">@@PAYLOAD@@</script>
+<script>
+'use strict';
+const by=id=>document.getElementById(id), val=id=>by(id).value, num=id=>Number(val(id));
+const data=JSON.parse(by('payload').textContent), buffers=[0,5,10,15,20,25];
+const fmt=(n,d=3)=>n.toFixed(d);
+const caption=()=>val('sample')+' lists · '+val('pairing')+' recovery · '+num('beds')+(num('beds')===1?' bed':' beds');
+for(const x of buffers)by('buffer').add(new Option(x+' min',x));
+for(let i=1;i<=200;i++)by('day').add(new Option('Day '+i,i));
+const fields=['Buffer (min)','Canceled','Overtime (min)','Blocked (min)','Late starts (min)','Displaced (min)','Frontier 2 / 4','Points / booking'];
+by('cols').innerHTML=fields.map(s=>'<th scope="col" role="columnheader">'+s+'</th>').join('');
+function options(sample=val('sample')){
+ return data.rows.filter(r=>r.sample===sample&&r.pairing===val('pairing')&&r.beds===num('beds'));
+}
+const base=(r,clock)=>4*r.overtime+num('block')*r.blocked+num('start')*r[clock];
+const loss=(r,clock)=>base(r,clock)+4*num('cancel')*r.cancelled;
+function picks(rows,clock){
+ const m=Math.min(...rows.map(r=>loss(r,clock)));
+ return rows.filter(r=>loss(r,clock)===m);
+}
+const winning=rs=>rs.map(r=>r.buffer).join(' or ')+' min';
+function intervals(row,rows,clock){
+ let low=[0,1],high=[240,1];
+ for(const other of rows){
+  const slope=4*(row.cancelled-other.cancelled),da=base(other,clock)-base(row,clock);
+  if(!slope&&da<0)return null;
+  if(slope>0&&da*high[1]<high[0]*slope)high=[da,slope];
+  if(slope<0&&-da*low[1]>low[0]*(-slope))low=[-da,-slope];
+ }
+ return low[0]*high[1]>high[0]*low[1]?null:[low,high];
+}
+const ratio=x=>x[0]/x[1];
+function exact(x){
+ let [a,b]=x;
+ while(b!==0){const rest=a%b;a=b;b=rest}
+ return x[1]===a?String(x[0]/a):x[0]/a+'/'+x[1]/a;
+}
+function outcome(rows,clock){
+ const selected=picks(rows,clock),r=selected[0];
+ const title=clock==='delay'?'Against buffered appointments':'Against the fixed grid';
+ return '<article><h3>'+title+'</h3><strong>'+winning(selected)+'</strong><p>'+fmt(loss(r,clock)/4/r.scheduled)+' points per booking</p></article>';
+}
+function update(){
+ const rows=options(),clock=val('clock'),winners=picks(rows,clock);
+ const best=winners[0],selected=rows.find(r=>r.buffer===num('buffer'));
+ const value=num('cancel');
+ by('cval').textContent=value;
+ by('dual').innerHTML=outcome(rows,'delay')+outcome(rows,'displacement');
+ by('shift').textContent=(winning(picks(rows,'delay'))===winning(picks(rows,'displacement'))?'The same choice survives both clocks.':'The lowest-scoring set changes with the clock.')+' '+(num('start')?'Compare both scores before choosing a rule.':'Start timing currently carries zero weight.');
+ rows.forEach((r,i)=>{
+  const slot=by('range'+i), interval=intervals(r,rows,clock);
+  const low=interval?ratio(interval[0]):0, high=interval?ratio(interval[1]):0;
+  slot.classList.toggle('selected',winners.includes(r));
+  slot.firstElementChild.setAttribute('aria-pressed',String(r===selected));
+  slot.querySelector('.track').innerHTML=(interval?'<i style="left:'+low/2.4+'%;width:'+(high-low)/2.4+'%"></i>':'')+'<em style="left:'+value/2.4+'%"></em>';
+  slot.lastElementChild.textContent=(winners.includes(r)?'★ ':'')+(interval?interval.map(exact).join(' to '):'No winning weight');
+ });
+ by('guide').textContent='At '+value+' points per cancellation, '+winning(winners)+(winners.length>1?' tie for lowest.':' scores lowest.')+' Inspecting '+selected.buffer+' min. Its extra score above the minimum is '+fmt((loss(selected,clock)-loss(best,clock))/4/selected.scheduled)+' points per booking.';
+ by('cap').textContent=caption()+' · '+selected.scheduled+' bookings across 200 days';
+ by('body').innerHTML=rows.map(r=>{
+  const win=winners.includes(r);
+  const values=[r.cancelled,r.overtime,r.blocked,r.delay,r.displacement,(r.efficient?'yes':'no')+' / '+(r['front_'+clock]?'yes':'no'),fmt(loss(r,clock)/4/r.scheduled)];
+  return '<tr role="row" class="'+(win?'winner ':'')+(selected===r?'chosen':'')+'"><th role="rowheader" scope="row">'+(win?'★ ':'')+r.buffer+'</th>'+values.map((v,i)=>'<td role="cell" data-label="'+fields[i+1]+'" class="'+(i===6?'score':'')+'">'+v+'</td>').join('')+'</tr>';
+ }).join('');
+ const r=selected,common=r.common;
+ const sign=n=>n>0?'+'+n:String(n);
+ by('match').textContent='At '+r.buffer+' min, '+common+' bookings finish under both this plan and zero buffer. Among those bookings alone, total lateness changes by '+sign(r.common_lateness)+' min and actual starts by '+sign(r.common_shift)+' min in total. '+r.gained+' finish only with this plan and '+r.lost+' only with zero buffer.';
+ const old=picks(options('original'),clock)[0],fresh=options('new'),now=picks(fresh,clock)[0];
+ const regret=(loss(fresh.find(x=>x.buffer===old.buffer),clock)-loss(now,clock))/4/now.scheduled;
+ by('transfer').textContent='Across samples, the original choice is '+old.buffer+' min. The best on the new lists is '+now.buffer+' min. Keeping the original choice costs '+fmt(regret)+' extra points per new booking. Ties use the smaller buffer. The benchmark uses hindsight.';
+ showDay();
+}
+function simulate(day,k,b,rotated){
+ const releases=Array(k).fill(0);
+ let ready=0;
+ return day.map(([duration,usual],j)=>{
+  const recovery=rotated?day[(j+1)%day.length][1]:usual;
+  const planned=j*(80+b), candidate=Math.max(ready,planned),before=ready;
+  const status=candidate>410?'cutoff':candidate-planned>45?'late':'done';
+  if(status!=='done')return {planned,candidate,before,status,duration,recovery};
+  const end=candidate+duration, bed=releases.indexOf(Math.min(...releases)), transfer=Math.max(end,releases[bed]);
+  const release=transfer+recovery; releases[bed]=release;ready=transfer+10;
+  return {planned,candidate,before,status,duration,recovery,end,bed:bed+1,transfer,release,ready,blocked:transfer-end,delay:candidate-planned,displacement:candidate-j*80};
+ });
+}
+function showDay(){
+ const trace=simulate(data.days[val('sample')][num('day')-1],num('beds'),num('buffer'),val('pairing')==='rotated');
+ const done=trace.filter(x=>x.status==='done');
+ const sum=k=>done.reduce((a,r)=>a+r[k],0);
+ const horizon=Math.max(480,...done.map(x=>x.ready),...trace.map(x=>x.candidate));
+ const tile=(n,name)=>'<div><strong>'+n+'</strong>'+name+'</div>';
+ by('daily').innerHTML=tile((trace.length-done.length)+' / '+trace.length,'Canceled')+tile(Math.max(0,done[done.length-1].ready-480),'Overtime min')+tile(sum('blocked'),'Blocked min')+tile(sum(val('clock')),val('clock')==='delay'?'Late start min':'Displaced min');
+ const bar=(what,x,width)=>'<i class="'+what+'" style="left:'+100*x/horizon+'%;width:'+100*width/horizon+'%"></i>';
+ by('scale').textContent='All room strips span minute 0 to '+horizon+'. The thin mark is the buffered appointment. Bed recovery can continue after the room is clear.';
+ by('trace').innerHTML=trace.map((e,j)=>{
+  const ok=e.status==='done';
+  let headline=ok?'Completed':e.status==='cutoff'?'Past 410':'Over 45 late';
+  let spans=ok?bar('procedure',e.candidate,e.duration)+bar('block',e.end,e.blocked)+bar('clean',e.transfer,10):'';
+  let detail=ok?'<p>Procedure ends '+e.end+' · Bed '+e.bed+' from '+e.transfer+' to '+e.release+'. Room ready '+e.ready+'.</p><p>'+e.blocked+' blocked · '+e.delay+' late · '+e.displacement+' from fixed grid (min)</p>':'<p>Canceled. No actual start or cleaning. Room readiness stays at '+e.before+'.</p>';
+  return '<article class="event '+(ok?'':'cancel')+'"><h3>Case '+(j+1)+' <span>'+headline+'</span></h3><div class="mini" aria-hidden="true">'+spans+bar('tick',e.planned,0.01)+'</div><p>Procedure '+e.duration+' · Recovery '+e.recovery+' min</p><p>Fixed '+(j*80)+' · Planned '+e.planned+'<br>Room ready '+e.before+' · '+(ok?'Start ':'Candidate ')+e.candidate+'</p>'+detail+'</article>';
+ }).join('');
+}
+by('ranges').innerHTML=buffers.map((b,i)=>'<div class="boundary" id="range'+i+'"><button data-buf="'+b+'" aria-label="Inspect '+b+' minute buffer">'+b+' min</button><div class="track" aria-hidden="true"></div><span class="bound"></span></div>').join('');
+for(const btn of document.querySelectorAll('[data-buf]'))btn.onclick=()=>{by('buffer').value=btn.dataset.buf;update()};
+for(const id of ['sample','beds','clock','pairing','block','start','buffer'])by(id).onchange=update;
+by('day').onchange=showDay;
+by('cancel').oninput=update;
+by('winner').onclick=()=>{by('buffer').value=picks(options(),val('clock'))[0].buffer;update()};
+function preset(c,w,v){
+ for(const [id,z] of Object.entries({sample:'original',beds:1,pairing:'linked',clock:'delay',cancel:c,start:v,block:w,day:1,buffer:15}))by(id).value=z;
+ update();
+}
+by('reset').onclick=()=>preset(60,0,1);
+by('original').onclick=()=>preset(60,0,0);
+by('blocked').onclick=()=>preset(60,4,1);
+by('tie').onclick=()=>preset(118,0,1);
+preset(60,0,1);
+</script>
+</body>
+</html>

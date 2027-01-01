@@ -1,0 +1,28 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:patient AND TITLE_ABS:journey AND TITLE_ABS:process AND TITLE_ABS:mining AND TITLE_ABS:hospital AND TITLE_ABS:waiting",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Apatient+AND+TITLE_ABS%3Ajourney+AND+TITLE_ABS%3Aprocess+AND+TITLE_ABS%3Amining+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Awaiting&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "32130144",
+   "doi": "10.2196/16410",
+   "pmcid": "PMC7064965",
+   "title": "A Patient-Centered Information System (myED) for Emergency Care Journeys: Design, Development, and Initial Adoption.",
+   "authorString": "Westphal M, Yom-Tov GB, Parush A, Carmeli N, Shaulov A, Shapira C, Rafaeli A.",
+   "pubYear": "2020",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "JMIR formative research",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:50.445509+00:00"
+}

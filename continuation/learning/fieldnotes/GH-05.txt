@@ -1,0 +1,1 @@
+Validate a positive starting population, nonnegative exits and unknowns, and no overlap between the exit and unknown groups. Report comparison-cohort bounds in percent to four decimal places, comparing unrounded values with the reference interval. Touching endpoints count as overlap. Count definition differences separately from numerical overlap.

@@ -1,0 +1,129 @@
+rule,hour,repair,retry,routes,languages,recheck_completed,combinations,possible
+step_order,0,Original,0,0,3,0,0,12
+step_order,0,Original,1,0,3,1,0,12
+step_order,0,Step 2,0,0,2,0,0,12
+step_order,0,Step 2,1,0,2,1,0,12
+step_order,1,Original,0,0,3,0,0,12
+step_order,1,Original,1,0,3,1,0,12
+step_order,1,Step 2,0,0,2,0,0,12
+step_order,1,Step 2,1,0,2,1,0,12
+step_order,2,Original,0,0,3,0,0,12
+step_order,2,Original,1,0,3,1,0,12
+step_order,2,Step 2,0,0,2,0,0,12
+step_order,2,Step 2,1,0,2,1,0,12
+step_order,3,Original,0,0,3,0,0,12
+step_order,3,Original,1,0,3,1,0,12
+step_order,3,Step 2,0,0,2,0,0,12
+step_order,3,Step 2,1,0,2,1,0,12
+step_order,4,Original,0,0,3,0,0,12
+step_order,4,Original,1,0,3,1,0,12
+step_order,4,Step 2,0,0,2,0,0,12
+step_order,4,Step 2,1,0,2,1,0,12
+step_order,5,Original,0,0,3,0,0,12
+step_order,5,Original,1,0,3,1,0,12
+step_order,5,Step 2,0,0,2,0,0,12
+step_order,5,Step 2,1,0,2,1,0,12
+step_order,6,Original,0,2,3,0,0,12
+step_order,6,Original,1,2,3,1,6,12
+step_order,6,Step 2,0,2,2,0,0,12
+step_order,6,Step 2,1,2,2,1,4,12
+step_order,7,Original,0,4,3,0,0,12
+step_order,7,Original,1,4,3,1,12,12
+step_order,7,Step 2,0,4,2,0,0,12
+step_order,7,Step 2,1,4,2,1,8,12
+shortest,0,Original,0,0,3,0,0,12
+shortest,0,Original,1,0,3,1,0,12
+shortest,0,Step 2,0,0,2,0,0,12
+shortest,0,Step 2,1,0,2,1,0,12
+shortest,1,Original,0,0,3,0,0,12
+shortest,1,Original,1,0,3,1,0,12
+shortest,1,Step 2,0,0,2,0,0,12
+shortest,1,Step 2,1,0,2,1,0,12
+shortest,2,Original,0,0,3,0,0,12
+shortest,2,Original,1,0,3,1,0,12
+shortest,2,Step 2,0,0,2,0,0,12
+shortest,2,Step 2,1,0,2,1,0,12
+shortest,3,Original,0,0,3,0,0,12
+shortest,3,Original,1,0,3,1,0,12
+shortest,3,Step 2,0,0,2,0,0,12
+shortest,3,Step 2,1,0,2,1,0,12
+shortest,4,Original,0,1,3,0,0,12
+shortest,4,Original,1,1,3,1,3,12
+shortest,4,Step 2,0,1,2,0,0,12
+shortest,4,Step 2,1,1,2,1,2,12
+shortest,5,Original,0,1,3,0,0,12
+shortest,5,Original,1,1,3,1,3,12
+shortest,5,Step 2,0,1,2,0,0,12
+shortest,5,Step 2,1,1,2,1,2,12
+shortest,6,Original,0,1,3,0,0,12
+shortest,6,Original,1,1,3,1,3,12
+shortest,6,Step 2,0,1,2,0,0,12
+shortest,6,Step 2,1,1,2,1,2,12
+shortest,7,Original,0,4,3,0,0,12
+shortest,7,Original,1,4,3,1,12,12
+shortest,7,Step 2,0,4,2,0,0,12
+shortest,7,Step 2,1,4,2,1,8,12
+minimum_wait,0,Original,0,0,3,0,0,12
+minimum_wait,0,Original,1,0,3,1,0,12
+minimum_wait,0,Step 2,0,0,2,0,0,12
+minimum_wait,0,Step 2,1,0,2,1,0,12
+minimum_wait,1,Original,0,0,3,0,0,12
+minimum_wait,1,Original,1,0,3,1,0,12
+minimum_wait,1,Step 2,0,0,2,0,0,12
+minimum_wait,1,Step 2,1,0,2,1,0,12
+minimum_wait,2,Original,0,0,3,0,0,12
+minimum_wait,2,Original,1,0,3,1,0,12
+minimum_wait,2,Step 2,0,0,2,0,0,12
+minimum_wait,2,Step 2,1,0,2,1,0,12
+minimum_wait,3,Original,0,1,3,0,0,12
+minimum_wait,3,Original,1,1,3,1,3,12
+minimum_wait,3,Step 2,0,1,2,0,0,12
+minimum_wait,3,Step 2,1,1,2,1,2,12
+minimum_wait,4,Original,0,1,3,0,0,12
+minimum_wait,4,Original,1,1,3,1,3,12
+minimum_wait,4,Step 2,0,1,2,0,0,12
+minimum_wait,4,Step 2,1,1,2,1,2,12
+minimum_wait,5,Original,0,1,3,0,0,12
+minimum_wait,5,Original,1,1,3,1,3,12
+minimum_wait,5,Step 2,0,1,2,0,0,12
+minimum_wait,5,Step 2,1,1,2,1,2,12
+minimum_wait,6,Original,0,2,3,0,0,12
+minimum_wait,6,Original,1,2,3,1,6,12
+minimum_wait,6,Step 2,0,2,2,0,0,12
+minimum_wait,6,Step 2,1,2,2,1,4,12
+minimum_wait,7,Original,0,4,3,0,0,12
+minimum_wait,7,Original,1,4,3,1,12,12
+minimum_wait,7,Step 2,0,4,2,0,0,12
+minimum_wait,7,Step 2,1,4,2,1,8,12
+minimum_delay,0,Original,0,0,3,0,0,12
+minimum_delay,0,Original,1,0,3,1,0,12
+minimum_delay,0,Step 2,0,0,2,0,0,12
+minimum_delay,0,Step 2,1,0,2,1,0,12
+minimum_delay,1,Original,0,0,3,0,0,12
+minimum_delay,1,Original,1,0,3,1,0,12
+minimum_delay,1,Step 2,0,0,2,0,0,12
+minimum_delay,1,Step 2,1,0,2,1,0,12
+minimum_delay,2,Original,0,0,3,0,0,12
+minimum_delay,2,Original,1,0,3,1,0,12
+minimum_delay,2,Step 2,0,0,2,0,0,12
+minimum_delay,2,Step 2,1,0,2,1,0,12
+minimum_delay,3,Original,0,1,3,0,0,12
+minimum_delay,3,Original,1,1,3,1,3,12
+minimum_delay,3,Step 2,0,1,2,0,0,12
+minimum_delay,3,Step 2,1,1,2,1,2,12
+minimum_delay,4,Original,0,1,3,0,0,12
+minimum_delay,4,Original,1,1,3,1,3,12
+minimum_delay,4,Step 2,0,1,2,0,0,12
+minimum_delay,4,Step 2,1,1,2,1,2,12
+minimum_delay,5,Original,0,1,3,0,0,12
+minimum_delay,5,Original,1,1,3,1,3,12
+minimum_delay,5,Step 2,0,1,2,0,0,12
+minimum_delay,5,Step 2,1,1,2,1,2,12
+minimum_delay,6,Original,0,2,3,0,0,12
+minimum_delay,6,Original,1,2,3,1,6,12
+minimum_delay,6,Step 2,0,2,2,0,0,12
+minimum_delay,6,Step 2,1,2,2,1,4,12
+minimum_delay,7,Original,0,4,3,0,0,12
+minimum_delay,7,Original,1,4,3,1,12,12
+minimum_delay,7,Step 2,0,4,2,0,0,12
+minimum_delay,7,Step 2,1,4,2,1,8,12

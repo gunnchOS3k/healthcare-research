@@ -1,0 +1,132 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:wearable AND TITLE_ABS:edge AND TITLE_ABS:computing AND TITLE_ABS:privacy AND TITLE_ABS:sensor",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Aedge+AND+TITLE_ABS%3Acomputing+AND+TITLE_ABS%3Aprivacy+AND+TITLE_ABS%3Asensor&format=json&pageSize=6&resultType=core",
+ "total": 13,
+ "records": [
+  {
+   "pmid": "42759707",
+   "doi": "10.1016/j.clinme.2026.100642",
+   "pmcid": "PMC13653934",
+   "title": "Artificial intelligence for detecting fall events, assessing fall risks, and preventing fall occurrences in the elderly: A narrative review.",
+   "authorString": "Shih CC, Lin SH, Yen WJ, Cheng GC, Chen WE, Shiao CC.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Clinical medicine (London, England)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42828042",
+   "doi": "10.3389/fbioe.2026.1948186",
+   "pmcid": "PMC13631400",
+   "title": "Decision-centered wearable biosensors for personalized rehabilitation: integrating multimodal monitoring, artificial intelligence, and closed-loop intervention.",
+   "authorString": "Jia F, Li X, Song H, Liu X, Tang Y, Wen Q, Wu P.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in bioengineering and biotechnology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43054512",
+   "doi": "10.1039/d6ra07557f",
+   "pmcid": "PMC13779687",
+   "title": "AI-enabled gas sensors for breath-based diagnostics: smart mask platforms toward personalized healthcare.",
+   "authorString": "Ghuge RS, George J, Nutalapati V, Sivalingam Y, Di Natale C, Mangalampalli K.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "RSC advances",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42076577",
+   "doi": "10.3390/s26082468",
+   "pmcid": "PMC13120596",
+   "title": "Ubiquitous Non-Wearable Sensor for Human Sedentary Behavior Monitoring and Characterization.",
+   "authorString": "Ye A, Maiti A, Schmidt M, Pedersen SJ.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41534133",
+   "doi": "10.1016/j.bioelechem.2026.109228",
+   "pmcid": null,
+   "title": "From data to diagnosis: A comprehensive review of machine learning-driven wearable sensors in healthcare.",
+   "authorString": "Zhao M, Liu R, Jin S, Ren B, Zhang Q.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Bioelectrochemistry (Amsterdam, Netherlands)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42515272",
+   "doi": "10.3390/s26144384",
+   "pmcid": "PMC13417969",
+   "title": "Deep Learning for Sensor-Based Sport Performance and Health Monitoring: A Review of Wearable, Vision-Based, and Multimodal Sensing Approaches.",
+   "authorString": "Liu L, Hu X, Wei H, Yang Z, Sun T.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:34.101441+00:00"
+}

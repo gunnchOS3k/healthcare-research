@@ -1,0 +1,15 @@
+test_all_windows_and_calendar_intersections (test_service.Dossier.test_all_windows_and_calendar_intersections) ... ok
+test_dossier_cutoffs_ages_and_inclusive_limits (test_service.Dossier.test_dossier_cutoffs_ages_and_inclusive_limits) ... ok
+test_duplicate_timestamp_rejected (test_service.Dossier.test_duplicate_timestamp_rejected) ... ok
+test_chart_and_links (test_service.Packaging.test_chart_and_links) ... ok
+test_controls_and_clean_regeneration (test_service.Packaging.test_controls_and_clean_regeneration) ... ok
+test_only_supplied_inputs (test_service.Packaging.test_only_supplied_inputs) ... ok
+test_all_calendars_and_traces (test_service.Queue.test_all_calendars_and_traces) ... ok
+test_minimum_and_visible_discrepancy (test_service.Queue.test_minimum_and_visible_discrepancy) ... ok
+test_enumeration_and_milestones (test_service.Scheduling.test_enumeration_and_milestones) ... ok
+test_reused_script_is_invalid (test_service.Scheduling.test_reused_script_is_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.261s
+
+OK

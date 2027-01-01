@@ -1,0 +1,36 @@
+{
+  "query": "SRC:MED AND (DOI:10.3389/fdgth.2025.1636775 OR DOI:10.2196/58441)",
+  "screened": "2026-12-27",
+  "records": [
+    {
+      "id": "41122377",
+      "doi": "10.3389/fdgth.2025.1636775",
+      "title": "Streamlining wearable data integration for EHDS: a case study on advancing healthcare interoperability using Garmin devices and FHIR.",
+      "license": "cc by",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "commentCorrectionList": null,
+      "authorString": "Abedian S, Yesakov E, Ostrovskiy S, Hussein R."
+    },
+    {
+      "id": "39365164",
+      "doi": "10.2196/58441",
+      "title": "A Remote Patient Monitoring System With Feedback Mechanisms Using a Smartwatch: Concept, Implementation, and Evaluation Based on the activeDCM Randomized Controlled Trial.",
+      "license": "cc by",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ]
+      },
+      "commentCorrectionList": null,
+      "authorString": "Wettstein R, Sedaghat-Hamedani F, Heinze O, Amr A, Reich C, Betz T, Kayvanpour E, Merzweiler A, B\u00fcsch C, Mohr I, Friedmann-Bette B, Frey N, Dugas M, Meder B."
+    }
+  ]
+}

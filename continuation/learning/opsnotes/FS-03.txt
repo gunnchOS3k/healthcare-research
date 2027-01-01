@@ -1,0 +1,5 @@
+Reconstruction details
+
+Count trays by group size. At each snapshot include orders placed by that minute unless canceled on or before it. A blank cancellation remains active. Final demand is the snapshot at minute 180. Compare the batch list with that final list to determine which trays are retained.
+
+Discarded trays are batch trays missing from final demand. Prepared trays equal final demand plus discards. If the batch finishes after minute 180 all final demand is late. Otherwise only final trays outside the batch are late. Evaluate the allowable late count after summing across all days for the same processing rate.

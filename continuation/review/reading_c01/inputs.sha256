@@ -1,0 +1,11 @@
+3f19bbeb7a38a664730d63f0f7acd588a82b3fae9aacef57c8aa15866935a21e  design.md
+006be31af59df02d92c36fc3f7476adbcd4e470527bbce07da0ea7ec8669cf4e  routes.md
+cd0f740efd9584d19e49e9caea3c68eae2c745b87a32160f2678dd5dda0a725e  bench.csv
+723e778876f6cddffe2a618c61f19cb9ecce05e787f5ef5a696f7d61591cef18  sensitivity.csv
+b891d6dbcb47cb097f7d53a1b910685d3ac54fb8cddf4dcae433980356525597  ../../../projects/WR-01/generate.py
+a7df795a4fdebc611888f10ee693cf88552c3cd82cff4bb77702942467943274  ../../../projects/WR-01/traces.csv
+1d89ff047a3cc06f9aef4d2ac67bf676ece917048ede33cda78e16587203171a  ../../../projects/WR-01/rotations.csv
+b674ffb188446d348a6a180cb36e13156811290d85c939db4df0c5ff692bad11  ../../../projects/WR-01/masks.csv
+270506be9ebebde66becb8123838c5f5b20ed6b0bcdae0aeba6e0fefcb67625c  ../../../projects/WR-01/results/features.csv
+cd718e48cb9e46548378d324dc152e104ec96d4dbb38d4be225f480119d37b1f  ../../../projects/WR-01/results/comparisons.csv
+fcfa52dd26c116ab5cf802ced624194d717fb3cf34a72919a827037d58087964  ../../../projects/WR-01/results/stability.csv

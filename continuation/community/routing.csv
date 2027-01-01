@@ -1,0 +1,10 @@
+unit,age_days,group,language,reply,owner,delay
+A,8,adult,EN,yes,desk1,60
+B,48,adult,ES,no,,40
+C,11,adult,ES,yes,desk2,115
+D,92,teen,EN,yes,desk3,80
+E,7,teen,EN,yes,,25
+F,17,adult,EN,yes,desk4,450
+G,16,teen,,yes,desk5,35
+H,28,,EN,yes,desk6,100
+I,2,teen,ES,yes,desk7,260

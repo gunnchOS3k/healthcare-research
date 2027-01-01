@@ -1,0 +1,399 @@
+inventory_line,project,document,original,md_line,ordinal,start_column,table_column,token,kind,source,csv_or_md_lines,field,denominator,calculation,computed,rounding,printed_minus_computed,result,human_review
+219,PH-02,D01,projects/PH-02/D01.md,1,1,4,,01,identifier,projects/PH-02/D01.md,1,identifier,n/a,"project, candidate or hub ID",,n/a,,identifier only,pending
+220,PH-02,D01,projects/PH-02/D01.md,9,1,288,,2020,metadata,projects/PH-02/D01.md,9,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+220,PH-02,D01,projects/PH-02/D01.md,9,2,293,,2024,metadata,projects/PH-02/D01.md,9,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+220,PH-02,D01,projects/PH-02/D01.md,9,3,496,,201,estimate,projects/PH-02/results/regions.csv,5,included,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,201,exact,0.0,match,pending
+220,PH-02,D01,projects/PH-02/D01.md,9,4,518,,65,estimate,projects/PH-02/results/regions.csv,5,point_above,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,65,exact,0.0,match,pending
+221,PH-02,D01,projects/PH-02/D01.md,15,1,138,,1,reference,projects/PH-02/D01.md,15,reference,n/a,citation locator,,n/a,,reference open,pending
+221,PH-02,D01,projects/PH-02/D01.md,15,2,286,,2,reference,projects/PH-02/D01.md,15,reference,n/a,citation locator,,n/a,,reference open,pending
+222,PH-02,D01,projects/PH-02/D01.md,23,1,95,,-01,identifier,projects/PH-02/D01.md,23,identifier,n/a,"project, candidate or hub ID",,n/a,,identifier only,pending
+222,PH-02,D01,projects/PH-02/D01.md,23,2,104,,2020,metadata,projects/PH-02/D01.md,23,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+222,PH-02,D01,projects/PH-02/D01.md,23,3,109,,2024,metadata,projects/PH-02/D01.md,23,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+222,PH-02,D01,projects/PH-02/D01.md,23,4,158,,28001,metadata,projects/PH-02/D01.md,23,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+222,PH-02,D01,projects/PH-02/D01.md,23,5,169,,28002,metadata,projects/PH-02/D01.md,23,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+222,PH-02,D01,projects/PH-02/D01.md,23,6,221,,"3,4",reference,projects/PH-02/D01.md,23,reference,n/a,citation locator,,n/a,,reference open,pending
+222,PH-02,D01,projects/PH-02/D01.md,23,7,303,,2024,metadata,projects/PH-02/D01.md,23,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+222,PH-02,D01,projects/PH-02/D01.md,23,8,334,,5,metadata,projects/PH-02/D01.md,23,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+223,PH-02,D01,projects/PH-02/D01.md,27,1,71,,28001,metadata,projects/PH-02/D01.md,27,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+223,PH-02,D01,projects/PH-02/D01.md,27,2,82,,011,metadata,projects/PH-02/D01.md,27,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+223,PH-02,D01,projects/PH-02/D01.md,27,3,120,,001,metadata,projects/PH-02/D01.md,27,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+223,PH-02,D01,projects/PH-02/D01.md,27,4,354,,28002,metadata,projects/PH-02/D01.md,27,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+223,PH-02,D01,projects/PH-02/D01.md,27,5,365,,"004,",metadata,projects/PH-02/D01.md,27,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+224,PH-02,D01,projects/PH-02/D01.md,31,1,145,,1.5,assumption,projects/PH-02/D01.md,31,assumption,n/a,illustrative joint ratio threshold,,n/a,,assumption open,pending
+224,PH-02,D01,projects/PH-02/D01.md,31,2,196,,1.5,assumption,projects/PH-02/D01.md,31,assumption,n/a,illustrative joint ratio threshold,,n/a,,assumption open,pending
+225,PH-02,D01,projects/PH-02/D01.md,37,1,67,,90%,assumption,projects/PH-02/D01.md,37,assumption,n/a,survey margin confidence and percent conversion,,n/a,,assumption open,pending
+225,PH-02,D01,projects/PH-02/D01.md,37,2,80,,6,reference,projects/PH-02/D01.md,37,reference,n/a,citation locator,,n/a,,reference open,pending
+225,PH-02,D01,projects/PH-02/D01.md,37,3,227,,100,assumption,projects/PH-02/D01.md,37,assumption,n/a,survey margin confidence and percent conversion,,n/a,,assumption open,pending
+225,PH-02,D01,projects/PH-02/D01.md,37,4,467,,100,assumption,projects/PH-02/D01.md,37,assumption,n/a,survey margin confidence and percent conversion,,n/a,,assumption open,pending
+226,PH-02,D01,projects/PH-02/D01.md,39,1,109,,100,assumption,projects/PH-02/D01.md,39,assumption,n/a,upper endpoint clip,,n/a,,assumption open,pending
+227,PH-02,D01,projects/PH-02/D01.md,49,1,5,,206,estimate,projects/PH-02/results/regions.csv,5,all_tracts,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,206,exact,0.0,match,pending
+227,PH-02,D01,projects/PH-02/D01.md,49,2,98,,201,estimate,projects/PH-02/results/regions.csv,5,included,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,201,exact,0.0,match,pending
+227,PH-02,D01,projects/PH-02/D01.md,49,3,131,,"307,402",estimate,projects/PH-02/results/regions.csv,5,households,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,307402,exact,0.0,match,pending
+227,PH-02,D01,projects/PH-02/D01.md,49,4,227,,"29,304",estimate,projects/PH-02/results/regions.csv,5,no_broadband,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,29304,exact,0.0,match,pending
+227,PH-02,D01,projects/PH-02/D01.md,49,5,238,,"16,438",estimate,projects/PH-02/results/regions.csv,5,no_device,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,16438,exact,0.0,match,pending
+227,PH-02,D01,projects/PH-02/D01.md,49,6,315,,11.36%,estimate,projects/PH-02/results/atlas.csv,2-202,point_broadband,201,unweighted mean across positive denominators,11.358218755122099,nearest 2 decimals,0.0017812448779004342,match,pending
+227,PH-02,D01,projects/PH-02/D01.md,49,7,326,,6.48%,estimate,projects/PH-02/results/atlas.csv,2-202,point_device,201,unweighted mean across positive denominators,6.475004820927809,nearest 2 decimals,0.004995179072191824,match,pending
+227,PH-02,D01,projects/PH-02/D01.md,49,8,394,,1,identifier,projects/PH-02/D01.md,49,identifier,n/a,table number,,n/a,,identifier only,pending
+228,PH-02,D01,projects/PH-02/D01.md,51,1,9,,1,identifier,projects/PH-02/D01.md,51,identifier,n/a,table number,,n/a,,identifier only,pending
+229,PH-02,D01,projects/PH-02/D01.md,55,1,10,2,131,estimate,projects/PH-02/results/regions.csv,2,included,132,count positive household tracts,131,exact,0.0,match,pending
+229,PH-02,D01,projects/PH-02/D01.md,55,2,16,3,"195,130",estimate,projects/PH-02/results/regions.csv,2,households,131,sum tract households,195130,exact,0.0,match,pending
+229,PH-02,D01,projects/PH-02/D01.md,55,3,26,4,10.34%,estimate,projects/PH-02/results/regions.csv,2,broadband_pct,195130,100 times summed broadband complement / households,10.338748526623277,nearest 2 decimals,0.0012514733767226005,match,pending
+229,PH-02,D01,projects/PH-02/D01.md,55,4,35,5,5.91%,estimate,projects/PH-02/results/regions.csv,2,device_pct,195130,100 times summed no computer / households,5.910931174089069,nearest 2 decimals,-0.0009311740890689535,match,pending
+229,PH-02,D01,projects/PH-02/D01.md,55,5,43,6,54,estimate,projects/PH-02/results/regions.csv,2,point_above,131,count both local rates strictly above fixed regional rates,54,exact,0.0,match,pending
+230,PH-02,D01,projects/PH-02/D01.md,56,1,12,2,40,estimate,projects/PH-02/results/regions.csv,3,included,43,count positive household tracts,40,exact,0.0,match,pending
+230,PH-02,D01,projects/PH-02/D01.md,56,2,17,3,"68,639",estimate,projects/PH-02/results/regions.csv,3,households,40,sum tract households,68639,exact,0.0,match,pending
+230,PH-02,D01,projects/PH-02/D01.md,56,3,26,4,7.05%,estimate,projects/PH-02/results/regions.csv,3,broadband_pct,68639,100 times summed broadband complement / households,7.04555719051851,nearest 2 decimals,0.0044428094814898955,match,pending
+230,PH-02,D01,projects/PH-02/D01.md,56,4,34,5,3.66%,estimate,projects/PH-02/results/regions.csv,3,device_pct,68639,100 times summed no computer / households,3.6611838750564547,nearest 2 decimals,-0.0011838750564545641,match,pending
+230,PH-02,D01,projects/PH-02/D01.md,56,5,42,6,3,estimate,projects/PH-02/results/regions.csv,3,point_above,40,count both local rates strictly above fixed regional rates,3,exact,0.0,match,pending
+231,PH-02,D01,projects/PH-02/D01.md,57,1,13,2,30,estimate,projects/PH-02/results/regions.csv,4,included,31,count positive household tracts,30,exact,0.0,match,pending
+231,PH-02,D01,projects/PH-02/D01.md,57,2,18,3,"43,633",estimate,projects/PH-02/results/regions.csv,4,households,30,sum tract households,43633,exact,0.0,match,pending
+231,PH-02,D01,projects/PH-02/D01.md,57,3,27,4,9.84%,estimate,projects/PH-02/results/regions.csv,4,broadband_pct,43633,100 times summed broadband complement / households,9.841175257259414,nearest 2 decimals,-0.0011752572594136979,match,pending
+231,PH-02,D01,projects/PH-02/D01.md,57,4,35,5,5.48%,estimate,projects/PH-02/results/regions.csv,4,device_pct,43633,100 times summed no computer / households,5.479797401049664,nearest 2 decimals,0.00020259895033625241,match,pending
+231,PH-02,D01,projects/PH-02/D01.md,57,5,43,6,8,estimate,projects/PH-02/results/regions.csv,4,point_above,30,count both local rates strictly above fixed regional rates,8,exact,0.0,match,pending
+232,PH-02,D01,projects/PH-02/D01.md,58,1,12,2,201,estimate,projects/PH-02/results/regions.csv,5,included,206,count positive household tracts,201,exact,0.0,match,pending
+232,PH-02,D01,projects/PH-02/D01.md,58,2,18,3,"307,402",estimate,projects/PH-02/results/regions.csv,5,households,201,sum tract households,307402,exact,0.0,match,pending
+232,PH-02,D01,projects/PH-02/D01.md,58,3,28,4,9.53%,estimate,projects/PH-02/results/regions.csv,5,broadband_pct,307402,100 times summed broadband complement / households,9.53279419131951,nearest 2 decimals,-0.0027941913195110857,match,pending
+232,PH-02,D01,projects/PH-02/D01.md,58,4,36,5,5.35%,estimate,projects/PH-02/results/regions.csv,5,device_pct,307402,100 times summed no computer / households,5.347395267434825,nearest 2 decimals,0.0026047325651745723,match,pending
+232,PH-02,D01,projects/PH-02/D01.md,58,5,44,6,65,estimate,projects/PH-02/results/regions.csv,5,point_above,201,count both local rates strictly above fixed regional rates,65,exact,0.0,match,pending
+233,PH-02,D01,projects/PH-02/D01.md,60,1,5,,65,estimate,projects/PH-02/results/regions.csv,5,point_above,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,65,exact,0.0,match,pending
+233,PH-02,D01,projects/PH-02/D01.md,60,2,60,,"76,686",estimate,projects/PH-02/results/regions.csv,5,point_households,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,76686,exact,0.0,match,pending
+233,PH-02,D01,projects/PH-02/D01.md,60,3,100,,23,estimate,projects/PH-02/results/atlas.csv,2-202,point_broadband,201,count above fixed regional rate on this measure alone,23,exact,0.0,match,pending
+233,PH-02,D01,projects/PH-02/D01.md,60,4,157,,23,estimate,projects/PH-02/results/atlas.csv,2-202,point_device,201,count above fixed regional rate on this measure alone,23,exact,0.0,match,pending
+233,PH-02,D01,projects/PH-02/D01.md,60,5,311,,"16,071",estimate,projects/PH-02/results/regions.csv,5,both_max,201,sum tractwise minimum of two marginal counts,16071,exact,0.0,match,pending
+234,PH-02,D01,projects/PH-02/D01.md,64,1,201,,304,tract ID,projects/PH-02/results/atlas.csv,54,tract,tract label,match full GEO_ID within named county,304.0,exact,0.0,identifier located,pending
+234,PH-02,D01,projects/PH-02/D01.md,64,2,209,,123,tract ID,projects/PH-02/results/atlas.csv,26,tract,tract label,match full GEO_ID within named county,123.0,exact,0.0,identifier located,pending
+234,PH-02,D01,projects/PH-02/D01.md,64,3,299,,128,tract ID,projects/PH-02/results/atlas.csv,31,tract,tract label,match full GEO_ID within named county,128.0,exact,0.0,identifier located,pending
+234,PH-02,D01,projects/PH-02/D01.md,64,4,397,,31.42%,estimate,projects/PH-02/results/atlas.csv,31,point_broadband,643,100 times broadband complement / N,31.41524105754277,nearest 2 decimals,0.004758942457232962,match,pending
+234,PH-02,D01,projects/PH-02/D01.md,64,5,428,,4.20%,estimate,projects/PH-02/results/atlas.csv,31,point_device,643,100 times no computer / N,4.199066874027994,nearest 2 decimals,0.0009331259720060103,match,pending
+235,PH-02,D01,projects/PH-02/D01.md,66,1,9,,2,identifier,projects/PH-02/D01.md,66,identifier,n/a,table number,,n/a,,identifier only,pending
+236,PH-02,D01,projects/PH-02/D01.md,70,1,3,1,5,setting,projects/PH-02/results/sensitivity.csv,2,size,positive tracts,list length,5,exact,0.0,setting reproduced,pending
+236,PH-02,D01,projects/PH-02/D01.md,70,2,7,2,5,estimate,projects/PH-02/results/sensitivity.csv,2,joint_point,5,intersect ranked IDs with point joint IDs,5,exact,0.0,match,pending
+236,PH-02,D01,projects/PH-02/D01.md,70,3,11,3,5,estimate,projects/PH-02/results/sensitivity.csv,3,joint_point,5,intersect ranked IDs with point joint IDs,5,exact,0.0,match,pending
+236,PH-02,D01,projects/PH-02/D01.md,70,4,15,4,3,estimate,projects/PH-02/results/sensitivity.csv,7,joint_point,5,intersect ranked IDs with point joint IDs,3,exact,0.0,match,pending
+236,PH-02,D01,projects/PH-02/D01.md,70,5,19,5,4,estimate,projects/PH-02/results/sensitivity.csv,10,joint_point,5,intersect ranked IDs with point joint IDs,4,exact,0.0,match,pending
+237,PH-02,D01,projects/PH-02/D01.md,71,1,3,1,10,setting,projects/PH-02/results/sensitivity.csv,11,size,positive tracts,list length,10,exact,0.0,setting reproduced,pending
+237,PH-02,D01,projects/PH-02/D01.md,71,2,8,2,7,estimate,projects/PH-02/results/sensitivity.csv,11,joint_point,10,intersect ranked IDs with point joint IDs,7,exact,0.0,match,pending
+237,PH-02,D01,projects/PH-02/D01.md,71,3,12,3,8,estimate,projects/PH-02/results/sensitivity.csv,12,joint_point,10,intersect ranked IDs with point joint IDs,8,exact,0.0,match,pending
+237,PH-02,D01,projects/PH-02/D01.md,71,4,16,4,6,estimate,projects/PH-02/results/sensitivity.csv,16,joint_point,10,intersect ranked IDs with point joint IDs,6,exact,0.0,match,pending
+237,PH-02,D01,projects/PH-02/D01.md,71,5,20,5,8,estimate,projects/PH-02/results/sensitivity.csv,19,joint_point,10,intersect ranked IDs with point joint IDs,8,exact,0.0,match,pending
+238,PH-02,D01,projects/PH-02/D01.md,72,1,3,1,20,setting,projects/PH-02/results/sensitivity.csv,20,size,positive tracts,list length,20,exact,0.0,setting reproduced,pending
+238,PH-02,D01,projects/PH-02/D01.md,72,2,8,2,15,estimate,projects/PH-02/results/sensitivity.csv,20,joint_point,20,intersect ranked IDs with point joint IDs,15,exact,0.0,match,pending
+238,PH-02,D01,projects/PH-02/D01.md,72,3,13,3,17,estimate,projects/PH-02/results/sensitivity.csv,21,joint_point,20,intersect ranked IDs with point joint IDs,17,exact,0.0,match,pending
+238,PH-02,D01,projects/PH-02/D01.md,72,4,18,4,10,estimate,projects/PH-02/results/sensitivity.csv,25,joint_point,20,intersect ranked IDs with point joint IDs,10,exact,0.0,match,pending
+238,PH-02,D01,projects/PH-02/D01.md,72,5,23,5,16,estimate,projects/PH-02/results/sensitivity.csv,28,joint_point,20,intersect ranked IDs with point joint IDs,16,exact,0.0,match,pending
+239,PH-02,D01,projects/PH-02/D01.md,74,1,40,,34,estimate,projects/PH-02/results/regions.csv,5,broadband_fallback,201,count negative subset radicands,34,exact,0.0,match,pending
+239,PH-02,D01,projects/PH-02/D01.md,74,2,165,,65,estimate,projects/PH-02/results/regions.csv,5,point_above,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,65,exact,0.0,match,pending
+239,PH-02,D01,projects/PH-02/D01.md,74,3,209,,130,estimate,projects/PH-02/results/regions.csv,5,upper_above,206 source rows or 201 populated tracts,regional count from tract sums or joint ratio > 1,130,exact,0.0,match,pending
+239,PH-02,D01,projects/PH-02/D01.md,74,4,231,,"113,",tract ID,projects/PH-02/results/atlas.csv,16,tract,tract label,match full GEO_ID within named county,113.0,exact,0.0,identifier located,pending
+239,PH-02,D01,projects/PH-02/D01.md,74,5,236,,"117,",tract ID,projects/PH-02/results/atlas.csv,20,tract,tract label,match full GEO_ID within named county,117.0,exact,0.0,identifier located,pending
+239,PH-02,D01,projects/PH-02/D01.md,74,6,241,,119,tract ID,projects/PH-02/results/atlas.csv,22,tract,tract label,match full GEO_ID within named county,119.0,exact,0.0,identifier located,pending
+239,PH-02,D01,projects/PH-02/D01.md,74,7,249,,304,tract ID,projects/PH-02/results/atlas.csv,54,tract,tract label,match full GEO_ID within named county,304.0,exact,0.0,identifier located,pending
+240,PH-02,D01,projects/PH-02/D01.md,76,1,15,,426.02,tract ID,projects/PH-02/results/atlas.csv,158,tract,tract label,match full GEO_ID within named county,426.02,nearest 2 decimals,0.0,identifier located,pending
+240,PH-02,D01,projects/PH-02/D01.md,76,2,31,,40,estimate,projects/PH-02/results/atlas.csv,158,households,40,total count,40,exact,0.0,match,pending
+240,PH-02,D01,projects/PH-02/D01.md,76,3,69,,42.5%,estimate,projects/PH-02/results/atlas.csv,158,point_broadband,40,both gap shares equal 100 times marginal count / N,42.5,nearest 1 decimals,0.0,match,pending
+240,PH-02,D01,projects/PH-02/D01.md,76,4,103,,63.3,estimate,projects/PH-02/results/atlas.csv,158,broadband_moe_pp,40,subset or ratio margin on subscribers,63.28457552990302,nearest 1 decimals,0.015424470096974119,match,pending
+240,PH-02,D01,projects/PH-02/D01.md,76,5,112,,60.6,estimate,projects/PH-02/results/atlas.csv,158,device_moe_pp,40,subset or ratio margin on no computer,60.59032513528872,nearest 1 decimals,0.009674864711278985,match,pending
+240,PH-02,D01,projects/PH-02/D01.md,76,6,307,,91,estimate,projects/PH-02/results/atlas.csv,2-202,lower_joint,201,count zero clipped lower joint scores,91,exact,0.0,match,pending
+241,PH-02,D01,projects/PH-02/D01.md,80,1,141,,304,tract ID,projects/PH-02/results/atlas.csv,54,tract,tract label,match full GEO_ID within named county,304.0,exact,0.0,identifier located,pending
+241,PH-02,D01,projects/PH-02/D01.md,80,2,395,,128,tract ID,projects/PH-02/results/atlas.csv,31,tract,tract label,match full GEO_ID within named county,128.0,exact,0.0,identifier located,pending
+242,PH-02,D01,projects/PH-02/D01.md,82,1,120,,"6,513",estimate,projects/PH-02/results/sensitivity.csv,13,households,10,sum households in list,6513,exact,0.0,match,pending
+242,PH-02,D01,projects/PH-02/D01.md,82,2,160,,"9,729",estimate,projects/PH-02/results/sensitivity.csv,16,households,10,sum households in list,9729,exact,0.0,match,pending
+243,PH-02,D01,projects/PH-02/D01.md,98,1,1,,1,reference,projects/PH-02/D01.md,98,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+243,PH-02,D01,projects/PH-02/D01.md,98,2,141,,37079871,reference,projects/PH-02/D01.md,98,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+243,PH-02,D01,projects/PH-02/D01.md,98,3,206,,2023,reference,projects/PH-02/D01.md,98,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+243,PH-02,D01,projects/PH-02/D01.md,98,4,216,,10.1097,reference,projects/PH-02/D01.md,98,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+243,PH-02,D01,projects/PH-02/D01.md,98,5,228,,0000000000003797,reference,projects/PH-02/D01.md,98,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+244,PH-02,D01,projects/PH-02/D01.md,99,1,1,,2,reference,projects/PH-02/D01.md,99,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+244,PH-02,D01,projects/PH-02/D01.md,99,2,114,,35692853,reference,projects/PH-02/D01.md,99,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+244,PH-02,D01,projects/PH-02/D01.md,99,3,173,,2022,reference,projects/PH-02/D01.md,99,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+245,PH-02,D01,projects/PH-02/D01.md,100,1,1,,3,reference,projects/PH-02/D01.md,100,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+245,PH-02,D01,projects/PH-02/D01.md,100,2,59,,28001,reference,projects/PH-02/D01.md,100,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+245,PH-02,D01,projects/PH-02/D01.md,100,3,94,,2024,reference,projects/PH-02/D01.md,100,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+245,PH-02,D01,projects/PH-02/D01.md,100,4,106,,5,reference,projects/PH-02/D01.md,100,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+245,PH-02,D01,projects/PH-02/D01.md,100,5,116,,28001,reference,projects/PH-02/D01.md,100,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+245,PH-02,D01,projects/PH-02/D01.md,100,6,156,,2020,reference,projects/PH-02/D01.md,100,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+245,PH-02,D01,projects/PH-02/D01.md,100,7,161,,2024,reference,projects/PH-02/D01.md,100,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+246,PH-02,D01,projects/PH-02/D01.md,101,1,1,,4,reference,projects/PH-02/D01.md,101,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+246,PH-02,D01,projects/PH-02/D01.md,101,2,85,,28002,reference,projects/PH-02/D01.md,101,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+246,PH-02,D01,projects/PH-02/D01.md,101,3,120,,2024,reference,projects/PH-02/D01.md,101,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+246,PH-02,D01,projects/PH-02/D01.md,101,4,132,,5,reference,projects/PH-02/D01.md,101,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+246,PH-02,D01,projects/PH-02/D01.md,101,5,142,,28002,reference,projects/PH-02/D01.md,101,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+246,PH-02,D01,projects/PH-02/D01.md,101,6,182,,2020,reference,projects/PH-02/D01.md,101,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+246,PH-02,D01,projects/PH-02/D01.md,101,7,187,,2024,reference,projects/PH-02/D01.md,101,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+247,PH-02,D01,projects/PH-02/D01.md,102,1,1,,5,reference,projects/PH-02/D01.md,102,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+247,PH-02,D01,projects/PH-02/D01.md,102,2,61,,2,reference,projects/PH-02/D01.md,102,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+247,PH-02,D01,projects/PH-02/D01.md,102,3,108,,2024,reference,projects/PH-02/D01.md,102,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+247,PH-02,D01,projects/PH-02/D01.md,102,4,123,,2024,reference,projects/PH-02/D01.md,102,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+247,PH-02,D01,projects/PH-02/D01.md,102,5,139,,18,reference,projects/PH-02/D01.md,102,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+247,PH-02,D01,projects/PH-02/D01.md,102,6,148,,2024,reference,projects/PH-02/D01.md,102,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+248,PH-02,D01,projects/PH-02/D01.md,103,1,1,,6,reference,projects/PH-02/D01.md,103,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+248,PH-02,D01,projects/PH-02/D01.md,103,2,117,,2,reference,projects/PH-02/D01.md,103,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+248,PH-02,D01,projects/PH-02/D01.md,103,3,181,,2024,reference,projects/PH-02/D01.md,103,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+248,PH-02,D01,projects/PH-02/D01.md,103,4,226,,2024,reference,projects/PH-02/D01.md,103,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+248,PH-02,D01,projects/PH-02/D01.md,103,5,238,,3,reference,projects/PH-02/D01.md,103,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+248,PH-02,D01,projects/PH-02/D01.md,103,6,240,,4,reference,projects/PH-02/D01.md,103,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+249,PH-01,D02,projects/PH-01/D02.md,1,1,4,,02,identifier,projects/PH-01/D02.md,1,identifier,n/a,"project, candidate or hub ID",,n/a,,identifier only,pending
+250,PH-01,D02,projects/PH-01/D02.md,5,1,40,,-01,identifier,projects/PH-01/D02.md,5,identifier,n/a,"project, candidate or hub ID",,n/a,,identifier only,pending
+251,PH-01,D02,projects/PH-01/D02.md,11,1,44,,2020,metadata,projects/PH-01/D02.md,11,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+251,PH-01,D02,projects/PH-01/D02.md,11,2,49,,2024,metadata,projects/PH-01/D02.md,11,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+251,PH-01,D02,projects/PH-01/D02.md,11,3,176,,206,estimate,projects/PH-01/tracts.csv,2-207,B08201_E001,206,count all rows,206,exact,0.0,match,pending
+252,PH-01,D02,projects/PH-01/D02.md,13,1,65,,"18,435",estimate,projects/PH-01/results/areas.csv,3-5,no_vehicle,3 Indiana counties,sum Indiana only,18435,exact,0.0,match,pending
+252,PH-01,D02,projects/PH-01/D02.md,13,2,118,,"307,402",estimate,projects/PH-01/results/areas.csv,3-5,households,3 Indiana counties,sum Indiana only,307402,exact,0.0,match,pending
+252,PH-01,D02,projects/PH-01/D02.md,13,3,138,,6.00%,estimate,projects/PH-01/results/areas.csv,3-5,no_vehicle_pct,307402,100 times pooled no vehicle / households,5.997033200824978,nearest 2 decimals,0.0029667991750219613,match,pending
+252,PH-01,D02,projects/PH-01/D02.md,13,4,335,,30,setting,projects/PH-01/results/scenarios.csv,3 7 11,cutoff_min,scenario,setting present in reconstructed grid,30,exact,0.0,setting reproduced,pending
+252,PH-01,D02,projects/PH-01/D02.md,13,5,429,,17.81%,model,projects/PH-01/results/scenarios.csv,7,no_vehicle_coverage_pct,18435,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",17.80851640900461,nearest 2 decimals,0.0014835909953880844,match,pending
+252,PH-01,D02,projects/PH-01/D02.md,13,6,439,,2.51%,model,projects/PH-01/results/scenarios.csv,11,no_vehicle_coverage_pct,18435,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",2.5061025223759152,nearest 2 decimals,0.0038974776240845443,match,pending
+252,PH-01,D02,projects/PH-01/D02.md,13,7,490,,10,setting,projects/PH-01/results/scenarios.csv,6 7 8 9,wait_min,scenario,setting present in reconstructed grid,10,exact,0.0,setting reproduced,pending
+252,PH-01,D02,projects/PH-01/D02.md,13,8,496,,20,setting,projects/PH-01/results/scenarios.csv,10 11 12 13,wait_min,scenario,setting present in reconstructed grid,20,exact,0.0,setting reproduced,pending
+253,PH-01,D02,projects/PH-01/D02.md,21,1,119,,1,reference,projects/PH-01/D02.md,21,reference,n/a,citation locator,,n/a,,reference open,pending
+253,PH-01,D02,projects/PH-01/D02.md,21,2,360,,2,reference,projects/PH-01/D02.md,21,reference,n/a,citation locator,,n/a,,reference open,pending
+254,PH-01,D02,projects/PH-01/D02.md,29,1,26,,2024,metadata,projects/PH-01/D02.md,29,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+254,PH-01,D02,projects/PH-01/D02.md,29,2,59,,08201,metadata,projects/PH-01/D02.md,29,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+254,PH-01,D02,projects/PH-01/D02.md,29,3,159,,3,reference,projects/PH-01/D02.md,29,reference,n/a,citation locator,,n/a,,reference open,pending
+254,PH-01,D02,projects/PH-01/D02.md,29,4,213,,2024,metadata,projects/PH-01/D02.md,29,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+254,PH-01,D02,projects/PH-01/D02.md,29,5,252,,4,reference,projects/PH-01/D02.md,29,reference,n/a,citation locator,,n/a,,reference open,pending
+254,PH-01,D02,projects/PH-01/D02.md,29,6,469,,206,estimate,projects/PH-01/tracts.csv,2-207,B08201_E001,206,count all rows,206,exact,0.0,match,pending
+254,PH-01,D02,projects/PH-01/D02.md,29,7,578,,201,estimate,projects/PH-01/tracts.csv,2-207,B08201_E001,206,count positive rows,201,exact,0.0,match,pending
+255,PH-01,D02,projects/PH-01/D02.md,31,1,101,,100,assumption,projects/PH-01/D02.md,31,assumption,n/a,"percentage conversion, margin confidence or clipping",,n/a,,assumption open,pending
+255,PH-01,D02,projects/PH-01/D02.md,31,2,180,,5,reference,projects/PH-01/D02.md,31,reference,n/a,citation locator,,n/a,,reference open,pending
+255,PH-01,D02,projects/PH-01/D02.md,31,3,211,,90%,assumption,projects/PH-01/D02.md,31,assumption,n/a,"percentage conversion, margin confidence or clipping",,n/a,,assumption open,pending
+255,PH-01,D02,projects/PH-01/D02.md,31,4,246,,100,assumption,projects/PH-01/D02.md,31,assumption,n/a,"percentage conversion, margin confidence or clipping",,n/a,,assumption open,pending
+255,PH-01,D02,projects/PH-01/D02.md,31,5,435,,0,assumption,projects/PH-01/D02.md,31,assumption,n/a,"percentage conversion, margin confidence or clipping",,n/a,,assumption open,pending
+255,PH-01,D02,projects/PH-01/D02.md,31,6,437,,100%,assumption,projects/PH-01/D02.md,31,assumption,n/a,"percentage conversion, margin confidence or clipping",,n/a,,assumption open,pending
+256,PH-01,D02,projects/PH-01/D02.md,33,1,240,,"307,402",estimate,projects/PH-01/results/areas.csv,3-5,households,3 Indiana counties,sum Indiana only,307402,exact,0.0,match,pending
+257,PH-01,D02,projects/PH-01/D02.md,35,1,122,,0.01,assumption,projects/PH-01/D02.md,35,assumption,n/a,"hub rounding, distance, multiplier, speed or waiting",,n/a,,assumption open,pending
+257,PH-01,D02,projects/PH-01/D02.md,35,2,256,,83,assumption,projects/PH-01/D02.md,35,assumption,n/a,"hub rounding, distance, multiplier, speed or waiting",,n/a,,assumption open,pending
+257,PH-01,D02,projects/PH-01/D02.md,35,3,290,,111,assumption,projects/PH-01/D02.md,35,assumption,n/a,"hub rounding, distance, multiplier, speed or waiting",,n/a,,assumption open,pending
+257,PH-01,D02,projects/PH-01/D02.md,35,4,395,,1.25,assumption,projects/PH-01/D02.md,35,assumption,n/a,"hub rounding, distance, multiplier, speed or waiting",,n/a,,assumption open,pending
+257,PH-01,D02,projects/PH-01/D02.md,35,5,421,,45,assumption,projects/PH-01/D02.md,35,assumption,n/a,"hub rounding, distance, multiplier, speed or waiting",,n/a,,assumption open,pending
+257,PH-01,D02,projects/PH-01/D02.md,35,6,456,,24,assumption,projects/PH-01/D02.md,35,assumption,n/a,"hub rounding, distance, multiplier, speed or waiting",,n/a,,assumption open,pending
+257,PH-01,D02,projects/PH-01/D02.md,35,7,523,,10,assumption,projects/PH-01/D02.md,35,assumption,n/a,"hub rounding, distance, multiplier, speed or waiting",,n/a,,assumption open,pending
+257,PH-01,D02,projects/PH-01/D02.md,35,8,529,,20,assumption,projects/PH-01/D02.md,35,assumption,n/a,"hub rounding, distance, multiplier, speed or waiting",,n/a,,assumption open,pending
+258,PH-01,D02,projects/PH-01/D02.md,37,1,94,,60,assumption,projects/PH-01/D02.md,37,assumption,n/a,"minute conversion, cutoffs and multipliers",,n/a,,assumption open,pending
+258,PH-01,D02,projects/PH-01/D02.md,37,2,155,,"15,",assumption,projects/PH-01/D02.md,37,assumption,n/a,"minute conversion, cutoffs and multipliers",,n/a,,assumption open,pending
+258,PH-01,D02,projects/PH-01/D02.md,37,3,159,,"30,",assumption,projects/PH-01/D02.md,37,assumption,n/a,"minute conversion, cutoffs and multipliers",,n/a,,assumption open,pending
+258,PH-01,D02,projects/PH-01/D02.md,37,4,163,,45,assumption,projects/PH-01/D02.md,37,assumption,n/a,"minute conversion, cutoffs and multipliers",,n/a,,assumption open,pending
+258,PH-01,D02,projects/PH-01/D02.md,37,5,169,,60,assumption,projects/PH-01/D02.md,37,assumption,n/a,"minute conversion, cutoffs and multipliers",,n/a,,assumption open,pending
+258,PH-01,D02,projects/PH-01/D02.md,37,6,402,,1.00,assumption,projects/PH-01/D02.md,37,assumption,n/a,"minute conversion, cutoffs and multipliers",,n/a,,assumption open,pending
+258,PH-01,D02,projects/PH-01/D02.md,37,7,410,,1.50,assumption,projects/PH-01/D02.md,37,assumption,n/a,"minute conversion, cutoffs and multipliers",,n/a,,assumption open,pending
+258,PH-01,D02,projects/PH-01/D02.md,37,8,422,,30,assumption,projects/PH-01/D02.md,37,assumption,n/a,"minute conversion, cutoffs and multipliers",,n/a,,assumption open,pending
+259,PH-01,D02,projects/PH-01/D02.md,41,1,9,,1,identifier,projects/PH-01/D02.md,41,identifier,n/a,table number,,n/a,,identifier only,pending
+259,PH-01,D02,projects/PH-01/D02.md,41,2,33,,2020,metadata,projects/PH-01/D02.md,41,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+259,PH-01,D02,projects/PH-01/D02.md,41,3,38,,2024,metadata,projects/PH-01/D02.md,41,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+259,PH-01,D02,projects/PH-01/D02.md,41,4,135,,90%,assumption,projects/PH-01/D02.md,41,assumption,n/a,confidence convention,,n/a,,assumption open,pending
+260,PH-01,D02,projects/PH-01/D02.md,45,1,17,2,"195,130",estimate,projects/PH-01/results/areas.csv,3,households,195130,B08201 E001,195130,exact,0.0,match,pending
+260,PH-01,D02,projects/PH-01/D02.md,45,2,27,3,"14,036",estimate,projects/PH-01/results/areas.csv,3,no_vehicle,195130,B08201 E002,14036,exact,0.0,match,pending
+260,PH-01,D02,projects/PH-01/D02.md,45,3,36,3,"1,079",estimate,projects/PH-01/results/areas.csv,3,no_vehicle_moe,195130,B08201 M002,1079,exact,0.0,match,pending
+260,PH-01,D02,projects/PH-01/D02.md,45,4,44,4,7.19%,estimate,projects/PH-01/results/areas.csv,3,no_vehicle_pct,195130,100 times E002 / E001,7.1931532824271,nearest 2 decimals,-0.0031532824270996684,match,pending
+260,PH-01,D02,projects/PH-01/D02.md,45,5,52,4,0.55,estimate,projects/PH-01/results/areas.csv,3,moe_pp,195130,subset margin in percentage points,0.5518452530549276,nearest 2 decimals,-0.0018452530549275536,match,pending
+260,PH-01,D02,projects/PH-01/D02.md,45,6,59,5,7.14%,estimate,projects/PH-01/results/areas.csv,3,standardized_pct,195130,sum size-specific shares times common Indiana weights from 307402 households,7.143694799121252,nearest 2 decimals,-0.003694799121252146,match,pending
+261,PH-01,D02,projects/PH-01/D02.md,46,1,19,2,"68,639",estimate,projects/PH-01/results/areas.csv,4,households,68639,B08201 E001,68639,exact,0.0,match,pending
+261,PH-01,D02,projects/PH-01/D02.md,46,2,28,3,"2,320",estimate,projects/PH-01/results/areas.csv,4,no_vehicle,68639,B08201 E002,2320,exact,0.0,match,pending
+261,PH-01,D02,projects/PH-01/D02.md,46,3,36,3,466,estimate,projects/PH-01/results/areas.csv,4,no_vehicle_moe,68639,B08201 M002,466,exact,0.0,match,pending
+261,PH-01,D02,projects/PH-01/D02.md,46,4,42,4,3.38%,estimate,projects/PH-01/results/areas.csv,4,no_vehicle_pct,68639,100 times E002 / E001,3.380002622415828,nearest 2 decimals,-2.6224158280463428e-06,match,pending
+261,PH-01,D02,projects/PH-01/D02.md,46,5,50,4,0.68,estimate,projects/PH-01/results/areas.csv,4,moe_pp,68639,subset margin in percentage points,0.6784368114029967,nearest 2 decimals,0.0015631885970033288,match,pending
+261,PH-01,D02,projects/PH-01/D02.md,46,6,57,5,3.51%,estimate,projects/PH-01/results/areas.csv,4,standardized_pct,68639,sum size-specific shares times common Indiana weights from 307402 households,3.505044304339662,nearest 2 decimals,0.0049556956603376,match,pending
+262,PH-01,D02,projects/PH-01/D02.md,47,1,20,2,"43,633",estimate,projects/PH-01/results/areas.csv,5,households,43633,B08201 E001,43633,exact,0.0,match,pending
+262,PH-01,D02,projects/PH-01/D02.md,47,2,29,3,"2,079",estimate,projects/PH-01/results/areas.csv,5,no_vehicle,43633,B08201 E002,2079,exact,0.0,match,pending
+262,PH-01,D02,projects/PH-01/D02.md,47,3,37,3,383,estimate,projects/PH-01/results/areas.csv,5,no_vehicle_moe,43633,B08201 M002,383,exact,0.0,match,pending
+262,PH-01,D02,projects/PH-01/D02.md,47,4,43,4,4.76%,estimate,projects/PH-01/results/areas.csv,5,no_vehicle_pct,43633,100 times E002 / E001,4.764742282217588,nearest 2 decimals,-0.004742282217588212,match,pending
+262,PH-01,D02,projects/PH-01/D02.md,47,5,51,4,0.88,estimate,projects/PH-01/results/areas.csv,5,moe_pp,43633,subset margin in percentage points,0.8756126356877367,nearest 2 decimals,0.0043873643122632755,match,pending
+262,PH-01,D02,projects/PH-01/D02.md,47,6,58,5,4.69%,estimate,projects/PH-01/results/areas.csv,5,standardized_pct,43633,sum size-specific shares times common Indiana weights from 307402 households,4.686217176218863,nearest 2 decimals,0.003782823781137701,match,pending
+263,PH-01,D02,projects/PH-01/D02.md,48,1,18,2,"1,160,205",estimate,projects/PH-01/results/areas.csv,2,households,1160205,B08201 E001,1160205,exact,0.0,match,pending
+263,PH-01,D02,projects/PH-01/D02.md,48,2,30,3,"308,497",estimate,projects/PH-01/results/areas.csv,2,no_vehicle,1160205,B08201 E002,308497,exact,0.0,match,pending
+263,PH-01,D02,projects/PH-01/D02.md,48,3,40,3,"5,194",estimate,projects/PH-01/results/areas.csv,2,no_vehicle_moe,1160205,B08201 M002,5194,exact,0.0,match,pending
+263,PH-01,D02,projects/PH-01/D02.md,48,4,48,4,26.59%,estimate,projects/PH-01/results/areas.csv,2,no_vehicle_pct,1160205,100 times E002 / E001,26.589869893682582,nearest 2 decimals,0.0001301063174174999,match,pending
+263,PH-01,D02,projects/PH-01/D02.md,48,5,57,4,0.44,estimate,projects/PH-01/results/areas.csv,2,moe_pp,1160205,subset margin in percentage points,0.43845941921061055,nearest 2 decimals,0.0015405807893894563,match,pending
+263,PH-01,D02,projects/PH-01/D02.md,48,6,64,5,23.41%,estimate,projects/PH-01/results/areas.csv,2,standardized_pct,1160205,sum size-specific shares times common Indiana weights from 307402 households,23.40511414982402,nearest 2 decimals,0.004885850175980977,match,pending
+264,PH-01,D02,projects/PH-01/D02.md,50,1,30,,6.00%,estimate,projects/PH-01/results/areas.csv,3-5,no_vehicle_pct,307402,100 times pooled no vehicle / households,5.997033200824978,nearest 2 decimals,0.0029667991750219613,match,pending
+264,PH-01,D02,projects/PH-01/D02.md,50,2,51,,5.11%,estimate,projects/PH-01/results/areas.csv,3-5,no_vehicle_pct,3,unweighted mean of county percentages,5.112632729020172,nearest 2 decimals,-0.0026327290201715314,match,pending
+264,PH-01,D02,projects/PH-01/D02.md,50,3,380,,"89,379",estimate,projects/PH-01/results/strata.csv,6 10 14,households,3 Indiana counties,sum one-person counts,89379,exact,0.0,match,pending
+264,PH-01,D02,projects/PH-01/D02.md,50,4,390,,"307,402",estimate,projects/PH-01/results/areas.csv,3-5,households,3 Indiana counties,sum Indiana only,307402,exact,0.0,match,pending
+264,PH-01,D02,projects/PH-01/D02.md,50,5,413,,"11,620",estimate,projects/PH-01/results/strata.csv,6 10 14,no_vehicle,3 Indiana counties,sum one-person counts,11620,exact,0.0,match,pending
+264,PH-01,D02,projects/PH-01/D02.md,50,6,423,,"18,435",estimate,projects/PH-01/results/areas.csv,3-5,no_vehicle,3 Indiana counties,sum Indiana only,18435,exact,0.0,match,pending
+264,PH-01,D02,projects/PH-01/D02.md,50,7,514,,3.18,estimate,projects/PH-01/results/areas.csv,2,standardized_pct,Chicago,raw minus standardized percentage,3.184755743858563,nearest 2 decimals,-0.004755743858563033,match,pending
+264,PH-01,D02,projects/PH-01/D02.md,50,8,571,,0.13,upper bound,projects/PH-01/results/areas.csv,3-5,standardized_pct,3 counties,maximum absolute change strictly below printed bound,0.12504168192383425,strict <,0.0049583180761657575,match,pending
+265,PH-01,D02,projects/PH-01/D02.md,52,1,9,,2,identifier,projects/PH-01/D02.md,52,identifier,n/a,table number,,n/a,,identifier only,pending
+265,PH-01,D02,projects/PH-01/D02.md,52,2,20,,30,setting,projects/PH-01/results/scenarios.csv,3 7 11,cutoff_min,scenario,setting present in reconstructed grid,30,exact,0.0,setting reproduced,pending
+265,PH-01,D02,projects/PH-01/D02.md,52,3,135,,"307,402",estimate,projects/PH-01/results/areas.csv,3-5,households,3 Indiana counties,sum Indiana only,307402,exact,0.0,match,pending
+265,PH-01,D02,projects/PH-01/D02.md,52,4,147,,"18,435",estimate,projects/PH-01/results/areas.csv,3-5,no_vehicle,3 Indiana counties,sum Indiana only,18435,exact,0.0,match,pending
+266,PH-01,D02,projects/PH-01/D02.md,56,1,18,2,188,model,projects/PH-01/results/scenarios.csv,3,eligible_tracts,201,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",188,exact,0.0,match,pending
+266,PH-01,D02,projects/PH-01/D02.md,56,2,24,3,"283,565",model,projects/PH-01/results/scenarios.csv,3,households,201,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",283565,exact,0.0,match,pending
+266,PH-01,D02,projects/PH-01/D02.md,56,3,34,4,92.25%,model,projects/PH-01/results/scenarios.csv,3,household_coverage_pct,307402,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",92.24565877905805,nearest 2 decimals,0.0043412209419528835,match,pending
+266,PH-01,D02,projects/PH-01/D02.md,56,4,43,5,"17,636",model,projects/PH-01/results/scenarios.csv,3,no_vehicle,201,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",17636,exact,0.0,match,pending
+266,PH-01,D02,projects/PH-01/D02.md,56,5,52,6,95.67%,model,projects/PH-01/results/scenarios.csv,3,no_vehicle_coverage_pct,18435,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",95.66585299701654,nearest 2 decimals,0.004147002983458492,match,pending
+267,PH-01,D02,projects/PH-01/D02.md,57,1,12,1,10,setting,projects/PH-01/results/scenarios.csv,6 7 8 9,wait_min,scenario,setting present in reconstructed grid,10,exact,0.0,setting reproduced,pending
+267,PH-01,D02,projects/PH-01/D02.md,57,2,29,2,40,model,projects/PH-01/results/scenarios.csv,7,eligible_tracts,201,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",40,exact,0.0,match,pending
+267,PH-01,D02,projects/PH-01/D02.md,57,3,34,3,"71,764",model,projects/PH-01/results/scenarios.csv,7,households,201,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",71764,exact,0.0,match,pending
+267,PH-01,D02,projects/PH-01/D02.md,57,4,43,4,23.35%,model,projects/PH-01/results/scenarios.csv,7,household_coverage_pct,307402,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",23.34532631537856,nearest 2 decimals,0.004673684621440799,match,pending
+267,PH-01,D02,projects/PH-01/D02.md,57,5,52,5,"3,283",model,projects/PH-01/results/scenarios.csv,7,no_vehicle,201,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",3283,exact,0.0,match,pending
+267,PH-01,D02,projects/PH-01/D02.md,57,6,60,6,17.81%,model,projects/PH-01/results/scenarios.csv,7,no_vehicle_coverage_pct,18435,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",17.80851640900461,nearest 2 decimals,0.0014835909953880844,match,pending
+268,PH-01,D02,projects/PH-01/D02.md,58,1,12,1,20,setting,projects/PH-01/results/scenarios.csv,10 11 12 13,wait_min,scenario,setting present in reconstructed grid,20,exact,0.0,setting reproduced,pending
+268,PH-01,D02,projects/PH-01/D02.md,58,2,29,2,6,model,projects/PH-01/results/scenarios.csv,11,eligible_tracts,201,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",6,exact,0.0,match,pending
+268,PH-01,D02,projects/PH-01/D02.md,58,3,33,3,"12,205",model,projects/PH-01/results/scenarios.csv,11,households,201,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",12205,exact,0.0,match,pending
+268,PH-01,D02,projects/PH-01/D02.md,58,4,42,4,3.97%,model,projects/PH-01/results/scenarios.csv,11,household_coverage_pct,307402,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",3.970371045081034,nearest 2 decimals,-0.0003710450810339161,match,pending
+268,PH-01,D02,projects/PH-01/D02.md,58,5,50,5,462,model,projects/PH-01/results/scenarios.csv,11,no_vehicle,201,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",462,exact,0.0,match,pending
+268,PH-01,D02,projects/PH-01/D02.md,58,6,56,6,2.51%,model,projects/PH-01/results/scenarios.csv,11,no_vehicle_coverage_pct,18435,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",2.5061025223759152,nearest 2 decimals,0.0038974776240845443,match,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,1,78,,15.30,model,projects/PH-01/results/scenarios.csv,7 11,no_vehicle_coverage_pct,18435,10-minute minus 20-minute coverage in pp,15.302413886628695,nearest 2 decimals,-0.0024138866286946836,match,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,2,109,,30,setting,projects/PH-01/results/scenarios.csv,3 7 11,cutoff_min,scenario,setting present in reconstructed grid,30,exact,0.0,setting reproduced,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,3,130,,45,setting,projects/PH-01/results/scenarios.csv,4 8 12,cutoff_min,scenario,setting present in reconstructed grid,45,exact,0.0,setting reproduced,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,4,176,,58.01%,model,projects/PH-01/results/scenarios.csv,8,no_vehicle_coverage_pct,18435,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",58.014646053702194,nearest 2 decimals,-0.004646053702195729,match,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,5,187,,34.06%,model,projects/PH-01/results/scenarios.csv,12,no_vehicle_coverage_pct,18435,"sum eligible tract weights with inclusive cutoff, divide coverage by corresponding area total and scale by 100",34.06021155410903,nearest 2 decimals,-0.00021155410902906624,match,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,6,219,,30,setting,projects/PH-01/results/scenarios.csv,3 7 11,cutoff_min,scenario,setting present in reconstructed grid,30,exact,0.0,setting reproduced,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,7,240,,10,setting,projects/PH-01/results/scenarios.csv,6 7 8 9,wait_min,scenario,setting present in reconstructed grid,10,exact,0.0,setting reproduced,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,8,292,,1.00,setting,projects/PH-01/results/sensitivity.csv,2 3 4,route_multiplier,scenario,setting present in reconstructed grid,1,nearest 2 decimals,0.0,setting reproduced,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,9,300,,1.50,setting,projects/PH-01/results/sensitivity.csv,8 9 10,route_multiplier,scenario,setting present in reconstructed grid,1.5,nearest 2 decimals,0.0,setting reproduced,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,10,335,,34.06%,model,projects/PH-01/results/sensitivity.csv,3,no_vehicle_coverage_pct,18435,100 times covered no vehicle / regional no vehicle,34.06021155410903,nearest 2 decimals,-0.00021155410902906624,match,pending
+269,PH-01,D02,projects/PH-01/D02.md,60,11,345,,8.70%,model,projects/PH-01/results/sensitivity.csv,9,no_vehicle_coverage_pct,18435,100 times covered no vehicle / regional no vehicle,8.695416327637647,nearest 2 decimals,0.0045836723623526865,match,pending
+270,PH-01,D02,projects/PH-01/D02.md,64,1,205,,241,estimate,projects/PH-01/results/areas.csv,4 5,no_vehicle,two county estimates,Porter minus LaPorte,241,exact,0.0,match,pending
+271,PH-01,D02,projects/PH-01/D02.md,66,1,95,,30,setting,projects/PH-01/results/scenarios.csv,3 7 11,cutoff_min,scenario,setting present in reconstructed grid,30,exact,0.0,setting reproduced,pending
+271,PH-01,D02,projects/PH-01/D02.md,66,2,144,,10,setting,projects/PH-01/results/scenarios.csv,6 7 8 9,wait_min,scenario,setting present in reconstructed grid,10,exact,0.0,setting reproduced,pending
+271,PH-01,D02,projects/PH-01/D02.md,66,3,169,,8,model,projects/PH-01/results/scenarios.csv,7,cutoff_min wait_min,60 min/h,(cutoff minus wait) times 24 km/h divided by 60,8.0,exact,0.0,match,pending
+271,PH-01,D02,projects/PH-01/D02.md,66,4,198,,20,setting,projects/PH-01/results/scenarios.csv,10 11 12 13,wait_min,scenario,setting present in reconstructed grid,20,exact,0.0,setting reproduced,pending
+271,PH-01,D02,projects/PH-01/D02.md,66,5,227,,4,model,projects/PH-01/results/scenarios.csv,11,cutoff_min wait_min,60 min/h,(cutoff minus wait) times 24 km/h divided by 60,4.0,exact,0.0,match,pending
+272,PH-01,D02,projects/PH-01/D02.md,76,1,1,,1,reference,projects/PH-01/D02.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+272,PH-01,D02,projects/PH-01/D02.md,76,2,132,,32298170,reference,projects/PH-01/D02.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+272,PH-01,D02,projects/PH-01/D02.md,76,3,179,,"2020,",reference,projects/PH-01/D02.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+272,PH-01,D02,projects/PH-01/D02.md,76,4,185,,"110,",reference,projects/PH-01/D02.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+272,PH-01,D02,projects/PH-01/D02.md,76,5,190,,815,reference,projects/PH-01/D02.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+272,PH-01,D02,projects/PH-01/D02.md,76,6,194,,822,reference,projects/PH-01/D02.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+272,PH-01,D02,projects/PH-01/D02.md,76,7,203,,10.2105,reference,projects/PH-01/D02.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+272,PH-01,D02,projects/PH-01/D02.md,76,8,216,,2020.305579,reference,projects/PH-01/D02.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+273,PH-01,D02,projects/PH-01/D02.md,77,1,1,,2,reference,projects/PH-01/D02.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+273,PH-01,D02,projects/PH-01/D02.md,77,2,152,,25239262,reference,projects/PH-01/D02.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+273,PH-01,D02,projects/PH-01/D02.md,77,3,199,,"2015,",reference,projects/PH-01/D02.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+273,PH-01,D02,projects/PH-01/D02.md,77,4,205,,"53,",reference,projects/PH-01/D02.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+273,PH-01,D02,projects/PH-01/D02.md,77,5,209,,93,reference,projects/PH-01/D02.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+273,PH-01,D02,projects/PH-01/D02.md,77,6,212,,99,reference,projects/PH-01/D02.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+273,PH-01,D02,projects/PH-01/D02.md,77,7,220,,10.1016,reference,projects/PH-01/D02.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+273,PH-01,D02,projects/PH-01/D02.md,77,8,234,,2014.09,reference,projects/PH-01/D02.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+273,PH-01,D02,projects/PH-01/D02.md,77,9,242,,005,reference,projects/PH-01/D02.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+274,PH-01,D02,projects/PH-01/D02.md,78,1,1,,3,reference,projects/PH-01/D02.md,78,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+274,PH-01,D02,projects/PH-01/D02.md,78,2,29,,2024,reference,projects/PH-01/D02.md,78,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+274,PH-01,D02,projects/PH-01/D02.md,78,3,51,,08201,reference,projects/PH-01/D02.md,78,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+274,PH-01,D02,projects/PH-01/D02.md,78,4,86,,2024,reference,projects/PH-01/D02.md,78,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+274,PH-01,D02,projects/PH-01/D02.md,78,5,98,,5,reference,projects/PH-01/D02.md,78,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+274,PH-01,D02,projects/PH-01/D02.md,78,6,108,,08201,reference,projects/PH-01/D02.md,78,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+275,PH-01,D02,projects/PH-01/D02.md,79,1,1,,4,reference,projects/PH-01/D02.md,79,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+275,PH-01,D02,projects/PH-01/D02.md,79,2,25,,2024,reference,projects/PH-01/D02.md,79,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+275,PH-01,D02,projects/PH-01/D02.md,79,3,130,,2024,reference,projects/PH-01/D02.md,79,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+276,PH-01,D02,projects/PH-01/D02.md,80,1,1,,5,reference,projects/PH-01/D02.md,80,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+276,PH-01,D02,projects/PH-01/D02.md,80,2,117,,2,reference,projects/PH-01/D02.md,80,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+276,PH-01,D02,projects/PH-01/D02.md,80,3,181,,2024,reference,projects/PH-01/D02.md,80,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+276,PH-01,D02,projects/PH-01/D02.md,80,4,226,,"2024,",reference,projects/PH-01/D02.md,80,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+276,PH-01,D02,projects/PH-01/D02.md,80,5,236,,3,reference,projects/PH-01/D02.md,80,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+276,PH-01,D02,projects/PH-01/D02.md,80,6,238,,4,reference,projects/PH-01/D02.md,80,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+421,CP-02,G09,projects/CP-02/G09.md,1,1,4,,09,identifier,projects/CP-02/G09.md,1,identifier,n/a,"project, candidate or hub ID",,n/a,,identifier only,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,1,294,,2020,metadata,projects/CP-02/G09.md,9,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,2,299,,2024,metadata,projects/CP-02/G09.md,9,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,3,435,,144,model,projects/CP-02/results/plans.csv,2-145,plan,2 windows and 3 cutoffs,enumerate all open subsets per window and cutoff,144,exact,0.0,match,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,4,507,,30,setting,projects/CP-02/results/plans.csv,34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129,cutoff_min,scenario,setting present in reconstructed grid,30,exact,0.0,setting reproduced,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,5,537,,"3,055",model,projects/CP-02/results/plans.csv,36,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,3055,exact,0.0,match,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,6,576,,"$40,000",model,projects/CP-02/results/plans.csv,36,cost_usd,one period,sum partner costs,40000,exact,0.0,match,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,7,593,,"$90,000",setting,projects/CP-02/results/decisions.csv,6 7 8 9 18 19 20 21 30 31 32 33 42 43 44 45 54 55 56 57 66 67 68 69,budget_usd,scenario,setting present in reconstructed grid,90000,exact,0.0,setting reproduced,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,8,615,,"5,608,",model,projects/CP-02/results/plans.csv,41,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,5608,exact,0.0,match,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,9,677,,23.71%,model,projects/CP-02/results/plans.csv,41,floor_pct,2079,minimum final county percentage,23.713323713323714,nearest 2 decimals,-0.0033237133237129513,match,pending
+422,CP-02,G09,projects/CP-02/G09.md,9,10,697,,38.06%,model,projects/CP-02/results/plans.csv,43,floor_pct,2320,minimum final county percentage,38.060344827586206,nearest 2 decimals,-0.0003448275862041328,match,pending
+423,CP-02,G09,projects/CP-02/G09.md,15,1,93,,1,reference,projects/CP-02/G09.md,15,reference,n/a,citation locator,,n/a,,reference open,pending
+423,CP-02,G09,projects/CP-02/G09.md,15,2,193,,2,reference,projects/CP-02/G09.md,15,reference,n/a,citation locator,,n/a,,reference open,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,1,7,,-01,identifier,projects/CP-02/G09.md,21,identifier,n/a,"project, candidate or hub ID",,n/a,,identifier only,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,2,72,,08201,metadata,projects/CP-02/G09.md,21,metadata,n/a,"survey vintage, geography year or field code",,n/a,,source review open,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,3,89,,3,reference,projects/CP-02/G09.md,21,reference,n/a,citation locator,,n/a,,reference open,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,4,119,,4,reference,projects/CP-02/G09.md,21,reference,n/a,citation locator,,n/a,,reference open,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,5,172,,206,estimate,projects/CP-02/tracts.csv,2-207,B08201_E001,206,count all rows,206,exact,0.0,match,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,6,261,,201,estimate,projects/CP-02/tracts.csv,2-207,B08201_E001,206,count positive rows,201,exact,0.0,match,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,7,277,,"307,402",estimate,projects/CP-02/tracts.csv,2-207,B08201_E001,3 counties,sum matching source tracts,307402,exact,0.0,match,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,8,306,,"18,435",estimate,projects/CP-02/tracts.csv,2-207,B08201_E002,3 counties,sum matching source tracts,18435,exact,0.0,match,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,9,387,,"14,036,",estimate,projects/CP-02/tracts.csv,2-207,B08201_E002,18089,sum matching source tracts,14036,exact,0.0,match,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,10,395,,"2,320",estimate,projects/CP-02/tracts.csv,2-207,B08201_E002,18127,sum matching source tracts,2320,exact,0.0,match,pending
+424,CP-02,G09,projects/CP-02/G09.md,21,11,405,,"2,079",estimate,projects/CP-02/tracts.csv,2-207,B08201_E002,18091,sum matching source tracts,2079,exact,0.0,match,pending
+425,CP-02,G09,projects/CP-02/G09.md,25,1,230,,"$55,000",model,projects/CP-02/results/plans.csv,35,cost_usd,one period,sum partner costs,55000,exact,0.0,match,pending
+425,CP-02,G09,projects/CP-02/G09.md,25,2,245,,"$40,000",model,projects/CP-02/results/plans.csv,36,cost_usd,one period,sum partner costs,40000,exact,0.0,match,pending
+425,CP-02,G09,projects/CP-02/G09.md,25,3,260,,"$35,000",model,projects/CP-02/results/plans.csv,37,cost_usd,one period,sum partner costs,35000,exact,0.0,match,pending
+425,CP-02,G09,projects/CP-02/G09.md,25,4,290,,"$30,000",model,projects/CP-02/results/plans.csv,39,cost_usd,one period,sum partner costs,30000,exact,0.0,match,pending
+425,CP-02,G09,projects/CP-02/G09.md,25,5,388,,2,identifier,projects/CP-02/G09.md,25,identifier,n/a,"project, candidate or hub ID",,n/a,,identifier only,pending
+426,CP-02,G09,projects/CP-02/G09.md,27,1,65,,83,assumption,projects/CP-02/G09.md,27,assumption,n/a,"distance, speed, multiplier, wait and cutoffs",,n/a,,assumption open,pending
+426,CP-02,G09,projects/CP-02/G09.md,27,2,72,,111,assumption,projects/CP-02/G09.md,27,assumption,n/a,"distance, speed, multiplier, wait and cutoffs",,n/a,,assumption open,pending
+426,CP-02,G09,projects/CP-02/G09.md,27,3,136,,1.25,assumption,projects/CP-02/G09.md,27,assumption,n/a,"distance, speed, multiplier, wait and cutoffs",,n/a,,assumption open,pending
+426,CP-02,G09,projects/CP-02/G09.md,27,4,153,,24,assumption,projects/CP-02/G09.md,27,assumption,n/a,"distance, speed, multiplier, wait and cutoffs",,n/a,,assumption open,pending
+426,CP-02,G09,projects/CP-02/G09.md,27,5,200,,10,assumption,projects/CP-02/G09.md,27,assumption,n/a,"distance, speed, multiplier, wait and cutoffs",,n/a,,assumption open,pending
+426,CP-02,G09,projects/CP-02/G09.md,27,6,270,,"20,",assumption,projects/CP-02/G09.md,27,assumption,n/a,"distance, speed, multiplier, wait and cutoffs",,n/a,,assumption open,pending
+426,CP-02,G09,projects/CP-02/G09.md,27,7,274,,30,assumption,projects/CP-02/G09.md,27,assumption,n/a,"distance, speed, multiplier, wait and cutoffs",,n/a,,assumption open,pending
+426,CP-02,G09,projects/CP-02/G09.md,27,8,280,,45,assumption,projects/CP-02/G09.md,27,assumption,n/a,"distance, speed, multiplier, wait and cutoffs",,n/a,,assumption open,pending
+427,CP-02,G09,projects/CP-02/G09.md,31,1,428,,"$10,000",assumption,projects/CP-02/G09.md,31,assumption,n/a,efficiency reporting scale,,n/a,,assumption open,pending
+428,CP-02,G09,projects/CP-02/G09.md,33,1,526,,"$60,000,",setting,projects/CP-02/results/decisions.csv,2 3 4 5 14 15 16 17 26 27 28 29 38 39 40 41 50 51 52 53 62 63 64 65,budget_usd,scenario,setting present in reconstructed grid,60000,exact,0.0,setting reproduced,pending
+428,CP-02,G09,projects/CP-02/G09.md,33,2,535,,"$90,000",setting,projects/CP-02/results/decisions.csv,6 7 8 9 18 19 20 21 30 31 32 33 42 43 44 45 54 55 56 57 66 67 68 69,budget_usd,scenario,setting present in reconstructed grid,90000,exact,0.0,setting reproduced,pending
+428,CP-02,G09,projects/CP-02/G09.md,33,3,547,,"$120,000",setting,projects/CP-02/results/decisions.csv,10 11 12 13 22 23 24 25 34 35 36 37 46 47 48 49 58 59 60 61 70 71 72 73,budget_usd,scenario,setting present in reconstructed grid,120000,exact,0.0,setting reproduced,pending
+429,CP-02,G09,projects/CP-02/G09.md,39,1,4,,30,setting,projects/CP-02/results/plans.csv,34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129,cutoff_min,scenario,setting present in reconstructed grid,30,exact,0.0,setting reproduced,pending
+429,CP-02,G09,projects/CP-02/G09.md,39,2,50,,"3,283",model,projects/CP-02/results/plans.csv,34,base_no_vehicle,201 positive tracts,baseline union no vehicle,3283,exact,0.0,match,pending
+429,CP-02,G09,projects/CP-02/G09.md,39,3,119,,"$90,000",setting,projects/CP-02/results/decisions.csv,6 7 8 9 18 19 20 21 30 31 32 33 42 43 44 45 54 55 56 57 66 67 68 69,budget_usd,scenario,setting present in reconstructed grid,90000,exact,0.0,setting reproduced,pending
+430,CP-02,G09,projects/CP-02/G09.md,41,1,45,4,"$10,000",assumption,projects/CP-02/G09.md,41,assumption,n/a,efficiency reporting scale,,n/a,,assumption open,pending
+431,CP-02,G09,projects/CP-02/G09.md,43,1,7,2,"$40,000",model,projects/CP-02/results/plans.csv,36,cost_usd,one period,sum partner costs,40000,exact,0.0,match,pending
+431,CP-02,G09,projects/CP-02/G09.md,43,2,17,3,"3,055",model,projects/CP-02/results/plans.csv,36,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,3055,exact,0.0,match,pending
+431,CP-02,G09,projects/CP-02/G09.md,43,3,25,4,763.75,model,projects/CP-02/results/plans.csv,36,per_10k,40000,10000 times increment / committed cost,763.75,nearest 2 decimals,0.0,match,pending
+431,CP-02,G09,projects/CP-02/G09.md,43,4,34,5,23.71%,model,projects/CP-02/results/plans.csv,36,floor_pct,2079,minimum final county percentage,23.713323713323714,nearest 2 decimals,-0.0033237133237129513,match,pending
+432,CP-02,G09,projects/CP-02/G09.md,44,1,9,2,"$75,000",model,projects/CP-02/results/plans.csv,44,cost_usd,one period,sum partner costs,75000,exact,0.0,match,pending
+432,CP-02,G09,projects/CP-02/G09.md,44,2,19,3,"4,664",model,projects/CP-02/results/plans.csv,44,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,4664,exact,0.0,match,pending
+432,CP-02,G09,projects/CP-02/G09.md,44,3,27,4,621.87,model,projects/CP-02/results/plans.csv,44,per_10k,75000,10000 times increment / committed cost,621.8666666666667,nearest 2 decimals,0.0033333333333303017,match,pending
+432,CP-02,G09,projects/CP-02/G09.md,44,4,36,5,23.71%,model,projects/CP-02/results/plans.csv,44,floor_pct,2079,minimum final county percentage,23.713323713323714,nearest 2 decimals,-0.0033237133237129513,match,pending
+433,CP-02,G09,projects/CP-02/G09.md,45,1,9,2,"$90,000",model,projects/CP-02/results/plans.csv,41,cost_usd,one period,sum partner costs,90000,exact,0.0,match,pending
+433,CP-02,G09,projects/CP-02/G09.md,45,2,19,3,"5,608",model,projects/CP-02/results/plans.csv,41,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,5608,exact,0.0,match,pending
+433,CP-02,G09,projects/CP-02/G09.md,45,3,27,4,623.11,model,projects/CP-02/results/plans.csv,41,per_10k,90000,10000 times increment / committed cost,623.1111111111111,nearest 2 decimals,-0.001111111111072205,match,pending
+433,CP-02,G09,projects/CP-02/G09.md,45,4,36,5,23.71%,model,projects/CP-02/results/plans.csv,41,floor_pct,2079,minimum final county percentage,23.713323713323714,nearest 2 decimals,-0.0033237133237129513,match,pending
+434,CP-02,G09,projects/CP-02/G09.md,46,1,9,2,"$85,000",model,projects/CP-02/results/plans.csv,43,cost_usd,one period,sum partner costs,85000,exact,0.0,match,pending
+434,CP-02,G09,projects/CP-02/G09.md,46,2,19,3,"4,991",model,projects/CP-02/results/plans.csv,43,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,4991,exact,0.0,match,pending
+434,CP-02,G09,projects/CP-02/G09.md,46,3,27,4,587.18,model,projects/CP-02/results/plans.csv,43,per_10k,85000,10000 times increment / committed cost,587.1764705882352,nearest 2 decimals,0.0035294117647026724,match,pending
+434,CP-02,G09,projects/CP-02/G09.md,46,4,36,5,38.06%,model,projects/CP-02/results/plans.csv,43,floor_pct,2320,minimum final county percentage,38.060344827586206,nearest 2 decimals,-0.0003448275862041328,match,pending
+435,CP-02,G09,projects/CP-02/G09.md,48,1,33,,"3,055",model,projects/CP-02/results/plans.csv,36,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,3055,exact,0.0,match,pending
+435,CP-02,G09,projects/CP-02/G09.md,48,2,43,,"1,707",model,projects/CP-02/results/plans.csv,37,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,1707,exact,0.0,match,pending
+435,CP-02,G09,projects/CP-02/G09.md,48,3,59,,98,model,projects/CP-02/results/plans.csv,44,duplicate_no_vehicle,201 positive tracts,sum of increments minus union,98,exact,0.0,match,pending
+435,CP-02,G09,projects/CP-02/G09.md,48,4,122,,634.93,model,projects/CP-02/results/plans.csv,36 37 44,added_no_vehicle cost_usd,75000,10000 times undeduplicated additions / combined cost,634.9333333333333,nearest 2 decimals,-0.0033333333333303017,match,pending
+435,CP-02,G09,projects/CP-02/G09.md,48,5,133,,"$10,000,",assumption,projects/CP-02/G09.md,48,assumption,n/a,efficiency reporting scale,,n/a,,assumption open,pending
+436,CP-02,G09,projects/CP-02/G09.md,50,1,55,,"67,278",model,projects/CP-02/results/plans.csv,41,added_households,201 positive tracts,union minus baseline all households,67278,exact,0.0,match,pending
+436,CP-02,G09,projects/CP-02/G09.md,50,2,92,,"8,891,",model,projects/CP-02/results/plans.csv,41,final_no_vehicle,201 positive tracts,baseline plus deduplicated increment,8891,exact,0.0,match,pending
+436,CP-02,G09,projects/CP-02/G09.md,50,3,121,,52.79%,model,projects/CP-02/results/plans.csv,41,lake_pct,14036,100 times final county no vehicle / county no vehicle,52.79281846679966,nearest 2 decimals,-0.0028184667996598023,match,pending
+436,CP-02,G09,projects/CP-02/G09.md,50,4,129,,42.59%,model,projects/CP-02/results/plans.csv,41,porter_pct,2320,100 times final county no vehicle / county no vehicle,42.58620689655172,nearest 2 decimals,0.0037931034482809878,match,pending
+436,CP-02,G09,projects/CP-02/G09.md,50,5,140,,23.71%,model,projects/CP-02/results/plans.csv,41,laporte_pct,2079,100 times final county no vehicle / county no vehicle,23.713323713323714,nearest 2 decimals,-0.0033237133237129513,match,pending
+436,CP-02,G09,projects/CP-02/G09.md,50,6,188,,"8,274",model,projects/CP-02/results/plans.csv,43,final_no_vehicle,201 positive tracts,baseline plus deduplicated increment,8274,exact,0.0,match,pending
+436,CP-02,G09,projects/CP-02/G09.md,50,7,209,,41.38%,model,projects/CP-02/results/plans.csv,43,lake_pct,14036,100 times final county no vehicle / county no vehicle,41.37931034482759,nearest 2 decimals,0.000689655172415371,match,pending
+436,CP-02,G09,projects/CP-02/G09.md,50,8,217,,38.06%,model,projects/CP-02/results/plans.csv,43,porter_pct,2320,100 times final county no vehicle / county no vehicle,38.060344827586206,nearest 2 decimals,-0.0003448275862041328,match,pending
+436,CP-02,G09,projects/CP-02/G09.md,50,9,228,,76.14%,model,projects/CP-02/results/plans.csv,43,laporte_pct,2079,100 times final county no vehicle / county no vehicle,76.14237614237614,nearest 2 decimals,-0.0023761423761357037,match,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,1,4,,30,setting,projects/CP-02/results/plans.csv,34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129,cutoff_min,scenario,setting present in reconstructed grid,30,exact,0.0,setting reproduced,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,2,55,,"$60,000",setting,projects/CP-02/results/decisions.csv,2 3 4 5 14 15 16 17 26 27 28 29 38 39 40 41 50 51 52 53 62 63 64 65,budget_usd,scenario,setting present in reconstructed grid,60000,exact,0.0,setting reproduced,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,3,80,,"$120,000",setting,projects/CP-02/results/decisions.csv,10 11 12 13 22 23 24 25 34 35 36 37 46 47 48 49 58 59 60 61 70 71 72 73,budget_usd,scenario,setting present in reconstructed grid,120000,exact,0.0,setting reproduced,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,4,94,,"6,698",model,projects/CP-02/results/plans.csv,54,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,6698,exact,0.0,match,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,5,142,,42.59%,model,projects/CP-02/results/plans.csv,54,floor_pct,2320,minimum final county percentage,42.58620689655172,nearest 2 decimals,0.0037931034482809878,match,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,6,153,,"$90,000",setting,projects/CP-02/results/decisions.csv,6 7 8 9 18 19 20 21 30 31 32 33 42 43 44 45 54 55 56 57 66 67 68 69,budget_usd,scenario,setting present in reconstructed grid,90000,exact,0.0,setting reproduced,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,7,190,,"2,400",model,projects/CP-02/results/plans.csv,114,base_no_vehicle,201 positive tracts,baseline union no vehicle,2400,exact,0.0,match,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,8,213,,"5,608,",model,projects/CP-02/results/plans.csv,119,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,5608,exact,0.0,match,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,9,253,,4.53%,model,projects/CP-02/results/plans.csv,119,porter_pct,2320,100 times final county no vehicle / county no vehicle,4.525862068965517,nearest 2 decimals,0.004137931034483344,match,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,10,325,,23.71%,model,projects/CP-02/results/plans.csv,122,floor_pct,2079,minimum final county percentage,23.713323713323714,nearest 2 decimals,-0.0033237133237129513,match,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,11,336,,45,setting,projects/CP-02/results/plans.csv,66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145,cutoff_min,scenario,setting present in reconstructed grid,45,exact,0.0,setting reproduced,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,12,359,,"$60,000,",setting,projects/CP-02/results/decisions.csv,2 3 4 5 14 15 16 17 26 27 28 29 38 39 40 41 50 51 52 53 62 63 64 65,budget_usd,scenario,setting present in reconstructed grid,60000,exact,0.0,setting reproduced,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,13,417,,"3,456",model,projects/CP-02/results/plans.csv,131,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,3456,exact,0.0,match,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,14,452,,"38,842,",model,projects/CP-02/results/plans.csv,132,added_households,201 positive tracts,union minus baseline all households,38842,exact,0.0,match,pending
+437,CP-02,G09,projects/CP-02/G09.md,54,15,470,,"2,458",model,projects/CP-02/results/plans.csv,132,added_no_vehicle,201 positive tracts,union minus baseline no vehicle,2458,exact,0.0,match,pending
+438,CP-02,G09,projects/CP-02/G09.md,58,1,126,,"$90,000,",setting,projects/CP-02/results/decisions.csv,6 7 8 9 18 19 20 21 30 31 32 33 42 43 44 45 54 55 56 57 66 67 68 69,budget_usd,scenario,setting present in reconstructed grid,90000,exact,0.0,setting reproduced,pending
+439,CP-02,G09,projects/CP-02/G09.md,74,1,1,,1,reference,projects/CP-02/G09.md,74,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+439,CP-02,G09,projects/CP-02/G09.md,74,2,213,,36926284,reference,projects/CP-02/G09.md,74,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+439,CP-02,G09,projects/CP-02/G09.md,74,3,265,,2023,reference,projects/CP-02/G09.md,74,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+439,CP-02,G09,projects/CP-02/G09.md,74,4,275,,10.3389,reference,projects/CP-02/G09.md,74,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+439,CP-02,G09,projects/CP-02/G09.md,74,5,288,,2023.1605015,reference,projects/CP-02/G09.md,74,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+440,CP-02,G09,projects/CP-02/G09.md,75,1,1,,2,reference,projects/CP-02/G09.md,75,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+440,CP-02,G09,projects/CP-02/G09.md,75,2,164,,41780434,reference,projects/CP-02/G09.md,75,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+440,CP-02,G09,projects/CP-02/G09.md,75,3,192,,2026,reference,projects/CP-02/G09.md,75,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+440,CP-02,G09,projects/CP-02/G09.md,75,4,202,,10.1016,reference,projects/CP-02/G09.md,75,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+440,CP-02,G09,projects/CP-02/G09.md,75,5,224,,2026.103642,reference,projects/CP-02/G09.md,75,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+441,CP-02,G09,projects/CP-02/G09.md,76,1,1,,3,reference,projects/CP-02/G09.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+441,CP-02,G09,projects/CP-02/G09.md,76,2,32,,"08201,",reference,projects/CP-02/G09.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+441,CP-02,G09,projects/CP-02/G09.md,76,3,105,,2024,reference,projects/CP-02/G09.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+441,CP-02,G09,projects/CP-02/G09.md,76,4,117,,5,reference,projects/CP-02/G09.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+441,CP-02,G09,projects/CP-02/G09.md,76,5,127,,08201,reference,projects/CP-02/G09.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+441,CP-02,G09,projects/CP-02/G09.md,76,6,167,,2020,reference,projects/CP-02/G09.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+441,CP-02,G09,projects/CP-02/G09.md,76,7,172,,2024,reference,projects/CP-02/G09.md,76,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+442,CP-02,G09,projects/CP-02/G09.md,77,1,1,,4,reference,projects/CP-02/G09.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+442,CP-02,G09,projects/CP-02/G09.md,77,2,61,,2,reference,projects/CP-02/G09.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+442,CP-02,G09,projects/CP-02/G09.md,77,3,108,,2024,reference,projects/CP-02/G09.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+442,CP-02,G09,projects/CP-02/G09.md,77,4,123,,2024,reference,projects/CP-02/G09.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+442,CP-02,G09,projects/CP-02/G09.md,77,5,139,,18,reference,projects/CP-02/G09.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending
+442,CP-02,G09,projects/CP-02/G09.md,77,6,148,,2024,reference,projects/CP-02/G09.md,77,reference,n/a,bibliographic field or URL fragment,,n/a,,reference open,pending

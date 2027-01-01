@@ -1,0 +1,5 @@
+Reconstruction details
+
+Reuse each day’s draws across all combinations of absence threshold, notice and lead. The absence draw is on a 1 to 100 scale. Count an unreachable absence whenever the draw indicates absence and reachable is zero, including in the no-reminder run. Releasing a slot does not fill it. Empty slots equal absent bookings less replacements. Reset standby capacity each day.
+
+At each fixed threshold and notice, subtract no-reminder empty slots from each policy’s empty slots on the same day. Report the mean daily difference plus and minus 1.96 times the sample standard deviation of differences divided by the square root of the day count. Choose among leads separately for each threshold and notice.

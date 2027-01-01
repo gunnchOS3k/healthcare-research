@@ -1,0 +1,3 @@
+model,missing_detected,missing_missed,present_correct,present_missed,missing_sensitivity_pct,present_specificity_pct,accuracy_pct,predicted_missing,comparison_missing,difference
+forest,136,319,978,62,29.890110,94.038462,74.515050,198,182,16
+gee,53,402,996,44,11.648352,95.769231,70.167224,97,97,0

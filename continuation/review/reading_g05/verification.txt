@@ -1,0 +1,29 @@
+Fri Jan  1 15:39:13 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+../room_frontier/design.md: OK
+../room_frontier/results/totals.csv: OK
+../room_frontier/results/new_cases.csv: OK
+../../../projects/OR-01/cases.csv: OK
+compare.py: OK
+test_g05.py: OK
+README.md: OK
+search.md: OK
+inputs.sha256: OK
+frozen.txt: OK
+results/arithmetic.csv: OK
+results/decisions.csv: OK
+results/endpoints.csv: OK
+results/problem10.csv: OK
+results/sweep.csv: OK
+test_every_lag_and_margin (test_g05.G05Tests.test_every_lag_and_margin) ... ok
+test_independent_occupancy (test_g05.G05Tests.test_independent_occupancy) ... ok
+test_rebuild (test_g05.G05Tests.test_rebuild) ... ok
+test_wang_problem_one (test_g05.G05Tests.test_wang_problem_one) ... ok
+test_wang_problem_ten_no_common_denominator (test_g05.G05Tests.test_wang_problem_ten_no_common_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.253s
+
+OK

@@ -1,0 +1,20 @@
+Fri Jan  1 19:12:01 UTC 2027
+Python 3.14.7
+design.md: OK
+reports.csv: OK
+../citation_paths/metadata_check.csv: OK
+../citation_paths/positions.csv: OK
+../care_coordination/results/transition_map.csv: OK
+../reading_g08/results/adjacent.csv: OK
+../reading_g08/results/deadlines.csv: OK
+Both trial versions and 24 relabelings matched
+test_bytes_and_citation (test_trial.Trial.test_bytes_and_citation) ... ok
+test_direction_and_score (test_trial.Trial.test_direction_and_score) ... ok
+test_integer_feasibility (test_trial.Trial.test_integer_feasibility) ... ok
+test_permutation_independent (test_trial.Trial.test_permutation_independent) ... ok
+test_task_identity_and_deadline (test_trial.Trial.test_task_identity_and_deadline) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.044s
+
+OK

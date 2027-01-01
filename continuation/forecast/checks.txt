@@ -1,0 +1,9 @@
+test_forecast (test_models.TestAudit.test_forecast) ... ok
+test_recreate (test_models.TestAudit.test_recreate) ... ok
+test_timing (test_models.TestAudit.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.059s
+
+OK
+exit 0

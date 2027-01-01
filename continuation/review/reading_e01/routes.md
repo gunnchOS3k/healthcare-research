@@ -1,0 +1,12 @@
+# E01 venue record
+
+1 January 2027 UTC • private technical evidence only. Both journal routes and IEEE policies checked live before the new comparison. [Prior review](../policy_devices/README.md) · [E01 scope](../dossiers/E01.md) · [route register](../venue_status.csv).
+
+| Live authority and locator | Implication for possible reuse |
+|---|---|
+| [IEEE Internet of Things Journal](https://ieee-iotj.org/guidelines-for-authors/) • submission, ORCID, multiple submission and [journal guide](https://ieee-iotj.org/wp-content/uploads/2025/07/IoT-Journal-Guidelines-for-Authors.pdf) pp. 1–2 | Require original substantial research, ORCID for each author, traceable differences from previous work, screening of rights, posting and competing submissions. Apply IEEE rules below. |
+| [IEEE Access](https://ieeeaccess.ieee.org/authors/submission-guidelines/) • checklist 2–5 | Also cite the AI system in each section containing generated text. Acknowledge text generation. Resolve authorship and author order before submission. The submitting author's ORCID must have a populated public profile. |
+| [IEEE ethical requirements](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/ethical-requirements/) • Definition of Authorship, multiple authors | Each human must contribute significantly to design or analysis or other qualifying intellectual work, write or critically review or revise for intellectual content and approve the final version with references. The corresponding author must secure each person's assent. No tool qualifies. |
+| [IEEE submission policy](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/) • AI-generated content, prior publication and posting | Acknowledge any incorporated generated content including code and visuals. Name the system, identify affected sections and describe the extent. The editing exception cannot cover generated analysis. Check prior versions, overlaps and releases. |
+
+OpenAI Codex assisted with source review, design, technical calculations, tests and internal notes. Preserve the actual session and version history, verify all source and software permissions, citations and calculations independently and reevaluate journal fit, disclosures, roles, approvals and current rules before considering reuse. Proposed order only, Jordan A. McGee then Edmund Gunn, Jr. No manuscript, claim of human work, approval or release here.

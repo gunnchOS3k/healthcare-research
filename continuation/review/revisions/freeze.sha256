@@ -1,0 +1,7 @@
+cd40c43263efb5c3d4d85b968e8a80bcfb7fcd8115275825589b7193eca02b38  design.md
+10b8b77e527f4ad9b4da4ab755823f6f5f7d3e146bf00b4ca001d87755f57b62  ../../informatics/HI-02/inputs/people.csv
+b71868d8dbc577a619c09ca384765f74593a639aa7985693d0a5bd989749d036  ../../informatics/HI-02/inputs/visits.csv
+a473dbefccc9581e23147a804909e5fefdb02e6a16bc6c6c256952dffd7b58ae  ../../informatics/results/visits.json
+efd3f94b06d02a70d22efab2947861a6efe47462dd87d474e5f4ad3839455223  ../../informatics/run.py
+56427ad959c42181e1a44904986790d1a03baea4f3277fee751091e9d0dd951b  ../../informatics/receiver.cjs
+2ed2ccb133f3e9948a11859ceb12a23d55d4e3887193d8053e47ac8ef0db9ff6  ../guard12/receiver12.py

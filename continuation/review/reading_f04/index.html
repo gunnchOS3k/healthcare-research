@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Six hours at the office • F04</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ec;color:#193a40;font:1rem/1.45 system-ui,sans-serif}main{max-width:68rem;margin:0 auto;padding:clamp(.8rem,3vw,2.3rem)}h1{font:normal clamp(2rem,6vw,3.5rem)/1.05 Georgia,serif;margin:.4rem 0 .9rem}h2,legend{font-weight:700;font-size:1.15rem}p{max-width:74ch;margin:.55rem 0}label,select,button{font:inherit;color:inherit}button,select{border:1px solid #46777b;border-radius:.4rem;background:white;max-width:100%;padding:.5rem;min-height:2.8rem}button{font-weight:600;cursor:pointer}button:first-child{background:#165d59;color:#fff}button:hover{outline:2px solid #46988c}*:focus-visible{outline:.22rem solid #b4520f;outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.7rem;margin:1rem 0}select{width:100%;display:block;margin-top:.3rem}.row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}fieldset{margin:0;min-width:0;border:1px solid #adbfbc;border-radius:.6rem;padding:.65rem;background:#fff}fieldset label{display:flex;align-items:center;min-height:2.75rem;border-top:1px solid #d8e5e2;gap:.5rem}input{accent-color:#176e66;min-width:1.2rem;height:1.2rem;margin:0}label span{margin-left:auto;font-size:.87rem}meter{width:100%;height:1.4rem}.bad{background:#fff1dd;border-color:#ac4a13}.bad strong{color:#923808}.section{font-weight:700;letter-spacing:.08em;color:#236960;font-size:.85rem;text-transform:uppercase}#summary{padding:.9rem 1.05rem;background:#103d41;color:white;border-radius:.6rem;margin:1rem 0}#totals{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;font-weight:700;font-size:1.1rem}a{color:#135d5b}details{margin:1rem 0}summary{cursor:pointer;font-weight:bold}@media(min-width:56rem){#hours{grid-template-columns:repeat(3,1fr)}}@media(max-width:36rem){main{overflow-wrap:anywhere}fieldset label{flex-wrap:wrap}}
+</style></head>
+<body><main><div class="section">Office operations &nbsp; / &nbsp; EX-02</div>
+<h1>Six hours at the office</h1>
+<p>Schedule printing and archiving at least once each, booking and help at least twice each. Keep the six-hour total within budget and each hour within its power limit. Can you reach ten service-hours?</p>
+<p><small>Fictional administrative exercise. The temperatures select ratings. They are not weather forecasts or equipment advice.</small></p>
+<div id="controls" class="grid">
+<label>Rating sheet<select id="sheet"><option value="standard">Standard</option><option value="smart">Smart</option></select></label>
+<label>Rating in °C<select id="temp"><option>25</option><option>40</option><option selected>65</option><option value="vary">Vary by hour</option></select></label>
+<label>One grant<select id="choice"><option value="unchanged">No grant</option><option value="energy">Add energy</option><option value="archive">Reduce archive</option><option value="ceiling">Raise ceiling</option></select></label>
+</div>
+<p id="terms"></p><div class="row"><button id="sample">Try a starting plan</button><button id="clear">Clear tasks</button></div>
+<div id="summary" role="status" aria-atomic="true"><div id="totals"></div><div id="feedback"></div></div>
+<div class="grid" id="hours"></div>
+<details><summary>How to check one hour</summary><p>Each task takes one hour. Add the selected watts. The lower of the office limit and the rating limits that hour. A 2,000 W job running for one hour consumes 2 kWh. Unused energy cannot raise the hourly limit. The office limits are 4, 3, 2, 4, 5 and 6 kW. The varying case uses 25, 40, 65, 65, 40 and 25°C.</p></details>
+<p>Save your reasoning before reading the <a href="README.md">worked comparison</a>. Explain why a schedule might need to change even if all four services still fit.</p>
+</main>
+<script>
+const by=id=>document.getElementById(id)
+const names=['Print','Booking','Archive','Help']
+const cards=[]
+const add=(p,tag,t='')=>{const e=document.createElement(tag);e.textContent=t;p.append(e);return e}
+for(let i=0;i<6;i++){
+ let f=add(by('hours'),'fieldset'),leg=add(f,'legend','Hour '+(i+1)),load=add(f,'strong'),bar=add(f,'meter'),msg=add(f,'p')
+ bar.setAttribute('aria-label','Hour '+(i+1)+' power load')
+ let inputs=names.map((name,j)=>{let label=add(f,'label'),el=add(label,'input');el.type='checkbox';el.id='job'+i+j;label.append(name);let unit=add(label,'span');return{el,unit}})
+ cards.push({f,load,bar,msg,inputs})
+}
+function update(){
+ let o=by('choice').value,c=by('temp').value,s=by('sheet').value
+ let temps=c==='vary'?[25,40,65,65,40,25]:Array(6).fill(Number(c))
+ let watts=[1000,2000,o==='archive'?3000:4000,2000],limit=o==='energy'?20:16
+ by('terms').textContent=({unchanged:'Plan with the existing limits.',archive:'The archive task uses 3 kW instead of 4.',ceiling:'Add 500 W to the rating. The office limit stays fixed.',energy:'Add 4 kWh for the day. Hourly limits stay fixed.'})[o]
+ let counts=[0,0,0,0],energy=0,bad=[]
+ cards.forEach(({f,load,bar,msg,inputs},i)=>{
+  let use=0,cap=Math.min([4000,3000,2000,4000,5000,6000][i],({25:4000,40:3700,65:s==='smart'?2800:3000})[temps[i]]+(o==='ceiling'?500:0))
+  inputs.forEach(({el,unit},j)=>{unit.textContent=watts[j]/1000+' kW';if(el.checked){counts[j]++;use+=watts[j]}})
+  energy+=use
+  load.textContent=use+' / '+cap+' W'
+  bar.max=cap;bar.value=Math.min(use,cap)
+  f.classList.toggle('bad',use>cap)
+  if(use>cap)bad.push(i+1)
+  msg.textContent=use>cap?(use-cap)+' W over limit':(cap-use)+' W left'
+ })
+ let need=[]
+ counts.forEach((v,i)=>{let gap=[1,2,1,2][i]-v;if(gap>0)need.push(names[i]+' × '+gap)})
+ by('totals').replaceChildren()
+ for(let v of [energy/1000+' / '+limit+' kWh',counts.reduce((a,b)=>a+b,0)+' service-hours',bad.length+' hours over limit'])add(by('totals'),'span',v)
+ let notes=[]
+ if(need.length)notes.push('Still needed — '+need.join(', ')+'.')
+ if(bad.length)notes.push('Reduce power in hour '+bad.join(', ')+'.')
+ if(energy>limit*1000)notes.push('Reduce total energy by '+(energy/1000-limit)+' kWh.')
+ by('feedback').textContent=notes.join(' ')||'All minimums met within both limits.'
+}
+function apply(seq){cards.forEach((a,i)=>a.inputs.forEach(({el},j)=>el.checked=Boolean(seq[i]&(1<<j))));update()}
+by('clear').onclick=()=>apply(Array(6).fill(0))
+by('sample').onclick=()=>apply([1,3,1,4,9,10])
+document.addEventListener('change',update)
+update()
+</script></body></html>

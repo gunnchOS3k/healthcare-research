@@ -1,0 +1,11 @@
+# C01 · Where did the final digits move?
+
+Allow 25 minutes. Use a calculator or an offline spreadsheet and a blank page. Read the [source and units](source.md), the [gyroscope coefficients](../signal_reference/inputs/coefficients.csv) and [printed targets](../signal_reference/targets.csv). Keep the results folder closed until step 7.
+
+1. **Define the question.** Select system 3, calibration 2. Record the two η targets with all trailing zeros. Convert both to nanoradians. State what a last digit represents in each file.
+2. **Keep signs.** Write the three half differences in the order (zy−yz), (xz−zx), (yx−xy), each divided by two. Retain half units. Give the largest absolute component and square root of the sum of the three squares.
+3. **Bound the allowed movement.** Assume rounding to the nearest shown digit. Move each coefficient by at most half that unit. Why can a half difference move by only half a unit? Calculate the largest possible absolute components and the upper endpoint for each norm. Compare them with the lower endpoints for the two targets.
+4. **Change just one operation.** Round the two original norms to six significant digits and show six places after the decimal in mrad. Start over. Round each signed component to six significant digits first, take both norms, then display six places after the decimal in mrad. Record which outputs change.
+5. **Challenge shared feasibility.** A colleague shifts the symmetric and skew components for one pair by +0.30 and +0.25 nrad. Can the original coefficient pair still round to its printed digits? Justify with the two required moves.
+6. **Defend the edge.** Look at system 1, calibration 2. Find the dominant signed η component. Which exact input endpoints could meet the nearest endpoint of its reported maximum? Check nearest ties-away and nearest ties-to-even using the same rule for inputs and output.
+7. **Report independently.** Make a one-page table of target, direct value, interval, final-only rounding and component-first rounding. Explain in 60 seconds what the calculations rule out and what evidence would identify the authors’ actual method. Compare with [the key](answers.md) and rerun the independent checks from the [reading guide](README.md).

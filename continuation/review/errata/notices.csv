@@ -1,0 +1,5 @@
+candidate,project,route,lead,reading_line,priority_line,metadata_batch,original_pmid,original_doi,notice_pmid,notice_doi,notice_locator,link_evidence,notice_body,decision
+A02,HA-01,reference,18387699,3,9,batch03,17391809,10.1016/j.annemergmed.2007.01.017,,10.1016/j.annemergmed.2007.09.019,Ann Emerg Med 50(5) 534 Nov 2007,issue and page match only,unavailable,hold episode and forecast quantities
+G11,SC-05,reference,42891126,87,115,batch36,41713854,10.1055/a-2784-0755,42480560,10.1055/a-2919-2878,Z Orthop Unfall 21 Jul 2026,reciprocal PubMed,unavailable,hold effect and test assignments
+G14,HW-03,reference,35617593,91,125,batch06,22854376,10.1016/j.ajic.2012.02.029,,10.1016/j.ajic.2012.07.005,Am J Infect Control 40(7) 680 Sep 2012,publisher Crossref update-to,unavailable,hold cost ceiling and projected counts
+G18,OR-05,separate,41477957,,139,batch37,42082412,10.1503/cmaj.251640,42259536,10.1503/cmaj.260830,CMAJ 198(22) E876 Jun 2026,reciprocal PubMed and publisher,inspected,check Table 3 jurisdiction and repository labels before comparison

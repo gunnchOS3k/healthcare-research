@@ -1,0 +1,47 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:medical AND TITLE_ABS:technology AND TITLE_ABS:procurement AND TITLE_ABS:lifecycle AND TITLE_ABS:cost",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Amedical+AND+TITLE_ABS%3Atechnology+AND+TITLE_ABS%3Aprocurement+AND+TITLE_ABS%3Alifecycle+AND+TITLE_ABS%3Acost&format=json&pageSize=6&resultType=core",
+ "total": 2,
+ "records": [
+  {
+   "pmid": "38639679",
+   "doi": "10.1016/j.gie.2023.12.003",
+   "pmcid": null,
+   "title": "Consensus statements on the current landscape of artificial intelligence applications in endoscopy, addressing roadblocks, and advancing artificial intelligence in gastroenterology.",
+   "authorString": "ASGE AI Task Force, Parasa S, Berzin T, Leggett C, Gross S, Repici A, Ahmad OF, Chiang A, Coelho-Prabhu N, Cohen J, Dekker E, Keswani RN, Kahn CE, Hassan C, Petrick N, Mountney P, Ng J, Riegler M, Mori Y, Saito Y, Thakkar S, Waxman I, Wallace MB, Sharma P.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Consensus Statement",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Gastrointestinal endoscopy",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "26639709",
+   "doi": "10.3233/jrs-150686",
+   "pmcid": null,
+   "title": "Developing drug formularies for the \"National Medical Holding\" JSC.",
+   "authorString": "Akhmadyar NS, Khairulin BE, Amangeldy-Kyzy S, Ospanov MA.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The International journal of risk & safety in medicine",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:57.576040+00:00"
+}

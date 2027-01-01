@@ -1,0 +1,34 @@
+Fri Jan  1 15:27:15 UTC 2027
+Python 3.14.7
+design.md: OK
+scripts.csv: OK
+../../escalation/PE-04/inputs/complaints.csv: OK
+../../escalation/results/PE-04.csv: OK
+../../escalation/results/PE-04-trace.csv: OK
+../voice_response/results/cases.csv: OK
+../voice_response/results/recovery.csv: OK
+study.py: OK
+test_resolution.py: OK
+page.html.in: OK
+browser.cjs: OK
+learn.md: OK
+answers.md: OK
+README.md: OK
+inputs.sha256: OK
+frozen.txt: OK
+results/cases.csv: OK
+results/decisions.csv: OK
+results/index.html: OK
+results/practice.zip: OK
+results/risk.csv: OK
+results/work.csv: OK
+test_blind_kit_dashboard_and_rebuild (test_resolution.ResolutionTests.test_blind_kit_dashboard_and_rebuild) ... ok
+test_boundaries (test_resolution.ResolutionTests.test_boundaries) ... ok
+test_minute_replay_and_risks (test_resolution.ResolutionTests.test_minute_replay_and_risks) ... ok
+test_no_lookahead (test_resolution.ResolutionTests.test_no_lookahead) ... ok
+test_original_and_inherited_controls (test_resolution.ResolutionTests.test_original_and_inherited_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.353s
+
+OK

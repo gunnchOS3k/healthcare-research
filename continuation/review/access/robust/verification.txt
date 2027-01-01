@@ -1,0 +1,30 @@
+Fri Jan  1 10:16:52 UTC 2027
+Python 3.14.7
+design.md: OK
+national.sha256: OK
+../B28003.csv: OK
+../check.py: OK
+../envelope/protocol.md: OK
+../../../community/acquisition.log: OK
+../../../community/tracts.csv: OK
+../../../../projects/PH-02/tracts.csv: OK
+../../../../projects/PH-02/results/atlas.csv: OK
+design.sha256: OK
+acquire.py: OK
+tract_counts.csv: OK
+Reproduced frames.csv 2 rows
+Reproduced bounds.csv 3624 rows
+Reproduced decisions.csv 768 rows
+Reproduced primary_witness.csv 302 rows
+test_all_choices_and_integer_scenarios (test_decision.FormulaTests.test_all_choices_and_integer_scenarios) ... ok
+test_integer_endpoints_and_infeasibility (test_decision.FormulaTests.test_integer_endpoints_and_infeasibility) ... ok
+test_reject_invalid (test_decision.FormulaTests.test_reject_invalid) ... ok
+test_ties (test_decision.FormulaTests.test_ties) ... ok
+test_hand_example_and_bad_partition (test_decision.ReleaseTests.test_hand_example_and_bad_partition) ... ok
+test_independent_witness_sums (test_decision.ReleaseTests.test_independent_witness_sums) ... ok
+test_stored_results (test_decision.ReleaseTests.test_stored_results) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.692s
+
+OK

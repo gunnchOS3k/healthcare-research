@@ -1,0 +1,9 @@
+test_joint (test_readiness.GateTests.test_joint) ... ok
+test_net (test_readiness.GateTests.test_net) ... ok
+test_rank (test_readiness.GateTests.test_rank) ... ok
+test_shifts (test_readiness.GateTests.test_shifts) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK

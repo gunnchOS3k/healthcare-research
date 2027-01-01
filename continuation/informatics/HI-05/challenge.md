@@ -1,0 +1,4 @@
+# HI-05 | Blind rebuild
+Use the synthetic session and windows to encode a FHIR 4.0.1 collection with one active Device, one final Observation per minute and one Provenance record for the session. Link the device and each target by full URL. Use inclusive second endpoints, expected and received integer components, and UCUM deg/s or the unknown reason. Require quantity only when packets arrived. Create a receiver in a second language or use a separately maintained implementation. Compare the recovered clock, source, codes, counts and readings to the input.
+
+Construct two time offsets, reorder records and components, alter units, omit a minute, duplicate a target, substitute zero for a missing value, change provenance time, and make an in-range numerical edit. Before testing, classify risks and propose a release threshold. Explain residual risk. Never upload records.

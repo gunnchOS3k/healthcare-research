@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="612" viewBox="0 0 1080 612" role="img" aria-labelledby="title desc"><title id="title">Which neighborhood changes?</title><desc id="desc">Fictional west-to-east strip map. Center has 12 hours with shared assumptions. Varying assumptions separately can reduce this to 10 or raise it to 14.</desc><rect width="1080" height="612" fill="#faf9f5"/><g font-family="Arial, sans-serif">
+<text x="44" y="34" fill="#056862" font-size="14" font-weight="700" text-anchor="start">PH-04    /    FICTIONAL CORRIDOR MAP</text>
+<text x="44" y="76" fill="#123043" font-size="33" font-weight="700" text-anchor="start">The middle neighborhood can gain or lose hours</text>
+<text x="44" y="111" fill="#123043" font-size="18" font-weight="400" text-anchor="start">Each row divides 40 weekly hours. The three scenarios blend population and need equally.</text>
+<text x="410" y="157" fill="#123043" font-size="20" font-weight="700" text-anchor="middle">West</text>
+<text x="655" y="157" fill="#123043" font-size="20" font-weight="700" text-anchor="middle">Center</text>
+<text x="900" y="157" fill="#123043" font-size="20" font-weight="700" text-anchor="middle">East</text>
+<text x="44" y="204" fill="#123043" font-size="18" font-weight="700" text-anchor="start">Population only</text>
+<text x="44" y="231" fill="#123043" font-size="16" font-weight="400" text-anchor="start">Reference split</text>
+<rect x="292" y="175" width="236" height="78" fill="#e1e7ed"/>
+<text x="410" y="208" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">20 h</text>
+<text x="410" y="235" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">No change</text>
+<rect x="537" y="175" width="236" height="78" fill="#e1e7ed"/>
+<text x="655" y="208" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">12 h</text>
+<text x="655" y="235" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">No change</text>
+<rect x="782" y="175" width="236" height="78" fill="#e1e7ed"/>
+<text x="900" y="208" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">8 h</text>
+<text x="900" y="235" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">No change</text>
+<text x="44" y="291" fill="#123043" font-size="18" font-weight="700" text-anchor="start">Documented only</text>
+<text x="44" y="318" fill="#123043" font-size="16" font-weight="400" text-anchor="start">0% / 0% / 0%</text>
+<rect x="292" y="262" width="236" height="78" fill="#f3ddc9"/>
+<text x="410" y="295" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">14 h</text>
+<text x="410" y="322" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">-6 h</text>
+<rect x="537" y="262" width="236" height="78" fill="#e1e7ed"/>
+<text x="655" y="295" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">12 h</text>
+<text x="655" y="322" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">No change</text>
+<rect x="782" y="262" width="236" height="78" fill="#c7e6df"/>
+<text x="900" y="295" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">14 h</text>
+<text x="900" y="322" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">+6 h</text>
+<text x="44" y="378" fill="#123043" font-size="18" font-weight="700" text-anchor="start">Lower Center case</text>
+<text x="44" y="405" fill="#123043" font-size="16" font-weight="400" text-anchor="start">25% / 0% / 75%</text>
+<rect x="292" y="349" width="236" height="78" fill="#f3ddc9"/>
+<text x="410" y="382" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">16 h</text>
+<text x="410" y="409" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">-4 h</text>
+<rect x="537" y="349" width="236" height="78" fill="#f3ddc9"/>
+<text x="655" y="382" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">10 h</text>
+<text x="655" y="409" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">-2 h</text>
+<rect x="782" y="349" width="236" height="78" fill="#c7e6df"/>
+<text x="900" y="382" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">14 h</text>
+<text x="900" y="409" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">+6 h</text>
+<text x="44" y="465" fill="#123043" font-size="18" font-weight="700" text-anchor="start">Higher Center case</text>
+<text x="44" y="492" fill="#123043" font-size="16" font-weight="400" text-anchor="start">0% / 100% / 0%</text>
+<rect x="292" y="436" width="236" height="78" fill="#f3ddc9"/>
+<text x="410" y="469" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">14 h</text>
+<text x="410" y="496" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">-6 h</text>
+<rect x="537" y="436" width="236" height="78" fill="#c7e6df"/>
+<text x="655" y="469" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">14 h</text>
+<text x="655" y="496" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">+2 h</text>
+<rect x="782" y="436" width="236" height="78" fill="#c7e6df"/>
+<text x="900" y="469" fill="#123043" font-size="23" font-weight="700" text-anchor="middle">12 h</text>
+<text x="900" y="496" fill="#123043" font-size="16" font-weight="400" text-anchor="middle">+4 h</text>
+<text x="44" y="555" fill="#123043" font-size="17" font-weight="400" text-anchor="start">Percentages show how many unresolved cases enter estimated need, ordered West / Center / East.</text>
+<text x="44" y="584" fill="#123043" font-size="16" font-weight="400" text-anchor="start">Signed changes compare with population alone. Equal tile widths show corridor order, without geographic scale.</text>
+</g></svg>

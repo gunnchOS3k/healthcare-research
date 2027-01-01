@@ -1,0 +1,385 @@
+setting,mask,areas,capital,kWh,feasible
+3500 garage/1 entry/1,0,,0,0.0,1
+3500 garage/1 entry/1,16,hall,3350,9000.0,1
+3500 garage/1 entry/1,8,records,1800,5100.0,1
+3500 garage/1 entry/1,24,records hall,5150,14100.0,0
+3500 garage/1 entry/1,4,office,2500,6000.0,1
+3500 garage/1 entry/1,20,office hall,5850,15000.0,0
+3500 garage/1 entry/1,12,office records,4300,11100.0,0
+3500 garage/1 entry/1,28,office records hall,7650,20100.0,0
+3500 garage/1 entry/1,2,garage,4600,12600.0,0
+3500 garage/1 entry/1,18,garage hall,7950,21600.0,0
+3500 garage/1 entry/1,10,garage records,6400,17700.0,0
+3500 garage/1 entry/1,26,garage records hall,9750,26700.0,0
+3500 garage/1 entry/1,6,garage office,7100,18600.0,0
+3500 garage/1 entry/1,22,garage office hall,10450,27600.0,0
+3500 garage/1 entry/1,14,garage office records,8900,23700.0,0
+3500 garage/1 entry/1,30,garage office records hall,12250,32700.0,0
+3500 garage/1 entry/1,1,entry,3100,8000.0,1
+3500 garage/1 entry/1,17,entry hall,6450,17000.0,0
+3500 garage/1 entry/1,9,entry records,4900,13100.0,0
+3500 garage/1 entry/1,25,entry records hall,8250,22100.0,0
+3500 garage/1 entry/1,5,entry office,5600,14000.0,0
+3500 garage/1 entry/1,21,entry office hall,8950,23000.0,0
+3500 garage/1 entry/1,13,entry office records,7400,19100.0,0
+3500 garage/1 entry/1,29,entry office records hall,10750,28100.0,0
+3500 garage/1 entry/1,3,entry garage,7700,20600.0,0
+3500 garage/1 entry/1,19,entry garage hall,11050,29600.0,0
+3500 garage/1 entry/1,11,entry garage records,9500,25700.0,0
+3500 garage/1 entry/1,27,entry garage records hall,12850,34700.0,0
+3500 garage/1 entry/1,7,entry garage office,10200,26600.0,0
+3500 garage/1 entry/1,23,entry garage office hall,13550,35600.0,0
+3500 garage/1 entry/1,15,entry garage office records,12000,31700.0,0
+3500 garage/1 entry/1,31,entry garage office records hall,15350,40700.0,0
+3500 garage/1 entry/2,0,,0,0.0,1
+3500 garage/1 entry/2,16,hall,3350,9000.0,1
+3500 garage/1 entry/2,8,records,1800,5100.0,1
+3500 garage/1 entry/2,24,records hall,5150,14100.0,0
+3500 garage/1 entry/2,4,office,2500,6000.0,1
+3500 garage/1 entry/2,20,office hall,5850,15000.0,0
+3500 garage/1 entry/2,12,office records,4300,11100.0,0
+3500 garage/1 entry/2,28,office records hall,7650,20100.0,0
+3500 garage/1 entry/2,2,garage,4600,12600.0,0
+3500 garage/1 entry/2,18,garage hall,7950,21600.0,0
+3500 garage/1 entry/2,10,garage records,6400,17700.0,0
+3500 garage/1 entry/2,26,garage records hall,9750,26700.0,0
+3500 garage/1 entry/2,6,garage office,7100,18600.0,0
+3500 garage/1 entry/2,22,garage office hall,10450,27600.0,0
+3500 garage/1 entry/2,14,garage office records,8900,23700.0,0
+3500 garage/1 entry/2,30,garage office records hall,12250,32700.0,0
+3500 garage/1 entry/2,1,entry,3100,4000.0,1
+3500 garage/1 entry/2,17,entry hall,6450,13000.0,0
+3500 garage/1 entry/2,9,entry records,4900,9100.0,0
+3500 garage/1 entry/2,25,entry records hall,8250,18100.0,0
+3500 garage/1 entry/2,5,entry office,5600,10000.0,0
+3500 garage/1 entry/2,21,entry office hall,8950,19000.0,0
+3500 garage/1 entry/2,13,entry office records,7400,15100.0,0
+3500 garage/1 entry/2,29,entry office records hall,10750,24100.0,0
+3500 garage/1 entry/2,3,entry garage,7700,16600.0,0
+3500 garage/1 entry/2,19,entry garage hall,11050,25600.0,0
+3500 garage/1 entry/2,11,entry garage records,9500,21700.0,0
+3500 garage/1 entry/2,27,entry garage records hall,12850,30700.0,0
+3500 garage/1 entry/2,7,entry garage office,10200,22600.0,0
+3500 garage/1 entry/2,23,entry garage office hall,13550,31600.0,0
+3500 garage/1 entry/2,15,entry garage office records,12000,27700.0,0
+3500 garage/1 entry/2,31,entry garage office records hall,15350,36700.0,0
+3500 garage/2 entry/1,0,,0,0.0,1
+3500 garage/2 entry/1,16,hall,3350,9000.0,1
+3500 garage/2 entry/1,8,records,1800,5100.0,1
+3500 garage/2 entry/1,24,records hall,5150,14100.0,0
+3500 garage/2 entry/1,4,office,2500,6000.0,1
+3500 garage/2 entry/1,20,office hall,5850,15000.0,0
+3500 garage/2 entry/1,12,office records,4300,11100.0,0
+3500 garage/2 entry/1,28,office records hall,7650,20100.0,0
+3500 garage/2 entry/1,2,garage,4600,6300.0,0
+3500 garage/2 entry/1,18,garage hall,7950,15300.0,0
+3500 garage/2 entry/1,10,garage records,6400,11400.0,0
+3500 garage/2 entry/1,26,garage records hall,9750,20400.0,0
+3500 garage/2 entry/1,6,garage office,7100,12300.0,0
+3500 garage/2 entry/1,22,garage office hall,10450,21300.0,0
+3500 garage/2 entry/1,14,garage office records,8900,17400.0,0
+3500 garage/2 entry/1,30,garage office records hall,12250,26400.0,0
+3500 garage/2 entry/1,1,entry,3100,8000.0,1
+3500 garage/2 entry/1,17,entry hall,6450,17000.0,0
+3500 garage/2 entry/1,9,entry records,4900,13100.0,0
+3500 garage/2 entry/1,25,entry records hall,8250,22100.0,0
+3500 garage/2 entry/1,5,entry office,5600,14000.0,0
+3500 garage/2 entry/1,21,entry office hall,8950,23000.0,0
+3500 garage/2 entry/1,13,entry office records,7400,19100.0,0
+3500 garage/2 entry/1,29,entry office records hall,10750,28100.0,0
+3500 garage/2 entry/1,3,entry garage,7700,14300.0,0
+3500 garage/2 entry/1,19,entry garage hall,11050,23300.0,0
+3500 garage/2 entry/1,11,entry garage records,9500,19400.0,0
+3500 garage/2 entry/1,27,entry garage records hall,12850,28400.0,0
+3500 garage/2 entry/1,7,entry garage office,10200,20300.0,0
+3500 garage/2 entry/1,23,entry garage office hall,13550,29300.0,0
+3500 garage/2 entry/1,15,entry garage office records,12000,25400.0,0
+3500 garage/2 entry/1,31,entry garage office records hall,15350,34400.0,0
+3500 garage/2 entry/2,0,,0,0.0,1
+3500 garage/2 entry/2,16,hall,3350,9000.0,1
+3500 garage/2 entry/2,8,records,1800,5100.0,1
+3500 garage/2 entry/2,24,records hall,5150,14100.0,0
+3500 garage/2 entry/2,4,office,2500,6000.0,1
+3500 garage/2 entry/2,20,office hall,5850,15000.0,0
+3500 garage/2 entry/2,12,office records,4300,11100.0,0
+3500 garage/2 entry/2,28,office records hall,7650,20100.0,0
+3500 garage/2 entry/2,2,garage,4600,6300.0,0
+3500 garage/2 entry/2,18,garage hall,7950,15300.0,0
+3500 garage/2 entry/2,10,garage records,6400,11400.0,0
+3500 garage/2 entry/2,26,garage records hall,9750,20400.0,0
+3500 garage/2 entry/2,6,garage office,7100,12300.0,0
+3500 garage/2 entry/2,22,garage office hall,10450,21300.0,0
+3500 garage/2 entry/2,14,garage office records,8900,17400.0,0
+3500 garage/2 entry/2,30,garage office records hall,12250,26400.0,0
+3500 garage/2 entry/2,1,entry,3100,4000.0,1
+3500 garage/2 entry/2,17,entry hall,6450,13000.0,0
+3500 garage/2 entry/2,9,entry records,4900,9100.0,0
+3500 garage/2 entry/2,25,entry records hall,8250,18100.0,0
+3500 garage/2 entry/2,5,entry office,5600,10000.0,0
+3500 garage/2 entry/2,21,entry office hall,8950,19000.0,0
+3500 garage/2 entry/2,13,entry office records,7400,15100.0,0
+3500 garage/2 entry/2,29,entry office records hall,10750,24100.0,0
+3500 garage/2 entry/2,3,entry garage,7700,10300.0,0
+3500 garage/2 entry/2,19,entry garage hall,11050,19300.0,0
+3500 garage/2 entry/2,11,entry garage records,9500,15400.0,0
+3500 garage/2 entry/2,27,entry garage records hall,12850,24400.0,0
+3500 garage/2 entry/2,7,entry garage office,10200,16300.0,0
+3500 garage/2 entry/2,23,entry garage office hall,13550,25300.0,0
+3500 garage/2 entry/2,15,entry garage office records,12000,21400.0,0
+3500 garage/2 entry/2,31,entry garage office records hall,15350,30400.0,0
+6500 garage/1 entry/1,0,,0,0.0,1
+6500 garage/1 entry/1,16,hall,3350,9000.0,1
+6500 garage/1 entry/1,8,records,1800,5100.0,1
+6500 garage/1 entry/1,24,records hall,5150,14100.0,1
+6500 garage/1 entry/1,4,office,2500,6000.0,1
+6500 garage/1 entry/1,20,office hall,5850,15000.0,1
+6500 garage/1 entry/1,12,office records,4300,11100.0,1
+6500 garage/1 entry/1,28,office records hall,7650,20100.0,0
+6500 garage/1 entry/1,2,garage,4600,12600.0,1
+6500 garage/1 entry/1,18,garage hall,7950,21600.0,0
+6500 garage/1 entry/1,10,garage records,6400,17700.0,1
+6500 garage/1 entry/1,26,garage records hall,9750,26700.0,0
+6500 garage/1 entry/1,6,garage office,7100,18600.0,0
+6500 garage/1 entry/1,22,garage office hall,10450,27600.0,0
+6500 garage/1 entry/1,14,garage office records,8900,23700.0,0
+6500 garage/1 entry/1,30,garage office records hall,12250,32700.0,0
+6500 garage/1 entry/1,1,entry,3100,8000.0,1
+6500 garage/1 entry/1,17,entry hall,6450,17000.0,1
+6500 garage/1 entry/1,9,entry records,4900,13100.0,1
+6500 garage/1 entry/1,25,entry records hall,8250,22100.0,0
+6500 garage/1 entry/1,5,entry office,5600,14000.0,1
+6500 garage/1 entry/1,21,entry office hall,8950,23000.0,0
+6500 garage/1 entry/1,13,entry office records,7400,19100.0,0
+6500 garage/1 entry/1,29,entry office records hall,10750,28100.0,0
+6500 garage/1 entry/1,3,entry garage,7700,20600.0,0
+6500 garage/1 entry/1,19,entry garage hall,11050,29600.0,0
+6500 garage/1 entry/1,11,entry garage records,9500,25700.0,0
+6500 garage/1 entry/1,27,entry garage records hall,12850,34700.0,0
+6500 garage/1 entry/1,7,entry garage office,10200,26600.0,0
+6500 garage/1 entry/1,23,entry garage office hall,13550,35600.0,0
+6500 garage/1 entry/1,15,entry garage office records,12000,31700.0,0
+6500 garage/1 entry/1,31,entry garage office records hall,15350,40700.0,0
+6500 garage/1 entry/2,0,,0,0.0,1
+6500 garage/1 entry/2,16,hall,3350,9000.0,1
+6500 garage/1 entry/2,8,records,1800,5100.0,1
+6500 garage/1 entry/2,24,records hall,5150,14100.0,1
+6500 garage/1 entry/2,4,office,2500,6000.0,1
+6500 garage/1 entry/2,20,office hall,5850,15000.0,1
+6500 garage/1 entry/2,12,office records,4300,11100.0,1
+6500 garage/1 entry/2,28,office records hall,7650,20100.0,0
+6500 garage/1 entry/2,2,garage,4600,12600.0,1
+6500 garage/1 entry/2,18,garage hall,7950,21600.0,0
+6500 garage/1 entry/2,10,garage records,6400,17700.0,1
+6500 garage/1 entry/2,26,garage records hall,9750,26700.0,0
+6500 garage/1 entry/2,6,garage office,7100,18600.0,0
+6500 garage/1 entry/2,22,garage office hall,10450,27600.0,0
+6500 garage/1 entry/2,14,garage office records,8900,23700.0,0
+6500 garage/1 entry/2,30,garage office records hall,12250,32700.0,0
+6500 garage/1 entry/2,1,entry,3100,4000.0,1
+6500 garage/1 entry/2,17,entry hall,6450,13000.0,1
+6500 garage/1 entry/2,9,entry records,4900,9100.0,1
+6500 garage/1 entry/2,25,entry records hall,8250,18100.0,0
+6500 garage/1 entry/2,5,entry office,5600,10000.0,1
+6500 garage/1 entry/2,21,entry office hall,8950,19000.0,0
+6500 garage/1 entry/2,13,entry office records,7400,15100.0,0
+6500 garage/1 entry/2,29,entry office records hall,10750,24100.0,0
+6500 garage/1 entry/2,3,entry garage,7700,16600.0,0
+6500 garage/1 entry/2,19,entry garage hall,11050,25600.0,0
+6500 garage/1 entry/2,11,entry garage records,9500,21700.0,0
+6500 garage/1 entry/2,27,entry garage records hall,12850,30700.0,0
+6500 garage/1 entry/2,7,entry garage office,10200,22600.0,0
+6500 garage/1 entry/2,23,entry garage office hall,13550,31600.0,0
+6500 garage/1 entry/2,15,entry garage office records,12000,27700.0,0
+6500 garage/1 entry/2,31,entry garage office records hall,15350,36700.0,0
+6500 garage/2 entry/1,0,,0,0.0,1
+6500 garage/2 entry/1,16,hall,3350,9000.0,1
+6500 garage/2 entry/1,8,records,1800,5100.0,1
+6500 garage/2 entry/1,24,records hall,5150,14100.0,1
+6500 garage/2 entry/1,4,office,2500,6000.0,1
+6500 garage/2 entry/1,20,office hall,5850,15000.0,1
+6500 garage/2 entry/1,12,office records,4300,11100.0,1
+6500 garage/2 entry/1,28,office records hall,7650,20100.0,0
+6500 garage/2 entry/1,2,garage,4600,6300.0,1
+6500 garage/2 entry/1,18,garage hall,7950,15300.0,0
+6500 garage/2 entry/1,10,garage records,6400,11400.0,1
+6500 garage/2 entry/1,26,garage records hall,9750,20400.0,0
+6500 garage/2 entry/1,6,garage office,7100,12300.0,0
+6500 garage/2 entry/1,22,garage office hall,10450,21300.0,0
+6500 garage/2 entry/1,14,garage office records,8900,17400.0,0
+6500 garage/2 entry/1,30,garage office records hall,12250,26400.0,0
+6500 garage/2 entry/1,1,entry,3100,8000.0,1
+6500 garage/2 entry/1,17,entry hall,6450,17000.0,1
+6500 garage/2 entry/1,9,entry records,4900,13100.0,1
+6500 garage/2 entry/1,25,entry records hall,8250,22100.0,0
+6500 garage/2 entry/1,5,entry office,5600,14000.0,1
+6500 garage/2 entry/1,21,entry office hall,8950,23000.0,0
+6500 garage/2 entry/1,13,entry office records,7400,19100.0,0
+6500 garage/2 entry/1,29,entry office records hall,10750,28100.0,0
+6500 garage/2 entry/1,3,entry garage,7700,14300.0,0
+6500 garage/2 entry/1,19,entry garage hall,11050,23300.0,0
+6500 garage/2 entry/1,11,entry garage records,9500,19400.0,0
+6500 garage/2 entry/1,27,entry garage records hall,12850,28400.0,0
+6500 garage/2 entry/1,7,entry garage office,10200,20300.0,0
+6500 garage/2 entry/1,23,entry garage office hall,13550,29300.0,0
+6500 garage/2 entry/1,15,entry garage office records,12000,25400.0,0
+6500 garage/2 entry/1,31,entry garage office records hall,15350,34400.0,0
+6500 garage/2 entry/2,0,,0,0.0,1
+6500 garage/2 entry/2,16,hall,3350,9000.0,1
+6500 garage/2 entry/2,8,records,1800,5100.0,1
+6500 garage/2 entry/2,24,records hall,5150,14100.0,1
+6500 garage/2 entry/2,4,office,2500,6000.0,1
+6500 garage/2 entry/2,20,office hall,5850,15000.0,1
+6500 garage/2 entry/2,12,office records,4300,11100.0,1
+6500 garage/2 entry/2,28,office records hall,7650,20100.0,0
+6500 garage/2 entry/2,2,garage,4600,6300.0,1
+6500 garage/2 entry/2,18,garage hall,7950,15300.0,0
+6500 garage/2 entry/2,10,garage records,6400,11400.0,1
+6500 garage/2 entry/2,26,garage records hall,9750,20400.0,0
+6500 garage/2 entry/2,6,garage office,7100,12300.0,0
+6500 garage/2 entry/2,22,garage office hall,10450,21300.0,0
+6500 garage/2 entry/2,14,garage office records,8900,17400.0,0
+6500 garage/2 entry/2,30,garage office records hall,12250,26400.0,0
+6500 garage/2 entry/2,1,entry,3100,4000.0,1
+6500 garage/2 entry/2,17,entry hall,6450,13000.0,1
+6500 garage/2 entry/2,9,entry records,4900,9100.0,1
+6500 garage/2 entry/2,25,entry records hall,8250,18100.0,0
+6500 garage/2 entry/2,5,entry office,5600,10000.0,1
+6500 garage/2 entry/2,21,entry office hall,8950,19000.0,0
+6500 garage/2 entry/2,13,entry office records,7400,15100.0,0
+6500 garage/2 entry/2,29,entry office records hall,10750,24100.0,0
+6500 garage/2 entry/2,3,entry garage,7700,10300.0,0
+6500 garage/2 entry/2,19,entry garage hall,11050,19300.0,0
+6500 garage/2 entry/2,11,entry garage records,9500,15400.0,0
+6500 garage/2 entry/2,27,entry garage records hall,12850,24400.0,0
+6500 garage/2 entry/2,7,entry garage office,10200,16300.0,0
+6500 garage/2 entry/2,23,entry garage office hall,13550,25300.0,0
+6500 garage/2 entry/2,15,entry garage office records,12000,21400.0,0
+6500 garage/2 entry/2,31,entry garage office records hall,15350,30400.0,0
+9500 garage/1 entry/1,0,,0,0.0,1
+9500 garage/1 entry/1,16,hall,3350,9000.0,1
+9500 garage/1 entry/1,8,records,1800,5100.0,1
+9500 garage/1 entry/1,24,records hall,5150,14100.0,1
+9500 garage/1 entry/1,4,office,2500,6000.0,1
+9500 garage/1 entry/1,20,office hall,5850,15000.0,1
+9500 garage/1 entry/1,12,office records,4300,11100.0,1
+9500 garage/1 entry/1,28,office records hall,7650,20100.0,1
+9500 garage/1 entry/1,2,garage,4600,12600.0,1
+9500 garage/1 entry/1,18,garage hall,7950,21600.0,1
+9500 garage/1 entry/1,10,garage records,6400,17700.0,1
+9500 garage/1 entry/1,26,garage records hall,9750,26700.0,0
+9500 garage/1 entry/1,6,garage office,7100,18600.0,1
+9500 garage/1 entry/1,22,garage office hall,10450,27600.0,0
+9500 garage/1 entry/1,14,garage office records,8900,23700.0,1
+9500 garage/1 entry/1,30,garage office records hall,12250,32700.0,0
+9500 garage/1 entry/1,1,entry,3100,8000.0,1
+9500 garage/1 entry/1,17,entry hall,6450,17000.0,1
+9500 garage/1 entry/1,9,entry records,4900,13100.0,1
+9500 garage/1 entry/1,25,entry records hall,8250,22100.0,1
+9500 garage/1 entry/1,5,entry office,5600,14000.0,1
+9500 garage/1 entry/1,21,entry office hall,8950,23000.0,1
+9500 garage/1 entry/1,13,entry office records,7400,19100.0,1
+9500 garage/1 entry/1,29,entry office records hall,10750,28100.0,0
+9500 garage/1 entry/1,3,entry garage,7700,20600.0,1
+9500 garage/1 entry/1,19,entry garage hall,11050,29600.0,0
+9500 garage/1 entry/1,11,entry garage records,9500,25700.0,1
+9500 garage/1 entry/1,27,entry garage records hall,12850,34700.0,0
+9500 garage/1 entry/1,7,entry garage office,10200,26600.0,0
+9500 garage/1 entry/1,23,entry garage office hall,13550,35600.0,0
+9500 garage/1 entry/1,15,entry garage office records,12000,31700.0,0
+9500 garage/1 entry/1,31,entry garage office records hall,15350,40700.0,0
+9500 garage/1 entry/2,0,,0,0.0,1
+9500 garage/1 entry/2,16,hall,3350,9000.0,1
+9500 garage/1 entry/2,8,records,1800,5100.0,1
+9500 garage/1 entry/2,24,records hall,5150,14100.0,1
+9500 garage/1 entry/2,4,office,2500,6000.0,1
+9500 garage/1 entry/2,20,office hall,5850,15000.0,1
+9500 garage/1 entry/2,12,office records,4300,11100.0,1
+9500 garage/1 entry/2,28,office records hall,7650,20100.0,1
+9500 garage/1 entry/2,2,garage,4600,12600.0,1
+9500 garage/1 entry/2,18,garage hall,7950,21600.0,1
+9500 garage/1 entry/2,10,garage records,6400,17700.0,1
+9500 garage/1 entry/2,26,garage records hall,9750,26700.0,0
+9500 garage/1 entry/2,6,garage office,7100,18600.0,1
+9500 garage/1 entry/2,22,garage office hall,10450,27600.0,0
+9500 garage/1 entry/2,14,garage office records,8900,23700.0,1
+9500 garage/1 entry/2,30,garage office records hall,12250,32700.0,0
+9500 garage/1 entry/2,1,entry,3100,4000.0,1
+9500 garage/1 entry/2,17,entry hall,6450,13000.0,1
+9500 garage/1 entry/2,9,entry records,4900,9100.0,1
+9500 garage/1 entry/2,25,entry records hall,8250,18100.0,1
+9500 garage/1 entry/2,5,entry office,5600,10000.0,1
+9500 garage/1 entry/2,21,entry office hall,8950,19000.0,1
+9500 garage/1 entry/2,13,entry office records,7400,15100.0,1
+9500 garage/1 entry/2,29,entry office records hall,10750,24100.0,0
+9500 garage/1 entry/2,3,entry garage,7700,16600.0,1
+9500 garage/1 entry/2,19,entry garage hall,11050,25600.0,0
+9500 garage/1 entry/2,11,entry garage records,9500,21700.0,1
+9500 garage/1 entry/2,27,entry garage records hall,12850,30700.0,0
+9500 garage/1 entry/2,7,entry garage office,10200,22600.0,0
+9500 garage/1 entry/2,23,entry garage office hall,13550,31600.0,0
+9500 garage/1 entry/2,15,entry garage office records,12000,27700.0,0
+9500 garage/1 entry/2,31,entry garage office records hall,15350,36700.0,0
+9500 garage/2 entry/1,0,,0,0.0,1
+9500 garage/2 entry/1,16,hall,3350,9000.0,1
+9500 garage/2 entry/1,8,records,1800,5100.0,1
+9500 garage/2 entry/1,24,records hall,5150,14100.0,1
+9500 garage/2 entry/1,4,office,2500,6000.0,1
+9500 garage/2 entry/1,20,office hall,5850,15000.0,1
+9500 garage/2 entry/1,12,office records,4300,11100.0,1
+9500 garage/2 entry/1,28,office records hall,7650,20100.0,1
+9500 garage/2 entry/1,2,garage,4600,6300.0,1
+9500 garage/2 entry/1,18,garage hall,7950,15300.0,1
+9500 garage/2 entry/1,10,garage records,6400,11400.0,1
+9500 garage/2 entry/1,26,garage records hall,9750,20400.0,0
+9500 garage/2 entry/1,6,garage office,7100,12300.0,1
+9500 garage/2 entry/1,22,garage office hall,10450,21300.0,0
+9500 garage/2 entry/1,14,garage office records,8900,17400.0,1
+9500 garage/2 entry/1,30,garage office records hall,12250,26400.0,0
+9500 garage/2 entry/1,1,entry,3100,8000.0,1
+9500 garage/2 entry/1,17,entry hall,6450,17000.0,1
+9500 garage/2 entry/1,9,entry records,4900,13100.0,1
+9500 garage/2 entry/1,25,entry records hall,8250,22100.0,1
+9500 garage/2 entry/1,5,entry office,5600,14000.0,1
+9500 garage/2 entry/1,21,entry office hall,8950,23000.0,1
+9500 garage/2 entry/1,13,entry office records,7400,19100.0,1
+9500 garage/2 entry/1,29,entry office records hall,10750,28100.0,0
+9500 garage/2 entry/1,3,entry garage,7700,14300.0,1
+9500 garage/2 entry/1,19,entry garage hall,11050,23300.0,0
+9500 garage/2 entry/1,11,entry garage records,9500,19400.0,1
+9500 garage/2 entry/1,27,entry garage records hall,12850,28400.0,0
+9500 garage/2 entry/1,7,entry garage office,10200,20300.0,0
+9500 garage/2 entry/1,23,entry garage office hall,13550,29300.0,0
+9500 garage/2 entry/1,15,entry garage office records,12000,25400.0,0
+9500 garage/2 entry/1,31,entry garage office records hall,15350,34400.0,0
+9500 garage/2 entry/2,0,,0,0.0,1
+9500 garage/2 entry/2,16,hall,3350,9000.0,1
+9500 garage/2 entry/2,8,records,1800,5100.0,1
+9500 garage/2 entry/2,24,records hall,5150,14100.0,1
+9500 garage/2 entry/2,4,office,2500,6000.0,1
+9500 garage/2 entry/2,20,office hall,5850,15000.0,1
+9500 garage/2 entry/2,12,office records,4300,11100.0,1
+9500 garage/2 entry/2,28,office records hall,7650,20100.0,1
+9500 garage/2 entry/2,2,garage,4600,6300.0,1
+9500 garage/2 entry/2,18,garage hall,7950,15300.0,1
+9500 garage/2 entry/2,10,garage records,6400,11400.0,1
+9500 garage/2 entry/2,26,garage records hall,9750,20400.0,0
+9500 garage/2 entry/2,6,garage office,7100,12300.0,1
+9500 garage/2 entry/2,22,garage office hall,10450,21300.0,0
+9500 garage/2 entry/2,14,garage office records,8900,17400.0,1
+9500 garage/2 entry/2,30,garage office records hall,12250,26400.0,0
+9500 garage/2 entry/2,1,entry,3100,4000.0,1
+9500 garage/2 entry/2,17,entry hall,6450,13000.0,1
+9500 garage/2 entry/2,9,entry records,4900,9100.0,1
+9500 garage/2 entry/2,25,entry records hall,8250,18100.0,1
+9500 garage/2 entry/2,5,entry office,5600,10000.0,1
+9500 garage/2 entry/2,21,entry office hall,8950,19000.0,1
+9500 garage/2 entry/2,13,entry office records,7400,15100.0,1
+9500 garage/2 entry/2,29,entry office records hall,10750,24100.0,0
+9500 garage/2 entry/2,3,entry garage,7700,10300.0,1
+9500 garage/2 entry/2,19,entry garage hall,11050,19300.0,0
+9500 garage/2 entry/2,11,entry garage records,9500,15400.0,1
+9500 garage/2 entry/2,27,entry garage records hall,12850,24400.0,0
+9500 garage/2 entry/2,7,entry garage office,10200,16300.0,0
+9500 garage/2 entry/2,23,entry garage office hall,13550,25300.0,0
+9500 garage/2 entry/2,15,entry garage office records,12000,21400.0,0
+9500 garage/2 entry/2,31,entry garage office records hall,15350,30400.0,0

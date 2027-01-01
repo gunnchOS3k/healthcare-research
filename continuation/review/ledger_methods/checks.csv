@@ -1,0 +1,197 @@
+draft,project,line,character,printed,recalculation,difference,tolerance,unit,source,calculation,status
+A04,HW-01,11,99,"1,000",1000,0,0,staff,cohorts.csv,sum staff across all four cells,agrees
+A04,HW-01,11,187,363,363,0,0,settings,results/exit_grid.csv,3 shifts by 11 by 11 compositions,agrees
+A04,HW-01,13,44,2.6,2.6,4.4408921e-16,0.05,percentage points,cohorts.csv,"high minus low exit rates, pooled and magnitude within each unit",agrees
+A04,HW-01,13,93,1,1,0,0.5,percentage points,cohorts.csv,"high minus low exit rates, pooled and magnitude within each unit",agrees
+A04,HW-01,13,177,45,45,0,0,pairs,results/exit_grid.csv,strict reversals when shift is −1 over all such settings,agrees
+A04,HW-01,13,183,121,121,0,0,pairs,results/exit_grid.csv,strict reversals when shift is −1 over all such settings,agrees
+A04,HW-01,13,267,+20.12,20.1176470588,0.00235294118,0.005,percentage points,cohorts.csv,"high minus low among respondents, then among all staff using opposing imputations",agrees
+A04,HW-01,13,315,−4.8,-4.8,-2.66453526e-15,0.05,percentage points,cohorts.csv,"high minus low among respondents, then among all staff using opposing imputations",agrees
+A04,HW-01,13,323,+40.2,40.2,0,0.05,percentage points,cohorts.csv,"high minus low among respondents, then among all staff using opposing imputations",agrees
+A04,HW-01,38,19,20%,20,0,0.5,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,38,45,80%,80,0,0.5,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,38,97,5.2%,5.2,0,0.05,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,38,106,7.8%,7.8,0,0.05,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,38,144,10%,10,0,0.5,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,38,155,9%,9,0,0.5,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,38,176,4%,4,0,0.5,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,38,186,3%,3,0,0.5,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,38,212,7%,7,0,0.5,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,38,219,6%,6,0,0.5,percent,cohorts.csv,"North share by band, pooled exit rates, North then South exit rates and equal mix",agrees
+A04,HW-01,46,217,110,110,0,0,settings,results/exit_grid.csv,nonzero pooled differences at zero shift,agrees
+A04,HW-01,48,25,85%,85,0,0.5,percent,cohorts.csv,participation by band then affirmative among respondents,agrees
+A04,HW-01,48,32,70%,70,0,0.5,percent,cohorts.csv,participation by band then affirmative among respondents,agrees
+A04,HW-01,48,88,25.88%,25.8823529412,-0.00235294118,0.005,percent,cohorts.csv,participation by band then affirmative among respondents,agrees
+A04,HW-01,48,99,46.00%,46,0,0.005,percent,cohorts.csv,participation by band then affirmative among respondents,agrees
+A04,HW-01,48,117,"11,476",11476,0,0,pairs,cohorts.csv,"cross product of missing yes counts, partition at equal all-staff proportions",agrees
+A04,HW-01,48,162,300,300,0,0,pairs,cohorts.csv,"cross product of missing yes counts, partition at equal all-staff proportions",agrees
+A04,HW-01,48,194,25,25,0,0,pairs,cohorts.csv,"cross product of missing yes counts, partition at equal all-staff proportions",agrees
+A04,HW-01,48,207,"11,151",11151,0,0,pairs,cohorts.csv,"cross product of missing yes counts, partition at equal all-staff proportions",agrees
+A04,HW-01,48,260,51,51,0,0,staff,cohorts.csv,tie shift followed by lower and higher missing counts,agrees
+A04,HW-01,48,416,75,75,0,0,staff,cohorts.csv,tie shift followed by lower and higher missing counts,agrees
+A04,HW-01,48,469,150,150,0,0,staff,cohorts.csv,tie shift followed by lower and higher missing counts,agrees
+A04,HW-01,48,511,−4.8,-4.8,-2.66453526e-15,0.05,percentage points,cohorts.csv,opposite imputations among all staff,agrees
+A04,HW-01,48,553,+40.2,40.2,0,0.05,percentage points,cohorts.csv,opposite imputations among all staff,agrees
+A04,HW-01,52,324,400,400,0,0,staff,cohorts.csv,counterfactual higher North headcount only. 44 is stipulated,agrees
+B02,HI-05,15,18,48,48,0,0,comparisons,results/roundtrip.csv,unique path and minute,agrees
+B02,HI-05,15,126,76,76,0,0,tests,results/mutations.csv,"all interventions, then rejected interventions",agrees
+B02,HI-05,15,190,60,60,0,0,tests,results/mutations.csv,"all interventions, then rejected interventions",agrees
+B02,HI-05,72,36,625,625,0,0,packets,windows.csv,"sum received, sum expected over twelve source windows",agrees
+B02,HI-05,72,43,720,720,0,0,packets,windows.csv,"sum received, sum expected over twelve source windows",agrees
+B02,HI-05,72,94,1,1,0,0,minute index,windows.csv,"measured zeros in order, then unknown",agrees
+B02,HI-05,72,100,10,10,0,0,minute index,windows.csv,"measured zeros in order, then unknown",agrees
+B02,HI-05,72,132,7,7,0,0,minute index,windows.csv,"measured zeros in order, then unknown",agrees
+B02,HI-05,15,443,9.67,9.67272727273,-0.00272727273,0.005,deg/s,windows.csv,"sum of measured summaries, divide by available, all or positive windows in order",agrees
+B02,HI-05,15,509,8.87,8.86666666667,0.00333333333,0.005,deg/s,windows.csv,"sum of measured summaries, divide by available, all or positive windows in order",agrees
+B02,HI-05,87,47,106.4,106.4,0,0.05,deg/s,windows.csv,"sum of measured summaries, divide by available, all or positive windows in order",agrees
+B02,HI-05,87,78,9.67,9.67272727273,-0.00272727273,0.005,deg/s,windows.csv,"sum of measured summaries, divide by available, all or positive windows in order",agrees
+B02,HI-05,87,165,8.87,8.86666666667,0.00333333333,0.005,deg/s,windows.csv,"sum of measured summaries, divide by available, all or positive windows in order",agrees
+B02,HI-05,87,265,11.82,11.8222222222,-0.00222222222,0.005,deg/s,windows.csv,"sum of measured summaries, divide by available, all or positive windows in order",agrees
+B02,HI-05,13,313,19,19,0,0,trials,results/mutations.csv,distinct edits per route,agrees
+B02,HI-05,31,75,60,60,0,0,packets,windows.csv,common expectation,agrees
+B02,HI-05,59,316,76,76,0,0,comparisons,results/mutations.csv,total across four paths,agrees
+B03,HI-03,13,41,18,18,0,0,device-minutes,results/audit.csv,"four edits, threshold eight. Truth, row releases and false releases, strict false holds, reconciliation releases and detection counts",agrees
+B03,HI-03,13,47,48,48,0,0,device-minutes,results/audit.csv,"four edits, threshold eight. Truth, row releases and false releases, strict false holds, reconciliation releases and detection counts",agrees
+B03,HI-03,13,113,36,36,0,0,device-minutes,results/audit.csv,"four edits, threshold eight. Truth, row releases and false releases, strict false holds, reconciliation releases and detection counts",agrees
+B03,HI-03,13,135,18,18,0,0,device-minutes,results/audit.csv,"four edits, threshold eight. Truth, row releases and false releases, strict false holds, reconciliation releases and detection counts",agrees
+B03,HI-03,13,213,11,11,0,0,device-minutes,results/audit.csv,"four edits, threshold eight. Truth, row releases and false releases, strict false holds, reconciliation releases and detection counts",agrees
+B03,HI-03,13,256,21,21,0,0,device-minutes,results/audit.csv,"four edits, threshold eight. Truth, row releases and false releases, strict false holds, reconciliation releases and detection counts",agrees
+B03,HI-03,13,336,44,44,0,0,device-minutes,results/audit.csv,"four edits, threshold eight. Truth, row releases and false releases, strict false holds, reconciliation releases and detection counts",agrees
+B03,HI-03,13,401,15,15,0,0,device-minutes,results/audit.csv,"four edits, threshold eight. Truth, row releases and false releases, strict false holds, reconciliation releases and detection counts",agrees
+B03,HI-03,54,5,48,48,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,85,33,33,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,115,32,32,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,138,22,22,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,173,31,31,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,215,26,26,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,327,48,48,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,417,32,32,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,423,30,30,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,430,28,28,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,477,18,18,0,0,device-minutes,results/audit.csv,"unique valid minutes at threshold eight. Individual losses add, joint loss uses the same minute only once",agrees
+B03,HI-03,54,494,37.50%,37.5,0,0.005,percent,results/audit.csv,joint eligible divided by clean eligible,agrees
+B03,HI-03,66,52,36,36,0,0,device-minutes,results/audit.csv,"all edits, any alarm and any planted fault, then reconciliation and unit-only scenario",agrees
+B03,HI-03,66,58,44,44,0,0,device-minutes,results/audit.csv,"all edits, any alarm and any planted fault, then reconciliation and unit-only scenario",agrees
+B03,HI-03,66,107,44,44,0,0,device-minutes,results/audit.csv,"all edits, any alarm and any planted fault, then reconciliation and unit-only scenario",agrees
+B03,HI-03,66,177,44,44,0,0,device-minutes,results/audit.csv,"all edits, any alarm and any planted fault, then reconciliation and unit-only scenario",agrees
+B03,HI-03,66,414,19,19,0,0,device-minutes,results/audit.csv,"all edits, any alarm and any planted fault, then reconciliation and unit-only scenario",agrees
+B03,HI-03,66,511,48,48,0,0,device-minutes,results/audit.csv,"all edits, any alarm and any planted fault, then reconciliation and unit-only scenario",agrees
+B03,HI-03,68,190,13,13,0,0,device-minutes,results/audit.csv,"reconciliation with all edits and nine-slot minimum, eligible then released",agrees
+B03,HI-03,68,239,14,14,0,0,device-minutes,results/audit.csv,"reconciliation with all edits and nine-slot minimum, eligible then released",agrees
+B03,HI-03,11,49,12,12,0,0,device-minutes,results/audit.csv,minutes per device,agrees
+B03,HI-03,11,87,480,480,0,0,planned observations,clean.csv,four devices by 120 slots,agrees
+B03,HI-03,11,120,16,16,0,0,scenarios,results/audit.csv,distinct fault combinations,agrees
+B03,HI-03,74,362,16,16,0,0,scenarios,results/audit.csv,same 48 device-minutes repeated in each scenario,agrees
+B05,AI-01,13,108,3.575,3.57514880952,-0.000148809524,0.0005,arrivals per area-day,demand.csv,three-match then four-weekday mean absolute errors,agrees
+B05,AI-01,13,167,3.654,3.65401785714,-1.78571429e-05,0.0005,arrivals per area-day,demand.csv,three-match then four-weekday mean absolute errors,agrees
+B05,AI-01,13,208,898.25,898.25,0,0.005,arrivals,demand.csv,four-weekday then three-match sum of positive deficits,agrees
+B05,AI-01,13,222,940,940,0,0,arrivals,demand.csv,four-weekday then three-match sum of positive deficits,agrees
+B05,AI-01,13,295,17.46%,17.4558867511,0.00411324893,0.005,percent,demand.csv,"low volume deficit divided by actual demand, recent mean then three matches",agrees
+B05,AI-01,13,351,19.19%,19.1905094208,-0.000509420796,0.005,percent,demand.csv,"low volume deficit divided by actual demand, recent mean then three matches",agrees
+B05,AI-01,37,19,448,448,0,0,area-days,demand.csv,four areas by 112 targets,agrees
+B05,AI-01,37,38,"14,207",14207,0,0,arrivals,demand.csv,"sum target counts across all, low and high volume",agrees
+B05,AI-01,37,114,"1,433",1433,0,0,arrivals,demand.csv,"sum target counts across all, low and high volume",agrees
+B05,AI-01,37,159,"12,774",12774,0,0,arrivals,demand.csv,"sum target counts across all, low and high volume",agrees
+B05,AI-01,46,215,50.00%,50,0,0.005,percent,demand.csv,three matches. Fraction of area-days with deficits by volume group,agrees
+B05,AI-01,46,241,51.79%,51.7857142857,0.00428571429,0.005,percent,demand.csv,three matches. Fraction of area-days with deficits by volume group,agrees
+B05,AI-01,46,322,13.98,13.9846224629,-0.00462246291,0.005,percentage points,demand.csv,low minus high positive deficit shares of actual demand,agrees
+B05,AI-01,55,203,3.575,3.57514880952,-0.000148809524,0.0005,arrivals per area-day,demand.csv,"match counts 3, 5 and 1 on the same 448 targets",agrees
+B05,AI-01,55,212,3.562,3.56205357143,-5.35714286e-05,0.0005,arrivals per area-day,demand.csv,"match counts 3, 5 and 1 on the same 448 targets",agrees
+B05,AI-01,55,309,4.158,4.15848214286,-0.000482142857,0.0005,arrivals per area-day,demand.csv,"match counts 3, 5 and 1 on the same 448 targets",agrees
+B05,AI-01,55,268,19.19%,19.1905094208,-0.000509420796,0.005,percent,demand.csv,"low-volume deficit share, 3 then 5 matches",agrees
+B05,AI-01,55,278,19.80%,19.8046057223,-0.00460572226,0.005,percent,demand.csv,"low-volume deficit share, 3 then 5 matches",agrees
+B05,AI-01,11,50,175,175,0,0,days,demand.csv,"calendar, lookback, target count then block size",agrees
+B05,AI-01,11,73,63,63,0,0,days,demand.csv,"calendar, lookback, target count then block size",agrees
+B05,AI-01,11,117,112,112,0,0,days,demand.csv,"calendar, lookback, target count then block size",agrees
+B05,AI-01,11,144,28,28,0,0,days,demand.csv,"calendar, lookback, target count then block size",agrees
+B05,AI-01,25,58,25,25,0,0,weeks,demand.csv,consecutive complete weeks,agrees
+B05,AI-01,57,393,7,7,0,0,days,demand.csv,"distance-one lags, followed by perfect match",agrees
+B05,AI-01,57,396,21,21,0,0,days,demand.csv,"distance-one lags, followed by perfect match",agrees
+B05,AI-01,57,403,42,42,0,0,days,demand.csv,"distance-one lags, followed by perfect match",agrees
+B05,AI-01,57,459,56,56,0,0,days,demand.csv,"distance-one lags, followed by perfect match",agrees
+B05,AI-01,57,525,19,19,0,0,arrivals and matched dates,demand.csv,"Meadow forecast, numerator and denominator",agrees
+B05,AI-01,57,528,3,3,0,0,arrivals and matched dates,demand.csv,"Meadow forecast, numerator and denominator",agrees
+C01,WR-01,13,116,25%,24.9999999999,1.13107745e-10,0.5,absolute percent change,traces.csv,"cycle x RMS rotation, peak maxima for pulse masks, worst burst vector RMS, intact remount step RMS",agrees
+C01,WR-01,13,189,1.48%,1.47652980905,0.00347019095,0.005,absolute percent change,traces.csv,"cycle x RMS rotation, peak maxima for pulse masks, worst burst vector RMS, intact remount step RMS",agrees
+C01,WR-01,13,276,94.90%,94.8999382326,6.17673942e-05,0.005,absolute percent change,traces.csv,"cycle x RMS rotation, peak maxima for pulse masks, worst burst vector RMS, intact remount step RMS",agrees
+C01,WR-01,13,316,79.52%,79.5179981493,0.00200185073,0.005,absolute percent change,traces.csv,"cycle x RMS rotation, peak maxima for pulse masks, worst burst vector RMS, intact remount step RMS",agrees
+C01,WR-01,13,406,286.28%,286.278458261,0.00154173892,0.005,absolute percent change,traces.csv,"cycle x RMS rotation, peak maxima for pulse masks, worst burst vector RMS, intact remount step RMS",agrees
+C01,WR-01,53,23,984,984,0,0,records or comparisons,traces.csv,3 motions × 2 channels × 4 frames × 41 masks. Four features per record,agrees
+C01,WR-01,53,47,"3,936",3936,0,0,records or comparisons,traces.csv,3 motions × 2 channels × 4 frames × 41 masks. Four features per record,agrees
+C01,WR-01,53,224,25%,24.9999999999,1.13107745e-10,0.5,absolute percent change,traces.csv,"cycle angular velocity x RMS quarter turn and tilt, then quarter turn acceleration x RMS",agrees
+C01,WR-01,53,253,40%,40,-7.10542736e-15,0.5,absolute percent change,traces.csv,"cycle angular velocity x RMS quarter turn and tilt, then quarter turn acceleration x RMS",agrees
+C01,WR-01,53,348,31.35%,31.3548641914,-0.00486419138,0.005,absolute percent change,traces.csv,"cycle angular velocity x RMS quarter turn and tilt, then quarter turn acceleration x RMS",agrees
+C01,WR-01,66,164,92.41%,92.4067412965,0.00325870351,0.005,absolute percent change,traces.csv,18th smallest of 20 burst peak changes,agrees
+C01,WR-01,66,277,421.12,421.123979421,-0.0039794214,0.005,degrees/second,traces.csv,"intact versus loss of samples 82–121, peak then vector RMS",agrees
+C01,WR-01,66,287,21.48,21.4775830678,0.0024169322,0.005,degrees/second,traces.csv,"intact versus loss of samples 82–121, peak then vector RMS",agrees
+C01,WR-01,66,334,98.01,98.0142517748,-0.00425177477,0.005,degrees/second,traces.csv,"intact versus loss of samples 82–121, peak then vector RMS",agrees
+C01,WR-01,66,343,20.08,20.0752808625,0.00471913752,0.005,degrees/second,traces.csv,"intact versus loss of samples 82–121, peak then vector RMS",agrees
+C01,WR-01,68,68,0.90%,0.900452901163,-0.000452901163,0.005,absolute percent change,traces.csv,"native pulse acceleration maxima for scattered then contiguous loss, followed by cycle gyro burst vector RMS",agrees
+C01,WR-01,68,99,94.44%,94.4420333994,-0.00203339941,0.005,absolute percent change,traces.csv,"native pulse acceleration maxima for scattered then contiguous loss, followed by cycle gyro burst vector RMS",agrees
+C01,WR-01,68,174,10.82%,10.8152432234,0.00475677656,0.005,absolute percent change,traces.csv,"native pulse acceleration maxima for scattered then contiguous loss, followed by cycle gyro burst vector RMS",agrees
+C01,WR-01,68,185,85.03%,85.0318026468,-0.00180264685,0.005,absolute percent change,traces.csv,"native pulse acceleration maxima for scattered then contiguous loss, followed by cycle gyro burst vector RMS",agrees
+C01,WR-01,68,418,2.38%,2.38096609828,-0.000966098278,0.005,absolute percent change,traces.csv,"native pulse acceleration maxima for scattered then contiguous loss, followed by cycle gyro burst vector RMS",agrees
+C01,WR-01,72,118,11.23,11.2313362814,-0.0013362814,0.005,degrees/second,traces.csv,intact pulse step RMS before and after remount at sample 100,agrees
+C01,WR-01,72,127,43.38,43.3842326299,-0.00423262989,0.005,degrees/second,traces.csv,intact pulse step RMS before and after remount at sample 100,agrees
+C01,WR-01,72,155,286.28%,286.278458261,0.00154173892,0.005,absolute percent change,traces.csv,intact pulse step RMS after remount,agrees
+C01,WR-01,11,129,20,20,0,0,masks,masks.csv,scattered then contiguous,agrees
+C01,WR-01,11,146,20,20,0,0,masks,masks.csv,scattered then contiguous,agrees
+C01,WR-01,11,190,40,40,0,0,samples,masks.csv,deleted and total per trace,agrees
+C01,WR-01,11,196,200,200,0,0,samples,masks.csv,deleted and total per trace,agrees
+C01,WR-01,41,368,80%,80,0,0.5,percent,masks.csv,retained fraction of the original vector positions,agrees
+F01,DH-01,15,139,"3,150",3150,0,0,active seconds,results/sessions.csv,"six consecutive losses at 95%, setup 45 seconds, widths 1, 2, 4",agrees
+F01,DH-01,15,146,"1,800",1800,0,0,active seconds,results/sessions.csv,"six consecutive losses at 95%, setup 45 seconds, widths 1, 2, 4",agrees
+F01,DH-01,15,156,"1,125",1125,0,0,active seconds,results/sessions.csv,"six consecutive losses at 95%, setup 45 seconds, widths 1, 2, 4",agrees
+F01,DH-01,15,221,150,150,0,0,seconds,results/sessions.csv,"same settings, maximum over held slots and 60 offsets",agrees
+F01,DH-01,15,226,165,165,0,0,seconds,results/sessions.csv,"same settings, maximum over held slots and 60 offsets",agrees
+F01,DH-01,15,234,345,345,0,0,seconds,results/sessions.csv,"same settings, maximum over held slots and 60 offsets",agrees
+F01,DH-01,15,292,255,255,0,0,slots,results/sessions.csv,"four-minute width, held slots above 180 seconds then all held slots",agrees
+F01,DH-01,15,299,360,360,0,0,slots,results/sessions.csv,"four-minute width, held slots above 180 seconds then all held slots",agrees
+F01,DH-01,59,38,4,4,0,0,minute index,windows.csv,received below 57 packets,agrees
+F01,DH-01,59,41,7,7,0,0,minute index,windows.csv,received below 57 packets,agrees
+F01,DH-01,59,44,8,8,0,0,minute index,windows.csv,received below 57 packets,agrees
+F01,DH-01,59,50,12,12,0,0,minute index,windows.csv,received below 57 packets,agrees
+F01,DH-01,59,151,90,90,0,0,seconds,windows.csv,"no service cost, four-minute close minus each slot end, mean then maxima among held and all",agrees
+F01,DH-01,59,191,60,60,0,0,seconds,windows.csv,"no service cost, four-minute close minus each slot end, mean then maxima among held and all",agrees
+F01,DH-01,59,284,180,180,0,0,seconds,windows.csv,"no service cost, four-minute close minus each slot end, mean then maxima among held and all",agrees
+F01,DH-01,61,158,"1,800",1800,0,0,active seconds,results/sessions.csv,"two-minute partial, setup 45, 95% then 90%",agrees
+F01,DH-01,61,167,"1,650",1650,0,0,active seconds,results/sessions.csv,"two-minute partial, setup 45, 95% then 90%",agrees
+F01,DH-01,78,156,62.5%,62.5,0,0.05,percent,results/sessions.csv,"four-minute burst, setup 15, held slots above 180 seconds / all held",agrees
+F01,DH-01,78,447,"1,950",1950,0,0,active seconds,results/sessions.csv,"mixed, 95%, setup 45, two slots, one slot and the difference",agrees
+F01,DH-01,78,468,"3,300",3300,0,0,active seconds,results/sessions.csv,"mixed, 95%, setup 45, two slots, one slot and the difference",agrees
+F01,DH-01,78,533,"1,350",1350,0,0,active seconds,results/sessions.csv,"mixed, 95%, setup 45, two slots, one slot and the difference",agrees
+F01,DH-01,13,170,90,90,0,0,counts,results/sessions.csv,"distinct configurations, then offsets per configuration",agrees
+F01,DH-01,13,211,60,60,0,0,counts,results/sessions.csv,"distinct configurations, then offsets per configuration",agrees
+F01,DH-01,53,355,"5,400",5400,0,0,sessions,results/sessions.csv,all configurations crossed with all minute shifts,agrees
+F01,DH-01,82,52,30,30,0,0,events per hour,results/sessions.csv,"reduction in review events, one-minute to two-minute width",agrees
+F01,DH-01,74,44,75,75,0,0,seconds,results/sessions.csv,"setup 45. One held, extra backlog, two held, extra wait, two-slot total, four held, extra wait",agrees
+F01,DH-01,74,87,15,15,0,0,seconds,results/sessions.csv,"setup 45. One held, extra backlog, two held, extra wait, two-slot total, four held, extra wait",agrees
+F01,DH-01,74,291,105,105,0,0,seconds,results/sessions.csv,"setup 45. One held, extra backlog, two held, extra wait, two-slot total, four held, extra wait",agrees
+F01,DH-01,74,339,60,60,0,0,seconds,results/sessions.csv,"setup 45. One held, extra backlog, two held, extra wait, two-slot total, four held, extra wait",agrees
+F01,DH-01,74,381,165,165,0,0,seconds,results/sessions.csv,"setup 45. One held, extra backlog, two held, extra wait, two-slot total, four held, extra wait",agrees
+F01,DH-01,74,438,165,165,0,0,seconds,results/sessions.csv,"setup 45. One held, extra backlog, two held, extra wait, two-slot total, four held, extra wait",agrees
+F01,DH-01,74,486,180,180,0,0,seconds,results/sessions.csv,"setup 45. One held, extra backlog, two held, extra wait, two-slot total, four held, extra wait",agrees
+F01,DH-01,31,45,12,12,0,0,windows,windows.csv,expected positions in the short trace,agrees
+F01,DH-01,31,145,57,57,0,0,packets,windows.csv,inclusive 95% of scheduled packets and common expectation,agrees
+F01,DH-01,31,151,60,60,0,0,packets,windows.csv,inclusive 95% of scheduled packets and common expectation,agrees
+QI01,HQ-05,13,40,80%,80,0,0.5,percent,weeks.csv,"baseline, prompt then revised",agrees
+QI01,HQ-05,13,47,95%,95,0,0.5,percent,weeks.csv,"baseline, prompt then revised",agrees
+QI01,HQ-05,13,155,95%,95,0,0.5,percent,weeks.csv,"baseline, prompt then revised",agrees
+QI01,HQ-05,13,106,3.5,3.5,0,0.05,minutes per eligible form,weeks.csv,prompt minus baseline,agrees
+QI01,HQ-05,13,369,116,116,0,0,forms,audit.csv,"raw then valid completions, each over all eligible",agrees
+QI01,HQ-05,13,373,120,120,0,0,forms,audit.csv,"raw then valid completions, each over all eligible",agrees
+QI01,HQ-05,13,380,113,113,0,0,forms,audit.csv,"raw then valid completions, each over all eligible",agrees
+QI01,HQ-05,13,384,120,120,0,0,forms,audit.csv,"raw then valid completions, each over all eligible",agrees
+QI01,HQ-05,42,36,18,18,0,0,forms,weeks.csv,prompt minus baseline,agrees
+QI01,HQ-05,42,61,420,420,0,0,minutes,weeks.csv,prompt minus baseline then prompt minus revised,agrees
+QI01,HQ-05,42,164,300,300,0,0,minutes,weeks.csv,prompt minus baseline then prompt minus revised,agrees
+QI01,HQ-05,42,241,10,10,0,0,week,weeks.csv,revised weeks meeting both limits,agrees
+QI01,HQ-05,42,248,11,11,0,0,week,weeks.csv,revised weeks meeting both limits,agrees
+QI01,HQ-05,50,51,"1,210",1210,0,0,minutes then forms then minutes per form,weeks.csv,exclude week 3,agrees
+QI01,HQ-05,50,57,95,95,0,0,minutes then forms then minutes per form,weeks.csv,exclude week 3,agrees
+QI01,HQ-05,50,62,12.74,12.7368421053,0.00315789474,0.005,minutes then forms then minutes per form,weeks.csv,exclude week 3,agrees
+QI01,HQ-05,50,350,94.17%,94.1666666667,0.00333333333,0.005,percent,audit.csv,valid follow-up completions per eligible,agrees
+QI01,HQ-05,50,397,14,14,0,0,week,audit.csv,weekly completion after audit and weekly time limits,agrees
+QI01,HQ-05,52,146,0.5,0.5,0,0.05,minutes per form,audit.csv,largest passing additional time over grid on raw weeks 13–16,agrees
+QI01,HQ-05,11,29,16,16,0,0,weeks then forms,weeks.csv,"weeks.csv plus audit.csv, total weeks then common phase denominator",agrees
+QI01,HQ-05,11,56,120,120,0,0,weeks then forms,weeks.csv,"weeks.csv plus audit.csv, total weeks then common phase denominator",agrees

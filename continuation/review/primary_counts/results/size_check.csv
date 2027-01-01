@@ -1,0 +1,9 @@
+assignment,cadence,bytes_per_unit,body_exceeds,body_exceeds_interior,individual_overhead_fits,common_overhead_P2_to_P25,common_overhead_all
+table,nested,1000,0,0,17,none,none
+table,nested,1024,0,0,11,none,none
+table,additive,1000,18,17,5,none,none
+table,additive,1024,17,16,5,none,none
+paragraph,nested,1000,1,0,17,none,none
+paragraph,nested,1024,1,0,11,none,none
+paragraph,additive,1000,18,17,5,none,none
+paragraph,additive,1024,17,16,5,none,none

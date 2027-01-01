@@ -1,0 +1,491 @@
+paper,draft,line,tokens_requiring_review,original_path,status
+A01,A01,1,01,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,7,-01,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,13,"40 $3,600",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,15,"10 15 20.20 35.59 20 1,920",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,23,1,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,27,"40 -01 4, 6 4 12 24 30 90 1,682 2,119",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,29,"10, 15 20",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,31,"$300, $400 $200 $3,600 $8 600",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,33,40,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,35,"600, 2",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,39,1 15,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,43,"$3,200 52.56 89.30 160.24",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,44,"$3,500 50.10 87.64 158.71",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,45,"$3,600 31.99 75.58 149.25",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,46,"$3,400 52.56 55.38 72.74",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,48,"15 40 1 125.53 2 132.92 140.53 147.92 $3,824 28",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,50,2,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,54,10 0.00 0.00 0 40,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,55,15 20.20 2.37 38 40,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,56,20 69.24 5.09 40 40,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,57,10 0.00 0.00 0 40,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,58,15 35.59 2.75 40 40,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,59,20 106.51 5.60 40 40,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,61,"10 35.66 43.46 $3,500 10 7.77",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,65,20.20 31.99 55.38 75.58 55.38 10 15,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,73,"02 03,",projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,77,1 26894 2 2024 10.17226 26894,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A01,A01,79,2 2438 17183 2019 13 1 55 67 10.1080 17477778.2018 1442155,projects/EX-01/A01.md,locate evidence or classify as reference/identifier
+A02,A02,1,02,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,5,-01,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,9,500 11.81 10.27,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,13,1999 10406748,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,15,2014 4119494,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,17,2019 2438 17183,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,21,"4 0 120, 6 120 360 4 360 480 40 50 600",projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,23,12 24 30 90 0.5,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,27,271828,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,29,500 95% 1.96 500,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,31,"50% 100% 60 1,000 90000",projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,35,95%,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,37,30 90 32.10 20.29 −11.81 −12.63 −10.98 458 500,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,38,30 90 69.72 45.95 −23.78 −24.69 −22.87 498 500,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,39,15 45 2.87 13.14 +10.27 +9.52 +11.01 0 500,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,40,15 45 7.20 30.85 +23.64 +22.30 +24.99 0 500,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,44,35.02 11.26 8.33 2.04 0.57 3.76,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,48,"20,218 25,237 2,075 4,660 75% 861 812",projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,50,60 60,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,52,75% +2.56 +2.70 4.26% 4.02%,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,53,80% −0.15 +0.22 4.60% 6.32%,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,54,85% −3.09 −2.51 5.22% 9.36%,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,58,80% −0.56 0.27 −0.06 0.50 202 500 3.89% 5.58% −3.47 −3.15,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,62,70 5.14,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,64,80%,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,72,"01 03,",projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,76,1 1999 319 155 158 10.1136 319.7203 155,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,77,2 2019 13 1 55 67 10.1080 17477778.2018 1442155,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A02,A02,78,3 2014 32 8 917 922 4119494,projects/HA-01/A02.md,locate evidence or classify as reference/identifier
+A04,A04,1,04,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,5,-01,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,11,"1,000 90 363",projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,13,2.6 1 45 121 +20.12 −4.8 +40.2,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,19,"31,627 1 2",projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,21,3,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,25,0 4 5 90,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,27,"1 11 0.1 −1, 0 +1 11",projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,35,0 4 10 100 16 400 26 500 425 500 110 425 22.0 37.0%,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,36,5 36 400 3 100 39 500 350 500 161 350 32.2 62.2%,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,38,20% 80% 5.2% 7.8% 10% 9% 4% 3% 7% 6% −1,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,42,−1 −7 +5 45 121 0,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,43,0 −6 +6 0 121 11,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,44,+1 −5 +7 45 121 0,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,46,6 −1 16 0 110,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,48,"85% 70% 25.88% 46.00% 11,476 300 25 11,151 51 75 150 −4.8 +40.2",projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,52,−1 44 400,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,56,14,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,60,3.9,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,64,1 12 4577950 2015 10.1136 -2015 -008331,projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,65,"2 2021 -110 2021 -110, 2026",projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A04,A04,66,"3 5839032 2018, 15, 6 10.1186 12982 -018 -0074",projects/HW-01/A04.md,locate evidence or classify as reference/identifier
+A05,A05,1,05,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,7,-01,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,13,252,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,15,"55% $70,000 $35,000 $18,610.60 $30,859.08 $18,000 48.493% 63.334% 23",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,21,1,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,23,2 3,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,31,05,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,35,"0 $5,000 $88,000",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,36,"1 5 $30,000 $8,000",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,37,"1 $4,000 $4,000",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,38,"$34,000 $12,000",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,40,"5,",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,44,"18,000 6 60 1,800 1,800 1,000 1,800 $50",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,46,1 5 1.05 5%,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,50,"50% 1 80% 25% 65% 0% 100% $70,000, $88,000 $90,000, $30,000 $35,000 2 21 3 2 252",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,52,50,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,54,"2 5,",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,60,"900 495 $24,750 $34,000 −$9,250 1 +$9,600 $5,000 $24,150 $51,150",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,64,"55% $18,610.60 $30,859.08",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,65,"−$18,250.05 −$6,001.57",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,66,"35% −$38,591.01 −$26,342.53",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,67,"75% $62,303.82 $74,552.31",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,68,"−$138,693.82 −$126,445.34",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,69,"$90,000 $18,610.60 $30,859.08",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,70,"$30,000 $18,610.60 $30,859.08",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,72,"75% $50,000 1,080 1,000",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,78,"$70,000 $30,000",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,79,"$70,000 $35,000 48.493% 50% 63.334% 65%",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,80,"$88,000 $90,000 44.210% 45% 57.741% 60%",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,82,149 84 19 149 23 67 82 126,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,86,"$12,248.48 $83,000 $22,000",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,88,6.5,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,90,252,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,94,3.9,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,96,"12,",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,100,"1 35673158 2022, 290, 942 946 10.3233 220219",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,101,"2 2014, 17 1 5 14 10.1016 2013.08 2291",projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+A05,A05,102,3 -2 -2026 2026 6,projects/HF-01/A05.md,locate evidence or classify as reference/identifier
+B02,B02,1,02,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,13,4 19,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,15,48 76 60 9.67 8.87,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,23,"7 4 1 2 3 4 4 5,6",projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,31,-01 60,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,37,4,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,47,59,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,51,−06 00,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,57,2 14.2 14.3 59 58,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,59,+05 30 76,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,67,12 9 2 1 12,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,68,12 9 2 1 12,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,69,12 9 2 1 12,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,70,12 9 2 1 12,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,72,625 720 1 10 7 6 2 00 00 1 18 00 −06 00,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,78,2 8,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,79,2 8,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,80,3 12,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,81,2 8,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,82,2 8,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,83,4 16,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,84,2 8,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,85,2 8,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,87,106.4 9.67 8.87 11.82,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,91,0.1,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,93,4,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,95,4,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,107,1 7 4 4.0 1 7 4 -6,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,108,2 7 4 4.0 1 7 4,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,109,3 7 4 4.0 1 7 4,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,110,4 7 4 4.0 1 7 4,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,111,5 7 4 4.0 1 7 4,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B02,B02,112,6 2.3,projects/HI-05/B02.md,locate evidence or classify as reference/identifier
+B03,B03,1,03,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,11,12 480 16,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,13,"18 48 36 18 11 21, 44 15",projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,21,1 2,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,29,"120 3,000 6,000 48",projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,31,20303 −15 15 120,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,37,"6, 2, 4 0 250",projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,38,"0, 1, 2, 3 10",projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,39,7,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,40,8,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,46,50 250,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,54,48 33 32 22 31 26 48 32 30 28 18 37.50%,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,58,36 18 18 0,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,59,7 7 0 11,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,60,21 18 3 0,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,62,56,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,66,"36 44 44 44 19 48,",projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,68,7 12 5 13 14,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,74,16,projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,84,"1 27713905 2016, 4 1 1244 10.13063 2327 -9214.1244",projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B03,B03,85,"2 39943395 2025, 25 3 756 10.3390 25030756",projects/HI-03/B03.md,locate evidence or classify as reference/identifier
+B05,B05,1,05,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,11,175 63 112 28,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,13,3.575 3.654 898.25 940 17.46% 19.19%,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,19,1 2,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,25,"25 6 29, 2025 314159",projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,27,"10 63 1 28 7 7 7 1 4 7, 14, 21 28",projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,29,3,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,37,"448 14,207 1,433 12,774",projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,41,3.895 203 448 925.00 19.05% 5.10%,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,42,"5.486 232 448 1,267.14 17.46% 7.96%",projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,43,3.654 221 448 898.25 18.67% 4.94%,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,44,3.575 228 448 940.00 19.19% 5.21%,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,46,50.00% 51.79% 13.98,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,50,1 3.732 5.849 3.025 3.024,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,51,2 4.188 5.633 3.766 3.914,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,52,3 3.777 5.518 4.025 3.339,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,53,4 3.884 4.944 3.801 4.024,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,55,1 3 0.001 3.575 3.562 19.19% 19.80% 4.158,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,57,"63 10, 7, 21 42 56, 19 3",projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,71,"1 19307381 2009, 26, 241 244 10.1136 2007.051656",projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+B05,B05,72,2 12919617 2025 919 928 2026 41726443,projects/AI-01/B05.md,locate evidence or classify as reference/identifier
+C01,C01,1,01,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,11,20 20 40 200,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,13,25% 1.48% 94.90% 79.52% 286.28%,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,21,1 2 3,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,27,0.05 0.8 0.6 0 0.6 −0.8 0 50 200 199 50,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,29,0.05 −0.05 0.15 3,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,33,3 2,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,34,0.35 7 2 0.16,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,35,2 5,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,39,+1 100 100,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,41,"20 6101 6120, 200 40 160 40 80%",projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,45,20,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,49,100 90 90 18 20,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,53,"984 3,936 25% 40% 31.35%",projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,57,20,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,61,23.23 33.68 16.50 84.64,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,62,4.22 11.58 11.33 79.52,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,63,0.00 1.48 0.00 94.90,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,64,5.95 23.71 12.23 99.44,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,66,"90 92.41% 6113 82 121, 100 421.12 21.48 98.01 20.08",projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,68,0.90% 94.44% 10.82% 85.03% 2.38%,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,72,11.23 43.38 286.28%,projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,88,"1 28269541 2016, 5668 5671 10.1109 2016.7592013",projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,89,"2 30126235 2018, 18 8 2725 10.3390 18082725",projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+C01,C01,90,"3 39449992 2022, 5 3 132 144 10.1123 2021 -0030",projects/WR-01/C01.md,locate evidence or classify as reference/identifier
+D01,D01,1,01,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,9,2020 2024 201 65,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,15,1 2,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,23,"-01 2020 2024 28001 28002 3,4 2024 5",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,27,"28001 011 001 28002 004,",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,31,1.5 1.5,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,37,90% 6 100 100,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,39,100,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,49,"206 201 307,402 29,304 16,438 11.36% 6.48% 1",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,51,1,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,55,"131 195,130 10.34% 5.91% 54",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,56,"40 68,639 7.05% 3.66% 3",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,57,"30 43,633 9.84% 5.48% 8",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,58,"201 307,402 9.53% 5.35% 65",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,60,"65 76,686 23 23 16,071",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,64,304 123 128 31.42% 4.20%,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,66,2,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,70,5 5 5 3 4,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,71,10 7 8 6 8,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,72,20 15 17 10 16,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,74,"34 65 130 113, 117, 119 304",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,76,426.02 40 42.5% 63.3 60.6 91,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,80,304 128,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,82,"6,513 9,729",projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,98,1 37079871 2023 10.1097 0000000000003797,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,99,2 35692853 2022,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,100,3 28001 2024 5 28001 2020 2024,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,101,4 28002 2024 5 28002 2020 2024,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,102,5 2 2024 2024 18 2024,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D01,D01,103,6 2 2024 2024 3 4,projects/PH-02/D01.md,locate evidence or classify as reference/identifier
+D02,D02,1,02,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,5,-01,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,11,2020 2024 206,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,13,"18,435 307,402 6.00% 30 17.81% 2.51% 10 20",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,21,1 2,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,29,2024 08201 3 2024 4 206 201,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,31,100 5 90% 100 0 100%,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,33,"307,402",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,35,0.01 83 111 1.25 45 24 10 20,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,37,"60 15, 30, 45 60 1.00 1.50 30",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,41,1 2020 2024 90%,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,45,"195,130 14,036 1,079 7.19% 0.55 7.14%",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,46,"68,639 2,320 466 3.38% 0.68 3.51%",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,47,"43,633 2,079 383 4.76% 0.88 4.69%",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,48,"1,160,205 308,497 5,194 26.59% 0.44 23.41%",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,50,"6.00% 5.11% 89,379 307,402 11,620 18,435 3.18 0.13",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,52,"2 30 307,402 18,435",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,56,"188 283,565 92.25% 17,636 95.67%",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,57,"10 40 71,764 23.35% 3,283 17.81%",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,58,"20 6 12,205 3.97% 462 2.51%",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,60,15.30 30 45 58.01% 34.06% 30 10 1.00 1.50 34.06% 8.70%,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,64,241,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,66,30 10 8 20 4,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,76,"1 32298170 2020, 110, 815 822 10.2105 2020.305579",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,77,"2 25239262 2015, 53, 93 99 10.1016 2014.09 005",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,78,3 2024 08201 2024 5 08201,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,79,4 2024 2024,projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+D02,D02,80,"5 2 2024 2024, 3 4",projects/PH-01/D02.md,locate evidence or classify as reference/identifier
+F01,F01,1,01,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,7,-01,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,13,90 60 180,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,15,"45 3,150, 1,800 1,125 150, 165 345 255 360 95% 90% 55 60",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,21,1,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,23,270 2 7 3,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,31,12 57 60 95% 54 90%,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,33,60 60,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,38,"1, 11, 21, 31, 41, 51",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,39,1 6,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,40,55,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,41,55 31 36,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,43,0 59 1 1 60 60,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,47,"0, 15 45 5 25",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,49,180,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,53,"5 2 3 3 5,400",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,59,"95% 4, 7, 8 12 12 3, 0 90 60 180 90% 8 12",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,61,"95% 90% 45 1,800 1,650",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,65,95% 45,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,67,"1 60 3,150 54.46 75 0%",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,68,"2 30 1,800 90.00 140 0%",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,69,"4 15 1,125 165.00 270 50.00%",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,70,"1 60 3,150 62.73 150 0%",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,71,"2 30 1,800 90.00 165 0%",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,72,"4 15 1,125 165.00 345 70.83%",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,74,75 15 105 60 165 165 180,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,78,"95% 15 62.5% 450 45 1,950 3,300 1,350",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,82,45 30,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,92,03,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,96,"1 37140977 2023, 6, 44061 10.2196 44061",projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,97,2 270 270,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+F01,F01,98,3 7 4 4.0 1 7 4,projects/DH-01/F01.md,locate evidence or classify as reference/identifier
+G01,G01,1,01,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,9,"100 60 98% $12,000 90 98.94% $120.57 110 0.60 110 98% $11,000",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,15,1 2 3,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,21,"100 12 28 60 30, 50, 70, 90 110 40 $400 $420 20 $10 20 $11",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,23,"$11,000, $12,000 $13,000",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,29,25%,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,33,"1 100, 34,001",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,35,"100 100 $12,000 98% 95% 99%",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,37,100 1.96,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,41,"60 6,000 120,549 100 $12,000 98%",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,45,90 97.89% 2.08 $126.62,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,46,90 98.94% 1.34 $120.57,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,47,110 99.48% 0.76 $168.03,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,48,110 99.23% 0.72 $160.99,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,49,90 97.89% 2.08 $126.62,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,50,90 97.58% 2.43 $124.62,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,51,110 99.48% 0.76 $168.03,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,52,110 98.88% 1.36 $162.93,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,56,"90 0.74 −1.124 −0.356 110 110 −0.04 −0.294 0.214 100 35, 38 27 9.30 6.32",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,58,110 110 0.60 0.417 0.783 63 37 13.55 3.11 0.35,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,62,"$11,000 98% 99% $12,000 95% 70 90 99% 110 110,",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,64,"$13,000 110 99.48% 0.76 $168.03 $168.53 $12,402.60 $11,916.00",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,68,"$12,000 28 30",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,70,98% 110,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,76,"98% $12,000, 90 110 110",projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,84,1 39989918 2025 10.1080 20476965.2024 2325991,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,85,2 18581824 2008 10.1007 10729 -008 -9066 -7,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G01,G01,86,3 10.1287 1060.0515 2006,projects/SC-01/G01.md,locate evidence or classify as reference/identifier
+G03,G03,1,03,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,11,"$1,040 14",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,13,14.53 38.92 $6.43 2.78 $30,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,19,1 2,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,25,"336 12 −1, 0 +1 27182 6 7 9 14",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,27,12 $40 $20 $720 $320,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,31,"1 1, 5 16 20",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,32,"5 3, 7 16 20",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,33,"9 5, 9 16 20",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,34,"7 1, 9 16 20",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,35,"3, 7 20 12",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,36,"1, 5, 5, 9 12 28",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,40,$60 $30,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,42,60 14,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,48,116.5 115.5,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,52,56.91 220.71 45.27 244.29,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,53,14.53 32.14 17.14 154.29,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,54,47.23 25.71 2.78 0.00,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,55,38.92 25.71 31.06 109.29,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,56,29.58 64.29 82.12 233.57,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,57,77.73 257.14 15.70 124.29,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,59,1.61 98.90% 4.38 99.08% 4.36 31.94 26.09 55.65 $6.43 24.39,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,61,0.36 1.36 0.25 2.16 0.50 0.39 0.54 4.62,projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,63,"18.59 $117.86 $77.14 46.88 4.68 97.92% $1,070",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,79,"1 7144231 2019, 9 1 2 30 10.1080 20476965.2019 1680260",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G03,G03,80,"2 41476903 2024, 22 6 718 724 10.1016 2024.05 007",projects/HW-02/G03.md,locate evidence or classify as reference/identifier
+G04,G04,1,04,projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,11,"1,200 12,000",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,13,"$6,000 50% $10,131.20 12 −$3,894.40 $20,600 20% −$1,268.80 12",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,21,1 2,projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,29,"12,000 1,200",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,31,"$6,000 $75",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,35,$140 $14 1.04 90% 0.96,projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,37,12 $10 0% 50% 100% 80% 100% 120% 13,projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,41,"$30,000, 13 16 12",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,43,"12, 16",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,45,"12, 16 27",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,51,"$162,000 $168,000, $6,000 3.57% $168,000 $169,131.20 $1,131.20",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,53,"$114,000 $6,000 $3,000 $10,131.20 5.89% $172,131.20 $4,131.20",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,57,50%,projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,59,12 12,projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,61,"1 6,000.00 20,600.00 15,400.00 16,225.00",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,62,"0 10,131.20 37,131.20 3,000.00 30,421.20",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,63,"1 10,131.20 23,960.00 16,171.20 17,250.00",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,64,"3 10,131.20 −3,894.40 44,025.60 −9,703.80",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,66,"3 4 $13,171.20 $28.80 4 12, $41,025.60 $3,000 $40,131.20 $36,000",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,70,"12 −$3,894.40",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,72,16,projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,74,"80% 14,400.00 21,531.20 51,531.20",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,75,"100% 3,000.00 10,131.20 40,131.20",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,76,"120% −8,400.00 −1,268.80 28,731.20",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,78,"120% $7,131.20 −$9,668.80 $1,131.20 $16,800 6.73%",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,82,12,projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,84,"120% $13,171.20 12 $16,800 −$3,628.80",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,94,-01 3 -01,projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,98,"1 2011, 30 1 51 61 21209437 10.1377 2010.0980",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G04,G04,100,"2 2003, 35 5 355 359 12772938",projects/VC-01/G04.md,locate evidence or classify as reference/identifier
+G05,G05,1,05,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,11,"200 1,023 60",projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,13,"15 252 1,990 10 95 222 25 223 20",projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,21,1 2,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,29,271828 200 45 105 10 80 56 65 79,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,35,"80 0, 5, 10, 15, 20 25 70 10 410 45",projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,37,10,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,41,480,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,43,60 15 120,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,45,200 1.96,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,53,200 60,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,57,"1 0 286 1,153 17.90",projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,58,"1 10 257 1,774 16.81",projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,59,"1 15 252 1,990 16.73",projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,60,"1 20 251 2,211 16.88",projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,61,2 0 119 329 7.30,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,62,2 10 95 222 5.79,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,63,2 15 90 775 6.04,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,64,2 25 223 0 13.08,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,65,3 10 95 221 5.79,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,67,15 −1.18 95% −1.81 −0.54 10 −1.51 −2.25 −0.78 10 553 15 110.6,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,71,10 66 15 53 80 25 420 65 79 223,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,73,10 404,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,77,25 15 15 120 10 15 60 15 20 16.73 15.27 10,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,93,-01 3 -01,projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,97,"1 2016, 201 2 306 312 27020812 10.1016 2015.10 043",projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G05,G05,99,"2 2018, 33 4 420 425 30077284 10.1016 2017.03 004",projects/OR-01/G05.md,locate evidence or classify as reference/identifier
+G09,G09,1,09,projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,9,"2020 2024 144 30 3,055 $40,000 $90,000 5,608, 23.71% 38.06%",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,15,1 2,projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,21,"-01 08201 3 4 206 201 307,402 18,435 14,036, 2,320 2,079",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,25,"$55,000 $40,000 $35,000 $30,000 2",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,27,"83 111 1.25 24 10 20, 30 45",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,31,"$10,000",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,33,"$60,000, $90,000 $120,000",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,39,"30 3,283 $90,000",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,41,"$10,000",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,43,"$40,000 3,055 763.75 23.71%",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,44,"$75,000 4,664 621.87 23.71%",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,45,"$90,000 5,608 623.11 23.71%",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,46,"$85,000 4,991 587.18 38.06%",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,48,"3,055 1,707 98 634.93 $10,000,",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,50,"67,278 8,891, 52.79% 42.59% 23.71% 8,274 41.38% 38.06% 76.14%",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,54,"30 $60,000 $120,000 6,698 42.59% $90,000 2,400 5,608, 4.53% 23.71% 45 $60,000, 3,456 38,842, 2,458",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,58,"$90,000,",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,74,1 36926284 2023 10.3389 2023.1605015,projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,75,2 41780434 2026 10.1016 2026.103642,projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,76,"3 08201, 2024 5 08201 2020 2024",projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G09,G09,77,4 2 2024 2024 18 2024,projects/CP-02/G09.md,locate evidence or classify as reference/identifier
+G13,G13,1,13,projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,13,256 24,projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,15,"18 24 $130,000 84 $785,000 $770,000 $755,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,23,1 2,projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,29,"$20,000 $42,000 $100,000 $245,000 26 56",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,35,"$75,000, $100,000, $130,000 $160,000 68, 84 100",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,41,"1 $130,000 84",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,45,"138 $785,000 1 $555,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,46,"138 $785,000 1 $555,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,47,"136 $770,000 0 $770,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,48,"138 $785,000 1 $575,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,49,"138 $785,000 1 $575,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,50,"111 $755,000 0 $755,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,52,"188 252, 168",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,54,2,projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,56,1 2 3,projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,58,"78 56 50 $127,000 5",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,59,"84 56 36 $128,000 5",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,61,"108 24 $560,000 $195,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,63,"22 21 $75,000 $160,000 84 $930,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,67,118,projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,69,"$15,000",projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,79,1 29714592 2019 53 1 52 58 10.1177 2168479018769290,projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G13,G13,81,2 30222419 2015 49 2 234 238 10.1177 2168479014554399,projects/RA-02/G13.md,locate evidence or classify as reference/identifier
+G20,QI01,1,01,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,5,"-05, 20",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,11,16 120 95%,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,13,"80% 95% 3.5 95% 116 120 113 120,",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,19,195 1,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,21,2 2.0 3,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,25,1 4 5 8 9 12 13 16 12,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,29,95%,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,31,"90% 95% 97% 0, 0.5 1 4 0 5 0 1 0.25",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,37,"96 120 80.00% 1,560 13.0",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,38,"114 120 95.00% 1,980 16.5",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,39,"114 120 95.00% 1,680 14.0",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,40,"116 120 96.67% 1,620 13.5",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,42,18 420 300 10 11,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,46,2 12 4 12 6 12,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,47,0 8 5 8 8 8,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,48,0 30 1 30 9 30,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,50,"3 1,210 95 12.74 10 11 95% 116, 94.17% 14",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,52,0.5,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,62,20,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,64,-01 20,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,68,12,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,72,"1 24269034 2014, 207, 7 16 10.1016 2013.04 003",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,73,2,projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier
+G20,QI01,74,"3 2.0 26385723 2016, 222, 317 323 10.1016 2015.07 456",projects/HQ-05/QI01.md,locate evidence or classify as reference/identifier

@@ -1,0 +1,9 @@
+problem,rooms,days,reading,capacity,baseline_pct,overflow_pct,change_pp,per_bed_pp,matches_display
+10,4,5,as_displayed,9600,1.61,14.07,-12.46,-1.56,0
+10,4,5,test_idle_swap,9600,14.07,1.61,12.46,1.56,0
+10,4,10,as_displayed,19200,0.81,7.04,-6.23,-0.78,0
+10,4,10,test_idle_swap,19200,7.04,0.81,6.23,0.78,0
+10,7,5,as_displayed,16800,0.92,8.04,-7.12,-0.89,0
+10,7,5,test_idle_swap,16800,8.04,0.92,7.12,0.89,1
+10,7,10,as_displayed,33600,0.46,4.02,-3.56,-0.44,0
+10,7,10,test_idle_swap,33600,4.02,0.46,3.56,0.44,0

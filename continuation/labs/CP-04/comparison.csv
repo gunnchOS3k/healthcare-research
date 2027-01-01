@@ -1,0 +1,7 @@
+setting,on_time,late,no_owner,attempts,detail
+"Primary only, 480 minutes",4,0,6,6,Review Q2 Q3 Q6 Q7 Q8 Q10
+"Fallback, 30 days, 480 minutes",7,0,3,10,Review Q3 Q4 Q7
+"Fallback, 90 days, 480 minutes",7,0,3,11,Review Q3 Q4 Q7
+"Primary only, 120 minutes",2,2,6,6,Review Q2 Q3 Q5 Q6 Q7 Q8 Q9 Q10
+"Fallback, 30 days, 120 minutes",3,4,3,10,Review Q3 Q4 Q5 Q6 Q7 Q9 Q10
+"Fallback, 90 days, 120 minutes",2,5,3,11,Review Q2 Q3 Q4 Q5 Q6 Q7 Q9 Q10

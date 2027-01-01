@@ -1,0 +1,47 @@
+Fri Jan  1 11:24:31 UTC 2027
+Python 3.14.7
+design.md: OK
+../../readiness/protocol.md: OK
+../../readiness/DH-04/inputs/network.csv: OK
+../../readiness/HS-03/inputs/teams.csv: OK
+../../readiness/HW-04/inputs/roster.csv: OK
+../../readiness/results/DH-04.csv: OK
+../../readiness/results/HS-03.csv: OK
+../../readiness/results/HW-04.csv: OK
+../../readiness/results/combined.csv: OK
+../../readiness/results/coverage.csv: OK
+../../readiness/results/scores.csv: OK
+../../labs/HS-03/comparison.csv: OK
+../../labs/HW-04/comparison.csv: OK
+../../labs/DH-04/comparison.csv: OK
+../../inputs/handoff/control/projects_120.csv: OK
+controls 6 x 4
+remediation 48 x 13
+scorecard 144 x 16
+timeline 288 x 14
+profiles 12 x 11
+coverage 28 x 10
+roster 252 x 10
+checkpoints 308 x 10
+rollout 48 x 13
+phases 240 x 14
+barriers 720 x 12
+HS-03 profiles across control settings 3960
+HW-04 optimal protected sets 28
+DH-04 waves checked by path 48
+test_controls (test_launch.Launch.test_controls) ... ok
+test_dh_capacity (test_launch.Launch.test_dh_capacity) ... ok
+test_dh_trace (test_launch.Launch.test_dh_trace) ... ok
+test_hs_bounds (test_launch.Launch.test_hs_bounds) ... ok
+test_hs_trace (test_launch.Launch.test_hs_trace) ... ok
+test_hw_sets (test_launch.Launch.test_hw_sets) ... ok
+test_hw_trace (test_launch.Launch.test_hw_trace) ... ok
+test_invalid (test_launch.Launch.test_invalid) ... ok
+test_packet (test_launch.Launch.test_packet) ... ok
+test_rebuild (test_launch.Launch.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.357s
+
+OK
+Dashboard states checked with simulated elements 124

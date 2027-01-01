@@ -1,0 +1,2 @@
+# Quality committee • public aggregate audit
+Use the strict heart failure series for a descriptive coverage briefing. Withhold ranks. Of 114 Indiana facilities, 84 meet the base rules. Including partial periods changes the median from 21.0% to 20.95%. A floor of 300 leaves 37 hospitals despite the same 21.0% median. No eligible record supplies paired bounds. Request a measure with comparable uncertainty before any performance incentive. Assign staff time to checking suppressed facilities and potential gaps in geographic representation. No implementation cost was measured.

@@ -1,0 +1,10 @@
+Release SHA-256 matches ./2024_gaz_tracts_18.txt
+Release SHA-256 matches ./B28001_18.csv.zip
+Release SHA-256 matches ./B28002_18.csv.zip
+Release SHA-256 matches ./Geos20245YR.txt
+Release SHA-256 matches ./acsdt5y2024-b08201.dat
+Release SHA-256 matches ./acsdt5y2024-b28001.dat
+Release SHA-256 matches ./acsdt5y2024-b28002.dat
+vehicles.csv matches original extract exactly 206 rows 8 columns
+tracts.csv matches original extract exactly 206 rows 19 columns
+All four estimates and margins agree in 206 tracts. Shared denominator matches across all 16480 tract-replicate pairs.

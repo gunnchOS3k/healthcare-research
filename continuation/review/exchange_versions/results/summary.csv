@@ -1,0 +1,10 @@
+rule,patterns,histories,correct,wrong,ambiguous,count_known,speed_known,true_agree,true_differ,false_agree,false_differ,hold_true,hold_other
+labels,1,504,0,0,504,0,0,0,504,0,0,504,1512
+bucket,27,504,60,0,444,18,18,60,1506,0,0,444,510
+order,60,504,126,0,378,18,18,126,1638,0,0,378,378
+boundary,53,504,384,0,120,0,0,384,1890,0,0,120,126
+both,90,504,504,0,0,0,0,504,2016,0,0,0,0
+exact,504,504,504,0,0,0,0,504,2016,0,0,0,0
+reference,55,504,504,0,0,0,0,504,2016,0,0,0,0
+last_label,1,504,160,344,0,0,0,160,1672,344,344,0,0
+early_stamp,27,504,325,179,0,0,0,325,1837,179,179,0,0

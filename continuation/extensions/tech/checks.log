@@ -1,0 +1,14 @@
+test_activity (test_tech.Evidence.test_activity) ... ok
+test_mount (test_tech.Evidence.test_mount) ... ok
+test_rebuild (test_tech.Evidence.test_rebuild) ... ok
+test_transfer (test_tech.Evidence.test_transfer) ... ok
+test_units (test_tech.Evidence.test_units) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.142s
+
+OK
+DH-01 27
+AI-01 196
+WR-01 36
+HI-03 32

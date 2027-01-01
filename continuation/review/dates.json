@@ -1,0 +1,228 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=24953788,41726443,32284849",
+  "24953788": {
+    "title": "Using discrete event computer simulation to improve patient flow in a Ghanaian acute care hospital.",
+    "volume": "32",
+    "issue_date": [
+      "2014",
+      "Aug"
+    ],
+    "article_dates": [
+      [
+        "2014",
+        "05",
+        "20"
+      ]
+    ],
+    "status": "ppublish",
+    "history": [
+      [
+        {
+          "PubStatus": "received"
+        },
+        [
+          "2014",
+          "2",
+          "23"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "revised"
+        },
+        [
+          "2014",
+          "5",
+          "9"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "accepted"
+        },
+        [
+          "2014",
+          "5",
+          "11"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "entrez"
+        },
+        [
+          "2014",
+          "6",
+          "24"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "pubmed"
+        },
+        [
+          "2014",
+          "6",
+          "24"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "medline"
+        },
+        [
+          "2014",
+          "9",
+          "30"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "pmc-release"
+        },
+        [
+          "2015",
+          "8",
+          "1"
+        ]
+      ]
+    ],
+    "notices": []
+  },
+  "41726443": {
+    "title": "Time-series Machine Learning Models to Support Emergency Department Operational Planning.",
+    "volume": "2024",
+    "issue_date": [
+      "2024"
+    ],
+    "article_dates": [
+      [
+        "2025",
+        "05",
+        "22"
+      ]
+    ],
+    "status": "epublish",
+    "history": [
+      [
+        {
+          "PubStatus": "medline"
+        },
+        [
+          "2026",
+          "2",
+          "23"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "pubmed"
+        },
+        [
+          "2026",
+          "2",
+          "23"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "entrez"
+        },
+        [
+          "2026",
+          "2",
+          "23"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "pmc-release"
+        },
+        [
+          "2026",
+          "2",
+          "14"
+        ]
+      ]
+    ],
+    "notices": []
+  },
+  "32284849": {
+    "title": "Improving emergency department resource planning: a multiple case study.",
+    "volume": "9",
+    "issue_date": [
+      "2020"
+    ],
+    "article_dates": [
+      [
+        "2019",
+        "11",
+        "03"
+      ]
+    ],
+    "status": "epublish",
+    "history": [
+      [
+        {
+          "PubStatus": "received"
+        },
+        [
+          "2018",
+          "8",
+          "7"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "accepted"
+        },
+        [
+          "2019",
+          "10",
+          "10"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "entrez"
+        },
+        [
+          "2020",
+          "4",
+          "15"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "pubmed"
+        },
+        [
+          "2020",
+          "4",
+          "15"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "medline"
+        },
+        [
+          "2020",
+          "4",
+          "15"
+        ]
+      ],
+      [
+        {
+          "PubStatus": "pmc-release"
+        },
+        [
+          "2020",
+          "11",
+          "3"
+        ]
+      ]
+    ],
+    "notices": []
+  }
+}

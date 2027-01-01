@@ -1,0 +1,4 @@
+horizon_years,kind,left,right,operation,result,unit
+7,bid_plus_contingency,182,32,add,214,million_GBP
+5,forecast_change,570,163,subtract,407,million_GBP
+5,forecast_ratio,570,163,divide,3.496933,multiple

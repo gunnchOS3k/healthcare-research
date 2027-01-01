@@ -1,0 +1,5 @@
+program,channel,screened,repeat_rows,short_window,documented_event,confirmed_clear,unknown,found_event,found_clear
+A,phone,65,3,2,5,47,8,2,3
+A,web,47,2,5,3,25,12,5,3
+B,phone,50,4,1,6,33,6,1,4
+B,web,61,2,4,6,45,4,0,3

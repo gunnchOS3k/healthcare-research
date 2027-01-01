@@ -1,0 +1,16 @@
+project,source,rows,all_cells,keys,verdict,sha256
+HF-01,projects/HF-01/results/budget.csv,126,1260,scenario option year,matched,9fee45592196c62cde1f092b416850fd7c5771a636b4e57b2ff0116a317c491f
+HF-01,projects/HF-01/results/decisions.csv,21,294,scenario option,matched,39337c4490c826e1d3d83fc5eb76e107fbf1cd5dbcb2868e7762b8c0c8819225
+HF-01,projects/HF-01/results/grid.csv,252,3024,uptake adoption_y1 adoption_y2_to_y5 capital_limit annual_operating_limit conversion_pct,matched,6d72e013eec76b305ff2e5a14b64af6559d89b3baa8a6d21fdb04a440e3abed3
+HF-01,projects/HF-01/results/switches.csv,12,144,uptake adoption_y1 adoption_y2_to_y5 capital_limit annual_operating_limit,matched,10e31ba83091ccdf2d2f0747e6e29e09933bd67b3efbe14454af5902c01fc992
+VC-01,projects/VC-01/results/cash.csv,448,5824,plan lag share_pct outside_pct month,matched,dfaba1f62c6068256fe54d1140e87145026d69a0a07c316216b4f7639a8df519
+VC-01,projects/VC-01/results/summary.csv,28,420,plan lag share_pct outside_pct,matched,1d3782e8b72b71f1c5916616d06b0ffe8054353fbe6480638ef2029a8e15c723
+SC-01,projects/SC-01/results/trials.csv,6000,78000,budget_usd shock point source run,matched,3900510350d8dd139f9a573e95a51c80b6610a89c92fdbbd26ffdae93b603cf6
+SC-01,projects/SC-01/results/policies.csv,60,720,budget_usd shock point source,matched,a0a473fab06099752e0c13ec88345a548b88cecb07cfc87d8a178a3721297088
+SC-01,projects/SC-01/results/paired.csv,30,300,budget_usd shock point,matched,67fd0e1b5f35f667e67625115f56d7a24f9456b608d6ec3c3ed06285450de880
+SC-01,projects/SC-01/results/decisions.csv,18,90,budget_usd shock minimum_fill_pct,matched,00f0eb95b1501245b6260c0f6cb6cb2982254593fcd6b3ec89d35a5a09433e4e
+SC-01,projects/SC-01/results/ledger.csv,240,3840,budget_usd shock point source day,matched,7cbbfad19b0b057f2f19b2298667cb6190d6c5ef3b54b53ecce66a70e37ae638
+RA-02,projects/RA-02/results/subsets.csv,256,1536,plan,matched,12dad1ac37322c5f1e355faf87c6840304edca4074d5ed23ec195d956a377120
+RA-02,projects/RA-02/results/feasible.csv,2246,29198,budget_usd monthly_hours files plan,matched,6e99398e570c3be0179900f0325353cf8cef36de6dff2f37bec3e59d5e7b96d6
+RA-02,projects/RA-02/results/decisions.csv,72,1368,budget_usd monthly_hours files policy,matched,93d42c6db0d5f4137bf1bd4a43529c402abd1ebefab5f81461d861bf3203aa53
+RA-02,projects/RA-02/results/stress.csv,288,3744,budget_usd monthly_hours policy plan late,matched,d07ed554590300707168dc47df0acfdee900b520569e7c740068079ec24f7039

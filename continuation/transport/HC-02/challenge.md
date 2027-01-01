@@ -1,0 +1,1 @@
+For each shift multiply downtime demand by 10, 30 or 60 minutes. Each ten minutes after restoration add new demand then clear up to 10, 15 or 20 items. Compare the listed capacity loss in block one against no loss. Compute the first six end counts, peak including restart, and blocks until zero under steady subsequent flows. Flag never as −1.

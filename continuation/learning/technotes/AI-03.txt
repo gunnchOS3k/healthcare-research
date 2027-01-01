@@ -1,0 +1,3 @@
+Day one starts week one. Match prior weekdays by subtracting successive multiples of seven days from the target. Do not reset history at the second evaluation window. Count open days per site, including days of zero demand. For k misses among n open days use z = 1.96. The Wilson center numerator is k + z²/2 and the margin numerator is z times the square root of k(1 − k/n) + z²/4. Divide their difference and sum separately by n + z² and bound to zero through one.
+
+Generate the draw matrix once and reuse it across rules, windows and sites. Indices start at zero within each window. Sum the selected weeks' miss counts, including repetitions, then divide by their combined open days. Do not refit on resampled data. Rank before rounding and display to eight decimals.

@@ -1,0 +1,12 @@
+test_break_cap (test_ops.Audit.test_break_cap) ... ok
+test_deferrals (test_ops.Audit.test_deferrals) ... ok
+test_exhaustive (test_ops.Audit.test_exhaustive) ... ok
+test_replay (test_ops.Audit.test_replay) ... ok
+test_resource_charge (test_ops.Audit.test_resource_charge) ... ok
+test_supply (test_ops.Audit.test_supply) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.323s
+
+OK
+exit 0

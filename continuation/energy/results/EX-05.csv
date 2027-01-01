@@ -1,0 +1,13 @@
+setting,peak_gap,kit_hours,final_A,final_B,unused
+equal 0 usual,16,84,9,16,0
+equal 0 delay,25,130,10,24,9
+equal 0 half-B,31,92,0,31,6
+equal 12 usual,13,45,0,13,0
+equal 12 delay,20,89,3,19,9
+equal 12 half-B,31,89,0,31,18
+gap 0 usual,18,84,8,17,0
+gap 0 delay,28,130,7,27,9
+gap 0 half-B,32,93,0,32,7
+gap 12 usual,13,45,1,12,0
+gap 12 delay,16,89,7,15,9
+gap 12 half-B,31,89,0,31,18

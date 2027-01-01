@@ -1,0 +1,14 @@
+0cc5c759079cb26aa0029442d60799b27f63cacc08fe9b13e959228bf5299eda  design.md
+58cb8aa9dfc338e8eab282a61e04de419af0a9e354c4067249f775e1f76c2496  routes.md
+814877b6d0a51b7805c406d2d10dfbabcc3ae929ae8d4b6a5f70d5486be97056  frozen.txt
+fc331c8fd147ea3dba2810b010a9c866a7930dc2ac855eac894227da6703a5b0  ../../inputs/handoff/control/papers_50.csv
+a95dfde0f35d6ca1ac59a833b1e557a6d3467d547e0ef09e90f1d867946f605b  ../metadata/E05.json
+2bc6632f21e8edb87e44771c5bd636e08493fdceb34ee2bfa75175017df87fce  ../primary/register.csv
+51dbd8b1ea3fe6154647db7211ef3f03ed3be5e0668443d826898cb12c0b9577  ../../continuity/HG-03/inputs/paper.csv
+f9ad0780ad1f9c435e7790520f56af21b984cc8e3a4931acecc59636684488b5  ../../continuity/HG-03/inputs/restored.csv
+041cbad3f28fc80e01b71c72c51291c24640b60814a32ec07de50aa344f64220  ../backup_operations/design.md
+d1cca6062c8910995caa58529075ae8b6cc046d3d5330c0cde72803d348d55d8  ../backup_operations/results/HG-03.csv
+18137231200c95d9d3d773436c3227afb9f567741cacb54409e898ff85ff714f  ../backup_operations/results/reconciliation.csv
+247de088ff9bcb19720f3c039ef49aab9a7836e9f8a89d027f927c7a061a6a4a  ../service_recovery/results/HC-02.csv
+f73500ad0d0c43abae3aa0116f69d0e56f73a64c27b1892afdd4743e5b7da8d5  ../service_recovery/results/corrections.csv
+7a970ace8f4f707063f25efe754c11759b72fc13257aead1bf9e9b3c72baa4d3  ../retention/results/log.csv

@@ -1,0 +1,45 @@
+Fri Jan  1 11:55:00 UTC 2027
+Python 3.14.7
+design.md: OK
+../../choices/design.md: OK
+../../choices/HP-02/inputs/copy.csv: OK
+../../choices/HP-03/inputs/notices.csv: OK
+../../choices/HP-05/inputs/history.csv: OK
+../../choices/HP-05/inputs/jobs.csv: OK
+../../choices/results/HP-02-trace.csv: OK
+../../choices/results/HP-02.csv: OK
+../../choices/results/HP-03-trace.csv: OK
+../../choices/results/HP-03.csv: OK
+../../choices/results/HP-05-trace.csv: OK
+../../choices/results/HP-05.csv: OK
+../../labs/HP-02/comparison.csv: OK
+../../labs/HP-03/comparison.csv: OK
+../../labs/HP-05/comparison.csv: OK
+../../inputs/handoff/control/projects_120.csv: OK
+controls 3 x 4
+claims 80 x 8
+inventory 720 x 16
+checklist 1760 x 9
+appeals 60 x 12
+appeal_log 480 x 13
+sharing 18 x 11
+jobs 180 x 21
+recipient_summary 72 x 7
+copies 204 x 10
+Attachment scopes and questions (80, 1760)
+Intake plans 60
+Job stages by setting and recipient entries (180, 204)
+test_archive_and_page (test_review.Choices.test_archive_and_page) ... ok
+test_boundaries (test_review.Choices.test_boundaries) ... ok
+test_channels (test_review.Choices.test_channels) ... ok
+test_checklist (test_review.Choices.test_checklist) ... ok
+test_controls (test_review.Choices.test_controls) ... ok
+test_invalid (test_review.Choices.test_invalid) ... ok
+test_jobs (test_review.Choices.test_jobs) ... ok
+test_no_reason_leak (test_review.Choices.test_no_reason_leak) ... ok
+test_rebuild (test_review.Choices.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.048s
+
+OK

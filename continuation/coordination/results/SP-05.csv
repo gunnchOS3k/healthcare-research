@@ -1,0 +1,19 @@
+setting,feasible,greedy,placed,bus_placed,unplaced
+early + middle 45min bus +0,7,6,6,4,2
+early + middle 45min bus +20,6,6,6,3,2
+early + middle 45min bus +45,3,3,3,0,5
+early + middle 60min bus +0,7,6,6,4,2
+early + middle 60min bus +20,6,6,6,3,2
+early + middle 60min bus +45,3,3,3,0,5
+early + late 45min bus +0,7,6,6,4,2
+early + late 45min bus +20,7,6,6,4,2
+early + late 45min bus +45,5,5,5,2,3
+early + late 60min bus +0,6,5,5,4,3
+early + late 60min bus +20,6,5,5,4,3
+early + late 60min bus +45,4,4,4,2,4
+middle + late 45min bus +0,5,4,5,2,3
+middle + late 45min bus +20,5,4,5,2,3
+middle + late 45min bus +45,5,5,5,2,3
+middle + late 60min bus +0,5,4,5,2,3
+middle + late 60min bus +20,5,4,5,2,3
+middle + late 60min bus +45,5,5,5,2,3

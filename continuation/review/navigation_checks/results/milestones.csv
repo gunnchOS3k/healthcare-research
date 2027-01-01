@@ -1,0 +1,65 @@
+profile,rule,hour,repaired,complete,independent_ceiling,gap,first_blocks
+four,step_order,0,none,0,0,0,keyboard 2 | reader 1 | zoom 2 | keyboard+zoom 2
+four,step_order,1,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,step_order,2,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,step_order,3,1,0,1,1,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,step_order,4,12,0,1,1,keyboard 4 | reader 3 | zoom 3 | keyboard+zoom 3
+four,step_order,5,12,0,1,1,keyboard 4 | reader 3 | zoom 3 | keyboard+zoom 3
+four,step_order,6,123,2,3,1,keyboard 4 | reader 0 | zoom 0 | keyboard+zoom 4
+four,step_order,7,1234,4,4,0,keyboard 0 | reader 0 | zoom 0 | keyboard+zoom 0
+four,shortest,0,none,0,0,0,keyboard 2 | reader 1 | zoom 2 | keyboard+zoom 2
+four,shortest,1,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,shortest,2,14,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,shortest,3,14,0,1,1,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,shortest,4,134,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2
+four,shortest,5,134,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2
+four,shortest,6,134,1,3,2,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2
+four,shortest,7,1234,4,4,0,keyboard 0 | reader 0 | zoom 0 | keyboard+zoom 0
+four,minimum_wait,0,none,0,0,0,keyboard 2 | reader 1 | zoom 2 | keyboard+zoom 2
+four,minimum_wait,1,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,minimum_wait,2,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,minimum_wait,3,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2
+four,minimum_wait,4,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2
+four,minimum_wait,5,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2
+four,minimum_wait,6,123,2,3,1,keyboard 4 | reader 0 | zoom 0 | keyboard+zoom 4
+four,minimum_wait,7,1234,4,4,0,keyboard 0 | reader 0 | zoom 0 | keyboard+zoom 0
+four,minimum_delay,0,none,0,0,0,keyboard 2 | reader 1 | zoom 2 | keyboard+zoom 2
+four,minimum_delay,1,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,minimum_delay,2,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2
+four,minimum_delay,3,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2
+four,minimum_delay,4,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2
+four,minimum_delay,5,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2
+four,minimum_delay,6,123,2,3,1,keyboard 4 | reader 0 | zoom 0 | keyboard+zoom 4
+four,minimum_delay,7,1234,4,4,0,keyboard 0 | reader 0 | zoom 0 | keyboard+zoom 0
+seven,step_order,0,none,0,0,0,keyboard 2 | reader 1 | zoom 2 | keyboard+zoom 2 | keyboard+reader 1 | reader+zoom 1 | keyboard+reader+zoom 1
+seven,step_order,1,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,step_order,2,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,step_order,3,1,0,1,1,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,step_order,4,12,0,1,1,keyboard 4 | reader 3 | zoom 3 | keyboard+zoom 3 | keyboard+reader 3 | reader+zoom 3 | keyboard+reader+zoom 3
+seven,step_order,5,12,0,1,1,keyboard 4 | reader 3 | zoom 3 | keyboard+zoom 3 | keyboard+reader 3 | reader+zoom 3 | keyboard+reader+zoom 3
+seven,step_order,6,123,3,3,0,keyboard 4 | reader 0 | zoom 0 | keyboard+zoom 4 | keyboard+reader 4 | reader+zoom 0 | keyboard+reader+zoom 4
+seven,step_order,7,1234,7,7,0,keyboard 0 | reader 0 | zoom 0 | keyboard+zoom 0 | keyboard+reader 0 | reader+zoom 0 | keyboard+reader+zoom 0
+seven,shortest,0,none,0,0,0,keyboard 2 | reader 1 | zoom 2 | keyboard+zoom 2 | keyboard+reader 1 | reader+zoom 1 | keyboard+reader+zoom 1
+seven,shortest,1,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,shortest,2,14,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,shortest,3,14,0,1,1,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,shortest,4,134,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,shortest,5,134,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,shortest,6,134,1,3,2,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,shortest,7,1234,7,7,0,keyboard 0 | reader 0 | zoom 0 | keyboard+zoom 0 | keyboard+reader 0 | reader+zoom 0 | keyboard+reader+zoom 0
+seven,minimum_wait,0,none,0,0,0,keyboard 2 | reader 1 | zoom 2 | keyboard+zoom 2 | keyboard+reader 1 | reader+zoom 1 | keyboard+reader+zoom 1
+seven,minimum_wait,1,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_wait,2,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_wait,3,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_wait,4,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_wait,5,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_wait,6,123,3,3,0,keyboard 4 | reader 0 | zoom 0 | keyboard+zoom 4 | keyboard+reader 4 | reader+zoom 0 | keyboard+reader+zoom 4
+seven,minimum_wait,7,1234,7,7,0,keyboard 0 | reader 0 | zoom 0 | keyboard+zoom 0 | keyboard+reader 0 | reader+zoom 0 | keyboard+reader+zoom 0
+seven,minimum_delay,0,none,0,0,0,keyboard 2 | reader 1 | zoom 2 | keyboard+zoom 2 | keyboard+reader 1 | reader+zoom 1 | keyboard+reader+zoom 1
+seven,minimum_delay,1,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_delay,2,1,0,0,0,keyboard 2 | reader 3 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_delay,3,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_delay,4,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_delay,5,13,1,1,0,keyboard 2 | reader 0 | zoom 2 | keyboard+zoom 2 | keyboard+reader 2 | reader+zoom 2 | keyboard+reader+zoom 2
+seven,minimum_delay,6,123,3,3,0,keyboard 4 | reader 0 | zoom 0 | keyboard+zoom 4 | keyboard+reader 4 | reader+zoom 0 | keyboard+reader+zoom 4
+seven,minimum_delay,7,1234,7,7,0,keyboard 0 | reader 0 | zoom 0 | keyboard+zoom 0 | keyboard+reader 0 | reader+zoom 0 | keyboard+reader+zoom 0

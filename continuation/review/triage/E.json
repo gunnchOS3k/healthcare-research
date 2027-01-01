@@ -1,0 +1,93 @@
+{
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A42828042+OR+EXT_ID%3A29558433+OR+EXT_ID%3A31108511+OR+EXT_ID%3A41797528+OR+EXT_ID%3A41135583%29&format=json&pageSize=20&resultType=core",
+ "utc": "2026-12-27T20:20:38.074181+00:00",
+ "records": {
+  "E01": {
+   "pmid": "42828042",
+   "title": "Decision-centered wearable biosensors for personalized rehabilitation: integrating multimodal monitoring, artificial intelligence, and closed-loop intervention.",
+   "pmcid": "PMC13631400",
+   "doi": "10.3389/fbioe.2026.1948186",
+   "characters": 2199,
+   "description_digest": "49675bbdc3351bc9115f7d7e85fdfb7f7fcc38bd740e6594bec9e172e3c3194c",
+   "types": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "E02": {
+   "pmid": "29558433",
+   "title": "An Energy-Efficient Algorithm for Wearable Electrocardiogram Signal Processing in Ubiquitous Healthcare Applications.",
+   "pmcid": "PMC5876517",
+   "doi": "10.3390/s18030923",
+   "characters": 1829,
+   "description_digest": "13ce2bddcd8ed3dcf814e9c7ade26d34122b97399cfc6f5d745a7c227550f6fd",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "E03": {
+   "pmid": "31108511",
+   "title": "Leveraging Telehealth to Improve Health Care Access in Rural America: It Takes More Than Bandwidth.",
+   "pmcid": null,
+   "doi": "10.7326/m19-1200",
+   "characters": 0,
+   "description_digest": "",
+   "types": {
+    "pubType": [
+     "Comment",
+     "Editorial"
+    ]
+   },
+   "notices": {
+    "commentCorrection": [
+     {
+      "source": "MED",
+      "id": "31108509",
+      "reference": "Ann Intern Med. 2019 Sep 3;171(5):382-384. doi: 10.7326/M19-0283",
+      "type": "Comment on",
+      "orderIn": 1
+     }
+    ]
+   }
+  },
+  "E04": {
+   "pmid": "41797528",
+   "title": "Deployment of Low-Latency Satellite Technology for Telemedicine: A Backhaul Solution for Improving Rural Health Care Connectivity in Developing Countries.",
+   "pmcid": null,
+   "doi": "10.1177/15305627251409990",
+   "characters": 2491,
+   "description_digest": "172b16db40cb8b4afe8a7f6e086978f45c61d13d3c0796cd354c961a7b802974",
+   "types": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "E05": {
+   "pmid": "41135583",
+   "title": "Electronic Health Record Downtime Events of a Hospital: A Retrospective Analysis from Adverse Event Reports.",
+   "pmcid": "PMC12552068",
+   "doi": "10.1055/a-2701-5819",
+   "characters": 2020,
+   "description_digest": "6e31041cdee6eb574b2ad44cb862e9b90480b1090805c6b6309c6214361c4278",
+   "types": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  }
+ }
+}

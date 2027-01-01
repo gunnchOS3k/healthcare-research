@@ -1,0 +1,11 @@
+test_aggregate_and_sources (test_decision.Decision.test_aggregate_and_sources) ... ok
+test_all_decisions (test_decision.Decision.test_all_decisions) ... ok
+test_cannot_reselect_on_evaluation (test_decision.Decision.test_cannot_reselect_on_evaluation) ... ok
+test_learner_archive_and_bytes (test_decision.Decision.test_learner_archive_and_bytes) ... ok
+test_margins (test_decision.Decision.test_margins) ... ok
+test_slots_and_deadline (test_decision.Decision.test_slots_and_deadline) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.313s
+
+OK

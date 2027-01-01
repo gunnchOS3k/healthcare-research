@@ -1,0 +1,131 @@
+setting,minute,field,expected,observed,unavailable,incorrect
+raw for mean,1,mean,8.75,8.75,0,0
+raw for mean,2,mean,0.0,0.0,0,0
+raw for mean,3,mean,15.5,15.5,0,0
+raw for mean,4,mean,,,0,0
+raw for coverage,1,mean,8.75,8.75,0,0
+raw for coverage,1,count,4,4,0,0
+raw for coverage,2,mean,0.0,0.0,0,0
+raw for coverage,2,count,4,4,0,0
+raw for coverage,3,mean,15.5,15.5,0,0
+raw for coverage,3,count,2,2,0,0
+raw for coverage,4,mean,,,0,0
+raw for coverage,4,count,0,0,0,0
+raw for coverage,all,weighted,6.6,6.60,0,0
+raw for peak,1,mean,8.75,8.75,0,0
+raw for peak,1,count,4,4,0,0
+raw for peak,1,peak,20,20,0,0
+raw for peak,2,mean,0.0,0.0,0,0
+raw for peak,2,count,4,4,0,0
+raw for peak,2,peak,0,0,0,0
+raw for peak,3,mean,15.5,15.5,0,0
+raw for peak,3,count,2,2,0,0
+raw for peak,3,peak,21,21,0,0
+raw for peak,4,mean,,,0,0
+raw for peak,4,count,0,0,0,0
+raw for peak,4,peak,,,0,0
+raw for peak,all,weighted,6.6,6.60,0,0
+summary for mean,1,mean,8.75,8.75,0,0
+summary for mean,2,mean,0.0,0.0,0,0
+summary for mean,3,mean,15.5,15.5,0,0
+summary for mean,4,mean,,,0,0
+summary for coverage,1,mean,8.75,8.75,0,0
+summary for coverage,1,count,4,4,0,0
+summary for coverage,2,mean,0.0,0.0,0,0
+summary for coverage,2,count,4,4,0,0
+summary for coverage,3,mean,15.5,15.5,0,0
+summary for coverage,3,count,2,2,0,0
+summary for coverage,4,mean,,,0,0
+summary for coverage,4,count,0,0,0,0
+summary for coverage,all,weighted,6.6,6.60,0,0
+summary for peak,1,mean,8.75,8.75,0,0
+summary for peak,1,count,4,4,0,0
+summary for peak,1,peak,20,,1,0
+summary for peak,2,mean,0.0,0.0,0,0
+summary for peak,2,count,4,4,0,0
+summary for peak,2,peak,0,,1,0
+summary for peak,3,mean,15.5,15.5,0,0
+summary for peak,3,count,2,2,0,0
+summary for peak,3,peak,21,,1,0
+summary for peak,4,mean,,,0,0
+summary for peak,4,count,0,0,0,0
+summary for peak,4,peak,,,1,0
+summary for peak,all,weighted,6.6,6.60,0,0
+rounded for mean,1,mean,8.75,9,0,1
+rounded for mean,2,mean,0.0,0,0,0
+rounded for mean,3,mean,15.5,16,0,1
+rounded for mean,4,mean,,,0,0
+rounded for coverage,1,mean,8.75,9,0,1
+rounded for coverage,1,count,4,4,0,0
+rounded for coverage,2,mean,0.0,0,0,0
+rounded for coverage,2,count,4,4,0,0
+rounded for coverage,3,mean,15.5,16,0,1
+rounded for coverage,3,count,2,2,0,0
+rounded for coverage,4,mean,,,0,0
+rounded for coverage,4,count,0,0,0,0
+rounded for coverage,all,weighted,6.6,6.8,0,1
+rounded for peak,1,mean,8.75,9,0,1
+rounded for peak,1,count,4,4,0,0
+rounded for peak,1,peak,20,,1,0
+rounded for peak,2,mean,0.0,0,0,0
+rounded for peak,2,count,4,4,0,0
+rounded for peak,2,peak,0,,1,0
+rounded for peak,3,mean,15.5,16,0,1
+rounded for peak,3,count,2,2,0,0
+rounded for peak,3,peak,21,,1,0
+rounded for peak,4,mean,,,0,0
+rounded for peak,4,count,0,0,0,0
+rounded for peak,4,peak,,,1,0
+rounded for peak,all,weighted,6.6,6.8,0,1
+mean for mean,1,mean,8.75,8.75,0,0
+mean for mean,2,mean,0.0,0.0,0,0
+mean for mean,3,mean,15.5,15.5,0,0
+mean for mean,4,mean,,,0,0
+mean for coverage,1,mean,8.75,8.75,0,0
+mean for coverage,1,count,4,,1,0
+mean for coverage,2,mean,0.0,0.0,0,0
+mean for coverage,2,count,4,,1,0
+mean for coverage,3,mean,15.5,15.5,0,0
+mean for coverage,3,count,2,,1,0
+mean for coverage,4,mean,,,0,0
+mean for coverage,4,count,0,,1,0
+mean for coverage,all,weighted,6.6,,1,0
+mean for peak,1,mean,8.75,8.75,0,0
+mean for peak,1,count,4,,1,0
+mean for peak,1,peak,20,,1,0
+mean for peak,2,mean,0.0,0.0,0,0
+mean for peak,2,count,4,,1,0
+mean for peak,2,peak,0,,1,0
+mean for peak,3,mean,15.5,15.5,0,0
+mean for peak,3,count,2,,1,0
+mean for peak,3,peak,21,,1,0
+mean for peak,4,mean,,,0,0
+mean for peak,4,count,0,,1,0
+mean for peak,4,peak,,,1,0
+mean for peak,all,weighted,6.6,,1,0
+with peak for mean,1,mean,8.75,8.75,0,0
+with peak for mean,2,mean,0.0,0.0,0,0
+with peak for mean,3,mean,15.5,15.5,0,0
+with peak for mean,4,mean,,,0,0
+with peak for coverage,1,mean,8.75,8.75,0,0
+with peak for coverage,1,count,4,4,0,0
+with peak for coverage,2,mean,0.0,0.0,0,0
+with peak for coverage,2,count,4,4,0,0
+with peak for coverage,3,mean,15.5,15.5,0,0
+with peak for coverage,3,count,2,2,0,0
+with peak for coverage,4,mean,,,0,0
+with peak for coverage,4,count,0,0,0,0
+with peak for coverage,all,weighted,6.6,6.60,0,0
+with peak for peak,1,mean,8.75,8.75,0,0
+with peak for peak,1,count,4,4,0,0
+with peak for peak,1,peak,20,20,0,0
+with peak for peak,2,mean,0.0,0.0,0,0
+with peak for peak,2,count,4,4,0,0
+with peak for peak,2,peak,0,0,0,0
+with peak for peak,3,mean,15.5,15.5,0,0
+with peak for peak,3,count,2,2,0,0
+with peak for peak,3,peak,21,21,0,0
+with peak for peak,4,mean,,,0,0
+with peak for peak,4,count,0,0,0,0
+with peak for peak,4,peak,,,0,0
+with peak for peak,all,weighted,6.6,6.60,0,0

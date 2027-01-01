@@ -1,0 +1,5 @@
+batch,id,acceptance,script,required,passed,owner,check_day
+ownership,P2,,,,,Desk,
+ownership,P4,,,,,,14
+verification,P3,,,,8,,
+verification,P5,selected language survives refresh,LA,6,6,,

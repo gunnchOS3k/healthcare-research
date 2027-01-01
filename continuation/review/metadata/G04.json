@@ -1,0 +1,50 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:value AND TITLE_ABS:based AND TITLE_ABS:payment AND TITLE_ABS:hospital AND TITLE_ABS:simulation AND TITLE_ABS:risk",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Avalue+AND+TITLE_ABS%3Abased+AND+TITLE_ABS%3Apayment+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Asimulation+AND+TITLE_ABS%3Arisk&format=json&pageSize=6&resultType=core",
+ "total": 2,
+ "records": [
+  {
+   "pmid": "34460182",
+   "doi": "10.37765/ajmc.2021.88729",
+   "pmcid": null,
+   "title": "Modeling financial outcomes and quantifying risk in episode-based payment models.",
+   "authorString": "Johnson DC, Bravo F, Kwok E, Ahn C, Pashchinskiy A, Litwin MS, Saigal CS.",
+   "pubYear": "2021",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S.",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The American journal of managed care",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "26209483",
+   "doi": "10.1016/j.athoracsur.2015.04.086",
+   "pmcid": "PMC4630083",
+   "title": "Bundled Payments in Cardiac Surgery: Is Risk Adjustment Sufficient to Make It Feasible?",
+   "authorString": "Yount KW, Isbell JM, Lichtendahl C, Dietch Z, Ailawadi G, Kron IL, Kern JA, Lau CL.",
+   "pubYear": "2015",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The Annals of thoracic surgery",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:48.370325+00:00"
+}

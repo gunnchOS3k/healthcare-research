@@ -1,0 +1,147 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:patient AND TITLE_ABS:journey AND TITLE_ABS:process AND TITLE_ABS:mining",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Apatient+AND+TITLE_ABS%3Ajourney+AND+TITLE_ABS%3Aprocess+AND+TITLE_ABS%3Amining&format=json&pageSize=6&resultType=core",
+ "total": 14,
+ "records": [
+  {
+   "pmid": "42435615",
+   "doi": "10.1016/j.ijmedinf.2026.106601",
+   "pmcid": null,
+   "title": "Discovering heart failure patient pathways through event enrichment and abstraction.",
+   "authorString": "Antonov A, Beyel HH, Verket M, Schwanen CT, Peeva V, Pegoraro M, Brandts J, Müller-Wieland D, Marx N, van der Aalst WMP, Marx-Schütt K.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "International journal of medical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40200466",
+   "doi": "10.3233/shti250069",
+   "pmcid": null,
+   "title": "Business Process Mining in Healthcare with State-of-the-Art Open Source Tools.",
+   "authorString": "Sariyar M.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Studies in health technology and informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "38766357",
+   "doi": "10.1177/20552076241249264",
+   "pmcid": "PMC11102702",
+   "title": "Process mining and customer journey mapping in healthcare: Enhancing patient-centred care in stroke rehabilitation.",
+   "authorString": "Shafei I, Karnon J, Crotty M.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Digital health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41128410",
+   "doi": "10.1111/jan.70213",
+   "pmcid": null,
+   "title": "Applications, Challenges and Strategies of Patient Journey Maps in Care Transitions: A Scoping Review.",
+   "authorString": "Wu H, Ren H, Chu S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Scoping Review",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of advanced nursing",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "36821535",
+   "doi": "10.1371/journal.pone.0281836",
+   "pmcid": "PMC9949667",
+   "title": "RETRACTED: Analysis the patients' careflows using process mining.",
+   "authorString": "Rashed AM, El-Attar NE, Abdelminaam DS, Abdelfatah M.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "Retracted Publication",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "MED",
+      "id": "42545954",
+      "reference": "PLoS One. 2026 Aug 3;21(8):e0355134. doi: 10.1371/journal.pone.0355134.",
+      "type": "Erratum in",
+      "orderIn": 1
+     },
+     {
+      "source": "MED",
+      "id": "42658836",
+      "reference": "PLoS One. 2026 Aug 27;21(8):e0357078. doi: 10.1371/journal.pone.0357078.",
+      "type": "Retraction in",
+      "orderIn": 2
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "PloS one",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "36595527",
+   "doi": "10.1371/journal.pone.0279641",
+   "pmcid": "PMC9810199",
+   "title": "Exploring the potential of OMOP common data model for process mining in healthcare.",
+   "authorString": "Park K, Cho M, Song M, Yoo S, Baek H, Kim S, Kim K.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "research-article",
+     "Journal Article",
+     "Observational Study"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "PloS one",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:44:02.241590+00:00"
+}

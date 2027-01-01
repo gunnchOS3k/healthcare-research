@@ -1,0 +1,11 @@
+test_boundary (test_facility.Facility.test_boundary) ... ok
+test_edge (test_facility.Facility.test_edge) ... ok
+test_paths (test_facility.Facility.test_paths) ... ok
+test_rebuild (test_facility.Facility.test_rebuild) ... ok
+test_schedules (test_facility.Facility.test_schedules) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.104s
+
+OK
+exit 0

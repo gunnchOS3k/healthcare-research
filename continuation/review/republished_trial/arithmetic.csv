@@ -1,0 +1,3 @@
+pmid,status,mean_i_minus_u,compatible_i,compatible_u,implied,reported,arithmetic_residual,score_n,score_raw_i_minus_u,score_adjusted,score_adjusted_interval_contains_zero
+30419103,retracted,-0.68,81,157,238,237,1,188,-6.97,-6.69,0
+31593271,corrected,0.68,157,81,238,238,0,179,5.50,5.18,1

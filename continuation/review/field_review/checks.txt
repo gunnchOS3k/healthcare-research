@@ -1,0 +1,11 @@
+test_independent_values (test_packet.Exercise.test_independent_values) ... ok
+test_every_trial (test_panels.CheckPanel.test_every_trial) ... ok
+test_exact_random (test_panels.CheckPanel.test_exact_random) ... ok
+test_files (test_panels.CheckPanel.test_files) ... ok
+test_frozen_predictions (test_panels.CheckPanel.test_frozen_predictions) ... ok
+test_optimal_without_pruning (test_panels.CheckPanel.test_optimal_without_pruning) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.167s
+
+OK

@@ -1,0 +1,17 @@
+task_class	unavailable_from_this_map	review_role	check_before_any_reuse
+venue	Task-specific interpreter, exact access conditions and current controlling version	Route reviewer	Recheck both candidate titles and publisher rules, record access failures, historical use and any conflicts
+source	Screening prompts, exact search session, exclusions by person and completeness	Independent subject reader	Retrieve permitted originals, confirm identities, corrections, dates, quotation and reuse boundaries
+extract	Per-cell extraction process, upstream AI history and independent double entry	Data steward	Trace each selected field to its original unit and locator, including transcription and rights
+design	Who proposed and approved each comparison and when each alternative became known	Methods reviewer	Separate initial decisions from refinements and establish a dated human rationale
+change	Complete discarded results, exact edit sequence, prompts and responsibility for each correction	Methods reviewer	Recover earlier versions and preserve withdrawals and failed assumptions
+code	Prompt-to-line history, division of work, exact model build and all runtime settings	Technical reviewer	Trace imports, dependencies and historical inputs, then independently reconstruct selected results
+tests	Test authorship, degree of independence and coverage of untested failures	Independent verifier	Try a genuinely separate calculation and record disagreements and failed cases
+run_log	Full run environment, missing execution records and identity of a human witness	Independent verifier	Reproduce with recorded inputs and retain a new dated record
+snapshot	Signed time, original operator, approval and provenance beyond the saved file	Records steward	Compare versions and reconstruct the custody chain without treating hashes as permission
+table	Per-value editing history and subject-matter acceptance	Methods reviewer	Trace each retained number to inputs, code and denominator, including withdrawn analyses
+explain	Human revision history and whether the explanation is correct or usable	Subject reviewer	Validate interpretations and boundaries against inputs and eligible evidence
+lesson	Actual comprehension, authorship of answers and accessibility checks	Education reviewer	Attempt independently before opening the key and document errors
+packet	Source creation of individual members, prior use and redistribution rights	Data steward	Review member contents, exercises and embedded keys against the intended use
+practice_page	Actual user experience and complete browser or assistive-technology history	Accessibility reviewer	Check keyboard, error recovery and task completion using authorized test cases
+drawing_code	Per-line assistance, graphical choices and complete rendering environment	Technical reviewer	Recalculate the plotted values and inspect truncation, scales and captions
+illustration	Separate artwork clearance, eligibility of reuse and approval of any future version	Rights reviewer	Keep the teaching file isolated and reassess any proposed adaptation from its source trace

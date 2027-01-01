@@ -1,0 +1,15 @@
+case,group,prompts,gaps,exact_text,context,letter_prompts,letter_gaps
+a,format,0,0,1,0,0,0
+b,format,0,0,1,0,0,0
+c,format,1,1,1,0,0,0
+d,format,1,0,1,0,0,0
+e,meaning,0,0,1,1,0,0
+f,meaning,0,0,1,1,0,0
+g,meaning,0,0,1,1,0,0
+h,meaning,0,0,1,1,0,0
+i,meaning,1,1,1,1,1,1
+j,meaning,1,1,1,1,1,1
+k,transfer,1,1,0,1,1,1
+l,transfer,1,1,0,1,1,1
+m,transfer,0,0,0,1,0,0
+n,transfer,0,0,0,1,0,0

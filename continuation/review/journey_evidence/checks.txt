@@ -1,0 +1,24 @@
+Fri Jan  1 19:07:45 UTC 2027
+Python 3.14.7
+design.md: OK
+printed.csv: OK
+times.csv: OK
+../citation_paths/corrected/G06.json: OK
+../reading_g06/visits.csv: OK
+../../queues/PE-02/inputs/requests.csv: OK
+../../queues/PE-02/challenge.md: OK
+../../queues/generate.py: OK
+../../labs/PE-02/comparison.csv: OK
+6 tables matched
+test_enumeration_and_invalid_clocks (test_journey.Check.test_enumeration_and_invalid_clocks) ... ok
+test_fixed_example_and_independent_daily_replay (test_journey.Check.test_fixed_example_and_independent_daily_replay) ... ok
+test_nested_intervals_contain_truth (test_journey.Check.test_nested_intervals_contain_truth) ... ok
+test_notice_and_status_failures (test_journey.Check.test_notice_and_status_failures) ... ok
+test_printed_totals (test_journey.Check.test_printed_totals) ... ok
+test_rounding_intervals (test_journey.Check.test_rounding_intervals) ... ok
+test_versions_and_all_outputs (test_journey.Check.test_versions_and_all_outputs) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.663s
+
+OK

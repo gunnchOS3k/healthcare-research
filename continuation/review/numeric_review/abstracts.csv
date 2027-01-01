@@ -1,0 +1,19 @@
+draft,project,prior_row,prior_line,result_line,character,token,calculation,earlier_value,new_value,linked_review,row,scope,human
+A02,HA-01,2,9,9,285,11.81,"Negative bay minus intake mean, minutes",11.807525,11.807525233170157,../ledger_ops/results/tokens.csv,130,result line retained,open
+A05,HF-01,3,15,15,151,"18,610.60","Five-year subscription NPV, USD",18610.60,18610.5950856749135244206742193692075685689,../ledger_finance/results/inventory.csv,8,result line retained,open
+A04,HW-01,4,13,13,44,2.6,Pooled voluntary exit percentage point difference,2.600000,2.6,../ledger_methods/checks.csv,4,result line retained,open
+QI01,HQ-05,5,11,13,47,95%,Prompt completion percentage,95,95,../ledger_methods/checks.csv,178,"first prompt outcome, earlier anchor was a design target",open
+F01,DH-01,6,15,15,139,"3,150","Active work seconds under burst, width 1, setup 45",3150,3150,../ledger_methods/checks.csv,142,result line retained,open
+D02,PH-01,7,13,13,65,"18,435","Sum three Indiana counties, no vehicle",18435,18435,../ledger_access/results/tokens.csv,140,result line retained,open
+B05,AI-01,8,13,13,108,3.575,Matching mean absolute arrivals error per area-day,3.575149,3.57514880952,../ledger_methods/checks.csv,85,result line retained,open
+G03,HW-02,9,13,13,98,14.53,West middle roster combined minutes,14.530963,14.530962599632128,../ledger_ops/results/tokens.csv,276,result line retained,open
+G01,SC-01,10,9,9,484,98.94%,Split pooled fill percentage,98.93819111,98.9381911090096143476926395075861268032087,../ledger_finance/results/inventory.csv,153,result line retained,open
+B02,HI-05,11,15,15,18,48,Matched reference windows,48,48,../ledger_methods/checks.csv,36,result line retained,open
+G09,CP-02,12,9,9,537,"3,055",Additional modeled households without a vehicle,3055,3055,../ledger_access/results/tokens.csv,291,result line retained,open
+A01,EX-01,13,15,15,206,20.20,"Usual demand with 15-minute reset, minutes saved",20.202811,20.20281135,../ledger_ops/results/tokens.csv,8,result line retained,open
+C01,WR-01,14,13,13,116,25%,"Worst angular x RMS change, percent",25.0000000,24.9999999999,../ledger_methods/checks.csv,114,result line retained,open
+B03,HI-03,15,13,13,113,36,Releases by row count in combined fault case,36,36,../ledger_methods/checks.csv,55,result line retained,open
+D01,PH-02,16,9,9,518,65,"Above both local gaps, tracts",65,65,../ledger_access/results/tokens.csv,6,result line retained,open
+G05,OR-01,17,13,13,82,252,"Cancelled cases, one bed and buffer 15",252,252.0,../ledger_ops/results/tokens.csv,408,result line retained,open
+G04,VC-01,18,13,13,118,"10,131.20","Annual linked margin, USD",10131.2,10131.2,../ledger_finance/results/inventory.csv,308,result line retained,open
+G13,RA-02,19,15,15,190,"785,000",Budget-only nominal award USD,785000,785000,../ledger_finance/results/inventory.csv,444,result line retained,open

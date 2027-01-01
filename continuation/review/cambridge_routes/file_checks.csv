@@ -1,0 +1,14 @@
+file,bytes,content,identity_cue_matches
+review/reading_c01/results/decisions.csv,15917,189 rows / 11 columns,0
+review/reading_c02/results/comparison.csv,3370,80 rows / 13 columns,0
+review/reading_c03/results/coverage.csv,8131,144 rows / 15 columns,0
+review/reading_c04/results/bounds.csv,648,12 rows / 10 columns,0
+review/reading_c04/results/transfer.csv,9741,144 rows / 20 columns,0
+review/reading_c05/results/comparison.csv,258314,2160 rows / 28 columns,0
+review/reading_f03/results/comparison.csv,1456,24 rows / 12 columns,0
+review/reading_g19/results/choices.csv,12110,288 rows / 11 columns,0
+review/reading_c01/results/pulse.svg,10609,title and desc linked / peak lag 40 ms,0
+review/reading_c04/results/Practice.zip,167569,2 files / 9600 signals rows / 240 traces,0
+review/reading_f03/authority.csv,1112,2 entry sources / update gap 51 days,0
+review/reading_g19/index.html,6122,5 of 5 selects wrapped / 1 status region,0
+review/reading_c01/results/pulse.csv,44413,200 rows / 19 columns,0

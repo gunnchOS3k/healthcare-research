@@ -1,0 +1,24 @@
+test_isolation_and_attribution (test_technical.Archives.test_isolation_and_attribution) ... ok
+test_original_members_and_rebuild (test_technical.Archives.test_original_members_and_rebuild) ... ok
+test_stages_and_no_outcome_links (test_technical.Archives.test_stages_and_no_outcome_links) ... ok
+test_agreement (test_technical.Pairs.test_agreement) ... ok
+test_appeal (test_technical.Pairs.test_appeal) ... ok
+test_borrowed (test_technical.Pairs.test_borrowed) ... ok
+test_buffer (test_technical.Pairs.test_buffer) ... ok
+test_exchange (test_technical.Pairs.test_exchange) ... ok
+test_feed (test_technical.Pairs.test_feed) ... ok
+test_horizon (test_technical.Pairs.test_horizon) ... ok
+test_link_cost (test_technical.Pairs.test_link_cost) ... ok
+test_mount (test_technical.Pairs.test_mount) ... ok
+test_owners (test_technical.Pairs.test_owners) ... ok
+test_proof (test_technical.Pairs.test_proof) ... ok
+test_recheck (test_technical.Pairs.test_recheck) ... ok
+test_resume_task (test_technical.Pairs.test_resume_task) ... ok
+test_rotation_time (test_technical.Pairs.test_rotation_time) ... ok
+test_sender (test_technical.Pairs.test_sender) ... ok
+test_withdraw (test_technical.Pairs.test_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.403s
+
+OK

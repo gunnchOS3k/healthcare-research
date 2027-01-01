@@ -1,0 +1,6 @@
+area,id,lamps,old_W,new_W,hours,capital
+entry,1,100,40,20,4000,3100
+garage,2,80,75,40,4500,4600
+office,4,150,35,15,2000,2500
+records,8,30,80,30,3400,1800
+hall,16,60,50,20,5000,3350

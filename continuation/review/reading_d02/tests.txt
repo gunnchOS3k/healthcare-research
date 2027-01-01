@@ -1,0 +1,11 @@
+test_percentages_using_integer_half_up (test_verify.Primary.test_percentages_using_integer_half_up) ... ok
+test_ph01_tract_and_household_units (test_verify.Primary.test_ph01_tract_and_household_units) ... ok
+test_rebuild (test_verify.Primary.test_rebuild) ... ok
+test_sharp_rounding_limits_at_all_corners (test_verify.Primary.test_sharp_rounding_limits_at_all_corners) ... ok
+test_time_rows_do_not_count_completed_journeys (test_verify.Primary.test_time_rows_do_not_count_completed_journeys) ... ok
+test_wave_and_abstract_totals_do_not_merge (test_verify.Primary.test_wave_and_abstract_totals_do_not_merge) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK

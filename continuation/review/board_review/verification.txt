@@ -1,0 +1,32 @@
+Private R34 verification · 1 January 2027
+Python 3.14.7
+python3 -B review_board.py
+entries by review priority Counter({'S': 43, 'C': 42, 'R': 35})
+python3 -B -m unittest discover -v
+test_feature_eligibility (test_board_review.TestAdministrativeTiming.test_feature_eligibility) ... ok
+test_late_decisions_by_count (test_board_review.TestAdministrativeTiming.test_late_decisions_by_count) ... ok
+test_cent_boundary_and_all_old_orders (test_board_review.TestChoices.test_cent_boundary_and_all_old_orders) ... ok
+test_shared_lesson_and_two_role_cost (test_board_review.TestChoices.test_shared_lesson_and_two_role_cost) ... ok
+test_shortage_budget_and_common_shock (test_board_review.TestChoices.test_shortage_budget_and_common_shock) ... ok
+test_two_budget_pairs_and_time_floor (test_board_review.TestChoices.test_two_budget_pairs_and_time_floor) ... ok
+test_identical_exports (test_board_review.TestEvidence.test_identical_exports) ... ok
+test_reviewed_entries (test_board_review.TestEvidence.test_reviewed_entries) ... ok
+test_tamper_rejected (test_board_review.TestEvidence.test_tamper_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.129s
+
+OK
+
+Host Chrome verification reported by the coordinating session, 1 January 2027.
+browser.cjs passed for AI-02, HE-01, HF-05, SC-02 and SC-05 at 320, 390 and 1366 px.
+One page per case for Letter and A4, computed in memory. No page errors or external requests.
+These checks cover these five sheets only. No human readability, competence, or authorization is asserted.
+
+SHA-256 of the reviewed sheets and browser check
+e6d66f3fbc5fbaf555af7c0621a1017a2f2302639a559adbede31f1ff2a66d82  AI-02.html
+00ee4197cade414c177e78fdaad8ea023858786e48e6eaba1b34aacfed3104aa  HE-01.html
+df2d4839181681abcd4e668c2dbe495375d5454b24fb27cd48d1a2eaf9d05fcb  HF-05.html
+ac75598ded74ba23685032f9cc718f7321453e01a8a980d4fb190b5e46775212  SC-02.html
+37ccd81f9a4bd7e460eba851ae3925475fb88e841781703b72761fddb6e14791  SC-05.html
+2ef313b17808616bf0299998f353034fa9a351e91c3054b89a11f66cf607e0dc  browser.cjs

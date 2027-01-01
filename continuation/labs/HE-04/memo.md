@@ -1,0 +1,1 @@
+At threshold four in the single prompt, raising style weight from zero to four allows four unsupported scripts through. Require decision evidence before considering presentation. The gate enforces this result by definition. Seek independent assessment of unfamiliar scripts before using scores for staff decisions.

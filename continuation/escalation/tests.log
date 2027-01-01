@@ -1,0 +1,13 @@
+test_clean (test_cases.AdministrativeCases.test_clean) ... ok
+test_gaps (test_cases.AdministrativeCases.test_gaps) ... ok
+test_invalid (test_cases.AdministrativeCases.test_invalid) ... ok
+test_reports (test_cases.AdministrativeCases.test_reports) ... ok
+test_response (test_cases.AdministrativeCases.test_response) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK
+HQ-02 15 settings 150 detail rows
+PE-04 21 settings 252 detail rows
+HS-05 14 settings 896 detail rows

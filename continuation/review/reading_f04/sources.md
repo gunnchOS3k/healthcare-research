@@ -1,0 +1,11 @@
+# How much of the comparison comes from evidence?
+
+1 January 2027 UTC. Focused source check for [F04](../dossiers/F04.md). No result is estimated for an institution.
+
+1. [Publisher protocol, DOI 10.1186/s12961-025-01338-4](https://link.springer.com/article/10.1186/s12961-025-01338-4), abstract and planned work. The Dutch research program combines governance, logistics and disaster preparedness through multiple methods including fieldwork and simulation. It plans work on floods. It supplies neither a heat derating curve nor observed six-hour task demand. The PMC mirror stopped at a browser check. Keep the protocol as context only.
+2. [Victron Inverter, technical specifications](https://www.victronenergy.com/upload/documents/Datasheet-Inverter-1200VA-5000VA-EN.pdf#page=2), page 2, rightmost 24/5000 and 48/5000 column. Read the continuous watts rows at 25°C, 40°C and 65°C. They give 4,000, 3,700 and 3,000 watts. The last is 75% of the first.
+3. [Victron Inverter Smart, specifications](https://www.victronenergy.com/upload/documents/Datasheet-Inverter-Smart-1600VA-5000VA-EN-.pdf#page=2), page 2, 5000 VA column. In the same units, 4,000, 3,700 and 2,800 watts. The last is 70% of the first. Preserve the product family. Do not average columns, substitute peak values, treat VA as watts or pool two tables from one vendor as independent field measurements.
+
+Search trail • verified the lead by DOI and searched manufacturer-indexed continuous watt ratings at stated temperatures. The [small transcription](ratings.csv) records the two profiles. Check the exact sheet revision, local equipment, indoor thermal history, contemporaneous loads, delivery losses, constraints and the price and extent of each change with qualified independent reviewers before applying any value. No dynamic temperature model, emergency load, reliability evidence, local site or digital twin is represented. The specified effects are assumptions about generic administrative tasks. No clinical use.
+
+The prior [continuity exercise](../continuity_costs/README.md) varies starts and objectives. This exercise asks whether a fixed budget choice preserves the minimum coverage under different power limits. Check related work on power-constrained scheduling, minimum service and temperature-dependent capacity before any claim that the research question is distinct.

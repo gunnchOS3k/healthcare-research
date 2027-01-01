@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1100 650" width="1100" height="650">
+<title>How often did demand exceed the area forecast?</title><desc>Four prior matching weekdays. Lines show 2.5th to 97.5th percentiles using paired two-week blocks.</desc>
+<rect width="1100" height="650" fill="white"/>
+<g font-family="Arial,sans-serif">
+<text x="30.00" y="35.00" font-size="23" fill="#173450" text-anchor="start">How often did demand exceed the area forecast?</text>
+<text x="30.00" y="64.00" font-size="16" fill="#173450" text-anchor="start">Four prior matching weekdays. Lines show 2.5th to 97.5th percentiles using paired two-week blocks.</text>
+<text x="419.00" y="109.00" font-size="17" fill="#173450" text-anchor="middle">Weeks 5–16</text>
+<path d="M245.00 145.00L245.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="245.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">0%</text>
+<path d="M320.00 145.00L320.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="320.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">25%</text>
+<path d="M395.00 145.00L395.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="395.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">50%</text>
+<path d="M470.00 145.00L470.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="470.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">75%</text>
+<path d="M545.00 145.00L545.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="545.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">100%</text>
+<text x="605.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">Miss / open</text>
+<text x="28.00" y="174.00" font-size="16" fill="#173450" text-anchor="start">Atlas</text>
+<text x="218.00" y="174.00" font-size="15" fill="#1b4e88" text-anchor="end">All days</text>
+<path d="M362.86 169.00L430.71 169.00" stroke="#1b4e88" stroke-width="3"/>
+<path d="M362.86 163.00L362.86 175.00" stroke="#1b4e88" stroke-width="2"/>
+<path d="M430.71 163.00L430.71 175.00" stroke="#1b4e88" stroke-width="2"/>
+<circle cx="398.57" cy="169.00" r="5" stroke="white" stroke-width="1" fill="#1b4e88"><title>Atlas all 51.19%</title></circle>
+<text x="605.00" y="174.00" font-size="15" fill="#173450" text-anchor="middle">43 / 84</text>
+<text x="28.00" y="213.00" font-size="16" fill="#173450" text-anchor="start"></text>
+<text x="218.00" y="213.00" font-size="15" fill="#a74715" text-anchor="end">Shared day</text>
+<path d="M295.00 208.00L495.00 208.00" stroke="#a74715" stroke-width="3"/>
+<path d="M295.00 202.00L295.00 214.00" stroke="#a74715" stroke-width="2"/>
+<path d="M495.00 202.00L495.00 214.00" stroke="#a74715" stroke-width="2"/>
+<circle cx="395.00" cy="208.00" r="5" stroke="white" stroke-width="1" fill="#a74715"><title>Atlas common 50.00%</title></circle>
+<text x="605.00" y="213.00" font-size="15" fill="#173450" text-anchor="middle">6 / 12</text>
+<text x="28.00" y="280.00" font-size="16" fill="#173450" text-anchor="start">Birch</text>
+<text x="218.00" y="280.00" font-size="15" fill="#1b4e88" text-anchor="end">All days</text>
+<path d="M335.00 275.00L415.00 275.00" stroke="#1b4e88" stroke-width="3"/>
+<path d="M335.00 269.00L335.00 281.00" stroke="#1b4e88" stroke-width="2"/>
+<path d="M415.00 269.00L415.00 281.00" stroke="#1b4e88" stroke-width="2"/>
+<circle cx="380.00" cy="275.00" r="5" stroke="white" stroke-width="1" fill="#1b4e88"><title>Birch all 45.00%</title></circle>
+<text x="605.00" y="280.00" font-size="15" fill="#173450" text-anchor="middle">27 / 60</text>
+<text x="28.00" y="319.00" font-size="16" fill="#173450" text-anchor="start"></text>
+<text x="218.00" y="319.00" font-size="15" fill="#a74715" text-anchor="end">Shared day</text>
+<path d="M295.00 314.00L395.00 314.00" stroke="#a74715" stroke-width="3"/>
+<path d="M295.00 308.00L295.00 320.00" stroke="#a74715" stroke-width="2"/>
+<path d="M395.00 308.00L395.00 320.00" stroke="#a74715" stroke-width="2"/>
+<circle cx="345.00" cy="314.00" r="5" stroke="white" stroke-width="1" fill="#a74715"><title>Birch common 33.33%</title></circle>
+<text x="605.00" y="319.00" font-size="15" fill="#173450" text-anchor="middle">4 / 12</text>
+<text x="28.00" y="386.00" font-size="16" fill="#173450" text-anchor="start">Cove</text>
+<text x="218.00" y="386.00" font-size="15" fill="#1b4e88" text-anchor="end">All days</text>
+<path d="M320.00 381.00L482.50 381.00" stroke="#1b4e88" stroke-width="3"/>
+<path d="M320.00 375.00L320.00 387.00" stroke="#1b4e88" stroke-width="2"/>
+<path d="M482.50 375.00L482.50 387.00" stroke="#1b4e88" stroke-width="2"/>
+<circle cx="407.50" cy="381.00" r="5" stroke="white" stroke-width="1" fill="#1b4e88"><title>Cove all 54.17%</title></circle>
+<text x="605.00" y="386.00" font-size="15" fill="#173450" text-anchor="middle">13 / 24</text>
+<text x="28.00" y="425.00" font-size="16" fill="#173450" text-anchor="start"></text>
+<text x="218.00" y="425.00" font-size="15" fill="#a74715" text-anchor="end">Shared day</text>
+<path d="M295.00 420.00L445.00 420.00" stroke="#a74715" stroke-width="3"/>
+<path d="M295.00 414.00L295.00 426.00" stroke="#a74715" stroke-width="2"/>
+<path d="M445.00 414.00L445.00 426.00" stroke="#a74715" stroke-width="2"/>
+<circle cx="370.00" cy="420.00" r="5" stroke="white" stroke-width="1" fill="#a74715"><title>Cove common 41.67%</title></circle>
+<text x="605.00" y="425.00" font-size="15" fill="#173450" text-anchor="middle">5 / 12</text>
+<text x="28.00" y="492.00" font-size="16" fill="#173450" text-anchor="start">Delta</text>
+<text x="218.00" y="492.00" font-size="15" fill="#1b4e88" text-anchor="end">All days</text>
+<path d="M320.00 487.00L520.00 487.00" stroke="#1b4e88" stroke-width="3"/>
+<path d="M320.00 481.00L320.00 493.00" stroke="#1b4e88" stroke-width="2"/>
+<path d="M520.00 481.00L520.00 493.00" stroke="#1b4e88" stroke-width="2"/>
+<circle cx="420.00" cy="487.00" r="5" stroke="white" stroke-width="1" fill="#1b4e88"><title>Delta all 58.33%</title></circle>
+<text x="605.00" y="492.00" font-size="15" fill="#173450" text-anchor="middle">7 / 12</text>
+<text x="28.00" y="531.00" font-size="16" fill="#173450" text-anchor="start"></text>
+<text x="218.00" y="531.00" font-size="15" fill="#a74715" text-anchor="end">Shared day</text>
+<path d="M320.00 526.00L520.00 526.00" stroke="#a74715" stroke-width="3"/>
+<path d="M320.00 520.00L320.00 532.00" stroke="#a74715" stroke-width="2"/>
+<path d="M520.00 520.00L520.00 532.00" stroke="#a74715" stroke-width="2"/>
+<circle cx="420.00" cy="526.00" r="5" stroke="white" stroke-width="1" fill="#a74715"><title>Delta common 58.33%</title></circle>
+<text x="605.00" y="531.00" font-size="15" fill="#173450" text-anchor="middle">7 / 12</text>
+<text x="849.00" y="109.00" font-size="17" fill="#173450" text-anchor="middle">Weeks 17–28</text>
+<path d="M675.00 145.00L675.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="675.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">0%</text>
+<path d="M750.00 145.00L750.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="750.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">25%</text>
+<path d="M825.00 145.00L825.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="825.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">50%</text>
+<path d="M900.00 145.00L900.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="900.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">75%</text>
+<path d="M975.00 145.00L975.00 564.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="975.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">100%</text>
+<text x="1035.00" y="135.00" font-size="13" fill="#173450" text-anchor="middle">Miss / open</text>
+<path d="M821.43 169.00L907.14 169.00" stroke="#1b4e88" stroke-width="3"/>
+<path d="M821.43 163.00L821.43 175.00" stroke="#1b4e88" stroke-width="2"/>
+<path d="M907.14 163.00L907.14 175.00" stroke="#1b4e88" stroke-width="2"/>
+<circle cx="857.14" cy="169.00" r="5" stroke="white" stroke-width="1" fill="#1b4e88"><title>Atlas all 60.71%</title></circle>
+<text x="1035.00" y="174.00" font-size="15" fill="#173450" text-anchor="middle">51 / 84</text>
+<path d="M775.00 208.00L950.00 208.00" stroke="#a74715" stroke-width="3"/>
+<path d="M775.00 202.00L775.00 214.00" stroke="#a74715" stroke-width="2"/>
+<path d="M950.00 202.00L950.00 214.00" stroke="#a74715" stroke-width="2"/>
+<circle cx="875.00" cy="208.00" r="5" stroke="white" stroke-width="1" fill="#a74715"><title>Atlas common 66.67%</title></circle>
+<text x="1035.00" y="213.00" font-size="15" fill="#173450" text-anchor="middle">8 / 12</text>
+<path d="M790.00 275.00L890.00 275.00" stroke="#1b4e88" stroke-width="3"/>
+<path d="M790.00 269.00L790.00 281.00" stroke="#1b4e88" stroke-width="2"/>
+<path d="M890.00 269.00L890.00 281.00" stroke="#1b4e88" stroke-width="2"/>
+<circle cx="840.00" cy="275.00" r="5" stroke="white" stroke-width="1" fill="#1b4e88"><title>Birch all 55.00%</title></circle>
+<text x="1035.00" y="280.00" font-size="15" fill="#173450" text-anchor="middle">33 / 60</text>
+<path d="M725.00 314.00L925.00 314.00" stroke="#a74715" stroke-width="3"/>
+<path d="M725.00 308.00L725.00 320.00" stroke="#a74715" stroke-width="2"/>
+<path d="M925.00 308.00L925.00 320.00" stroke="#a74715" stroke-width="2"/>
+<circle cx="825.00" cy="314.00" r="5" stroke="white" stroke-width="1" fill="#a74715"><title>Birch common 50.00%</title></circle>
+<text x="1035.00" y="319.00" font-size="15" fill="#173450" text-anchor="middle">6 / 12</text>
+<path d="M775.00 381.00L900.00 381.00" stroke="#1b4e88" stroke-width="3"/>
+<path d="M775.00 375.00L775.00 387.00" stroke="#1b4e88" stroke-width="2"/>
+<path d="M900.00 375.00L900.00 387.00" stroke="#1b4e88" stroke-width="2"/>
+<circle cx="837.50" cy="381.00" r="5" stroke="white" stroke-width="1" fill="#1b4e88"><title>Cove all 54.17%</title></circle>
+<text x="1035.00" y="386.00" font-size="15" fill="#173450" text-anchor="middle">13 / 24</text>
+<path d="M775.00 420.00L950.00 420.00" stroke="#a74715" stroke-width="3"/>
+<path d="M775.00 414.00L775.00 426.00" stroke="#a74715" stroke-width="2"/>
+<path d="M950.00 414.00L950.00 426.00" stroke="#a74715" stroke-width="2"/>
+<circle cx="875.00" cy="420.00" r="5" stroke="white" stroke-width="1" fill="#a74715"><title>Cove common 66.67%</title></circle>
+<text x="1035.00" y="425.00" font-size="15" fill="#173450" text-anchor="middle">8 / 12</text>
+<path d="M750.00 487.00L900.00 487.00" stroke="#1b4e88" stroke-width="3"/>
+<path d="M750.00 481.00L750.00 493.00" stroke="#1b4e88" stroke-width="2"/>
+<path d="M900.00 481.00L900.00 493.00" stroke="#1b4e88" stroke-width="2"/>
+<circle cx="825.00" cy="487.00" r="5" stroke="white" stroke-width="1" fill="#1b4e88"><title>Delta all 50.00%</title></circle>
+<text x="1035.00" y="492.00" font-size="15" fill="#173450" text-anchor="middle">6 / 12</text>
+<path d="M750.00 526.00L900.00 526.00" stroke="#a74715" stroke-width="3"/>
+<path d="M750.00 520.00L750.00 532.00" stroke="#a74715" stroke-width="2"/>
+<path d="M900.00 520.00L900.00 532.00" stroke="#a74715" stroke-width="2"/>
+<circle cx="825.00" cy="526.00" r="5" stroke="white" stroke-width="1" fill="#a74715"><title>Delta common 50.00%</title></circle>
+<text x="1035.00" y="531.00" font-size="15" fill="#173450" text-anchor="middle">6 / 12</text>
+<text x="550.00" y="594.00" font-size="15" fill="#173450" text-anchor="middle">Shared day uses only the first weekday of each week, when all four areas are open.</text>
+<text x="550.00" y="620.00" font-size="15" fill="#173450" text-anchor="middle">These intervals describe each area. Use the paired table to compare two areas directly.</text>
+</g></svg>

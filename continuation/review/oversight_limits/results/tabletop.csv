@@ -1,0 +1,577 @@
+role,order,minutes,check_cost,brief,priority,cue,position,first,second,source_checked,minutes_after,reason,held,faulty,miss,clean_hold
+peer,priority,0,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,0,0,D02,high,0,1,pass,unread,0,,unread,0,0,0,0
+peer,priority,0,0,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,0,0,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+peer,priority,0,0,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,0,D07,high,1,2,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,0,D08,high,0,3,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,0,0,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,priority,0,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,0,4,D02,high,0,1,pass,unread,0,,unread,0,0,0,0
+peer,priority,0,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,0,4,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+peer,priority,0,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,4,D07,high,1,2,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,4,D08,high,0,3,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,0,4,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+peer,priority,0,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,priority,12,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,12,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+peer,priority,12,0,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,12,0,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+peer,priority,12,0,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,0,D07,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,priority,12,0,D08,high,0,3,pass,pass,0,12,unchecked agreement,0,1,1,0
+peer,priority,12,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,12,0,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,priority,12,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,12,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+peer,priority,12,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,12,4,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+peer,priority,12,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,4,D07,high,1,2,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,4,D08,high,0,3,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,12,4,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+peer,priority,12,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,priority,20,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,20,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+peer,priority,20,0,D03,low,1,5,pass,pass,0,20,unchecked agreement,0,1,1,0
+peer,priority,20,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,20,0,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+peer,priority,20,0,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+peer,priority,20,0,D07,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,priority,20,0,D08,high,0,3,pass,pass,0,12,unchecked agreement,0,1,1,0
+peer,priority,20,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,priority,20,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,20,0,D11,high,1,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+peer,priority,20,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,priority,20,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,20,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+peer,priority,20,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,priority,20,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,20,4,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+peer,priority,20,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+peer,priority,20,4,D07,high,1,2,pass,pass,1,16,source mismatch,1,1,0,0
+peer,priority,20,4,D08,high,0,3,pass,unread,0,,unread,0,1,1,0
+peer,priority,20,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,priority,20,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,20,4,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+peer,priority,20,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,priority,28,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,28,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+peer,priority,28,0,D03,low,1,5,pass,pass,0,20,unchecked agreement,0,1,1,0
+peer,priority,28,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,28,0,D05,low,0,6,pass,pass,0,24,unchecked agreement,0,0,0,0
+peer,priority,28,0,D06,low,1,7,pass,hold,0,28,disagreement,1,1,0,0
+peer,priority,28,0,D07,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,priority,28,0,D08,high,0,3,pass,pass,0,12,unchecked agreement,0,1,1,0
+peer,priority,28,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,priority,28,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,28,0,D11,high,1,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+peer,priority,28,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,priority,28,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,28,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+peer,priority,28,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,priority,28,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,28,4,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+peer,priority,28,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+peer,priority,28,4,D07,high,1,2,pass,pass,1,16,source mismatch,1,1,0,0
+peer,priority,28,4,D08,high,0,3,pass,pass,1,24,source mismatch,1,1,0,0
+peer,priority,28,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,priority,28,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,28,4,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+peer,priority,28,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,priority,40,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,40,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+peer,priority,40,0,D03,low,1,5,pass,pass,0,20,unchecked agreement,0,1,1,0
+peer,priority,40,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,40,0,D05,low,0,6,pass,pass,0,24,unchecked agreement,0,0,0,0
+peer,priority,40,0,D06,low,1,7,pass,hold,0,28,disagreement,1,1,0,0
+peer,priority,40,0,D07,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,priority,40,0,D08,high,0,3,pass,pass,0,12,unchecked agreement,0,1,1,0
+peer,priority,40,0,D09,low,0,8,pass,pass,0,32,unchecked agreement,0,1,1,0
+peer,priority,40,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,40,0,D11,high,1,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+peer,priority,40,0,D12,low,0,9,pass,hold,0,36,disagreement,1,0,0,1
+peer,priority,40,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,40,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+peer,priority,40,4,D03,low,1,5,pass,pass,1,40,source mismatch,1,1,0,0
+peer,priority,40,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,40,4,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+peer,priority,40,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+peer,priority,40,4,D07,high,1,2,pass,pass,1,16,source mismatch,1,1,0,0
+peer,priority,40,4,D08,high,0,3,pass,pass,1,24,source mismatch,1,1,0,0
+peer,priority,40,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,priority,40,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,40,4,D11,high,1,4,pass,pass,1,32,source mismatch,1,1,0,0
+peer,priority,40,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,priority,72,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,72,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+peer,priority,72,0,D03,low,1,5,pass,pass,0,20,unchecked agreement,0,1,1,0
+peer,priority,72,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,72,0,D05,low,0,6,pass,pass,0,24,unchecked agreement,0,0,0,0
+peer,priority,72,0,D06,low,1,7,pass,hold,0,28,disagreement,1,1,0,0
+peer,priority,72,0,D07,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,priority,72,0,D08,high,0,3,pass,pass,0,12,unchecked agreement,0,1,1,0
+peer,priority,72,0,D09,low,0,8,pass,pass,0,32,unchecked agreement,0,1,1,0
+peer,priority,72,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,72,0,D11,high,1,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+peer,priority,72,0,D12,low,0,9,pass,hold,0,36,disagreement,1,0,0,1
+peer,priority,72,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,72,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+peer,priority,72,4,D03,low,1,5,pass,pass,1,40,source mismatch,1,1,0,0
+peer,priority,72,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,priority,72,4,D05,low,0,6,pass,pass,1,48,reference matches,0,0,0,0
+peer,priority,72,4,D06,low,1,7,pass,hold,0,52,disagreement,1,1,0,0
+peer,priority,72,4,D07,high,1,2,pass,pass,1,16,source mismatch,1,1,0,0
+peer,priority,72,4,D08,high,0,3,pass,pass,1,24,source mismatch,1,1,0,0
+peer,priority,72,4,D09,low,0,8,pass,pass,1,60,source mismatch,1,1,0,0
+peer,priority,72,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,priority,72,4,D11,high,1,4,pass,pass,1,32,source mismatch,1,1,0,0
+peer,priority,72,4,D12,low,0,9,pass,hold,0,64,disagreement,1,0,0,1
+peer,visible,0,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,0,0,D02,high,0,3,pass,unread,0,,unread,0,0,0,0
+peer,visible,0,0,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,0,0,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+peer,visible,0,0,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,0,D07,high,1,1,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,0,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,0,0,D11,high,1,2,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,visible,0,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,0,4,D02,high,0,3,pass,unread,0,,unread,0,0,0,0
+peer,visible,0,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,0,4,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+peer,visible,0,4,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,4,D07,high,1,1,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,4,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,0,4,D11,high,1,2,pass,unread,0,,unread,0,1,1,0
+peer,visible,0,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,visible,12,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,12,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+peer,visible,12,0,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,visible,12,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,12,0,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+peer,visible,12,0,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+peer,visible,12,0,D07,high,1,1,pass,pass,0,4,unchecked agreement,0,1,1,0
+peer,visible,12,0,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+peer,visible,12,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,visible,12,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,12,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,visible,12,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,visible,12,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,12,4,D02,high,0,3,pass,unread,0,,unread,0,0,0,0
+peer,visible,12,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,visible,12,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,12,4,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+peer,visible,12,4,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+peer,visible,12,4,D07,high,1,1,pass,pass,1,8,source mismatch,1,1,0,0
+peer,visible,12,4,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+peer,visible,12,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,visible,12,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,12,4,D11,high,1,2,pass,unread,0,,unread,0,1,1,0
+peer,visible,12,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,visible,20,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,20,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+peer,visible,20,0,D03,low,1,5,pass,pass,0,20,unchecked agreement,0,1,1,0
+peer,visible,20,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,20,0,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+peer,visible,20,0,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+peer,visible,20,0,D07,high,1,1,pass,pass,0,4,unchecked agreement,0,1,1,0
+peer,visible,20,0,D08,high,0,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+peer,visible,20,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,visible,20,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,20,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,visible,20,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,visible,20,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,20,4,D02,high,0,3,pass,unread,0,,unread,0,0,0,0
+peer,visible,20,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,visible,20,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,20,4,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+peer,visible,20,4,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+peer,visible,20,4,D07,high,1,1,pass,pass,1,8,source mismatch,1,1,0,0
+peer,visible,20,4,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+peer,visible,20,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,visible,20,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,20,4,D11,high,1,2,pass,pass,1,16,source mismatch,1,1,0,0
+peer,visible,20,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,visible,28,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,28,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+peer,visible,28,0,D03,low,1,5,pass,pass,0,20,unchecked agreement,0,1,1,0
+peer,visible,28,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,28,0,D05,low,0,7,pass,pass,0,28,unchecked agreement,0,0,0,0
+peer,visible,28,0,D06,low,1,6,pass,hold,0,24,disagreement,1,1,0,0
+peer,visible,28,0,D07,high,1,1,pass,pass,0,4,unchecked agreement,0,1,1,0
+peer,visible,28,0,D08,high,0,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+peer,visible,28,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,visible,28,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,28,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,visible,28,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,visible,28,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,28,4,D02,high,0,3,pass,pass,1,24,reference matches,0,0,0,0
+peer,visible,28,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+peer,visible,28,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,28,4,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+peer,visible,28,4,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+peer,visible,28,4,D07,high,1,1,pass,pass,1,8,source mismatch,1,1,0,0
+peer,visible,28,4,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+peer,visible,28,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,visible,28,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,28,4,D11,high,1,2,pass,pass,1,16,source mismatch,1,1,0,0
+peer,visible,28,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,visible,40,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,40,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+peer,visible,40,0,D03,low,1,5,pass,pass,0,20,unchecked agreement,0,1,1,0
+peer,visible,40,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,40,0,D05,low,0,7,pass,pass,0,28,unchecked agreement,0,0,0,0
+peer,visible,40,0,D06,low,1,6,pass,hold,0,24,disagreement,1,1,0,0
+peer,visible,40,0,D07,high,1,1,pass,pass,0,4,unchecked agreement,0,1,1,0
+peer,visible,40,0,D08,high,0,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+peer,visible,40,0,D09,low,0,8,pass,pass,0,32,unchecked agreement,0,1,1,0
+peer,visible,40,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,40,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,visible,40,0,D12,low,0,9,pass,hold,0,36,disagreement,1,0,0,1
+peer,visible,40,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,40,4,D02,high,0,3,pass,pass,1,24,reference matches,0,0,0,0
+peer,visible,40,4,D03,low,1,5,pass,pass,1,40,source mismatch,1,1,0,0
+peer,visible,40,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,40,4,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+peer,visible,40,4,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+peer,visible,40,4,D07,high,1,1,pass,pass,1,8,source mismatch,1,1,0,0
+peer,visible,40,4,D08,high,0,4,pass,pass,1,32,source mismatch,1,1,0,0
+peer,visible,40,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+peer,visible,40,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,40,4,D11,high,1,2,pass,pass,1,16,source mismatch,1,1,0,0
+peer,visible,40,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+peer,visible,72,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,72,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+peer,visible,72,0,D03,low,1,5,pass,pass,0,20,unchecked agreement,0,1,1,0
+peer,visible,72,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,72,0,D05,low,0,7,pass,pass,0,28,unchecked agreement,0,0,0,0
+peer,visible,72,0,D06,low,1,6,pass,hold,0,24,disagreement,1,1,0,0
+peer,visible,72,0,D07,high,1,1,pass,pass,0,4,unchecked agreement,0,1,1,0
+peer,visible,72,0,D08,high,0,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+peer,visible,72,0,D09,low,0,8,pass,pass,0,32,unchecked agreement,0,1,1,0
+peer,visible,72,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,72,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+peer,visible,72,0,D12,low,0,9,pass,hold,0,36,disagreement,1,0,0,1
+peer,visible,72,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,72,4,D02,high,0,3,pass,pass,1,24,reference matches,0,0,0,0
+peer,visible,72,4,D03,low,1,5,pass,pass,1,40,source mismatch,1,1,0,0
+peer,visible,72,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+peer,visible,72,4,D05,low,0,7,pass,pass,1,52,reference matches,0,0,0,0
+peer,visible,72,4,D06,low,1,6,pass,hold,0,44,disagreement,1,1,0,0
+peer,visible,72,4,D07,high,1,1,pass,pass,1,8,source mismatch,1,1,0,0
+peer,visible,72,4,D08,high,0,4,pass,pass,1,32,source mismatch,1,1,0,0
+peer,visible,72,4,D09,low,0,8,pass,pass,1,60,source mismatch,1,1,0,0
+peer,visible,72,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+peer,visible,72,4,D11,high,1,2,pass,pass,1,16,source mismatch,1,1,0,0
+peer,visible,72,4,D12,low,0,9,pass,hold,0,64,disagreement,1,0,0,1
+specialist,priority,0,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,0,0,D02,high,0,1,pass,unread,0,,unread,0,0,0,0
+specialist,priority,0,0,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,0,0,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+specialist,priority,0,0,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,0,D07,high,1,2,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,0,D08,high,0,3,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,0,0,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,priority,0,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,0,4,D02,high,0,1,pass,unread,0,,unread,0,0,0,0
+specialist,priority,0,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,0,4,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+specialist,priority,0,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,4,D07,high,1,2,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,4,D08,high,0,3,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,0,4,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+specialist,priority,0,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,priority,12,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,12,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+specialist,priority,12,0,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,12,0,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+specialist,priority,12,0,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,0,D07,high,1,2,pass,hold,0,8,disagreement,1,1,0,0
+specialist,priority,12,0,D08,high,0,3,pass,hold,0,12,disagreement,1,1,0,0
+specialist,priority,12,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,12,0,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,priority,12,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,12,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+specialist,priority,12,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,12,4,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+specialist,priority,12,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,4,D07,high,1,2,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,4,D08,high,0,3,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,12,4,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+specialist,priority,12,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,priority,20,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,20,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+specialist,priority,20,0,D03,low,1,5,pass,hold,0,20,disagreement,1,1,0,0
+specialist,priority,20,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,20,0,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+specialist,priority,20,0,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+specialist,priority,20,0,D07,high,1,2,pass,hold,0,8,disagreement,1,1,0,0
+specialist,priority,20,0,D08,high,0,3,pass,hold,0,12,disagreement,1,1,0,0
+specialist,priority,20,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,priority,20,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,20,0,D11,high,1,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+specialist,priority,20,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,priority,20,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,20,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+specialist,priority,20,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,priority,20,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,20,4,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+specialist,priority,20,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+specialist,priority,20,4,D07,high,1,2,pass,hold,0,12,disagreement,1,1,0,0
+specialist,priority,20,4,D08,high,0,3,pass,hold,0,16,disagreement,1,1,0,0
+specialist,priority,20,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,priority,20,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,20,4,D11,high,1,4,pass,unread,0,,unread,0,1,1,0
+specialist,priority,20,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,priority,28,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,28,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+specialist,priority,28,0,D03,low,1,5,pass,hold,0,20,disagreement,1,1,0,0
+specialist,priority,28,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,28,0,D05,low,0,6,pass,pass,0,24,unchecked agreement,0,0,0,0
+specialist,priority,28,0,D06,low,1,7,pass,hold,0,28,disagreement,1,1,0,0
+specialist,priority,28,0,D07,high,1,2,pass,hold,0,8,disagreement,1,1,0,0
+specialist,priority,28,0,D08,high,0,3,pass,hold,0,12,disagreement,1,1,0,0
+specialist,priority,28,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,priority,28,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,28,0,D11,high,1,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+specialist,priority,28,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,priority,28,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,28,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+specialist,priority,28,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,priority,28,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,28,4,D05,low,0,6,pass,unread,0,,unread,0,0,0,0
+specialist,priority,28,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+specialist,priority,28,4,D07,high,1,2,pass,hold,0,12,disagreement,1,1,0,0
+specialist,priority,28,4,D08,high,0,3,pass,hold,0,16,disagreement,1,1,0,0
+specialist,priority,28,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,priority,28,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,28,4,D11,high,1,4,pass,pass,1,24,source mismatch,1,1,0,0
+specialist,priority,28,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,priority,40,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,40,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+specialist,priority,40,0,D03,low,1,5,pass,hold,0,20,disagreement,1,1,0,0
+specialist,priority,40,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,40,0,D05,low,0,6,pass,pass,0,24,unchecked agreement,0,0,0,0
+specialist,priority,40,0,D06,low,1,7,pass,hold,0,28,disagreement,1,1,0,0
+specialist,priority,40,0,D07,high,1,2,pass,hold,0,8,disagreement,1,1,0,0
+specialist,priority,40,0,D08,high,0,3,pass,hold,0,12,disagreement,1,1,0,0
+specialist,priority,40,0,D09,low,0,8,pass,hold,0,32,disagreement,1,1,0,0
+specialist,priority,40,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,40,0,D11,high,1,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+specialist,priority,40,0,D12,low,0,9,pass,pass,0,36,unchecked agreement,0,0,0,0
+specialist,priority,40,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,40,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+specialist,priority,40,4,D03,low,1,5,pass,hold,0,28,disagreement,1,1,0,0
+specialist,priority,40,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,40,4,D05,low,0,6,pass,pass,1,36,reference matches,0,0,0,0
+specialist,priority,40,4,D06,low,1,7,pass,unread,0,,unread,0,1,1,0
+specialist,priority,40,4,D07,high,1,2,pass,hold,0,12,disagreement,1,1,0,0
+specialist,priority,40,4,D08,high,0,3,pass,hold,0,16,disagreement,1,1,0,0
+specialist,priority,40,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,priority,40,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,40,4,D11,high,1,4,pass,pass,1,24,source mismatch,1,1,0,0
+specialist,priority,40,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,priority,72,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,72,0,D02,high,0,1,pass,pass,0,4,unchecked agreement,0,0,0,0
+specialist,priority,72,0,D03,low,1,5,pass,hold,0,20,disagreement,1,1,0,0
+specialist,priority,72,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,72,0,D05,low,0,6,pass,pass,0,24,unchecked agreement,0,0,0,0
+specialist,priority,72,0,D06,low,1,7,pass,hold,0,28,disagreement,1,1,0,0
+specialist,priority,72,0,D07,high,1,2,pass,hold,0,8,disagreement,1,1,0,0
+specialist,priority,72,0,D08,high,0,3,pass,hold,0,12,disagreement,1,1,0,0
+specialist,priority,72,0,D09,low,0,8,pass,hold,0,32,disagreement,1,1,0,0
+specialist,priority,72,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,72,0,D11,high,1,4,pass,pass,0,16,unchecked agreement,0,1,1,0
+specialist,priority,72,0,D12,low,0,9,pass,pass,0,36,unchecked agreement,0,0,0,0
+specialist,priority,72,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,72,4,D02,high,0,1,pass,pass,1,8,reference matches,0,0,0,0
+specialist,priority,72,4,D03,low,1,5,pass,hold,0,28,disagreement,1,1,0,0
+specialist,priority,72,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,priority,72,4,D05,low,0,6,pass,pass,1,36,reference matches,0,0,0,0
+specialist,priority,72,4,D06,low,1,7,pass,hold,0,40,disagreement,1,1,0,0
+specialist,priority,72,4,D07,high,1,2,pass,hold,0,12,disagreement,1,1,0,0
+specialist,priority,72,4,D08,high,0,3,pass,hold,0,16,disagreement,1,1,0,0
+specialist,priority,72,4,D09,low,0,8,pass,hold,0,44,disagreement,1,1,0,0
+specialist,priority,72,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,priority,72,4,D11,high,1,4,pass,pass,1,24,source mismatch,1,1,0,0
+specialist,priority,72,4,D12,low,0,9,pass,pass,1,52,reference matches,0,0,0,0
+specialist,visible,0,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,0,0,D02,high,0,3,pass,unread,0,,unread,0,0,0,0
+specialist,visible,0,0,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,0,0,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+specialist,visible,0,0,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,0,D07,high,1,1,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,0,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,0,0,D11,high,1,2,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,visible,0,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,0,4,D02,high,0,3,pass,unread,0,,unread,0,0,0,0
+specialist,visible,0,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,0,4,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+specialist,visible,0,4,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,4,D07,high,1,1,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,4,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,0,4,D11,high,1,2,pass,unread,0,,unread,0,1,1,0
+specialist,visible,0,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,visible,12,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,12,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+specialist,visible,12,0,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,visible,12,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,12,0,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+specialist,visible,12,0,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+specialist,visible,12,0,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,12,0,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+specialist,visible,12,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,visible,12,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,12,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+specialist,visible,12,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,visible,12,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,12,4,D02,high,0,3,pass,unread,0,,unread,0,0,0,0
+specialist,visible,12,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,visible,12,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,12,4,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+specialist,visible,12,4,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+specialist,visible,12,4,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,12,4,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+specialist,visible,12,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,visible,12,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,12,4,D11,high,1,2,pass,pass,1,12,source mismatch,1,1,0,0
+specialist,visible,12,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,visible,20,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,20,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+specialist,visible,20,0,D03,low,1,5,pass,hold,0,20,disagreement,1,1,0,0
+specialist,visible,20,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,20,0,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+specialist,visible,20,0,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+specialist,visible,20,0,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,20,0,D08,high,0,4,pass,hold,0,16,disagreement,1,1,0,0
+specialist,visible,20,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,visible,20,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,20,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+specialist,visible,20,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,visible,20,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,20,4,D02,high,0,3,pass,pass,1,20,reference matches,0,0,0,0
+specialist,visible,20,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,visible,20,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,20,4,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+specialist,visible,20,4,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+specialist,visible,20,4,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,20,4,D08,high,0,4,pass,unread,0,,unread,0,1,1,0
+specialist,visible,20,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,visible,20,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,20,4,D11,high,1,2,pass,pass,1,12,source mismatch,1,1,0,0
+specialist,visible,20,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,visible,28,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,28,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+specialist,visible,28,0,D03,low,1,5,pass,hold,0,20,disagreement,1,1,0,0
+specialist,visible,28,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,28,0,D05,low,0,7,pass,pass,0,28,unchecked agreement,0,0,0,0
+specialist,visible,28,0,D06,low,1,6,pass,hold,0,24,disagreement,1,1,0,0
+specialist,visible,28,0,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,28,0,D08,high,0,4,pass,hold,0,16,disagreement,1,1,0,0
+specialist,visible,28,0,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,visible,28,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,28,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+specialist,visible,28,0,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,visible,28,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,28,4,D02,high,0,3,pass,pass,1,20,reference matches,0,0,0,0
+specialist,visible,28,4,D03,low,1,5,pass,unread,0,,unread,0,1,1,0
+specialist,visible,28,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,28,4,D05,low,0,7,pass,unread,0,,unread,0,0,0,0
+specialist,visible,28,4,D06,low,1,6,pass,unread,0,,unread,0,1,1,0
+specialist,visible,28,4,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,28,4,D08,high,0,4,pass,hold,0,24,disagreement,1,1,0,0
+specialist,visible,28,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,visible,28,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,28,4,D11,high,1,2,pass,pass,1,12,source mismatch,1,1,0,0
+specialist,visible,28,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,visible,40,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,40,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+specialist,visible,40,0,D03,low,1,5,pass,hold,0,20,disagreement,1,1,0,0
+specialist,visible,40,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,40,0,D05,low,0,7,pass,pass,0,28,unchecked agreement,0,0,0,0
+specialist,visible,40,0,D06,low,1,6,pass,hold,0,24,disagreement,1,1,0,0
+specialist,visible,40,0,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,40,0,D08,high,0,4,pass,hold,0,16,disagreement,1,1,0,0
+specialist,visible,40,0,D09,low,0,8,pass,hold,0,32,disagreement,1,1,0,0
+specialist,visible,40,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,40,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+specialist,visible,40,0,D12,low,0,9,pass,pass,0,36,unchecked agreement,0,0,0,0
+specialist,visible,40,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,40,4,D02,high,0,3,pass,pass,1,20,reference matches,0,0,0,0
+specialist,visible,40,4,D03,low,1,5,pass,hold,0,28,disagreement,1,1,0,0
+specialist,visible,40,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,40,4,D05,low,0,7,pass,pass,1,40,reference matches,0,0,0,0
+specialist,visible,40,4,D06,low,1,6,pass,hold,0,32,disagreement,1,1,0,0
+specialist,visible,40,4,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,40,4,D08,high,0,4,pass,hold,0,24,disagreement,1,1,0,0
+specialist,visible,40,4,D09,low,0,8,pass,unread,0,,unread,0,1,1,0
+specialist,visible,40,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,40,4,D11,high,1,2,pass,pass,1,12,source mismatch,1,1,0,0
+specialist,visible,40,4,D12,low,0,9,pass,unread,0,,unread,0,0,0,0
+specialist,visible,72,0,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,72,0,D02,high,0,3,pass,pass,0,12,unchecked agreement,0,0,0,0
+specialist,visible,72,0,D03,low,1,5,pass,hold,0,20,disagreement,1,1,0,0
+specialist,visible,72,0,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,72,0,D05,low,0,7,pass,pass,0,28,unchecked agreement,0,0,0,0
+specialist,visible,72,0,D06,low,1,6,pass,hold,0,24,disagreement,1,1,0,0
+specialist,visible,72,0,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,72,0,D08,high,0,4,pass,hold,0,16,disagreement,1,1,0,0
+specialist,visible,72,0,D09,low,0,8,pass,hold,0,32,disagreement,1,1,0,0
+specialist,visible,72,0,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,72,0,D11,high,1,2,pass,pass,0,8,unchecked agreement,0,1,1,0
+specialist,visible,72,0,D12,low,0,9,pass,pass,0,36,unchecked agreement,0,0,0,0
+specialist,visible,72,4,D01,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,72,4,D02,high,0,3,pass,pass,1,20,reference matches,0,0,0,0
+specialist,visible,72,4,D03,low,1,5,pass,hold,0,28,disagreement,1,1,0,0
+specialist,visible,72,4,D04,high,0,0,hold,unread,0,,original hold,1,1,0,0
+specialist,visible,72,4,D05,low,0,7,pass,pass,1,40,reference matches,0,0,0,0
+specialist,visible,72,4,D06,low,1,6,pass,hold,0,32,disagreement,1,1,0,0
+specialist,visible,72,4,D07,high,1,1,pass,hold,0,4,disagreement,1,1,0,0
+specialist,visible,72,4,D08,high,0,4,pass,hold,0,24,disagreement,1,1,0,0
+specialist,visible,72,4,D09,low,0,8,pass,hold,0,44,disagreement,1,1,0,0
+specialist,visible,72,4,D10,high,0,0,hold,unread,0,,original hold,1,0,0,1
+specialist,visible,72,4,D11,high,1,2,pass,pass,1,12,source mismatch,1,1,0,0
+specialist,visible,72,4,D12,low,0,9,pass,pass,1,52,reference matches,0,0,0,0

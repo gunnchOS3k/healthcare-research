@@ -1,0 +1,7 @@
+# Exploratory scope and replication plan
+
+27 December 2026. After inspecting the metadata, field categories, release dates, exception counts and a sample from each footnote group, fix these rules before computing any medians. No prospective registration. The A02 aggregate results already exist. Their recalculation tests reporting accuracy only.
+
+1. CMS release 632h-zaca dated 2026-11-12. Restrict to Indiana to keep the same state as the portfolio's access atlas. No geographic joins. Compare hospitals on READM_30_HF scores only, July 2023 through June 2025. Include Hybrid_HWR only as an exclusion control. Reject duplicate keys, missing values, other windows or unexpected footnotes. Do not infer unreported cases.
+2. Base population uses a blank footnote and positive denominator. Separate sensitivity first allows partial periods flagged 29 then restricts unflagged rows to denominators of at least 100 and 300. Floors represent progressively larger facilities, without reliability claims. Report the median, endpoints and flags across hospitals, one vote per included hospital. Report availability of uncertainty fields. Do not estimate a patient rate, rank hospitals or infer statistically distinct quality.
+3. For A02 independently reconstruct paired differences in mean and long waits, standard errors and 95% normal limits from the saved rounded daily summaries. Compare against all table cells with tolerance 0.000003 for six-place rounding. Check every day and each policy census. Identify threshold decisions using the frozen design. No new sampling.

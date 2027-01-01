@@ -1,0 +1,130 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:healthcare AND TITLE_ABS:leadership AND TITLE_ABS:simulation AND TITLE_ABS:training AND TITLE_ABS:assessment",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahealthcare+AND+TITLE_ABS%3Aleadership+AND+TITLE_ABS%3Asimulation+AND+TITLE_ABS%3Atraining+AND+TITLE_ABS%3Aassessment&format=json&pageSize=6&resultType=core",
+ "total": 38,
+ "records": [
+  {
+   "pmid": "41906182",
+   "doi": "10.1186/s41077-026-00432-z",
+   "pmcid": "PMC13217955",
+   "title": "School nurse preparedness for critical events - a multi-modal simulation training pilot.",
+   "authorString": "Gowan S, Gawel M, Walsh BM.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Advances in simulation (London, England)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42131597",
+   "doi": "10.3389/fmed.2026.1791714",
+   "pmcid": "PMC13160740",
+   "title": "Non-technical skills in acute care: an umbrella review of assessment, training, and implications for emergency department practice.",
+   "authorString": "Zhang Y, Tang L, Chong M, Sun X, Jiang M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Systematic Review",
+     "systematic-review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in medicine",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42176506",
+   "doi": "10.1016/j.ejogrb.2026.115184",
+   "pmcid": null,
+   "title": "Leadership training in obstetric care: A systematic review of educational interventions and outcomes.",
+   "authorString": "Tameish S, Cavallé Busquets P, Martínez Pérez Ó.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Systematic Review",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42780930",
+   "doi": "10.1002/aet2.70155",
+   "pmcid": null,
+   "title": "Physician-Led Teams: A Model Curriculum for Emergency Medicine Residency.",
+   "authorString": "Kalantari A, Guth TA, Sampson CS, Davis JJ, Schiller E, Fisher J, Roszczynialski KN, Oh L, Shekem N, Lo BM.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "AEM education and training",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41629779",
+   "doi": "10.1080/10872981.2026.2622840",
+   "pmcid": "PMC12872079",
+   "title": "Training of the trainer for health professionals: sharing experience from Turkey to Tanzania.",
+   "authorString": "Başer A, Küçük M, Sönmez ÖF, Gülmez H, İfakat Tengiz F, Sezer H, Yıldız G, Arslansoylu Çamlar S, Kilindimo SS, Şahin H.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Medical education online",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41457205",
+   "doi": "10.1186/s12909-025-08489-6",
+   "pmcid": "PMC12853980",
+   "title": "Leadership and management competency frameworks in undergraduate medical education: a scoping review.",
+   "authorString": "Alhadithi A, Almansour M.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Scoping Review",
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC medical education",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:16.434252+00:00"
+}

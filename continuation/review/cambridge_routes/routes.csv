@@ -1,0 +1,9 @@
+candidate,position,venue,pilot,history,article_type,review,record,rows,ambiguous_groups,minimum_wrong,minimum_extra_fields,witness_lines,status
+C01,primary,Wearable Technologies,WR-01,standalone,Research Article,single-anonymized,review/reading_c01/results/decisions.csv,189,10,19,slide_ms,3|31,journal_hold
+C02,primary,Wearable Technologies,WR-02,no_text,Research Article,single-anonymized,review/reading_c02/results/comparison.csv,80,6,42,loss+clock,22|23,journal_hold
+C03,primary,Wearable Technologies,WR-03,no_text,Research Article,single-anonymized,review/reading_c03/results/coverage.csv,144,15,64,policy+separation,2|8,journal_hold
+C04,primary,ACM ASSETS,WR-04,no_text,Technical Paper (2026 historical),anonymous (2026),review/reading_c04/results/transfer.csv,48,18,18,amplitude,2|6,conference_excluded
+C04,alternate,Wearable Technologies,WR-04,no_text,Research Article,single-anonymized,review/reading_c04/results/bounds.csv,12,2,7,representation+window_ms,2|3,journal_hold
+C05,primary,Wearable Technologies,WR-05,no_text,Research Article,single-anonymized,review/reading_c05/results/comparison.csv,2160,100,267,pace+pause+spacing+window+offset,3|5,journal_hold
+F03,primary,"Health Economics, Policy and Law",GH-01,no_text,Article,double-anonymized,review/reading_f03/results/comparison.csv,24,5,5,scope|identity,8|14,journal_hold
+G19,primary,ACM ASSETS,EX-03,no_text,Technical Paper (2026 historical),anonymous (2026),review/reading_g19/results/choices.csv,108,13,13,access,14|158,conference_excluded

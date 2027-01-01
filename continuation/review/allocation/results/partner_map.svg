@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="570" viewBox="0 0 1120 570" role="img" aria-labelledby="title desc">
+<title id="title">Which partners cover the same evening hours?</title><desc id="desc">Zone and time matrix showing the current service and bids from Bridge, East and West. The last column is excluded by the earlier cutoff. Hill and Park are priority zones.</desc>
+<rect width="1120" height="570" fill="#f9f8f3"/>
+<g font-family="Arial, sans-serif" fill="#173247">
+<text x="44" y="64" text-anchor="start" font-size="31" font-weight="700" fill="#173247">Which partners cover the same evening hours?</text>
+<text x="44" y="30" text-anchor="start" font-size="13" font-weight="700" fill="#0a6868">HS-04   /   FICTIONAL AREA-HOURS</text>
+<text x="44" y="98" text-anchor="start" font-size="18" font-weight="400" fill="#173247">C  Current service      B  Bridge      E  East      W  West      —  No listed service</text>
+<text x="44" y="142" text-anchor="start" font-size="17" font-weight="700" fill="#173247">Zone and day</text>
+<text x="331" y="142" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">17:00 to 18:00</text>
+<text x="534" y="142" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">18:00 to 19:00</text>
+<text x="737" y="142" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">19:00 to 20:00</text>
+<text x="940" y="142" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">20:00 to 21:00</text>
+<text x="44" y="186" text-anchor="start" font-size="18" font-weight="400" fill="#173247">Hill   ·   Mon</text>
+<rect x="232" y="156" width="198" height="46" fill="#d0dce4"/>
+<text x="331" y="186" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">C</text>
+<rect x="435" y="156" width="198" height="46" fill="#eceeea"/>
+<text x="534" y="186" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<rect x="638" y="156" width="198" height="46" fill="#eceeea"/>
+<text x="737" y="186" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<rect x="841" y="156" width="198" height="46" fill="#f5e2d3"/>
+<text x="940" y="186" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<text x="44" y="237" text-anchor="start" font-size="18" font-weight="700" fill="#173247">Hill   ·   Tue</text>
+<rect x="232" y="207" width="198" height="46" fill="#c6e9e0"/>
+<text x="331" y="237" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">E</text>
+<rect x="435" y="207" width="198" height="46" fill="#c6e9e0"/>
+<text x="534" y="237" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">E</text>
+<rect x="638" y="207" width="198" height="46" fill="#c6e9e0"/>
+<text x="737" y="237" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">B + E</text>
+<rect x="841" y="207" width="198" height="46" fill="#f5e2d3"/>
+<text x="940" y="237" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">B + E</text>
+<text x="44" y="288" text-anchor="start" font-size="18" font-weight="400" fill="#173247">Park   ·   Mon</text>
+<rect x="232" y="258" width="198" height="46" fill="#eceeea"/>
+<text x="331" y="288" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<rect x="435" y="258" width="198" height="46" fill="#eceeea"/>
+<text x="534" y="288" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<rect x="638" y="258" width="198" height="46" fill="#eceeea"/>
+<text x="737" y="288" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<rect x="841" y="258" width="198" height="46" fill="#f5e2d3"/>
+<text x="940" y="288" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<text x="44" y="339" text-anchor="start" font-size="18" font-weight="700" fill="#173247">Park   ·   Tue</text>
+<rect x="232" y="309" width="198" height="46" fill="#c6e9e0"/>
+<text x="331" y="339" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">B</text>
+<rect x="435" y="309" width="198" height="46" fill="#c6e9e0"/>
+<text x="534" y="339" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">B + W</text>
+<rect x="638" y="309" width="198" height="46" fill="#c6e9e0"/>
+<text x="737" y="339" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">B + W</text>
+<rect x="841" y="309" width="198" height="46" fill="#f5e2d3"/>
+<text x="940" y="339" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">W</text>
+<text x="44" y="390" text-anchor="start" font-size="18" font-weight="400" fill="#173247">River   ·   Mon</text>
+<rect x="232" y="360" width="198" height="46" fill="#d0dce4"/>
+<text x="331" y="390" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">C + E + W</text>
+<rect x="435" y="360" width="198" height="46" fill="#d0dce4"/>
+<text x="534" y="390" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">C + E + W</text>
+<rect x="638" y="360" width="198" height="46" fill="#d0dce4"/>
+<text x="737" y="390" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">C + E + W</text>
+<rect x="841" y="360" width="198" height="46" fill="#f5e2d3"/>
+<text x="940" y="390" text-anchor="middle" font-size="17" font-weight="700" fill="#173247">E</text>
+<text x="44" y="441" text-anchor="start" font-size="18" font-weight="700" fill="#173247">River   ·   Tue</text>
+<rect x="232" y="411" width="198" height="46" fill="#eceeea"/>
+<text x="331" y="441" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<rect x="435" y="411" width="198" height="46" fill="#eceeea"/>
+<text x="534" y="441" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<rect x="638" y="411" width="198" height="46" fill="#eceeea"/>
+<text x="737" y="441" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<rect x="841" y="411" width="198" height="46" fill="#f5e2d3"/>
+<text x="940" y="441" text-anchor="middle" font-size="17" font-weight="400" fill="#173247">—</text>
+<text x="44" y="493" text-anchor="start" font-size="16" font-weight="400" fill="#173247">Hill and Park are priority zones. Each occupied cell counts once. Ignore cells already served by C when adding hours.</text>
+<text x="44" y="528" text-anchor="start" font-size="16" font-weight="400" fill="#173247">Cutoff 20 drops the final column. A shared Tuesday closure also removes all Tuesday partner entries from 19:00.</text>
+</g></svg>

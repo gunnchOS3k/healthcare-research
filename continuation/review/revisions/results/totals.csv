@@ -1,0 +1,5 @@
+rule,histories,readings,current,stale,held,wrong_total,wrong_a,stale_same_total,final_stale,final_held
+arrival,192,3840,1116,1803,921,1116,1539,687,107,3
+highest,192,3840,1632,1287,921,972,1023,315,45,3
+notice,192,3840,1632,0,2208,0,0,0,0,48
+notice_lag3,192,3840,1632,432,1776,432,216,0,0,48

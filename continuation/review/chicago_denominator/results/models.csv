@@ -1,0 +1,5 @@
+basis,model_n,fields,required_drop,largest_possible_drop,min_unexplained_drop,eligible_numerators,pair_count,also_display_23,all_9435_in_model_pairs,active_low,active_high,no_info_in_model_low,no_info_in_model_high,no_info_dropped_low,no_info_dropped_high,retained_low,retained_high
+Results,34724,5,6128,5893,235,0,0,0,0,,,,,,,,
+Results,34724,6,6128,7612,0,306,186118,0,0,12716,13021,6107,7377,2058,3328,27347,28617
+Table 3,34687,5,6165,5893,272,0,0,0,0,,,,,,,,
+Table 3,34687,6,6165,7612,0,292,177506,0,0,12716,13007,6101,7340,2095,3334,27347,28586

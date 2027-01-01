@@ -1,0 +1,39 @@
+Fri Jan  1 17:08:39 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+../../movement/WR-05/inputs/labels.csv: OK
+../../movement/WR-05/inputs/signals.csv: OK
+../../movement/results/WR-05.csv: OK
+../../movement/results/peaks.csv: OK
+../../labs/WR-05/comparison.csv: OK
+../../ergonomics/HW-05/inputs/work.csv: OK
+../workplace_tasks/design.md: OK
+../workplace_tasks/results/WR-05.csv: OK
+../workplace_tasks/results/errors.csv: OK
+../workplace_tasks/results/event_labels.csv: OK
+../workplace_tasks/results/HW-05.csv: OK
+../workplace_tasks/results/calendar.csv: OK
+../workplace_tasks/results/transfer.csv: OK
+README.md: OK
+sources.md: OK
+run_c05.py: OK
+test_reading_c05.py: OK
+inputs.sha256: OK
+frozen.txt: OK
+results/comparison.csv: OK
+results/controls.csv: OK
+results/example.csv: OK
+results/pools.csv: OK
+results/secondary.csv: OK
+results/sweep.csv: OK
+test_all_rotations_and_intervals (test_reading_c05.C05.test_all_rotations_and_intervals) ... ok
+test_counts (test_reading_c05.C05.test_counts) ... ok
+test_rebuild (test_reading_c05.C05.test_rebuild) ... ok
+test_scope_and_boundary (test_reading_c05.C05.test_scope_and_boundary) ... ok
+test_witnesses_and_repeated_settings (test_reading_c05.C05.test_witnesses_and_repeated_settings) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.695s
+
+OK

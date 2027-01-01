@@ -1,0 +1,159 @@
+<!doctype html><html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Connectivity atlas · Northwest Indiana · PH-02</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192f41;--muted:#465965;--teal:#05655e;--brick:#96391f;--pale:#e4f1ec;--line:#cad4d8;--night:#112d42}
+body{margin:0;color:var(--ink);background:#f5f4ee;font:1rem/1.45 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div,footer{width:min(1170px,94%);margin:auto}
+header{background:var(--night);color:white;border-bottom:5px solid #c68b4c}
+header>div{padding:1.55rem 0;display:grid;grid-template-columns:1.08fr 1fr;gap:1.2rem;align-items:center}
+h1,h2,h3,p,dl,figure{margin:0}
+h1,h2{font:500 clamp(1.55rem,3vw,2rem)/1.15 Georgia,serif;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(2rem,4.6vw,3.55rem);margin:.25rem 0 .45rem}
+h3{font-size:1rem;margin:.6rem 0 .4rem}
+.eyebrow{font-weight:700;font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:#f1ce9e}
+header dl{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+header dl div{display:flex;flex-direction:column-reverse;background:#204359;border-radius:10px;padding:1rem}
+header dt{font-size:.94rem}header dd{margin:0;color:#a2ead7;font-size:clamp(1.55rem,3vw,2.2rem);font-weight:700}
+main{display:grid;gap:1rem;margin-top:1rem}
+section,figure,details{min-width:0;background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(.85rem,2.1vw,1.5rem)}
+section p,figure p,footer,details p{color:var(--muted);margin-top:.55rem;max-width:86ch}
+small,.hint,figcaption{font-size:.91rem;color:var(--muted)}
+.grid,.pair,.guide{display:grid;gap:1rem;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.pair,.guide{grid-template-columns:repeat(2,minmax(0,1fr))}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+label,legend,summary{font-weight:680}
+label,select{display:block;min-width:0}
+button,select,input,summary{font:inherit;cursor:pointer;min-height:46px}
+select,button,input{background:white;color:var(--ink);border:1px solid #6b818b;border-radius:8px;padding:.55rem .7rem}
+select,input{margin-top:.25rem;width:100%}
+input{cursor:text}
+button{font-weight:620;color:var(--night);background:#f0f5f5}
+button.strong{background:var(--night);color:white}
+button:disabled{opacity:.6;cursor:auto}
+button:enabled:hover{box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid #a64b10;outline-offset:3px}
+.fields{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:.75rem;margin:.75rem 0}
+.actions,.legend{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+.actions{margin-top:.65rem}
+.legend{margin:.55rem 0;font-size:.86rem;color:var(--ink)}
+.legend b{font-size:1.12rem}
+.ink{color:var(--night)}.green{color:var(--teal)}.red{color:var(--brick)}
+.note{padding:.75rem 1rem;background:var(--pale);color:#123e36;border-radius:9px;max-width:none}
+.note.warn{color:#822c13;background:#ffebdc}
+#notice:not(:empty){padding:.5rem 0;color:var(--brick);font-weight:700}
+#map{display:block;width:100%;height:auto;margin-top:.65rem;background:#f3f7f6;border-radius:9px}
+.mark{cursor:pointer}
+.mark:hover{stroke:#f08317;stroke-width:3}
+svg text{font-family:system-ui,sans-serif;fill:#365360;font-size:17px}
+figcaption{margin-top:.55rem}
+.detail dt{color:var(--muted);font-size:.92rem}
+.detail dd{font-weight:650;text-align:right;margin:0;overflow-wrap:anywhere}
+.detail>div{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:.55rem;align-items:baseline;border-bottom:1px solid #dbe3e4;padding:.42rem 0}
+.chosen{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.6rem}
+.chosen button{font-size:.94rem;text-align:left;padding:.45rem .6rem}
+.chosen .new{border-color:var(--teal);background:var(--pale);color:#034a44}
+.chosen .lost{color:var(--brick);background:#fff2ed;border-color:#af5d43}
+#now,#base{min-width:0}
+#focusInfo{color:var(--ink);overflow-wrap:anywhere}
+.stats{display:grid;gap:.65rem;grid-template-columns:repeat(3,minmax(0,1fr));margin:.8rem 0}
+.stats div{padding:.7rem;background:#eef3f3;border-radius:9px}
+.stats strong{display:block;font-size:1.45rem}
+.statline{display:block;font-size:1rem;font-weight:690}
+summary{font-weight:680;line-height:1.45;padding:.5rem 0}
+footer{padding:1rem 0 2rem}
+.skip{position:absolute;left:-9999px;background:white;color:var(--ink);padding:1rem}
+.skip:focus{left:.5rem;top:.5rem}
+[hidden]{display:none!important}
+@media(max-width:910px){.grid{grid-template-columns:1fr 1fr}header>div{grid-template-columns:1fr 1fr}.fields{grid-template-columns:1fr 1fr}.fields label:first-child{grid-column:span 2}}
+@media(max-width:765px){header>div,.grid,.pair,.guide{grid-template-columns:minmax(0,1fr)}header>div{gap:.8rem;padding:1.1rem 0}header dl div{padding:.75rem}.actions button{flex:1 1 40%}.fields{align-items:end}.stats{grid-template-columns:minmax(0,1fr)}.stats div{display:flex;justify-content:space-between;align-items:center;gap:.5rem}.stats strong{font-size:1.15rem}.legend{gap:.35rem .65rem}svg text{font-size:21px}}
+@media(max-width:440px){select,input{padding:.45rem .35rem}.fields{gap:.6rem}.fields label{font-size:.94rem}.fields select,.fields input{font-size:1rem}.actions button{font-size:.94rem;padding:.4rem .55rem}.detail dd{font-size:.94rem}header dt{font-size:.85rem}.chosen button{flex:1 1 45%}}
+@media print{body{background:white}.grid,.pair{display:block}header,header dl div{background:white;color:black}header dd,.eyebrow{color:black}.actions{display:none}section,figure{break-inside:avoid}}
+</style>
+</head><body>
+<a class="skip" href="#focus">Skip to tract details</a>
+<header><div>
+<div><div class="eyebrow">PH-02 &nbsp; / &nbsp; Northwest Indiana</div>
+<h1>Connectivity atlas</h1>
+<p>Explore two household measures across 206 census tracts in Lake, LaPorte and Porter counties.</p></div>
+<dl><div><dt>No broadband subscription</dt><dd>9.53%</dd></div><div><dt>No computing device</dt><dd>5.35%</dd></div></dl>
+</div></header>
+<noscript>Enable local JavaScript to use this atlas.</noscript>
+<main>
+<section aria-labelledby="settings">
+<h2 id="settings">Compare ten tracts</h2>
+<p>The original list ranks each tract by the smaller of its two gap rates relative to the regional rates above. Change one assumption to see who stays on the list.</p>
+<div class="fields">
+<label>Ranking rule<select id="rule">
+<option value="point_joint">Original two-gap score</option>
+<option value="lower_joint">Both rates lower</option>
+<option value="upper_joint">Both rates higher</option>
+<option value="point_broadband">No broadband share</option>
+<option value="point_device">No device share</option>
+</select></label>
+<label>Minimum households<input id="threshold" type="number" min="1" max="3173" step="1" value="1" required inputmode="numeric" aria-describedby="range"></label>
+<label>Places per county<select id="floor"><option value="0">No minimum</option><option value="1">At least 1</option><option value="2">At least 2</option><option value="3">At least 3</option></select></label>
+</div>
+<div class="actions">
+<button type="button" id="next">Next list change</button>
+<button type="button" id="small">Try 500 households</button>
+<button type="button" id="reset" class="strong">Reset comparison</button>
+</div>
+<p id="range" class="hint">Use a whole number from 1 to 3,173. Changes apply immediately. Regional benchmarks stay fixed. Each county minimum is part of the same ten places.</p>
+<div id="notice" role="alert"></div>
+<p id="status" class="note" role="status" aria-atomic="true"></p>
+</section>
+<div id="panels" class="grid">
+<figure aria-labelledby="heading">
+<h2 id="heading">Representative points</h2>
+<p class="hint">North is up. Each symbol locates a tract’s Census reference point. No tract boundaries, addresses or population density are shown.</p>
+<div class="legend">
+<span><b class="ink">●</b> Both lists</span><span><b class="green">▲</b> New</span><span><b class="red">◇</b> Original only</span><span><b>·</b> Other</span><span>× Zero</span><span>◎ Inspecting</span>
+</div>
+<svg viewBox="0 0 650 490" id="map" role="img" aria-labelledby="heading mapNote"></svg>
+<div class="actions"><button type="button" id="zoom">Zoom to inspected tract</button><button type="button" id="home">Full region</button></div>
+<figcaption id="mapNote"></figcaption>
+</figure>
+<section id="focus" tabindex="-1" aria-labelledby="inspect">
+<h2 id="inspect">Inspect a tract</h2>
+<label>County and tract number<select id="tract"></select></label>
+<p id="focusInfo" class="hint" role="status" aria-atomic="true"></p>
+<dl class="detail" id="facts"></dl>
+<p id="warning" class="note"></p>
+</section>
+</div>
+<section id="lists" aria-labelledby="titleList">
+<h2 id="titleList">Original and comparison lists</h2>
+<p>Buttons open the tract details. Each label shows the county and tract number. The figures underneath count all households in the selected tracts and each separate gap.</p>
+<div class="pair"><div id="base"></div><div id="now"></div></div>
+</section>
+<section id="diagnostic" aria-labelledby="coverage">
+<h2 id="coverage">Who leaves the eligible pool?</h2>
+<p id="thresholdNote"></p>
+<div class="stats" id="removed"></div>
+<dl id="counties" class="detail"></dl>
+<p class="hint">Each row shows tracts meeting the household threshold out of all populated tracts, then places awarded in the comparison. A county minimum changes representation. It cannot guarantee fair treatment, community agreement or physical access.</p>
+</section>
+<details open><summary>Denominator guide and limits</summary>
+<div class="guide">
+<div><h3>What counts as a household gap?</h3>
+<p>Use estimated households in the same tract as the denominator. The 2020–2024 American Community Survey uses B28001 line 001 for the total and line 011 for no computer. Smartphone-only households count as having a device.</p>
+<p>Subtract B28002 line 004, any broadband subscription, from line 001. Cellular-only plans count as broadband here. Dial-up alone, access without a subscription and no internet access all contribute to this gap.</p>
+<p>Across 307,402 estimated households, 29,304 lack broadband subscriptions and 16,438 lack a device. Divide summed counts by the total. A small tract never carries the weight of a large tract in those regional shares. Five zero estimates have no defined rate and remain visible.</p></div>
+<div><h3>What does a score mean?</h3>
+<p>Divide each tract gap share by its regional share. Take the smaller ratio. A score above one means both local rates exceed the regional benchmarks. This score is a ratio. The two original tables cannot say which households have both gaps.</p>
+<p>In the lower and higher views move both local rates by their separate approximate 90% margins, bounded by 0% and 100%. These are sensitivity exercises. They do not give confidence limits on a rank or account for shared uncertainty. Counts and denominators stay at the published estimates.</p>
+<p>Households are survey estimates. A denominator threshold can hide small communities and cannot ensure reliable estimates. A device or subscription does not establish service quality, affordability, portal use or ability to reach care.</p></div>
+</div>
+</details>
+</main>
+<footer class="hint">Private desk exercise · ACS 2020–2024 five-year estimates and 2024 Census Gazetteer. No individual records, outreach, saved choices or external services.</footer>
+<script>
+@@ENGINE@@
+const data=@@DATA@@;
+@@VIEW@@
+</script></body></html>

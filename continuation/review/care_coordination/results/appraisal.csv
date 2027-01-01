@@ -1,0 +1,145 @@
+target,stage,privacy,loss_unit,gate,topic,role,intact,initial_gap,missing,remaining,gap_after,newly_missing
+v1,1,reuse,record,G1,repeatability,Engineering,E1,none,E1,none,absent,1
+v1,1,reuse,record,G2,comparison,Methods,none,role,E1,none,role,0
+v1,1,reuse,record,G3,harms review,Independent,none,unverified,E1,none,unverified,0
+v1,1,reuse,record,G4,accessibility,Design,E4,none,E1,E4,none,0
+v1,1,reuse,record,G5,privacy assessment,Privacy,E5,none,E1,E5,none,0
+v1,1,reuse,record,G6,monitoring and stop,Operations,E6,none,E1,E6,none,0
+v1,1,reuse,stage,G1,repeatability,Engineering,E1,none,1,none,absent,1
+v1,1,reuse,stage,G2,comparison,Methods,none,role,1,none,absent,0
+v1,1,reuse,stage,G3,harms review,Independent,none,unverified,1,none,absent,0
+v1,1,reuse,stage,G4,accessibility,Design,E4,none,1,none,absent,1
+v1,1,reuse,stage,G5,privacy assessment,Privacy,E5,none,1,none,absent,1
+v1,1,reuse,stage,G6,monitoring and stop,Operations,E6,none,1,none,absent,1
+v1,1,matched,record,G1,repeatability,Engineering,E1,none,E1,none,absent,1
+v1,1,matched,record,G2,comparison,Methods,none,role,E1,none,role,0
+v1,1,matched,record,G3,harms review,Independent,none,unverified,E1,none,unverified,0
+v1,1,matched,record,G4,accessibility,Design,E4,none,E1,E4,none,0
+v1,1,matched,record,G5,privacy assessment,Privacy,E5,none,E1,E5,none,0
+v1,1,matched,record,G6,monitoring and stop,Operations,E6,none,E1,E6,none,0
+v1,1,matched,stage,G1,repeatability,Engineering,E1,none,1,none,absent,1
+v1,1,matched,stage,G2,comparison,Methods,none,role,1,none,absent,0
+v1,1,matched,stage,G3,harms review,Independent,none,unverified,1,none,absent,0
+v1,1,matched,stage,G4,accessibility,Design,E4,none,1,none,absent,1
+v1,1,matched,stage,G5,privacy assessment,Privacy,E5,none,1,none,absent,1
+v1,1,matched,stage,G6,monitoring and stop,Operations,E6,none,1,none,absent,1
+v1,2,reuse,record,G1,repeatability,Engineering,E1,none,E1,none,absent,1
+v1,2,reuse,record,G2,comparison,Methods,E7,none,E1,E7,none,0
+v1,2,reuse,record,G3,harms review,Independent,E8,none,E1,E8,none,0
+v1,2,reuse,record,G4,accessibility,Design,E4,none,E1,E4,none,0
+v1,2,reuse,record,G5,privacy assessment,Privacy,E5,none,E1,E5,none,0
+v1,2,reuse,record,G6,monitoring and stop,Operations,E6,none,E1,E6,none,0
+v1,2,reuse,stage,G1,repeatability,Engineering,E1,none,1,none,absent,1
+v1,2,reuse,stage,G2,comparison,Methods,E7,none,1,E7,none,0
+v1,2,reuse,stage,G3,harms review,Independent,E8,none,1,E8,none,0
+v1,2,reuse,stage,G4,accessibility,Design,E4,none,1,none,absent,1
+v1,2,reuse,stage,G5,privacy assessment,Privacy,E5,none,1,none,absent,1
+v1,2,reuse,stage,G6,monitoring and stop,Operations,E6,none,1,none,absent,1
+v1,2,matched,record,G1,repeatability,Engineering,E1,none,E1,none,absent,1
+v1,2,matched,record,G2,comparison,Methods,E7,none,E1,E7,none,0
+v1,2,matched,record,G3,harms review,Independent,E8,none,E1,E8,none,0
+v1,2,matched,record,G4,accessibility,Design,E4,none,E1,E4,none,0
+v1,2,matched,record,G5,privacy assessment,Privacy,E5,none,E1,E5,none,0
+v1,2,matched,record,G6,monitoring and stop,Operations,E6,none,E1,E6,none,0
+v1,2,matched,stage,G1,repeatability,Engineering,E1,none,1,none,absent,1
+v1,2,matched,stage,G2,comparison,Methods,E7,none,1,E7,none,0
+v1,2,matched,stage,G3,harms review,Independent,E8,none,1,E8,none,0
+v1,2,matched,stage,G4,accessibility,Design,E4,none,1,none,absent,1
+v1,2,matched,stage,G5,privacy assessment,Privacy,E5,none,1,none,absent,1
+v1,2,matched,stage,G6,monitoring and stop,Operations,E6,none,1,none,absent,1
+v1,3,reuse,record,G1,repeatability,Engineering,E1,none,E1,none,version,1
+v1,3,reuse,record,G2,comparison,Methods,E7,none,E1,E7,none,0
+v1,3,reuse,record,G3,harms review,Independent,E8,none,E1,E8,none,0
+v1,3,reuse,record,G4,accessibility,Design,E4,none,E1,E4,none,0
+v1,3,reuse,record,G5,privacy assessment,Privacy,E5,none,E1,E5,none,0
+v1,3,reuse,record,G6,monitoring and stop,Operations,E6,none,E1,E6,none,0
+v1,3,reuse,stage,G1,repeatability,Engineering,E1,none,1,none,version,1
+v1,3,reuse,stage,G2,comparison,Methods,E7,none,1,E7,none,0
+v1,3,reuse,stage,G3,harms review,Independent,E8,none,1,E8,none,0
+v1,3,reuse,stage,G4,accessibility,Design,E4,none,1,none,version,1
+v1,3,reuse,stage,G5,privacy assessment,Privacy,E5,none,1,none,absent,1
+v1,3,reuse,stage,G6,monitoring and stop,Operations,E6,none,1,none,version,1
+v1,3,matched,record,G1,repeatability,Engineering,E1,none,E1,none,version,1
+v1,3,matched,record,G2,comparison,Methods,E7,none,E1,E7,none,0
+v1,3,matched,record,G3,harms review,Independent,E8,none,E1,E8,none,0
+v1,3,matched,record,G4,accessibility,Design,E4,none,E1,E4,none,0
+v1,3,matched,record,G5,privacy assessment,Privacy,E5,none,E1,E5,none,0
+v1,3,matched,record,G6,monitoring and stop,Operations,E6,none,E1,E6,none,0
+v1,3,matched,stage,G1,repeatability,Engineering,E1,none,1,none,version,1
+v1,3,matched,stage,G2,comparison,Methods,E7,none,1,E7,none,0
+v1,3,matched,stage,G3,harms review,Independent,E8,none,1,E8,none,0
+v1,3,matched,stage,G4,accessibility,Design,E4,none,1,none,version,1
+v1,3,matched,stage,G5,privacy assessment,Privacy,E5,none,1,none,absent,1
+v1,3,matched,stage,G6,monitoring and stop,Operations,E6,none,1,none,version,1
+v2,1,reuse,record,G1,repeatability,Engineering,none,version,E5,none,version,0
+v2,1,reuse,record,G2,comparison,Methods,none,role,E5,none,role,0
+v2,1,reuse,record,G3,harms review,Independent,none,unverified,E5,none,unverified,0
+v2,1,reuse,record,G4,accessibility,Design,none,version,E5,none,version,0
+v2,1,reuse,record,G5,privacy assessment,Privacy,E5,none,E5,none,absent,1
+v2,1,reuse,record,G6,monitoring and stop,Operations,none,version,E5,none,version,0
+v2,1,reuse,stage,G1,repeatability,Engineering,none,version,1,none,absent,0
+v2,1,reuse,stage,G2,comparison,Methods,none,role,1,none,absent,0
+v2,1,reuse,stage,G3,harms review,Independent,none,unverified,1,none,absent,0
+v2,1,reuse,stage,G4,accessibility,Design,none,version,1,none,absent,0
+v2,1,reuse,stage,G5,privacy assessment,Privacy,E5,none,1,none,absent,1
+v2,1,reuse,stage,G6,monitoring and stop,Operations,none,version,1,none,absent,0
+v2,1,matched,record,G1,repeatability,Engineering,none,version,E1,none,absent,0
+v2,1,matched,record,G2,comparison,Methods,none,role,E1,none,role,0
+v2,1,matched,record,G3,harms review,Independent,none,unverified,E1,none,unverified,0
+v2,1,matched,record,G4,accessibility,Design,none,version,E1,none,version,0
+v2,1,matched,record,G5,privacy assessment,Privacy,none,version,E1,none,version,0
+v2,1,matched,record,G6,monitoring and stop,Operations,none,version,E1,none,version,0
+v2,1,matched,stage,G1,repeatability,Engineering,none,version,1,none,absent,0
+v2,1,matched,stage,G2,comparison,Methods,none,role,1,none,absent,0
+v2,1,matched,stage,G3,harms review,Independent,none,unverified,1,none,absent,0
+v2,1,matched,stage,G4,accessibility,Design,none,version,1,none,absent,0
+v2,1,matched,stage,G5,privacy assessment,Privacy,none,version,1,none,absent,0
+v2,1,matched,stage,G6,monitoring and stop,Operations,none,version,1,none,absent,0
+v2,2,reuse,record,G1,repeatability,Engineering,none,version,E5,none,version,0
+v2,2,reuse,record,G2,comparison,Methods,none,version,E5,none,version,0
+v2,2,reuse,record,G3,harms review,Independent,none,version,E5,none,version,0
+v2,2,reuse,record,G4,accessibility,Design,none,version,E5,none,version,0
+v2,2,reuse,record,G5,privacy assessment,Privacy,E5,none,E5,none,absent,1
+v2,2,reuse,record,G6,monitoring and stop,Operations,none,version,E5,none,version,0
+v2,2,reuse,stage,G1,repeatability,Engineering,none,version,1,none,absent,0
+v2,2,reuse,stage,G2,comparison,Methods,none,version,1,none,version,0
+v2,2,reuse,stage,G3,harms review,Independent,none,version,1,none,version,0
+v2,2,reuse,stage,G4,accessibility,Design,none,version,1,none,absent,0
+v2,2,reuse,stage,G5,privacy assessment,Privacy,E5,none,1,none,absent,1
+v2,2,reuse,stage,G6,monitoring and stop,Operations,none,version,1,none,absent,0
+v2,2,matched,record,G1,repeatability,Engineering,none,version,E1,none,absent,0
+v2,2,matched,record,G2,comparison,Methods,none,version,E1,none,version,0
+v2,2,matched,record,G3,harms review,Independent,none,version,E1,none,version,0
+v2,2,matched,record,G4,accessibility,Design,none,version,E1,none,version,0
+v2,2,matched,record,G5,privacy assessment,Privacy,none,version,E1,none,version,0
+v2,2,matched,record,G6,monitoring and stop,Operations,none,version,E1,none,version,0
+v2,2,matched,stage,G1,repeatability,Engineering,none,version,1,none,absent,0
+v2,2,matched,stage,G2,comparison,Methods,none,version,1,none,version,0
+v2,2,matched,stage,G3,harms review,Independent,none,version,1,none,version,0
+v2,2,matched,stage,G4,accessibility,Design,none,version,1,none,absent,0
+v2,2,matched,stage,G5,privacy assessment,Privacy,none,version,1,none,absent,0
+v2,2,matched,stage,G6,monitoring and stop,Operations,none,version,1,none,absent,0
+v2,3,reuse,record,G1,repeatability,Engineering,E9,none,E5,E9,none,0
+v2,3,reuse,record,G2,comparison,Methods,E10,none,E5,E10,none,0
+v2,3,reuse,record,G3,harms review,Independent,none,version,E5,none,version,0
+v2,3,reuse,record,G4,accessibility,Design,E11,none,E5,E11,none,0
+v2,3,reuse,record,G5,privacy assessment,Privacy,E5,none,E5,none,absent,1
+v2,3,reuse,record,G6,monitoring and stop,Operations,E12,none,E5,E12,none,0
+v2,3,reuse,stage,G1,repeatability,Engineering,E9,none,3,none,version,1
+v2,3,reuse,stage,G2,comparison,Methods,E10,none,3,none,version,1
+v2,3,reuse,stage,G3,harms review,Independent,none,version,3,none,version,0
+v2,3,reuse,stage,G4,accessibility,Design,E11,none,3,none,version,1
+v2,3,reuse,stage,G5,privacy assessment,Privacy,E5,none,3,E5,none,0
+v2,3,reuse,stage,G6,monitoring and stop,Operations,E12,none,3,none,version,1
+v2,3,matched,record,G1,repeatability,Engineering,E9,none,E9,none,version,1
+v2,3,matched,record,G2,comparison,Methods,E10,none,E9,E10,none,0
+v2,3,matched,record,G3,harms review,Independent,none,version,E9,none,version,0
+v2,3,matched,record,G4,accessibility,Design,E11,none,E9,E11,none,0
+v2,3,matched,record,G5,privacy assessment,Privacy,none,version,E9,none,version,0
+v2,3,matched,record,G6,monitoring and stop,Operations,E12,none,E9,E12,none,0
+v2,3,matched,stage,G1,repeatability,Engineering,E9,none,3,none,version,1
+v2,3,matched,stage,G2,comparison,Methods,E10,none,3,none,version,1
+v2,3,matched,stage,G3,harms review,Independent,none,version,3,none,version,0
+v2,3,matched,stage,G4,accessibility,Design,E11,none,3,none,version,1
+v2,3,matched,stage,G5,privacy assessment,Privacy,none,version,3,none,version,0
+v2,3,matched,stage,G6,monitoring and stop,Operations,E12,none,3,none,version,1

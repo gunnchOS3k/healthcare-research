@@ -1,0 +1,69 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:broadband AND TITLE_ABS:access AND TITLE_ABS:telehealth AND TITLE_ABS:census AND TITLE_ABS:tract",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Abroadband+AND+TITLE_ABS%3Aaccess+AND+TITLE_ABS%3Atelehealth+AND+TITLE_ABS%3Acensus+AND+TITLE_ABS%3Atract&format=json&pageSize=6&resultType=core",
+ "total": 3,
+ "records": [
+  {
+   "pmid": "42219482",
+   "doi": "10.1186/s12942-026-00474-6",
+   "pmcid": "PMC13483615",
+   "title": "Spatial and telehealth accessibility to eating disorder treatment in the United States: evidence from registry and LLM-augmented data.",
+   "authorString": "Liu L, Huo C, Beccia AL, Richmond TK, Austin SB.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "International journal of health geographics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42684304",
+   "doi": "10.2196/98695",
+   "pmcid": "PMC13515356",
+   "title": "Patient Portal Activation Disparities by Ward, Census Tract, and Zip Code in an Urban Landscape Among Neurology Patients: Cross-Sectional Multi-Scale Analysis.",
+   "authorString": "Streicher N.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Multicenter Study",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of medical Internet research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "34125071",
+   "doi": "10.2196/26242",
+   "pmcid": "PMC8240798",
+   "title": "Neighborhood Broadband and Use of Telehealth Among Older Adults: Cross-sectional Study of National Survey Data Linked With Census Data.",
+   "authorString": "Okoye SM, Mulcahy JF, Fabius CD, Fabius CD, Burgdorf JG, Wolff JL.",
+   "pubYear": "2021",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of medical Internet research",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:28.504310+00:00"
+}

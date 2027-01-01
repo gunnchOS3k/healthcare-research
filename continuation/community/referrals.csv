@@ -1,0 +1,11 @@
+case,group,language,first,backup
+Q1,adult,EN,A,F
+Q2,adult,ES,B,C
+Q3,teen,EN,E,D
+Q4,teen,EN,D,E
+Q5,adult,EN,F,A
+Q6,teen,ES,G,I
+Q7,teen,EN,H,E
+Q8,adult,ES,A,C
+Q9,teen,ES,I,G
+Q10,adult,EN,B,F

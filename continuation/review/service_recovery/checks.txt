@@ -1,0 +1,11 @@
+test_blind_archive (test_service_recovery.Tests.test_blind_archive) ... ok
+test_boundaries (test_service_recovery.Tests.test_boundaries) ... ok
+test_cohorts_and_age (test_service_recovery.Tests.test_cohorts_and_age) ... ok
+test_exhaustive_frames (test_service_recovery.Tests.test_exhaustive_frames) ... ok
+test_original_and_replay (test_service_recovery.Tests.test_original_and_replay) ... ok
+test_possible_message_multisets (test_service_recovery.Tests.test_possible_message_multisets) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.287s
+
+OK

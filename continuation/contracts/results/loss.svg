@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img">
+<title>Synthetic allocation in USD  /  90,000 floor, 20% middle, 0% tail</title><rect width="760" height="390" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#15353e" font-size="14">
+<text x="34" y="31" font-size="19" font-weight="bold">Synthetic allocation in USD  /  90,000 floor, 20% middle, 0% tail</text>
+<path d="M100 315.00h600" stroke="#abc1c9"/><text x="92" y="320.00" text-anchor="end">0</text>
+<path d="M100 205.00h600" stroke="#abc1c9"/><text x="92" y="210.00" text-anchor="end">74,000</text>
+<path d="M100 95.00h600" stroke="#abc1c9"/><text x="92" y="100.00" text-anchor="end">148,000</text>
+<text text-anchor="middle" x="100.0" y="340">0</text>
+<text text-anchor="middle" x="400.0" y="340">125,000</text>
+<text text-anchor="middle" x="700.0" y="340">250,000</text>
+<polyline points="100.00,315.00 148.00,285.27 196.00,255.54 232.00,233.24 244.00,225.81 280.00,203.51 304.00,188.65 316.00,181.22 325.60,180.03 340.00,178.24 352.00,176.76 364.00,175.27 388.00,172.30 400.00,170.81 424.00,167.84 436.00,166.35 460.00,163.38 484.00,163.38 544.00,163.38 700.00,163.38" stroke="#00736b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M100 61h30" stroke="#00736b" stroke-dasharray="none" stroke-width="3"/><text x="136" y="66">Provider</text>
+<polyline points="100.00,315.00 148.00,315.00 196.00,315.00 232.00,315.00 244.00,315.00 280.00,315.00 304.00,315.00 316.00,315.00 325.60,310.24 340.00,303.11 352.00,297.16 364.00,291.22 388.00,279.32 400.00,273.38 424.00,261.49 436.00,255.54 460.00,243.65 484.00,228.78 544.00,191.62 700.00,95.00" stroke="#a14616" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<path d="M310 61h30" stroke="#a14616" stroke-dasharray="7 5" stroke-width="3"/><text x="346" y="66">Insurer</text>
+<text x="400" y="374" text-anchor="middle">Annual excess loss in USD</text></g></svg>

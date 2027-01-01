@@ -1,0 +1,9 @@
+candidate,pilot,position,other_route,screen_type,history,source_document,followup_ai_record,additional_projects,disposition
+A01,EX-01,alternate,Health Systems,Research Article,standalone,A01,local_codex,HA-01|HF-01|HW-02|OR-02,hold
+B03,HI-03,alternate,JAMIA Open,Research Article,standalone,B03,local_codex,HC-01|HI-05,hold
+C01,WR-01,alternate,Wearable Technologies,Research Article,standalone,C01,local_codex,HC-01,hold
+C02,WR-02,alternate,Wearable Technologies,Research Article,no_text,,local_codex,WR-01,hold
+C05,WR-05,alternate,Wearable Technologies,Research Article,no_text,,local_codex,HW-05,hold
+D01,PH-02,alternate,Health Affairs Scholar,Research Article,standalone,D01,session_only,PH-01|PE-05,hold
+G17,HE-04,alternate,Journal of Health Administration Education,Research Article,no_text,,session_only,HE-01|HE-02|HE-03,hold
+G20,HQ-05,primary,Journal of Simulation,Research Article,component_only,QI01,local_codex,EX-01|HA-01|HI-03,hold

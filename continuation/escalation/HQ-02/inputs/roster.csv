@@ -1,0 +1,4 @@
+role,unit,start,end,minutes
+leadA,A,0,240,15
+leadB,B,0,240,20
+cover,both,0,210,20

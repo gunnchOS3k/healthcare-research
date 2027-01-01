@@ -1,0 +1,28 @@
+design.md: OK
+notice.tsv: OK
+counts.tsv: OK
+wink.tsv: OK
+../citation_paths/corrected/C04.json: OK
+../reading_c04/results/transfer.csv: OK
+expanded.json: OK
+expand.py: OK
+review.tsv: OK
+screen.tsv 1 ab0708d3d66c55292a9fdd2446d283dadbedccab9ece26691385b570978c46bd
+comparators.tsv 14 cf61234ed1c17d238e151cd1adf5e0f0f3e01e0b54928639b895f659e47514e7
+defaults.tsv 4 62ebe9b9d40ac5569b9f2d0b0be047bb5876b6ac93020e9976cbff1438886dd1
+All 43 unique MED records mapped. First 12 verified. Added 31.
+Counter({'exclude retracted': 31, 'exclude': 7, 'context': 3, 'retain methods': 2})
+test_bytes (test_c04_sources.Checks.test_bytes) ... ok
+test_denominator_and_rounded_means (test_c04_sources.Checks.test_denominator_and_rounded_means) ... ok
+test_different_switch_denominators (test_c04_sources.Checks.test_different_switch_denominators) ... ok
+test_notice_requires_forward_reverse_and_doi (test_c04_sources.Checks.test_notice_requires_forward_reverse_and_doi) ... ok
+test_refuse_broken_transfer (test_c04_sources.Checks.test_refuse_broken_transfer) ... ok
+test_thresholds_against_linear_bounds (test_c04_sources.Checks.test_thresholds_against_linear_bounds) ... ok
+test_trigger_bound_entire_identified_set (test_c04_sources.Checks.test_trigger_bound_entire_identified_set) ... ok
+test_disjoint_append (test_expansion.Expansion.test_disjoint_append) ... ok
+test_refuse_duplicate_changed_prefix_and_missing_link (test_expansion.Expansion.test_refuse_duplicate_changed_prefix_and_missing_link) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.008s
+
+OK

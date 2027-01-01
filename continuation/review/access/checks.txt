@@ -1,0 +1,17 @@
+Tracts, households, device gap, broadband gap, derived overlap 201 307402 16438 29304 13269
+Which missing-device households have broadband? Aggregate count 3169
+Above both 65
+List size 5 original selected overlap count 715
+share shared IDs 5 derived households 715 cutoff tie False
+count shared IDs 0 derived households 1310 cutoff tie False
+List size 10 original selected overlap count 1460
+share shared IDs 9 derived households 1544 cutoff tie False
+share top ten 1400000US18089011700 1400000US18091042602 1400000US18089011900 1400000US18089030100 1400000US18089011300 1400000US18089020600 1400000US18089010600 1400000US18091040900 1400000US18089030400 1400000US18089011800
+count shared IDs 4 derived households 2280 cutoff tie False
+count top ten 1400000US18089042401 1400000US18089040802 1400000US18089020600 1400000US18089042000 1400000US18089021900 1400000US18089030400 1400000US18089042803 1400000US18091040900 1400000US18089030100 1400000US18089011900
+List size 20 original selected overlap count 2768
+share shared IDs 18 derived households 2925 cutoff tie False
+count shared IDs 10 derived households 3915 cutoff tie False
+Continuous across original three views 4
+Additional over either list ['1400000US18089012300', '1400000US18089030400']
+Title incl identifier 68 abstract tokens by spaces 151 before references 1869

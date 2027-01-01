@@ -1,0 +1,13 @@
+record,gate,version,role,verified,stage
+E1,G1,v1,Engineering,yes,1
+E2,G2,v1,Vendor,yes,1
+E3,G3,v1,Independent,no,1
+E4,G4,v1,Design,yes,1
+E5,G5,v1,Privacy,yes,1
+E6,G6,v1,Operations,yes,1
+E7,G2,v1,Methods,yes,2
+E8,G3,v1,Independent,yes,2
+E9,G1,v2,Engineering,yes,3
+E10,G2,v2,Methods,yes,3
+E11,G4,v2,Design,yes,3
+E12,G6,v2,Operations,yes,3

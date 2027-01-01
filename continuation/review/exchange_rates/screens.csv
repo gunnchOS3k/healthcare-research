@@ -1,0 +1,10 @@
+mode,base,other,status_or_difference,points,rounding_low,rounding_high
+core,CAN,AUS,eligible,15,14.0,16.0
+core,CAN,NZ,eligible,56,55.0,57.0
+core,CAN,US,specialties,,,
+expanded,CAN,AUS,eligible,15,14.0,16.0
+expanded,CAN,NZ,eligible,56,55.0,57.0
+expanded,CAN,US,eligible,23,22.0,24.0
+narrow,CAN,AUS,recruitment,,,
+narrow,CAN,NZ,recruitment,,,
+narrow,CAN,US,specialties,,,

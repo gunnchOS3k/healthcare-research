@@ -1,0 +1,6 @@
+source,rows,fields
+energy/results/EX-05.csv,12,6
+energy/results/EX-05-trace.csv,48,7
+review/continuity_costs/results/EX-05.csv,54,13
+review/continuity_costs/results/issues.csv,216,12
+review/continuity_costs/results/cohorts.csv,1080,8

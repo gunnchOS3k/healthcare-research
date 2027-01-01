@@ -1,0 +1,3 @@
+Minute 1 receives 60 packets and reports measured zero. Minute 7 receives none and carries an absence reason. Minute 10 is another measured zero. Both offsets decode identically. Each writer has three matches, fifteen rejections and two source differences. A plausible speed or packet count edit requires another record for comparison. Repeated targets imply a missing target if list length is fixed. A separate clock can reveal common drift.
+
+**Instructor score** Award one point each for accurate arithmetic, traceable fields, a tested failure and a bounded recommendation. Rework any missed dimension with a new example before recording a human assessment.

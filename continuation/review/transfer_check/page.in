@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Would your answer change? · Decision practice</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#152f35;font:16px/1.5 system-ui,sans-serif;--teal:#00655b;--ink:#163940;--rust:#913c22}
+main,header div{max-width:1120px;margin:auto;padding:18px 28px}header{background:var(--ink);color:white}
+header div,.bar,.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,.cap,label{font-size:.78rem;font-weight:700;letter-spacing:.055em}label,.cap{display:block;margin:0 0 6px;color:var(--teal)}
+h1,h2{font-family:Georgia,serif;line-height:1.12;text-wrap:balance;margin:.45em 0;font-weight:normal}
+h1{font-size:clamp(2.3rem,5.5vw,4.3rem);letter-spacing:-.035em}h2{font-size:clamp(1.75rem,3.2vw,2.5rem)}
+h3{font-size:1.06rem;margin:6px 0}p{max-width:77ch;margin:.6em 0}a{color:#075f57;text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit;background:white;border:1px solid #80968f;border-radius:6px;min-height:44px;padding:8px 12px;min-width:0;max-width:100%}
+select,input{width:100%}button{cursor:pointer;font-weight:600}button:hover,button[aria-pressed=true]{background:#e5f4ec;border-color:#026157}
+button:disabled{opacity:.55;cursor:default}button.fill{background:var(--teal);color:white;border:1px solid var(--teal)}
+:focus-visible{outline:3px solid #bb550d;outline-offset:4px}footer,.search{border-top:1px solid #c6cfc6;margin-top:22px;padding-top:16px}
+.search{display:grid;grid-template-columns:1fr 1.25fr 2fr auto;gap:12px;align-items:end}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+article{background:white;border:1px solid #d8dcd6;border-top:4px solid #38686b;padding:20px;border-radius:7px}
+article+article{border-top-color:#b64c25}article+article .cap{color:var(--rust)}
+.grid>*,.search>*{min-width:0}body{overflow-wrap:anywhere}.bar{margin-top:15px}
+.nav{justify-content:flex-start;gap:9px;margin:14px 0}.note{font-size:.93rem;color:#405e5e}
+.answer{background:#e2f0ec;border-radius:6px;padding:13px;margin-top:12px}
+.answer strong{font-variant-numeric:tabular-nums}#feedback{font-weight:700}#flag{font-weight:700;color:var(--rust)}
+.swap{background:#e7ede9;padding:13px 16px;border-radius:7px;margin-top:16px}
+.entry{padding:10px 0;border-bottom:1px solid #dde1dc}.entry span{display:block;font-size:.87rem;color:#435e61}
+.entry b{font-variant-numeric:tabular-nums;font-size:1.25rem}
+#reveal{text-align:left}details{margin:18px 0}summary{cursor:pointer;font-weight:650}
+[hidden]{display:none!important}footer{padding-bottom:22px}.print{display:none}
+@media(max-width:760px){.search,.grid{grid-template-columns:1fr}.search{gap:8px}article{padding:15px}main,header div{padding:13px 16px}.nav{gap:7px}button{padding:9px}.bar{gap:7px}header div{gap:4px}.grid{gap:14px}}
+@media print{body,header{background:white;color:#111;font-size:10pt}button,select,.search,.nav,.bar,footer,details,label{display:none!important}header div,main{padding:0}h1{font-size:23pt}h2{font-size:18pt}.grid{grid-template-columns:1fr 1fr}.print{display:block}article{break-inside:avoid;padding:12px}}
+</style></head><body><header><div><small>HEALTHCARE &nbsp; / &nbsp; DECISION PRACTICE</small><small>PRIVATE &nbsp; · &nbsp; OFFLINE</small></div></header>
+<main>
+<h1>Would your answer change?</h1>
+<p>Try the same decision in another setting. Predict the direction of the <strong>second value minus the first</strong>. A larger number can be a worse outcome.</p>
+<div class="search">
+<div><label for="search">Find an ID or topic</label><input type="search" id="search" placeholder="e.g. PE-04" autocomplete="off"></div>
+<div><label for="filter">Browse examples</label><select id="filter"><option value="all">All projects</option><option value="opposite">Reversals</option><option value="ties">Ties</option><option value="statuses">Unavailable values</option><option value="labels">Label outcomes</option><option value="one">Only one pair</option><option value="unpaired">Missing comparisons</option></select></div>
+<div><label for="project">Project</label><select id="project"></select></div><button id="reset">Reset</button></div>
+<div class="bar"><span class="note" role="status" id="count"></span><button id="next">Next project →</button></div>
+<section id="content">
+<h2 id="heading"></h2>
+<p class="note" id="basis"></p><div class="swap"><strong id="factor"></strong><br><span id="metric"></span></div>
+<div class="grid">
+<article><div class="cap">01 &nbsp; / &nbsp; Worked example</div><h3>Start with the lesson</h3><div id="example"></div></article>
+<article><div class="cap">02 &nbsp; / &nbsp; Your turn</div><h3 id="prompt">Try another setting</h3>
+<div id="challenge"><label for="pick">Change the comparison</label><select id="pick"></select><div id="unknown"></div>
+<p id="ask"></p><div class="nav" id="choices"></div><button class="fill" id="reveal">Show the answer</button></div>
+<div id="only" hidden><p>Only the worked pair is available for this switch. Design a second pair. Which condition would you vary? Which conditions would have to stay fixed?</p><p>Explain why one pair cannot tell us whether the result holds elsewhere.</p></div>
+<div aria-live="polite"><p id="feedback"></p><div id="answer" hidden></div></div></article>
+</div>
+<section id="interpret" hidden><h3>Across the saved settings</h3><p id="totals"></p><p id="flag"></p><p>Which assumption could explain the change? Name one observation you would need before recommending a decision.</p></section>
+<div class="nav"><button id="print">Print current view</button><a id="source">Original table</a><a id="lesson">Lesson</a><a href="pairs.csv" download>Download all pairs</a><a href="README.md">Method and limits</a></div>
+<details><summary>How to read these comparisons</summary><p>Rows count the column headings as row 1. The worked pair is included in the total. The second example favors a counterexample when one exists. Selection is deliberate. Frequency in this table says nothing about how often these conditions occur.</p>
+<p>Across 120 lessons, 11 have a reversal and 46 include a numerical tie. Those groups overlap. A missing comparison, an infeasible option and a zero are different. With labels, compare both values in order. No ranks, personal scores or clinical recommendations are inferred.</p>
+<p>Only the original 1,529 literal pairs are used here. The <a href="unmatched_design.md">follow-up</a> treats 34 unmatched rows separately. For some questions the displayed setting includes a selected plan or an entire scenario. Check the original rules before assigning a cause.</p></details>
+</section>
+<footer class="note">Original exercises and public aggregates · No answers are stored or sent. Reset clears the current attempt. For an independent build, use the input-only practice kits.</footer>
+</main><script id="data" type="application/json">@@DATA@@</script>
+<script>
+'use strict'
+const all=JSON.parse(document.getElementById('data').textContent), el=id=>document.getElementById(id)
+const text=(id,t)=>el(id).textContent=t
+const add=(p,tag,t)=>{const n=document.createElement(tag);n.textContent=t;p.append(n);return n}
+let item,pair,selection='',label=false
+function present(id,r,hide=false){
+ const box=el(id);box.replaceChildren()
+ for(const side of ['first','second']){
+  const line=add(box,'div','');line.className='entry'
+  add(line,'span','Row '+r[side+'_row']+' · '+r[side])
+  if(!hide)add(line,'b',r[side+'_status']||r[side+'_value'])
+ }
+ if(hide)return
+ const note=add(box,'div','');note.className='answer'
+ if(label)add(note,'strong','Transition · '+r.direction)
+ else if(r.direction==='status')add(note,'strong','No numerical difference can be calculated.')
+ else add(note,'strong',r.second_value+' − ('+r.first_value+') = '+r.delta)
+}
+function feedback(){
+ const correct=label?pair.comparison:pair.direction
+ text('feedback',!selection?'Review the two values.':selection===correct?'Correct. Explain why this setting matters.':'Check the two rows and the order of subtraction.')
+ present('answer',pair);el('answer').hidden=false;el('interpret').hidden=false
+ el('reveal').hidden=true
+ el('choices').querySelectorAll('button').forEach(b=>b.disabled=true)
+}
+function begin(){
+ el('answer').replaceChildren();text('feedback','');el('answer').hidden=true;el('interpret').hidden=true;selection=''
+ const single=!item.more.length
+ el('only').hidden=!single;el('challenge').hidden=single
+ text('prompt',single?'What test is missing?':'Try another setting')
+ el('choices').replaceChildren();el('unknown').replaceChildren();el('reveal').hidden=false
+ if(single){pair=null;return}
+ pair=item.more[Number(el('pick').value)]
+ present('unknown',pair,true)
+ text('ask',label?'Does the ordered pair of labels match the worked example?':'What happens to the value?')
+ const options=label?{same:'Same labels','different label':'Different labels'}:{up:'Rises',down:'Falls',tie:'Stays equal',status:'Unavailable'}
+ for(const key of Object.keys(options)){
+  const b=add(el('choices'),'button',options[key]);b.setAttribute('aria-pressed','false');b.dataset.value=key
+  b.onclick=()=>{selection=key;el('choices').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'))}
+ }
+}
+function draw(){
+ item=all.find(x=>x.id===el('project').value)
+ if(!item)return
+ label=item.lesson_delta===''
+ text('heading',item.id+' · '+item.title);text('basis',item.evidence+' · '+item.matched+' matched '+(item.matched==='1'?'pair':'pairs'))
+ text('factor',item.factor+' · '+item.before+' → '+item.after);text('metric','Measure · '+item.unit+' ('+item.field+')')
+ present('example',item.lesson)
+ el('pick').replaceChildren()
+ item.more.forEach((x,i)=>el('pick').add(new Option('Rows '+x.first_row+' and '+x.second_row,i)))
+ text('totals',label?item.same+' match the worked transition. '+item.different_label+' differ.':item.same+' follow the lesson direction. '+item.opposite+' reverse it. '+item.ties+' are ties. '+item.statuses+' are unavailable.')
+ text('flag',Number(item.unpaired)?item.unpaired+' rows have no exact match. See the separate follow-up.':'')
+ el('source').href='../../'+item.table;el('lesson').href='../../labs/'+item.id+'/lesson.md'
+ begin()
+}
+function refresh(prefer){
+ const q=el('search').value.trim().toLowerCase(),f=el('filter').value
+ const options=all.filter(x=>[x.id,x.title,x.factor,x.field,x.unit].join(' ').toLowerCase().includes(q)&&(f==='all'||(f==='labels'?x.lesson_delta==='':f==='one'?x.matched==='1':Number(x[f])>0)))
+ const select=el('project');select.replaceChildren()
+ options.forEach(x=>select.add(new Option(x.id+' · '+x.title,x.id)))
+ if(options.some(x=>x.id===prefer))select.value=prefer
+ el('content').hidden=select.disabled=!options.length;el('next').disabled=options.length<2
+ text('count',options.length?options.length+' of 120 projects':'No projects match. Clear the search or reset.')
+ draw()
+}
+el('pick').onchange=begin;el('project').onchange=draw;el('reveal').onclick=feedback
+el('next').onclick=()=>{const s=el('project');s.selectedIndex=(s.selectedIndex+1)%s.length;draw()}
+el('search').oninput=()=>refresh(el('project').value);el('filter').onchange=()=>refresh(el('project').value)
+el('reset').onclick=()=>{el('search').value='';el('filter').value='all';refresh('PE-04')}
+el('print').onclick=()=>window.print()
+refresh(location.hash.slice(1)||'PE-04')
+</script></body></html>

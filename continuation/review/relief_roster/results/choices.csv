@@ -1,0 +1,4 @@
+rule,template,rn_start,pct_start_1,pct_start_2,rn_break,pct_break,pooled_exact,worst_exact,pooled_ratio,worst_ratio,terminal_min_sum
+aggregate,6-6-9-8-7,6,6,9,8,7,1295/1716,959/457,0.754662,2.098468,570
+group,5-6-9-8-7,5,6,9,8,7,109/143,847/457,0.762238,1.853392,630
+middle,5-3-7-8-5,5,3,7,8,5,523/572,847/457,0.914336,1.853392,970

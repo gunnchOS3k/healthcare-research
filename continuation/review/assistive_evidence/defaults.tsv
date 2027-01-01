@@ -1,0 +1,5 @@
+range	action	intended_prompts	idle_prompts	intended_floor	idle_ceiling	intended_action_min	intended_action_max	idle_action_min	idle_action_max	min_actions_equal_mix	crossing_intended_share
+full	approve	27	39	49	6	17	27	0	6	17	33/50
+full	cancel	27	39	49	6	0	10	33	39	33	33/50
+small	approve	27	40	45	7	19	27	0	7	19	33/52
+small	cancel	27	40	45	7	0	8	33	40	33	33/52

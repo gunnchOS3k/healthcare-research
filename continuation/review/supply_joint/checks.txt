@@ -1,0 +1,14 @@
+test_controls (test_joint.Joint.test_controls) ... ok
+test_counterexample (test_joint.Joint.test_counterexample) ... ok
+test_invalid (test_joint.Joint.test_invalid) ... ok
+test_miniature (test_joint.Joint.test_miniature) ... ok
+test_persistence_and_joint (test_joint.Joint.test_persistence_and_joint) ... ok
+test_regeneration (test_joint.Joint.test_regeneration) ... ok
+test_separate_stock_identity (test_joint.Joint.test_separate_stock_identity) ... ok
+test_summary_and_change (test_joint.Joint.test_summary_and_change) ... ok
+test_terminal_and_cap (test_joint.Joint.test_terminal_and_cap) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.240s
+
+OK

@@ -1,0 +1,4 @@
+Sun Dec 27 19:56:22 UTC 2026
+c5b0b3b15164bf0422d1ae2313af95ccd5aa059c6b8abefb1ed111a3ce56dec7  protocol.md
+26136c60824af6ae0b9be0bb84cec9599fcd93fc37d6ace87ed15d1a7556d156  HA-02/inputs/days.csv
+8aed1b30fdc0d3868d29056aca0ac970357393512de57d89d0a59a716e1913c8  HA-05/inputs/units.csv

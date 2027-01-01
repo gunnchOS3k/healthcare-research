@@ -1,0 +1,9 @@
+source,group,period,measure,value
+Rhodes,physicians,2021Q3,responded_pct,59.482759
+Rhodes,advanced_practitioners,2021Q3,responded_pct,58.041958
+BLS,health_care_and_social_assistance,2025-10,nonquit_thousands,247.000000
+BLS,health_care_and_social_assistance,2025-11p,nonquit_thousands,177.000000
+BLS,health_care_and_social_assistance,Nov_prelim_minus_Oct_2025,quits_thousands,4.000000
+BLS,health_care_and_social_assistance,Nov_prelim_minus_Oct_2025,layoffs_discharges_thousands,-52.000000
+BLS,health_care_and_social_assistance,Nov_prelim_minus_Oct_2025,other_thousands,-18.000000
+BLS,health_care_and_social_assistance,Nov_prelim_minus_Oct_2025,separations_thousands,-66.000000

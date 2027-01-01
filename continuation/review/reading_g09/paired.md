@@ -1,0 +1,5 @@
+# A sharper check after seeing the first results
+
+The three-input rectangle fails across the grid. When C ≤ K, it is sufficient for A to exceed B outside C and for K to exceed B outside C. A need not exceed K. Directly calculating the paired difference will retain shared tracts and avoid subtracting independently widened intervals.
+
+This addition is exploratory, designed after the main exercise and before calculating that difference. Keep the same 90% family screen for three two-sided statistics, now C, B outside C and A minus B outside C. Use the same columns, frame, costs, point grid and direction. For any given K, require upper C ≤ K, upper B outside C < K and lower difference > 0. If those suffice, the lower gain in this rectangle is the smaller of K minus upper B outside C and the lower difference. This family is separate from the initial screen. Do not choose whichever approach shows more gain and attach a confirmatory error rate to that decision. Do not extrapolate historical partner costs to actual additional staff.

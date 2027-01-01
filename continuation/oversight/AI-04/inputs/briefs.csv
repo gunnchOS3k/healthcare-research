@@ -1,0 +1,13 @@
+brief,period,area,scheduled,late,scope,recommendation
+D01,M01,East,120,81,pilot,review
+D02,M01,West,60,15,pilot,review
+D03,M02,East,105,10,,monitor
+D04,M02,West,89,14,partial,monitor
+D05,M03,East,90,9,complete,monitor
+D06,M03,West,80,16,complete,monitor
+D07,M04,East,150,31,,review
+D08,M04,West,95,9,pilot,monitor
+D09,M05,East,180,20,complete,monitor
+D10,M05,West,110,22,complete,review
+D11,M06,East,175,21,complete,review
+D12,M06,West,140,13,partial,monitor

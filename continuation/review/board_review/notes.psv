@@ -1,0 +1,121 @@
+id|priority|memo_anchor|resource_to_price|decision_check
+HA-01|R|Half-duration visits|staffed bay through closing versus relief desk|Pair the visit-duration mix with long waits at both stations. Reopen the choice if closing costs differ despite the same daily allowance.
+HF-01|R|20% initial|duplicate entry and removable overtime|Test purchase uptake by shift. If no paid hours disappear, keep manual work in the cash comparison.
+HW-01|C|50/50 unit mix|relief hours by unit and voluntary status|Show the exit reversal separately from respondent exhaustion. If the missing-response range crosses zero, defer a survey-based scheduling choice.
+HQ-05|R|three reclassifications|second review and rework by language route|Count eligible forms by route. Stop on a third invalid follow-up form even if filling the field took less time.
+DH-01|R|15 seconds|interruption cover per stream|Challenge the remaining margin with a second stream. Report late holds by connection quality before choosing a larger batch.
+PH-01|S|14,036|accessible trip and return support|Verify both ends of a round trip before crediting route coverage. Keep smaller counties in view even when Lake dominates counts.
+AI-01|C|940 arrival units|missed demand versus idle coverage|Set a miss penalty before comparing forecast errors. Recheck low-volume shortfalls under equal coverage.
+HW-02|R|24.39 minutes|role-qualified relief and paid closing time|Compare West deferral with overtime and closing failures. Reconsider the middle overlap if scarce coverage leaves a task without its required role.
+SC-01|C|97.58%|shared-delay holding and shortage burden|Drop split at 90 when joint delays break the fill floor. Count sites below the floor separately from pooled fill.
+HI-05|S|two plausible changes|independent timing and reconciliation effort|Both writers may preserve the same false value. Hold affected intervals without an independent reference and show loss by connection.
+CP-02|S|617 additional households|backup capacity and duplication checks|Before treating reach as participation, deduplicate partner coverage and compare the county floor under an outage.
+EX-01|C|15-minute reset|paid overrun and staffed space|Perturb reset length before choosing a worker over a bay. Display the longest waits alongside scheduled payroll.
+WR-01|S|94.90%|raw trace retention and reference replay|If brief peaks drive the question, withhold a coverage-only comparison. Test loss concentrated over short pulses.
+HI-03|S|B7, B12 and D5|source-unit review and correction time|Challenge identity reconciliation with swapped valid units. Show false holds by source as well as erroneous releases.
+PH-02|S|four original choices|staff travel and assisted verification|Use tract evidence for screening only. Count small areas removed and compare a rotating reserve before committing visit hours.
+OR-01|C|110.6|rebooking effort and paid overtime|Ask whether repeated cancellations count separately. Compare the 10 and 15 minute buffers above and below the stated weight.
+VC-01|C|3,894.40|working capital and settlement exposure|Compare lowest interim cash before final margin. Hold the higher-margin case if its deficit interrupts service.
+RA-02|R|108 hours|late support and withdrawn commitments|Do B and C still fit in month two? Name displaced proposals if the extra 24 hours cannot be staffed.
+HA-03|R|465 minutes|occupied beds beyond midnight|Price waiting on both sides of the reservation. Recheck which arrival group absorbs the additional overnight delay.
+HA-04|R|107/82|accessible transport versus paperwork relief|Measure costs per released minute with both delays on one clock. Revisit paperwork above the break-even ratio.
+FS-02|R|93.75|after-hours relief and transport|Keep early and late requests separate. Test whether later coverage averts an overnight wait despite slower initial readiness.
+HF-02|C|six-month delay|cancellable payroll blocks by shift|Recompute the sign after a late start and protect language-support time. Do released hours actually reduce pay?
+HI-02|S|flipped status|retained source and exception review|Pass subject and status through an independent record check. A successful parse cannot clear missing inactive encounters.
+CP-01|C|seven of ten|interpreting and travel per invitation|Compare rates with counts before selecting areas. Track whose voices disappear under the volume rule.
+HW-03|C|two averted|agency coverage and training backfill|Follow the final vacancy beyond year end. Test whether two avoided departures still cover the program under the less favorable pair.
+HQ-04|R|80 minutes|exception handling beyond routine checks|Do unresolved responsibility conflicts reach a reviewer on time? Preserve language information on both transfer legs.
+HS-02|R|281 day visits|standby refills and day capacity lost|Count unique added bookings after day displacement. Test access for workers who need to change shifts.
+DH-02|R|30-day document|maintenance and assistive access checks|Apply the age gate before cost ranking. Hold both candidates if current evidence or accessible task performance is missing.
+PH-03|S|all five reviewed pages|language-link review minutes|Distinguish missing page text from unavailable service. If a linked source answers the question, test navigation first.
+CP-04|S|loses Q4|additional attempts and shared queue|Separate referral ownership from completion. Recheck Q4 and language gaps before crediting the net gain.
+HA-02|R|routine P95|slower relief and overtime|Stress start 2 against start 3 under a burst and show routine delays above two hours as well as the priority tail.
+HA-05|C|5.71|timestamp audit before incentives|Check whether missing times overturn the standardized difference. Retain complex work in the denominators.
+OR-02|C|83.15 minutes|staff coverage and earlier release work|Start the clock at the original request. If spacing shifts waiting to distant senders, compare processing capacity again.
+OR-03|R|1.85|channel support and standby labor|Reprice the additional filled slots at each notice period. Keep unreachable bookings outside the assumed reminder gain.
+PE-02|C|207 individual|added preparation and earlier travel|Track total time for those whose delay grows. Reconsider duplicate removal alone when downstream queues rise.
+HI-04|C|2.75|corrections and assisted confirmation|Include failed checks in prefill work. Hold any unresolved identity or language discrepancy even if entry is faster.
+HQ-01|S|37 hospitals|suppression and uncertainty review|A stable median can hide changing eligibility. Compare the geography of retained facilities before considering ranks.
+HQ-02|R|paid standby|reserve cover and unresolved follow-up|Stress both units simultaneously and keep R10 open until another owner accepts the handoff.
+HQ-03|S|A lacks 12|accessible follow-up per resolved record|Show full-cohort limits beside observed percentages. Defer the ranking while a tie remains possible.
+PE-01|C|240 missing|additional accessible response routes|Recheck A West under missing-answer extremes. Do rewards switch when the unit replaces the respondent as the weighting basis?
+PE-04|S|455 to 500|cross-unit support and language coverage|A rescued deadline is separate from resolution. Preserve the first miss and inspect B cases newly late under slower transfers.
+HS-05|R|11 reviews|agenda slots and independent classification|Count small-unit events and the cost of extra review. If 11 slots cannot fit, show which episodes a narrower rule omits.
+HF-03|C|65,608|filing time near deadlines|Set the cash date first. Verify whether the age-based winner lowers day-90 receipts and delays low-dollar claims.
+HF-04|C|41.62|phone-only support under the annual cap|Price the incremental attendance from calls after checking feasibility. Keep unreachable groups visible under both responses.
+VC-02|C|March settlement|interim reserve and downside payment|Show the largest cash need before settlement. Verify who loses service if operating costs exceed the reserve.
+VC-03|R|39 individual checks|staff checks and applicant rework|Compare attachment repair with contact repair at both review intervals. Count repeated work separately for paper submissions.
+VC-04|C|122000|premium changes and exception handling|Trace the shift in maximum loss between parties before applying premiums. Ask whether high-cost cases face access barriers.
+VC-05|S|81 for three late|ongoing operation and supported outreach|A late threshold above the scenario limit is infeasible. Distinguish financial recovery from unmet demand or avoided care.
+HF-05|C|eight visits to six|district C setup and travel|Show the hours and dollars needed for a second slot per district. Ask who receives an unused reservation.
+HS-01|R|annual|ongoing upkeep and reopening cost|Check the receipt trigger for restarting evenings and count users left without late access while revenue is delayed.
+HS-04|S|six remain|canceled capacity and transport|Deduplicate zone-day-hours and compare delivered priority slots before crediting a third partner.
+RA-01|R|168 hours|gross paid availability and handoffs|Track deadline bunching at smaller offices. Decide whether faster setup justifies added paid cover when productive hours stay fixed.
+RA-03|R|7,020|skill-matched relief and preparation|Recheck unmet teaching and research separately under disruption. Identify which weekly blocks the larger guarantee displaces.
+RA-04|S|Combining versions|rights reconciliation for small teams|Require matching versions at the meeting date. Complete-looking records cannot supply actual permission.
+HS-03|R|ten incomplete|record verification versus repeat training|Reconcile B records before buying another course. Require coverage across shifts even if the average passes.
+HW-04|R|one night-capable|night relief and signoff time|Remove one night trainer. Name the affected shift and hold the rollout where backup is missing.
+DH-03|R|five connected days|additional recovery shifts|Distinguish a cleared queue from reports lost during the outage. Track access for low-connectivity sources.
+DH-04|C|manual volume|restoration versus support training|Compare the volume freed with the number of newly eligible sites. Preserve the assisted route during another outage.
+DH-05|R|two of six|independent checks and language support|Review P3 for late versus failed verification. Keep keyboard and language gaps open after ownership is filled.
+RA-05|S|day 55|renewal and independent access review|Reject later-dated evidence at the meeting. Check who can stop the mock process when accessibility evidence expires.
+HI-01|S|Two of four|matching and correcting missing attendance|A balanced total can conceal two conflicting rows. Hold if visits span slots without reliable linkage.
+AI-02|S|later reconciliation flag|early label checks versus delayed decision|Replace the readmission framing with a fictional repeat record. Hold early ranking under insufficient follow-up and show the check split by band.
+AI-03|C|85.5 units|idle coverage versus missed capacity|Compare forecast frequency with total shortfall. Recheck small areas under a different block before assigning coverage.
+AI-04|S|five faulty|scope review minutes by area|Numeric agreement leaves scope errors. Trace D01 back to source and geography before considering the recommendation.
+AI-05|C|28 minutes|specialist time and deferred reviews|Ask what the next 20 minutes resolve. Escalate residual high-priority errors even when total misses fall.
+HG-05|S|four fully traceable|history retrieval and offline reconciliation|If prior actions are missing, hold apparently complete items and count offline decisions left outside the audit.
+PH-04|C|six hours|inter-area transit and productive time lost|Recheck the West-to-East shift with unresolved cases included. Compare accessible hours after travel.
+PH-05|R|three scripts|reader route repair and retest|Repeat the full path with the extra hour for the reader route. Which barrier remains when ordinary scripts finish?
+PE-03|R|two Arabic gaps|qualified language review and assistance|Test the sequence after scheduling repair. Keep a route open for readers still forced to switch languages.
+PE-05|R|six hours|recovery programming and support|Do repaired controls recover after interruption? Withhold reuse until assisted reset and independent keyboard recovery are checked.
+CP-03|S|seven family updates|standby slots and communication time|Count family confirmation separately from partner acceptance. Verify responsibility when a duplicate backup is canceled.
+HE-05|R|100 kbps|retry bandwidth and printed or staffed fallback|Repeat with no connection. Which tasks still have a supported route when compact material cannot load?
+SP-01|C|47 priority|accessible return transport and host capacity|Recompare worst trip and nearby coverage after disruption. Name the communities left with the longest return.
+SP-02|S|two excess|higher staffing and temporary relocation|Hold the apparent surge solution if closure leaves excess occupants. Separate unavailable bed-days from individual unplaced requests.
+SP-03|S|three double responses|overlapping backup work and reconciliation|Require both tasks of T4 to have an owner. Count unresolved family updates separately from duplicate replies.
+SP-04|C|45 to 123|overtime for early support|Would the lower total still win with a limit on early misses? Compare affected days by support function.
+SP-05|R|F4|support for caregivers and return trips|After adding bus delay, count unique families with a return route. Test a separate option for F4.
+EX-04|S|five gates|independent version and access review|Do all files refer to v2? Hold the evidence screen where version-specific harms review or accessible alternatives are missing.
+WR-02|S|recovery to 32|sampling storage and repeat capture|Recheck effective frequency after loss. Show which rhythms become indistinguishable before claiming a recovered pattern.
+WR-03|S|30 complete fast|segmentation review and correction time|Move the scripted boundaries and count false omission flags by pace. Restrict the result to artificial recordings.
+WR-04|C|15 intended|repeat attempts and alternate control support|Track accidental and missed commands jointly. Reject a threshold that removes smaller gestures without another path.
+WR-05|C|36 B events|manual recount and added noise review|Challenge the short rule with added noise. Compare pause-related errors separately before ranking work patterns.
+HW-05|R|24 person-minutes|exchange time and closing backlog|Test whether relief cover can absorb six exchanges. Report pending tasks alongside the longest continuous assignment.
+EX-03|C|164 seconds|failed corrections and accessible alternatives|Separate saved minutes from cash. Test slower corrections and partial conversion before crediting the license.
+HG-01|R|eight functions|exception support and interpretation|Rehearse interruption during rescheduling. Keep the task on hold if a narrower view prevents language support.
+HG-02|S|140 bytes|local retention and authorized reprocessing|A small summary preserves coverage but may lose peaks. Reassess purpose before excluding low-coverage minutes.
+HG-04|S|none meet|independent evidence checks and rehearsal|At each age limit separate files on hand from verified scope. Which interrupted user route was never tested?
+HP-02|S|eight flagged|specialist prompts and second-reader time|Pair screens with identical count evidence. Require population and function context before classifying either claim.
+HP-03|S|phone outage|staffed reconsideration and retry time|Count delivered reasons by access preference. Track people left without a working challenge route during outage.
+HP-05|S|one unwanted use|status refresh and recipient acknowledgment|Trace job 7 across withdrawal and return. Separate unwanted uses from eligible work blocked by stale status.
+HC-01|C|1.5 complete|retransmission and reviewer effort|Ask which missing fields invalidate a report. Compare burst and scattered loss again at the lower completeness cutoff.
+HC-02|R|70 minutes|restart checks and competing shift duties|Inspect correction errors after a waiver and show the oldest remaining booking before choosing faster clearance.
+HC-03|S|two keys|manual review per ambiguous event|Restore the slot if removal merges identities. Show events pending at each site before crediting saved bytes.
+HC-04|C|−27|startup delay and rural link coverage|Recalculate the sign under surge and lag. Verify which remote requests still miss the deadline.
+HC-05|C|7.5 seconds|buffer expansion and raw retention|If trace review is essential, exclude summary-only operation. Measure discarded reports by source volume.
+HG-03|S|missing F|exception review and repeated contact|Leave D and F unresolved pending authority. Compare waits by unit before calling all tickets recovered.
+GH-01|S|case 5|misrouted calls and follow-up time|Resolve appointment authority separately from the payer. Keep the private route open after changing city scope.
+GH-02|C|net excess of 105|case versus pooled settlement|Show who absorbs the largest individual excess when the cap changes and whether costly cases risk exclusion.
+GH-03|S|Test-b|definition review and extraction effort|Hold a same-year comparison with different survey actions. Identify respondents absent from the matched measure.
+GH-04|S|196 km|repeat-trip expense and verification time|Test support just below both cutoffs. A distance flag cannot settle eligibility for people making repeated trips.
+HP-01|S|channel_checked|channel and promotion review time|Separate final-text review from the channel check. Hold r6 on a missing channel check even when the offer passes.
+HP-04|C|4,680 due|financing delayed receipts and access support|Retain zero-volume months. Compare higher fees with a collection delay and report who might be priced out.
+SC-02|S|1,080 extra|additional supplier and common-delay penalties|Treat this as generic stock. Reject the split above the allowance and identify sites that still face joint disruption.
+SC-03|C|downtime valued|backup provision and verified resale|Ask whether downtime costs differ by service area. Repeat the replacement choice at zero value under the capital ceiling.
+SC-04|C|double weight|document retrieval and delayed deliveries|Hold delivery weights fixed while changing the treatment of missing records. Report site exclusions behind the reversal.
+SC-05|S|17,570 grams|per-light-lot handling and disposal|Exclude unfunded mixes before ranking waste. Identify the fee that changes the choice and whose order fails during surge.
+FS-01|R|five metres|accessible detour and construction expense|Check longest routes under closures by mobility need. Revisit the distance winner if an accessible path disappears.
+FS-05|R|131.73|maintenance, temporary replacement and lost service|Show both signs within the simulation interval. Compare areas without backup before relying on a small mean advantage.
+EX-02|C|thirteen hours|battery capacity and offline assistance|Check help coverage hour by hour. If a minimum binds, compare both schedules under the power limit.
+EX-05|C|unused kits|receiving cover and delayed deliveries|When B capacity halves, test extra receivers before adding stock. Show which site carries the largest remaining queue.
+FS-03|C|minute 90|faster staffing and route support|Keep the late-delivery guardrail fixed. Test whether the lowest-discard cutoff still qualifies at one per minute.
+FS-04|C|17700 kWh|installation and service interruption by area|Recheck the winner after halving hours. Verify whether disruption removes access during occupied periods.
+CP-05|C|leaves East empty|district delivery fee and recipient verification|Repeat at twice the East fee. Compare unmet share with absolute gap and flag any neighborhood left unserved.
+OR-04|S|Reversing ties|base staffing and vehicle availability|Stress simultaneous dispatch order. Report the worst zone under both tie rules and avoid geographic deployment claims.
+OR-05|C|push local requests|vehicle operation and added B wait|Withhold an aggregate gain when the local burden breaches an agreed limit. Show travel times where total savings turn negative.
+GH-05|S|60/80|outcome reconciliation for off-shift personnel|Hold registration-based comparisons. For aligned cohorts, check whether unresolved outcomes could reverse the ordering.
+HE-01|C|desk amendment|facilitator time and paid release|Compare 18 minutes used against the 20 minute ceiling. Show which role still needs a drill after swapping the specialist blocks.
+HE-02|S|missing C|independent recount and correction time|Inspect IDs even when totals agree. Keep return visits separate from duplicate rows and hold mixed statuses for review.
+HE-03|R|delaying another export|night escalation and supervised export practice|Test export competence before crediting assumed coverage. Keep a second route available to the night shift.
+HE-04|S|four unsupported|independent scoring and accessible presentation|Challenge the style bonus on unfamiliar scripts. A rule that forces support by definition cannot verify staff performance.

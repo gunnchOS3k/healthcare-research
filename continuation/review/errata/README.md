@@ -1,0 +1,21 @@
+# Four correction links in the reading queue
+
+[Article and notice IDs](notices.csv) · [Method](method.md) · [Source locators and quantities](source_cells.json) · [Calculated checks](arithmetic.csv)
+
+Private review, 1 January 2027 UTC. Four articles in the [143-position priority list](../citation_paths/priority.csv) have an indexed correction relationship. A02, G11 and G14 were found through a lead's references. G18 came from the supplementary topic search. The G18 notice body was inspected. The other three bodies could not be verified. A discrepancy below does not identify what the correction changed.
+
+## What to withhold
+
+**A02 · emergency diversion.** The [original report](https://pmc.ncbi.nlm.nih.gov/articles/PMC7340359/) and [index](https://pubmed.ncbi.nlm.nih.gov/17391809/) identify the observation period and quantities. An [issue and page match](https://doi.org/10.1016/j.annemergmed.2007.09.019) is a possible notice. Its [Crossref record](A02.json) supplies no link to the original. Verify the body and episode definitions. The 2,349 observed diversion points and 116 missed checks could account for at most 417 hours under a single regular clock, even adding one interval per disjoint, wholly in-window episode. The stated mean over 37 episodes implies at least 431.05 hours if rounded to one decimal. Censoring, differently defined windows or multiple series could invalidate that comparison. Do not infer a corrected duration or an applicable forecast threshold.
+
+**G11 · packaging and waste.** The [article abstract](https://pubmed.ncbi.nlm.nih.gov/41713854/) and [correction record](https://pubmed.ncbi.nlm.nih.gov/42480560/) are linked. [DOI fields](G11.json) document the notice identity. In the accessed English and German results the percentage reductions for mass and volume agree by dimension. Which test results accompany each dimension differs between the two versions. Withhold both inferential assignments until the corrected tables and exact notice are checked. The model's packaging grams cannot be inferred from the reported volume change.
+
+**G14 · staff workload and cost.** The [published result](https://pubmed.ncbi.nlm.nih.gov/22854376/) and [available Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC3509207/) agree on the sum of 6,239 modeled events. The component upper costs sum to $69,075,204, which is $1,075,204 higher than the $68 million abstract figure. The [notice metadata](G14.json) links [this correction](https://doi.org/10.1016/j.ajic.2012.07.005) to the article. It does not establish which quantity changed. Retain the difference and withhold the ceiling. Neither figure is evidence of realized local savings.
+
+**G18 · geographic and row alignment.** The [actual CMAJ notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC13259577/) identifies the absent New Brunswick column and mislabeled rows in the repository section of [Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13155890/). [Notice metadata](G18.json) is separate. Among the seven jurisdictions in this table, the medication field has three affirmative, two negative and two dash entries. The affirmative share among explicit responses is 3/5. Omitting the New Brunswick affirmative while retaining the corrected labels gives 2/4. This sensitivity calculation cannot recover the earlier table, give national coverage or assess record exchange across sites.
+
+## How to verify
+
+Use `python3 -B -m unittest discover` from this directory. Tests compare the indexed links and paths, source arithmetic, Crossref fields and selected local exercises. `python3 -B verify_errata.py` writes the arithmetic file and should be used only for regeneration. The public DOI lookup is opt-in and does not replace existing records. Metadata lacks the full editorial record. Verify later updates, reuse terms and the precise version read before any substantive citation.
+
+**Practice.** With a colleague, identify which one of these four cases permits naming an actual correction. Recalculate the effect of dropping a column, then explain why a known arithmetic disagreement does not disclose the content of an unread notice. An adequate response identifies G18, distinguishes three of five from two of four, and leaves missing responses outside both denominators. No review is signed.

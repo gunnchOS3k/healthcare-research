@@ -1,0 +1,51 @@
+Fri Jan  1 12:42:00 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+../../inputs/handoff/control/papers_50.csv: OK
+../../catalog/inputs.csv: OK
+../../labs/PH-01/practice.zip: OK
+../../labs/PH-02/practice.zip: OK
+../../labs/CP-01/practice.zip: OK
+../../labs/CP-02/practice.zip: OK
+../../community/tracts.csv: OK
+../../community/vehicles.csv: OK
+../../community/results/PH-02.csv: OK
+../../community/results/CP-01.csv: OK
+../access/B28003.csv: OK
+../access/robust/tract_counts.csv: OK
+../access/robust/tables/decisions.csv: OK
+../access/robust/tables/primary_witness.csv: OK
+../access/robust/tables/frames.csv: OK
+../community_weights/results/comparison.csv: OK
+../benefit_overlap/tables/primary.csv: OK
+../transport_bound/tables/settings.csv: OK
+../travel_access/results/tracts.csv: OK
+../travel_access/results/practice.zip: OK
+../travel_access/results/travel.csv: OK
+../adoption/identification.csv: OK
+scope/assets.csv: OK
+scope/cases.csv: OK
+scope/followups.csv: OK
+scope/matches.csv: OK
+scope/reuse.csv: OK
+assets 15 current vs 15 archived same
+reuse 6 current vs 6 archived same
+matches 6 current vs 6 archived same
+cases 4 current vs 4 archived same
+followups 1 current vs 1 archived same
+Regional totals, county cases, aggregate four-cell checks, midpoint reversals
+(141932, 70, 5768, 4)
+test_all_profiles (test_tracts.Reuse.test_all_profiles) ... ok
+test_bounds (test_tracts.Reuse.test_bounds) ... ok
+test_identical_lists (test_tracts.Reuse.test_identical_lists) ... ok
+test_index (test_tracts.Reuse.test_index) ... ok
+test_keys (test_tracts.Reuse.test_keys) ... ok
+test_provenance (test_tracts.Reuse.test_provenance) ... ok
+test_rebuild (test_tracts.Reuse.test_rebuild) ... ok
+test_small_allocation (test_tracts.Reuse.test_small_allocation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.260s
+
+OK

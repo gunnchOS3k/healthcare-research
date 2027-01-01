@@ -1,0 +1,8 @@
+draft,project,number_of_prose_checks,export_fields_recomputed,field_tallies
+A04,HW-01,34,1925,difference_pp=374 exit_pct=6 exits=6 high_exit_pct=374 high_pct=6 high_tie_yes=76 low_exit_pct=374 low_pct=6 low_yes_pct=76 missing=6 negative=76 positive=76 respondent_yes_pct=6 respondents=6 response_pct=6 reversal=363 staff=6 yes=6 zero=76
+B02,HI-05,17,240,expected=48 matched=48 received=48 speed_dps=48 state=48
+B03,HI-03,32,2208,correct_hold=144 correct_release=144 false_alarm_pct=176 false_hold=144 false_release=144 fn=176 fp=176 released=144 sensitivity_pct=176 tn=176 tp=176 usable=144 usable_pct=144 windows=144
+B05,AI-01,29,15785,abs_error=1792 actual=1953 bias=161 days=161 forecast=1792 group=1792 mae=161 origin=1792 selected_lags=1792 shortfall=1953 shortfall_pct=161 under_days=161 under_pct=161 wape_pct=161 window=1792
+C01,WR-01,28,19152,defined=288 error_pct=3936 median_pct=288 observed=3936 p90_pct=288 pairs=984 peak=984 reference=3936 samples=984 step_rms=984 trials=288 vector_rms=984 worst_pct=288 x_rms=984
+F01,DH-01,35,40518,breach_pct=90 breaches=5400 finish_sec=228 held=5718 lag_sec=228 max_overrun_sec=90 mean_lag_sec=5490 overrun_sec=5400 packets=228 pattern=180 ready_sec=228 reviews=5490 setup_sec=180 shift=180 start_sec=228 threshold_pct=180 work_sec=5490 worst_hold_sec=5490
+QI01,HQ-05,21,924,audited_meets_both=20 audited_pct=20 baseline_min=24 change_min=134 complete=134 complete_pct=134 eligible=134 invalid_complete=20 mean_min=134 meets_both=170

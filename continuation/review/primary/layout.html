@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Healthcare research · Reading room</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#153842;font:16px/1.55 system-ui,sans-serif}header{background:#123b47;color:white}header a{color:#c4efe6}a{color:#075f62;text-underline-offset:3px}main,header div,footer{max-width:1260px;padding:24px 32px;margin:auto}header div,.links{display:flex;gap:16px;align-items:center;flex-wrap:wrap}header strong{font:25px Georgia,serif;margin-right:auto}main{display:grid;grid-template-columns:19rem minmax(0,1fr);align-items:start;gap:34px}label,small,.eyebrow{font-size:.8rem;letter-spacing:.04em;font-weight:630}input,select,button{width:100%;font:inherit;background:white;color:inherit;border:1px solid #b6cdca;border-radius:.35rem;padding:9px;text-align:left}select,input{margin-bottom:10px}button{padding:13px 15px;border:none;cursor:pointer;background:none;line-height:1.35}button[aria-pressed=true]{background:#185b5a;color:#fff}button:hover{box-shadow:inset 0 0 0 2px #91b7aa}button small{display:block;margin-bottom:4px}a:focus-visible,button:focus-visible{outline:3px solid #db9044;outline-offset:2px}#items{max-height:62vh;overflow:auto;padding:4px}#count{font-size:.87rem;padding:7px 0}aside{position:sticky;top:14px}article{overflow-wrap:anywhere}h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.18}h1{font-size:clamp(1.8rem,3.6vw,2.65rem);margin:10px 0}h2{font-size:1.45rem}h3{font-size:1.22rem;margin:9px 0}.eyebrow{color:#86502e;text-transform:uppercase}section{background:white;padding:23px;border-top:3px solid #327e78;border-radius:.35rem;margin:18px 0}section p{margin:.5rem 0}section p:last-child{margin-bottom:0}summary{cursor:pointer;color:#08635e}#question{font-size:1.1rem}#next{border-left:4px solid #bc762d;background:#faf1df;padding:15px 19px}#cite,footer{color:#45626b;font-size:.9rem}footer{border-top:1px solid #b6cdca}
+@media(max-width:800px){main{display:block}main,header div,footer{padding:17px}header strong{width:100%}aside{position:static}#items{max-height:138px}article{margin-top:18px}section{padding:16px}}@media print{aside,header,.links,footer{display:none}main{display:block;padding:0}body{background:white;font-size:11pt}section{padding:6px 0}h1{font-size:20pt}}
+#recent{background:#e2efeb;border-left:4px solid #14716b;margin:15px 0;padding:18px}#recent h3{margin:.5em 0}#recent[hidden]{display:none}select{min-width:0;max-width:100%}
+#locations{margin-top:1.1rem}#locations li{margin:1rem 0}#locations code{display:block;color:#1a4349;overflow-wrap:anywhere;white-space:normal}#locations summary{font-weight:bold;cursor:pointer}#locations ul{padding-left:1.25em}#locations a{overflow-wrap:anywhere}#locations input{margin-top:.4em;width:100%}
+</style>
+<header><div><strong>Research &nbsp; / &nbsp; Reading room</strong><small>PRIVATE · 01 JAN 2027</small><a href="../../labs/index.html">Study room</a><a href="current.csv" download>Evidence CSV</a><a href="data:application/octet-stream;base64,/*BIB*/" download="current.bib">BibTeX</a><a download="locations.csv" href="locations.csv">Source locations CSV</a><a href="README.md">Review methods</a><a href="../reading_library/README.md">Additional references</a></div></header>
+<main><aside><label for="find">Search candidates and studies</label><input type="search" id="find" placeholder="ID, topic, source or journal">
+<label for="depth">Initial review or follow-up</label><select id="depth"><option value="">All levels</option><option value="updates">Additional source checks</option><option>Article sections</option><option>Title or abstract</option><option>Record only</option></select>
+<div role="status" id="count"></div><div id="items"></div></aside>
+<article id="card"><div id="tag" class="eyebrow"></div><h1 id="title"></h1><p id="question"></p>
+<section><div class="eyebrow" id="depthtag"></div><h3 id="record"></h3><p id="cite"></p><p id="identifier"></p><p id="observation"></p><details id="map"><summary id="what"></summary><p id="sections"></p></details></section>
+<section id="recent" hidden><div class="eyebrow">Follow-up · 1 January 2027</div><h3 id="level"></h3><p id="decision"></p><p id="pending"></p>
+<div class="links"><a id="full">Open follow-up</a><a id="worksheet">Review worksheet</a><a id="further" hidden></a><a id="scenario" hidden></a><a href="../provenance_update/README.md">Trace AI use</a><a id="newread">Evidence notes</a><a id="design">Design</a><a id="newpolicy">Venue checks</a><a href="../../learning/rounds/output/pdf/Four-decisions.pdf">Four practice sheets</a><a id="round" href="../../career/evidence_rounds/index.html">Rehearse the decision</a></div></section>
+<details id="locations"><summary id="linktitle">Find source locations</summary>
+<p>Each entry opens a local note. Use the line number in a text editor to see how the source was used. Some links document exclusions or unavailable pages. Counts include repeated addresses, policy pages and searches.</p>
+<label for="refsearch">Find a label, journal or address in this case</label><input type="search" id="refsearch">
+<p id="matches" role="status"></p><ul id="where"></ul>
+</details>
+<h2>Original question for comparison</h2><p id="next"></p>
+<h2>Publication review remains open</h2><p id="route"></p><p id="gap"></p>
+<div class="links"><a id="lab"></a><a id="doc">Research file</a><a id="basis">Reading notes</a><a id="policy">Earlier policy check</a></div>
+</article></main><footer>This index records leads, including exclusions. Section locations do not establish that a paper was fully appraised. Check the current outlet rules and the specific claims with a human reviewer before any manuscript work. No submissions or releases are authorized.</footer>
+<script>
+const rows=/*CATALOG*/,by=id=>document.getElementById(id);
+function evidence(x){
+ const y=x.update,root='../reading_'+x.id.toLowerCase()+'/'
+ const extra={C01:['precision_bounds','Compare two rounding rules'],B05:['identifier_audit','Check the proceedings record'],G03:['identifier_audit','Check the online year'],B03:['line_context','Inspect the reconstructed counts'],F01:['line_context','Check the 180-second boundary'],A04:['line_context','Compare the denominators'],B02:['exchange_versions','Compare amendment clocks'],A02:['queue_implementation','Check the time of verification'],A05:['contract_threshold','Check the payroll cutoff'],D01:['tract_decision','Compare two definitions of need']}
+ by('worksheet').href='../packets/index.html#'+x.id
+ const cases={D03:['../directory_counts/README.md','Reconcile directory counts'],G15:['../chicago_denominator/README.md','Check the Chicago denominator'],B03:['../clock_counts/README.md','Test the rounded totals'],A02:['../stale_allocation/index.html','Change the display errors'],G20:['../joint_replay/README.md','Compare linked outcomes'],G13:['../../career/quarter_close/index.html','Check four accounts']}
+ const active=cases[x.id],scenario=by('scenario')
+ scenario.removeAttribute('href');scenario.hidden=!active;scenario.textContent=active?active[1]:''
+ if(active)scenario.href=active[0]
+ const next=extra[x.id],link=by('further')
+ link.removeAttribute('href');link.hidden=!next;link.textContent=next?next[1]:''
+ if(next)link.href='../'+next[0]+'/README.md'
+ by('locations').open=false
+ by('locations').hidden=!y
+ by('where').replaceChildren();by('refsearch').value=''
+ for(let id of ['newread','design','newpolicy'])by(id).removeAttribute('href')
+ if(!y)return
+ by('newread').href=root+y.sourceFile
+ by('design').href=root+'design.md'
+ by('newpolicy').href=root+y.policyFile
+ by('linktitle').textContent='Find source locations · '+y.notes.length+' mentions'
+ function select(){
+   const q=by('refsearch').value.trim().toLowerCase()
+   const ns=y.notes.filter(r=>[r.note,r.label,r.url].join(' ').toLowerCase().includes(q))
+   by('where').replaceChildren()
+   by('matches').textContent=ns.length?ns.length+' of '+y.notes.length+' mentions':'No match in this case. Clear the search to show all.'
+   for(let r of ns){
+     let li=document.createElement('li'),a=document.createElement('a'),cite=document.createElement('code')
+     a.textContent=r.label+' · '+r.note+' line '+r.line;a.href=root+r.note
+     cite.textContent=r.url
+     li.append(a,cite);by('where').append(li)
+   }
+ }
+ by('refsearch').oninput=select;select()
+}
+let chosen=location.hash.slice(1)||'D01';
+function present(x){
+  chosen=x.id;
+  evidence(x);
+  for(const id of ['title','question','record','observation'])by(id).textContent=x[id];
+  by('tag').textContent=x.id+'   /   '+x.pilot+'   ·   '+x.draft+'   ·   on hold';
+  by('cite').textContent=x.authors+'   ·   '+x.year;
+  by('identifier').textContent='PMID '+x.pmid+'   ·   DOI '+x.doi;
+  by('depthtag').textContent='Initial · '+x.depth+'   /   '+x.status;
+  by('next').textContent=x.action;
+  by('recent').hidden=!x.update;
+  by('full').removeAttribute('href')
+  if(x.update){
+   by('level').textContent=x.update.evidence;by('decision').textContent=x.update.lesson;
+   by('pending').textContent=x.update.next;by('full').href='../reading_'+x.id.toLowerCase()+'/README.md'
+   by('round').hidden=!['A02','D02','E05','G05'].includes(x.id)
+  }
+  by('route').textContent=x.site+'   ·   Alternative under review — '+x.other;
+  by('gap').textContent=x.gap;
+  by('lab').textContent='Open '+x.pilot;by('lab').href='../../labs/index.html#'+x.pilot;
+  by('doc').href='../dossiers/'+x.id+'.md';by('basis').href=x.source;by('policy').href='../'+x.policy;
+  by('map').open=false;by('map').hidden=!x.methods.length;
+  by('what').textContent='View indexed headings with paragraphs ('+x.methods.length+')';
+  by('sections').textContent=x.methods.join('  ·  ');
+  for(const b of by('items').children)b.setAttribute('aria-pressed',b.dataset.id===chosen);
+}
+function filter(){
+ const q=by('find').value.trim().toLowerCase(),level=by('depth').value;
+ const matches=rows.filter(r=>(!level||r.depth===level||(level==="updates"&&r.update))&&[r.id,r.pilot,r.title,r.record,r.authors,r.site,r.other,r.pmid,r.doi,r.update?.lesson,r.update?.next,...(r.update?.notes||[]).map(n=>n.label+' '+n.url)].join(' ').toLowerCase().includes(q));
+ by('items').replaceChildren();by('card').hidden=!matches.length;by('count').textContent=matches.length?matches.length+' of 50 candidates':'No match. Clear the search or change the level.';
+ for(const x of matches){
+   let b=document.createElement('button'),k=document.createElement('small');k.textContent=x.id+'  ·  '+x.pilot;
+   b.append(k,x.title);b.dataset.id=x.id;
+   b.onclick=()=>{present(x);location.hash=x.id};by('items').append(b)
+ }
+ if(matches.length)present(matches.find(x=>x.id===chosen)||matches[0])
+}
+by('find').oninput=by('depth').onchange=filter;
+window.onhashchange=()=>{let x=rows.find(e=>e.id===location.hash.slice(1));if(x&&x.id!==chosen){chosen=x.id;by('find').value=by('depth').value='';filter()}};
+filter()
+</script></html>

@@ -1,0 +1,5 @@
+round,period_through,known_through,posted,open,pending_add,pending_return,exposure,statement,headroom,arithmetic_max,quote,quote_balance,net_difference,absolute_difference,action
+1,71,71,70000,57000,1800,2700,127000,70000,1200,1200,2500,-1300,0,0,hold for funding or repricing
+2,81,81,86300,39600,0,0,125900,86300,4100,4100,2500,1600,0,2800,hold for controller review
+3,90,90,100600,24400,2100,0,125000,100600,2900,2900,2500,400,0,0,forward for separate decision
+4,90,96,117000,11800,0,0,128800,117000,1200,1200,2500,-1300,0,0,hold for funding or repricing

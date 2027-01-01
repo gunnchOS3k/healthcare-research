@@ -1,0 +1,6 @@
+candidate,document,unit,file,digest,historical_versions,previous_digest_matches,title_characters,abstract_tokens,tables,numbered_caption_starts,markdown_images,local_link_occurrences,unresolved_local_links,short_title,corresponding_cue,ai_cue
+A01,A01,standalone working draft,projects/EX-01/A01.md,b2852d87930de37ecd82624e91309520c181b11570244ab2f2c2126daf1cef58,1,2,70,172,2,2,0,7,0,0,0,1
+B03,B03,standalone working draft,projects/HI-03/B03.md,0c4ed86d054a80994400ee2458e383d92385dfd77aec42eb6cea564ecce08f1d,1,1,75,188,2,0,0,8,0,0,0,1
+C01,C01,standalone working draft,projects/WR-01/C01.md,31a9486b63edc8f5809bd414f7e62d8cafa120ab9198b2bdfe043cd64885c9a6,1,1,74,194,2,0,0,9,0,0,0,1
+D01,D01,standalone working draft,projects/PH-02/D01.md,1541f44b895d52f7c086d3df74a0892f68b76a2d346e59cf99f1550012858ea5,1,1,62,151,2,2,0,6,0,0,0,1
+G20,QI01,component only,projects/HQ-05/QI01.md,0873d6ae4ffaaefce9da616b16d4a62a92ad9fb19204f75b65548c8cc1b2a7f5,2,2,70,182,2,0,0,9,0,0,0,1

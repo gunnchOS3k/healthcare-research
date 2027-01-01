@@ -1,0 +1,9 @@
+# A05 • Worked audit key
+
+1. Manual contributes zero incremental value. The alternatives are subscription and purchase. An operating appropriation can constrain the gross invoice even when later benefits make the investment profitable.
+2. Subscription requires $5,000 initially, then $34,000 in year one and $30,000 annually afterward. Purchase requires $88,000 initially, then $12,000 and $8,000. Capital equality is sufficient for purchase under the stored inclusive rule. Either annual limit permits its operating charges.
+3. At 50% first-year uptake, 80% later and 55% conversion, the extension has no delay or downtime on these lines. In the stated order both files give manual $0, purchase $30,859.08, subscription $18,610.60 and purchase $30,859.08.
+4. The two isolated comparisons sum to $49,469.68. The combined gain is $30,859.08. The $18,610.60 difference is the smaller positive gain. Annual approval adds zero after capital approval. Capital approval adds $12,248.48 after annual approval.
+5. The recorded 10% purchase downtime lowers its value to $15,128.64. Subscription remains $18,610.60. The overlap is $15,128.64. Annual authority adds $3,481.96 after capital relief. Capital adds zero after annual relief.
+6. The first-period plan leaves £300,000 − £479,979 = −£179,979, while the aggregate plan leaves £6,736,000 − £4,254,367 = £2,481,633. The four early net outlays total £470,970 + £904,884 + £1,696,241 + £78,857 = £3,150,952. The capital and income statements measure different obligations.
+7. Two approvals can admit different contracts. Only one contract can deliver its modeled gain, so claim the second request's increment over the best already permitted choice. The identity needs revision if both contracts can deliver independent benefits simultaneously. Inspect a dated approval schedule and verify permitted uses against executed terms before interpreting an actual margin.

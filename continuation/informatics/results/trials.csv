@@ -1,0 +1,52 @@
+project,stream,trial,outcome,field,schema,parser,after_parser,after_field,expected
+HI-02,visits,clean,match,all mapped fields,pass,pass,match,all mapped fields,match
+HI-02,visits,reverse,match,all mapped fields,pass,pass,match,all mapped fields,match
+HI-02,visits,drop active,reject,active,pass,pass,reject,active,reject
+HI-02,visits,drop class,reject,class,reject,reject,unavailable,,reject
+HI-02,visits,broken subject,reject,subject,pass,pass,reject,subject,reject
+HI-02,visits,duplicate URL,reject,duplicate reference,pass,pass,reject,duplicate reference,reject
+HI-02,visits,wrong unit,reject,unit,pass,pass,reject,unit,reject
+HI-02,visits,bad elapsed time,reject,duration,pass,pass,reject,duration,reject
+HI-02,visits,missing offset,reject,timestamp,reject,pass,reject,timestamp,reject
+HI-02,visits,flipped active,mismatch,Patient/sim-b.active,pass,pass,mismatch,Patient/sim-b.active,mismatch
+HI-02,visits,reassigned patient,mismatch,Encounter/v1.patient,pass,pass,mismatch,Encounter/v1.patient,mismatch
+HI-05,A,clean,match,all mapped fields,pass,pass,match,all mapped fields,match
+HI-05,A,reverse entries,match,all mapped fields,pass,pass,match,all mapped fields,match
+HI-05,A,reverse components,match,all mapped fields,pass,pass,match,all mapped fields,match
+HI-05,A,drop missing minute,reject,inventory,pass,pass,reject,inventory,reject
+HI-05,A,duplicate entry,reject,duplicate reference,pass,pass,reject,duplicate reference,reject
+HI-05,A,zero to absent,reject,measured without quantity,pass,pass,reject,measured without quantity,reject
+HI-05,A,absent to zero,reject,missing with value,pass,pass,reject,missing with value,reject
+HI-05,A,both value and reason,reject,missing with value,pass,pass,reject,missing with value,reject
+HI-05,A,wrong UCUM code,reject,units,pass,pass,reject,units,reject
+HI-05,A,wrong UCUM system,reject,units,pass,pass,reject,units,reject
+HI-05,A,missing offset,reject,timestamp,reject,pass,reject,timestamp,reject
+HI-05,A,inclusive end too late,reject,window,pass,pass,reject,window,reject
+HI-05,A,wrong device,reject,device or measurement,pass,pass,reject,device or measurement,reject
+HI-05,A,orphan target,reject,target count,pass,pass,reject,target count,reject
+HI-05,A,wrong agent,reject,agent,pass,pass,reject,agent,reject
+HI-05,A,late provenance,reject,recorded,pass,pass,reject,recorded,reject
+HI-05,A,duplicate component,reject,components,pass,pass,reject,components,reject
+HI-05,A,overcount,reject,counts,pass,pass,reject,counts,reject
+HI-05,A,plausible speed edit,mismatch,2.speed,pass,pass,mismatch,2.speed,mismatch
+HI-05,A,plausible count edit,mismatch,2.received,pass,pass,mismatch,2.received,mismatch
+HI-05,B,clean,match,all mapped fields,pass,pass,match,all mapped fields,match
+HI-05,B,reverse entries,match,all mapped fields,pass,pass,match,all mapped fields,match
+HI-05,B,reverse components,match,all mapped fields,pass,pass,match,all mapped fields,match
+HI-05,B,drop missing minute,reject,inventory,pass,pass,reject,inventory,reject
+HI-05,B,duplicate entry,reject,duplicate reference,pass,pass,reject,duplicate reference,reject
+HI-05,B,zero to absent,reject,measured without quantity,pass,pass,reject,measured without quantity,reject
+HI-05,B,absent to zero,reject,missing with value,pass,pass,reject,missing with value,reject
+HI-05,B,both value and reason,reject,missing with value,pass,pass,reject,missing with value,reject
+HI-05,B,wrong UCUM code,reject,units,pass,pass,reject,units,reject
+HI-05,B,wrong UCUM system,reject,units,pass,pass,reject,units,reject
+HI-05,B,missing offset,reject,timestamp,reject,pass,reject,timestamp,reject
+HI-05,B,inclusive end too late,reject,window,pass,pass,reject,window,reject
+HI-05,B,wrong device,reject,device or measurement,pass,pass,reject,device or measurement,reject
+HI-05,B,orphan target,reject,target count,pass,pass,reject,target count,reject
+HI-05,B,wrong agent,reject,agent,pass,pass,reject,agent,reject
+HI-05,B,late provenance,reject,recorded,pass,pass,reject,recorded,reject
+HI-05,B,duplicate component,reject,components,pass,pass,reject,components,reject
+HI-05,B,overcount,reject,counts,pass,pass,reject,counts,reject
+HI-05,B,plausible speed edit,mismatch,2.speed,pass,pass,mismatch,2.speed,mismatch
+HI-05,B,plausible count edit,mismatch,2.received,pass,pass,mismatch,2.received,mismatch

@@ -1,0 +1,9 @@
+id,action,recorded,shown,channels,usable
+a,hold,full,full,web,web
+b,move,time,time,web,phone
+c,move,time,full,phone,phone
+d,hold,full,,phone,web phone
+e,move,time,time,,web
+f,hold,,automated,web,phone
+g,hold,full,full,web phone,web phone
+h,move,,time,,phone

@@ -1,0 +1,11 @@
+Sun Dec 27 20:21:46 UTC 2026
+321868f051dd325ccf5ccff2967c54708a3b2e624dddbaff82dfcfa88b27c34a  design.md
+6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215  ../../../projects/PH-01/tracts.csv
+6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215  ../../../projects/CP-02/tracts.csv
+4ec9a90526744afb07efa08e495203ae8575613dfebb1c59e8875c07b97a08e2  ../../../projects/PH-02/tracts.csv
+71719fbadfa708dee55b886ea74bb80f8dc18e453d25d6b820c0f6e59793a6b6  ../../../projects/PH-01/households.csv
+83f7e364cedbf2d7572bae3d6b7596c833ed1ad688b6a896189cf2decac8f915  ../../../projects/PH-01/results/scenarios.csv
+f6cbccc1f9734e19a3e96c91c68b88491350039b884434ea4d0f88a21b4ea9b2  ../../../projects/CP-02/partners.csv
+9c994ce88debcdb05c0841d36206624c2b0937b145ece24f3eaf8b7a5884d9e1  ../../../projects/CP-02/results/plans.csv
+c856d173f59a40746e8fe7c7ab108dfe00d8ad032a69bd9902b35d042900ed86  ../../../projects/CP-02/results/decisions.csv
+6897df37edaca69777eaa081c295b5f63f63bdae36e957d06be5fa80bbdfc0f1  ../../community/replicates.csv

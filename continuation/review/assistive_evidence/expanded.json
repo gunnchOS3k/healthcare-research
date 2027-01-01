@@ -1,0 +1,772 @@
+{
+ "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28TITLE_ABS%3Agesture+OR+TITLE_ABS%3Aswitch%29+AND+%28TITLE_ABS%3A%22assistive+technology%22+OR+TITLE_ABS%3A%22human+computer+interaction%22%29+AND+%28TITLE_ABS%3Adisability+OR+TITLE_ABS%3Aimpairment%29&resultType=core&format=json&pageSize=100",
+ "request": {
+  "queryString": "SRC:MED AND (TITLE_ABS:gesture OR TITLE_ABS:switch) AND (TITLE_ABS:\"assistive technology\" OR TITLE_ABS:\"human computer interaction\") AND (TITLE_ABS:disability OR TITLE_ABS:impairment)",
+  "resultType": "core",
+  "cursorMark": "*",
+  "pageSize": 100,
+  "sort": "",
+  "synonym": false
+ },
+ "api_version": "6.9",
+ "http_status": 200,
+ "projection_utc": "2027-01-01 19:09:21 UTC",
+ "hits": 43,
+ "records": [
+  {
+   "pmid": "41075300",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2573221",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Dual-channel conduction modulated by digital literacy: examining technology shock awareness and informal digital learning through an AI-enabled human-computer interaction lens.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41086139",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2572532",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Willingness to communicate with AI chatbots in English: the role of personality and trust among Chinese college students.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41086133",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2568164",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Hierarchical attention mechanism in deep learning improving music therapy rehabilitation through context aware emotion mapping.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41082312",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2570889",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: The impact of social media on adolescent conformity: mechanisms, individual moderators, and implications for AI-Empowered assistive technologies.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41082315",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2570890",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: AI-Enhanced assistive interventions for adolescent cyberbullying: a gender-sensitive moderated mediation approach.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41066160",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2564371",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Prevention and health care intervention of common injuries in long-distance running for college teachers.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41065503",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2568945",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Evaluating the role of social support systems in enhancing the well-being of elderly individuals with disabilities.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41055050",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2569801",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: MRI feature engineering and SVM framework for schizophrenia recognition.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41051358",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2568940",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Disability-oriented data protection in AI-enabled assistive technologies: bridging gaps in China's legal framework.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41025637",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2565405",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Good intentions may be wrong: evidence from anonymous donation behaviour on Chinese charitable crowdfunding platform.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41020342",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2561926",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Personalised sports rehabilitation analysis using a fitness enhanced model based on big data and deep learning.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41014033",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2566379",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Between intimacy and surveillance: elderly users' adaptation and privacy negotiation in human-robot interaction.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "41004350",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2564370",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: From cognitive alignment to technological adaptation: understanding rural digital governance through AI-augmented human-data collaboration.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40985364",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2561927",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Artificial intelligence as an assistive technology in language education: investigating TPACK, self-efficacy, and organisational support.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40970872",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2561248",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: AI-Empowered assistive technology for optimizing specimen submission in obstetrics and gynecology: integrating DeepSeek with the ADDIE model.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40990717",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2562454",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Enhancing communication for people with hearing disabilities through robust sign language recognition using deep learning and the internet of things.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40974607",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2561247",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: The relationship between job competence, demographic characteristics and professional misconduct among medical staff in the AI era.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40970943",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2559187",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Intelligent sports rehabilitation: integrating deep learning and real-time monitoring to achieve personalized rehabilitation.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40961412",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2554956",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Unveiling the mechanisms influencing service efficiency in Chinese hospital portal sites: evidence from DEA and fsQCA analysis.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40952061",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2560673",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Evaluating AI tutor feedback in medical education: a case study of computer basics and applications course for undergraduates.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40929302",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2556025",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Choral harmony: the role of collective singing in ritual, cultural identity and cognitive-affective synchronisation in the age of AI.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40911624",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2551708",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Multimodal deep learning methods for speech and language rehabilitation: a cross-sectional observational study.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40913779",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2555541",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Artificial intelligence-enabled integration of \"Fu\" culture into the moral education system for special education across K-12 and higher education: a soft computing approach.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40625119",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2527226",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Gesture recognition and response system for special education using computer vision and human-computer interaction technology.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40888915",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2554331",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: An AI-integrated spatial auxiliary decision-support model for historic and cultural blocks based on the spatial triad.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40838771",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2549898",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Virtual classrooms, real resilience: how AI tutors enhance cognitive rehabilitation in pediatric cancer survivors.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40824000",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2546026",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Impacts of virtual reality-aided physical training on the balance ability and energy expenditure of children with moderate intellectual disability.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40831395",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2548858",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Configuration analysis of mobile phone addiction among college students: findings from fsQCA method.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40747838",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2540494",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Utilizing artificial intelligence to enhance social connections - the alleviating effect of emotionally intelligent chatbots on loneliness.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "40677120",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2536173",
+   "year": "2026",
+   "title": "RETRACTED ARTICLE: Optimizing the spatial allocation of pension resources in downtown Shanghai: a dynamically updated genetic algorithm approach.",
+   "types": [
+    "Retracted Publication",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "41640236",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "42288698",
+   "source": "MED",
+   "doi": "10.1038/s41598-026-57945-w",
+   "year": "2026",
+   "title": "Visual deep learning approaches for alphabetic sign language interpretation.",
+   "types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "41571746",
+   "source": "MED",
+   "doi": "10.1038/s41598-025-31692-w",
+   "year": "2026",
+   "title": "Smart comprehend gesture based emotions recognition system for people with hearing disability utilizing spatio temporal graph convolutional network techniques.",
+   "types": [
+    "research-article",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "41915902",
+   "source": "MED",
+   "doi": "10.2196/75626",
+   "year": "2026",
+   "title": "Appropriateness and Impact of a Vocal Cord Vibration Switch for Children with Complex Communication Needs: Case Series.",
+   "types": [
+    "research-article",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "40833802",
+   "source": "MED",
+   "doi": "10.1080/17483107.2025.2539439",
+   "year": "2025",
+   "title": "Empowering inclusive education: a multi-modal android application for accessible transliteration of Indian languages into Braille script.",
+   "types": [
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "36679717",
+   "source": "MED",
+   "doi": "10.3390/s23020920",
+   "year": "2023",
+   "title": "RF-Alphabet: Cross Domain Alphabet Recognition System Based on RFID Differential Threshold Similarity Calculation Model.",
+   "types": [
+    "research-article",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "34866955",
+   "source": "MED",
+   "doi": "10.2147/opto.s336361",
+   "year": "2021",
+   "title": "Smartphones-Based Assistive Technology: Accessibility Features and Apps for People with Visual Impairment, and its Usage, Challenges, and Usability Testing.",
+   "types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "34916864",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  {
+   "pmid": "32698482",
+   "source": "MED",
+   "doi": "10.3390/s20144025",
+   "year": "2020",
+   "title": "Wi-SL: Contactless Fine-Grained Gesture Recognition Uses Channel State Information.",
+   "types": [
+    "research-article",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "33198083",
+   "source": "MED",
+   "doi": "10.3390/s20226451",
+   "year": "2020",
+   "title": "An sEMG-Controlled 3D Game for Rehabilitation Therapies: Real-Time Time Hand Gesture Recognition Using Deep Learning Techniques.",
+   "types": [
+    "Letter"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "35237390",
+   "source": "MED",
+   "doi": "10.1155/2022/3978627",
+   "year": "2022",
+   "title": "CNN-LSTM Hybrid Real-Time IoT-Based Cognitive Approaches for ISLR with WebRTC: Auditory Impaired Assistive Technology.",
+   "types": [
+    "Retracted Publication",
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": [
+    {
+     "source": "MED",
+     "id": "38125707",
+     "type": "Retraction in"
+    }
+   ]
+  },
+  {
+   "pmid": "35776428",
+   "source": "MED",
+   "doi": "10.1080/17483107.2022.2092223",
+   "year": "2024",
+   "title": "An exploration of smartphone use by, and support for people with vision impairment: a scoping review.",
+   "types": [
+    "Scoping Review",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "24796438",
+   "source": "MED",
+   "doi": "10.3233/nre-141075",
+   "year": "2014",
+   "title": "Post-coma persons with multiple disabilities use assistive technology for their leisure engagement and communication.",
+   "types": [
+    "Evaluation Study",
+    "Journal Article",
+    "Case Reports"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "32100583",
+   "source": "MED",
+   "doi": "10.1080/17483107.2020.1729874",
+   "year": "2021",
+   "title": "Effect of feedback and target size on eye gaze accuracy in an off-screen task.",
+   "types": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": []
+  },
+  {
+   "pmid": "30646915",
+   "source": "MED",
+   "doi": "10.1186/s12984-018-0477-5",
+   "year": "2019",
+   "title": "User activity recognition system to improve the performance of environmental control interfaces: a pilot study with patients.",
+   "types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "has_abstract": true,
+   "links": []
+  }
+ ]
+}

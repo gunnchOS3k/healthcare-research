@@ -1,0 +1,17 @@
+setting,held,applied,duplicates,stale_applied
+East tickets 4 reverse 0 missingB 0,1,2,1,0
+East tickets 4 reverse 0 missingB 1,2,1,1,0
+East tickets 4 reverse 1 missingB 0,1,2,1,0
+East tickets 4 reverse 1 missingB 1,2,1,1,0
+West tickets 4 reverse 0 missingB 0,0,3,1,0
+West tickets 4 reverse 0 missingB 1,1,2,1,0
+West tickets 4 reverse 1 missingB 0,0,3,1,0
+West tickets 4 reverse 1 missingB 1,1,2,1,0
+East tickets 8 reverse 0 missingB 0,4,2,1,0
+East tickets 8 reverse 0 missingB 1,5,1,1,0
+East tickets 8 reverse 1 missingB 0,4,2,1,0
+East tickets 8 reverse 1 missingB 1,5,1,1,0
+West tickets 8 reverse 0 missingB 0,2,4,1,0
+West tickets 8 reverse 0 missingB 1,3,3,1,0
+West tickets 8 reverse 1 missingB 0,2,4,1,0
+West tickets 8 reverse 1 missingB 1,3,3,1,0

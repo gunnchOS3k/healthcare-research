@@ -1,0 +1,16 @@
+Mean observed 9.67, zero-filled 8.87
+48 minute rows, 76 original variants, 38 matched motion variants across two streams
+HI-02 {'match': 2, 'reject': 7, 'mismatch': 2} schema/parser holds 2 1
+HI-05 {'match': 6, 'reject': 30, 'mismatch': 4} schema/parser holds 2 0
+Abstract words by whitespace including labels 194
+writer,comparator,reader_A,reader_B,node,after_external,guard
+A,point,14.2,14.2,14.2,14.2,pass
+A,<,reject,reject,14.2,14.2,hold
+A,<=,reject,reject,14.2,14.2,hold
+A,>,reject,reject,14.2,14.2,hold
+A,>=,reject,reject,14.2,14.2,hold
+B,point,14.2,14.2,14.2,14.2,pass
+B,<,reject,reject,14.2,14.2,hold
+B,<=,reject,reject,14.2,14.2,hold
+B,>,reject,reject,14.2,14.2,hold
+B,>=,reject,reject,14.2,14.2,hold

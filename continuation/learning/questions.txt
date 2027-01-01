@@ -1,0 +1,120 @@
+HA-01 diff_min | Price both shifts including relief. Which late arrivals still wait an hour under the option that saves the most minutes?
+HF-01 purchase_usd | Who can approve the year-zero outlay if the unit already meets its staffing budget? Check whether any saved time actually leaves payroll.
+HW-01 exhaustion_gap_pp | Which unit loses coverage if a pooled difference drives overtime limits? Cost the relief shift and report survey nonresponse by unit.
+HQ-05 verified_pct | Price the second reader. Would the gain survive verification among the busiest shifts where recording time is scarce?
+DH-01 late_actual | Budget reviewer minutes per hour. Does batching leave the longest-held records waiting past the stated limit?
+PH-01 compatible_departures | Price a last-mile ride. Could someone unable to walk from the stop actually reach the desk and return the same day?
+AI-01 shortfall_pct | Allocate the same float pool under each forecast. Which small service runs short even when overall error falls?
+HW-02 deferred_task_hours | Include paid coverage for breaks. Which shift inherits unfinished tasks after the overtime limit binds?
+SC-01 difference_days | How much backup stock fits under the cash ceiling? Check which unit loses supply if both vendors fail together.
+HI-05 outcome | Price the human verification queue. Can the receiving team distinguish missing from measured zero after a value is edited?
+CP-02 worst_retained | Compare each expansion with the cheapest overlapping route. Which county loses the most reachable households if the trip is slower?
+EX-01 gap_min | Charge the shared worker once. Would a second bay still help visitors arriving near close if the reset queue grew?
+WR-01 vector_rms_dps | Compare storage per trace at the same duration. Which movement loses detail when a long gap covers its peak?
+HI-03 missed | At the same review budget, how many valid windows are withheld? Include users whose devices have frequent gaps.
+PH-02 retained | With the same ten outreach slots, which smaller areas drop off when the benchmark moves? Price the next address verification.
+OR-01 unresolved | Include next-day slots displaced by a deferral. Which lists bear the longest delays under the same staffing limit?
+VC-01 linked_low_usd | Price bridge funding at the lowest cash month. Which small practice could absorb the same lag without delaying payroll?
+RA-02 award_usd | Count coordinator hours in the busiest month. Does the calendar systematically exclude smaller teams with later file readiness?
+HA-03 pool_board | Charge the unused reserved bed for the hours it sits empty. Which arrival group pays for protection at night?
+HA-04 saved_min | Count the dispatcher only during extra coverage. Which late departures still wait after paperwork improves?
+FS-02 avg_min | Price paid walking time. Does the farthest room benefit from a shorter average clean?
+HF-02 npv_usd | Include license fees during rollout. Would slower adoption by a small unit delay repayment past the contract?
+HI-02 outcome | Budget one manual correction per exception. Can a record without a stable reference reach the wrong destination?
+CP-01 retained | Price outreach per catchment before changing weights. Which lower-population areas disappear under household weighting?
+HW-03 total_usd | Include training that falls into the next year. Which team keeps covering a vacancy after the accounting period ends?
+HQ-04 false_clears | Count the reviewer time needed for held chains. Which sender is most exposed when identity evidence is incomplete?
+HS-02 attended | Charge callback time and unused rooms. Which people cannot accept a released appointment on short notice?
+DH-02 qualified | Compare lifecycle support as well as purchase price. Would a cheaper offer leave an accessibility requirement unresolved?
+PH-03 missing_hours | Time a manual directory check. Which service can a reader with limited English verify without calling?
+CP-04 on_time | Price each extra contact. Which unresolved referral lacks a named person responsible for the next attempt?
+HA-02 p_p95_h | Count additional on-call hours. Which priority class experiences the longest tail if processing time varies?
+HA-05 A_minus_B_pp | Price follow-up on missing observations. Could unequal completeness alone change which service appears to perform better?
+OR-02 p95_min | Budget staff at receiving and processing separately. Who waits longest after work moves to the next queue?
+OR-03 empty | Include staff effort for failed contacts. Does a release rule disadvantage people who cannot answer at work?
+PE-02 elapsed_min | Charge repeated registration time to the desk that initiates it. Which journey repeats a step despite shorter waits?
+HI-04 outcome | Compare the work of a correction with the cost of repeat contact. Can a person unable to verify verbally still complete the task?
+HQ-01 included | Fund review of excluded small denominators. Which facilities disappear as the count threshold rises?
+HQ-02 unassigned | Cost backup review during staff absence. Who owns cases arriving immediately before a shift change?
+HQ-03 gap_pp | Compare outreach costs with the width of the missing-outcome bounds. Which group could change the decision if contacted?
+PE-01 gap_pp | Include non-digital follow-up. Would returns from the least represented group overturn the service comparison?
+PE-04 late_cases | Budget the second reviewer. Which complaint becomes late when another is escalated early?
+HS-05 missed | Price false alarms in minutes. Which low-volume unit is least likely to trigger the control?
+HF-03 paid_age60 | Estimate working capital for appeals. Which unpaid claims will disappear from view if review stops on day 60?
+HF-04 text_gain | Count attempted calls and failed messages. Who is absent from both reminders when contact information is stale?
+VC-02 net_usd | Separate the administrator fee from shared savings. Would a low-volume partner still benefit under the cap?
+VC-03 elapsed_case_days | Charge the second review round. Which office waits longer when intake improves but downstream staffing stays fixed?
+VC-04 provider_p90_usd | Include reserve needs for a large loss. Which smaller contracting party bears the tail risk?
+VC-05 net_at_cap_usd | Check the annual staffing ceiling. Is the target achievable if one service cannot supply its share?
+HF-05 visits | Reconcile setup time with protected teaching. Which district loses the next appointment when a minimum is imposed?
+HS-01 end_kusd | Price delayed opening alongside capital payments. Which community waits through an unfunded phase?
+HS-04 priority_hours | Price travel and setup at each site. Does the most productive schedule leave one area without a session?
+RA-01 on_time | Include document correction time. Which applications lose review when a missing item is discovered near the deadline?
+RA-03 service_gap_h | Count paid time once. Which team gives up coverage when the teaching allocation is protected?
+RA-04 missing_items | Fund review of each unverified route. Whose file cannot advance because the responsible office is unclear?
+HS-03 teams_ready | Estimate facilitator hours per team. Which site is delayed when a readiness score hides a mandatory gap?
+HW-04 unfilled_slots | Include relief shifts in the training budget. Which shift loses coverage during a simultaneous rollout?
+DH-03 pending | Cost the recovery crew per day. Which old cases remain behind recently received work?
+DH-04 support_holds | Budget onsite support separately from connectivity. Can a remote office continue if help is unavailable?
+DH-05 traceable | Time an independent check of each test. Who must review a change when the record has no responsible person?
+RA-05 open_gates | Price source verification before any reuse. Which decision lacks a current rights or access record?
+HI-01 outcome | Count manual mapping work. Which local site loses meaning even if the destination field is present?
+AI-02 brier | Cost a review at each threshold. Whose risk estimates are least reliable when outcomes are missing?
+AI-03 frequency | Compare staffing for a frequent small miss and a rare large one. How many open days support each rate?
+AI-04 missed | Include the second reading of a brief. Which small-unit decision changes if a population qualifier is omitted?
+AI-05 high_missed | Pay for the review time. Who bears the missed high-impact case if the review queue is capped?
+HG-05 passes_with_gap | Estimate time to reproduce each release. Which downstream team inherits an undocumented dependency?
+PH-04 west_h | Price the hours moved between service areas. Which neighborhood loses its only convenient time?
+PH-05 barriers | Fund an assisted route. Does the first barrier disappear for someone relying on a keyboard?
+PE-03 assisted_steps | Compare support minutes with independent completion. Who needs help after an appointment change?
+PE-05 static_defects | Cost a manual recheck after the page changes. Can a person keep the original selection after an error?
+CP-03 missed_acceptance | Include backup coordination time. Which partner lacks confirmation when the primary contact is absent?
+HE-05 blocked | Estimate data use and waiting time per task. Can a person on a slower connection finish the essential steps?
+SP-01 worst_priority_min | Price the extra route. Who travels farther when the worst priority journey improves?
+SP-02 blocked_bed_days | Include each blocked day in the capacity budget. Which waiting requests are displaced by longer stays?
+SP-03 deadline_gaps | Fund backup response time. Who closes an unresolved task when two teams answer?
+SP-04 gap_days | Budget late coverage. Can fewer total misses leave more days with at least one family waiting?
+SP-05 unplaced | Include accessible transport slots. Which request loses placement under the first-available rule?
+EX-04 incompatible_passes | Price a second compatibility check. Which setting appears ready only because a missing requirement was ignored?
+WR-02 alias_count | Include the cost of a faster clock. Which motion becomes indistinguishable at the slower sampling rate?
+WR-03 correct_pct | Cost an independent reference trace. Does a slower performance look like a missed repetition?
+WR-04 unintended | Price confirmation time per command. Which unintended activations remain during idle periods?
+WR-05 abs_error | Include manual observer time. Does the job with more pauses appear to have less exposure solely because of counting error?
+HW-05 max_run_min | Include handoff minutes in paid time. Which employee retains the longest uninterrupted repetitive block?
+EX-03 saved_min | Price proofreading and fallback work. Who corrects the errors when automatic entry fails?
+HG-01 excess_exposures | Estimate manual review cost for role changes. Which required task stops working when extra fields are removed?
+HG-02 fields_shared | Compare bytes and correct answers. Whose question can no longer be answered from the smaller payload?
+HG-04 unsupported_passes | Price the review of incomplete offers. Which smaller vendor lacks documentation despite a high score?
+HP-02 incomplete | Budget time to resolve each gap. Which person receives no usable response when required information is missing?
+HP-03 deficient | Fund an alternative contact route. Which person cannot use a telephone-only response?
+HP-05 wrong_send | Include manual confirmation effort. Which recipient loses a valid message when routing and purpose are checked together?
+HC-01 usable_reports | Price retransmission. Which short report becomes useless even though most packets arrived?
+HC-02 blocks_to_zero | Include recovery staffing per block. Which office is still behind an hour after service resumes?
+HC-03 reconciled | Budget a reviewer for conflicting versions. Which update must stay unresolved after reconnection?
+HC-04 net_usd | Include the backup subscription in quiet periods. Which remote sites still miss the deadline if both links fail?
+HC-05 lost | Price extra storage. Which report is discarded first and who must request a repeat?
+HG-03 held | Include time for paper reconciliation. Who adjudicates a stale entry when its digital copy has changed?
+GH-01 unresolved | Estimate the work of a misdirected request. Which resident faces a special local organizing arrangement?
+GH-02 provider_net_cost | Reconcile the extra transfer to the payer. Which provider faces a larger shortfall when the cap is applied to a group?
+GH-03 false_alignment | Budget time for definition review. Which professionals are excluded from one survey population but counted by another?
+GH-04 flag_difference | Include repeated trip costs. Which traveler sits exactly at a boundary and still needs a full eligibility review?
+HP-01 missed_hold | Fund review of missing scope information. Who may receive a premature answer when only one field is checked?
+HP-04 closing_usd | Separate unpaid fees from cash on hand. Which small office cannot carry a month of delayed payment?
+SC-02 shortage_days | Include the expedited order cost. Which unit still lacks stock on a day with no delivery?
+SC-03 total_usd | Include the full maintenance period. Which smaller site cannot afford the purchase despite lower total cost?
+SC-04 eligible | Price verification of mandatory vendor criteria. Which excluded bid would have won on score alone?
+SC-05 waste_g | Cost the smallest feasible package mix. Which service would go without supplies if an infeasible plan were treated as zero waste?
+FS-01 daily_metres | Charge walking time for all trips. Which room is isolated when the short link closes?
+FS-05 mean_cost_usd | Include lost operating hours. Which unit bears repeated inspections without reducing failures?
+EX-02 service_hours | Price energy per supported hour. Which service loses coverage when the priority is points instead of hours?
+EX-05 peak_gap | Include the cost of moving a kit. Which site absorbs the highest shortfall after rebalancing?
+FS-03 discarded | Include preparation labor. Which group receives late service after production is reduced?
+FS-04 kWh_saved | Include upfront capital. Which area receives no improvement while another generates most savings?
+CP-05 largest_gap | Cost the next coverage increment. Which area has the lowest fraction served after the largest gap is reduced?
+OR-04 worst_mean_min | Price travel and transfer effort separately. Which region has the longest average under the pooled optimum?
+OR-05 saved_h | Include the workload shifted to the receiving team. Who faces the longest delay after the transfer?
+GH-05 order_vs_x | Estimate the cost of tracing unknown exits. Could apparent retention reverse if the missing people came from one cohort?
+HE-01 incomplete_tasks | Price supervised drill time. Who passes the knowledge check without demonstrating the task?
+HE-02 count_error | Budget time for a second tally. Whose visit disappears when equal and opposite errors cancel?
+HE-03 uncovered | Price specialist coverage at night. Which request requires a person with permission even after training?
+HE-04 supported_margin | Cost a second scoring pass. Who benefits from style points despite an unsupported recommendation?

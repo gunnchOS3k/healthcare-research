@@ -1,0 +1,19 @@
+setting,recovery_days,handled,peak_close,pending,longest_wait_days,subsequent_positive_days
+1 staff 5min 0d offline,0,846,539,534,9,21
+1 staff 5min 2d offline,-1,765,620,615,10,-1
+1 staff 5min 4d offline,-1,687,698,693,11,-1
+1 staff 6min 0d offline,0,702,678,678,11,21
+1 staff 6min 2d offline,-1,635,745,745,12,-1
+1 staff 6min 4d offline,-1,570,810,810,13,-1
+2 staff 5min 0d offline,0,1380,7,0,1,9
+2 staff 5min 2d offline,12,1380,165,0,3,3
+2 staff 5min 4d offline,-1,1374,310,6,5,-1
+2 staff 6min 0d offline,0,1380,51,0,1,18
+2 staff 6min 2d offline,-1,1270,185,110,3,-1
+2 staff 6min 4d offline,-1,1140,315,240,5,-1
+3 staff 5min 0d offline,0,1380,0,0,0,0
+3 staff 5min 2d offline,4,1380,165,0,2,0
+3 staff 5min 4d offline,6,1380,310,0,4,0
+3 staff 6min 0d offline,0,1380,0,0,0,0
+3 staff 6min 2d offline,5,1380,165,0,2,0
+3 staff 6min 4d offline,9,1380,310,0,4,0

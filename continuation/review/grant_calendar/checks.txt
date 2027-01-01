@@ -1,0 +1,10 @@
+test_boundary_cases (test_calendar.Check.test_boundary_cases) ... ok
+test_commitments_by_independent_filter (test_calendar.Check.test_commitments_by_independent_filter) ... ok
+test_eligibility_conflicts_and_baseline (test_calendar.Check.test_eligibility_conflicts_and_baseline) ... ok
+test_full_grid_and_match_count (test_calendar.Check.test_full_grid_and_match_count) ... ok
+test_historical_and_repeat (test_calendar.Check.test_historical_and_repeat) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.637s
+
+OK

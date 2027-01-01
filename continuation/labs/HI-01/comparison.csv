@@ -1,0 +1,6 @@
+stream,trial,outcome,field
+report,imported,3/4,unverified flags
+report,linked,3/4,disputes s2 s4
+report,duplicate,hold,duplicate visit
+report,orphan,hold,unknown visit
+report,no bookings,hold,no denominator

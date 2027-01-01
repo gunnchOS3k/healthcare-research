@@ -1,0 +1,13 @@
+test_calendar_witness (test_ledger.Check.test_calendar_witness) ... ok
+test_cells_and_digest (test_ledger.Check.test_cells_and_digest) ... ok
+test_earlier_comparisons (test_ledger.Check.test_earlier_comparisons) ... ok
+test_first_cash_receipt (test_ledger.Check.test_first_cash_receipt) ... ok
+test_inventory_alignment (test_ledger.Check.test_inventory_alignment) ... ok
+test_paired_rounding (test_ledger.Check.test_paired_rounding) ... ok
+test_regeneration (test_ledger.Check.test_regeneration) ... ok
+test_single_lot_bound (test_ledger.Check.test_single_lot_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.711s
+
+OK

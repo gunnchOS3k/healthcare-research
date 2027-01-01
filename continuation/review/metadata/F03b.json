@@ -1,0 +1,129 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:Finland AND TITLE_ABS:digital AND TITLE_ABS:health AND TITLE_ABS:services",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3AFinland+AND+TITLE_ABS%3Adigital+AND+TITLE_ABS%3Ahealth+AND+TITLE_ABS%3Aservices&format=json&pageSize=6&resultType=core",
+ "total": 61,
+ "records": [
+  {
+   "pmid": "42175282",
+   "doi": "10.3233/shti260613",
+   "pmcid": null,
+   "title": "Accessibility of Digital Health and Welfare Services Among Immigrants in Finland.",
+   "authorString": "Vahteristo A, Kuusisto H, Jylhä V.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Studies in health technology and informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42983681",
+   "doi": "10.1186/s12887-026-07428-8",
+   "pmcid": "PMC13737772",
+   "title": "Young people with chronic health conditions: longitudinal study of psychosocial assessment and digital health service use across transfer of care.",
+   "authorString": "Alanen A, Kallio M, Salanterä S, Kosola S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Multicenter Study",
+     "Journal Article",
+     "Observational Study"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC pediatrics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42313485",
+   "doi": "10.1080/02813432.2026.2686721",
+   "pmcid": "PMC13288721",
+   "title": "Digital clinic users in Finnish public primary care: their characteristics, reasons for visits, and equity considerations - a register study.",
+   "authorString": "Kujansivu K, Tolvanen E, Haaga T, Sääksvuori L, Kortelainen M, Nokso-Koivisto O, Koskela TH.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article",
+     "Observational Study"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Scandinavian journal of primary health care",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41529285",
+   "doi": "10.1177/14604582261416861",
+   "pmcid": null,
+   "title": "The use and perceived benefits of digital health services among Finnish older adults: Survey study.",
+   "authorString": "Torkki P, Lakoma S, Hiltunen S, Jansson M, Kouvonen A, Härkönen H, Harjumaa M, Leskelä RL, Pennanen P, Verho A, Martikainen S, Laukka E.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Health informatics journal",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41604454",
+   "doi": "10.1097/hmr.0000000000000467",
+   "pmcid": "PMC12922686",
+   "title": "A value chain analysis of digitalizing hospital-at-home services in Finland.",
+   "authorString": "Wang F, Härkönen H, Vesty G, Isakov TM, Ahokangas P, Atkova I, Jansson M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Health care management review",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42393955",
+   "doi": "10.3233/shti260793",
+   "pmcid": null,
+   "title": "Safety and Security of a DigiClinic in a Finnish University Hospital Well-Being District.",
+   "authorString": "Kuusisto H, Pommelin P, Kivekäs E, Saranto K.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Studies in health technology and informatics",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:57.622192+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "query": "SRC:MED AND (EXT_ID:41780434)",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A41780434%29&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "41780434",
+   "doi": "10.1016/j.healthplace.2026.103642",
+   "pmcid": null,
+   "title": "Temporal influences on accessibility to healthcare, using the example of pediatricians in Bavaria, Germany.",
+   "authorString": "Rauch S, Butsch C.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Health & place",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:12.137799+00:00"
+}

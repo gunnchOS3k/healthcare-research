@@ -1,0 +1,73 @@
+setting,hour,ceiling,kW,mask,services,count,points
+regular 12kWh hours,1,5,1,1,print,1,1
+regular 12kWh hours,2,6,1,1,print,1,1
+regular 12kWh hours,3,6,1,1,print,1,1
+regular 12kWh hours,4,7,1,1,print,1,1
+regular 12kWh hours,5,6,3,3,print booking,2,4
+regular 12kWh hours,6,7,5,11,print booking help,3,6
+regular 12kWh points,1,5,0,0,,0,0
+regular 12kWh points,2,6,0,0,,0,0
+regular 12kWh points,3,6,0,0,,0,0
+regular 12kWh points,4,7,4,4,archive,1,7
+regular 12kWh points,5,6,4,4,archive,1,7
+regular 12kWh points,6,7,4,4,archive,1,7
+regular 20kWh hours,1,5,1,1,print,1,1
+regular 20kWh hours,2,6,1,1,print,1,1
+regular 20kWh hours,3,6,3,3,print booking,2,4
+regular 20kWh hours,4,7,5,11,print booking help,3,6
+regular 20kWh hours,5,6,5,11,print booking help,3,6
+regular 20kWh hours,6,7,5,11,print booking help,3,6
+regular 20kWh points,1,5,0,0,,0,0
+regular 20kWh points,2,6,4,4,archive,1,7
+regular 20kWh points,3,6,4,4,archive,1,7
+regular 20kWh points,4,7,4,4,archive,1,7
+regular 20kWh points,5,6,4,4,archive,1,7
+regular 20kWh points,6,7,4,4,archive,1,7
+regular 40kWh hours,1,5,5,11,print booking help,3,6
+regular 40kWh hours,2,6,5,11,print booking help,3,6
+regular 40kWh hours,3,6,5,11,print booking help,3,6
+regular 40kWh hours,4,7,5,11,print booking help,3,6
+regular 40kWh hours,5,6,5,11,print booking help,3,6
+regular 40kWh hours,6,7,5,11,print booking help,3,6
+regular 40kWh points,1,5,5,5,print archive,2,8
+regular 40kWh points,2,6,6,6,booking archive,2,10
+regular 40kWh points,3,6,6,6,booking archive,2,10
+regular 40kWh points,4,7,7,7,print booking archive,3,11
+regular 40kWh points,5,6,6,6,booking archive,2,10
+regular 40kWh points,6,7,7,7,print booking archive,3,11
+heat 12kWh hours,1,4,1,1,print,1,1
+heat 12kWh hours,2,3,1,1,print,1,1
+heat 12kWh hours,3,2,1,1,print,1,1
+heat 12kWh hours,4,4,1,1,print,1,1
+heat 12kWh hours,5,5,3,3,print booking,2,4
+heat 12kWh hours,6,6,5,11,print booking help,3,6
+heat 12kWh points,1,4,0,0,,0,0
+heat 12kWh points,2,3,0,0,,0,0
+heat 12kWh points,3,2,0,0,,0,0
+heat 12kWh points,4,4,4,4,archive,1,7
+heat 12kWh points,5,5,4,4,archive,1,7
+heat 12kWh points,6,6,4,4,archive,1,7
+heat 20kWh hours,1,4,3,3,print booking,2,4
+heat 20kWh hours,2,3,3,3,print booking,2,4
+heat 20kWh hours,3,2,1,1,print,1,1
+heat 20kWh hours,4,4,3,3,print booking,2,4
+heat 20kWh hours,5,5,5,11,print booking help,3,6
+heat 20kWh hours,6,6,5,11,print booking help,3,6
+heat 20kWh points,1,4,4,4,archive,1,7
+heat 20kWh points,2,3,0,0,,0,0
+heat 20kWh points,3,2,2,2,booking,1,3
+heat 20kWh points,4,4,4,4,archive,1,7
+heat 20kWh points,5,5,4,4,archive,1,7
+heat 20kWh points,6,6,6,6,booking archive,2,10
+heat 40kWh hours,1,4,3,3,print booking,2,4
+heat 40kWh hours,2,3,3,3,print booking,2,4
+heat 40kWh hours,3,2,1,1,print,1,1
+heat 40kWh hours,4,4,3,3,print booking,2,4
+heat 40kWh hours,5,5,5,11,print booking help,3,6
+heat 40kWh hours,6,6,5,11,print booking help,3,6
+heat 40kWh points,1,4,4,4,archive,1,7
+heat 40kWh points,2,3,3,3,print booking,2,4
+heat 40kWh points,3,2,2,2,booking,1,3
+heat 40kWh points,4,4,4,4,archive,1,7
+heat 40kWh points,5,5,5,5,print archive,2,8
+heat 40kWh points,6,6,6,6,booking archive,2,10

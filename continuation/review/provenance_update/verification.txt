@@ -1,0 +1,16 @@
+Python 3.14.7
+{'index.csv': 50, 'tasks.csv': 526, 'files.csv': 856, 'members.csv': 23, 'venue_links.csv': 344}
+test_archive_contents_and_matches (test_crosswalk.Provenance.test_archive_contents_and_matches) ... ok
+test_assistance_evidence_and_no_clearance (test_crosswalk.Provenance.test_assistance_evidence_and_no_clearance) ... ok
+test_classes_and_affected_paths (test_crosswalk.Provenance.test_classes_and_affected_paths) ... ok
+test_drift_rejected (test_crosswalk.Provenance.test_drift_rejected) ... ok
+test_historical_identity (test_crosswalk.Provenance.test_historical_identity) ... ok
+test_policy_sections_and_shared_evidence (test_crosswalk.Provenance.test_policy_sections_and_shared_evidence) ... ok
+test_regeneration (test_crosswalk.Provenance.test_regeneration) ... ok
+test_technical_distinctions (test_crosswalk.Provenance.test_technical_distinctions) ... ok
+test_universe_and_hashes (test_crosswalk.Provenance.test_universe_and_hashes) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.342s
+
+OK

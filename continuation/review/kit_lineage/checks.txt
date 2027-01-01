@@ -1,0 +1,26 @@
+design.md: OK
+../../audit/rebuild_applied.py: OK
+../../audit/applied_rebuild.csv: OK
+../../audit/applied_files.csv: OK
+../../learning/Independent-practice.zip: OK
+../../learning/workshops/Independent-workshops.zip: OK
+../../learning/workshops/packets.csv: OK
+../../inputs/handoff/control/projects_120.csv: OK
+../../../registry/cases.csv: OK
+../../assemble.py: OK
+by_case.tsv 120 d44e28fdaa0cae55c8574b8b1a7ab7e2af6f425fcaf820a563125805d96b0efb
+by_stage.tsv 38 f791692b3ec761e93131a072d0798ccf2d195ec4d0890cf20cb95ccbec7873fd
+exceptions.tsv 6 10bbab8abe6b3b6b66e4f7bad01da6e1dc7597c89600cd797446d31f25fa54fb
+test_aggregate_labels_and_actual_path_multiplicity (test_lineage.StageChecks.test_aggregate_labels_and_actual_path_multiplicity) ... ok
+test_carryover_and_schedule_substitution (test_lineage.StageChecks.test_carryover_and_schedule_substitution) ... ok
+test_controlled_loss_of_replicate_and_keys (test_lineage.StageChecks.test_controlled_loss_of_replicate_and_keys) ... ok
+test_historical_codes_and_blind_inputs_are_separate (test_lineage.StageChecks.test_historical_codes_and_blind_inputs_are_separate) ... ok
+test_independent_historical_controls (test_lineage.StageChecks.test_independent_historical_controls) ... ok
+test_operations_signature_rebuilt_by_hand (test_lineage.StageChecks.test_operations_signature_rebuilt_by_hand) ... ok
+test_reject_wrong_alias_and_gate (test_lineage.StageChecks.test_reject_wrong_alias_and_gate) ... ok
+test_saved_and_counts (test_lineage.StageChecks.test_saved_and_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.320s
+
+OK

@@ -1,0 +1,1153 @@
+access,inspection,content,undo,reversal,budget,world,observation,solved,commands,steps,avoidable_undos
+both,text,value,absent,protect,5,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,absent,protect,5,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,absent,protect,5,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,absent,protect,5,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,absent,protect,6,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,absent,protect,6,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,absent,protect,6,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,absent,protect,6,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,absent,allow,5,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,absent,allow,5,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,absent,allow,5,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,absent,allow,5,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,absent,allow,6,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,absent,allow,6,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,absent,allow,6,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,absent,allow,6,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,text,protect,5,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,text,protect,5,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,text,protect,5,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,text,protect,5,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,text,protect,6,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,text,protect,6,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,text,protect,6,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,text,protect,6,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,text,allow,5,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,text,allow,5,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,text,allow,5,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,text,allow,5,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,text,allow,6,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,text,allow,6,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,text,allow,6,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,text,allow,6,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,either,protect,5,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,either,protect,5,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,either,protect,5,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,either,protect,5,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,either,protect,6,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,either,protect,6,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,either,protect,6,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,either,protect,6,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,either,allow,5,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,either,allow,5,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,either,allow,5,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,either,allow,5,saved_Blue,Blue,0,Inspect,1,0
+both,text,value,either,allow,6,pending_Gold,Gold,0,Inspect,1,0
+both,text,value,either,allow,6,pending_Blue,Blue,0,Inspect,1,0
+both,text,value,either,allow,6,saved_Gold,Gold,0,Inspect,1,0
+both,text,value,either,allow,6,saved_Blue,Blue,0,Inspect,1,0
+both,text,state,absent,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,absent,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,absent,protect,5,saved_Gold,saved,0,Inspect,1,0
+both,text,state,absent,protect,5,saved_Blue,saved,0,Inspect,1,0
+both,text,state,absent,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,absent,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,absent,protect,6,saved_Gold,saved,0,Inspect,1,0
+both,text,state,absent,protect,6,saved_Blue,saved,0,Inspect,1,0
+both,text,state,absent,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,absent,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,absent,allow,5,saved_Gold,saved,0,Inspect,1,0
+both,text,state,absent,allow,5,saved_Blue,saved,0,Inspect,1,0
+both,text,state,absent,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,absent,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,absent,allow,6,saved_Gold,saved,0,Inspect,1,0
+both,text,state,absent,allow,6,saved_Blue,saved,0,Inspect,1,0
+both,text,state,text,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,text,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,text,protect,5,saved_Gold,saved,0,Inspect,1,0
+both,text,state,text,protect,5,saved_Blue,saved,0,Inspect,1,0
+both,text,state,text,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,text,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,text,protect,6,saved_Gold,saved,0,Inspect,1,0
+both,text,state,text,protect,6,saved_Blue,saved,0,Inspect,1,0
+both,text,state,text,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,text,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,text,allow,5,saved_Gold,saved,0,Inspect,1,0
+both,text,state,text,allow,5,saved_Blue,saved,0,Inspect,1,0
+both,text,state,text,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,text,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,text,allow,6,saved_Gold,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,1
+both,text,state,text,allow,6,saved_Blue,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,text,state,either,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,either,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,either,protect,5,saved_Gold,saved,0,Inspect,1,0
+both,text,state,either,protect,5,saved_Blue,saved,0,Inspect,1,0
+both,text,state,either,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,either,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,either,protect,6,saved_Gold,saved,0,Inspect,1,0
+both,text,state,either,protect,6,saved_Blue,saved,0,Inspect,1,0
+both,text,state,either,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,either,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,either,allow,5,saved_Gold,saved,0,Inspect,1,0
+both,text,state,either,allow,5,saved_Blue,saved,0,Inspect,1,0
+both,text,state,either,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,either,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,state,either,allow,6,saved_Gold,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,1
+both,text,state,either,allow,6,saved_Blue,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,text,both,absent,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,absent,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,absent,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,absent,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,text,both,absent,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,absent,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,absent,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,absent,protect,6,saved_Blue,saved_Blue,0,Inspect,1,0
+both,text,both,absent,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,absent,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,absent,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,absent,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,text,both,absent,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,absent,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,absent,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,absent,allow,6,saved_Blue,saved_Blue,0,Inspect,1,0
+both,text,both,text,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,text,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,text,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,text,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,text,both,text,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,text,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,text,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,text,protect,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,text,both,text,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,text,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,text,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,text,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,text,both,text,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,text,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,text,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,text,allow,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,text,both,either,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,either,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,either,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,either,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,text,both,either,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,either,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,either,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,either,protect,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,text,both,either,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,either,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,either,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,either,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,text,both,either,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,text,both,either,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,text,both,either,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,text,both,either,allow,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,either,value,absent,protect,5,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,absent,protect,5,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,absent,protect,5,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,absent,protect,5,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,absent,protect,6,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,absent,protect,6,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,absent,protect,6,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,absent,protect,6,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,absent,allow,5,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,absent,allow,5,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,absent,allow,5,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,absent,allow,5,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,absent,allow,6,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,absent,allow,6,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,absent,allow,6,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,absent,allow,6,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,text,protect,5,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,text,protect,5,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,text,protect,5,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,text,protect,5,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,text,protect,6,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,text,protect,6,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,text,protect,6,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,text,protect,6,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,text,allow,5,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,text,allow,5,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,text,allow,5,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,text,allow,5,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,text,allow,6,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,text,allow,6,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,text,allow,6,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,text,allow,6,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,either,protect,5,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,either,protect,5,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,either,protect,5,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,either,protect,5,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,either,protect,6,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,either,protect,6,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,either,protect,6,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,either,protect,6,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,either,allow,5,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,either,allow,5,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,either,allow,5,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,either,allow,5,saved_Blue,Blue,0,Inspect,1,0
+both,either,value,either,allow,6,pending_Gold,Gold,0,Inspect,1,0
+both,either,value,either,allow,6,pending_Blue,Blue,0,Inspect,1,0
+both,either,value,either,allow,6,saved_Gold,Gold,0,Inspect,1,0
+both,either,value,either,allow,6,saved_Blue,Blue,0,Inspect,1,0
+both,either,state,absent,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,absent,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,absent,protect,5,saved_Gold,saved,0,Inspect,1,0
+both,either,state,absent,protect,5,saved_Blue,saved,0,Inspect,1,0
+both,either,state,absent,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,absent,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,absent,protect,6,saved_Gold,saved,0,Inspect,1,0
+both,either,state,absent,protect,6,saved_Blue,saved,0,Inspect,1,0
+both,either,state,absent,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,absent,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,absent,allow,5,saved_Gold,saved,0,Inspect,1,0
+both,either,state,absent,allow,5,saved_Blue,saved,0,Inspect,1,0
+both,either,state,absent,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,absent,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,absent,allow,6,saved_Gold,saved,0,Inspect,1,0
+both,either,state,absent,allow,6,saved_Blue,saved,0,Inspect,1,0
+both,either,state,text,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,text,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,text,protect,5,saved_Gold,saved,0,Inspect,1,0
+both,either,state,text,protect,5,saved_Blue,saved,0,Inspect,1,0
+both,either,state,text,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,text,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,text,protect,6,saved_Gold,saved,0,Inspect,1,0
+both,either,state,text,protect,6,saved_Blue,saved,0,Inspect,1,0
+both,either,state,text,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,text,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,text,allow,5,saved_Gold,saved,0,Inspect,1,0
+both,either,state,text,allow,5,saved_Blue,saved,0,Inspect,1,0
+both,either,state,text,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,text,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,text,allow,6,saved_Gold,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,1
+both,either,state,text,allow,6,saved_Blue,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,either,state,either,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,either,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,either,protect,5,saved_Gold,saved,0,Inspect,1,0
+both,either,state,either,protect,5,saved_Blue,saved,0,Inspect,1,0
+both,either,state,either,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,either,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,either,protect,6,saved_Gold,saved,0,Inspect,1,0
+both,either,state,either,protect,6,saved_Blue,saved,0,Inspect,1,0
+both,either,state,either,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,either,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,either,allow,5,saved_Gold,saved,0,Inspect,1,0
+both,either,state,either,allow,5,saved_Blue,saved,0,Inspect,1,0
+both,either,state,either,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,either,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,state,either,allow,6,saved_Gold,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,1
+both,either,state,either,allow,6,saved_Blue,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,either,both,absent,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,absent,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,absent,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,absent,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,either,both,absent,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,absent,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,absent,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,absent,protect,6,saved_Blue,saved_Blue,0,Inspect,1,0
+both,either,both,absent,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,absent,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,absent,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,absent,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,either,both,absent,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,absent,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,absent,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,absent,allow,6,saved_Blue,saved_Blue,0,Inspect,1,0
+both,either,both,text,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,text,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,text,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,text,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,either,both,text,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,text,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,text,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,text,protect,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,either,both,text,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,text,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,text,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,text,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,either,both,text,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,text,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,text,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,text,allow,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,either,both,either,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,either,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,either,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,either,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,either,both,either,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,either,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,either,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,either,protect,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+both,either,both,either,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,either,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,either,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,either,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+both,either,both,either,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+both,either,both,either,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+both,either,both,either,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+both,either,both,either,allow,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,text,value,absent,protect,5,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,absent,protect,5,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,absent,protect,5,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,absent,protect,5,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,absent,protect,6,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,absent,protect,6,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,absent,protect,6,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,absent,protect,6,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,absent,allow,5,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,absent,allow,5,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,absent,allow,5,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,absent,allow,5,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,absent,allow,6,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,absent,allow,6,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,absent,allow,6,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,absent,allow,6,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,text,protect,5,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,text,protect,5,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,text,protect,5,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,text,protect,5,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,text,protect,6,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,text,protect,6,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,text,protect,6,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,text,protect,6,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,text,allow,5,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,text,allow,5,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,text,allow,5,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,text,allow,5,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,text,allow,6,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,text,allow,6,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,text,allow,6,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,text,allow,6,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,either,protect,5,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,either,protect,5,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,either,protect,5,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,either,protect,5,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,either,protect,6,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,either,protect,6,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,either,protect,6,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,either,protect,6,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,either,allow,5,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,either,allow,5,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,either,allow,5,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,either,allow,5,saved_Blue,Blue,0,Inspect,1,0
+text,text,value,either,allow,6,pending_Gold,Gold,0,Inspect,1,0
+text,text,value,either,allow,6,pending_Blue,Blue,0,Inspect,1,0
+text,text,value,either,allow,6,saved_Gold,Gold,0,Inspect,1,0
+text,text,value,either,allow,6,saved_Blue,Blue,0,Inspect,1,0
+text,text,state,absent,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,absent,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,absent,protect,5,saved_Gold,saved,0,Inspect,1,0
+text,text,state,absent,protect,5,saved_Blue,saved,0,Inspect,1,0
+text,text,state,absent,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,absent,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,absent,protect,6,saved_Gold,saved,0,Inspect,1,0
+text,text,state,absent,protect,6,saved_Blue,saved,0,Inspect,1,0
+text,text,state,absent,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,absent,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,absent,allow,5,saved_Gold,saved,0,Inspect,1,0
+text,text,state,absent,allow,5,saved_Blue,saved,0,Inspect,1,0
+text,text,state,absent,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,absent,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,absent,allow,6,saved_Gold,saved,0,Inspect,1,0
+text,text,state,absent,allow,6,saved_Blue,saved,0,Inspect,1,0
+text,text,state,text,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,text,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,text,protect,5,saved_Gold,saved,0,Inspect,1,0
+text,text,state,text,protect,5,saved_Blue,saved,0,Inspect,1,0
+text,text,state,text,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,text,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,text,protect,6,saved_Gold,saved,0,Inspect,1,0
+text,text,state,text,protect,6,saved_Blue,saved,0,Inspect,1,0
+text,text,state,text,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,text,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,text,allow,5,saved_Gold,saved,0,Inspect,1,0
+text,text,state,text,allow,5,saved_Blue,saved,0,Inspect,1,0
+text,text,state,text,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,text,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,text,allow,6,saved_Gold,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,1
+text,text,state,text,allow,6,saved_Blue,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,text,state,either,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,either,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,either,protect,5,saved_Gold,saved,0,Inspect,1,0
+text,text,state,either,protect,5,saved_Blue,saved,0,Inspect,1,0
+text,text,state,either,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,either,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,either,protect,6,saved_Gold,saved,0,Inspect,1,0
+text,text,state,either,protect,6,saved_Blue,saved,0,Inspect,1,0
+text,text,state,either,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,either,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,either,allow,5,saved_Gold,saved,0,Inspect,1,0
+text,text,state,either,allow,5,saved_Blue,saved,0,Inspect,1,0
+text,text,state,either,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,either,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,state,either,allow,6,saved_Gold,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,1
+text,text,state,either,allow,6,saved_Blue,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,text,both,absent,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,absent,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,absent,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,absent,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,text,both,absent,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,absent,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,absent,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,absent,protect,6,saved_Blue,saved_Blue,0,Inspect,1,0
+text,text,both,absent,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,absent,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,absent,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,absent,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,text,both,absent,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,absent,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,absent,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,absent,allow,6,saved_Blue,saved_Blue,0,Inspect,1,0
+text,text,both,text,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,text,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,text,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,text,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,text,both,text,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,text,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,text,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,text,protect,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,text,both,text,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,text,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,text,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,text,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,text,both,text,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,text,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,text,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,text,allow,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,text,both,either,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,either,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,either,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,either,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,text,both,either,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,either,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,either,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,either,protect,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,text,both,either,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,either,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,either,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,either,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,text,both,either,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,text,both,either,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,text,both,either,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,text,both,either,allow,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,either,value,absent,protect,5,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,absent,protect,5,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,absent,protect,5,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,absent,protect,5,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,absent,protect,6,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,absent,protect,6,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,absent,protect,6,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,absent,protect,6,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,absent,allow,5,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,absent,allow,5,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,absent,allow,5,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,absent,allow,5,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,absent,allow,6,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,absent,allow,6,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,absent,allow,6,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,absent,allow,6,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,text,protect,5,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,text,protect,5,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,text,protect,5,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,text,protect,5,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,text,protect,6,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,text,protect,6,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,text,protect,6,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,text,protect,6,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,text,allow,5,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,text,allow,5,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,text,allow,5,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,text,allow,5,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,text,allow,6,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,text,allow,6,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,text,allow,6,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,text,allow,6,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,either,protect,5,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,either,protect,5,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,either,protect,5,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,either,protect,5,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,either,protect,6,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,either,protect,6,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,either,protect,6,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,either,protect,6,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,either,allow,5,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,either,allow,5,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,either,allow,5,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,either,allow,5,saved_Blue,Blue,0,Inspect,1,0
+text,either,value,either,allow,6,pending_Gold,Gold,0,Inspect,1,0
+text,either,value,either,allow,6,pending_Blue,Blue,0,Inspect,1,0
+text,either,value,either,allow,6,saved_Gold,Gold,0,Inspect,1,0
+text,either,value,either,allow,6,saved_Blue,Blue,0,Inspect,1,0
+text,either,state,absent,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,absent,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,absent,protect,5,saved_Gold,saved,0,Inspect,1,0
+text,either,state,absent,protect,5,saved_Blue,saved,0,Inspect,1,0
+text,either,state,absent,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,absent,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,absent,protect,6,saved_Gold,saved,0,Inspect,1,0
+text,either,state,absent,protect,6,saved_Blue,saved,0,Inspect,1,0
+text,either,state,absent,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,absent,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,absent,allow,5,saved_Gold,saved,0,Inspect,1,0
+text,either,state,absent,allow,5,saved_Blue,saved,0,Inspect,1,0
+text,either,state,absent,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,absent,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,absent,allow,6,saved_Gold,saved,0,Inspect,1,0
+text,either,state,absent,allow,6,saved_Blue,saved,0,Inspect,1,0
+text,either,state,text,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,text,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,text,protect,5,saved_Gold,saved,0,Inspect,1,0
+text,either,state,text,protect,5,saved_Blue,saved,0,Inspect,1,0
+text,either,state,text,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,text,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,text,protect,6,saved_Gold,saved,0,Inspect,1,0
+text,either,state,text,protect,6,saved_Blue,saved,0,Inspect,1,0
+text,either,state,text,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,text,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,text,allow,5,saved_Gold,saved,0,Inspect,1,0
+text,either,state,text,allow,5,saved_Blue,saved,0,Inspect,1,0
+text,either,state,text,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,text,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,text,allow,6,saved_Gold,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,1
+text,either,state,text,allow,6,saved_Blue,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,either,state,either,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,either,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,either,protect,5,saved_Gold,saved,0,Inspect,1,0
+text,either,state,either,protect,5,saved_Blue,saved,0,Inspect,1,0
+text,either,state,either,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,either,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,either,protect,6,saved_Gold,saved,0,Inspect,1,0
+text,either,state,either,protect,6,saved_Blue,saved,0,Inspect,1,0
+text,either,state,either,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,either,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,either,allow,5,saved_Gold,saved,0,Inspect,1,0
+text,either,state,either,allow,5,saved_Blue,saved,0,Inspect,1,0
+text,either,state,either,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,either,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,state,either,allow,6,saved_Gold,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,1
+text,either,state,either,allow,6,saved_Blue,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,either,both,absent,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,absent,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,absent,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,absent,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,either,both,absent,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,absent,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,absent,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,absent,protect,6,saved_Blue,saved_Blue,0,Inspect,1,0
+text,either,both,absent,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,absent,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,absent,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,absent,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,either,both,absent,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,absent,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,absent,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,absent,allow,6,saved_Blue,saved_Blue,0,Inspect,1,0
+text,either,both,text,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,text,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,text,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,text,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,either,both,text,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,text,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,text,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,text,protect,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,either,both,text,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,text,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,text,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,text,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,either,both,text,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,text,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,text,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,text,allow,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,either,both,either,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,either,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,either,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,either,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,either,both,either,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,either,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,either,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,either,protect,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+text,either,both,either,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,either,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,either,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,either,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+text,either,both,either,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+text,either,both,either,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+text,either,both,either,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+text,either,both,either,allow,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+voice,text,value,absent,protect,5,pending_Gold,unavailable,0,,0,0
+voice,text,value,absent,protect,5,pending_Blue,unavailable,0,,0,0
+voice,text,value,absent,protect,5,saved_Gold,unavailable,0,,0,0
+voice,text,value,absent,protect,5,saved_Blue,unavailable,0,,0,0
+voice,text,value,absent,protect,6,pending_Gold,unavailable,0,,0,0
+voice,text,value,absent,protect,6,pending_Blue,unavailable,0,,0,0
+voice,text,value,absent,protect,6,saved_Gold,unavailable,0,,0,0
+voice,text,value,absent,protect,6,saved_Blue,unavailable,0,,0,0
+voice,text,value,absent,allow,5,pending_Gold,unavailable,0,,0,0
+voice,text,value,absent,allow,5,pending_Blue,unavailable,0,,0,0
+voice,text,value,absent,allow,5,saved_Gold,unavailable,0,,0,0
+voice,text,value,absent,allow,5,saved_Blue,unavailable,0,,0,0
+voice,text,value,absent,allow,6,pending_Gold,unavailable,0,,0,0
+voice,text,value,absent,allow,6,pending_Blue,unavailable,0,,0,0
+voice,text,value,absent,allow,6,saved_Gold,unavailable,0,,0,0
+voice,text,value,absent,allow,6,saved_Blue,unavailable,0,,0,0
+voice,text,value,text,protect,5,pending_Gold,unavailable,0,,0,0
+voice,text,value,text,protect,5,pending_Blue,unavailable,0,,0,0
+voice,text,value,text,protect,5,saved_Gold,unavailable,0,,0,0
+voice,text,value,text,protect,5,saved_Blue,unavailable,0,,0,0
+voice,text,value,text,protect,6,pending_Gold,unavailable,0,,0,0
+voice,text,value,text,protect,6,pending_Blue,unavailable,0,,0,0
+voice,text,value,text,protect,6,saved_Gold,unavailable,0,,0,0
+voice,text,value,text,protect,6,saved_Blue,unavailable,0,,0,0
+voice,text,value,text,allow,5,pending_Gold,unavailable,0,,0,0
+voice,text,value,text,allow,5,pending_Blue,unavailable,0,,0,0
+voice,text,value,text,allow,5,saved_Gold,unavailable,0,,0,0
+voice,text,value,text,allow,5,saved_Blue,unavailable,0,,0,0
+voice,text,value,text,allow,6,pending_Gold,unavailable,0,,0,0
+voice,text,value,text,allow,6,pending_Blue,unavailable,0,,0,0
+voice,text,value,text,allow,6,saved_Gold,unavailable,0,,0,0
+voice,text,value,text,allow,6,saved_Blue,unavailable,0,,0,0
+voice,text,value,either,protect,5,pending_Gold,unavailable,0,,0,0
+voice,text,value,either,protect,5,pending_Blue,unavailable,0,,0,0
+voice,text,value,either,protect,5,saved_Gold,unavailable,0,,0,0
+voice,text,value,either,protect,5,saved_Blue,unavailable,0,,0,0
+voice,text,value,either,protect,6,pending_Gold,unavailable,0,,0,0
+voice,text,value,either,protect,6,pending_Blue,unavailable,0,,0,0
+voice,text,value,either,protect,6,saved_Gold,unavailable,0,,0,0
+voice,text,value,either,protect,6,saved_Blue,unavailable,0,,0,0
+voice,text,value,either,allow,5,pending_Gold,unavailable,0,,0,0
+voice,text,value,either,allow,5,pending_Blue,unavailable,0,,0,0
+voice,text,value,either,allow,5,saved_Gold,unavailable,0,,0,0
+voice,text,value,either,allow,5,saved_Blue,unavailable,0,,0,0
+voice,text,value,either,allow,6,pending_Gold,unavailable,0,,0,0
+voice,text,value,either,allow,6,pending_Blue,unavailable,0,,0,0
+voice,text,value,either,allow,6,saved_Gold,unavailable,0,,0,0
+voice,text,value,either,allow,6,saved_Blue,unavailable,0,,0,0
+voice,text,state,absent,protect,5,pending_Gold,unavailable,0,,0,0
+voice,text,state,absent,protect,5,pending_Blue,unavailable,0,,0,0
+voice,text,state,absent,protect,5,saved_Gold,unavailable,0,,0,0
+voice,text,state,absent,protect,5,saved_Blue,unavailable,0,,0,0
+voice,text,state,absent,protect,6,pending_Gold,unavailable,0,,0,0
+voice,text,state,absent,protect,6,pending_Blue,unavailable,0,,0,0
+voice,text,state,absent,protect,6,saved_Gold,unavailable,0,,0,0
+voice,text,state,absent,protect,6,saved_Blue,unavailable,0,,0,0
+voice,text,state,absent,allow,5,pending_Gold,unavailable,0,,0,0
+voice,text,state,absent,allow,5,pending_Blue,unavailable,0,,0,0
+voice,text,state,absent,allow,5,saved_Gold,unavailable,0,,0,0
+voice,text,state,absent,allow,5,saved_Blue,unavailable,0,,0,0
+voice,text,state,absent,allow,6,pending_Gold,unavailable,0,,0,0
+voice,text,state,absent,allow,6,pending_Blue,unavailable,0,,0,0
+voice,text,state,absent,allow,6,saved_Gold,unavailable,0,,0,0
+voice,text,state,absent,allow,6,saved_Blue,unavailable,0,,0,0
+voice,text,state,text,protect,5,pending_Gold,unavailable,0,,0,0
+voice,text,state,text,protect,5,pending_Blue,unavailable,0,,0,0
+voice,text,state,text,protect,5,saved_Gold,unavailable,0,,0,0
+voice,text,state,text,protect,5,saved_Blue,unavailable,0,,0,0
+voice,text,state,text,protect,6,pending_Gold,unavailable,0,,0,0
+voice,text,state,text,protect,6,pending_Blue,unavailable,0,,0,0
+voice,text,state,text,protect,6,saved_Gold,unavailable,0,,0,0
+voice,text,state,text,protect,6,saved_Blue,unavailable,0,,0,0
+voice,text,state,text,allow,5,pending_Gold,unavailable,0,,0,0
+voice,text,state,text,allow,5,pending_Blue,unavailable,0,,0,0
+voice,text,state,text,allow,5,saved_Gold,unavailable,0,,0,0
+voice,text,state,text,allow,5,saved_Blue,unavailable,0,,0,0
+voice,text,state,text,allow,6,pending_Gold,unavailable,0,,0,0
+voice,text,state,text,allow,6,pending_Blue,unavailable,0,,0,0
+voice,text,state,text,allow,6,saved_Gold,unavailable,0,,0,0
+voice,text,state,text,allow,6,saved_Blue,unavailable,0,,0,0
+voice,text,state,either,protect,5,pending_Gold,unavailable,0,,0,0
+voice,text,state,either,protect,5,pending_Blue,unavailable,0,,0,0
+voice,text,state,either,protect,5,saved_Gold,unavailable,0,,0,0
+voice,text,state,either,protect,5,saved_Blue,unavailable,0,,0,0
+voice,text,state,either,protect,6,pending_Gold,unavailable,0,,0,0
+voice,text,state,either,protect,6,pending_Blue,unavailable,0,,0,0
+voice,text,state,either,protect,6,saved_Gold,unavailable,0,,0,0
+voice,text,state,either,protect,6,saved_Blue,unavailable,0,,0,0
+voice,text,state,either,allow,5,pending_Gold,unavailable,0,,0,0
+voice,text,state,either,allow,5,pending_Blue,unavailable,0,,0,0
+voice,text,state,either,allow,5,saved_Gold,unavailable,0,,0,0
+voice,text,state,either,allow,5,saved_Blue,unavailable,0,,0,0
+voice,text,state,either,allow,6,pending_Gold,unavailable,0,,0,0
+voice,text,state,either,allow,6,pending_Blue,unavailable,0,,0,0
+voice,text,state,either,allow,6,saved_Gold,unavailable,0,,0,0
+voice,text,state,either,allow,6,saved_Blue,unavailable,0,,0,0
+voice,text,both,absent,protect,5,pending_Gold,unavailable,0,,0,0
+voice,text,both,absent,protect,5,pending_Blue,unavailable,0,,0,0
+voice,text,both,absent,protect,5,saved_Gold,unavailable,0,,0,0
+voice,text,both,absent,protect,5,saved_Blue,unavailable,0,,0,0
+voice,text,both,absent,protect,6,pending_Gold,unavailable,0,,0,0
+voice,text,both,absent,protect,6,pending_Blue,unavailable,0,,0,0
+voice,text,both,absent,protect,6,saved_Gold,unavailable,0,,0,0
+voice,text,both,absent,protect,6,saved_Blue,unavailable,0,,0,0
+voice,text,both,absent,allow,5,pending_Gold,unavailable,0,,0,0
+voice,text,both,absent,allow,5,pending_Blue,unavailable,0,,0,0
+voice,text,both,absent,allow,5,saved_Gold,unavailable,0,,0,0
+voice,text,both,absent,allow,5,saved_Blue,unavailable,0,,0,0
+voice,text,both,absent,allow,6,pending_Gold,unavailable,0,,0,0
+voice,text,both,absent,allow,6,pending_Blue,unavailable,0,,0,0
+voice,text,both,absent,allow,6,saved_Gold,unavailable,0,,0,0
+voice,text,both,absent,allow,6,saved_Blue,unavailable,0,,0,0
+voice,text,both,text,protect,5,pending_Gold,unavailable,0,,0,0
+voice,text,both,text,protect,5,pending_Blue,unavailable,0,,0,0
+voice,text,both,text,protect,5,saved_Gold,unavailable,0,,0,0
+voice,text,both,text,protect,5,saved_Blue,unavailable,0,,0,0
+voice,text,both,text,protect,6,pending_Gold,unavailable,0,,0,0
+voice,text,both,text,protect,6,pending_Blue,unavailable,0,,0,0
+voice,text,both,text,protect,6,saved_Gold,unavailable,0,,0,0
+voice,text,both,text,protect,6,saved_Blue,unavailable,0,,0,0
+voice,text,both,text,allow,5,pending_Gold,unavailable,0,,0,0
+voice,text,both,text,allow,5,pending_Blue,unavailable,0,,0,0
+voice,text,both,text,allow,5,saved_Gold,unavailable,0,,0,0
+voice,text,both,text,allow,5,saved_Blue,unavailable,0,,0,0
+voice,text,both,text,allow,6,pending_Gold,unavailable,0,,0,0
+voice,text,both,text,allow,6,pending_Blue,unavailable,0,,0,0
+voice,text,both,text,allow,6,saved_Gold,unavailable,0,,0,0
+voice,text,both,text,allow,6,saved_Blue,unavailable,0,,0,0
+voice,text,both,either,protect,5,pending_Gold,unavailable,0,,0,0
+voice,text,both,either,protect,5,pending_Blue,unavailable,0,,0,0
+voice,text,both,either,protect,5,saved_Gold,unavailable,0,,0,0
+voice,text,both,either,protect,5,saved_Blue,unavailable,0,,0,0
+voice,text,both,either,protect,6,pending_Gold,unavailable,0,,0,0
+voice,text,both,either,protect,6,pending_Blue,unavailable,0,,0,0
+voice,text,both,either,protect,6,saved_Gold,unavailable,0,,0,0
+voice,text,both,either,protect,6,saved_Blue,unavailable,0,,0,0
+voice,text,both,either,allow,5,pending_Gold,unavailable,0,,0,0
+voice,text,both,either,allow,5,pending_Blue,unavailable,0,,0,0
+voice,text,both,either,allow,5,saved_Gold,unavailable,0,,0,0
+voice,text,both,either,allow,5,saved_Blue,unavailable,0,,0,0
+voice,text,both,either,allow,6,pending_Gold,unavailable,0,,0,0
+voice,text,both,either,allow,6,pending_Blue,unavailable,0,,0,0
+voice,text,both,either,allow,6,saved_Gold,unavailable,0,,0,0
+voice,text,both,either,allow,6,saved_Blue,unavailable,0,,0,0
+voice,either,value,absent,protect,5,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,absent,protect,5,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,absent,protect,5,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,absent,protect,5,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,absent,protect,6,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,absent,protect,6,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,absent,protect,6,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,absent,protect,6,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,absent,allow,5,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,absent,allow,5,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,absent,allow,5,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,absent,allow,5,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,absent,allow,6,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,absent,allow,6,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,absent,allow,6,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,absent,allow,6,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,text,protect,5,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,text,protect,5,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,text,protect,5,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,text,protect,5,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,text,protect,6,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,text,protect,6,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,text,protect,6,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,text,protect,6,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,text,allow,5,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,text,allow,5,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,text,allow,5,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,text,allow,5,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,text,allow,6,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,text,allow,6,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,text,allow,6,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,text,allow,6,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,either,protect,5,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,either,protect,5,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,either,protect,5,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,either,protect,5,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,either,protect,6,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,either,protect,6,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,either,protect,6,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,either,protect,6,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,either,allow,5,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,either,allow,5,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,either,allow,5,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,either,allow,5,saved_Blue,Blue,0,Inspect,1,0
+voice,either,value,either,allow,6,pending_Gold,Gold,0,Inspect,1,0
+voice,either,value,either,allow,6,pending_Blue,Blue,0,Inspect,1,0
+voice,either,value,either,allow,6,saved_Gold,Gold,0,Inspect,1,0
+voice,either,value,either,allow,6,saved_Blue,Blue,0,Inspect,1,0
+voice,either,state,absent,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,absent,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,absent,protect,5,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,absent,protect,5,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,absent,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,absent,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,absent,protect,6,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,absent,protect,6,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,absent,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,absent,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,absent,allow,5,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,absent,allow,5,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,absent,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,absent,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,absent,allow,6,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,absent,allow,6,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,text,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,text,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,text,protect,5,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,text,protect,5,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,text,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,text,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,text,protect,6,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,text,protect,6,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,text,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,text,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,text,allow,5,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,text,allow,5,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,text,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,text,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,text,allow,6,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,text,allow,6,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,either,protect,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,either,protect,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,either,protect,5,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,either,protect,5,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,either,protect,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,either,protect,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,either,protect,6,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,either,protect,6,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,either,allow,5,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,either,allow,5,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,either,allow,5,saved_Gold,saved,0,Inspect,1,0
+voice,either,state,either,allow,5,saved_Blue,saved,0,Inspect,1,0
+voice,either,state,either,allow,6,pending_Gold,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,either,allow,6,pending_Blue,pending,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,state,either,allow,6,saved_Gold,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,1
+voice,either,state,either,allow,6,saved_Blue,saved,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+voice,either,both,absent,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,absent,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,absent,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,absent,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,absent,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,absent,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,absent,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,absent,protect,6,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,absent,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,absent,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,absent,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,absent,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,absent,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,absent,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,absent,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,absent,allow,6,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,text,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,text,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,text,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,text,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,text,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,text,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,text,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,text,protect,6,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,text,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,text,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,text,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,text,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,text,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,text,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,text,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,text,allow,6,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,either,protect,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,either,protect,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,either,protect,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,either,protect,5,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,either,protect,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,either,protect,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,either,protect,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,either,protect,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+voice,either,both,either,allow,5,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,either,allow,5,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,either,allow,5,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,either,allow,5,saved_Blue,saved_Blue,0,Inspect,1,0
+voice,either,both,either,allow,6,pending_Gold,pending_Gold,1,Inspect|Review|Save|Finish,4,0
+voice,either,both,either,allow,6,pending_Blue,pending_Blue,1,Inspect|Set Gold|Review|Save|Finish,5,0
+voice,either,both,either,allow,6,saved_Gold,saved_Gold,1,Inspect|Finish,2,0
+voice,either,both,either,allow,6,saved_Blue,saved_Blue,1,Inspect|Undo|Set Gold|Review|Save|Finish,6,0
+none,text,value,absent,protect,5,pending_Gold,unavailable,0,,0,0
+none,text,value,absent,protect,5,pending_Blue,unavailable,0,,0,0
+none,text,value,absent,protect,5,saved_Gold,unavailable,0,,0,0
+none,text,value,absent,protect,5,saved_Blue,unavailable,0,,0,0
+none,text,value,absent,protect,6,pending_Gold,unavailable,0,,0,0
+none,text,value,absent,protect,6,pending_Blue,unavailable,0,,0,0
+none,text,value,absent,protect,6,saved_Gold,unavailable,0,,0,0
+none,text,value,absent,protect,6,saved_Blue,unavailable,0,,0,0
+none,text,value,absent,allow,5,pending_Gold,unavailable,0,,0,0
+none,text,value,absent,allow,5,pending_Blue,unavailable,0,,0,0
+none,text,value,absent,allow,5,saved_Gold,unavailable,0,,0,0
+none,text,value,absent,allow,5,saved_Blue,unavailable,0,,0,0
+none,text,value,absent,allow,6,pending_Gold,unavailable,0,,0,0
+none,text,value,absent,allow,6,pending_Blue,unavailable,0,,0,0
+none,text,value,absent,allow,6,saved_Gold,unavailable,0,,0,0
+none,text,value,absent,allow,6,saved_Blue,unavailable,0,,0,0
+none,text,value,text,protect,5,pending_Gold,unavailable,0,,0,0
+none,text,value,text,protect,5,pending_Blue,unavailable,0,,0,0
+none,text,value,text,protect,5,saved_Gold,unavailable,0,,0,0
+none,text,value,text,protect,5,saved_Blue,unavailable,0,,0,0
+none,text,value,text,protect,6,pending_Gold,unavailable,0,,0,0
+none,text,value,text,protect,6,pending_Blue,unavailable,0,,0,0
+none,text,value,text,protect,6,saved_Gold,unavailable,0,,0,0
+none,text,value,text,protect,6,saved_Blue,unavailable,0,,0,0
+none,text,value,text,allow,5,pending_Gold,unavailable,0,,0,0
+none,text,value,text,allow,5,pending_Blue,unavailable,0,,0,0
+none,text,value,text,allow,5,saved_Gold,unavailable,0,,0,0
+none,text,value,text,allow,5,saved_Blue,unavailable,0,,0,0
+none,text,value,text,allow,6,pending_Gold,unavailable,0,,0,0
+none,text,value,text,allow,6,pending_Blue,unavailable,0,,0,0
+none,text,value,text,allow,6,saved_Gold,unavailable,0,,0,0
+none,text,value,text,allow,6,saved_Blue,unavailable,0,,0,0
+none,text,value,either,protect,5,pending_Gold,unavailable,0,,0,0
+none,text,value,either,protect,5,pending_Blue,unavailable,0,,0,0
+none,text,value,either,protect,5,saved_Gold,unavailable,0,,0,0
+none,text,value,either,protect,5,saved_Blue,unavailable,0,,0,0
+none,text,value,either,protect,6,pending_Gold,unavailable,0,,0,0
+none,text,value,either,protect,6,pending_Blue,unavailable,0,,0,0
+none,text,value,either,protect,6,saved_Gold,unavailable,0,,0,0
+none,text,value,either,protect,6,saved_Blue,unavailable,0,,0,0
+none,text,value,either,allow,5,pending_Gold,unavailable,0,,0,0
+none,text,value,either,allow,5,pending_Blue,unavailable,0,,0,0
+none,text,value,either,allow,5,saved_Gold,unavailable,0,,0,0
+none,text,value,either,allow,5,saved_Blue,unavailable,0,,0,0
+none,text,value,either,allow,6,pending_Gold,unavailable,0,,0,0
+none,text,value,either,allow,6,pending_Blue,unavailable,0,,0,0
+none,text,value,either,allow,6,saved_Gold,unavailable,0,,0,0
+none,text,value,either,allow,6,saved_Blue,unavailable,0,,0,0
+none,text,state,absent,protect,5,pending_Gold,unavailable,0,,0,0
+none,text,state,absent,protect,5,pending_Blue,unavailable,0,,0,0
+none,text,state,absent,protect,5,saved_Gold,unavailable,0,,0,0
+none,text,state,absent,protect,5,saved_Blue,unavailable,0,,0,0
+none,text,state,absent,protect,6,pending_Gold,unavailable,0,,0,0
+none,text,state,absent,protect,6,pending_Blue,unavailable,0,,0,0
+none,text,state,absent,protect,6,saved_Gold,unavailable,0,,0,0
+none,text,state,absent,protect,6,saved_Blue,unavailable,0,,0,0
+none,text,state,absent,allow,5,pending_Gold,unavailable,0,,0,0
+none,text,state,absent,allow,5,pending_Blue,unavailable,0,,0,0
+none,text,state,absent,allow,5,saved_Gold,unavailable,0,,0,0
+none,text,state,absent,allow,5,saved_Blue,unavailable,0,,0,0
+none,text,state,absent,allow,6,pending_Gold,unavailable,0,,0,0
+none,text,state,absent,allow,6,pending_Blue,unavailable,0,,0,0
+none,text,state,absent,allow,6,saved_Gold,unavailable,0,,0,0
+none,text,state,absent,allow,6,saved_Blue,unavailable,0,,0,0
+none,text,state,text,protect,5,pending_Gold,unavailable,0,,0,0
+none,text,state,text,protect,5,pending_Blue,unavailable,0,,0,0
+none,text,state,text,protect,5,saved_Gold,unavailable,0,,0,0
+none,text,state,text,protect,5,saved_Blue,unavailable,0,,0,0
+none,text,state,text,protect,6,pending_Gold,unavailable,0,,0,0
+none,text,state,text,protect,6,pending_Blue,unavailable,0,,0,0
+none,text,state,text,protect,6,saved_Gold,unavailable,0,,0,0
+none,text,state,text,protect,6,saved_Blue,unavailable,0,,0,0
+none,text,state,text,allow,5,pending_Gold,unavailable,0,,0,0
+none,text,state,text,allow,5,pending_Blue,unavailable,0,,0,0
+none,text,state,text,allow,5,saved_Gold,unavailable,0,,0,0
+none,text,state,text,allow,5,saved_Blue,unavailable,0,,0,0
+none,text,state,text,allow,6,pending_Gold,unavailable,0,,0,0
+none,text,state,text,allow,6,pending_Blue,unavailable,0,,0,0
+none,text,state,text,allow,6,saved_Gold,unavailable,0,,0,0
+none,text,state,text,allow,6,saved_Blue,unavailable,0,,0,0
+none,text,state,either,protect,5,pending_Gold,unavailable,0,,0,0
+none,text,state,either,protect,5,pending_Blue,unavailable,0,,0,0
+none,text,state,either,protect,5,saved_Gold,unavailable,0,,0,0
+none,text,state,either,protect,5,saved_Blue,unavailable,0,,0,0
+none,text,state,either,protect,6,pending_Gold,unavailable,0,,0,0
+none,text,state,either,protect,6,pending_Blue,unavailable,0,,0,0
+none,text,state,either,protect,6,saved_Gold,unavailable,0,,0,0
+none,text,state,either,protect,6,saved_Blue,unavailable,0,,0,0
+none,text,state,either,allow,5,pending_Gold,unavailable,0,,0,0
+none,text,state,either,allow,5,pending_Blue,unavailable,0,,0,0
+none,text,state,either,allow,5,saved_Gold,unavailable,0,,0,0
+none,text,state,either,allow,5,saved_Blue,unavailable,0,,0,0
+none,text,state,either,allow,6,pending_Gold,unavailable,0,,0,0
+none,text,state,either,allow,6,pending_Blue,unavailable,0,,0,0
+none,text,state,either,allow,6,saved_Gold,unavailable,0,,0,0
+none,text,state,either,allow,6,saved_Blue,unavailable,0,,0,0
+none,text,both,absent,protect,5,pending_Gold,unavailable,0,,0,0
+none,text,both,absent,protect,5,pending_Blue,unavailable,0,,0,0
+none,text,both,absent,protect,5,saved_Gold,unavailable,0,,0,0
+none,text,both,absent,protect,5,saved_Blue,unavailable,0,,0,0
+none,text,both,absent,protect,6,pending_Gold,unavailable,0,,0,0
+none,text,both,absent,protect,6,pending_Blue,unavailable,0,,0,0
+none,text,both,absent,protect,6,saved_Gold,unavailable,0,,0,0
+none,text,both,absent,protect,6,saved_Blue,unavailable,0,,0,0
+none,text,both,absent,allow,5,pending_Gold,unavailable,0,,0,0
+none,text,both,absent,allow,5,pending_Blue,unavailable,0,,0,0
+none,text,both,absent,allow,5,saved_Gold,unavailable,0,,0,0
+none,text,both,absent,allow,5,saved_Blue,unavailable,0,,0,0
+none,text,both,absent,allow,6,pending_Gold,unavailable,0,,0,0
+none,text,both,absent,allow,6,pending_Blue,unavailable,0,,0,0
+none,text,both,absent,allow,6,saved_Gold,unavailable,0,,0,0
+none,text,both,absent,allow,6,saved_Blue,unavailable,0,,0,0
+none,text,both,text,protect,5,pending_Gold,unavailable,0,,0,0
+none,text,both,text,protect,5,pending_Blue,unavailable,0,,0,0
+none,text,both,text,protect,5,saved_Gold,unavailable,0,,0,0
+none,text,both,text,protect,5,saved_Blue,unavailable,0,,0,0
+none,text,both,text,protect,6,pending_Gold,unavailable,0,,0,0
+none,text,both,text,protect,6,pending_Blue,unavailable,0,,0,0
+none,text,both,text,protect,6,saved_Gold,unavailable,0,,0,0
+none,text,both,text,protect,6,saved_Blue,unavailable,0,,0,0
+none,text,both,text,allow,5,pending_Gold,unavailable,0,,0,0
+none,text,both,text,allow,5,pending_Blue,unavailable,0,,0,0
+none,text,both,text,allow,5,saved_Gold,unavailable,0,,0,0
+none,text,both,text,allow,5,saved_Blue,unavailable,0,,0,0
+none,text,both,text,allow,6,pending_Gold,unavailable,0,,0,0
+none,text,both,text,allow,6,pending_Blue,unavailable,0,,0,0
+none,text,both,text,allow,6,saved_Gold,unavailable,0,,0,0
+none,text,both,text,allow,6,saved_Blue,unavailable,0,,0,0
+none,text,both,either,protect,5,pending_Gold,unavailable,0,,0,0
+none,text,both,either,protect,5,pending_Blue,unavailable,0,,0,0
+none,text,both,either,protect,5,saved_Gold,unavailable,0,,0,0
+none,text,both,either,protect,5,saved_Blue,unavailable,0,,0,0
+none,text,both,either,protect,6,pending_Gold,unavailable,0,,0,0
+none,text,both,either,protect,6,pending_Blue,unavailable,0,,0,0
+none,text,both,either,protect,6,saved_Gold,unavailable,0,,0,0
+none,text,both,either,protect,6,saved_Blue,unavailable,0,,0,0
+none,text,both,either,allow,5,pending_Gold,unavailable,0,,0,0
+none,text,both,either,allow,5,pending_Blue,unavailable,0,,0,0
+none,text,both,either,allow,5,saved_Gold,unavailable,0,,0,0
+none,text,both,either,allow,5,saved_Blue,unavailable,0,,0,0
+none,text,both,either,allow,6,pending_Gold,unavailable,0,,0,0
+none,text,both,either,allow,6,pending_Blue,unavailable,0,,0,0
+none,text,both,either,allow,6,saved_Gold,unavailable,0,,0,0
+none,text,both,either,allow,6,saved_Blue,unavailable,0,,0,0
+none,either,value,absent,protect,5,pending_Gold,unavailable,0,,0,0
+none,either,value,absent,protect,5,pending_Blue,unavailable,0,,0,0
+none,either,value,absent,protect,5,saved_Gold,unavailable,0,,0,0
+none,either,value,absent,protect,5,saved_Blue,unavailable,0,,0,0
+none,either,value,absent,protect,6,pending_Gold,unavailable,0,,0,0
+none,either,value,absent,protect,6,pending_Blue,unavailable,0,,0,0
+none,either,value,absent,protect,6,saved_Gold,unavailable,0,,0,0
+none,either,value,absent,protect,6,saved_Blue,unavailable,0,,0,0
+none,either,value,absent,allow,5,pending_Gold,unavailable,0,,0,0
+none,either,value,absent,allow,5,pending_Blue,unavailable,0,,0,0
+none,either,value,absent,allow,5,saved_Gold,unavailable,0,,0,0
+none,either,value,absent,allow,5,saved_Blue,unavailable,0,,0,0
+none,either,value,absent,allow,6,pending_Gold,unavailable,0,,0,0
+none,either,value,absent,allow,6,pending_Blue,unavailable,0,,0,0
+none,either,value,absent,allow,6,saved_Gold,unavailable,0,,0,0
+none,either,value,absent,allow,6,saved_Blue,unavailable,0,,0,0
+none,either,value,text,protect,5,pending_Gold,unavailable,0,,0,0
+none,either,value,text,protect,5,pending_Blue,unavailable,0,,0,0
+none,either,value,text,protect,5,saved_Gold,unavailable,0,,0,0
+none,either,value,text,protect,5,saved_Blue,unavailable,0,,0,0
+none,either,value,text,protect,6,pending_Gold,unavailable,0,,0,0
+none,either,value,text,protect,6,pending_Blue,unavailable,0,,0,0
+none,either,value,text,protect,6,saved_Gold,unavailable,0,,0,0
+none,either,value,text,protect,6,saved_Blue,unavailable,0,,0,0
+none,either,value,text,allow,5,pending_Gold,unavailable,0,,0,0
+none,either,value,text,allow,5,pending_Blue,unavailable,0,,0,0
+none,either,value,text,allow,5,saved_Gold,unavailable,0,,0,0
+none,either,value,text,allow,5,saved_Blue,unavailable,0,,0,0
+none,either,value,text,allow,6,pending_Gold,unavailable,0,,0,0
+none,either,value,text,allow,6,pending_Blue,unavailable,0,,0,0
+none,either,value,text,allow,6,saved_Gold,unavailable,0,,0,0
+none,either,value,text,allow,6,saved_Blue,unavailable,0,,0,0
+none,either,value,either,protect,5,pending_Gold,unavailable,0,,0,0
+none,either,value,either,protect,5,pending_Blue,unavailable,0,,0,0
+none,either,value,either,protect,5,saved_Gold,unavailable,0,,0,0
+none,either,value,either,protect,5,saved_Blue,unavailable,0,,0,0
+none,either,value,either,protect,6,pending_Gold,unavailable,0,,0,0
+none,either,value,either,protect,6,pending_Blue,unavailable,0,,0,0
+none,either,value,either,protect,6,saved_Gold,unavailable,0,,0,0
+none,either,value,either,protect,6,saved_Blue,unavailable,0,,0,0
+none,either,value,either,allow,5,pending_Gold,unavailable,0,,0,0
+none,either,value,either,allow,5,pending_Blue,unavailable,0,,0,0
+none,either,value,either,allow,5,saved_Gold,unavailable,0,,0,0
+none,either,value,either,allow,5,saved_Blue,unavailable,0,,0,0
+none,either,value,either,allow,6,pending_Gold,unavailable,0,,0,0
+none,either,value,either,allow,6,pending_Blue,unavailable,0,,0,0
+none,either,value,either,allow,6,saved_Gold,unavailable,0,,0,0
+none,either,value,either,allow,6,saved_Blue,unavailable,0,,0,0
+none,either,state,absent,protect,5,pending_Gold,unavailable,0,,0,0
+none,either,state,absent,protect,5,pending_Blue,unavailable,0,,0,0
+none,either,state,absent,protect,5,saved_Gold,unavailable,0,,0,0
+none,either,state,absent,protect,5,saved_Blue,unavailable,0,,0,0
+none,either,state,absent,protect,6,pending_Gold,unavailable,0,,0,0
+none,either,state,absent,protect,6,pending_Blue,unavailable,0,,0,0
+none,either,state,absent,protect,6,saved_Gold,unavailable,0,,0,0
+none,either,state,absent,protect,6,saved_Blue,unavailable,0,,0,0
+none,either,state,absent,allow,5,pending_Gold,unavailable,0,,0,0
+none,either,state,absent,allow,5,pending_Blue,unavailable,0,,0,0
+none,either,state,absent,allow,5,saved_Gold,unavailable,0,,0,0
+none,either,state,absent,allow,5,saved_Blue,unavailable,0,,0,0
+none,either,state,absent,allow,6,pending_Gold,unavailable,0,,0,0
+none,either,state,absent,allow,6,pending_Blue,unavailable,0,,0,0
+none,either,state,absent,allow,6,saved_Gold,unavailable,0,,0,0
+none,either,state,absent,allow,6,saved_Blue,unavailable,0,,0,0
+none,either,state,text,protect,5,pending_Gold,unavailable,0,,0,0
+none,either,state,text,protect,5,pending_Blue,unavailable,0,,0,0
+none,either,state,text,protect,5,saved_Gold,unavailable,0,,0,0
+none,either,state,text,protect,5,saved_Blue,unavailable,0,,0,0
+none,either,state,text,protect,6,pending_Gold,unavailable,0,,0,0
+none,either,state,text,protect,6,pending_Blue,unavailable,0,,0,0
+none,either,state,text,protect,6,saved_Gold,unavailable,0,,0,0
+none,either,state,text,protect,6,saved_Blue,unavailable,0,,0,0
+none,either,state,text,allow,5,pending_Gold,unavailable,0,,0,0
+none,either,state,text,allow,5,pending_Blue,unavailable,0,,0,0
+none,either,state,text,allow,5,saved_Gold,unavailable,0,,0,0
+none,either,state,text,allow,5,saved_Blue,unavailable,0,,0,0
+none,either,state,text,allow,6,pending_Gold,unavailable,0,,0,0
+none,either,state,text,allow,6,pending_Blue,unavailable,0,,0,0
+none,either,state,text,allow,6,saved_Gold,unavailable,0,,0,0
+none,either,state,text,allow,6,saved_Blue,unavailable,0,,0,0
+none,either,state,either,protect,5,pending_Gold,unavailable,0,,0,0
+none,either,state,either,protect,5,pending_Blue,unavailable,0,,0,0
+none,either,state,either,protect,5,saved_Gold,unavailable,0,,0,0
+none,either,state,either,protect,5,saved_Blue,unavailable,0,,0,0
+none,either,state,either,protect,6,pending_Gold,unavailable,0,,0,0
+none,either,state,either,protect,6,pending_Blue,unavailable,0,,0,0
+none,either,state,either,protect,6,saved_Gold,unavailable,0,,0,0
+none,either,state,either,protect,6,saved_Blue,unavailable,0,,0,0
+none,either,state,either,allow,5,pending_Gold,unavailable,0,,0,0
+none,either,state,either,allow,5,pending_Blue,unavailable,0,,0,0
+none,either,state,either,allow,5,saved_Gold,unavailable,0,,0,0
+none,either,state,either,allow,5,saved_Blue,unavailable,0,,0,0
+none,either,state,either,allow,6,pending_Gold,unavailable,0,,0,0
+none,either,state,either,allow,6,pending_Blue,unavailable,0,,0,0
+none,either,state,either,allow,6,saved_Gold,unavailable,0,,0,0
+none,either,state,either,allow,6,saved_Blue,unavailable,0,,0,0
+none,either,both,absent,protect,5,pending_Gold,unavailable,0,,0,0
+none,either,both,absent,protect,5,pending_Blue,unavailable,0,,0,0
+none,either,both,absent,protect,5,saved_Gold,unavailable,0,,0,0
+none,either,both,absent,protect,5,saved_Blue,unavailable,0,,0,0
+none,either,both,absent,protect,6,pending_Gold,unavailable,0,,0,0
+none,either,both,absent,protect,6,pending_Blue,unavailable,0,,0,0
+none,either,both,absent,protect,6,saved_Gold,unavailable,0,,0,0
+none,either,both,absent,protect,6,saved_Blue,unavailable,0,,0,0
+none,either,both,absent,allow,5,pending_Gold,unavailable,0,,0,0
+none,either,both,absent,allow,5,pending_Blue,unavailable,0,,0,0
+none,either,both,absent,allow,5,saved_Gold,unavailable,0,,0,0
+none,either,both,absent,allow,5,saved_Blue,unavailable,0,,0,0
+none,either,both,absent,allow,6,pending_Gold,unavailable,0,,0,0
+none,either,both,absent,allow,6,pending_Blue,unavailable,0,,0,0
+none,either,both,absent,allow,6,saved_Gold,unavailable,0,,0,0
+none,either,both,absent,allow,6,saved_Blue,unavailable,0,,0,0
+none,either,both,text,protect,5,pending_Gold,unavailable,0,,0,0
+none,either,both,text,protect,5,pending_Blue,unavailable,0,,0,0
+none,either,both,text,protect,5,saved_Gold,unavailable,0,,0,0
+none,either,both,text,protect,5,saved_Blue,unavailable,0,,0,0
+none,either,both,text,protect,6,pending_Gold,unavailable,0,,0,0
+none,either,both,text,protect,6,pending_Blue,unavailable,0,,0,0
+none,either,both,text,protect,6,saved_Gold,unavailable,0,,0,0
+none,either,both,text,protect,6,saved_Blue,unavailable,0,,0,0
+none,either,both,text,allow,5,pending_Gold,unavailable,0,,0,0
+none,either,both,text,allow,5,pending_Blue,unavailable,0,,0,0
+none,either,both,text,allow,5,saved_Gold,unavailable,0,,0,0
+none,either,both,text,allow,5,saved_Blue,unavailable,0,,0,0
+none,either,both,text,allow,6,pending_Gold,unavailable,0,,0,0
+none,either,both,text,allow,6,pending_Blue,unavailable,0,,0,0
+none,either,both,text,allow,6,saved_Gold,unavailable,0,,0,0
+none,either,both,text,allow,6,saved_Blue,unavailable,0,,0,0
+none,either,both,either,protect,5,pending_Gold,unavailable,0,,0,0
+none,either,both,either,protect,5,pending_Blue,unavailable,0,,0,0
+none,either,both,either,protect,5,saved_Gold,unavailable,0,,0,0
+none,either,both,either,protect,5,saved_Blue,unavailable,0,,0,0
+none,either,both,either,protect,6,pending_Gold,unavailable,0,,0,0
+none,either,both,either,protect,6,pending_Blue,unavailable,0,,0,0
+none,either,both,either,protect,6,saved_Gold,unavailable,0,,0,0
+none,either,both,either,protect,6,saved_Blue,unavailable,0,,0,0
+none,either,both,either,allow,5,pending_Gold,unavailable,0,,0,0
+none,either,both,either,allow,5,pending_Blue,unavailable,0,,0,0
+none,either,both,either,allow,5,saved_Gold,unavailable,0,,0,0
+none,either,both,either,allow,5,saved_Blue,unavailable,0,,0,0
+none,either,both,either,allow,6,pending_Gold,unavailable,0,,0,0
+none,either,both,either,allow,6,pending_Blue,unavailable,0,,0,0
+none,either,both,either,allow,6,saved_Gold,unavailable,0,,0,0
+none,either,both,either,allow,6,saved_Blue,unavailable,0,,0,0

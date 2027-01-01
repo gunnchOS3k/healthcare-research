@@ -1,0 +1,18 @@
+candidate,check,value,unit
+A02,missing,116,ten-minute observations
+A02,observed_diversion,29.5546,percent
+A02,within_window_ceiling,417.0,hours under common-grid assumptions
+A02,rounded_mean_implied_floor,431.05,hours
+A02,minimum_incompatibility,14.05,hours under common-grid assumptions
+G11,litres_same_reduction,39.48,percent in both abstracts
+G11,litres_z_p_pair_equal,0,"1 yes, 0 no"
+G11,kilograms_same_reduction,15.44,percent in both abstracts
+G11,kilograms_z_p_pair_equal,0,"1 yes, 0 no"
+G14,events,6239,modeled events
+G14,low_usd,27756353,projected USD
+G14,high_usd,69075204,projected USD
+G14,high_minus_abstract,1075204,projected USD
+G18,current_columns,7,jurisdictions in Table 3
+G18,explicit_answers,5,Table 3 repository jurisdictions
+G18,yes_among_explicit,3/5,descriptive fraction
+G18,sensitivity_omit_NB,1/2,fraction holding corrected row labels fixed

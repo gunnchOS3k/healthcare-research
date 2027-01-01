@@ -1,0 +1,18 @@
+test_equal_weeks_recover_original_decisions (test_allocation.Districts.test_equal_weeks_recover_original_decisions) ... ok
+test_minimum_and_staff_boundary (test_allocation.Districts.test_minimum_and_staff_boundary) ... ok
+test_pair_feasibility_and_independent_frontiers (test_allocation.Districts.test_pair_feasibility_and_independent_frontiers) ... ok
+test_clean_byte_replay (test_allocation.Evidence.test_clean_byte_replay) ... ok
+test_local_links_and_graphics (test_allocation.Evidence.test_local_links_and_graphics) ... ok
+test_matching_original_controls (test_allocation.Evidence.test_matching_original_controls) ... ok
+test_bit_masks_rebuild_all_worst_states (test_allocation.Partners.test_bit_masks_rebuild_all_worst_states) ... ok
+test_distinct_worst_states (test_allocation.Partners.test_distinct_worst_states) ... ok
+test_annual_cash_from_dates_and_thresholds (test_allocation.Strategy.test_annual_cash_from_dates_and_thresholds) ... ok
+test_posthoc_crossing_via_subtraction (test_allocation.Strategy.test_posthoc_crossing_via_subtraction) ... ok
+test_independent_rebuild_from_frozen_sources (test_practice.PracticePacket.test_independent_rebuild_from_frozen_sources) ... ok
+test_isolated_builder_and_changed_input (test_practice.PracticePacket.test_isolated_builder_and_changed_input) ... ok
+test_only_prompts_and_original_csv (test_practice.PracticePacket.test_only_prompts_and_original_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.799s
+
+OK

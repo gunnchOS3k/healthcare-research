@@ -1,0 +1,5 @@
+left,right,input,left_run_lines,right_run_lines,left_in_text,right_in_text,key,left_rows,right_rows,common_keys,fields_equal_for_all_common_keys,equal_bytes,left_sha256,right_sha256
+B02,F01,windows.csv,43,121,1,1,end_min,12,12,12,expected_packets|mean_abs_gyro_dps|received_packets,1,d7a31a90c7e9852d2dd18b6b2b3ed6dae5c0e54bded93b7fb1f23bbcf8aa8192,d7a31a90c7e9852d2dd18b6b2b3ed6dae5c0e54bded93b7fb1f23bbcf8aa8192
+D01,D02,tracts.csv,167,130,1,0,GEO_ID,206,206,206,NAME|lat|lon,0,4ec9a90526744afb07efa08e495203ae8575613dfebb1c59e8875c07b97a08e2,6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215
+D01,G09,tracts.csv,167,23,1,1,GEO_ID,206,206,206,NAME|lat|lon,0,4ec9a90526744afb07efa08e495203ae8575613dfebb1c59e8875c07b97a08e2,6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215
+D02,G09,tracts.csv,130,23,0,1,GEO_ID,206,206,206,B08201_E001|B08201_E002|B08201_M001|B08201_M002|NAME|lat|lon,1,6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215,6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215

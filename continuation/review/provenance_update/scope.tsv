@@ -1,0 +1,51 @@
+paper_id	pilot	history	document_id	activity	local_use_line	worked_lines
+A01	EX-01	standalone	A01	Visit linkage failure under balanced counts	15	13-18
+A02	HA-01	standalone	A02	Staffing rule training and opening-load evaluation	3	7-25
+A03	HF-05	no_text		Weekly slots with shared relief and absences	13	7-26
+A04	HW-01	standalone	A04	Departure definitions and survey nonresponse	9	46-53
+A05	HF-01	standalone	A05	Budget overlap in existing finance decisions	19	7-28
+A06	HS-03	no_text		Launch calendar with shared night coverage	17	7-15
+A07	HE-04	no_text		Contract commitment before information arrives	11	7-15
+B01	WR-01	no_text		Continuity of readings in a condensed report	13	9-23
+B02	HI-05	standalone	B02	Matching a return to the correct source revision	12	45-50
+B03	HI-03	standalone	B03	Missing observations and mean shifts	17	23-29
+B04	AI-05	no_text		Shared review capacity under an appeal	9	7-19
+B05	AI-01	standalone	B05	Forecast ranking under alternative shortage weights	12	7-26
+C01	WR-01	standalone	C01	Pulse timing with a shifting mount	9	48-55
+C02	WR-02	no_text		Frequency selection under timing changes	9	19-33
+C03	WR-03	no_text		Coincident missing readings across transfers	12	17-29
+C04	WR-04	no_text		Requesting confirmation after an ambiguous signal	13	24-31
+C05	WR-05	no_text		Rotation choice under counting error	8	15-22
+D01	PH-02	standalone	D01	Tract contrasts and household precision		24-33
+D02	PH-01	standalone	D02	Survey denominators and return travel	12	23-30
+D03	PH-03	no_text		Directory verification and availability bounds	8	22-37
+D04	PH-05	no_text		Error state after a practice form correction	8	17-26
+E01	HG-02	no_text		Selective exclusion from a shared summary	12	43-52
+E02	HC-01	no_text		Retry slots and delayed confirmation	12	19-27
+E03	HC-03	no_text		Independent proposals versus receipt counts	12	13-34
+E04	HC-04	no_text		Backup timing under equal outage totals	12	7-21
+E05	HG-03	no_text		Review currency at a fixed deadline	11	19-39
+F01	DH-01	standalone	F01	Transmission delay versus processing time	5	7-25
+F02	EX-03	no_text		Correction time in existing cost evidence	15	15-24
+F03	GH-01	no_text		Comparability of correction checklists	9	15-31
+F04	EX-02	no_text		Office service coverage under energy limits		7-28
+G01	SC-01	standalone	G01	Stock reservation and late release	7	16-23
+G02	FS-02	no_text		Room turnover clock and transport timing	14	40-47
+G03	HW-02	standalone	G03	Task completion across a staffing break	12	9-26
+G04	VC-01	standalone	G04	Advance settlement and cash timing in existing ledgers	9	20-35
+G05	OR-01	standalone	G05	Recovery clock and blocked room arithmetic	14	16-27
+G06	PE-02	no_text		Rounded waiting time and threshold flags	5	13-24
+G07	SP-01	no_text		Seasonal demand and geographic service floors	9	18-34
+G08	SP-03	no_text		Reply deadlines and ownership evidence	15	9-16
+G09	CP-02	standalone	G09	Shared tracts and paired variance contrasts	8	7-17
+G10	EX-05	no_text		Delayed stock reports and transfer direction	12	7-20
+G11	SC-05	no_text		Packaging and lighting under one ceiling	13	7-26
+G12	DH-02	no_text		Lower-cost bid and expiry windows	11	11-22
+G13	RA-02	standalone	G13	Common opening action under unknown absences	17	26-47
+G14	HW-03	no_text		Released hours and replacement cost	15	7-22
+G15	PH-02	no_text		Activation opportunities and denominators	8	7-19
+G16	CP-04	no_text		Priority for two referral follow-ups	9	7-22
+G17	HE-04	no_text		Scoring a partial decision record		7-13
+G18	OR-05	no_text		Arrival and service confirmation	8	7-21
+G19	EX-03	no_text		Interrupted save and observable state	14	7-26
+G20	HQ-05	component_only	QI01	Reproduction of published outputs versus decisions	8	15-33

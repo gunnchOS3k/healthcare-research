@@ -1,0 +1,12 @@
+candidate	file
+A04	reading_a04/results/scenarios.csv
+A05	reading_a05/results/paired.csv
+A06	reading_a06/results/comparisons.csv
+A07	reading_a07/contracts.csv
+G04	payment_windows/results/VC-02.csv
+G08	reading_g08/results/adjacent.csv
+G11	reading_g11/results/comparison.csv
+G12	reading_g12/results/windows.csv
+G13	reading_g13/results/comparison.csv
+G14	reading_g14/results/terms.csv
+G17	reading_g17/forms.csv

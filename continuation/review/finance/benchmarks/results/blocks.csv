@@ -1,0 +1,17 @@
+block_minutes,subscribe_pattern,purchase_pattern,zero_choice,max_gap_choice,subscribe_low,subscribe_high,purchase_low,purchase_high,paired_low,paired_high,unpaired_low,unpaired_high,min_witness_choice,max_witness_choice,universal_choice
+6,aligned,aligned,purchase,purchase,39942.15,39942.15,41476.35,41476.35,1534.20,1534.20,1534.20,1534.20,purchase,purchase,purchase
+6,aligned,crossed,subscribe,subscribe,39942.15,39942.15,-25501.85,-25501.85,-65444.00,-65444.00,-65444.00,-65444.00,subscribe,subscribe,subscribe
+6,crossed,aligned,purchase,purchase,-31321.76,-31321.76,41476.35,41476.35,72798.11,72798.11,72798.11,72798.11,purchase,purchase,purchase
+6,crossed,crossed,manual,manual,-31321.76,-31321.76,-25501.85,-25501.85,5819.92,5819.92,5819.92,5819.92,manual,manual,manual
+30,aligned,aligned,purchase,purchase,32863.64,59922.87,33207.36,60266.59,343.72,6296.11,-26715.50,27402.95,purchase,purchase,purchase
+30,aligned,crossed,subscribe,subscribe,32863.64,59922.87,-36065.56,-9006.33,-68929.20,-51503.19,-95988.43,-41869.97,subscribe,subscribe,subscribe
+30,crossed,aligned,purchase,purchase,-42361.67,-15302.44,33207.36,60266.59,60523.97,76759.51,48509.80,102628.26,purchase,purchase,purchase
+30,crossed,crossed,manual,manual,-42361.67,-15302.44,-36065.56,-9006.33,3915.15,6296.11,-20763.12,33355.33,manual,manual,manual
+60,aligned,aligned,purchase,purchase,11756.79,65875.25,12100.51,66218.97,343.72,12248.49,-53774.73,54462.18,purchase,purchase,purchase
+60,aligned,crossed,subscribe,subscribe,11756.79,65875.25,-42017.94,12100.51,-95988.43,-41869.97,-107893.19,343.72,subscribe,subscribe,subscribe
+60,crossed,aligned,purchase,purchase,-42361.67,11756.79,12100.51,66218.97,49700.28,99056.83,343.72,108580.64,purchase,purchase,purchase
+60,crossed,crossed,manual,purchase,-42361.67,11756.79,-42017.94,12100.51,343.72,12248.49,-53774.73,54462.18,manual,manual,depends
+120,aligned,aligned,manual,subscribe,-30456.91,77780.01,-42017.94,66218.97,-11561.04,12248.49,-119797.95,96675.88,manual,manual,depends
+120,aligned,crossed,manual,subscribe,-30456.91,77780.01,-42017.94,66218.97,-95988.43,12248.49,-119797.95,96675.88,subscribe,manual,depends
+120,crossed,aligned,manual,purchase,-54266.43,53970.49,-42017.94,66218.97,2724.68,101437.78,-95988.43,120485.40,manual,purchase,depends
+120,crossed,crossed,manual,purchase,-54266.43,53970.49,-42017.94,66218.97,-11561.04,12248.49,-95988.43,120485.40,manual,manual,depends

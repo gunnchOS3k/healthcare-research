@@ -1,0 +1,193 @@
+setting,task,role,required,visible,missing,extra,possible
+existing omit none,book,booking,slot type,language reason slot token type,,language reason token,1
+existing omit none,reschedule,booking,slot type token,language reason slot token type,,language reason,1
+existing omit none,remind,contact,slot token,language slot token type,,language type,1
+existing omit none,translate,contact,slot token language,language slot token type,,type,1
+existing omit none,count,analysis,slot,language slot type,,language type,1
+existing omit none,stratify,analysis,slot type,language slot type,,language,1
+existing omit none,approve,supervisor,slot type reason,language reason slot token type,,language token,1
+existing omit none,review_route,supervisor,slot reason language,language reason slot token type,,token type,1
+existing omit language,book,booking,slot type,reason slot token type,,reason token,1
+existing omit language,reschedule,booking,slot type token,reason slot token type,,reason,1
+existing omit language,remind,contact,slot token,slot token type,,type,1
+existing omit language,translate,contact,slot token language,slot token type,language,type,0
+existing omit language,count,analysis,slot,slot type,,type,1
+existing omit language,stratify,analysis,slot type,slot type,,,1
+existing omit language,approve,supervisor,slot type reason,reason slot token type,,token,1
+existing omit language,review_route,supervisor,slot reason language,reason slot token type,language,token type,0
+existing omit reason,book,booking,slot type,language slot token type,,language token,1
+existing omit reason,reschedule,booking,slot type token,language slot token type,,language,1
+existing omit reason,remind,contact,slot token,language slot token type,,language type,1
+existing omit reason,translate,contact,slot token language,language slot token type,,type,1
+existing omit reason,count,analysis,slot,language slot type,,language type,1
+existing omit reason,stratify,analysis,slot type,language slot type,,language,1
+existing omit reason,approve,supervisor,slot type reason,language slot token type,reason,language token,0
+existing omit reason,review_route,supervisor,slot reason language,language slot token type,reason,token type,0
+existing omit slot,book,booking,slot type,language reason token type,slot,language reason token,0
+existing omit slot,reschedule,booking,slot type token,language reason token type,slot,language reason,0
+existing omit slot,remind,contact,slot token,language token type,slot,language type,0
+existing omit slot,translate,contact,slot token language,language token type,slot,type,0
+existing omit slot,count,analysis,slot,language type,slot,language type,0
+existing omit slot,stratify,analysis,slot type,language type,slot,language,0
+existing omit slot,approve,supervisor,slot type reason,language reason token type,slot,language token,0
+existing omit slot,review_route,supervisor,slot reason language,language reason token type,slot,token type,0
+existing omit token,book,booking,slot type,language reason slot type,,language reason,1
+existing omit token,reschedule,booking,slot type token,language reason slot type,token,language reason,0
+existing omit token,remind,contact,slot token,language slot type,token,language type,0
+existing omit token,translate,contact,slot token language,language slot type,token,type,0
+existing omit token,count,analysis,slot,language slot type,,language type,1
+existing omit token,stratify,analysis,slot type,language slot type,,language,1
+existing omit token,approve,supervisor,slot type reason,language reason slot type,,language,1
+existing omit token,review_route,supervisor,slot reason language,language reason slot type,,type,1
+existing omit type,book,booking,slot type,language reason slot token,type,language reason token,0
+existing omit type,reschedule,booking,slot type token,language reason slot token,type,language reason,0
+existing omit type,remind,contact,slot token,language slot token,,language,1
+existing omit type,translate,contact,slot token language,language slot token,,,1
+existing omit type,count,analysis,slot,language slot,,language,1
+existing omit type,stratify,analysis,slot type,language slot,type,language,0
+existing omit type,approve,supervisor,slot type reason,language reason slot token,type,language token,0
+existing omit type,review_route,supervisor,slot reason language,language reason slot token,,token,1
+reduced omit none,book,booking,slot type,slot type,,,1
+reduced omit none,reschedule,booking,slot type token,slot type,token,,0
+reduced omit none,remind,contact,slot token,slot token,,,1
+reduced omit none,translate,contact,slot token language,slot token,language,,0
+reduced omit none,count,analysis,slot,slot,,,1
+reduced omit none,stratify,analysis,slot type,slot,type,,0
+reduced omit none,approve,supervisor,slot type reason,reason slot,type,,0
+reduced omit none,review_route,supervisor,slot reason language,reason slot,language,,0
+reduced omit language,book,booking,slot type,slot type,,,1
+reduced omit language,reschedule,booking,slot type token,slot type,token,,0
+reduced omit language,remind,contact,slot token,slot token,,,1
+reduced omit language,translate,contact,slot token language,slot token,language,,0
+reduced omit language,count,analysis,slot,slot,,,1
+reduced omit language,stratify,analysis,slot type,slot,type,,0
+reduced omit language,approve,supervisor,slot type reason,reason slot,type,,0
+reduced omit language,review_route,supervisor,slot reason language,reason slot,language,,0
+reduced omit reason,book,booking,slot type,slot type,,,1
+reduced omit reason,reschedule,booking,slot type token,slot type,token,,0
+reduced omit reason,remind,contact,slot token,slot token,,,1
+reduced omit reason,translate,contact,slot token language,slot token,language,,0
+reduced omit reason,count,analysis,slot,slot,,,1
+reduced omit reason,stratify,analysis,slot type,slot,type,,0
+reduced omit reason,approve,supervisor,slot type reason,slot,reason type,,0
+reduced omit reason,review_route,supervisor,slot reason language,slot,language reason,,0
+reduced omit slot,book,booking,slot type,type,slot,,0
+reduced omit slot,reschedule,booking,slot type token,type,slot token,,0
+reduced omit slot,remind,contact,slot token,token,slot,,0
+reduced omit slot,translate,contact,slot token language,token,language slot,,0
+reduced omit slot,count,analysis,slot,,slot,,0
+reduced omit slot,stratify,analysis,slot type,,slot type,,0
+reduced omit slot,approve,supervisor,slot type reason,reason,slot type,,0
+reduced omit slot,review_route,supervisor,slot reason language,reason,language slot,,0
+reduced omit token,book,booking,slot type,slot type,,,1
+reduced omit token,reschedule,booking,slot type token,slot type,token,,0
+reduced omit token,remind,contact,slot token,slot,token,,0
+reduced omit token,translate,contact,slot token language,slot,language token,,0
+reduced omit token,count,analysis,slot,slot,,,1
+reduced omit token,stratify,analysis,slot type,slot,type,,0
+reduced omit token,approve,supervisor,slot type reason,reason slot,type,,0
+reduced omit token,review_route,supervisor,slot reason language,reason slot,language,,0
+reduced omit type,book,booking,slot type,slot,type,,0
+reduced omit type,reschedule,booking,slot type token,slot,token type,,0
+reduced omit type,remind,contact,slot token,slot token,,,1
+reduced omit type,translate,contact,slot token language,slot token,language,,0
+reduced omit type,count,analysis,slot,slot,,,1
+reduced omit type,stratify,analysis,slot type,slot,type,,0
+reduced omit type,approve,supervisor,slot type reason,reason slot,type,,0
+reduced omit type,review_route,supervisor,slot reason language,reason slot,language,,0
+union omit none,book,booking,slot type,slot token type,,token,1
+union omit none,reschedule,booking,slot type token,slot token type,,,1
+union omit none,remind,contact,slot token,language slot token,,language,1
+union omit none,translate,contact,slot token language,language slot token,,,1
+union omit none,count,analysis,slot,slot type,,type,1
+union omit none,stratify,analysis,slot type,slot type,,,1
+union omit none,approve,supervisor,slot type reason,language reason slot type,,language,1
+union omit none,review_route,supervisor,slot reason language,language reason slot type,,type,1
+union omit language,book,booking,slot type,slot token type,,token,1
+union omit language,reschedule,booking,slot type token,slot token type,,,1
+union omit language,remind,contact,slot token,slot token,,,1
+union omit language,translate,contact,slot token language,slot token,language,,0
+union omit language,count,analysis,slot,slot type,,type,1
+union omit language,stratify,analysis,slot type,slot type,,,1
+union omit language,approve,supervisor,slot type reason,reason slot type,,,1
+union omit language,review_route,supervisor,slot reason language,reason slot type,language,type,0
+union omit reason,book,booking,slot type,slot token type,,token,1
+union omit reason,reschedule,booking,slot type token,slot token type,,,1
+union omit reason,remind,contact,slot token,language slot token,,language,1
+union omit reason,translate,contact,slot token language,language slot token,,,1
+union omit reason,count,analysis,slot,slot type,,type,1
+union omit reason,stratify,analysis,slot type,slot type,,,1
+union omit reason,approve,supervisor,slot type reason,language slot type,reason,language,0
+union omit reason,review_route,supervisor,slot reason language,language slot type,reason,type,0
+union omit slot,book,booking,slot type,token type,slot,token,0
+union omit slot,reschedule,booking,slot type token,token type,slot,,0
+union omit slot,remind,contact,slot token,language token,slot,language,0
+union omit slot,translate,contact,slot token language,language token,slot,,0
+union omit slot,count,analysis,slot,type,slot,type,0
+union omit slot,stratify,analysis,slot type,type,slot,,0
+union omit slot,approve,supervisor,slot type reason,language reason type,slot,language,0
+union omit slot,review_route,supervisor,slot reason language,language reason type,slot,type,0
+union omit token,book,booking,slot type,slot type,,,1
+union omit token,reschedule,booking,slot type token,slot type,token,,0
+union omit token,remind,contact,slot token,language slot,token,language,0
+union omit token,translate,contact,slot token language,language slot,token,,0
+union omit token,count,analysis,slot,slot type,,type,1
+union omit token,stratify,analysis,slot type,slot type,,,1
+union omit token,approve,supervisor,slot type reason,language reason slot type,,language,1
+union omit token,review_route,supervisor,slot reason language,language reason slot type,,type,1
+union omit type,book,booking,slot type,slot token,type,token,0
+union omit type,reschedule,booking,slot type token,slot token,type,,0
+union omit type,remind,contact,slot token,language slot token,,language,1
+union omit type,translate,contact,slot token language,language slot token,,,1
+union omit type,count,analysis,slot,slot,,,1
+union omit type,stratify,analysis,slot type,slot,type,,0
+union omit type,approve,supervisor,slot type reason,language reason slot,type,language,0
+union omit type,review_route,supervisor,slot reason language,language reason slot,,,1
+task omit none,book,booking,slot type,slot type,,,1
+task omit none,reschedule,booking,slot type token,slot token type,,,1
+task omit none,remind,contact,slot token,slot token,,,1
+task omit none,translate,contact,slot token language,language slot token,,,1
+task omit none,count,analysis,slot,slot,,,1
+task omit none,stratify,analysis,slot type,slot type,,,1
+task omit none,approve,supervisor,slot type reason,reason slot type,,,1
+task omit none,review_route,supervisor,slot reason language,language reason slot,,,1
+task omit language,book,booking,slot type,slot type,,,1
+task omit language,reschedule,booking,slot type token,slot token type,,,1
+task omit language,remind,contact,slot token,slot token,,,1
+task omit language,translate,contact,slot token language,slot token,language,,0
+task omit language,count,analysis,slot,slot,,,1
+task omit language,stratify,analysis,slot type,slot type,,,1
+task omit language,approve,supervisor,slot type reason,reason slot type,,,1
+task omit language,review_route,supervisor,slot reason language,reason slot,language,,0
+task omit reason,book,booking,slot type,slot type,,,1
+task omit reason,reschedule,booking,slot type token,slot token type,,,1
+task omit reason,remind,contact,slot token,slot token,,,1
+task omit reason,translate,contact,slot token language,language slot token,,,1
+task omit reason,count,analysis,slot,slot,,,1
+task omit reason,stratify,analysis,slot type,slot type,,,1
+task omit reason,approve,supervisor,slot type reason,slot type,reason,,0
+task omit reason,review_route,supervisor,slot reason language,language slot,reason,,0
+task omit slot,book,booking,slot type,type,slot,,0
+task omit slot,reschedule,booking,slot type token,token type,slot,,0
+task omit slot,remind,contact,slot token,token,slot,,0
+task omit slot,translate,contact,slot token language,language token,slot,,0
+task omit slot,count,analysis,slot,,slot,,0
+task omit slot,stratify,analysis,slot type,type,slot,,0
+task omit slot,approve,supervisor,slot type reason,reason type,slot,,0
+task omit slot,review_route,supervisor,slot reason language,language reason,slot,,0
+task omit token,book,booking,slot type,slot type,,,1
+task omit token,reschedule,booking,slot type token,slot type,token,,0
+task omit token,remind,contact,slot token,slot,token,,0
+task omit token,translate,contact,slot token language,language slot,token,,0
+task omit token,count,analysis,slot,slot,,,1
+task omit token,stratify,analysis,slot type,slot type,,,1
+task omit token,approve,supervisor,slot type reason,reason slot type,,,1
+task omit token,review_route,supervisor,slot reason language,language reason slot,,,1
+task omit type,book,booking,slot type,slot,type,,0
+task omit type,reschedule,booking,slot type token,slot token,type,,0
+task omit type,remind,contact,slot token,slot token,,,1
+task omit type,translate,contact,slot token language,language slot token,,,1
+task omit type,count,analysis,slot,slot,,,1
+task omit type,stratify,analysis,slot type,slot,type,,0
+task omit type,approve,supervisor,slot type reason,reason slot,type,,0
+task omit type,review_route,supervisor,slot reason language,language reason slot,,,1

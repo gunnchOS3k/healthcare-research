@@ -1,0 +1,769 @@
+order,gap,mode,keep,role,task,start,required,at_open,inherited_only,absent
+source,0,task,0,booking,book,0,slot type,slot type,,
+source,0,task,0,booking,reschedule,4,slot token type,slot token type,,
+source,0,task,0,contact,remind,0,slot token,slot token,,
+source,0,task,0,contact,translate,4,language slot token,language slot token,,
+source,0,task,0,analysis,count,0,slot,slot,,
+source,0,task,0,analysis,stratify,4,slot type,slot type,,
+source,0,task,0,supervisor,approve,0,reason slot type,reason slot type,,
+source,0,task,0,supervisor,review_route,4,language reason slot,language reason slot,,
+source,0,task,2,booking,book,0,slot type,slot type,,
+source,0,task,2,booking,reschedule,4,slot token type,slot token type,,
+source,0,task,2,contact,remind,0,slot token,slot token,,
+source,0,task,2,contact,translate,4,language slot token,language slot token,,
+source,0,task,2,analysis,count,0,slot,slot,,
+source,0,task,2,analysis,stratify,4,slot type,slot type,,
+source,0,task,2,supervisor,approve,0,reason slot type,reason slot type,,
+source,0,task,2,supervisor,review_route,4,language reason slot,language reason slot type,type,
+source,0,task,5,booking,book,0,slot type,slot type,,
+source,0,task,5,booking,reschedule,4,slot token type,slot token type,,
+source,0,task,5,contact,remind,0,slot token,slot token,,
+source,0,task,5,contact,translate,4,language slot token,language slot token,,
+source,0,task,5,analysis,count,0,slot,slot,,
+source,0,task,5,analysis,stratify,4,slot type,slot type,,
+source,0,task,5,supervisor,approve,0,reason slot type,reason slot type,,
+source,0,task,5,supervisor,review_route,4,language reason slot,language reason slot type,type,
+source,0,task,10,booking,book,0,slot type,slot type,,
+source,0,task,10,booking,reschedule,4,slot token type,slot token type,,
+source,0,task,10,contact,remind,0,slot token,slot token,,
+source,0,task,10,contact,translate,4,language slot token,language slot token,,
+source,0,task,10,analysis,count,0,slot,slot,,
+source,0,task,10,analysis,stratify,4,slot type,slot type,,
+source,0,task,10,supervisor,approve,0,reason slot type,reason slot type,,
+source,0,task,10,supervisor,review_route,4,language reason slot,language reason slot type,type,
+source,0,union,0,booking,book,0,slot type,slot token type,,
+source,0,union,0,booking,reschedule,4,slot token type,slot token type,,
+source,0,union,0,contact,remind,0,slot token,language slot token,,
+source,0,union,0,contact,translate,4,language slot token,language slot token,,
+source,0,union,0,analysis,count,0,slot,slot type,,
+source,0,union,0,analysis,stratify,4,slot type,slot type,,
+source,0,union,0,supervisor,approve,0,reason slot type,language reason slot type,,
+source,0,union,0,supervisor,review_route,4,language reason slot,language reason slot type,,
+source,0,union,2,booking,book,0,slot type,slot token type,,
+source,0,union,2,booking,reschedule,4,slot token type,slot token type,,
+source,0,union,2,contact,remind,0,slot token,language slot token,,
+source,0,union,2,contact,translate,4,language slot token,language slot token,,
+source,0,union,2,analysis,count,0,slot,slot type,,
+source,0,union,2,analysis,stratify,4,slot type,slot type,,
+source,0,union,2,supervisor,approve,0,reason slot type,language reason slot type,,
+source,0,union,2,supervisor,review_route,4,language reason slot,language reason slot type,,
+source,0,union,5,booking,book,0,slot type,slot token type,,
+source,0,union,5,booking,reschedule,4,slot token type,slot token type,,
+source,0,union,5,contact,remind,0,slot token,language slot token,,
+source,0,union,5,contact,translate,4,language slot token,language slot token,,
+source,0,union,5,analysis,count,0,slot,slot type,,
+source,0,union,5,analysis,stratify,4,slot type,slot type,,
+source,0,union,5,supervisor,approve,0,reason slot type,language reason slot type,,
+source,0,union,5,supervisor,review_route,4,language reason slot,language reason slot type,,
+source,0,union,10,booking,book,0,slot type,slot token type,,
+source,0,union,10,booking,reschedule,4,slot token type,slot token type,,
+source,0,union,10,contact,remind,0,slot token,language slot token,,
+source,0,union,10,contact,translate,4,language slot token,language slot token,,
+source,0,union,10,analysis,count,0,slot,slot type,,
+source,0,union,10,analysis,stratify,4,slot type,slot type,,
+source,0,union,10,supervisor,approve,0,reason slot type,language reason slot type,,
+source,0,union,10,supervisor,review_route,4,language reason slot,language reason slot type,,
+source,0,reduced,0,booking,book,0,slot type,slot type,,
+source,0,reduced,0,booking,reschedule,4,slot token type,slot type,,token
+source,0,reduced,0,contact,remind,0,slot token,slot token,,
+source,0,reduced,0,contact,translate,4,language slot token,slot token,,language
+source,0,reduced,0,analysis,count,0,slot,slot,,
+source,0,reduced,0,analysis,stratify,4,slot type,slot,,type
+source,0,reduced,0,supervisor,approve,0,reason slot type,reason slot,,type
+source,0,reduced,0,supervisor,review_route,4,language reason slot,reason slot,,language
+source,0,reduced,2,booking,book,0,slot type,slot type,,
+source,0,reduced,2,booking,reschedule,4,slot token type,slot type,,token
+source,0,reduced,2,contact,remind,0,slot token,slot token,,
+source,0,reduced,2,contact,translate,4,language slot token,slot token,,language
+source,0,reduced,2,analysis,count,0,slot,slot,,
+source,0,reduced,2,analysis,stratify,4,slot type,slot,,type
+source,0,reduced,2,supervisor,approve,0,reason slot type,reason slot,,type
+source,0,reduced,2,supervisor,review_route,4,language reason slot,reason slot,,language
+source,0,reduced,5,booking,book,0,slot type,slot type,,
+source,0,reduced,5,booking,reschedule,4,slot token type,slot type,,token
+source,0,reduced,5,contact,remind,0,slot token,slot token,,
+source,0,reduced,5,contact,translate,4,language slot token,slot token,,language
+source,0,reduced,5,analysis,count,0,slot,slot,,
+source,0,reduced,5,analysis,stratify,4,slot type,slot,,type
+source,0,reduced,5,supervisor,approve,0,reason slot type,reason slot,,type
+source,0,reduced,5,supervisor,review_route,4,language reason slot,reason slot,,language
+source,0,reduced,10,booking,book,0,slot type,slot type,,
+source,0,reduced,10,booking,reschedule,4,slot token type,slot type,,token
+source,0,reduced,10,contact,remind,0,slot token,slot token,,
+source,0,reduced,10,contact,translate,4,language slot token,slot token,,language
+source,0,reduced,10,analysis,count,0,slot,slot,,
+source,0,reduced,10,analysis,stratify,4,slot type,slot,,type
+source,0,reduced,10,supervisor,approve,0,reason slot type,reason slot,,type
+source,0,reduced,10,supervisor,review_route,4,language reason slot,reason slot,,language
+source,2,task,0,booking,book,0,slot type,slot type,,
+source,2,task,0,booking,reschedule,6,slot token type,slot token type,,
+source,2,task,0,contact,remind,0,slot token,slot token,,
+source,2,task,0,contact,translate,6,language slot token,language slot token,,
+source,2,task,0,analysis,count,0,slot,slot,,
+source,2,task,0,analysis,stratify,6,slot type,slot type,,
+source,2,task,0,supervisor,approve,0,reason slot type,reason slot type,,
+source,2,task,0,supervisor,review_route,6,language reason slot,language reason slot,,
+source,2,task,2,booking,book,0,slot type,slot type,,
+source,2,task,2,booking,reschedule,6,slot token type,slot token type,,
+source,2,task,2,contact,remind,0,slot token,slot token,,
+source,2,task,2,contact,translate,6,language slot token,language slot token,,
+source,2,task,2,analysis,count,0,slot,slot,,
+source,2,task,2,analysis,stratify,6,slot type,slot type,,
+source,2,task,2,supervisor,approve,0,reason slot type,reason slot type,,
+source,2,task,2,supervisor,review_route,6,language reason slot,language reason slot,,
+source,2,task,5,booking,book,0,slot type,slot type,,
+source,2,task,5,booking,reschedule,6,slot token type,slot token type,,
+source,2,task,5,contact,remind,0,slot token,slot token,,
+source,2,task,5,contact,translate,6,language slot token,language slot token,,
+source,2,task,5,analysis,count,0,slot,slot,,
+source,2,task,5,analysis,stratify,6,slot type,slot type,,
+source,2,task,5,supervisor,approve,0,reason slot type,reason slot type,,
+source,2,task,5,supervisor,review_route,6,language reason slot,language reason slot type,type,
+source,2,task,10,booking,book,0,slot type,slot type,,
+source,2,task,10,booking,reschedule,6,slot token type,slot token type,,
+source,2,task,10,contact,remind,0,slot token,slot token,,
+source,2,task,10,contact,translate,6,language slot token,language slot token,,
+source,2,task,10,analysis,count,0,slot,slot,,
+source,2,task,10,analysis,stratify,6,slot type,slot type,,
+source,2,task,10,supervisor,approve,0,reason slot type,reason slot type,,
+source,2,task,10,supervisor,review_route,6,language reason slot,language reason slot type,type,
+source,2,union,0,booking,book,0,slot type,slot token type,,
+source,2,union,0,booking,reschedule,6,slot token type,slot token type,,
+source,2,union,0,contact,remind,0,slot token,language slot token,,
+source,2,union,0,contact,translate,6,language slot token,language slot token,,
+source,2,union,0,analysis,count,0,slot,slot type,,
+source,2,union,0,analysis,stratify,6,slot type,slot type,,
+source,2,union,0,supervisor,approve,0,reason slot type,language reason slot type,,
+source,2,union,0,supervisor,review_route,6,language reason slot,language reason slot type,,
+source,2,union,2,booking,book,0,slot type,slot token type,,
+source,2,union,2,booking,reschedule,6,slot token type,slot token type,,
+source,2,union,2,contact,remind,0,slot token,language slot token,,
+source,2,union,2,contact,translate,6,language slot token,language slot token,,
+source,2,union,2,analysis,count,0,slot,slot type,,
+source,2,union,2,analysis,stratify,6,slot type,slot type,,
+source,2,union,2,supervisor,approve,0,reason slot type,language reason slot type,,
+source,2,union,2,supervisor,review_route,6,language reason slot,language reason slot type,,
+source,2,union,5,booking,book,0,slot type,slot token type,,
+source,2,union,5,booking,reschedule,6,slot token type,slot token type,,
+source,2,union,5,contact,remind,0,slot token,language slot token,,
+source,2,union,5,contact,translate,6,language slot token,language slot token,,
+source,2,union,5,analysis,count,0,slot,slot type,,
+source,2,union,5,analysis,stratify,6,slot type,slot type,,
+source,2,union,5,supervisor,approve,0,reason slot type,language reason slot type,,
+source,2,union,5,supervisor,review_route,6,language reason slot,language reason slot type,,
+source,2,union,10,booking,book,0,slot type,slot token type,,
+source,2,union,10,booking,reschedule,6,slot token type,slot token type,,
+source,2,union,10,contact,remind,0,slot token,language slot token,,
+source,2,union,10,contact,translate,6,language slot token,language slot token,,
+source,2,union,10,analysis,count,0,slot,slot type,,
+source,2,union,10,analysis,stratify,6,slot type,slot type,,
+source,2,union,10,supervisor,approve,0,reason slot type,language reason slot type,,
+source,2,union,10,supervisor,review_route,6,language reason slot,language reason slot type,,
+source,2,reduced,0,booking,book,0,slot type,slot type,,
+source,2,reduced,0,booking,reschedule,6,slot token type,slot type,,token
+source,2,reduced,0,contact,remind,0,slot token,slot token,,
+source,2,reduced,0,contact,translate,6,language slot token,slot token,,language
+source,2,reduced,0,analysis,count,0,slot,slot,,
+source,2,reduced,0,analysis,stratify,6,slot type,slot,,type
+source,2,reduced,0,supervisor,approve,0,reason slot type,reason slot,,type
+source,2,reduced,0,supervisor,review_route,6,language reason slot,reason slot,,language
+source,2,reduced,2,booking,book,0,slot type,slot type,,
+source,2,reduced,2,booking,reschedule,6,slot token type,slot type,,token
+source,2,reduced,2,contact,remind,0,slot token,slot token,,
+source,2,reduced,2,contact,translate,6,language slot token,slot token,,language
+source,2,reduced,2,analysis,count,0,slot,slot,,
+source,2,reduced,2,analysis,stratify,6,slot type,slot,,type
+source,2,reduced,2,supervisor,approve,0,reason slot type,reason slot,,type
+source,2,reduced,2,supervisor,review_route,6,language reason slot,reason slot,,language
+source,2,reduced,5,booking,book,0,slot type,slot type,,
+source,2,reduced,5,booking,reschedule,6,slot token type,slot type,,token
+source,2,reduced,5,contact,remind,0,slot token,slot token,,
+source,2,reduced,5,contact,translate,6,language slot token,slot token,,language
+source,2,reduced,5,analysis,count,0,slot,slot,,
+source,2,reduced,5,analysis,stratify,6,slot type,slot,,type
+source,2,reduced,5,supervisor,approve,0,reason slot type,reason slot,,type
+source,2,reduced,5,supervisor,review_route,6,language reason slot,reason slot,,language
+source,2,reduced,10,booking,book,0,slot type,slot type,,
+source,2,reduced,10,booking,reschedule,6,slot token type,slot type,,token
+source,2,reduced,10,contact,remind,0,slot token,slot token,,
+source,2,reduced,10,contact,translate,6,language slot token,slot token,,language
+source,2,reduced,10,analysis,count,0,slot,slot,,
+source,2,reduced,10,analysis,stratify,6,slot type,slot,,type
+source,2,reduced,10,supervisor,approve,0,reason slot type,reason slot,,type
+source,2,reduced,10,supervisor,review_route,6,language reason slot,reason slot,,language
+source,5,task,0,booking,book,0,slot type,slot type,,
+source,5,task,0,booking,reschedule,9,slot token type,slot token type,,
+source,5,task,0,contact,remind,0,slot token,slot token,,
+source,5,task,0,contact,translate,9,language slot token,language slot token,,
+source,5,task,0,analysis,count,0,slot,slot,,
+source,5,task,0,analysis,stratify,9,slot type,slot type,,
+source,5,task,0,supervisor,approve,0,reason slot type,reason slot type,,
+source,5,task,0,supervisor,review_route,9,language reason slot,language reason slot,,
+source,5,task,2,booking,book,0,slot type,slot type,,
+source,5,task,2,booking,reschedule,9,slot token type,slot token type,,
+source,5,task,2,contact,remind,0,slot token,slot token,,
+source,5,task,2,contact,translate,9,language slot token,language slot token,,
+source,5,task,2,analysis,count,0,slot,slot,,
+source,5,task,2,analysis,stratify,9,slot type,slot type,,
+source,5,task,2,supervisor,approve,0,reason slot type,reason slot type,,
+source,5,task,2,supervisor,review_route,9,language reason slot,language reason slot,,
+source,5,task,5,booking,book,0,slot type,slot type,,
+source,5,task,5,booking,reschedule,9,slot token type,slot token type,,
+source,5,task,5,contact,remind,0,slot token,slot token,,
+source,5,task,5,contact,translate,9,language slot token,language slot token,,
+source,5,task,5,analysis,count,0,slot,slot,,
+source,5,task,5,analysis,stratify,9,slot type,slot type,,
+source,5,task,5,supervisor,approve,0,reason slot type,reason slot type,,
+source,5,task,5,supervisor,review_route,9,language reason slot,language reason slot,,
+source,5,task,10,booking,book,0,slot type,slot type,,
+source,5,task,10,booking,reschedule,9,slot token type,slot token type,,
+source,5,task,10,contact,remind,0,slot token,slot token,,
+source,5,task,10,contact,translate,9,language slot token,language slot token,,
+source,5,task,10,analysis,count,0,slot,slot,,
+source,5,task,10,analysis,stratify,9,slot type,slot type,,
+source,5,task,10,supervisor,approve,0,reason slot type,reason slot type,,
+source,5,task,10,supervisor,review_route,9,language reason slot,language reason slot type,type,
+source,5,union,0,booking,book,0,slot type,slot token type,,
+source,5,union,0,booking,reschedule,9,slot token type,slot token type,,
+source,5,union,0,contact,remind,0,slot token,language slot token,,
+source,5,union,0,contact,translate,9,language slot token,language slot token,,
+source,5,union,0,analysis,count,0,slot,slot type,,
+source,5,union,0,analysis,stratify,9,slot type,slot type,,
+source,5,union,0,supervisor,approve,0,reason slot type,language reason slot type,,
+source,5,union,0,supervisor,review_route,9,language reason slot,language reason slot type,,
+source,5,union,2,booking,book,0,slot type,slot token type,,
+source,5,union,2,booking,reschedule,9,slot token type,slot token type,,
+source,5,union,2,contact,remind,0,slot token,language slot token,,
+source,5,union,2,contact,translate,9,language slot token,language slot token,,
+source,5,union,2,analysis,count,0,slot,slot type,,
+source,5,union,2,analysis,stratify,9,slot type,slot type,,
+source,5,union,2,supervisor,approve,0,reason slot type,language reason slot type,,
+source,5,union,2,supervisor,review_route,9,language reason slot,language reason slot type,,
+source,5,union,5,booking,book,0,slot type,slot token type,,
+source,5,union,5,booking,reschedule,9,slot token type,slot token type,,
+source,5,union,5,contact,remind,0,slot token,language slot token,,
+source,5,union,5,contact,translate,9,language slot token,language slot token,,
+source,5,union,5,analysis,count,0,slot,slot type,,
+source,5,union,5,analysis,stratify,9,slot type,slot type,,
+source,5,union,5,supervisor,approve,0,reason slot type,language reason slot type,,
+source,5,union,5,supervisor,review_route,9,language reason slot,language reason slot type,,
+source,5,union,10,booking,book,0,slot type,slot token type,,
+source,5,union,10,booking,reschedule,9,slot token type,slot token type,,
+source,5,union,10,contact,remind,0,slot token,language slot token,,
+source,5,union,10,contact,translate,9,language slot token,language slot token,,
+source,5,union,10,analysis,count,0,slot,slot type,,
+source,5,union,10,analysis,stratify,9,slot type,slot type,,
+source,5,union,10,supervisor,approve,0,reason slot type,language reason slot type,,
+source,5,union,10,supervisor,review_route,9,language reason slot,language reason slot type,,
+source,5,reduced,0,booking,book,0,slot type,slot type,,
+source,5,reduced,0,booking,reschedule,9,slot token type,slot type,,token
+source,5,reduced,0,contact,remind,0,slot token,slot token,,
+source,5,reduced,0,contact,translate,9,language slot token,slot token,,language
+source,5,reduced,0,analysis,count,0,slot,slot,,
+source,5,reduced,0,analysis,stratify,9,slot type,slot,,type
+source,5,reduced,0,supervisor,approve,0,reason slot type,reason slot,,type
+source,5,reduced,0,supervisor,review_route,9,language reason slot,reason slot,,language
+source,5,reduced,2,booking,book,0,slot type,slot type,,
+source,5,reduced,2,booking,reschedule,9,slot token type,slot type,,token
+source,5,reduced,2,contact,remind,0,slot token,slot token,,
+source,5,reduced,2,contact,translate,9,language slot token,slot token,,language
+source,5,reduced,2,analysis,count,0,slot,slot,,
+source,5,reduced,2,analysis,stratify,9,slot type,slot,,type
+source,5,reduced,2,supervisor,approve,0,reason slot type,reason slot,,type
+source,5,reduced,2,supervisor,review_route,9,language reason slot,reason slot,,language
+source,5,reduced,5,booking,book,0,slot type,slot type,,
+source,5,reduced,5,booking,reschedule,9,slot token type,slot type,,token
+source,5,reduced,5,contact,remind,0,slot token,slot token,,
+source,5,reduced,5,contact,translate,9,language slot token,slot token,,language
+source,5,reduced,5,analysis,count,0,slot,slot,,
+source,5,reduced,5,analysis,stratify,9,slot type,slot,,type
+source,5,reduced,5,supervisor,approve,0,reason slot type,reason slot,,type
+source,5,reduced,5,supervisor,review_route,9,language reason slot,reason slot,,language
+source,5,reduced,10,booking,book,0,slot type,slot type,,
+source,5,reduced,10,booking,reschedule,9,slot token type,slot type,,token
+source,5,reduced,10,contact,remind,0,slot token,slot token,,
+source,5,reduced,10,contact,translate,9,language slot token,slot token,,language
+source,5,reduced,10,analysis,count,0,slot,slot,,
+source,5,reduced,10,analysis,stratify,9,slot type,slot,,type
+source,5,reduced,10,supervisor,approve,0,reason slot type,reason slot,,type
+source,5,reduced,10,supervisor,review_route,9,language reason slot,reason slot,,language
+source,12,task,0,booking,book,0,slot type,slot type,,
+source,12,task,0,booking,reschedule,16,slot token type,slot token type,,
+source,12,task,0,contact,remind,0,slot token,slot token,,
+source,12,task,0,contact,translate,16,language slot token,language slot token,,
+source,12,task,0,analysis,count,0,slot,slot,,
+source,12,task,0,analysis,stratify,16,slot type,slot type,,
+source,12,task,0,supervisor,approve,0,reason slot type,reason slot type,,
+source,12,task,0,supervisor,review_route,16,language reason slot,language reason slot,,
+source,12,task,2,booking,book,0,slot type,slot type,,
+source,12,task,2,booking,reschedule,16,slot token type,slot token type,,
+source,12,task,2,contact,remind,0,slot token,slot token,,
+source,12,task,2,contact,translate,16,language slot token,language slot token,,
+source,12,task,2,analysis,count,0,slot,slot,,
+source,12,task,2,analysis,stratify,16,slot type,slot type,,
+source,12,task,2,supervisor,approve,0,reason slot type,reason slot type,,
+source,12,task,2,supervisor,review_route,16,language reason slot,language reason slot,,
+source,12,task,5,booking,book,0,slot type,slot type,,
+source,12,task,5,booking,reschedule,16,slot token type,slot token type,,
+source,12,task,5,contact,remind,0,slot token,slot token,,
+source,12,task,5,contact,translate,16,language slot token,language slot token,,
+source,12,task,5,analysis,count,0,slot,slot,,
+source,12,task,5,analysis,stratify,16,slot type,slot type,,
+source,12,task,5,supervisor,approve,0,reason slot type,reason slot type,,
+source,12,task,5,supervisor,review_route,16,language reason slot,language reason slot,,
+source,12,task,10,booking,book,0,slot type,slot type,,
+source,12,task,10,booking,reschedule,16,slot token type,slot token type,,
+source,12,task,10,contact,remind,0,slot token,slot token,,
+source,12,task,10,contact,translate,16,language slot token,language slot token,,
+source,12,task,10,analysis,count,0,slot,slot,,
+source,12,task,10,analysis,stratify,16,slot type,slot type,,
+source,12,task,10,supervisor,approve,0,reason slot type,reason slot type,,
+source,12,task,10,supervisor,review_route,16,language reason slot,language reason slot,,
+source,12,union,0,booking,book,0,slot type,slot token type,,
+source,12,union,0,booking,reschedule,16,slot token type,slot token type,,
+source,12,union,0,contact,remind,0,slot token,language slot token,,
+source,12,union,0,contact,translate,16,language slot token,language slot token,,
+source,12,union,0,analysis,count,0,slot,slot type,,
+source,12,union,0,analysis,stratify,16,slot type,slot type,,
+source,12,union,0,supervisor,approve,0,reason slot type,language reason slot type,,
+source,12,union,0,supervisor,review_route,16,language reason slot,language reason slot type,,
+source,12,union,2,booking,book,0,slot type,slot token type,,
+source,12,union,2,booking,reschedule,16,slot token type,slot token type,,
+source,12,union,2,contact,remind,0,slot token,language slot token,,
+source,12,union,2,contact,translate,16,language slot token,language slot token,,
+source,12,union,2,analysis,count,0,slot,slot type,,
+source,12,union,2,analysis,stratify,16,slot type,slot type,,
+source,12,union,2,supervisor,approve,0,reason slot type,language reason slot type,,
+source,12,union,2,supervisor,review_route,16,language reason slot,language reason slot type,,
+source,12,union,5,booking,book,0,slot type,slot token type,,
+source,12,union,5,booking,reschedule,16,slot token type,slot token type,,
+source,12,union,5,contact,remind,0,slot token,language slot token,,
+source,12,union,5,contact,translate,16,language slot token,language slot token,,
+source,12,union,5,analysis,count,0,slot,slot type,,
+source,12,union,5,analysis,stratify,16,slot type,slot type,,
+source,12,union,5,supervisor,approve,0,reason slot type,language reason slot type,,
+source,12,union,5,supervisor,review_route,16,language reason slot,language reason slot type,,
+source,12,union,10,booking,book,0,slot type,slot token type,,
+source,12,union,10,booking,reschedule,16,slot token type,slot token type,,
+source,12,union,10,contact,remind,0,slot token,language slot token,,
+source,12,union,10,contact,translate,16,language slot token,language slot token,,
+source,12,union,10,analysis,count,0,slot,slot type,,
+source,12,union,10,analysis,stratify,16,slot type,slot type,,
+source,12,union,10,supervisor,approve,0,reason slot type,language reason slot type,,
+source,12,union,10,supervisor,review_route,16,language reason slot,language reason slot type,,
+source,12,reduced,0,booking,book,0,slot type,slot type,,
+source,12,reduced,0,booking,reschedule,16,slot token type,slot type,,token
+source,12,reduced,0,contact,remind,0,slot token,slot token,,
+source,12,reduced,0,contact,translate,16,language slot token,slot token,,language
+source,12,reduced,0,analysis,count,0,slot,slot,,
+source,12,reduced,0,analysis,stratify,16,slot type,slot,,type
+source,12,reduced,0,supervisor,approve,0,reason slot type,reason slot,,type
+source,12,reduced,0,supervisor,review_route,16,language reason slot,reason slot,,language
+source,12,reduced,2,booking,book,0,slot type,slot type,,
+source,12,reduced,2,booking,reschedule,16,slot token type,slot type,,token
+source,12,reduced,2,contact,remind,0,slot token,slot token,,
+source,12,reduced,2,contact,translate,16,language slot token,slot token,,language
+source,12,reduced,2,analysis,count,0,slot,slot,,
+source,12,reduced,2,analysis,stratify,16,slot type,slot,,type
+source,12,reduced,2,supervisor,approve,0,reason slot type,reason slot,,type
+source,12,reduced,2,supervisor,review_route,16,language reason slot,reason slot,,language
+source,12,reduced,5,booking,book,0,slot type,slot type,,
+source,12,reduced,5,booking,reschedule,16,slot token type,slot type,,token
+source,12,reduced,5,contact,remind,0,slot token,slot token,,
+source,12,reduced,5,contact,translate,16,language slot token,slot token,,language
+source,12,reduced,5,analysis,count,0,slot,slot,,
+source,12,reduced,5,analysis,stratify,16,slot type,slot,,type
+source,12,reduced,5,supervisor,approve,0,reason slot type,reason slot,,type
+source,12,reduced,5,supervisor,review_route,16,language reason slot,reason slot,,language
+source,12,reduced,10,booking,book,0,slot type,slot type,,
+source,12,reduced,10,booking,reschedule,16,slot token type,slot type,,token
+source,12,reduced,10,contact,remind,0,slot token,slot token,,
+source,12,reduced,10,contact,translate,16,language slot token,slot token,,language
+source,12,reduced,10,analysis,count,0,slot,slot,,
+source,12,reduced,10,analysis,stratify,16,slot type,slot,,type
+source,12,reduced,10,supervisor,approve,0,reason slot type,reason slot,,type
+source,12,reduced,10,supervisor,review_route,16,language reason slot,reason slot,,language
+reverse,0,task,0,booking,reschedule,0,slot token type,slot token type,,
+reverse,0,task,0,booking,book,4,slot type,slot type,,
+reverse,0,task,0,contact,translate,0,language slot token,language slot token,,
+reverse,0,task,0,contact,remind,4,slot token,slot token,,
+reverse,0,task,0,analysis,stratify,0,slot type,slot type,,
+reverse,0,task,0,analysis,count,4,slot,slot,,
+reverse,0,task,0,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,0,task,0,supervisor,approve,4,reason slot type,reason slot type,,
+reverse,0,task,2,booking,reschedule,0,slot token type,slot token type,,
+reverse,0,task,2,booking,book,4,slot type,slot token type,token,
+reverse,0,task,2,contact,translate,0,language slot token,language slot token,,
+reverse,0,task,2,contact,remind,4,slot token,language slot token,language,
+reverse,0,task,2,analysis,stratify,0,slot type,slot type,,
+reverse,0,task,2,analysis,count,4,slot,slot type,type,
+reverse,0,task,2,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,0,task,2,supervisor,approve,4,reason slot type,language reason slot type,language,
+reverse,0,task,5,booking,reschedule,0,slot token type,slot token type,,
+reverse,0,task,5,booking,book,4,slot type,slot token type,token,
+reverse,0,task,5,contact,translate,0,language slot token,language slot token,,
+reverse,0,task,5,contact,remind,4,slot token,language slot token,language,
+reverse,0,task,5,analysis,stratify,0,slot type,slot type,,
+reverse,0,task,5,analysis,count,4,slot,slot type,type,
+reverse,0,task,5,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,0,task,5,supervisor,approve,4,reason slot type,language reason slot type,language,
+reverse,0,task,10,booking,reschedule,0,slot token type,slot token type,,
+reverse,0,task,10,booking,book,4,slot type,slot token type,token,
+reverse,0,task,10,contact,translate,0,language slot token,language slot token,,
+reverse,0,task,10,contact,remind,4,slot token,language slot token,language,
+reverse,0,task,10,analysis,stratify,0,slot type,slot type,,
+reverse,0,task,10,analysis,count,4,slot,slot type,type,
+reverse,0,task,10,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,0,task,10,supervisor,approve,4,reason slot type,language reason slot type,language,
+reverse,0,union,0,booking,reschedule,0,slot token type,slot token type,,
+reverse,0,union,0,booking,book,4,slot type,slot token type,,
+reverse,0,union,0,contact,translate,0,language slot token,language slot token,,
+reverse,0,union,0,contact,remind,4,slot token,language slot token,,
+reverse,0,union,0,analysis,stratify,0,slot type,slot type,,
+reverse,0,union,0,analysis,count,4,slot,slot type,,
+reverse,0,union,0,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,0,union,0,supervisor,approve,4,reason slot type,language reason slot type,,
+reverse,0,union,2,booking,reschedule,0,slot token type,slot token type,,
+reverse,0,union,2,booking,book,4,slot type,slot token type,,
+reverse,0,union,2,contact,translate,0,language slot token,language slot token,,
+reverse,0,union,2,contact,remind,4,slot token,language slot token,,
+reverse,0,union,2,analysis,stratify,0,slot type,slot type,,
+reverse,0,union,2,analysis,count,4,slot,slot type,,
+reverse,0,union,2,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,0,union,2,supervisor,approve,4,reason slot type,language reason slot type,,
+reverse,0,union,5,booking,reschedule,0,slot token type,slot token type,,
+reverse,0,union,5,booking,book,4,slot type,slot token type,,
+reverse,0,union,5,contact,translate,0,language slot token,language slot token,,
+reverse,0,union,5,contact,remind,4,slot token,language slot token,,
+reverse,0,union,5,analysis,stratify,0,slot type,slot type,,
+reverse,0,union,5,analysis,count,4,slot,slot type,,
+reverse,0,union,5,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,0,union,5,supervisor,approve,4,reason slot type,language reason slot type,,
+reverse,0,union,10,booking,reschedule,0,slot token type,slot token type,,
+reverse,0,union,10,booking,book,4,slot type,slot token type,,
+reverse,0,union,10,contact,translate,0,language slot token,language slot token,,
+reverse,0,union,10,contact,remind,4,slot token,language slot token,,
+reverse,0,union,10,analysis,stratify,0,slot type,slot type,,
+reverse,0,union,10,analysis,count,4,slot,slot type,,
+reverse,0,union,10,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,0,union,10,supervisor,approve,4,reason slot type,language reason slot type,,
+reverse,0,reduced,0,booking,reschedule,0,slot token type,slot type,,token
+reverse,0,reduced,0,booking,book,4,slot type,slot type,,
+reverse,0,reduced,0,contact,translate,0,language slot token,slot token,,language
+reverse,0,reduced,0,contact,remind,4,slot token,slot token,,
+reverse,0,reduced,0,analysis,stratify,0,slot type,slot,,type
+reverse,0,reduced,0,analysis,count,4,slot,slot,,
+reverse,0,reduced,0,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,0,reduced,0,supervisor,approve,4,reason slot type,reason slot,,type
+reverse,0,reduced,2,booking,reschedule,0,slot token type,slot type,,token
+reverse,0,reduced,2,booking,book,4,slot type,slot type,,
+reverse,0,reduced,2,contact,translate,0,language slot token,slot token,,language
+reverse,0,reduced,2,contact,remind,4,slot token,slot token,,
+reverse,0,reduced,2,analysis,stratify,0,slot type,slot,,type
+reverse,0,reduced,2,analysis,count,4,slot,slot,,
+reverse,0,reduced,2,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,0,reduced,2,supervisor,approve,4,reason slot type,reason slot,,type
+reverse,0,reduced,5,booking,reschedule,0,slot token type,slot type,,token
+reverse,0,reduced,5,booking,book,4,slot type,slot type,,
+reverse,0,reduced,5,contact,translate,0,language slot token,slot token,,language
+reverse,0,reduced,5,contact,remind,4,slot token,slot token,,
+reverse,0,reduced,5,analysis,stratify,0,slot type,slot,,type
+reverse,0,reduced,5,analysis,count,4,slot,slot,,
+reverse,0,reduced,5,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,0,reduced,5,supervisor,approve,4,reason slot type,reason slot,,type
+reverse,0,reduced,10,booking,reschedule,0,slot token type,slot type,,token
+reverse,0,reduced,10,booking,book,4,slot type,slot type,,
+reverse,0,reduced,10,contact,translate,0,language slot token,slot token,,language
+reverse,0,reduced,10,contact,remind,4,slot token,slot token,,
+reverse,0,reduced,10,analysis,stratify,0,slot type,slot,,type
+reverse,0,reduced,10,analysis,count,4,slot,slot,,
+reverse,0,reduced,10,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,0,reduced,10,supervisor,approve,4,reason slot type,reason slot,,type
+reverse,2,task,0,booking,reschedule,0,slot token type,slot token type,,
+reverse,2,task,0,booking,book,6,slot type,slot type,,
+reverse,2,task,0,contact,translate,0,language slot token,language slot token,,
+reverse,2,task,0,contact,remind,6,slot token,slot token,,
+reverse,2,task,0,analysis,stratify,0,slot type,slot type,,
+reverse,2,task,0,analysis,count,6,slot,slot,,
+reverse,2,task,0,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,2,task,0,supervisor,approve,6,reason slot type,reason slot type,,
+reverse,2,task,2,booking,reschedule,0,slot token type,slot token type,,
+reverse,2,task,2,booking,book,6,slot type,slot type,,
+reverse,2,task,2,contact,translate,0,language slot token,language slot token,,
+reverse,2,task,2,contact,remind,6,slot token,slot token,,
+reverse,2,task,2,analysis,stratify,0,slot type,slot type,,
+reverse,2,task,2,analysis,count,6,slot,slot,,
+reverse,2,task,2,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,2,task,2,supervisor,approve,6,reason slot type,reason slot type,,
+reverse,2,task,5,booking,reschedule,0,slot token type,slot token type,,
+reverse,2,task,5,booking,book,6,slot type,slot token type,token,
+reverse,2,task,5,contact,translate,0,language slot token,language slot token,,
+reverse,2,task,5,contact,remind,6,slot token,language slot token,language,
+reverse,2,task,5,analysis,stratify,0,slot type,slot type,,
+reverse,2,task,5,analysis,count,6,slot,slot type,type,
+reverse,2,task,5,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,2,task,5,supervisor,approve,6,reason slot type,language reason slot type,language,
+reverse,2,task,10,booking,reschedule,0,slot token type,slot token type,,
+reverse,2,task,10,booking,book,6,slot type,slot token type,token,
+reverse,2,task,10,contact,translate,0,language slot token,language slot token,,
+reverse,2,task,10,contact,remind,6,slot token,language slot token,language,
+reverse,2,task,10,analysis,stratify,0,slot type,slot type,,
+reverse,2,task,10,analysis,count,6,slot,slot type,type,
+reverse,2,task,10,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,2,task,10,supervisor,approve,6,reason slot type,language reason slot type,language,
+reverse,2,union,0,booking,reschedule,0,slot token type,slot token type,,
+reverse,2,union,0,booking,book,6,slot type,slot token type,,
+reverse,2,union,0,contact,translate,0,language slot token,language slot token,,
+reverse,2,union,0,contact,remind,6,slot token,language slot token,,
+reverse,2,union,0,analysis,stratify,0,slot type,slot type,,
+reverse,2,union,0,analysis,count,6,slot,slot type,,
+reverse,2,union,0,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,2,union,0,supervisor,approve,6,reason slot type,language reason slot type,,
+reverse,2,union,2,booking,reschedule,0,slot token type,slot token type,,
+reverse,2,union,2,booking,book,6,slot type,slot token type,,
+reverse,2,union,2,contact,translate,0,language slot token,language slot token,,
+reverse,2,union,2,contact,remind,6,slot token,language slot token,,
+reverse,2,union,2,analysis,stratify,0,slot type,slot type,,
+reverse,2,union,2,analysis,count,6,slot,slot type,,
+reverse,2,union,2,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,2,union,2,supervisor,approve,6,reason slot type,language reason slot type,,
+reverse,2,union,5,booking,reschedule,0,slot token type,slot token type,,
+reverse,2,union,5,booking,book,6,slot type,slot token type,,
+reverse,2,union,5,contact,translate,0,language slot token,language slot token,,
+reverse,2,union,5,contact,remind,6,slot token,language slot token,,
+reverse,2,union,5,analysis,stratify,0,slot type,slot type,,
+reverse,2,union,5,analysis,count,6,slot,slot type,,
+reverse,2,union,5,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,2,union,5,supervisor,approve,6,reason slot type,language reason slot type,,
+reverse,2,union,10,booking,reschedule,0,slot token type,slot token type,,
+reverse,2,union,10,booking,book,6,slot type,slot token type,,
+reverse,2,union,10,contact,translate,0,language slot token,language slot token,,
+reverse,2,union,10,contact,remind,6,slot token,language slot token,,
+reverse,2,union,10,analysis,stratify,0,slot type,slot type,,
+reverse,2,union,10,analysis,count,6,slot,slot type,,
+reverse,2,union,10,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,2,union,10,supervisor,approve,6,reason slot type,language reason slot type,,
+reverse,2,reduced,0,booking,reschedule,0,slot token type,slot type,,token
+reverse,2,reduced,0,booking,book,6,slot type,slot type,,
+reverse,2,reduced,0,contact,translate,0,language slot token,slot token,,language
+reverse,2,reduced,0,contact,remind,6,slot token,slot token,,
+reverse,2,reduced,0,analysis,stratify,0,slot type,slot,,type
+reverse,2,reduced,0,analysis,count,6,slot,slot,,
+reverse,2,reduced,0,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,2,reduced,0,supervisor,approve,6,reason slot type,reason slot,,type
+reverse,2,reduced,2,booking,reschedule,0,slot token type,slot type,,token
+reverse,2,reduced,2,booking,book,6,slot type,slot type,,
+reverse,2,reduced,2,contact,translate,0,language slot token,slot token,,language
+reverse,2,reduced,2,contact,remind,6,slot token,slot token,,
+reverse,2,reduced,2,analysis,stratify,0,slot type,slot,,type
+reverse,2,reduced,2,analysis,count,6,slot,slot,,
+reverse,2,reduced,2,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,2,reduced,2,supervisor,approve,6,reason slot type,reason slot,,type
+reverse,2,reduced,5,booking,reschedule,0,slot token type,slot type,,token
+reverse,2,reduced,5,booking,book,6,slot type,slot type,,
+reverse,2,reduced,5,contact,translate,0,language slot token,slot token,,language
+reverse,2,reduced,5,contact,remind,6,slot token,slot token,,
+reverse,2,reduced,5,analysis,stratify,0,slot type,slot,,type
+reverse,2,reduced,5,analysis,count,6,slot,slot,,
+reverse,2,reduced,5,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,2,reduced,5,supervisor,approve,6,reason slot type,reason slot,,type
+reverse,2,reduced,10,booking,reschedule,0,slot token type,slot type,,token
+reverse,2,reduced,10,booking,book,6,slot type,slot type,,
+reverse,2,reduced,10,contact,translate,0,language slot token,slot token,,language
+reverse,2,reduced,10,contact,remind,6,slot token,slot token,,
+reverse,2,reduced,10,analysis,stratify,0,slot type,slot,,type
+reverse,2,reduced,10,analysis,count,6,slot,slot,,
+reverse,2,reduced,10,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,2,reduced,10,supervisor,approve,6,reason slot type,reason slot,,type
+reverse,5,task,0,booking,reschedule,0,slot token type,slot token type,,
+reverse,5,task,0,booking,book,9,slot type,slot type,,
+reverse,5,task,0,contact,translate,0,language slot token,language slot token,,
+reverse,5,task,0,contact,remind,9,slot token,slot token,,
+reverse,5,task,0,analysis,stratify,0,slot type,slot type,,
+reverse,5,task,0,analysis,count,9,slot,slot,,
+reverse,5,task,0,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,5,task,0,supervisor,approve,9,reason slot type,reason slot type,,
+reverse,5,task,2,booking,reschedule,0,slot token type,slot token type,,
+reverse,5,task,2,booking,book,9,slot type,slot type,,
+reverse,5,task,2,contact,translate,0,language slot token,language slot token,,
+reverse,5,task,2,contact,remind,9,slot token,slot token,,
+reverse,5,task,2,analysis,stratify,0,slot type,slot type,,
+reverse,5,task,2,analysis,count,9,slot,slot,,
+reverse,5,task,2,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,5,task,2,supervisor,approve,9,reason slot type,reason slot type,,
+reverse,5,task,5,booking,reschedule,0,slot token type,slot token type,,
+reverse,5,task,5,booking,book,9,slot type,slot type,,
+reverse,5,task,5,contact,translate,0,language slot token,language slot token,,
+reverse,5,task,5,contact,remind,9,slot token,slot token,,
+reverse,5,task,5,analysis,stratify,0,slot type,slot type,,
+reverse,5,task,5,analysis,count,9,slot,slot,,
+reverse,5,task,5,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,5,task,5,supervisor,approve,9,reason slot type,reason slot type,,
+reverse,5,task,10,booking,reschedule,0,slot token type,slot token type,,
+reverse,5,task,10,booking,book,9,slot type,slot token type,token,
+reverse,5,task,10,contact,translate,0,language slot token,language slot token,,
+reverse,5,task,10,contact,remind,9,slot token,language slot token,language,
+reverse,5,task,10,analysis,stratify,0,slot type,slot type,,
+reverse,5,task,10,analysis,count,9,slot,slot type,type,
+reverse,5,task,10,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,5,task,10,supervisor,approve,9,reason slot type,language reason slot type,language,
+reverse,5,union,0,booking,reschedule,0,slot token type,slot token type,,
+reverse,5,union,0,booking,book,9,slot type,slot token type,,
+reverse,5,union,0,contact,translate,0,language slot token,language slot token,,
+reverse,5,union,0,contact,remind,9,slot token,language slot token,,
+reverse,5,union,0,analysis,stratify,0,slot type,slot type,,
+reverse,5,union,0,analysis,count,9,slot,slot type,,
+reverse,5,union,0,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,5,union,0,supervisor,approve,9,reason slot type,language reason slot type,,
+reverse,5,union,2,booking,reschedule,0,slot token type,slot token type,,
+reverse,5,union,2,booking,book,9,slot type,slot token type,,
+reverse,5,union,2,contact,translate,0,language slot token,language slot token,,
+reverse,5,union,2,contact,remind,9,slot token,language slot token,,
+reverse,5,union,2,analysis,stratify,0,slot type,slot type,,
+reverse,5,union,2,analysis,count,9,slot,slot type,,
+reverse,5,union,2,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,5,union,2,supervisor,approve,9,reason slot type,language reason slot type,,
+reverse,5,union,5,booking,reschedule,0,slot token type,slot token type,,
+reverse,5,union,5,booking,book,9,slot type,slot token type,,
+reverse,5,union,5,contact,translate,0,language slot token,language slot token,,
+reverse,5,union,5,contact,remind,9,slot token,language slot token,,
+reverse,5,union,5,analysis,stratify,0,slot type,slot type,,
+reverse,5,union,5,analysis,count,9,slot,slot type,,
+reverse,5,union,5,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,5,union,5,supervisor,approve,9,reason slot type,language reason slot type,,
+reverse,5,union,10,booking,reschedule,0,slot token type,slot token type,,
+reverse,5,union,10,booking,book,9,slot type,slot token type,,
+reverse,5,union,10,contact,translate,0,language slot token,language slot token,,
+reverse,5,union,10,contact,remind,9,slot token,language slot token,,
+reverse,5,union,10,analysis,stratify,0,slot type,slot type,,
+reverse,5,union,10,analysis,count,9,slot,slot type,,
+reverse,5,union,10,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,5,union,10,supervisor,approve,9,reason slot type,language reason slot type,,
+reverse,5,reduced,0,booking,reschedule,0,slot token type,slot type,,token
+reverse,5,reduced,0,booking,book,9,slot type,slot type,,
+reverse,5,reduced,0,contact,translate,0,language slot token,slot token,,language
+reverse,5,reduced,0,contact,remind,9,slot token,slot token,,
+reverse,5,reduced,0,analysis,stratify,0,slot type,slot,,type
+reverse,5,reduced,0,analysis,count,9,slot,slot,,
+reverse,5,reduced,0,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,5,reduced,0,supervisor,approve,9,reason slot type,reason slot,,type
+reverse,5,reduced,2,booking,reschedule,0,slot token type,slot type,,token
+reverse,5,reduced,2,booking,book,9,slot type,slot type,,
+reverse,5,reduced,2,contact,translate,0,language slot token,slot token,,language
+reverse,5,reduced,2,contact,remind,9,slot token,slot token,,
+reverse,5,reduced,2,analysis,stratify,0,slot type,slot,,type
+reverse,5,reduced,2,analysis,count,9,slot,slot,,
+reverse,5,reduced,2,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,5,reduced,2,supervisor,approve,9,reason slot type,reason slot,,type
+reverse,5,reduced,5,booking,reschedule,0,slot token type,slot type,,token
+reverse,5,reduced,5,booking,book,9,slot type,slot type,,
+reverse,5,reduced,5,contact,translate,0,language slot token,slot token,,language
+reverse,5,reduced,5,contact,remind,9,slot token,slot token,,
+reverse,5,reduced,5,analysis,stratify,0,slot type,slot,,type
+reverse,5,reduced,5,analysis,count,9,slot,slot,,
+reverse,5,reduced,5,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,5,reduced,5,supervisor,approve,9,reason slot type,reason slot,,type
+reverse,5,reduced,10,booking,reschedule,0,slot token type,slot type,,token
+reverse,5,reduced,10,booking,book,9,slot type,slot type,,
+reverse,5,reduced,10,contact,translate,0,language slot token,slot token,,language
+reverse,5,reduced,10,contact,remind,9,slot token,slot token,,
+reverse,5,reduced,10,analysis,stratify,0,slot type,slot,,type
+reverse,5,reduced,10,analysis,count,9,slot,slot,,
+reverse,5,reduced,10,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,5,reduced,10,supervisor,approve,9,reason slot type,reason slot,,type
+reverse,12,task,0,booking,reschedule,0,slot token type,slot token type,,
+reverse,12,task,0,booking,book,16,slot type,slot type,,
+reverse,12,task,0,contact,translate,0,language slot token,language slot token,,
+reverse,12,task,0,contact,remind,16,slot token,slot token,,
+reverse,12,task,0,analysis,stratify,0,slot type,slot type,,
+reverse,12,task,0,analysis,count,16,slot,slot,,
+reverse,12,task,0,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,12,task,0,supervisor,approve,16,reason slot type,reason slot type,,
+reverse,12,task,2,booking,reschedule,0,slot token type,slot token type,,
+reverse,12,task,2,booking,book,16,slot type,slot type,,
+reverse,12,task,2,contact,translate,0,language slot token,language slot token,,
+reverse,12,task,2,contact,remind,16,slot token,slot token,,
+reverse,12,task,2,analysis,stratify,0,slot type,slot type,,
+reverse,12,task,2,analysis,count,16,slot,slot,,
+reverse,12,task,2,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,12,task,2,supervisor,approve,16,reason slot type,reason slot type,,
+reverse,12,task,5,booking,reschedule,0,slot token type,slot token type,,
+reverse,12,task,5,booking,book,16,slot type,slot type,,
+reverse,12,task,5,contact,translate,0,language slot token,language slot token,,
+reverse,12,task,5,contact,remind,16,slot token,slot token,,
+reverse,12,task,5,analysis,stratify,0,slot type,slot type,,
+reverse,12,task,5,analysis,count,16,slot,slot,,
+reverse,12,task,5,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,12,task,5,supervisor,approve,16,reason slot type,reason slot type,,
+reverse,12,task,10,booking,reschedule,0,slot token type,slot token type,,
+reverse,12,task,10,booking,book,16,slot type,slot type,,
+reverse,12,task,10,contact,translate,0,language slot token,language slot token,,
+reverse,12,task,10,contact,remind,16,slot token,slot token,,
+reverse,12,task,10,analysis,stratify,0,slot type,slot type,,
+reverse,12,task,10,analysis,count,16,slot,slot,,
+reverse,12,task,10,supervisor,review_route,0,language reason slot,language reason slot,,
+reverse,12,task,10,supervisor,approve,16,reason slot type,reason slot type,,
+reverse,12,union,0,booking,reschedule,0,slot token type,slot token type,,
+reverse,12,union,0,booking,book,16,slot type,slot token type,,
+reverse,12,union,0,contact,translate,0,language slot token,language slot token,,
+reverse,12,union,0,contact,remind,16,slot token,language slot token,,
+reverse,12,union,0,analysis,stratify,0,slot type,slot type,,
+reverse,12,union,0,analysis,count,16,slot,slot type,,
+reverse,12,union,0,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,12,union,0,supervisor,approve,16,reason slot type,language reason slot type,,
+reverse,12,union,2,booking,reschedule,0,slot token type,slot token type,,
+reverse,12,union,2,booking,book,16,slot type,slot token type,,
+reverse,12,union,2,contact,translate,0,language slot token,language slot token,,
+reverse,12,union,2,contact,remind,16,slot token,language slot token,,
+reverse,12,union,2,analysis,stratify,0,slot type,slot type,,
+reverse,12,union,2,analysis,count,16,slot,slot type,,
+reverse,12,union,2,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,12,union,2,supervisor,approve,16,reason slot type,language reason slot type,,
+reverse,12,union,5,booking,reschedule,0,slot token type,slot token type,,
+reverse,12,union,5,booking,book,16,slot type,slot token type,,
+reverse,12,union,5,contact,translate,0,language slot token,language slot token,,
+reverse,12,union,5,contact,remind,16,slot token,language slot token,,
+reverse,12,union,5,analysis,stratify,0,slot type,slot type,,
+reverse,12,union,5,analysis,count,16,slot,slot type,,
+reverse,12,union,5,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,12,union,5,supervisor,approve,16,reason slot type,language reason slot type,,
+reverse,12,union,10,booking,reschedule,0,slot token type,slot token type,,
+reverse,12,union,10,booking,book,16,slot type,slot token type,,
+reverse,12,union,10,contact,translate,0,language slot token,language slot token,,
+reverse,12,union,10,contact,remind,16,slot token,language slot token,,
+reverse,12,union,10,analysis,stratify,0,slot type,slot type,,
+reverse,12,union,10,analysis,count,16,slot,slot type,,
+reverse,12,union,10,supervisor,review_route,0,language reason slot,language reason slot type,,
+reverse,12,union,10,supervisor,approve,16,reason slot type,language reason slot type,,
+reverse,12,reduced,0,booking,reschedule,0,slot token type,slot type,,token
+reverse,12,reduced,0,booking,book,16,slot type,slot type,,
+reverse,12,reduced,0,contact,translate,0,language slot token,slot token,,language
+reverse,12,reduced,0,contact,remind,16,slot token,slot token,,
+reverse,12,reduced,0,analysis,stratify,0,slot type,slot,,type
+reverse,12,reduced,0,analysis,count,16,slot,slot,,
+reverse,12,reduced,0,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,12,reduced,0,supervisor,approve,16,reason slot type,reason slot,,type
+reverse,12,reduced,2,booking,reschedule,0,slot token type,slot type,,token
+reverse,12,reduced,2,booking,book,16,slot type,slot type,,
+reverse,12,reduced,2,contact,translate,0,language slot token,slot token,,language
+reverse,12,reduced,2,contact,remind,16,slot token,slot token,,
+reverse,12,reduced,2,analysis,stratify,0,slot type,slot,,type
+reverse,12,reduced,2,analysis,count,16,slot,slot,,
+reverse,12,reduced,2,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,12,reduced,2,supervisor,approve,16,reason slot type,reason slot,,type
+reverse,12,reduced,5,booking,reschedule,0,slot token type,slot type,,token
+reverse,12,reduced,5,booking,book,16,slot type,slot type,,
+reverse,12,reduced,5,contact,translate,0,language slot token,slot token,,language
+reverse,12,reduced,5,contact,remind,16,slot token,slot token,,
+reverse,12,reduced,5,analysis,stratify,0,slot type,slot,,type
+reverse,12,reduced,5,analysis,count,16,slot,slot,,
+reverse,12,reduced,5,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,12,reduced,5,supervisor,approve,16,reason slot type,reason slot,,type
+reverse,12,reduced,10,booking,reschedule,0,slot token type,slot type,,token
+reverse,12,reduced,10,booking,book,16,slot type,slot type,,
+reverse,12,reduced,10,contact,translate,0,language slot token,slot token,,language
+reverse,12,reduced,10,contact,remind,16,slot token,slot token,,
+reverse,12,reduced,10,analysis,stratify,0,slot type,slot,,type
+reverse,12,reduced,10,analysis,count,16,slot,slot,,
+reverse,12,reduced,10,supervisor,review_route,0,language reason slot,reason slot,,language
+reverse,12,reduced,10,supervisor,approve,16,reason slot type,reason slot,,type

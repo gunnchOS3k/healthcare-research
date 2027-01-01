@@ -1,0 +1,7 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:spatial AND TITLE_ABS:accessibility AND TITLE_ABS:healthcare AND TITLE_ABS:transportation AND TITLE_ABS:Indiana",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aspatial+AND+TITLE_ABS%3Aaccessibility+AND+TITLE_ABS%3Ahealthcare+AND+TITLE_ABS%3Atransportation+AND+TITLE_ABS%3AIndiana&format=json&pageSize=6&resultType=core",
+ "total": 0,
+ "records": [],
+ "utc": "2026-12-27T19:38:30.480435+00:00"
+}

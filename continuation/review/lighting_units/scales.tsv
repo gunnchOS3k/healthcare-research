@@ -1,0 +1,9 @@
+days	rule	halfwidth	annual_fixed34_kWh	status	printed34_lo	printed34_hi	scale_lo	scale_hi	whole_multipliers
+365	exact	0	4616.52	empty	NA	NA	NA	NA	none
+365	nearest100	50	4616.52	empty	NA	NA	NA	NA	none
+365	first_touch	166.666666667	4616.52	overlap	138333.333333333	138333.333333333	29.964850869	29.964850869	none
+365	nearest500	250	4616.52	overlap	138250	138500	29.946799754	30.000953099	30
+366	exact	0	4629.168	empty	NA	NA	NA	NA	none
+366	nearest100	50	4629.168	empty	NA	NA	NA	NA	none
+366	first_touch	166.666666667	4629.168	overlap	138333.333333333	138333.333333333	29.882979692	29.882979692	none
+366	nearest500	250	4629.168	overlap	138250	138500	29.864977897	29.918983282	none

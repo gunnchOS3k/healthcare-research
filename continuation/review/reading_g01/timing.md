@@ -1,0 +1,3 @@
+# Implementing the flexible deadline
+
+Before computation, specify the fourth action more precisely. Morning service above the largest possible afternoon demand is immediate. The morning desk may defer requests that could be filled from the stock withheld for the later window. Morning requests beyond current stock cannot be served that day and are immediately lost. At close return any stock remaining after afternoon service to those pending requests. Record both the number pending and the number recovered. The upper bound comes from the known 28-unit daily limit and the scenario fraction. No realized afternoon request is used in the morning. The resulting totals should agree with serving afternoon first and then morning from the same stock.

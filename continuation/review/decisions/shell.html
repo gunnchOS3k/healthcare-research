@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Evidence review • 50 candidates</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#133745;background:#f6f5f0;font:16px/1.55 -apple-system,system-ui,sans-serif;overflow-wrap:anywhere}main{max-width:1130px;margin:auto;padding:clamp(16px,4vw,48px)}
+h1,h2,h3{line-height:1.17;font-family:Georgia,serif;font-weight:400}h1{margin:20px 0;font-size:clamp(32px,5vw,51px)}h2{font-size:1.65rem}
+a{color:#075e67;text-underline-offset:3px}a:hover{color:#8d3816}button,input,select{font:inherit;padding:10px;min-width:0;max-width:100%;background:white;color:#133745;border:1px solid #91a5a4;border-radius:5px}button{cursor:pointer}button[aria-current=true]{background:#134d5b;color:white}
+:focus-visible{outline:3px solid #bb521c;outline-offset:3px}header,nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+header{letter-spacing:1.6px;font-size:.83rem;border-top:5px solid #154853;padding-top:14px}header span{color:#963e16;margin-left:auto;font-weight:700}
+#list{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}#list button{font-size:.9rem;padding:5px 10px}
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;margin:20px 0}
+article{background:white;padding:20px;border-top:3px solid #287966}article h3{font:600 1rem system-ui,sans-serif;margin:0 0 12px}#rows article{border-top-color:#497c8d}.warning{border-color:#b85830}
+article p{margin:9px 0}.value{font-size:1.25rem;color:#146253;font-variant-numeric:tabular-nums}
+small{font-size:.91rem;color:#465d64}#lead{max-width:80ch}footer{border-top:1px solid #95acaf;margin:25px 0;padding:15px 0}details{margin:14px 0}summary{cursor:pointer;color:#145763}
+@media(max-width:680px){.grid{grid-template-columns:minmax(0,1fr)}article{padding:15px}header span{margin:0}}
+@media print{#pick,nav,footer{display:none}article{break-inside:avoid}.grid{display:block}body{background:white}}
+</style>
+<main>
+<header>PRIVATE RESEARCH &nbsp; / &nbsp; EVIDENCE REVIEW <span>50 CANDIDATES ON HOLD</span></header>
+<h1>What would change the claim?</h1>
+<p id="lead">Compare related questions, find the exact exercise rows and identify which evidence is missing. The project counts describe shared work. They do not establish novelty or publication readiness.</p>
+<div id="pick"><label>Filter by ID, topic, project or outlet <input id="filter" type="search" placeholder="Try B02 or HI-05"></label> <button id="clear">Clear</button>
+<div id="list"></div><small id="status" role="status"></small></div>
+<section id="paper" aria-live="polite"></section>
+<footer><nav><a href="questions.csv" download>50 decisions ↓</a><a href="edges.csv" download>174 study links ↓</a><a href="pairs.csv" download>1,225 pairs ↓</a><a href="cases.csv" download>120 cases ↓</a><a href="followups.csv" download>New comparisons ↓</a><a href="reuse.csv" download>Content checks ↓</a><a href="assets.csv" download>File index ↓</a><a href="matches.csv" download>Matching files ↓</a><a href="../../labs/index.html">Study room</a></nav></footer>
+</main>
+<script>
+const data=INSERT_DATA, $=id=>document.getElementById(id),notes=data.notes
+function put(where,tag,text,cls=''){let q=document.createElement(tag);q.textContent=text;q.className=cls;where.append(q);return q}
+function link(parent,label,href){let q=put(parent,'a',label);q.href=href;return q}
+function button(p,k){let b=put(p,'button',k);b.onclick=()=>{location.hash=k;render()};b.setAttribute('aria-current',String(k===current().candidate));b.title=notes.find(n=>n.candidate===k).title;return b}
+function current(){return notes.find(n=>n.candidate===location.hash.slice(1))||notes[0]}
+function options(){
+ let f=$('filter').value.trim().toLowerCase(),ls=$('list');ls.replaceChildren()
+ for(let n of notes)if([n.candidate,n.title,n.projects,n.venue,n.alternate].join(' ').toLowerCase().includes(f))button(ls,n.candidate)
+ $('status').textContent=ls.children.length?ls.children.length+' choices. Select an ID to view its evidence.':'No match. Clear the filter to restore all choices. The current record stays open.'
+}
+function render(){
+ options();let n=current(),p=$('paper');p.replaceChildren()
+ put(p,'h2',n.candidate+' · '+n.title);put(p,'p',n.focus)
+ let grid=put(p,'div','','grid'),a=put(grid,'article',''),b=put(grid,'article','','warning')
+ put(a,'h3','What must this investigation add?');put(a,'p',n.distinct_question);put(a,'small','Compare the question with ');button(a,n.contrast)
+ put(b,'h3','When to narrow or combine the work');put(b,'p',n.stop_or_merge);put(b,'small',n.threat)
+ put(p,'h3','Worked comparisons');put(p,'small','Rows include the header. Inspect the source for units and other fixed settings. Each contrast is a conditional illustration, with no inference from the number of settings.')
+ let rows=put(p,'div','','grid');rows.id='rows'
+ for(let id of n.projects.split('|')){
+  let r=data.projects[id],box=put(rows,'article','')
+  put(box,'h3',id+' · '+r.question)
+  put(box,'small',r.context+' · '+r.uses+(r.uses===1?' candidate':' candidates'))
+  put(box,'p',r.control+'   '+r.setting_a+' → '+r.setting_b)
+  put(box,'p',r.field.replaceAll('_',' ')+'   '+r.value_a+' → '+r.value_b,'value')
+  put(box,'p',r.measurement)
+  let nav=put(box,'nav','')
+  link(nav,'Run pair','../../labs/index.html#'+r.lab);link(nav,'Study','../../'+r.source+'/README.md')
+  link(nav,'Rows '+r.row_a+' and '+r.row_b,'../../'+r.file)
+ }
+ for(let r of data.checks.filter(v=>v.candidate===n.candidate)){
+  const prefix='../../'+r.source+'/',box=put(p,'article','','followup')
+  put(box,'h3','Further test · '+r.question);put(box,'p',r.observation);put(box,'small',r.verify)
+  const nav=put(box,'nav','')
+  link(nav,'Test the contrast','../../labs/index.html#'+r.lab)
+  link(nav,'Rows '+r.row_a+' and '+r.row_b,'../../'+r.file)
+  link(nav,'Prior work',prefix+r.sources)
+  if(r.policy!==r.sources)link(nav,'Updated venue check',prefix+r.policy)
+  link(nav,'Practice ↓',prefix+r.packet).download=''
+ }
+ let flags=data.flags.filter(r=>r.a===n.candidate||r.b===n.candidate)
+ let info=put(p,'article','','reuse')
+ put(info,'h3','Do different projects use the same files?')
+ put(info,'small','After removing shared project IDs, the check compares complete data files. Several lessons can share one practice packet. A match calls for inspection. A blank screen cannot establish independence.')
+ if(!flags.length)put(info,'p','No remaining match in the checked materials.')
+ for(let r of flags){
+    const row=put(info,'p',''),other=r.a===n.candidate?r.b:r.a
+    button(row,other)
+    row.append(document.createTextNode(' · '+[r.result?r.result+' result table(s)':'',r.assignment_only?r.assignment_only+' original input(s)':'',r.input>r.assignment_only?(r.input-r.assignment_only)+' other input(s)':''].filter(Boolean).join(' · ')))
+ }
+ link(info,'How to check overlaps','reuse_notes.md')
+ let group=put(p,'details','');put(group,'summary',n.linked_others+' other candidates share at least one registered project')
+ if(n.overlaps)for(let k of n.overlaps.split('|'))button(group,k)
+ put(group,'p','Only here in this registry · '+(n.exclusive||'No exclusive project ID')+'. Shared IDs flag potential overlap. They do not measure reuse of participants or results.')
+ put(p,'h3','Evidence still needed');put(p,'p',n.test)
+ put(p,'p',n.venue+' / '+n.alternate);put(p,'p',n.issue)
+ put(p,'small','Source lead '+n.source_lead+' · '+n.lead_status+'. Recheck publisher rules before writing. No authorship or approval is inferred.')
+ let nav=put(p,'nav','')
+ link(nav,'Reading room','../primary/index.html#'+n.candidate);link(nav,'Dossier','../dossiers/'+n.candidate+'.md');link(nav,'Policy screen','../'+n.policy)
+ if(n.comparison)link(nav,'Focused review','../'+n.comparison)
+}
+$('filter').oninput=options;$('clear').onclick=()=>{$('filter').value='';options();$('filter').focus()}
+window.onhashchange=render;render()
+</script></html>

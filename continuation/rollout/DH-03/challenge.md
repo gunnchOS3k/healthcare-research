@@ -1,0 +1,3 @@
+Repeat week.csv three times. Test 1, 2 or 3 staff with 240 minutes each less competing minutes per day. Divide free time by 5 or 6 minutes per report, rounding down separately per person. Initial outages of 0, 2 or 4 days prevent processing and preserve all arrivals. Add reports each morning and clear oldest first.
+
+Record first empty close in connected days following outage, zero for no outage and −1 if still uncleared. Count later days with pending work. Report peak closing queue, day-21 pending, handled count and maximum wait of completed reports. Trace an exception without using any actual monitoring data.

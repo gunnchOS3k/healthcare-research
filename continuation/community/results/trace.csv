@@ -1,0 +1,61 @@
+setting,case,on_time,attempts,owner_minute,trail
+"Primary only, 480 minutes",Q1,1,1,60,A accepted by desk1
+"Primary only, 480 minutes",Q2,0,1,,B rejected
+"Primary only, 480 minutes",Q3,0,1,,E owner missing
+"Primary only, 480 minutes",Q4,1,1,80,D accepted by desk3
+"Primary only, 480 minutes",Q5,1,1,450,F accepted by desk4
+"Primary only, 480 minutes",Q6,0,0,,G incompatible or incomplete
+"Primary only, 480 minutes",Q7,0,0,,H incompatible or incomplete
+"Primary only, 480 minutes",Q8,0,0,,A incompatible or incomplete
+"Primary only, 480 minutes",Q9,1,1,260,I accepted by desk7
+"Primary only, 480 minutes",Q10,0,0,,B incompatible or incomplete
+"Fallback, 30 days, 480 minutes",Q1,1,1,60,A accepted by desk1
+"Fallback, 30 days, 480 minutes",Q2,1,1,115,B stale / C accepted by desk2
+"Fallback, 30 days, 480 minutes",Q3,0,1,,E owner missing / D stale
+"Fallback, 30 days, 480 minutes",Q4,0,1,,D stale / E owner missing
+"Fallback, 30 days, 480 minutes",Q5,1,1,450,F accepted by desk4
+"Fallback, 30 days, 480 minutes",Q6,1,1,260,G incompatible or incomplete / I accepted by desk7
+"Fallback, 30 days, 480 minutes",Q7,0,1,,H incompatible or incomplete / E owner missing
+"Fallback, 30 days, 480 minutes",Q8,1,1,115,A incompatible or incomplete / C accepted by desk2
+"Fallback, 30 days, 480 minutes",Q9,1,1,260,I accepted by desk7
+"Fallback, 30 days, 480 minutes",Q10,1,1,450,B stale / F accepted by desk4
+"Fallback, 90 days, 480 minutes",Q1,1,1,60,A accepted by desk1
+"Fallback, 90 days, 480 minutes",Q2,1,2,155,B rejected / C accepted by desk2
+"Fallback, 90 days, 480 minutes",Q3,0,1,,E owner missing / D stale
+"Fallback, 90 days, 480 minutes",Q4,0,1,,D stale / E owner missing
+"Fallback, 90 days, 480 minutes",Q5,1,1,450,F accepted by desk4
+"Fallback, 90 days, 480 minutes",Q6,1,1,260,G incompatible or incomplete / I accepted by desk7
+"Fallback, 90 days, 480 minutes",Q7,0,1,,H incompatible or incomplete / E owner missing
+"Fallback, 90 days, 480 minutes",Q8,1,1,115,A incompatible or incomplete / C accepted by desk2
+"Fallback, 90 days, 480 minutes",Q9,1,1,260,I accepted by desk7
+"Fallback, 90 days, 480 minutes",Q10,1,1,450,B incompatible or incomplete / F accepted by desk4
+"Primary only, 120 minutes",Q1,1,1,60,A accepted by desk1
+"Primary only, 120 minutes",Q2,0,1,,B rejected
+"Primary only, 120 minutes",Q3,0,1,,E owner missing
+"Primary only, 120 minutes",Q4,1,1,80,D accepted by desk3
+"Primary only, 120 minutes",Q5,0,1,450,F accepted by desk4
+"Primary only, 120 minutes",Q6,0,0,,G incompatible or incomplete
+"Primary only, 120 minutes",Q7,0,0,,H incompatible or incomplete
+"Primary only, 120 minutes",Q8,0,0,,A incompatible or incomplete
+"Primary only, 120 minutes",Q9,0,1,260,I accepted by desk7
+"Primary only, 120 minutes",Q10,0,0,,B incompatible or incomplete
+"Fallback, 30 days, 120 minutes",Q1,1,1,60,A accepted by desk1
+"Fallback, 30 days, 120 minutes",Q2,1,1,115,B stale / C accepted by desk2
+"Fallback, 30 days, 120 minutes",Q3,0,1,,E owner missing / D stale
+"Fallback, 30 days, 120 minutes",Q4,0,1,,D stale / E owner missing
+"Fallback, 30 days, 120 minutes",Q5,0,1,450,F accepted by desk4
+"Fallback, 30 days, 120 minutes",Q6,0,1,260,G incompatible or incomplete / I accepted by desk7
+"Fallback, 30 days, 120 minutes",Q7,0,1,,H incompatible or incomplete / E owner missing
+"Fallback, 30 days, 120 minutes",Q8,1,1,115,A incompatible or incomplete / C accepted by desk2
+"Fallback, 30 days, 120 minutes",Q9,0,1,260,I accepted by desk7
+"Fallback, 30 days, 120 minutes",Q10,0,1,450,B stale / F accepted by desk4
+"Fallback, 90 days, 120 minutes",Q1,1,1,60,A accepted by desk1
+"Fallback, 90 days, 120 minutes",Q2,0,2,155,B rejected / C accepted by desk2
+"Fallback, 90 days, 120 minutes",Q3,0,1,,E owner missing / D stale
+"Fallback, 90 days, 120 minutes",Q4,0,1,,D stale / E owner missing
+"Fallback, 90 days, 120 minutes",Q5,0,1,450,F accepted by desk4
+"Fallback, 90 days, 120 minutes",Q6,0,1,260,G incompatible or incomplete / I accepted by desk7
+"Fallback, 90 days, 120 minutes",Q7,0,1,,H incompatible or incomplete / E owner missing
+"Fallback, 90 days, 120 minutes",Q8,1,1,115,A incompatible or incomplete / C accepted by desk2
+"Fallback, 90 days, 120 minutes",Q9,0,1,260,I accepted by desk7
+"Fallback, 90 days, 120 minutes",Q10,0,1,450,B incompatible or incomplete / F accepted by desk4

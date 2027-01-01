@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Complaint resolution • PE-04 practice</title>
+<style>
+:root{--ink:#152f39;--sub:#435a63;--teal:#125952;--gold:#8c4619;--paper:#f4f4ee;--line:#c7d0c8}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.55 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:68rem;margin:auto;padding:1.5rem 1.15rem}
+header{background:var(--ink);color:#fff}header p{color:#e1eee9;margin:.4rem 0}header>div{padding-block:2rem}
+h1,h2,h3,p{margin:0 0 .55rem}h1,h2,h3{line-height:1.18;text-wrap:balance}
+h1{font:normal clamp(2rem,5vw,3.6rem)/1.05 Georgia,serif;letter-spacing:-.025em}
+h2{font-size:1.45rem}h3{font-size:1.2rem}.tag{font-weight:700;letter-spacing:.11em;text-transform:uppercase;font-size:.78rem}
+main{display:grid;gap:1.15rem}
+.panel,article{background:white;border:1px solid var(--line);border-radius:.8rem;padding:1.25rem;min-width:0}
+.controls{display:flex;gap:.8rem;align-items:end;flex-wrap:wrap}.controls label{flex:1 1 9.5rem}.controls label:first-child{flex:2 1 13rem}
+label{display:block;font-size:.9rem;font-weight:650}
+select,button{font:inherit;font-size:1rem;background:#fff;color:var(--ink);border:1px solid #647d84;border-radius:.4rem;min-height:2.9rem;width:100%;padding:.5rem;margin-top:.35rem}
+button{color:#fff;background:var(--teal);border:none;width:auto;padding-inline:1rem;cursor:pointer}
+:focus-visible{outline:3px solid #cf7216;outline-offset:4px}
+#compare{background:#e2eee9;border-left:.3rem solid var(--teal);border-radius:.45rem;padding:1rem;line-height:1.45}
+#compare p:last-child{margin:0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+article{border-top:5px solid var(--teal)}article+article{border-top-color:var(--gold)}
+.big{font-size:1.8rem;line-height:1;color:var(--teal);letter-spacing:-.035em}
+article+article .big{color:var(--gold)}
+.bar{display:flex;height:.8rem;overflow:hidden;background:#d7e1df;border-radius:1rem;margin:.8rem 0}
+.bar span{background:var(--teal)}article+article .bar span{background:var(--gold)}
+.muted,small{color:var(--sub);font-size:.925rem}
+dl{margin:.5rem 0}dl div{display:flex;gap:.55rem;justify-content:space-between;align-items:baseline;border-bottom:1px solid #e2e7e3;padding:.35rem 0}
+dt{color:var(--sub)}dd{margin:0;text-align:right;font-weight:700}
+.sect{margin:1.1rem 0 .4rem;font-size:.97rem;font-weight:700}
+summary{cursor:pointer;font-weight:700;margin:.55rem 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;text-align:right}
+th,td{padding:.35rem;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}caption{text-align:left;color:var(--sub);padding:.45rem 0}
+#detail{display:grid;gap:.7rem}#case{max-width:14rem}
+li+li{margin-top:.35rem}ol{padding-left:1.35rem}section{min-width:0}
+@media(max-width:45rem){.pair{grid-template-columns:1fr}main,header>div{padding:1rem .8rem}.panel,article{padding:.95rem}table{font-size:.84rem}th,td{padding:.28rem .1rem}.controls button{width:100%}}
+@media(max-width:23rem){dl div{font-size:.9rem}th,td{font-size:.79rem}.panel,article{padding:.8rem}}
+</style></head>
+<body><header><div><p class="tag">PE-04 · Private practice</p>
+<h1>When complaints reopen</h1><p>Compare two ways to assign the same review staff. All 12 complaints are fictional. The source outcomes remain unknown.</p></div></header>
+<main><noscript>This local dashboard needs JavaScript. The adjacent decisions, cases, work and risk CSV files contain the same comparisons.</noscript>
+<section class="panel"><h2>Set the same conditions for both queues</h2>
+<div class="controls">
+<label>Original routing<select id="route"><option value="local">Local</option><option value="local_delay">Local · delayed</option><option value="central_delay">Central · delayed</option><option value="rescue_delay">Rescue · delayed</option><option value="charged_delay">Central · delay + transfer</option></select></label>
+<label>Reviewers<select id="staff"><option>1</option><option>2</option></select></label>
+<label>Cutoff in minutes<select id="cut"><option>480</option><option>960</option><option value="1440">1,440</option></select></label>
+<button type="button" id="reset">Reset</button></div>
+<p class="muted" id="upstream" style="margin-top:.8rem"></p></section>
+<div role="status" aria-live="polite" id="compare"></div>
+<section aria-label="Queue comparison" class="pair" id="cards"></section>
+<section class="panel" id="detail"><h2>Follow one complaint</h2>
+<label>Case <select id="case"></select></label>
+<p id="first"></p><div id="pairCases" class="pair" aria-live="polite"></div>
+<p class="muted">Times are staffed minutes from the start. A blank event has not been seen by this cutoff. No later result is revealed.</p></section>
+<section class="panel"><h2>Keep the clocks separate</h2>
+<ol>
+<li>The original response deadline stays fixed. A late response gets a separate 20-minute administrative follow-up. A late response remains late even after a remedy.</li>
+<li>In this exercise a reviewer can start once evidence is ready. A first closure represents a scripted confirmation. A return reopens the complaint until a second confirmation. Unresolved time counts only intervals spent open, starting at the original complaint.</li>
+<li>At age 240 every complaint has the same follow-up since opening. For a return within 240 minutes <em>after first closure</em>, only older closures have a complete window. A younger closure with a known early return contributes to the lower bound, but stays outside that full-window fraction. Each younger case with no observed return adds one to the upper bound.</li>
+<li>A pending case contributes time through the cutoff and is right-censored for first closure. Risk counts include tied events and censors immediately before each age. Each complaint can enter the first-closure count only once.</li>
+</ol>
+<p class="muted">The scripts allow at most one return. The bounds describe incomplete observation under that exercise. These runs do not measure satisfaction, quality, harm, lasting resolution or actual staff productivity.</p></section>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const all=JSON.parse(document.getElementById('data').textContent);
+const el=id=>document.getElementById(id);
+const num=v=>v.toLocaleString('en-US'), when=v=>v===null?'—':num(v);
+const title={ready:'Ready first',opened:'Oldest opening first'};
+const state={pending:'Pending first closure',resolved:'Closed once',reopened:'Reopened and pending',reclosed:'Closed again'};
+const fields=items=>'<dl>'+items.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>';
+const matches=r=>r.route===el('route').value && r.reviewers===+el('staff').value && r.cut===+el('cut').value;
+const take=(key,rule)=>all[key].filter(r=>matches(r)&&r.rule===rule);
+const delta=(a,b)=>a===b?'unchanged':(b>a?'up ':'down ')+num(Math.abs(a-b));
+function card(d){
+ const ages=take('risk',d.rule);
+ const frac=(a,b)=>b?a+' of '+b:'No eligible cases';
+ return '<article id="'+d.rule+'"><h2>'+title[d.rule]+'</h2><p class="muted">'+(d.rule==='ready'?'Work in order of eligibility. A return rejoins the queue.':'Choose the earliest original opening among ready cases, including returns.')+'</p>'+
+ '<p><strong class="big">'+d.closed_now+' / 12</strong> closed at cutoff</p><div class="bar" aria-hidden="true"><span style="width:'+100*d.closed_now/12+'%"></span></div>'+
+ fields([['Pending first closure',d.pending],['Closed once',d.resolved],['Reopened and pending',d.reopened],['Closed again',d.reclosed]])+
+ '<p class="sect">Time and workload</p>'+fields([['Ever closed by cutoff',frac(d.first_closures,d.cases)],['Unresolved case-minutes',num(d.unresolved_min)],['Reviewer minutes used',num(d.busy)],['Reviewer minutes idle',num(d.idle)]])+
+ '<p class="sect">240 minutes after opening</p>'+fields([['Ever closed',frac(d.first_by_240,d.cases)],['Closed at that age',frac(d.closed_at_240,d.cases)]])+
+ '<p class="sect">Returns within 240 minutes of closure</p>'+fields([['Full windows only',frac(d.mature_returns,d.mature)],['All first closures',d.first_closures?d.return_min+'–'+d.return_max+' of '+d.first_closures:'No closures']])+
+ '<details><summary>First-closure risk table</summary><table><caption>Age in minutes since opening. Risk counts are taken just before each age.</caption><thead><tr><th>Age</th><th>At risk</th><th>Closed</th><th>Censored</th></tr></thead><tbody>'+
+ ages.map(r=>'<tr><th scope="row">'+num(r.age)+'</th><td>'+r.at_risk+'</td><td>'+r.events+'</td><td>'+r.censored+'</td></tr>').join('')+'</tbody></table></details></article>';
+}
+function selectCase(){
+ const [a,b]=['ready','opened'].map(rule=>take('cases',rule).find(r=>r.case===el('case').value));
+ el('first').textContent=a.case+' opened at '+a.opened+'. First response at '+a.response+', due at '+a.first_due+'. '+(a.first_late_min?a.first_late_min+' minutes late. Follow-up ended at '+a.followup_end+'.':'On time. No late-response follow-up.')+' Original outcome unknown.';
+ el('pairCases').innerHTML=[a,b].map(r=>'<article><h3>'+title[r.rule]+'</h3><p>'+state[r.state]+'</p>'+fields([['Eligible',when(r.eligible)],['First closure',when(r.first)],['Reopened',when(r.back)],['Second closure',when(r.second)],['First-closure age',num(r.first_age)+(r.first_event?' min':' min, censored')],['Unresolved minutes',num(r.unresolved_min)]])+'</article>').join('');
+}
+function render(){
+ const [a,b]=['ready','opened'].map(rule=>take('decisions',rule)[0]);
+ const key=el('route').value;
+ el('upstream').textContent=(key==='local'?'Both units start at zero.':'Unit A starts at 120. Unit B starts at zero.')+(key==='charged_delay'?' Cross-unit work adds 30 minutes.':' No transfer charge.')+' First-response misses stay at '+a.first_misses+' of 12, totaling '+a.late_min+' minutes overdue.';
+ el('compare').innerHTML='<h2>Switching to oldest opening first</h2><p>At minute '+num(a.cut)+', cases currently closed are <strong>'+delta(a.closed_now,b.closed_now)+'</strong>. Unresolved case-minutes are <strong>'+delta(a.unresolved_min,b.unresolved_min)+'</strong>.</p>';
+ el('cards').innerHTML=card(a)+card(b);
+ selectCase();
+}
+function reset(){
+ el('route').value='local';el('staff').value='1';el('cut').value='480';el('case').value='Q03';render();
+}
+for(const k of [...new Set(all.cases.map(r=>r.case))]) el('case').add(new Option(k,k));
+for(const k of ['route','staff','cut'])el(k).addEventListener('change',render);
+el('case').addEventListener('change',selectCase);el('reset').addEventListener('click',reset);reset();
+</script></body></html>

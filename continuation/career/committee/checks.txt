@@ -1,0 +1,10 @@
+test_alternatives_and_tight_bounds (test_committee.Check.test_alternatives_and_tight_bounds) ... ok
+test_manual_key_against_kit_and_simulation (test_committee.Check.test_manual_key_against_kit_and_simulation) ... ok
+test_price_and_distribution (test_committee.Check.test_price_and_distribution) ... ok
+test_qc_for_slots_units_and_denominators (test_committee.Check.test_qc_for_slots_units_and_denominators) ... ok
+test_standalone_allowlist_and_repeatable_zip (test_committee.Check.test_standalone_allowlist_and_repeatable_zip) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+OK

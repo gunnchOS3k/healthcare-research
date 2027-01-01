@@ -1,0 +1,131 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:organizational AND TITLE_ABS:readiness AND TITLE_ABS:digital AND TITLE_ABS:transformation AND TITLE_ABS:hospital",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aorganizational+AND+TITLE_ABS%3Areadiness+AND+TITLE_ABS%3Adigital+AND+TITLE_ABS%3Atransformation+AND+TITLE_ABS%3Ahospital&format=json&pageSize=6&resultType=core",
+ "total": 11,
+ "records": [
+  {
+   "pmid": "43202030",
+   "doi": "10.2147/jhl.s656141",
+   "pmcid": "PMC13876231",
+   "title": "Implementing Hospital-Level Digital Transformation: A Scoping Review Using the i-PARIHS Framework.",
+   "authorString": "Ng QX, Ang AYH, Ang JSW, Tang ASP, Ang ES, Kumar S, Chan JME, Toh JC, Zhou KX, Tan HK.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of healthcare leadership",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42756091",
+   "doi": "10.3389/fdgth.2026.1883794",
+   "pmcid": "PMC13582487",
+   "title": "Governing AI-driven digital transformation in public healthcare: assessing administrative readiness and institutional capacity in Egypt's health system.",
+   "authorString": "El-Naggar MA, Al Nashily DH, Abdulrahim HA, Awad A, Hussain Z, Mohammad AAS.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in digital health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42617200",
+   "doi": "10.1016/j.ijmedinf.2026.106669",
+   "pmcid": null,
+   "title": "Hospital readiness for implementation of health information system in public hospitals in Iraq: A mixed method approach.",
+   "authorString": "Al-Ezairej AH, Atashi A, Jaafaripooyan E.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "International journal of medical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42474575",
+   "doi": "10.1007/s10916-026-02438-6",
+   "pmcid": "PMC13385418",
+   "title": "Measuring Digital Transformation in Chinese Hospitals: Development and Validation of a Digital Maturity Evaluation Framework.",
+   "authorString": "Liu X, Han X, Chen J, Zhou G, Li G, Fan X.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Validation Study",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Journal of medical systems",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42464248",
+   "doi": "10.1186/s12911-026-03713-9",
+   "pmcid": "PMC13659990",
+   "title": "The consultant's guide: evidence-based digital transformation framework for healthcare institutions in developing and resource-constrained economies.",
+   "authorString": "Onyeabor US, Onwuasoigwe O, Okenwa WO, Lasebikan OA, Schaaf T, Pinkwart N, Balzer F.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC medical informatics and decision making",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41437349",
+   "doi": "10.1186/s12913-025-13473-3",
+   "pmcid": "PMC12723899",
+   "title": "Mapping digital transformation and social impact in Italian healthcare: a holistic evaluation of organizational digital maturity.",
+   "authorString": "Galdiero C, Marrapodi R, Mele S, Scaletti A, Martinez M.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Multicenter Study",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC health services research",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:15.198224+00:00"
+}

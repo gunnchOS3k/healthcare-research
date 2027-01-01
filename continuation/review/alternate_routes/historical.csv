@@ -1,0 +1,4 @@
+id,source,digest,abstract_tokens,observed,expected,literal_match,body_tokens,main_order,table_grids,embedded_images,numbered_references,relative_links,keyword_heading,data_heading,summary_box_heading
+B02,projects/HI-05/B02.md,551ebaa39583fb34a778e6cac0f2d4623a1cec29fa7afbf73f35e4a06638aa2d,194,Objective / Methods / Results / Conclusion,Background / Objective / Methods / Results / Conclusions,0,1321,1,3,0,6,9,0,0,0
+D02,projects/PH-01/D02.md,5e1207bf1858396ebee50378602eb94256d29d4dcc45bb285e7989f3928b01a2,174,Objective / Design / Results / Conclusion,Introduction / Methods / Results / Conclusion,0,1269,1,2,0,5,8,0,0,0
+F01,projects/DH-01/F01.md,67f79c34c33c7c2b1c05591ed15fa7a2b6abf19731dd4f8ff6afca3123daf7e4,182,Objective / Design / Results / Conclusion,Background / Objective / Methods / Results / Conclusions,0,1216,1,2,0,3,8,0,0,0

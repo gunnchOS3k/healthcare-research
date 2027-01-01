@@ -1,0 +1,7 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:research AND TITLE_ABS:coordinator AND TITLE_ABS:workload AND TITLE_ABS:trial AND TITLE_ABS:activation",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aresearch+AND+TITLE_ABS%3Acoordinator+AND+TITLE_ABS%3Aworkload+AND+TITLE_ABS%3Atrial+AND+TITLE_ABS%3Aactivation&format=json&pageSize=6&resultType=core",
+ "total": 0,
+ "records": [],
+ "utc": "2026-12-27T19:38:58.516357+00:00"
+}

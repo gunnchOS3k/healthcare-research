@@ -1,0 +1,5 @@
+# Independent bed decision · simulated
+
+Combine discharges.csv and requests.csv. Absolute minutes start at midnight. Eight existing rooms clear at clear. Depart after both forms and transport finish in parallel. New visits clear after stay from placement. Start with the first 0 through 16 E requests and all L requests in each replay. Assign by arrival then ID to lowest free room number. After each departure schedule a 45-minute clean by departure then ID. Use a daily crew from 07 to 15 and another from 15 to 23. Find the earliest uninterrupted opening. Rooms reopen only when work ends.
+
+Pool or leave two empty slots unused until minute 1140. At that instant give up to two late arrivals first access to already vacant rooms, then pool. Never preempt. Compare queues at 1440 after placement, waiting after midnight and group totals. Find the first tested demand with more boarders under protection. Reconcile rooms at each transition and track through the last clean. Explain one failure mode.

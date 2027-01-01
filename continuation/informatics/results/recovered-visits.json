@@ -1,0 +1,28 @@
+{
+  "rows": {
+    "Encounter/v1": {
+      "end": 1777698600,
+      "minutes": 20,
+      "patient": "sim-a",
+      "start": 1777697400
+    },
+    "Encounter/v2": {
+      "end": 1777718700,
+      "minutes": 30,
+      "patient": "sim-b",
+      "start": 1777716900
+    },
+    "Encounter/v3": {
+      "end": 1777730460,
+      "minutes": 1,
+      "patient": "sim-a",
+      "start": 1777730400
+    },
+    "Patient/sim-a": {
+      "active": true
+    },
+    "Patient/sim-b": {
+      "active": false
+    }
+  }
+}

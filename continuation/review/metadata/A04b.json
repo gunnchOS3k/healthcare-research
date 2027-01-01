@@ -1,0 +1,125 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:nurse AND TITLE_ABS:burnout AND TITLE_ABS:turnover",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Anurse+AND+TITLE_ABS%3Aburnout+AND+TITLE_ABS%3Aturnover&format=json&pageSize=6&resultType=core",
+ "total": 430,
+ "records": [
+  {
+   "pmid": "43192180",
+   "doi": "10.1097/nna.0000000000001808",
+   "pmcid": null,
+   "title": "The Relationship Between Nurses' Exposure to Toxic Leadership Behaviors and Job Satisfaction, Burnout, and Turnover Intentions.",
+   "authorString": "Çağa A, Koç Z.",
+   "pubYear": "2027",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The Journal of nursing administration",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43165724",
+   "doi": "10.1097/nmg.0000000000000446",
+   "pmcid": null,
+   "title": "Leveraging certified nurse coaches to enhance new nurse graduate well-being and decrease turnover.",
+   "authorString": "Williams C, Bruneau M, Schweer B, Lohonen N, Hauch RR.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Nursing management",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42595458",
+   "doi": "10.1111/nicc.70640",
+   "pmcid": "PMC13472764",
+   "title": "Impact of Nurse Staffing Policy on Nurse Outcomes in Intensive Care Units: A National Longitudinal Study in the United States.",
+   "authorString": "Kim J, Bae SH.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Nursing in critical care",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42978658",
+   "doi": "10.3389/fpubh.2026.1966344",
+   "pmcid": "PMC13727590",
+   "title": "A structural pathway from wage discrepancy to turnover intention among hospital nurses: the mediating roles of effort-reward imbalance, organizational justice, burnout, and organizational commitment.",
+   "authorString": "Yu M.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in public health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42867114",
+   "doi": "10.1111/jan.70792",
+   "pmcid": null,
+   "title": "Organizational Environment and Its Association With Burnout and Turnover Intention Among Hospital Nurses: A Cross-Sectional Study.",
+   "authorString": "Jiang H, Xia L, Zhang Y, Guo J, Sun M, Wu H, Cui Y, Wang Y.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of advanced nursing",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42337982",
+   "doi": "10.1002/nop2.70555",
+   "pmcid": "PMC13291204",
+   "title": "Occupational Burnout, Post-Traumatic Stress Disorder and Intention to Resign Among Nursing Personnel During Public Health Emergencies.",
+   "authorString": "Zhao J, Wang L, Zhao Y, Gu J, Wu Y, Chen J, Meng X.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Nursing open",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:45.961443+00:00"
+}

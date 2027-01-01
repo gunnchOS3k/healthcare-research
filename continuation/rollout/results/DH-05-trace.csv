@@ -1,0 +1,49 @@
+setting,id,stakeholder,request,acceptance,script,required,passed,owner,check_day,test_missing,test_short,owner_missing,date_gap,traceable
+owners 0 verification 0 day 30,P1,analyst,download,export preserves rows,EX,12,12,Data,7,0,0,0,0,1
+owners 0 verification 0 day 30,P2,desk,clear form,reset clears all values,RS,5,5,,14,0,0,1,0,0
+owners 0 verification 0 day 30,P3,access,keyboard,finish without mouse,KB,8,7,Design,21,0,1,0,0,0
+owners 0 verification 0 day 30,P4,coordinator,offline,retain every pending case,OF,10,10,Data,,0,0,0,1,0
+owners 0 verification 0 day 30,P5,translation,language,,,,,Design,14,1,0,0,0,0
+owners 0 verification 0 day 30,P6,operations,handoff,one receiving role,HO,6,6,Desk,30,0,0,0,0,1
+owners 0 verification 0 day 14,P1,analyst,download,export preserves rows,EX,12,12,Data,7,0,0,0,0,1
+owners 0 verification 0 day 14,P2,desk,clear form,reset clears all values,RS,5,5,,14,0,0,1,0,0
+owners 0 verification 0 day 14,P3,access,keyboard,finish without mouse,KB,8,7,Design,21,0,1,0,1,0
+owners 0 verification 0 day 14,P4,coordinator,offline,retain every pending case,OF,10,10,Data,,0,0,0,1,0
+owners 0 verification 0 day 14,P5,translation,language,,,,,Design,14,1,0,0,0,0
+owners 0 verification 0 day 14,P6,operations,handoff,one receiving role,HO,6,6,Desk,30,0,0,0,1,0
+owners 0 verification 1 day 30,P1,analyst,download,export preserves rows,EX,12,12,Data,7,0,0,0,0,1
+owners 0 verification 1 day 30,P2,desk,clear form,reset clears all values,RS,5,5,,14,0,0,1,0,0
+owners 0 verification 1 day 30,P3,access,keyboard,finish without mouse,KB,8,8,Design,21,0,0,0,0,1
+owners 0 verification 1 day 30,P4,coordinator,offline,retain every pending case,OF,10,10,Data,,0,0,0,1,0
+owners 0 verification 1 day 30,P5,translation,language,selected language survives refresh,LA,6,6,Design,14,0,0,0,0,1
+owners 0 verification 1 day 30,P6,operations,handoff,one receiving role,HO,6,6,Desk,30,0,0,0,0,1
+owners 0 verification 1 day 14,P1,analyst,download,export preserves rows,EX,12,12,Data,7,0,0,0,0,1
+owners 0 verification 1 day 14,P2,desk,clear form,reset clears all values,RS,5,5,,14,0,0,1,0,0
+owners 0 verification 1 day 14,P3,access,keyboard,finish without mouse,KB,8,8,Design,21,0,0,0,1,0
+owners 0 verification 1 day 14,P4,coordinator,offline,retain every pending case,OF,10,10,Data,,0,0,0,1,0
+owners 0 verification 1 day 14,P5,translation,language,selected language survives refresh,LA,6,6,Design,14,0,0,0,0,1
+owners 0 verification 1 day 14,P6,operations,handoff,one receiving role,HO,6,6,Desk,30,0,0,0,1,0
+owners 1 verification 0 day 30,P1,analyst,download,export preserves rows,EX,12,12,Data,7,0,0,0,0,1
+owners 1 verification 0 day 30,P2,desk,clear form,reset clears all values,RS,5,5,Desk,14,0,0,0,0,1
+owners 1 verification 0 day 30,P3,access,keyboard,finish without mouse,KB,8,7,Design,21,0,1,0,0,0
+owners 1 verification 0 day 30,P4,coordinator,offline,retain every pending case,OF,10,10,Data,14,0,0,0,0,1
+owners 1 verification 0 day 30,P5,translation,language,,,,,Design,14,1,0,0,0,0
+owners 1 verification 0 day 30,P6,operations,handoff,one receiving role,HO,6,6,Desk,30,0,0,0,0,1
+owners 1 verification 0 day 14,P1,analyst,download,export preserves rows,EX,12,12,Data,7,0,0,0,0,1
+owners 1 verification 0 day 14,P2,desk,clear form,reset clears all values,RS,5,5,Desk,14,0,0,0,0,1
+owners 1 verification 0 day 14,P3,access,keyboard,finish without mouse,KB,8,7,Design,21,0,1,0,1,0
+owners 1 verification 0 day 14,P4,coordinator,offline,retain every pending case,OF,10,10,Data,14,0,0,0,0,1
+owners 1 verification 0 day 14,P5,translation,language,,,,,Design,14,1,0,0,0,0
+owners 1 verification 0 day 14,P6,operations,handoff,one receiving role,HO,6,6,Desk,30,0,0,0,1,0
+owners 1 verification 1 day 30,P1,analyst,download,export preserves rows,EX,12,12,Data,7,0,0,0,0,1
+owners 1 verification 1 day 30,P2,desk,clear form,reset clears all values,RS,5,5,Desk,14,0,0,0,0,1
+owners 1 verification 1 day 30,P3,access,keyboard,finish without mouse,KB,8,8,Design,21,0,0,0,0,1
+owners 1 verification 1 day 30,P4,coordinator,offline,retain every pending case,OF,10,10,Data,14,0,0,0,0,1
+owners 1 verification 1 day 30,P5,translation,language,selected language survives refresh,LA,6,6,Design,14,0,0,0,0,1
+owners 1 verification 1 day 30,P6,operations,handoff,one receiving role,HO,6,6,Desk,30,0,0,0,0,1
+owners 1 verification 1 day 14,P1,analyst,download,export preserves rows,EX,12,12,Data,7,0,0,0,0,1
+owners 1 verification 1 day 14,P2,desk,clear form,reset clears all values,RS,5,5,Desk,14,0,0,0,0,1
+owners 1 verification 1 day 14,P3,access,keyboard,finish without mouse,KB,8,8,Design,21,0,0,0,1,0
+owners 1 verification 1 day 14,P4,coordinator,offline,retain every pending case,OF,10,10,Data,14,0,0,0,0,1
+owners 1 verification 1 day 14,P5,translation,language,selected language survives refresh,LA,6,6,Design,14,0,0,0,0,1
+owners 1 verification 1 day 14,P6,operations,handoff,one receiving role,HO,6,6,Desk,30,0,0,0,1,0

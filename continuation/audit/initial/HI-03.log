@@ -1,0 +1,9 @@
+rows 8 required, 18 usable, 36 released
+rows 9 required, 13 usable, 28 released
+rows 10 required, 7 usable, 20 released
+strict 8 required, 18 usable, 7 released
+strict 9 required, 13 usable, 3 released
+strict 10 required, 7 usable, 2 released
+reconcile 8 required, 18 usable, 21 released
+reconcile 9 required, 13 usable, 14 released
+reconcile 10 required, 7 usable, 7 released

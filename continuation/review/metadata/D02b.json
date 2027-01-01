@@ -1,0 +1,90 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:healthcare AND TITLE_ABS:access AND TITLE_ABS:transportation AND TITLE_ABS:Indiana",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahealthcare+AND+TITLE_ABS%3Aaccess+AND+TITLE_ABS%3Atransportation+AND+TITLE_ABS%3AIndiana&format=json&pageSize=6&resultType=core",
+ "total": 4,
+ "records": [
+  {
+   "pmid": "41048154",
+   "doi": "10.1080/08959420.2025.2568439",
+   "pmcid": "PMC13386445",
+   "title": "Health Ratings and Unmet Transportation Needs in Indiana's Aged and Disabled Home and Community-Based Services Waiver Program.",
+   "authorString": "Bielski M, Zych A, Yahng L, Clark A, Blackburn J.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Journal of aging & social policy",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40731405",
+   "doi": "10.1186/s12913-025-12859-7",
+   "pmcid": "PMC12309110",
+   "title": "Incorporating community-engaged research into a statewide community health worker-driven infrastructure for addressing health disparities in public health emergency.",
+   "authorString": "Aina AB, Holt A, Meredith AH, Frazier C, Harrison C, Fonseca-Tames C, Lynnet F, Gonzalvo JD, Buenavides K, Byrd KAD, Boozer L, Ligon L, Companik M, Hart M, Conklin M, Rodriguez NM, Zarate O, Hunt O, Ziolkowski R, Daniels S, Sanders C, Crowder S, Ruiz Y, Adeoye-Olatunde OA.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC health services research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40448085",
+   "doi": "10.1186/s12913-025-12932-1",
+   "pmcid": "PMC12123704",
+   "title": "Supporting menstrual health in homeless services: provider-informed strategies for multilevel change.",
+   "authorString": "Schnolis E, Hrubiak S, Arora A, Gamaleldin K, Martinez R, Cromer R, Ruiz Y, Rodriguez NM, DeMaria AL.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC health services research",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40354398",
+   "doi": "10.1371/journal.pone.0323094",
+   "pmcid": "PMC12068607",
+   "title": "Effectiveness of a clinical decision support system with prediction modeling to identify patients with health-related social needs in the emergency department: Study protocol.",
+   "authorString": "Mazurenko O, Harle CA, Blackburn J, Menachemi N, Hirsh A, Grannis S, Boustani M, Musey PI, Schleyer TK, Sanner LM, Vest JR.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "Clinical Trial Protocol",
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "PloS one",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:53.172418+00:00"
+}

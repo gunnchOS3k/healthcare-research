@@ -1,0 +1,6 @@
+item,required_lots,standard_usd,light_usd,standard_g,light_g,light_limit
+A,5,42,55,800,400,4
+B,6,58,63,1200,950,5
+C,4,72,91,900,540,3
+D,5,48,59,1080,360,4
+E,3,67,98,2400,530,2

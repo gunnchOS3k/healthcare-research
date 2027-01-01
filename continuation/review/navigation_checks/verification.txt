@@ -1,0 +1,43 @@
+Fri Jan  1 11:39:58 UTC 2027
+Python 3.14.7
+design.md: OK
+../../navigation/protocol.md: OK
+../../navigation/practice.html: OK
+../../navigation/PE-03/inputs/labels.csv: OK
+../../navigation/PE-05/inputs/controls.csv: OK
+../../navigation/PH-05/inputs/steps.csv: OK
+../../navigation/results/PE-03.csv: OK
+../../navigation/results/PE-05.csv: OK
+../../navigation/results/PH-05.csv: OK
+../../navigation/results/priorities.csv: OK
+../../labs/PH-05/comparison.csv: OK
+../../labs/PE-03/comparison.csv: OK
+../../labs/PE-05/comparison.csv: OK
+../../inputs/handoff/control/projects_120.csv: OK
+prior 4 x 3
+repairs 8 x 9
+test_cases 44 x 7
+milestones 64 x 8
+orders 48 x 4
+guide 72 x 12
+language_audit 1080 x 8
+portal 48 x 13
+linked 128 x 9
+Repair schedules 48
+Guide paths 216
+Portal controls 48
+Combined comparisons 128
+test_archive (test_navigation.Case.test_archive) ... ok
+test_byte_identical (test_navigation.Case.test_byte_identical) ... ok
+test_control_match (test_navigation.Case.test_control_match) ... ok
+test_guide (test_navigation.Case.test_guide) ... ok
+test_invalid (test_navigation.Case.test_invalid) ... ok
+test_linked (test_navigation.Case.test_linked) ... ok
+test_pages (test_navigation.Case.test_pages) ... ok
+test_portal (test_navigation.Case.test_portal) ... ok
+test_schedules (test_navigation.Case.test_schedules) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.035s
+
+OK

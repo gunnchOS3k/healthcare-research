@@ -1,0 +1,5 @@
+Reconstruction details
+
+Reset the queues each day. At each hour assign the base desk before the relief desk. Use the same priority-first service order in all runs. The reversed comparison changes the ranking criteria for choosing a start, giving routine percentile first consideration. It does not change service order. Rank only relief starts, retaining no relief for comparisons.
+
+For each day divide baseline total wait minus revised total wait by that day’s request count under the same surge. Report the minimum, mean and maximum across days. Count paid relief hours including idle hours. Used hours count requests served by the relief desk. Divide aggregate wait saved by paid relief hours, recording zero if no relief was purchased.

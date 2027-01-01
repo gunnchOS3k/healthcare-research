@@ -1,0 +1,5 @@
+area,x,y,need,cost,fixed
+West,0,1,12,3,4
+North,1,2,15,4,5
+East,2,1,10,5,8
+South,1,0,8,3,7

@@ -1,0 +1,5 @@
+Reconstruction details
+
+For A requests compare the earliest local start to the later of B’s availability and arrival after travel. Keep equal starts local. Update the vehicle clock only on a chosen transfer in the single-vehicle scenario. It becomes available at departure plus twice the one-way duration, even if the destination slot remains occupied. Local service consumes no vehicle time.
+
+The chosen slot is next free at start plus service duration. Total wait includes all time from request through the start, including travel. Hours saved equal local-only total wait less policy total wait. For the separate B measure use policy wait less local-only wait summed over original B requests. Match requests by ID under the same initial block and travel duration.

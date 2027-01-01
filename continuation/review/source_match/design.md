@@ -1,0 +1,16 @@
+# B02 · Independent source comparison, local version 1
+
+This is a private exploratory replay of the existing guard 1.2 demonstration. Prior classifications and fixture construction have been seen. The additional exercises below are specified before their execution. This is neither a blind assessment nor an independent team review.
+
+Replay all 102 synthetic requests using the unchanged guard and its fixture generator. Preserve both lexical probes as raw JSON. Use the local receiver's observed rows alone for comparison. Ignore generated targets and expected rows. Read people, visits, session and windows independently from the original local CSV and JSON files. Reconcile any difference with the frozen prior log only after classification. Keep each writer separate. Their motion streams share one source.
+
+## Projection contract and stopping rules
+
+* Compare five visit resources keyed by type and identifier, with each encounter pointing to a source person. Check both date-times as UTC epoch seconds and retain duration as an independent integer field. Check active as a boolean. The two synthetic person identifiers and three encounter identifiers define this exercise's expected inventory.
+* Bind each of the twelve window indices to the specified single session, device and clock. Compare the two integer packet counts and one decimal speed per index. An explicit unknown is a value. A missing field is a structural gap. Never match rows by speed, packet counts or arrival order. Report recurring full value tuples under distinct keys as information only.
+* Hold any receiver error without inferring whether the hidden rows agree. Label unavailable or inconsistent reference paths as source gaps. Separate ambiguous duplicate keys, observed missing or extra rows and omitted fields from wrong observed values. Do not compare partial projections. Distinct types must be compared before values, even when ordinary language equality would equate them. Retain all changed fields, both sides of each comparison and identifiers. Equivalent here means equality of the mapped fields alone. Never extrapolate to unmapped content, interpersonal identity, origin verification or implementation quality.
+* Record each stream separately and all requests together, with field totals only from complete paired paths. Report absolute counts without confidence intervals or performance rates. Include holds and discrepancies. Exact byte replay, direct tests of incomplete paths and preservation of the prior 102 classifications are required before using the exercise.
+
+## Additional prospective fixture commitments
+
+The four wire exercises use clean messages passed through the same receiver. All other probes operate downstream on copies of a clean observed projection or on the reference input available to the comparator. They do not represent guard behavior. Keep the two sets separate. The table in [probes.csv](probes.csv) specifies each single intervention and its expected class before execution. Report disagreement without retuning the class labels. Repeated source paths, changed values invisible in the projection, and correlated writer or source errors remain unresolved without independent evidence.

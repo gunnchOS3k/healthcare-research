@@ -1,0 +1,13 @@
+layout,af_multiplier,planned,trips,planned_metres,failed_states,worst_disconnected,worst_daily_metres,all_connected
+North,1,none,375,24000,0,0,32300,1
+North,1,BF,375,29700,0,0,51100,1
+North,1,DH,375,26600,4,185,-1,0
+North,2,none,495,28200,0,0,37700,1
+North,2,BF,495,36900,0,0,73300,1
+North,2,DH,495,30800,4,185,-1,0
+East,1,none,375,23475,0,0,30625,1
+East,1,BF,375,29625,0,0,38425,1
+East,1,DH,375,25450,4,185,-1,0
+East,2,none,495,30675,0,0,40825,1
+East,2,BF,495,39825,0,0,51825,1
+East,2,DH,495,32650,4,185,-1,0

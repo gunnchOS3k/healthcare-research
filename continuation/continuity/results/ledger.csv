@@ -1,0 +1,73 @@
+setting,slot,restored_revision,reason,review_owner
+East tickets 4 reverse 0 missingB 0,A,2,version,Review lead
+East tickets 4 reverse 0 missingB 0,B,1,eligible,Verifier
+East tickets 4 reverse 0 missingB 0,C,1,eligible,Verifier
+East tickets 4 reverse 0 missingB 1,A,2,version,Review lead
+East tickets 4 reverse 0 missingB 1,B,,absent,Review lead
+East tickets 4 reverse 0 missingB 1,C,1,eligible,Verifier
+East tickets 4 reverse 1 missingB 0,A,2,version,Review lead
+East tickets 4 reverse 1 missingB 0,B,1,eligible,Verifier
+East tickets 4 reverse 1 missingB 0,C,1,eligible,Verifier
+East tickets 4 reverse 1 missingB 1,A,2,version,Review lead
+East tickets 4 reverse 1 missingB 1,B,,absent,Review lead
+East tickets 4 reverse 1 missingB 1,C,1,eligible,Verifier
+West tickets 4 reverse 0 missingB 0,A,1,eligible,Verifier
+West tickets 4 reverse 0 missingB 0,B,1,eligible,Verifier
+West tickets 4 reverse 0 missingB 0,C,1,eligible,Verifier
+West tickets 4 reverse 0 missingB 1,A,1,eligible,Verifier
+West tickets 4 reverse 0 missingB 1,B,,absent,Review lead
+West tickets 4 reverse 0 missingB 1,C,1,eligible,Verifier
+West tickets 4 reverse 1 missingB 0,A,1,eligible,Verifier
+West tickets 4 reverse 1 missingB 0,B,1,eligible,Verifier
+West tickets 4 reverse 1 missingB 0,C,1,eligible,Verifier
+West tickets 4 reverse 1 missingB 1,A,1,eligible,Verifier
+West tickets 4 reverse 1 missingB 1,B,,absent,Review lead
+West tickets 4 reverse 1 missingB 1,C,1,eligible,Verifier
+East tickets 8 reverse 0 missingB 0,A,2,version,Review lead
+East tickets 8 reverse 0 missingB 0,B,1,eligible,Verifier
+East tickets 8 reverse 0 missingB 0,C,1,eligible,Verifier
+East tickets 8 reverse 0 missingB 0,D,1,conflict,Review lead
+East tickets 8 reverse 0 missingB 0,E,1,version,Review lead
+East tickets 8 reverse 0 missingB 0,F,,absent,Review lead
+East tickets 8 reverse 0 missingB 1,A,2,version,Review lead
+East tickets 8 reverse 0 missingB 1,B,,absent,Review lead
+East tickets 8 reverse 0 missingB 1,C,1,eligible,Verifier
+East tickets 8 reverse 0 missingB 1,D,1,conflict,Review lead
+East tickets 8 reverse 0 missingB 1,E,1,version,Review lead
+East tickets 8 reverse 0 missingB 1,F,,absent,Review lead
+East tickets 8 reverse 1 missingB 0,A,2,version,Review lead
+East tickets 8 reverse 1 missingB 0,B,1,eligible,Verifier
+East tickets 8 reverse 1 missingB 0,C,1,eligible,Verifier
+East tickets 8 reverse 1 missingB 0,D,1,conflict,Review lead
+East tickets 8 reverse 1 missingB 0,E,1,version,Review lead
+East tickets 8 reverse 1 missingB 0,F,,absent,Review lead
+East tickets 8 reverse 1 missingB 1,A,2,version,Review lead
+East tickets 8 reverse 1 missingB 1,B,,absent,Review lead
+East tickets 8 reverse 1 missingB 1,C,1,eligible,Verifier
+East tickets 8 reverse 1 missingB 1,D,1,conflict,Review lead
+East tickets 8 reverse 1 missingB 1,E,1,version,Review lead
+East tickets 8 reverse 1 missingB 1,F,,absent,Review lead
+West tickets 8 reverse 0 missingB 0,A,1,eligible,Verifier
+West tickets 8 reverse 0 missingB 0,B,1,eligible,Verifier
+West tickets 8 reverse 0 missingB 0,C,1,eligible,Verifier
+West tickets 8 reverse 0 missingB 0,D,1,conflict,Review lead
+West tickets 8 reverse 0 missingB 0,E,2,eligible,Verifier
+West tickets 8 reverse 0 missingB 0,F,,absent,Review lead
+West tickets 8 reverse 0 missingB 1,A,1,eligible,Verifier
+West tickets 8 reverse 0 missingB 1,B,,absent,Review lead
+West tickets 8 reverse 0 missingB 1,C,1,eligible,Verifier
+West tickets 8 reverse 0 missingB 1,D,1,conflict,Review lead
+West tickets 8 reverse 0 missingB 1,E,2,eligible,Verifier
+West tickets 8 reverse 0 missingB 1,F,,absent,Review lead
+West tickets 8 reverse 1 missingB 0,A,1,eligible,Verifier
+West tickets 8 reverse 1 missingB 0,B,1,eligible,Verifier
+West tickets 8 reverse 1 missingB 0,C,1,eligible,Verifier
+West tickets 8 reverse 1 missingB 0,D,1,conflict,Review lead
+West tickets 8 reverse 1 missingB 0,E,2,eligible,Verifier
+West tickets 8 reverse 1 missingB 0,F,,absent,Review lead
+West tickets 8 reverse 1 missingB 1,A,1,eligible,Verifier
+West tickets 8 reverse 1 missingB 1,B,,absent,Review lead
+West tickets 8 reverse 1 missingB 1,C,1,eligible,Verifier
+West tickets 8 reverse 1 missingB 1,D,1,conflict,Review lead
+West tickets 8 reverse 1 missingB 1,E,2,eligible,Verifier
+West tickets 8 reverse 1 missingB 1,F,,absent,Review lead

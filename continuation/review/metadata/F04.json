@@ -1,0 +1,48 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:climate AND TITLE_ABS:resilience AND TITLE_ABS:simulation",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Aclimate+AND+TITLE_ABS%3Aresilience+AND+TITLE_ABS%3Asimulation&format=json&pageSize=6&resultType=core",
+ "total": 2,
+ "records": [
+  {
+   "pmid": "40369547",
+   "doi": "10.1186/s12961-025-01338-4",
+   "pmcid": "PMC12077005",
+   "title": "Keeping healthcare afloat: a protocol for a 5-year multi-sited interdisciplinary research project into preparedness of healthcare for floods in the Netherlands.",
+   "authorString": "Borst RAJ, Abebe YA, van Vuuren K, Magana J, de Graaff B, Hinrichs-Krapels S, Kolen B, Pregnolato M, Schreijer A, Comes T, Jonkman SN, Bal R.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Health research policy and systems",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "32350804",
+   "doi": "10.1007/s10653-020-00556-9",
+   "pmcid": "PMC7518989",
+   "title": "Mitigating heat-related mortality risk in Shanghai, China: system dynamics modeling simulations.",
+   "authorString": "Liu X, Tian Z, Sun L, Liu J, Wu W, Xu H, Sun L, Wang C.",
+   "pubYear": "2020",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Environmental geochemistry and health",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:43.905670+00:00"
+}

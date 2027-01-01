@@ -1,0 +1,5 @@
+possibility,group,both,ack_only,action_only,neither
+1,intervention,90,1,1,58
+1,usual,58,3,0,42
+2,intervention,91,0,0,59
+2,usual,57,4,1,41

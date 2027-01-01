@@ -1,0 +1,9 @@
+test_ledger (test_center.Center.test_ledger) ... ok
+test_rebuild (test_center.Center.test_rebuild) ... ok
+test_reject (test_center.Center.test_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.109s
+
+OK
+exit 0

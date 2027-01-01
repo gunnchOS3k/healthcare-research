@@ -1,0 +1,5 @@
+Reconstruction details
+
+Compute rates without rounding. Restart each series with zero qualifying weeks. Advance a run on every valid week meeting the persistent threshold, including spike weeks. Reset it after any exception or subthreshold week. Flag every qualifying week once the run reaches the required length. Use one spike-only setting per view because its rule ignores run length.
+
+Count exceptions per series-week. Count each control series with any flag once. Count all its flagged weeks in reviews outside intervals. Count each event series at most once as detected, regardless of flags outside its window. Lags start at zero if detection occurs in the first event week.

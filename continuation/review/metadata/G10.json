@@ -1,0 +1,139 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:hospital AND TITLE_ABS:disaster AND TITLE_ABS:capacity AND TITLE_ABS:simulation AND TITLE_ABS:planning",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Ahospital+AND+TITLE_ABS%3Adisaster+AND+TITLE_ABS%3Acapacity+AND+TITLE_ABS%3Asimulation+AND+TITLE_ABS%3Aplanning&format=json&pageSize=6&resultType=core",
+ "total": 13,
+ "records": [
+  {
+   "pmid": "42153367",
+   "doi": "10.1017/dmp.2026.10370",
+   "pmcid": null,
+   "title": "Hospital Medical Surge Capacity Assessment and Planning Tools for Disaster Response: A Systematic Review and Meta-analysis.",
+   "authorString": "Dinar HHA, Othman OAF, Hubloue I.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Meta-Analysis",
+     "Systematic Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Disaster medicine and public health preparedness",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41353121",
+   "doi": "10.1186/s12873-025-01421-7",
+   "pmcid": "PMC12797941",
+   "title": "Post-earthquake emergency nurse allocation: a human resource management approach based on simulation modeling.",
+   "authorString": "Kara B, Şahin AU.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by-nc-nd",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "BMC emergency medicine",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "38690952",
+   "doi": "10.1097/mcc.0000000000001151",
+   "pmcid": null,
+   "title": "Disaster management - preparation and planning for acute care facilities.",
+   "authorString": "Gandra d'Almeida A, Coopersmith CM.",
+   "pubYear": "2024",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Current opinion in critical care",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "37893787",
+   "doi": "10.3390/healthcare11202713",
+   "pmcid": "PMC10606697",
+   "title": "Hospital Resource Planning for Mass Casualty Incidents: Limitations for Coping with Multiple Injured Patients.",
+   "authorString": "Staribacher D, Rauner MS, Niessner H.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "37918172",
+   "doi": "10.1016/j.puhe.2023.09.017",
+   "pmcid": null,
+   "title": "Hospital surge capacity preparedness in disasters and emergencies: a systematic review.",
+   "authorString": "Hasan MK, Nasrullah SM, Quattrocchi A, Arcos González P, Castro-Delgado R.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "Systematic Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Public health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "36163513",
+   "doi": "10.1007/s00068-022-02081-z",
+   "pmcid": "PMC9512961",
+   "title": "A method for detailed determination of hospital surge capacity: a prerequisite for optimal preparedness for mass-casualty incidents.",
+   "authorString": "Montán KL, Örtenwall P, Blimark M, Montán C, Lennquist S.",
+   "pubYear": "2023",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": {
+    "commentCorrection": [
+     {
+      "source": "MED",
+      "id": "36598542",
+      "reference": "Eur J Trauma Emerg Surg. 2023 Apr;49(2):633-634. doi: 10.1007/s00068-022-02133-4",
+      "type": "Erratum in",
+      "orderIn": 1
+     }
+    ]
+   },
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:55.032815+00:00"
+}

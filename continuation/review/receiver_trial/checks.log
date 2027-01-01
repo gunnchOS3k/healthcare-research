@@ -1,0 +1,15 @@
+test_dependencies_and_channels (test_receiver.Receiver.test_dependencies_and_channels) ... ok
+test_lexical_batch_hold (test_receiver.Receiver.test_lexical_batch_hold) ... ok
+test_partition_and_shortcut_counts (test_receiver.Receiver.test_partition_and_shortcut_counts) ... ok
+test_practice_and_rebuild (test_receiver.Receiver.test_practice_and_rebuild) ... ok
+test_prior_control_rows_and_all_previous_changed_coordinates (test_receiver.Receiver.test_prior_control_rows_and_all_previous_changed_coordinates) ... ok
+test_source_and_utc_hand_checks (test_receiver.Receiver.test_source_and_utc_hand_checks) ... ok
+test_source_consistency_failure (test_receiver.Receiver.test_source_consistency_failure) ... ok
+test_swaps_by_closed_form (test_receiver.Receiver.test_swaps_by_closed_form) ... ok
+test_types_unknown_and_missing (test_receiver.Receiver.test_types_unknown_and_missing) ... ok
+test_visit_swaps_and_clock_offsets (test_receiver.Receiver.test_visit_swaps_and_clock_offsets) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.177s
+
+OK

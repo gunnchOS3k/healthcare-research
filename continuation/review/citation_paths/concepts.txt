@@ -1,0 +1,50 @@
+A01|hospital,ward,emergency|digital twin,simulation|discharge,capacity,flow|resource,equipment,staff
+A02|emergency,hospital|waiting,boarding,crowding|flow,queue,simulation|capacity,observation,staff
+A03|academic,teaching,hospital|budget,allocation,resource|optimization,capacity,trade off|education,research
+A04|nurse,nursing,staff|retention,turnover,exit|burnout,workload,vacancy|shift,staffing,absenteeism
+A05|hospital,health care|cost,return on investment|workload,time,productivity|overtime,contract,technology
+A06|hospital,health service|digital,transformation|readiness,implementation|continuity,disruption,recovery
+A07|health care,hospital,medical|leadership,administration|simulation,training|assessment,transfer,decision
+B01|wearable,sensor|motion,activity|measurement,signal|aggregation,processing,validity
+B02|FHIR,interoperability|wearable,sensor|exchange,observation,data|quality,validation,semantic
+B03|wearable,sensor|data quality,missing,completeness|measurement,monitor|bias,loss,validation
+B04|artificial intelligence,machine learning|health,hospital|review,governance,oversight|accountability,implementation,audit
+B05|prediction,forecast|care,hospital,patient|equity,fair,bias|temporal,delay,validation
+C01|finger,ring,hand|movement,motion,activity|inertial,accelerometer,gyroscope|reference,validation,accuracy
+C02|tremor,frequency|wearable,accelerometer|finger,wrist,hand|sampling,alias,validation
+C03|therapy,rehabilitation|wearable,sensor|movement,upper limb|repeatability,reliability,validation
+C04|gesture,activation|disability,assistive,accessibility|wearable,interface|recognition,intent,error
+C05|ergonomic,occupational|hand,finger,wrist|inertial,sensor|repetition,exposure,motion
+D01|broadband,internet,digital divide|telemedicine,telehealth|census,disparity,geographic|access,inequity,rural
+D02|travel,transport,distance|care,health|accessibility,access|geographic,spatial,rural
+D03|mental health,behavioral health|resource,directory,navigation|access,availability|language,digital,referral
+D04|accessibility,disability,inclusion|digital,telehealth|barrier,access|bandwidth,connectivity,usability
+E01|wearable,sensor|privacy,permission|edge,local,processing|data,computing
+E02|wearable,body area|packet,loss|communication,transmission|reliability,burst,retry
+E03|telemedicine,telehealth|bandwidth,connectivity|access,rural|data,communication,message
+E04|satellite,non terrestrial|telemedicine,telehealth|rural,remote|cost,access,connectivity
+E05|downtime,outage,disruption|hospital,health care|continuity,recovery,resilience|workflow,delay,record
+F01|wearable,sensor|clinical,health care|implementation,workflow|feedback,adoption
+F02|ambient,scribe|documentation,record|time,workload|cost,correction,burden
+F03|Finland,Finnish|health information,health data|exchange,sharing|consent,interoperability,access
+F04|climate,heat|hospital,healthcare|resilience,capacity|energy,adaptation,continuity
+G01|hospital,health care|supply,inventory|disruption,shortage|simulation,optimization
+G02|hospital,bed|cleaning,turnover,discharge|flow,delay|simulation,optimization
+G03|staffing,workforce,shift|hospital,ward|overtime,cost|flow,simulation,capacity
+G04|shared savings,value based,accountable care|payment,reimbursement|hospital,care|risk,cost
+G05|operating room,surgery,surgical|scheduling,capacity|uncertainty,emergency|recovery,bed
+G06|patient journey,patient flow|process mining,simulation|delay,wait|hospital,experience
+G07|maternal,maternity,pediatric|travel,geographic,spatial|access,equity,coverage|allocation,capacity
+G08|older,geriatric,elderly|transition,coordination|handoff,discharge|follow up,readmission
+G09|community benefit,community health|hospital,nonprofit|allocation,investment|access,assessment
+G10|hospital,emergency|disaster,surge|capacity,resource|transport,simulation,transfer
+G11|hospital,healthcare|energy,waste,packaging|sustainable,sustainability|cost,optimization,lighting
+G12|medical device,technology|procurement,purchasing|lifecycle,life cycle|cost,assessment,maintenance
+G13|academic,research|coordinator,staff|workload,capacity|portfolio,trial
+G14|nursing,nurse,healthcare|burnout,turnover|cost,economic|retention,staffing
+G15|digital,telehealth,portal|adoption,use,uptake|disparity,inequality,socioeconomic|access,referral
+G16|mental health,behavioral health|referral,navigation|appointment,wait|access,completion
+G17|education,training|competency,competence|simulation,assessment|management,administration
+G18|exchange,interoperability|hospital,health information|quality,semantic,capacity|record,transfer
+G19|ambient,voice|workflow,documentation|usability,human factors|error,confirmation,task
+G20|reproducibility,replication|reporting,open science|research,health care|quality improvement,validation

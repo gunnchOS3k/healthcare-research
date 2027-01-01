@@ -1,0 +1,4 @@
+field,display,denominator,allowed_counts,nearest_count,nearest_pct
+abstract_A_pct,10,500,48|49|50|51|52,50,10.000000
+previous_pct,33.2,290,none,96,33.103448
+single_pct,55.4,290,none,161,55.517241

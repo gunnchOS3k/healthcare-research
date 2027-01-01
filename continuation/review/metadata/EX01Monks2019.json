@@ -1,0 +1,23 @@
+{
+ "url": "https://api.crossref.org/works/10.1080/17477778.2018.1442155",
+ "record": {
+  "DOI": "10.1080/17477778.2018.1442155",
+  "title": [
+   "Strengthening the reporting of empirical simulation studies: Introducing the STRESS guidelines"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     3,
+     6
+    ]
+   ]
+  },
+  "update-to": null,
+  "updated-by": null,
+  "relation": {},
+  "license": null
+ },
+ "utc": "2026-12-27T19:38:30.622672+00:00"
+}

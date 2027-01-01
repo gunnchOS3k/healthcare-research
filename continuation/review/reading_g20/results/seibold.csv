@@ -1,0 +1,9 @@
+metric,numerator,denominator,exact,percent
+included_from_search,11,57,11/57,19.30
+full,6,11,6/11,54.55
+partial,2,11,2/11,18.18
+unsuccessful,3,11,3/11,27.27
+full_or_partial,8,11,8/11,72.73
+queried_during_rebuild,9,11,9/11,81.82
+full_and_no_followup_query,2,11,2/11,18.18
+full_and_query,4,11,4/11,36.36

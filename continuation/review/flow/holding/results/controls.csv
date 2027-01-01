@@ -1,0 +1,5 @@
+rate,shape,scale,days,max_abs_error
+1,uniform,1,900,0
+1,uniform,0.8,900,0
+1.25,uniform,0.8,900,0
+1.25,mixture,0.8,900,0

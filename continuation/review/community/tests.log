@@ -1,0 +1,12 @@
+test_band (test_review.Methods.test_band) ... ok
+test_clean (test_review.Methods.test_clean) ... ok
+test_daylight (test_review.Methods.test_daylight) ... ok
+test_exact_support (test_review.Methods.test_exact_support) ... ok
+test_replicates (test_review.Methods.test_replicates) ... ok
+test_shared_weights (test_review.Methods.test_shared_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.598s
+
+OK
+Matched 206 source rows, 201 populated, 3 hubs, 12 D02 settings, 144 plans and 72 decisions.

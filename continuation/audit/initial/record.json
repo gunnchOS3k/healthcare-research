@@ -1,0 +1,120 @@
+{
+ "time": "2026-12-27T19:36:38.663365+00:00",
+ "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+ "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+ "verification": [
+  [
+   "kit",
+   "(PosixPath('HANDOFF/checks/verify.py'),)",
+   0
+  ],
+  [
+   "compare",
+   "(PosixPath('HANDOFF/checks/verify.py'), PosixPath('REFERENCE'))",
+   0
+  ],
+  [
+   "numeric",
+   "(PosixPath('HANDOFF/checks/recheck.py'), PosixPath('REFERENCE'))",
+   0
+  ],
+  [
+   "suite",
+   "('scripts/check.py',)",
+   0
+  ],
+  [
+   "HA-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "HF-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "HW-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "HQ-05",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "DH-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "PH-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "AI-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "HW-02",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "SC-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "HI-05",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "CP-02",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "EX-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "WR-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "HI-03",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "PH-02",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "OR-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "VC-01",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ],
+  [
+   "RA-02",
+   "('run.py', '--output', 'clean-run')",
+   0
+  ]
+ ],
+ "deltas": [],
+ "test_count": 156,
+ "matched": 74
+}

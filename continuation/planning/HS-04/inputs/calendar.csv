@@ -1,0 +1,9 @@
+provider,zone,day,start,end
+Current,River,Mon,17,20
+Current,Hill,Mon,17,18
+East,River,Mon,17,21
+East,Hill,Tue,17,21
+West,River,Mon,17,20
+West,Park,Tue,18,21
+Bridge,Hill,Tue,19,21
+Bridge,Park,Tue,17,20

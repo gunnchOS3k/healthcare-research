@@ -1,0 +1,10 @@
+measure	displayed_percent	frequency
+TPR	78.33	1
+TPR	86.67	1
+TPR	93.33	1
+TPR	95	3
+TPR	95.56	1
+TPR	96.67	3
+TPR	100	1
+FPR	0	8
+FPR	1.67	3

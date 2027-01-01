@@ -1,0 +1,73 @@
+language,repair,contacts,single_needed,single_completed,single_finished,run_needed,run_completed,run_finished,bridge_needed,bridge_completed,bridge_finished
+english,Original,0,0,5,1,0,5,1,0,5,1
+english,Original,1,0,5,1,0,5,1,0,5,1
+english,Original,2,0,5,1,0,5,1,0,5,1
+english,Step 1,0,0,5,1,0,5,1,0,5,1
+english,Step 1,1,0,5,1,0,5,1,0,5,1
+english,Step 1,2,0,5,1,0,5,1,0,5,1
+english,Step 2,0,0,5,1,0,5,1,0,5,1
+english,Step 2,1,0,5,1,0,5,1,0,5,1
+english,Step 2,2,0,5,1,0,5,1,0,5,1
+english,Step 3,0,0,5,1,0,5,1,0,5,1
+english,Step 3,1,0,5,1,0,5,1,0,5,1
+english,Step 3,2,0,5,1,0,5,1,0,5,1
+english,Step 4,0,0,5,1,0,5,1,0,5,1
+english,Step 4,1,0,5,1,0,5,1,0,5,1
+english,Step 4,2,0,5,1,0,5,1,0,5,1
+english,Step 5,0,0,5,1,0,5,1,0,5,1
+english,Step 5,1,0,5,1,0,5,1,0,5,1
+english,Step 5,2,0,5,1,0,5,1,0,5,1
+english,Scheduling,0,0,5,1,0,5,1,0,5,1
+english,Scheduling,1,0,5,1,0,5,1,0,5,1
+english,Scheduling,2,0,5,1,0,5,1,0,5,1
+english,All,0,0,5,1,0,5,1,0,5,1
+english,All,1,0,5,1,0,5,1,0,5,1
+english,All,2,0,5,1,0,5,1,0,5,1
+spanish,Original,0,2,1,0,2,1,0,1,1,0
+spanish,Original,1,2,3,0,2,3,0,1,5,1
+spanish,Original,2,2,5,1,2,5,1,1,5,1
+spanish,Step 1,0,2,1,0,2,1,0,1,1,0
+spanish,Step 1,1,2,3,0,2,3,0,1,5,1
+spanish,Step 1,2,2,5,1,2,5,1,1,5,1
+spanish,Step 2,0,1,3,0,1,3,0,1,3,0
+spanish,Step 2,1,1,5,1,1,5,1,1,5,1
+spanish,Step 2,2,1,5,1,1,5,1,1,5,1
+spanish,Step 3,0,2,1,0,2,1,0,1,1,0
+spanish,Step 3,1,2,3,0,2,3,0,1,5,1
+spanish,Step 3,2,2,5,1,2,5,1,1,5,1
+spanish,Step 4,0,1,1,0,1,1,0,1,1,0
+spanish,Step 4,1,1,5,1,1,5,1,1,5,1
+spanish,Step 4,2,1,5,1,1,5,1,1,5,1
+spanish,Step 5,0,2,1,0,2,1,0,1,1,0
+spanish,Step 5,1,2,3,0,2,3,0,1,5,1
+spanish,Step 5,2,2,5,1,2,5,1,1,5,1
+spanish,Scheduling,0,1,3,0,1,3,0,1,3,0
+spanish,Scheduling,1,1,5,1,1,5,1,1,5,1
+spanish,Scheduling,2,1,5,1,1,5,1,1,5,1
+spanish,All,0,0,5,1,0,5,1,0,5,1
+spanish,All,1,0,5,1,0,5,1,0,5,1
+spanish,All,2,0,5,1,0,5,1,0,5,1
+arabic,Original,0,4,0,0,2,0,0,1,0,0
+arabic,Original,1,4,1,0,2,4,0,1,5,1
+arabic,Original,2,4,2,0,2,5,1,1,5,1
+arabic,Step 1,0,3,1,0,2,1,0,1,1,0
+arabic,Step 1,1,3,2,0,2,4,0,1,5,1
+arabic,Step 1,2,3,4,0,2,5,1,1,5,1
+arabic,Step 2,0,3,0,0,3,0,0,1,0,0
+arabic,Step 2,1,3,2,0,3,2,0,1,5,1
+arabic,Step 2,2,3,4,0,3,4,0,1,5,1
+arabic,Step 3,0,3,0,0,2,0,0,2,0,0
+arabic,Step 3,1,3,1,0,2,4,0,2,4,0
+arabic,Step 3,2,3,4,0,2,5,1,2,5,1
+arabic,Step 4,0,4,0,0,2,0,0,1,0,0
+arabic,Step 4,1,4,1,0,2,4,0,1,5,1
+arabic,Step 4,2,4,2,0,2,5,1,1,5,1
+arabic,Step 5,0,3,0,0,1,0,0,1,0,0
+arabic,Step 5,1,3,1,0,1,5,1,1,5,1
+arabic,Step 5,2,3,2,0,1,5,1,1,5,1
+arabic,Scheduling,0,2,0,0,2,0,0,2,0,0
+arabic,Scheduling,1,2,4,0,2,4,0,2,4,0
+arabic,Scheduling,2,2,5,1,2,5,1,2,5,1
+arabic,All,0,0,5,1,0,5,1,0,5,1
+arabic,All,1,0,5,1,0,5,1,0,5,1
+arabic,All,2,0,5,1,0,5,1,0,5,1

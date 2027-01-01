@@ -1,0 +1,1 @@
+Retain the five-character payload in this restricted exercise. Removing slot saves eight bytes across four deliveries but merges two keys and leaves all four events pending. Conflicting actions still require review even with every field. Estimate review burden by site and validate time, identity and ordering requirements before designing any real process.

@@ -1,0 +1,5 @@
+feed,event,id,effective,received,kind,dollars,ref,source_note
+F12,B03,B,83,85,invoice,4800,,Final configuration
+F13,E03,E,84,86,estimate_add,2100,,Vendor change estimate
+F14,B02,B,82,89,credit,900,B01,Partial price adjustment
+F15,C05,C,88,90,invoice,10400,,Testing documentation

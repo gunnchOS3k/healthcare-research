@@ -1,0 +1,10 @@
+# Four decisions under limited capacity
+
+Private exercises • 1 January 2027 UTC. Keep a copy of each first attempt. Record the unit, who or what benefits, who waits, and which assumption makes the decision reverse.
+
+1. [Use a 20-minute review budget](../review/reading_b04/rubric.md). After four specialist reviews, spend four minutes on one original source. Check D10 and ask which brief would now go unchecked. [Follow-up](../review/reading_b04/README.md). Pooling all 60 minutes permits checking both D10 and D11. Directly inspecting all 12 sources in 48 minutes assumes four minutes per source and perfect resolution.
+2. [Count confirmations](../review/reading_c04/results/Practice.zip). At threshold 0.45 over 500 milliseconds in the smaller-range scripts, a matching result requires at least 19 intended approvals and no more than seven idle approvals. [Inspect the data](../review/reading_c04/README.md) before claiming that automatic suppression reduces effort. The number of prompts is observed in scripts. Replies and human burden are unknown.
+3. [Compare lighting and packaging](../review/reading_g11/README.md). Keep 97 lots, zero late deliveries and the $11,500 limit. A 900 kWh rise in required savings can increase packaging by 15,850 g. At $12,025 the lighter amount is possible again. Keep the unresolved unit issue in the historical source separate from the simulated fixtures.
+4. [Reconstruct the transfer queue](../review/reading_g18/Practice.zip) before opening [the key](../review/reading_g18/README.md). An unstaffed opening can improve a system total while worsening one receiving queue. Removing the gap still leaves hidden reservations. Check both origin totals and each arrival promise.
+
+The [reading room](../review/primary/index.html) links the comparison files and source notes. These are technical follow-ups under the existing manuscript holds. Resolve real review time, access and reporting duties, permission, quality, independent reconstruction and study overlap before use.

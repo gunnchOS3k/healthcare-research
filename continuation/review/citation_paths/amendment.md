@@ -1,0 +1,5 @@
+# Phrase parsing correction • 1 January 2027 UTC
+
+While inspecting the stored URLs, the first A01 request showed an unquoted multiword term. The default delimited-file reader interpreted opening double quotes in 15 topic alternatives as file syntax across 12 searches. The API could bind their words more broadly or differently than intended. The original requests are preserved in metadata and remain part of the bibliographic integrity audit. They are excluded from topic ranking where the actual URL differs from its corrected version. Do not combine counts for two versions.
+
+Read the term file with quote handling turned off and independently verify that every multiword term begins and ends with a quote. Request only changed searches under corrected. Reuse identical earlier responses for unchanged searches. Preserve all original metadata lookups. Recheck exact returned URLs, old and new titles and notice relationships offline. If a hit is retracted or has a linked notice, retain the history and route for inspection before any inclusion. No notice status inferred from a blank field.

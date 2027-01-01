@@ -1,0 +1,26 @@
+field,value,location
+plans,500,Placidi Results opening
+people,290,Placidi Results opening
+abstract_A,53,Placidi Abstract Results
+abstract_A_pct,10,Placidi Abstract Results
+abstract_B,249,Placidi Abstract Results
+abstract_C,159,Placidi Abstract Results
+abstract_other,39,Placidi Abstract Results
+body_A,51,Placidi Results opening
+body_B,249,Placidi Results opening
+body_C,159,Placidi Results opening
+body_other,41,Placidi Results opening
+previous_pct,33.2,Placidi Results opening
+single_pct,55.4,Placidi Results opening
+group1,438,Placidi Results opening
+group2,62,Placidi Results opening
+group1_selected,406,Placidi Results next to Fig 4
+group2_selected,53,Placidi Results next to Fig 4
+group2_A,0,Placidi Table 2 footnote
+group2_B,34,Placidi Results next to Fig 4
+group2_C,19,Placidi Results next to Fig 4
+incomplete1_A,0,Placidi Results next to Fig 4
+incomplete1_B,4,Placidi Results next to Fig 4
+incomplete1_C,1,Placidi Results next to Fig 4
+outpatient_events,14042,Park outpatient log before ER process
+outpatient_cases,2998,Park outpatient log before ER process

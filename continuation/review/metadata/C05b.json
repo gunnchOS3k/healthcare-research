@@ -1,0 +1,126 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:wearable AND TITLE_ABS:occupational AND TITLE_ABS:ergonomics",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Awearable+AND+TITLE_ABS%3Aoccupational+AND+TITLE_ABS%3Aergonomics&format=json&pageSize=6&resultType=core",
+ "total": 25,
+ "records": [
+  {
+   "pmid": "42978333",
+   "doi": "10.1177/10519815261493101",
+   "pmcid": null,
+   "title": "Artificial intelligence in occupational ergonomics: A bibliometric analysis.",
+   "authorString": "Rhehani Putri RK, Rifai AP, Mahachandra M, Tahir Z, Sutarto AP, Ardiyanto.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Work (Reading, Mass.)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42967822",
+   "doi": "10.1002/hed.70539",
+   "pmcid": null,
+   "title": "Prevention of Work-Related Musculoskeletal Disorders and Career Sustainability in Head and Neck Reconstructive Surgery: Integrating Ergonomics and Physical Conditioning.",
+   "authorString": "Shadgan B, Butskiy O, Apostolopoulos NC, Sarkissian L, Chang B, Anderson D.",
+   "pubYear": "2027",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Head & neck",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42254301",
+   "doi": "10.1002/hsr2.72064",
+   "pmcid": "PMC13239842",
+   "title": "Technology-Driven Ergonomics: A Narrative Review of Innovative Strategies for Preventing Musculoskeletal Disorders in Modern Work Environments.",
+   "authorString": "Shakerian M, Salehi A.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Health science reports",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41173476",
+   "doi": "10.1080/24725838.2025.2573776",
+   "pmcid": null,
+   "title": "Exposure Variation Analysis (EVA): Past Applications, Present Use, and Future Challenges-A Narrative Review.",
+   "authorString": "Brusaca LA, Barbieri DF, Holtermann A, Gupta N, Mathiassen SE.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "IISE transactions on occupational ergonomics and human factors",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "40942905",
+   "doi": "10.3390/s25175478",
+   "pmcid": "PMC12431441",
+   "title": "Wearable SIMO Inductive Resonant Link for Posture Monitoring.",
+   "authorString": "Monti G, Lezzi D, Tarricone L.",
+   "pubYear": "2025",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42356896",
+   "doi": "10.3390/s26123924",
+   "pmcid": null,
+   "title": "Multimodal EEG-EMG and FEM-Based Adaptive Control of Passive Upper-Limb Exoskeletons.",
+   "authorString": "Bibbò L, Laganà F, Pullano SA, Angiulli G.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Sensors (Basel, Switzerland)",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:43:51.997674+00:00"
+}

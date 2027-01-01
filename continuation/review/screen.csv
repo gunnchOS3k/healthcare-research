@@ -1,0 +1,264 @@
+id,query_record,selection,pmid,title,date,doi,open_access_index,license_field,linked_notice_record,disposition
+A01,A01.json,1,42460593,Digital Twins for Decision Making: Combining Ambulance and ED Facility Resources.,2026,10.3233/shti260965,N,,60.json,title lead only
+A01,A01.json,2,42069545,Optimized explainable AI and digital twin for patient flow improvement in ICU during respiratory epidemics.,2026,10.1186/s12911-026-03523-z,Y,cc by-nc-nd,,unadjudicated
+A01,A01.json,3,42390681,Managing emergency department overcrowding: analysis through a dynamic simulation model of the impact of organizational variables on emergency department processes.,2026,10.1007/s11739-026-04450-7,N,,,unadjudicated
+A02,A02.json,1,38737391,Patient flow modeling and simulation to study HAI incidence in an Emergency Department.,2024,10.1016/j.smhl.2024.100467,N,,,unadjudicated
+A02,A02.json,2,18387699,Forecasting emergency department crowding: a discrete event simulation.,2008,10.1016/j.annemergmed.2007.12.011,N,,0.json,title lead only
+A02,A02.json,3,17228213,Computer modeling of patient flow in a pediatric emergency department using discrete event simulation.,2007,10.1097/pec.0b013e31802c611e,N,,,unadjudicated
+A02,A02.json,4,23386870,Developing an efficient scheduling template of a chemotherapy treatment unit: A case study.,2011,10.4066/amj.2011.837,N,,,unadjudicated
+A03,A03.json,1,38856785,Managing low-acuity patients in an Emergency Department through simulation-based multiobjective optimization using a neural network metamodel.,2024,10.1007/s10729-024-09678-3,Y,cc by,36.json,unadjudicated
+A03,A03b.json,1,41511554,A multiobjective optimal control problem for the dynamics of an infectious disease with limited healthcare facilities and vaccination.,2026,10.1007/s00285-026-02342-0,N,,,unadjudicated
+A03,A03b.json,2,38856785,Managing low-acuity patients in an Emergency Department through simulation-based multiobjective optimization using a neural network metamodel.,2024,10.1007/s10729-024-09678-3,Y,cc by,36.json,title lead only
+A03,A03b.json,3,37355697,Multiobjective optimization to assess dengue control costs using a climate-dependent epidemiological model.,2023,10.1038/s41598-023-36903-w,Y,cc by,,unadjudicated
+A03,A03b.json,4,36164428,Application and Communication Optimization Technology of Unmanned Distribution Car under Deep Learning in Logistics Express of COVID-19.,2022,10.1155/2022/5386737,Y,cc by,,unadjudicated
+A03,A03b.json,5,32801962,Evaluating Surgical Risk Using FMEA and MULTIMOORA Methods under a Single-Valued Trapezoidal Neutrosophic Environment.,2020,10.2147/rmhp.s243331,Y,cc by-nc,,unadjudicated
+A03,A03b.json,6,26335775,Access to specialist care: Optimizing the geographic configuration of trauma systems.,2015,10.1097/ta.0000000000000827,Y,,,unadjudicated
+A04,A04b.json,1,43192180,"The Relationship Between Nurses' Exposure to Toxic Leadership Behaviors and Job Satisfaction, Burnout, and Turnover Intentions.",2027,10.1097/nna.0000000000001808,N,,72.json,title lead only
+A04,A04b.json,2,43165724,Leveraging certified nurse coaches to enhance new nurse graduate well-being and decrease turnover.,2026,10.1097/nmg.0000000000000446,N,,,unadjudicated
+A04,A04b.json,3,42595458,Impact of Nurse Staffing Policy on Nurse Outcomes in Intensive Care Units: A National Longitudinal Study in the United States.,2026,10.1111/nicc.70640,N,,,unadjudicated
+A04,A04b.json,4,42978658,"A structural pathway from wage discrepancy to turnover intention among hospital nurses: the mediating roles of effort-reward imbalance, organizational justice, burnout, and organizational commitment.",2026,10.3389/fpubh.2026.1966344,Y,cc by,,unadjudicated
+A04,A04b.json,5,42867114,Organizational Environment and Its Association With Burnout and Turnover Intention Among Hospital Nurses: A Cross-Sectional Study.,2026,10.1111/jan.70792,N,,,unadjudicated
+A04,A04b.json,6,42337982,"Occupational Burnout, Post-Traumatic Stress Disorder and Intention to Resign Among Nursing Personnel During Public Health Emergencies.",2026,10.1002/nop2.70555,Y,cc by,,unadjudicated
+A05,A05.json,1,42784745,Impact of a rural dual-credit high school and college pharmacy technician program with an associate degree pathway on a community hospital and region.,2026,10.1093/ajhp/zxag271,N,,,unadjudicated
+A05,A05b.json,1,38265848,Value of Electronic Health Records Measured Using Financial and Clinical Outcomes: Quantitative Study.,2024,10.2196/52524,Y,cc by,36.json,title lead only
+A05,A05b.json,2,33196284,Bridging to value with codes that promote care management.,2020,10.37765/ajmc.2020.88528,N,,,unadjudicated
+A05,A05b.json,3,33078276,Health Outcomes and Healthcare Efficiencies Associated with the Use of Electronic Health Records in Hospital Emergency Departments: a Systematic Review.,2020,10.1007/s10916-020-01660-0,N,,,unadjudicated
+A05,A05b.json,4,26545192,Identifying Indirect Benefits of Federal Health Care Emergency Preparedness Grant Funding to Coalitions: A Content Analysis.,2015,10.1017/dmp.2015.147,N,,,unadjudicated
+A05,A05b.json,5,21871403,Creating a real return-on-investment for information system implementation: life after HITECH.,2011,10.1016/j.anclin.2011.05.005,N,,,unadjudicated
+A05,A05b.json,6,36262009,Communication at Transitions: One Audacious Bite at a Time.,2017,10.2196/jopm.8924,Y,cc by,,unadjudicated
+A06,A06.json,1,43202030,Implementing Hospital-Level Digital Transformation: A Scoping Review Using the i-PARIHS Framework.,2026,10.2147/jhl.s656141,Y,cc by-nc,72.json,title lead only
+A06,A06.json,2,42756091,Governing AI-driven digital transformation in public healthcare: assessing administrative readiness and institutional capacity in Egypt's health system.,2026,10.3389/fdgth.2026.1883794,Y,cc by,,unadjudicated
+A06,A06.json,3,42617200,Hospital readiness for implementation of health information system in public hospitals in Iraq: A mixed method approach.,2026,10.1016/j.ijmedinf.2026.106669,N,,,unadjudicated
+A06,A06.json,4,42474575,Measuring Digital Transformation in Chinese Hospitals: Development and Validation of a Digital Maturity Evaluation Framework.,2026,10.1007/s10916-026-02438-6,Y,cc by-nc-nd,,unadjudicated
+A06,A06.json,5,42464248,The consultant's guide: evidence-based digital transformation framework for healthcare institutions in developing and resource-constrained economies.,2026,10.1186/s12911-026-03713-9,Y,cc by,,unadjudicated
+A06,A06.json,6,41437349,Mapping digital transformation and social impact in Italian healthcare: a holistic evaluation of organizational digital maturity.,2025,10.1186/s12913-025-13473-3,Y,cc by-nc-nd,,unadjudicated
+A07,A07.json,1,41906182,School nurse preparedness for critical events - a multi-modal simulation training pilot.,2026,10.1186/s41077-026-00432-z,Y,cc by,,unadjudicated
+A07,A07.json,2,42131597,"Non-technical skills in acute care: an umbrella review of assessment, training, and implications for emergency department practice.",2026,10.3389/fmed.2026.1791714,Y,cc by,48.json,title lead only
+A07,A07.json,3,42176506,Leadership training in obstetric care: A systematic review of educational interventions and outcomes.,2026,10.1016/j.ejogrb.2026.115184,N,,,unadjudicated
+A07,A07.json,4,42780930,Physician-Led Teams: A Model Curriculum for Emergency Medicine Residency.,2026,10.1002/aet2.70155,N,,,unadjudicated
+A07,A07.json,5,41629779,Training of the trainer for health professionals: sharing experience from Turkey to Tanzania.,2026,10.1080/10872981.2026.2622840,Y,cc by,,unadjudicated
+A07,A07.json,6,41457205,Leadership and management competency frameworks in undergraduate medical education: a scoping review.,2025,10.1186/s12909-025-08489-6,Y,cc by-nc-nd,,unadjudicated
+B01,B01.json,1,42923510,Digital health meets Parkinson's disease: a bibliometric exploration of wearable sensors research and emerging frontiers (2005-2026).,2026,10.3389/fninf.2026.1937585,Y,cc by,,unadjudicated
+B01,B01.json,2,42074830,Practical Use of Wearable Activity Measurement Devices in Orthopaedic Surgery: A Qualitative Analysis of Multidisciplinary Expert Experience.,2026,10.3390/jcm15083009,Y,cc by,48.json,title lead only
+B01,B01.json,3,42764848,From perception to response: translational progress implementation challenges of wearable non-invasive continuous vital sign monitoring in early warning for inpatients.,2026,10.3389/fphys.2026.1925052,Y,cc by,,unadjudicated
+B01,B01.json,4,42851913,"Artificial intelligence in the biomechanics of knee osteoarthritis: biomechanical phenotyping, risk stratification, diagnosis, treatment and clinical translation-a narrative review.",2026,10.3389/fbioe.2026.1937199,Y,cc by,,unadjudicated
+B01,B01.json,5,43152808,"D4L Collect, a Multimodal Data Collection and Study Management Platform for Digital Health Research: Development and Deployment Study.",2026,10.2196/105370,Y,cc by,,unadjudicated
+B01,B01.json,6,42437284,From episodic imaging to real-time sensor monitoring: translational advances in assessing fracture healing dynamics.,2026,10.1016/j.jot.2026.101172,Y,cc by-nc-nd,,unadjudicated
+B02,B02.json,1,43152808,"D4L Collect, a Multimodal Data Collection and Study Management Platform for Digital Health Research: Development and Deployment Study.",2026,10.2196/105370,Y,cc by,,unadjudicated
+B02,B02.json,2,43016812,An interoperable and reusable research environment for digital medicine.,2026,10.3389/fdgth.2026.1943167,Y,cc by,72.json,title lead only
+B02,B02.json,3,40567682,Enhancing healthcare data privacy and interoperability with federated learning.,2025,10.7717/peerj-cs.2870,Y,cc by-nc,,unadjudicated
+B02,B02.json,4,41018348,"Integrating Wearable Sensor Data With an AI-Based, Protocol-Flexible Triage Platform to Accelerate Decision-Making During the Golden Hour of Combat Casualty Care.",2025,10.7759/cureus.91121,Y,cc by,,unadjudicated
+B02,B02.json,5,31013678,Meaningful Integration of Data from Heterogeneous Health Services and Home Environment Based on Ontology.,2019,10.3390/s19081747,Y,cc by,,unadjudicated
+B03,B03.json,1,41915671,Determining a Likely Mechanism of Missingness in Repeated Measures Sleep Data From Wearable Fitness Trackers: Longitudinal Analysis.,2026,10.2196/81123,Y,cc by,48.json,title lead only
+B03,B03.json,2,41644756,Translational Methods for Wearable Heart Rate Variability Monitoring in Older Adults: Preoperative Risk Stratification and Postoperative Monitoring.,2026,10.1007/s12265-025-10741-9,N,,,unadjudicated
+B03,B03.json,3,42702296,Source-aware step-count representations for explainable prediction of physical activity recovery after a population-level stressor.,2026,10.1016/j.exger.2026.113308,N,cc by,,unadjudicated
+B03,B03.json,4,42882326,"Artificial Intelligence-Enabled Medical Diagnosis in the Internet of Medical Things: An End-to-End Survey of Connected Sensing, Distributed Intelligence, Clinical Applications, and Validation.",2026,10.3390/diagnostics16193171,Y,cc by,,unadjudicated
+B03,B03.json,5,39037970,Pilot study comparing sleep logs to a commercial wearable device in describing the sleep patterns of physicians-in-training.,2024,10.1371/journal.pone.0305881,Y,cc by,,unadjudicated
+B03,B03.json,6,37133921,Data Quality Degradation on Prediction Models Generated From Continuous Activity and Heart Rate Monitoring: Exploratory Analysis Using Simulation.,2023,10.2196/40524,Y,cc by,,unadjudicated
+B04,B04.json,1,42906928,Governing artificial intelligence in Australian healthcare organisations - a qualitative study of staff perspectives.,2026,10.1071/ah26110,N,,72.json,title lead only
+B04,B04.json,2,43001826,"Artificial Intelligence in Pediatric Hospital Medicine: Governance, Ethics, Education, Research, and the Future Workforce.",2026,10.3928/19382359-20260826-05,N,,,unadjudicated
+B04,B04.json,3,43105105,Governing genomic AI in the era of agentic systems.,2026,10.3389/fgene.2026.1996700,Y,cc by,,unadjudicated
+B04,B04.json,4,43001824,"Artificial Intelligence in Pediatric Hospital Medicine: Foundations, Clinical Applications, and Emerging Case Uses.",2026,10.3928/19382359-20260826-03,N,,,unadjudicated
+B04,B04.json,5,42949827,Mental Health and Addiction Care Professionals' Views on Artificial Intelligence Integration in Oman: A Descriptive Qualitative Study.,2026,10.1002/nop2.70939,Y,cc by-nc-nd,,unadjudicated
+B04,B04.json,6,41669936,"Artificial intelligence in trauma care: applications, ethical challenges, and pathways toward responsible integration.",2026,10.1097/aco.0000000000001615,Y,cc by,,unadjudicated
+B05,B05b.json,1,42871385,Comparative performance of multiple predictive models constructed for budesonide nebulized formulation requirements.,2026,10.3389/fphar.2026.1937185,Y,cc by,,unadjudicated
+B05,B05b.json,2,42987178,Capturing Heterogeneous Patient Needs in Hospitals: A Machine Learning Approach to Predict Staffing Needs.,2026,10.1097/mlr.0000000000002393,N,,72.json,title lead only
+B05,B05b.json,3,42602843,"Forecasting tool of hospital demand during heat periods: a time-series regression study in Bern, Switzerland.",2026,10.1136/bmjph-2025-004559,Y,cc by,,unadjudicated
+B05,B05b.json,4,41857156,Feasibility of short-term hospital mask demand forecasting using a backpropagation neural network under data scarcity.,2026,10.1038/s41598-026-44754-4,Y,cc by-nc-nd,,unadjudicated
+B05,B05b.json,5,42031953,A hybrid grey wolf optimized eXtreme gradient boosting-based machine learning model for hospital pharmaceutical demand forecasting.,2026,10.1038/s41598-026-48590-4,Y,cc by-nc-nd,,unadjudicated
+B05,B05b.json,6,43052514,Forecasting pneumonia hospitalizations under climate change scenarios in Southern Brazil using neural networks.,2026,10.1007/s11356-026-38406-3,Y,cc by,,unadjudicated
+C01,C01b.json,1,42955775,A Finger Worn Ring for On-Demand Measurement of Absolute Blood Pressure.,2026,10.1109/tbme.2026.3748379,N,,,unadjudicated
+C01,C01b.json,2,41492532,A hybrid approach for real-time hand tracking using fiducial markers and inertial sensors.,2025,10.1016/j.mex.2025.103609,Y,cc by,48.json,title lead only
+C01,C01b.json,3,42590572,"A Low-Cost, Accurate, and Easily-Worn E-Skin and IMU Hand Kinematic Measurement System.",2026,10.3390/s26154795,Y,cc by,,unadjudicated
+C01,C01b.json,4,41810801,Bioinspired Data Driven Interface Regulated Wearable 3D Motion Communicator for Human Finger Electronics.,2026,10.1002/smtd.202501650,N,,,unadjudicated
+C01,C01b.json,5,41800903,SPR-Amplified TiO&lt;sub&gt;2&lt;/sub&gt;-NanoMXene Heterojunction for Ultrasensitive Contactless Human Activity Recognition.,2026,10.1021/acs.analchem.5c07662,N,,,unadjudicated
+C01,C01b.json,6,41228788,The Task Dependency of Spontaneous Rhythmic Performance in Movements Beyond Established Biomechanical Models: An Inertial Sensor-Based Study.,2025,10.3390/s25216565,Y,cc by,,unadjudicated
+C02,C02b.json,1,42829400,The association between upper limb motor performances and gait dynamics in essential tremor: an emerging relationship.,2026,10.1007/s00702-026-03302-0,Y,cc by,60.json,title lead only
+C02,C02b.json,2,42543484,Highly Repeatable Fibrous Crack-Based Strain Sensor for Multichannel Continuous Tremor Monitoring in Parkinson's Disease and Essential Tremor.,2026,10.1002/advs.76724,Y,cc by,,unadjudicated
+C02,C02b.json,3,42921248,Quantification of Neuromotor Control in &lt;i&gt;STXBP1&lt;/i&gt;-Related Disorders With Wearable Sensors.,2026,10.1212/nxg.0000000000200439,Y,cc by-nc-nd,,unadjudicated
+C02,C02b.json,4,42387488,Intelligent differentiation between Parkinson's disease and essential tremor using wearable sensors and machine learning: a temporal validation study.,2026,10.1186/s12911-026-03650-7,Y,cc by-nc-nd,,unadjudicated
+C02,C02b.json,5,42853528,Wearable Electromyography and Inertial Sensor Phenotypes Across Clinical Subtypes of Parkinson's Disease.,2026,10.1007/s40120-026-01054-3,Y,cc by-nc,,unadjudicated
+C02,C02b.json,6,41309883,Wearable inertial device for monitoring Parkinson's disease symptoms: a pilot study in a controlled environment.,2025,10.1038/s41598-025-28927-1,Y,cc by-nc-nd,,unadjudicated
+C03,C03.json,1,35849669,"Cooperative Hand Therapy via a Soft, Wearable, and Unilateral Telerobotic System.",2023,10.1109/tbme.2022.3191690,N,,,unadjudicated
+C03,C03.json,2,36264782,Envisioning the use of in-situ arm movement data in stroke rehabilitation: Stroke survivors' and occupational therapists' perspectives.,2022,10.1371/journal.pone.0274142,Y,cc by,24.json,title lead only
+C03,C03.json,3,35604762,Physical Activity Behavior of Patients at a Skilled Nursing Facility: Longitudinal Cohort Study.,2022,10.2196/23887,Y,cc by,,unadjudicated
+C04,C04.json,1,32009926,A Piezoresistive Array Armband With Reduced Number of Sensors for Hand Gesture Recognition.,2019,10.3389/fnbot.2019.00114,Y,cc by,,unadjudicated
+C04,C04b.json,1,43233514,Impact of Electrode Size and Location on Electromyography and Myoelectric Control at the Wrist.,2026,10.1088/1741-2552/aed2e0,N,,72.json,title lead only
+C04,C04b.json,2,42304003,Memristive nano-neuromorphic spiking neural network with self-adaptive continual and predictive learning for edge gesture recognition.,2026,10.1038/s41598-026-52643-z,Y,cc by-nc-nd,,unadjudicated
+C04,C04b.json,3,42301576,Triboelectric Wearable Sensors for Human-Centric Smart Electronics: From Self-Powered Sensing to Artificial Intelligence-Assisted Human-Machine Interface Systems.,2026,10.1007/s40820-026-02263-z,Y,cc by,,unadjudicated
+C04,C04b.json,4,41336703,Finger Joint Angle and Gesture Estimation Under Dynamic Hand Position Using a Soft Printed Electrode Array.,2025,10.1109/embc58623.2025.11254337,N,,,unadjudicated
+C04,C04b.json,5,41302376,Noncontact Gesture-Based Switch Improves Communication Speed and Social Function in Advanced Duchenne Muscular Dystrophy: A Case Report.,2025,10.3390/healthcare13222989,Y,cc by,,unadjudicated
+C04,C04b.json,6,41301123,Cloud-Based Personalized sEMG Classification Using Lightweight CNNs for Long-Term Haptic Communication in Deaf-Blind Individuals.,2025,10.3390/bioengineering12111167,Y,cc by,,unadjudicated
+C05,C05.json,1,35235517,A Residual Movement Classification Based User Interface for Control of Assistive Devices by Persons With Complete Tetraplegia.,2022,10.1109/tnsre.2022.3156269,N,cc by,,unadjudicated
+C05,C05b.json,1,42978333,Artificial intelligence in occupational ergonomics: A bibliometric analysis.,2026,10.1177/10519815261493101,N,,72.json,title lead only
+C05,C05b.json,2,42967822,Prevention of Work-Related Musculoskeletal Disorders and Career Sustainability in Head and Neck Reconstructive Surgery: Integrating Ergonomics and Physical Conditioning.,2027,10.1002/hed.70539,N,,,unadjudicated
+C05,C05b.json,3,42254301,Technology-Driven Ergonomics: A Narrative Review of Innovative Strategies for Preventing Musculoskeletal Disorders in Modern Work Environments.,2026,10.1002/hsr2.72064,Y,cc by,,unadjudicated
+C05,C05b.json,4,41173476,"Exposure Variation Analysis (EVA): Past Applications, Present Use, and Future Challenges-A Narrative Review.",2026,10.1080/24725838.2025.2573776,N,cc by,,unadjudicated
+C05,C05b.json,5,40942905,Wearable SIMO Inductive Resonant Link for Posture Monitoring.,2025,10.3390/s25175478,Y,cc by,,unadjudicated
+C05,C05b.json,6,42356896,Multimodal EEG-EMG and FEM-Based Adaptive Control of Passive Upper-Limb Exoskeletons.,2026,10.3390/s26123924,N,cc by,,unadjudicated
+D01,D01.json,1,42219482,Spatial and telehealth accessibility to eating disorder treatment in the United States: evidence from registry and LLM-augmented data.,2026,10.1186/s12942-026-00474-6,Y,cc by-nc-nd,,unadjudicated
+D01,D01.json,2,42684304,"Patient Portal Activation Disparities by Ward, Census Tract, and Zip Code in an Urban Landscape Among Neurology Patients: Cross-Sectional Multi-Scale Analysis.",2026,10.2196/98695,Y,cc by,60.json,unadjudicated
+D01,D01.json,3,34125071,Neighborhood Broadband and Use of Telehealth Among Older Adults: Cross-sectional Study of National Survey Data Linked With Census Data.,2021,10.2196/26242,Y,cc by,24.json,title lead only
+D02,D02b.json,1,41048154,Health Ratings and Unmet Transportation Needs in Indiana's Aged and Disabled Home and Community-Based Services Waiver Program.,2025,10.1080/08959420.2025.2568439,N,,36.json,title lead only
+D02,D02b.json,2,40731405,Incorporating community-engaged research into a statewide community health worker-driven infrastructure for addressing health disparities in public health emergency.,2025,10.1186/s12913-025-12859-7,Y,cc by,,unadjudicated
+D02,D02b.json,3,40448085,Supporting menstrual health in homeless services: provider-informed strategies for multilevel change.,2025,10.1186/s12913-025-12932-1,Y,cc by,,unadjudicated
+D02,D02b.json,4,40354398,Effectiveness of a clinical decision support system with prediction modeling to identify patients with health-related social needs in the emergency department: Study protocol.,2025,10.1371/journal.pone.0323094,Y,cc by,,unadjudicated
+D03,D03.json,1,42975549,Exploring Emergency Department-to-Community Mental Health Transition Workflows and Considerations for Digital and AI-Supported Tools: Exploratory Key Informant Study Using Rapid Qualitative Analysis.,2026,10.2196/104833,Y,cc by,,unadjudicated
+D03,D03.json,2,39584574,Mental Health Care Navigation Tools in Australia: Infoveillance Study.,2024,10.2196/60079,Y,cc by,36.json,title lead only
+D03,D03.json,3,38551632,Preferences for mHealth Intervention to Address Mental Health Challenges Among Men Who Have Sex With Men in Nepal: Qualitative Study.,2024,10.2196/56002,Y,cc by,,unadjudicated
+D04,D04.json,1,42751138,Centering disability in digital health: perspectives and actionable approaches to accessibility.,2026,10.3389/fdgth.2026.1923565,Y,cc by,60.json,title lead only
+D04,D04.json,2,43105456,"Mental health services for athletes with disabilities: a narrative review of biopsychosocial context, barriers to care, and integrated care pathways.",2026,10.3389/fpsyg.2026.1925039,Y,cc by,,unadjudicated
+D04,D04.json,3,43034974,How We Ask Matters: A Scoping Review of Visual and Auditory Technologies for Patient-Reported Measures.,2026,10.1007/s40271-026-00853-y,N,,,unadjudicated
+D04,D04.json,4,41722355,Digital twin applications in healthcare for people living with disability.,2026,10.1016/j.ijmedinf.2026.106359,N,cc by,,unadjudicated
+D04,D04.json,5,42730608,"Efficacy and Implementation of Digital Health Interventions in Improving Cognitive, Psychological, and Quality of Life Among Stroke Survivors: A Systematic Review and Meta-Analysis.",2026,10.1002/nur.70126,N,,,unadjudicated
+D04,D04.json,6,43173738,"Beyond Symptom Remission: A Critical Narrative Review of Measurement Innovations, Cross-Cultural Validation, and Implementation Science in Mental Health and Functional Outcome Assessment.",2026,10.3390/healthcare14234204,Y,cc by,,unadjudicated
+E01,E01.json,1,42759707,"Artificial intelligence for detecting fall events, assessing fall risks, and preventing fall occurrences in the elderly: A narrative review.",2026,10.1016/j.clinme.2026.100642,Y,cc by-nc-nd,,unadjudicated
+E01,E01.json,2,42828042,"Decision-centered wearable biosensors for personalized rehabilitation: integrating multimodal monitoring, artificial intelligence, and closed-loop intervention.",2026,10.3389/fbioe.2026.1948186,Y,cc by,60.json,title lead only
+E01,E01.json,3,43054512,AI-enabled gas sensors for breath-based diagnostics: smart mask platforms toward personalized healthcare.,2026,10.1039/d6ra07557f,Y,cc by,,unadjudicated
+E01,E01.json,4,42076577,Ubiquitous Non-Wearable Sensor for Human Sedentary Behavior Monitoring and Characterization.,2026,10.3390/s26082468,Y,cc by,,unadjudicated
+E01,E01.json,5,41534133,From data to diagnosis: A comprehensive review of machine learning-driven wearable sensors in healthcare.,2026,10.1016/j.bioelechem.2026.109228,N,,,unadjudicated
+E01,E01.json,6,42515272,"Deep Learning for Sensor-Based Sport Performance and Health Monitoring: A Review of Wearable, Vision-Based, and Multimodal Sensing Approaches.",2026,10.3390/s26144384,Y,cc by,,unadjudicated
+E02,E02.json,1,34884048,AI-Enabled Framework for Fog Computing Driven E-Healthcare Applications.,2021,10.3390/s21238039,Y,cc by,,unadjudicated
+E02,E02.json,2,29558433,An Energy-Efficient Algorithm for Wearable Electrocardiogram Signal Processing in Ubiquitous Healthcare Applications.,2018,10.3390/s18030923,Y,cc by,12.json,title lead only
+E02,E02.json,3,26609417,Optical wireless connected objects for healthcare.,2015,10.1049/htl.2015.0028,N,,,unadjudicated
+E03,E03.json,1,23649102,The history and future of telestroke.,2013,10.1038/nrneurol.2013.86,N,,,unadjudicated
+E03,E03b.json,1,31108511,Leveraging Telehealth to Improve Health Care Access in Rural America: It Takes More Than Bandwidth.,2019,10.7326/m19-1200,N,,24.json,title lead only
+E03,E03b.json,2,37368481,"Hospital-Level Implementation Barriers, Facilitators, and Willingness to Use a New Regional Disaster Teleconsultation System: Cross-Sectional Survey Study.",2023,10.2196/44164,Y,cc by,,unadjudicated
+E03,E03b.json,3,28777764,A case study detailing key considerations for implementing a telehealth approach to office ergonomics.,2017,10.3233/wor-172579,N,,,unadjudicated
+E03,E03b.json,4,28918643,Speech-language pathology telehealth in rural and remote schools: the experience of school executive and therapy assistants.,2017,10.22605/rrh4225,N,,,unadjudicated
+E03,E03b.json,5,28886800,Temporal Image Comparison (Serial Imaging) in Assessing Pigmented Lesions.,2017,10.1016/j.det.2017.06.005,N,,,unadjudicated
+E03,E03b.json,6,21391447,"At the crossroads: NRTRC white paper examines trends driving the convergence of telehealth, EHRs and HIE.",2010,,N,,,unadjudicated
+E04,E04.json,1,41797528,Deployment of Low-Latency Satellite Technology for Telemedicine: A Backhaul Solution for Improving Rural Health Care Connectivity in Developing Countries.,2026,10.1177/15305627251409990,N,,48.json,title lead only
+E04,E04.json,2,28488929,Mobile Diagnostic Units for Rural Patients in Colombia.,2017,10.1089/tmj.2016.0256,N,,,unadjudicated
+E05,E05.json,1,41135583,Electronic Health Record Downtime Events of a Hospital: A Retrospective Analysis from Adverse Event Reports.,2025,10.1055/a-2701-5819,N,,48.json,title lead only
+E05,E05.json,2,42094748,Ransomware attacks and cybersecurity concerns in modern hospitals: vulnerabilities and impacts on trauma centers and patient care.,2026,10.1136/tsaco-2026-002293,Y,cc by-nc,,unadjudicated
+E05,E05.json,3,41461791,"AI-driven smart grid optimization for hospital energy systems integrating renewable generation, predictive maintenance, and resilient infrastructure.",2025,10.1038/s41598-025-28907-5,Y,cc by-nc-nd,,unadjudicated
+E05,E05.json,4,31291677,Continuing Patient Care during Electronic Health Record Downtime.,2019,10.1055/s-0039-1692678,N,,,unadjudicated
+F01,F01.json,1,42766331,Clinical Implementation of Wearable-Derived Sleep and Activity Reporting for Inpatient Psychiatric Monitoring.,2026,10.2196/88466,Y,cc by,60.json,title lead only
+F01,F01.json,2,43073714,Wearable Digital Health Technologies for Enhancing Patient Safety in Hospitals: A Scoping Review.,2026,10.1111/jocn.70662,N,,,unadjudicated
+F01,F01.json,3,41788667,Bridging policy and practice in smart clinical trials: Quantifying regulatory friction and technology adoption in Korea and the UK.,2026,10.1177/20552076261430105,Y,cc by-nc,,unadjudicated
+F01,F01.json,4,42253600,Factors Influencing the Uptake of Digital Health Interventions for Cardiovascular Disease Prevention Among Healthcare Providers: A Systematic Review.,2026,10.5334/gh.1561,Y,cc by,,unadjudicated
+F01,F01.json,5,35612880,"Findings and Guidelines on Provider Technology, Fatigue, and Well-being: Scoping Review.",2022,10.2196/34451,Y,cc by,,unadjudicated
+F02,F02.json,1,42832701,Evaluation of Ambient Voice Technology in the National Health Service in England: Protocol for a Phase 2 Study.,2026,10.2196/105261,N,cc by,,unadjudicated
+F02,F02.json,2,42200293,Improving Clinical Efficiency Using Artificial Intelligence Scribe for Documentation (ICE-AID Study): A Retrospective-Prospective Cohort Study at a Quaternary Children's Hospital and Health Service.,2026,10.1111/jpc.70419,N,cc by,,unadjudicated
+F02,F02b.json,1,42456601,Deployment of an ambient AI scribe in emergency care: A 12-month evaluation in a large Spanish hospital network.,2026,10.1016/j.ijmedinf.2026.106584,N,cc by-nc-nd,60.json,title lead only
+F02,F02b.json,2,40941470,Ambient Artificial Intelligence Scribes: A Pilot Survey of Perspectives on the Utility and Documentation Burden in Palliative Medicine.,2025,10.3390/healthcare13172118,Y,cc by,,unadjudicated
+F02,F02b.json,3,43084571,Integrating AI scribes into clinical documentation workflows: Netnographic qualitative analysis of workflow challenges.,2026,10.1371/journal.pdig.0001857,Y,cc by,,unadjudicated
+F02,F02b.json,4,41875245,A Bilingual Arabic-English Ambient AI Scribe for Clinical Documentation: Prospective Evaluation Study.,2026,10.2196/83335,Y,cc by,,unadjudicated
+F02,F02b.json,5,41729180,Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies' impact on physician burnout.,2026,10.1093/jamia/ocag018,N,,,unadjudicated
+F02,F02b.json,6,41917375,Human vs. artificial intelligence in medical charting: a comparative study in the simulated emergency medicine context.,2026,10.1007/s43678-026-01141-2,N,,,unadjudicated
+F03,F03.json,1,33207386,International Comparison of Six Basic eHealth Indicators Across 14 Countries: An eHealth Benchmarking Study.,2020,10.1055/s-0040-1715796,Y,cc by-nc-nd,,unadjudicated
+F03,F03b.json,1,42175282,Accessibility of Digital Health and Welfare Services Among Immigrants in Finland.,2026,10.3233/shti260613,N,,60.json,title lead only
+F03,F03b.json,2,42983681,Young people with chronic health conditions: longitudinal study of psychosocial assessment and digital health service use across transfer of care.,2026,10.1186/s12887-026-07428-8,Y,cc by-nc-nd,,unadjudicated
+F03,F03b.json,3,42313485,"Digital clinic users in Finnish public primary care: their characteristics, reasons for visits, and equity considerations - a register study.",2026,10.1080/02813432.2026.2686721,Y,cc by-nc,,unadjudicated
+F03,F03b.json,4,41529285,The use and perceived benefits of digital health services among Finnish older adults: Survey study.,2026,10.1177/14604582261416861,N,cc by-nc,,unadjudicated
+F03,F03b.json,5,41604454,A value chain analysis of digitalizing hospital-at-home services in Finland.,2026,10.1097/hmr.0000000000000467,Y,cc by,,unadjudicated
+F03,F03b.json,6,42393955,Safety and Security of a DigiClinic in a Finnish University Hospital Well-Being District.,2026,10.3233/shti260793,N,,,unadjudicated
+F04,F04.json,1,40369547,Keeping healthcare afloat: a protocol for a 5-year multi-sited interdisciplinary research project into preparedness of healthcare for floods in the Netherlands.,2025,10.1186/s12961-025-01338-4,Y,cc by-nc-nd,36.json,title lead only
+F04,F04.json,2,32350804,"Mitigating heat-related mortality risk in Shanghai, China: system dynamics modeling simulations.",2020,10.1007/s10653-020-00556-9,Y,cc by,,unadjudicated
+G01,G01b.json,1,41570085,Development of an acuity scoring system to proactively address drug shortages and increase supply chain resiliency.,2026,10.1093/ajhp/zxag017,N,,48.json,title lead only
+G01,G01b.json,2,41709505,Rural Health Services Disruption: An Evaluation of Nursing's Professional 'Positionality'.,2026,10.1111/nup.70069,Y,cc by-nc,,unadjudicated
+G01,G01b.json,3,40513007,Navigating an Intravenous Fluid Shortage Crisis: A Health System's Response to a Hurricane-Induced Supply Disruption.,2025,10.1097/jhq.0000000000000484,Y,cc by-nc-nd,,unadjudicated
+G01,G01b.json,4,42330086,From Golden Hour to Hospital Survivability: Treatment-System Degradation as the New Center of Gravity in Modern Military Medicine.,2026,10.1093/milmed/usag282,N,,,unadjudicated
+G01,G01b.json,5,42856770,Operational Workflows and Decision Making Processes in Hospital Pharmacy Services During Drug Shortages: A Scoping Review.,2026,10.1177/00185787261489688,N,,,unadjudicated
+G01,G01b.json,6,41625742,Disruption of normal saline supply chain due to a disaster: an analysis of the impact of normal saline shortage on anesthesia practice in a large hospital system and models toward resiliency.,2025,10.3389/fmed.2025.1671978,Y,cc by,,unadjudicated
+G02,G02b.json,1,42983719,Reinforcement learning-based decision support for admission-time inpatient bed allocation.,2026,10.1186/s12911-026-03758-w,Y,cc by-nc-nd,,unadjudicated
+G02,G02b.json,2,42727260,Forecasting nursing workforce requirements in tertiary general hospitals under population aging and changing healthcare utilization: A system dynamics simulation.,2026,10.1016/j.ijnurstu.2026.105685,N,,,unadjudicated
+G02,G02b.json,3,31017064,A decision support simulation model for bed management in healthcare.,2019,10.1108/ijhcqa-10-2017-0186,N,,12.json,title lead only
+G02,G02b.json,4,22698645,Improving hospital bed utilisation through simulation and optimisation: with application to a 40% increase in patient volume in a Norwegian General Hospital.,2013,10.1016/j.ijmedinf.2012.05.006,N,,,unadjudicated
+G02,G02b.json,5,9416095,Cost-effectiveness of clustered unit vs. unclustered nurse floating.,1997,,N,,,unadjudicated
+G03,G03.json,1,35862214,An Anesthesia Block Room Is Financially Net Positive for a Hospital Performing Arthroplasty.,2022,10.5435/jaaos-d-21-01217,N,,,unadjudicated
+G03,G03.json,2,33761931,Simulation-based evaluation of operating room management policies.,2021,10.1186/s12913-021-06234-5,Y,cc by,,unadjudicated
+G03,G03b.json,1,30441246,Methodologies for workforce optimization in Hospital's Emergency Department.,2018,10.1109/embc.2018.8513391,N,,12.json,title lead only
+G03,G03b.json,2,32315478,Transition shock and newly graduated nurses' job outcomes and select patient outcomes: A cross-sectional study.,2020,10.1111/jonm.13033,N,,,unadjudicated
+G03,G03b.json,3,25563674,A short-term operating room surgery scheduling problem integrating multiple nurses roster constraints.,2015,10.1016/j.artmed.2014.12.005,N,,,unadjudicated
+G03,G03b.json,4,26169450,Scheduling and shift work characteristics associated with risk for occupational injury in newly licensed registered nurses: An observational study.,2015,10.1016/j.ijnurstu.2015.06.011,N,,,unadjudicated
+G03,G03b.json,5,23796747,Improving on-time start of day and end of day for a pediatric surgical service.,2013,10.1542/peds.2012-2820,N,,,unadjudicated
+G03,G03b.json,6,16379414,Short-term nurse scheduling in response to daily fluctuations in supply and demand.,2005,10.1007/s10729-005-4141-9,N,,,unadjudicated
+G04,G04.json,1,34460182,Modeling financial outcomes and quantifying risk in episode-based payment models.,2021,10.37765/ajmc.2021.88729,N,,24.json,title lead only
+G04,G04.json,2,26209483,Bundled Payments in Cardiac Surgery: Is Risk Adjustment Sufficient to Make It Feasible?,2015,10.1016/j.athoracsur.2015.04.086,N,,,unadjudicated
+G05,G05.json,1,35340826,Surgical scheduling by Fuzzy model considering inpatient beds shortage under uncertain surgery durations.,2022,10.1007/s10479-022-04645-z,Y,,24.json,title lead only
+G06,G06.json,1,32130144,"A Patient-Centered Information System (myED) for Emergency Care Journeys: Design, Development, and Initial Adoption.",2020,10.2196/16410,Y,cc by,,unadjudicated
+G06,G06b.json,1,42435615,Discovering heart failure patient pathways through event enrichment and abstraction.,2026,10.1016/j.ijmedinf.2026.106601,N,cc by,,unadjudicated
+G06,G06b.json,2,40200466,Business Process Mining in Healthcare with State-of-the-Art Open Source Tools.,2025,10.3233/shti250069,N,cc by-nc,36.json,title lead only
+G06,G06b.json,3,38766357,Process mining and customer journey mapping in healthcare: Enhancing patient-centred care in stroke rehabilitation.,2024,10.1177/20552076241249264,Y,cc by,,unadjudicated
+G06,G06b.json,4,41128410,"Applications, Challenges and Strategies of Patient Journey Maps in Care Transitions: A Scoping Review.",2026,10.1111/jan.70213,N,,,unadjudicated
+G06,G06b.json,5,36821535,RETRACTED: Analysis the patients' careflows using process mining.,2023,10.1371/journal.pone.0281836,Y,cc by,,unadjudicated
+G06,G06b.json,6,36595527,Exploring the potential of OMOP common data model for process mining in healthcare.,2023,10.1371/journal.pone.0279641,Y,cc by,,unadjudicated
+G07,G07.json,1,43040463,Equity analysis of public health human resource allocation: evidence from China 2015-2024.,2026,10.1186/s12889-026-29118-x,Y,cc by-nc-nd,,unadjudicated
+G07,G07.json,2,42374561,Toward maternal health equity in Iran: nationwide analysis of spatial and resource distribution in primary healthcare.,2026,10.1186/s13690-026-02001-2,Y,cc by-nc-nd,60.json,title lead only
+G07,G07.json,3,40247304,A study on equity in the allocation of health human resources in maternal and child health institutions in China (2002-2021) and forecasting the five-year future trends (2022-2026).,2025,10.1186/s12889-025-22567-w,Y,cc by-nc-nd,,unadjudicated
+G07,G07.json,4,39184816,Trend and Equity in Maternal and Child Health Resource Allocation in China Since the New Health System Reform: A Nationwide Study from 2008 to 2020.,2024,10.2147/rmhp.s466680,Y,cc by-nc,,unadjudicated
+G07,G07.json,5,41479241,District-level maternal and child health index in Uttar Pradesh: a GIS-based analysis using AHP-TOPSIS on NFHS-5 data.,2026,10.1017/s146342362510073x,Y,cc by,,unadjudicated
+G07,G07.json,6,42266554,Identifying Geographic Inequities in Family Planning Service Uptake in Pakistan: A Comparative Study of PDHS 2006 and 2017 Using Cluster Hotspot Analysis.,2024,10.3390/women4040028,Y,cc by,,unadjudicated
+G08,G08.json,1,42644762,A transmural allied healthcare pathway (TULIP): a multi-methods process evaluation.,2026,10.1097/xeb.0000000000000648,N,cc by,60.json,title lead only
+G08,G08.json,2,41598685,Core Competencies of the Modern Geriatric Cardiologist: A Framework for Comprehensive Cardiovascular Care in Older Adults.,2026,10.3390/jcm15020749,Y,cc by,,unadjudicated
+G08,G08.json,3,42004804,Comparison of Three Coordination Methods to Increase Outpatient Follow Up Among Older Adults Discharged From the Emergency Department: A Pilot Study.,2026,10.17294/2330-0698.2125,N,,,unadjudicated
+G08,G08.json,4,42719118,Building an integrated cardiogeriatric heart failure pathway for very old adults: a four-year community case study from Hôpital La Porte Verte.,2026,10.3389/frhs.2026.1877754,Y,cc by,,unadjudicated
+G08,G08.json,5,42040048,Experiences From Older Patients Regarding Their Transition From the Acute Hospital to Their Home: A Phenomenological Study.,2026,10.5334/ijic.9119,Y,cc by,,unadjudicated
+G08,G08.json,6,41650837,Geriatric transition care between acute hospital and residential healthcare settings: scoping review of current models and proposed conceptual framework.,2026,10.1016/j.archger.2026.106160,N,,,unadjudicated
+G09,G09.json,1,31136505,"Priorities for Investing in Community Health Improvement: A Comparison of Decision Makers in Public Health, Nonprofit Hospitals, and Community Nonprofits.",2019,10.1097/phh.0000000000000848,N,,,unadjudicated
+G09,G09.json,2,22797843,Effectiveness of enhanced communication therapy in the first four months after stroke for aphasia and dysarthria: a randomised controlled trial.,2012,10.1136/bmj.e4407,Y,cc by-nc,,unadjudicated
+G09,G09b.json,1,43100213,Family-centered care in action: understanding social work practice in community-based organizations serving families of children receiving hospital care.,2026,10.1080/00981389.2026.2768917,N,,,unadjudicated
+G09,G09b.json,2,41528769,A Systematized Review of Prioritization Methods Utilized in Community Health Needs Assessments Among Nonprofit Hospital Systems in the US.,2026,10.1097/phh.0000000000002279,Y,cc by-nc-nd,48.json,title lead only
+G09,G09b.json,3,41499118,National Compliance With Community Input on Nonprofit Hospital Community Benefit Activities.,2026,10.1001/jamanetworkopen.2025.51513,Y,cc by,,unadjudicated
+G09,G09b.json,4,42466598,Recovery-focused community support to avoid readmissions and improve participation after stroke: A multicenter randomized controlled trial.,2026,10.1177/17474930261472686,N,cc by-nc,,unadjudicated
+G09,G09b.json,5,42413522,Return on investment of enhanced primary youth mental health services in a large Canadian urban centre: a retrospective cohort study.,2026,10.1016/s2215-0366(26)00165-3,N,,,unadjudicated
+G09,G09b.json,6,41331808,"Patient demographics, diagnoses, and care needs in a Norwegian Community Virtual Ward versus Skilled Nursing Facility: a longitudinal comparative cohort study.",2025,10.1186/s12913-025-13827-x,Y,cc by,,unadjudicated
+G10,G10.json,1,42153367,Hospital Medical Surge Capacity Assessment and Planning Tools for Disaster Response: A Systematic Review and Meta-analysis.,2026,10.1017/dmp.2026.10370,N,,60.json,title lead only
+G10,G10.json,2,41353121,Post-earthquake emergency nurse allocation: a human resource management approach based on simulation modeling.,2025,10.1186/s12873-025-01421-7,Y,cc by-nc-nd,,unadjudicated
+G10,G10.json,3,38690952,Disaster management - preparation and planning for acute care facilities.,2024,10.1097/mcc.0000000000001151,N,,,unadjudicated
+G10,G10.json,4,37893787,Hospital Resource Planning for Mass Casualty Incidents: Limitations for Coping with Multiple Injured Patients.,2023,10.3390/healthcare11202713,Y,cc by,,unadjudicated
+G10,G10.json,5,37918172,Hospital surge capacity preparedness in disasters and emergencies: a systematic review.,2023,10.1016/j.puhe.2023.09.017,N,cc by,,unadjudicated
+G10,G10.json,6,36163513,A method for detailed determination of hospital surge capacity: a prerequisite for optimal preparedness for mass-casualty incidents.,2023,10.1007/s00068-022-02081-z,Y,cc by,,unadjudicated
+G11,G11.json,1,43070471,"Implementing Green Biobanking in an LMIC: Insights from Shefa Al-Orman Hospital, Egypt.",2026,10.1177/19475535261509808,N,,,unadjudicated
+G11,G11.json,2,42891126,"Greener Surgery, Greener Hospital: Organizational Strategies for Carbon Footprint Reduction in Anesthesia and Perioperative Departments.",2026,10.7759/cureus.116338,N,cc by,72.json,title lead only
+G11,G11.json,3,42816681,Data-Driven MRI Workflow Optimization and Platform Modernization: An Imaging Informatics and Energy Sustainability Study in a Resource-Limited Setting.,2026,10.1007/s10278-026-02345-9,N,,,unadjudicated
+G11,G11.json,4,42231315,Optimized task allocation in SDN-enabled 5G IoMT networks using fog computing.,2026,10.1186/s12911-026-03603-0,Y,cc by-nc-nd,,unadjudicated
+G11,G11.json,5,41021347,Association of sustainable practices according to types of collective food services.,2026,10.20960/nh.05851,N,,,unadjudicated
+G11,G11.json,6,41395727,[Suppliers of in vitro diagnostic medical devices (IVD-MD) in the age of sustainable development: A 2025 overview].,2026,10.1684/abc.2025.2009,N,,,unadjudicated
+G12,G12.json,1,38639679,"Consensus statements on the current landscape of artificial intelligence applications in endoscopy, addressing roadblocks, and advancing artificial intelligence in gastroenterology.",2025,10.1016/j.gie.2023.12.003,N,,,unadjudicated
+G12,G12.json,2,26639709,"Developing drug formularies for the ""National Medical Holding"" JSC.",2015,10.3233/jrs-150686,N,cc by-nc,12.json,title lead only
+G13,G13b.json,1,40918601,Prospective evaluation of the adapted Ontario Protocol Assessment Level score for predicting clinical research coordinator workload: An internal validation study.,2025,10.36922/jctr025260032,Y,cc by-nc,,unadjudicated
+G13,G13b.json,2,40959662,Design and refinement of a clinical trial staffing model within the evolving landscape of oncology clinical trials.,2025,10.1016/j.conctc.2025.101485,Y,cc by-nc-nd,36.json,title lead only
+G13,G13b.json,3,32936710,How Many Cancer Clinical Trials Can a Clinical Research Coordinator Manage? The Clinical Research Coordinator Workload Assessment Tool.,2021,10.1200/jop.19.00386,N,,,unadjudicated
+G13,G13b.json,4,34753515,"Sugammadex, neostigmine and postoperative pulmonary complications: an international randomised feasibility and pilot trial.",2021,10.1186/s40814-021-00942-9,Y,cc by,,unadjudicated
+G13,G13b.json,5,22762552,Tools to optimize the functionality of a leukemia clinical trial team.,2013,10.3109/10428194.2012.708929,N,,,unadjudicated
+G13,G13b.json,6,22044486,Involving relatives in relapse prevention for bipolar disorder: a multi-perspective qualitative study of value and barriers.,2011,10.1186/1471-244x-11-172,Y,cc by,,unadjudicated
+G14,G14.json,1,41325049,Combating Nurse Turnover: A Cost-Effective Mentorship Intervention.,2025,10.1097/nna.0000000000001661,N,,,unadjudicated
+G14,G14.json,2,42233956,Addressing moral distress in nurse managers through facilitated ethical discussions.,2026,10.1097/nmg.0000000000000378,N,,,unadjudicated
+G14,G14.json,3,38019329,"Patient-to-nurse ratios: Balancing quality, nurse turnover, and cost.",2023,10.1007/s10729-023-09659-y,N,,,unadjudicated
+G14,G14.json,4,35617593,Evaluating the Costs of Nurse Burnout-Attributed Turnover: A Markov Modeling Approach.,2022,10.1097/pts.0000000000000920,N,,24.json,title lead only
+G14,G14.json,5,15241077,Nursing resources: a major determinant of nosocomial infection?,2004,10.1097/01.qco.0000136931.83167.d2,N,,,unadjudicated
+G15,G15.json,1,42684304,"Patient Portal Activation Disparities by Ward, Census Tract, and Zip Code in an Urban Landscape Among Neurology Patients: Cross-Sectional Multi-Scale Analysis.",2026,10.2196/98695,Y,cc by,60.json,title lead only
+G15,G15.json,2,41825920,Unlocking digital health: inequalities in the adoption of a patient portal.,2026,10.1136/bmjhci-2025-101587,Y,cc by-nc,,unadjudicated
+G15,G15.json,3,42104368,The geographic digital divide among dementia caregivers in the U.S.: a cross-sectional study.,2026,10.1186/s12913-026-14690-0,Y,cc by-nc-nd,,unadjudicated
+G15,G15.json,4,39831027,Assessing Health Disparities in Digital Services and Technologies During and After the COVID-19 Pandemic: A Pooled Cross-Sectional Analysis Using HINTS Data.,2025,10.2147/ppa.s495318,Y,cc by-nc,,unadjudicated
+G15,G15.json,5,40460427,Sociodemographic and Socioeconomic Determinants for the Usage of Digital Patient Portals in Hospitals: Systematic Review and Meta-Analysis on the Digital Divide.,2025,10.2196/68091,Y,cc by,,unadjudicated
+G15,G15.json,6,39679006,Achieving Chronic Care Equity by Leveraging the Telehealth Ecosystem (ACCTIVATE): A Multilevel Randomized Controlled Trial Protocol.,2024,10.18103/mra.v12i11.6087,Y,cc by,,unadjudicated
+G16,G16.json,1,42896103,"Bridgedd, a Health Care Staff-Facing Community Resource Navigation Tool for an Urban Safety-Net Hospital: Cross-Sectional Formative Pilot Study.",2026,10.2196/101610,Y,cc by,,unadjudicated
+G16,G16b.json,1,43068904,Healthcare professionals' perspectives on older patients' Mental health treatment engagement.,2026,10.1080/13607863.2026.2745110,N,,,unadjudicated
+G16,G16b.json,2,42712035,A Mental Health Care Navigation Program for Older Adults: Scope of Practice and Patient Outcomes.,2026,10.1017/s0714980826100816,N,cc by,60.json,title lead only
+G16,G16b.json,3,42991122,Long-term physical health needs of UK military veterans: evaluation of the Op RESTORE health navigation service.,2026,10.1136/bmjph-2026-005180,Y,cc by-nc,,unadjudicated
+G16,G16b.json,4,43186045,Community-Based Patient Engagement to Identify Gaps in Postpartum Care After Obstetric Anal Sphincter Injury: Implications for Maternal Health Practice.,2026,10.1097/phh.0000000000002517,N,,,unadjudicated
+G16,G16b.json,5,42948339,From missed diagnosis to lifelong survivorship: a precision oncology roadmap for equity in pediatric and AYA cancer care.,2026,10.3389/fonc.2026.1982346,Y,cc by,,unadjudicated
+G16,G16b.json,6,42434369,Inclusive design in digital mental health: stakeholders with disabilities must be central to usability testing.,2026,10.3389/fdgth.2026.1833693,Y,cc by,,unadjudicated
+G17,G17.json,1,42873238,"[Crisis, disaster and war: the role of urology in resilient healthcare structures].",2026,10.1007/s00120-026-02945-x,N,,,unadjudicated
+G17,G17.json,2,40636942,Development of a pain management competency assessment for physiotherapy students: Integrating simulation and written assessments.,2025,10.1080/24740527.2025.2512728,Y,cc by,36.json,title lead only
+G17,G17.json,3,41457205,Leadership and management competency frameworks in undergraduate medical education: a scoping review.,2025,10.1186/s12909-025-08489-6,Y,cc by-nc-nd,,unadjudicated
+G17,G17.json,4,40063591,Developing a competency assessment framework for pharmacists in primary health care settings in India.,2025,10.1371/journal.pone.0316646,Y,cc by,,unadjudicated
+G17,G17.json,5,43042486,Approaches to conflict management education in health professions: A scoping review.,2026,10.1080/0142159x.2026.2749545,N,,,unadjudicated
+G17,G17.json,6,42638328,Team Situation Awareness Within the Medical Field Context: A Scoping Review.,2026,10.1111/nicc.70650,N,,,unadjudicated
+G18,G18.json,1,41041771,Integrating Garmin Wearable Data into FHIR-Based Health Systems for Improved Interoperability.,2025,10.3233/shti251523,N,cc by-nc,,unadjudicated
+G18,G18.json,2,41477957,A real-time dashboard for optimizing blood product utilization through a FHIR-based data integration pipeline.,2026,10.1016/j.transci.2025.104301,N,cc by,48.json,title lead only
+G18,G18.json,3,40380408,Standards-Based Interoperability for Clinical Decision Support Systems.,2025,10.3233/shti250296,N,cc by-nc,,unadjudicated
+G18,G18.json,4,40737605,Leveraging Interoperable Electronic Health Record (EHR) Data for Distributed Analyses in Clinical Research: Technical Implementation Report of the HELP Study.,2025,10.2196/68171,Y,cc by,,unadjudicated
+G18,G18.json,5,41687005,"Overview of a User-Centered, Mixed-Methods Process for Designing Interconnected and Focused Mobile Applications on Patient Care Environment (InterFACE): Augmented-Reality Decision Support System for Pediatric Resuscitation.",2026,10.2196/78144,Y,cc by,,unadjudicated
+G18,G18.json,6,38893064,Use of Real-World FHIR Data Combined with Context-Sensitive Decision Modeling to Guide Sentinel Biopsy in Melanoma.,2024,10.3390/jcm13113353,Y,cc by,,unadjudicated
+G19,G19b.json,1,42995698,AI Scribe in Specialized Rehabilitation: Usability Study of Perceived Usability and Usefulness Among Physicians and Psychologists.,2026,10.2196/90442,Y,cc by,72.json,title lead only
+G19,G19b.json,2,43077293,Rapid comparative evaluation of 2 ambient artificial intelligence applications in a learning health system.,2026,10.1093/jamia/ocag192,N,,,unadjudicated
+G19,G19b.json,3,42902352,Effectiveness and user experience of ambient artificial intelligence-driven scribe technology among clinicians: a protocol for a systematic review.,2026,10.1186/s13643-026-03220-y,Y,cc by-nc-nd,,unadjudicated
+G19,G19b.json,4,42208058,Ambient AI Scribes to Create Educational Feedback Notes for Medical Students: Randomized Trial.,2026,10.2196/89996,Y,cc by,,unadjudicated
+G19,G19b.json,5,42141955,Ambient Artificial Intelligence Scribes: A Scoping Review With Implications for Otolaryngology.,2026,10.1002/lary.70625,N,,,unadjudicated
+G19,G19b.json,6,41734793,Crossover Evaluation of Two Ambient AI Scribe Tools in the Emergency Department.,2026,10.1055/a-2818-1706,N,,,unadjudicated
+G20,G20b.json,1,15774236,"Cervical screening programmes: can automation help? Evidence from systematic reviews, an economic analysis and a simulation modelling exercise applied to the UK.",2005,10.3310/hta9130,Y,,0.json,excluded as direct comparator

@@ -1,0 +1,4 @@
+# Vendor choice | Independent rebuild
+Use bids.csv and evidence.csv as fictional offers. Require privacy, support and exit commitments with promise yes, distinct nonblank artifact IDs, verified status and age no greater than 30, 60 or 90 days. Reject incomplete control matrices. Hold when nobody passes. Show a separate unconstrained winner for comparison.
+
+Price includes initial cost today, annual fee plus maintenance at each year end and exit in the last year. Discount at 5% over 2 and 5 years, multiplying maintenance by 1 or 1.5. Price points equal 100 times the greater of zero and one minus discounted cost divided by 120000. Ease is 100 times scripted successes divided by attempts. Weight price by 0%, 25%, 50%, 75% and 100%, giving the remainder to ease. Prefer highest unrounded total, then lower cost, then alphabetically earlier ID. Report costs to cents and scores to four decimals. Explain a reversal, a blocked bid and a no-award case.

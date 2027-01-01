@@ -1,0 +1,3 @@
+repeat,rows_seen,fields,bytes,histories,all_exact,wrong_unique,missed_holds,wrong_empty
+0,4,SLI,20,7776,7776,0,0,0
+1,4,SLI,20,77760,49248,20736,31104,15552

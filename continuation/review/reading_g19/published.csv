@@ -1,0 +1,3 @@
+measure,prior_mean,later_mean,prior_sd,later_sd,decrease,relative_pct,t_printed,t_low,t_high,rounding_overlap
+commands_per_task,4.92,3.67,0.51,0.48,1.25,25.406504,6.56,6.461517,6.698982,1
+failed_pct,26.9,13.7,5.48,5.05,13.20,49.070632,6.526,6.507891,6.530053,1

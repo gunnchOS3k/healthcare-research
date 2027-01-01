@@ -1,0 +1,17 @@
+case,to,minute,task,language,due,owner,ack_minute
+T1,B,20,booking,L1,90,B1,30
+T1,C,48,booking,L1,90,C1,60
+T2,B,35,transport,,100,B2,40
+T2,C,65,transport,,100,C2,75
+T3,B,10,directory,L1,85,B2,25
+T3,C,60,directory,L1,85,C2,65
+T4,B,24,booking,L3,95,B1,26
+T4,C,66,booking,L3,95,C2+C1,74
+T5,B,32,records,L2,,B2,36
+T5,C,68,records,L2,70,C2,78
+T6,B,10,transport,L1,80,B1,18
+T6,C,50,transport,L1,80,C2,
+T7,B,35,records,L3,90,B1,45
+T7,C,75,records,L3,90,C1,70
+T8,B,28,taxi,L2,110,B2,32
+T8,C,75,directory,L2,140,,85

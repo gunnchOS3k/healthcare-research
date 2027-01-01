@@ -1,0 +1,10 @@
+setting,wrong_send,wrong_use,send,use,blocked
+1 checks lag 0,2,2,5,5,0
+1 checks lag 5,0,1,2,2,2
+1 checks lag 10,0,0,1,1,2
+2 checks lag 0,0,1,3,3,0
+2 checks lag 5,0,1,1,1,2
+2 checks lag 10,0,0,0,0,2
+3 checks lag 0,0,0,3,2,0
+3 checks lag 5,0,1,1,1,2
+3 checks lag 10,0,0,0,0,2

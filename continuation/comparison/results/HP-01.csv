@@ -1,0 +1,25 @@
+setting,gaps_reported,missed_hold,hold_in_full_review
+r1 US one,0,0,0
+r1 US full,0,0,0
+r1 UK one,0,0,0
+r1 UK full,0,0,0
+r2 US one,0,0,0
+r2 US full,0,0,0
+r2 UK one,1,0,1
+r2 UK full,1,0,1
+r3 US one,1,0,1
+r3 US full,2,0,1
+r3 UK one,0,1,1
+r3 UK full,1,0,1
+r4 US one,0,1,1
+r4 US full,1,0,1
+r4 UK one,0,1,1
+r4 UK full,1,0,1
+r5 US one,1,0,1
+r5 US full,1,0,1
+r5 UK one,1,0,1
+r5 UK full,1,0,1
+r6 US one,0,0,0
+r6 US full,0,0,0
+r6 UK one,0,0,0
+r6 UK full,0,0,0

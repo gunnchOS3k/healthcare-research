@@ -1,0 +1,11 @@
+task,case,transition,item,due,reply,delay,owner,backup_delay,backup_owner
+J1,T1,unit_to_facility,ride,90,yes,20,F1,40,Desk1
+J2,T1,facility_to_home,call,120,none,,,30,Desk2
+J3,T2,unit_to_facility,ride,60,no,10,,45,Desk1
+J4,T2,facility_to_home,records,90,yes,20,H1+H2,35,Desk2
+J5,T3,unit_to_facility,records,75,yes,70,F2,40,Desk1
+J6,T3,facility_to_home,call,120,yes,150,H2,45,Desk2
+J7,T4,unit_to_facility,ride,45,yes,15,,60,Desk1
+J8,T4,facility_to_home,call,90,none,,,,
+J9,T5,unit_to_facility,records,90,no,20,,55,Desk1
+J10,T5,facility_to_home,records,60,yes,60,H1,20,Desk2

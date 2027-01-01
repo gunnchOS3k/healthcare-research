@@ -1,0 +1,9 @@
+# Build a defensible comparison
+
+1. **Explore.** Without opening the chart, read the [original inputs](../../comparison/GH-03/inputs/indicators.csv). Underline the action and exchange boundary in each real row. Mark the artificial examples and leave missing values blank.
+2. **Explain.** Write three distinct questions about ability, sending and actual receipt. For each specify the responding unit, other party, document type, organization and date.
+3. **Reconstruct.** Use [source locators](sources.md) to transcribe only the selected 2015 item to a new sheet. If offline use [the extract](historical.csv). Preserve sample sizes in a separate column. Record which cells you could independently verify.
+4. **Compare.** Make Canada the reference. Check the survey, year, action, content, partner, practice boundary, frame and specialties in separate columns. Keep the first failed field and any other differences. Format eligible percentages on a common 0–100% scale.
+5. **Rebuild independently.** Close the materials. Create a clean table from the inputs, then a second one relaxing only specialties and a third requiring the original specialty rule and the same reported recruitment grouping. Save a dated record of all nine decisions. Do not replace exclusions with zeros.
+6. **Challenge.** Bound each admissible difference allowing half a point of rounding either way for each country. Repeat once with a missing rate and once with a true zero. Explain why the published study sample does not settle uncertainty about a weighted item.
+7. **Defend.** In one minute explain to a committee why an estimate belongs in one panel but vanishes from another, why a historical pair cannot repair a missing current item and which evidence would change the decision. Keep the sheet and explanation before opening [the key](answers.md).

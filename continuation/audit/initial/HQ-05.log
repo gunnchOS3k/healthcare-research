@@ -1,0 +1,5 @@
+Synthetic workflow. Phase, complete percent, additional minutes, passes, audited passes
+baseline 80.00 +0.00 False unmeasured
+prompt 95.00 +3.50 False unmeasured
+revised 95.00 +1.00 True unmeasured
+followup 96.67 +0.50 True False

@@ -1,0 +1,30 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:telemedicine AND TITLE_ABS:minimum AND TITLE_ABS:bandwidth AND TITLE_ABS:rural",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Atelemedicine+AND+TITLE_ABS%3Aminimum+AND+TITLE_ABS%3Abandwidth+AND+TITLE_ABS%3Arural&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "23649102",
+   "doi": "10.1038/nrneurol.2013.86",
+   "pmcid": null,
+   "title": "The history and future of telestroke.",
+   "authorString": "Hess DC, Audebert HJ.",
+   "pubYear": "2013",
+   "pubTypeList": {
+    "pubType": [
+     "Historical Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Nature reviews. Neurology",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:36.147281+00:00"
+}

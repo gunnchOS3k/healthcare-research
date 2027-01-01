@@ -1,0 +1,6 @@
+setting,definition_gaps,lower_pct,upper_pct,order_vs_x
+x vs y,0,86.6667,90.0,unresolved
+x vs z,1,93.0,96.0,hold
+x vs q,1,95.0,95.0,hold
+x vs r,1,93.0,94.0,hold
+x vs s,0,66.25,75.0,lower

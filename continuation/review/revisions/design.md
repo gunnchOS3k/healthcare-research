@@ -1,0 +1,15 @@
+# HI-02 · Which version can a dashboard use?
+
+Exploratory internal design. Earlier synthetic results are visible. Freeze before evaluating the new delivery histories. The exercise asks whether a correctly decoded historical snapshot can give the wrong current operational signal. No patient care, live messaging or clinical service is involved. A locally assigned edition number is external to a collection. It is neither a FHIR update protocol nor proof of source authority.
+
+## Controlled source
+
+Recreate the five rows of the original visit-1.0 collection from its two input files. Keep immutable complete editions. The independent source publishes at simulated ticks 0, 4 and 8. Edition 1 is unchanged. Edition 2 extends v2 by five minutes to 10:50 UTC and 35 minutes. Edition 3 reverts the duration and end time to the edition 1 values but changes the subject of v2 to sim-a. These are deliberately constructed bookkeeping corrections. The active flag for sim-b remains false. Check every field after passing collections through the unchanged local guard and its Node reader. Test reverse ordering, bad units, missing active, broken subject, inconsistent duration and a plausible same-edition content conflict separately. Never count a hold as a matched source.
+
+## Decision and comparison
+
+At the end of each tick 0 through 19 compare two fictional rules to the latest issued source. The first signal flags at least 55 total encounter minutes. The second flags more than 40 encounter minutes assigned to sim-a. Neither is clinical guidance. For each edition independently use a delay of 0, 3 or 9 ticks or permanent absence. Cross with no retry or a single repeated arrival of edition 1 or 2 at tick 12 if that edition already arrived by then. Order ties by original edition ascending, then retry. Process events before the reading. Use full replacement without merging.
+
+Compare last arrival, largest received edition and largest received edition with a separate perfectly punctual latest-edition notice. The last rule must withhold stale or missing views. The notice assumes a separate reliable channel. As a failure test lag that notice by three ticks. Use the notice as a minimum acceptable edition, initialized to one. No rule may inspect unpublished values. Separately require the local source comparison to reject conflicting content for the same edition. It has the entire authoritative source only in the validation exercise.
+
+Measure wrong displayed rows at the snapshot level, wrong each signal, stale with matching total, withheld readings and longest continuous run of incorrect displays or holds. Retain the final status. Count repeated checks as time points, never independent observations or measured risks. Rebuild independently by querying the full delivery history at each tick. Check the no-delay control, no deliveries, late repeat, recovery after a missing middle edition, a missing final edition and lagged notification failure. Keep every case. No publication, outreach or external interoperability claim.

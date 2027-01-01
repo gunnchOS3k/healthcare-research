@@ -1,0 +1,16 @@
+test_equal_margins_distinct_decisions (test_joint_replay.Arithmetic.test_equal_margins_distinct_decisions) ... ok
+test_finite_intersections (test_joint_replay.Arithmetic.test_finite_intersections) ... ok
+test_joint_impossibility (test_joint_replay.Arithmetic.test_joint_impossibility) ... ok
+test_last_reset_and_kit_exclusion (test_joint_replay.Arithmetic.test_last_reset_and_kit_exclusion) ... ok
+test_unavailable_or_tied (test_joint_replay.Arithmetic.test_unavailable_or_tied) ... ok
+test_byte_rebuild_and_practice (test_joint_replay.Replay.test_byte_rebuild_and_practice) ... ok
+test_daily_costs_and_keys (test_joint_replay.Replay.test_daily_costs_and_keys) ... ok
+test_missing_duplicate_and_wrong_day (test_joint_replay.Replay.test_missing_duplicate_and_wrong_day) ... ok
+test_unrelated_order_changes (test_joint_replay.Replay.test_unrelated_order_changes) ... ok
+test_variant_deductions (test_joint_replay.Replay.test_variant_deductions) ... ok
+test_wrong_class_invalid_alarm_and_denominator (test_joint_replay.Replay.test_wrong_class_invalid_alarm_and_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.433s
+
+OK

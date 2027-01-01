@@ -1,0 +1,12 @@
+site,field,document,level,reference
+VA,route,V1,direct,My HealtheVet eligible online cancellation
+VA,route,V2,direct,VA online management for eligible appointments
+VA,fallback,V1,direct,contact the VA facility
+VA,organizer,V3,direct,VHA outpatient scheduling management
+VA,review,V3,process,facility director scheduling audit requirement
+VA,funding,V4,context,medical services budget request
+Helsinki,route,H1,direct,Maisa when available at health stations
+Helsinki,fallback,H1,direct,call the health station
+Helsinki,organizer,H2,context,Helsinki organizes health care
+Helsinki,review,H3,context,division committee decisions
+Helsinki,funding,H4,context,central government funding and client fees at division level

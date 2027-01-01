@@ -1,0 +1,28 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:operating AND TITLE_ABS:room AND TITLE_ABS:scheduling AND TITLE_ABS:recovery AND TITLE_ABS:capacity AND TITLE_ABS:uncertainty",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aoperating+AND+TITLE_ABS%3Aroom+AND+TITLE_ABS%3Ascheduling+AND+TITLE_ABS%3Arecovery+AND+TITLE_ABS%3Acapacity+AND+TITLE_ABS%3Auncertainty&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "35340826",
+   "doi": "10.1007/s10479-022-04645-z",
+   "pmcid": "PMC8939402",
+   "title": "Surgical scheduling by Fuzzy model considering inpatient beds shortage under uncertain surgery durations.",
+   "authorString": "Wang JJ, Dai Z, Chang AC, Shi JJ.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Annals of operations research",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:49.406043+00:00"
+}

@@ -1,0 +1,12 @@
+6c3687b7739ad2a1294458e874c7cc83ecc2dea031dd614f9c313d2827d2a9a0  design.md
+057a666a7b146f20ba71b3f496b28cca890ad81b2c0cd626de68e68ee76f2441  ../exchange/receiver11.py
+56427ad959c42181e1a44904986790d1a03baea4f3277fee751091e9d0dd951b  ../../informatics/receiver.cjs
+efd3f94b06d02a70d22efab2947861a6efe47462dd87d474e5f4ad3839455223  ../../informatics/run.py
+2b3bf4d929a8fded7acaf0b1d65c9a0fb29819efe4bfb0dce7855be352a038e5  ../../informatics/protocol.md
+10b8b77e527f4ad9b4da4ab755823f6f5f7d3e146bf00b4ca001d87755f57b62  ../../informatics/HI-02/inputs/people.csv
+b71868d8dbc577a619c09ca384765f74593a639aa7985693d0a5bd989749d036  ../../informatics/HI-02/inputs/visits.csv
+a1d181a259c57015f7422d9ec8660d8f9bc1ea9c959f5a6525a0b06b63ba2306  ../../informatics/HI-05/inputs/session.json
+d7a31a90c7e9852d2dd18b6b2b3ed6dae5c0e54bded93b7fb1f23bbcf8aa8192  ../../informatics/HI-05/inputs/windows.csv
+57e128d66a3311abd9e38390bb255674a0972975bfde330614c04192ac308060  ../../../projects/HI-05/run.py
+ca167308633f4b3852ce685f730a2a0aceb24c17c762a9380fddfd9f29865541  ../../../projects/HI-05/results/bundle-A.json
+db3066114c051e665e2623117857ad104312ad160981da1939c7591887e271c6  ../../../projects/HI-05/results/bundle-B.json

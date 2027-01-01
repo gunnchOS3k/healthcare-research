@@ -1,0 +1,12 @@
+stream,trial,outcome,field,schema,parser,after_parser,after_field,expected
+visits,clean,match,all mapped fields,pass,pass,match,all mapped fields,match
+visits,reverse,match,all mapped fields,pass,pass,match,all mapped fields,match
+visits,drop active,reject,active,pass,pass,reject,active,reject
+visits,drop class,reject,class,reject,reject,unavailable,,reject
+visits,broken subject,reject,subject,pass,pass,reject,subject,reject
+visits,duplicate URL,reject,duplicate reference,pass,pass,reject,duplicate reference,reject
+visits,wrong unit,reject,unit,pass,pass,reject,unit,reject
+visits,bad elapsed time,reject,duration,pass,pass,reject,duration,reject
+visits,missing offset,reject,timestamp,reject,pass,reject,timestamp,reject
+visits,flipped active,mismatch,Patient/sim-b.active,pass,pass,mismatch,Patient/sim-b.active,mismatch
+visits,reassigned patient,mismatch,Encounter/v1.patient,pass,pass,mismatch,Encounter/v1.patient,mismatch

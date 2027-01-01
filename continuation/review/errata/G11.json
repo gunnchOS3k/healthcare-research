@@ -1,0 +1,25 @@
+{
+ "url": "https://api.crossref.org/works/10.1055/a-2919-2878",
+ "utc": "2027-01-01T19:09:28.108652+00:00",
+ "digest": "9fa06a97918f72977ff3f2ffbeaef7251a855ee74e0644d18aa15b9bcc1656de",
+ "fields": {
+  "DOI": "10.1055/a-2919-2878",
+  "title": [
+   "Correction: Waste Management and Recycling in the Operating Theatre – A Sustainability-oriented Approach"
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     21
+    ]
+   ]
+  },
+  "update-to": null,
+  "relation": {}
+ }
+}

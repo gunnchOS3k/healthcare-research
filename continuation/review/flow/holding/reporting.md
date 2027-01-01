@@ -1,0 +1,12 @@
+# STRESS-DES update for the limited waiting area
+
+Read with the [original 20-item audit and primary guideline reference](../../../benchmark/STRESS.md). This is a supplement to the simulation record. It grants no reporting certification or permission to reuse a figure.
+
+| Audit area | What the new experiment changes | What still needs review |
+|---|---|---|
+| Objective and outputs | Add a zero-space primary contrast and four waiting-space comparisons. Separate time before intake from blocked time and time in the waiting area. Report long waits, resource occupation and time after the observation cutoff. | Establish a material difference with stakeholders and check whether the tail threshold is meaningful. |
+| Conceptual model | Arrival → available desk → intake → occupied desk if blocked → optional waiting place → bay → departure → reset. The desk becomes available at the end of the hold. The bay becomes available ten minutes after departure. | Validate the physical and staff constraints separately. The clock does not establish paid workload or replaceability. |
+| Data and inputs | The prior opening comparison supplies the replay stream. Fresh synthetic days use the seeds and distributions specified in [design](design.md) and [implementation](experiment.py). All rates, thresholds and fixed contract prices are assumptions. | Independent site-level distributions, time-of-day dependence, abandonment and costs are absent. |
+| Experiment | Finite empty morning, no warm-up, arrivals stop at minute 480, status at minute 600 and full drain. 900 paired days for each cell. The simultaneous screen covers all 20 levels and 16 changes on two outcomes. Analysis counts days equally. | The normal approximation and arbitrary calendar cannot establish generalizability. Revisit extreme-day precision separately. |
+| Verification and validation | [Checks](checks.txt) include agreement of two event engines on the primary stream and sampled secondary streams. All summary measures use the original arrival as the beginning of follow-up. | Software agreement cannot establish performance in a new institution. Require conceptual validation, independent input review and measured external benchmarking. |
+| Implementation and access | Python standard library, explicit input hashes, deterministic tables, saved example trace and archived private testing environment. | A distribution decision and title-specific package rules remain unresolved. No data or code deposited externally. |

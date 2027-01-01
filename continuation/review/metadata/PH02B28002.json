@@ -1,0 +1,7 @@
+{
+ "url": "https://api.census.gov/data/2024/acs/acs5/groups/B28002.html",
+ "bytes": 225933,
+ "sha256": "c6c09de46c676cacfb2f1b7fe90de67ed7a0ffc60702a1e1e27af43e3ea4b4cc",
+ "landing_title": "Census Data API: /data/2024/acs/acs5/groups/B28002",
+ "utc": "2026-12-27T19:38:31.969721+00:00"
+}

@@ -1,0 +1,13 @@
+test_all_boundaries_and_ties (test_renewal.Independent.test_all_boundaries_and_ties) ... ok
+test_all_decisions (test_renewal.Independent.test_all_decisions) ... ok
+test_byte_rebuild_and_kit (test_renewal.Independent.test_byte_rebuild_and_kit) ... ok
+test_cash_conservation_and_order (test_renewal.Independent.test_cash_conservation_and_order) ... ok
+test_curve_rebuild (test_renewal.Independent.test_curve_rebuild) ... ok
+test_historical_contrast_with_residual_zero (test_renewal.Independent.test_historical_contrast_with_residual_zero) ... ok
+test_historical_cost_threshold (test_renewal.Independent.test_historical_cost_threshold) ... ok
+test_negative_cases (test_renewal.Independent.test_negative_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.210s
+
+OK

@@ -1,0 +1,3 @@
+Build a fresh copy for each trial. Treat every listed visit as completed. For booked slots, an empty encounter means no linked attendance. Check all nonblank identifiers for duplication and membership in the completed list before reporting the linked fraction. Flag a slot when the presence of its link disagrees with its imported indicator. A broken or repeated link, or no booked denominator, places the linked report on hold.
+
+For the duplicate trial copy the first slot's encounter into the second. For the missing-reference trial replace the first with an identifier absent from visits. For no bookings mark every slot open.

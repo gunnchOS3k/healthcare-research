@@ -1,0 +1,9 @@
+# How is an administrative decision observed?
+
+Focused comparison • 1 January 2027 UTC • see [A07](../dossiers/A07.md).
+
+- [Published nontechnical skills umbrella review](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1791714/full), Abstract, methods and evidence map. It reports 17 included reviews from 2,229 records with different training tools and outcomes. A review count cannot establish how much a budget exercise improves later decisions.
+- [Management team simulation](https://pmc.ncbi.nlm.nih.gov/articles/PMC8936880/), Methods, sample and Table 1. The participants comprise 26 academic students, 38 managers and 39 NHS staff. This adds to 103 across 28 groups, about 3.68 people per group. A group decision should not be counted as 103 independent decisions. The two-stage design and perceived realism inform the roles and timing of the case. Perception, decision quality and learning remain different endpoints.
+- [Patient flow simulator](https://pmc.ncbi.nlm.nih.gov/articles/PMC6312944/), implementation, results and workshop account. The authors describe a workshop with 30 students and adjustable policies with immediate results. It motivates making flow consequences inspectable. It cannot supply a valuation for a missed appointment or a measured gain for the new teaching case.
+
+Search trail • linked administrative decisions, management education, hospital operations and simulation in PMC, plus exact lead DOI. The [prior HE-04 work](../teaching_evidence/leadership.md) tests the roles of words and quantities. Here, the issue is which options remain available after a commitment. A comparison between informed and uninformed decisions is a value-of-information exercise. It cannot isolate a learning effect. Human reviewers must assess alternative literature, overlap with [G17](../dossiers/G17.md), authenticity, acceptable choices and permissions for any later study.

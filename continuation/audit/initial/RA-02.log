@@ -1,0 +1,24 @@
+ 75000 USD   68 h/mo  timely   BC       4 priorities  455000 award USD  B1 C2
+ 75000 USD   68 h/mo  delayed  BE       4 priorities  425000 award USD  B2 E3
+100000 USD   68 h/mo  timely   BEF      5 priorities  550000 award USD  B1 E2 F3
+100000 USD   68 h/mo  delayed  BEF      5 priorities  550000 award USD  B2 E3 F1
+130000 USD   68 h/mo  timely   ACDF     5 priorities  755000 award USD  A1 C2 D3 F3
+130000 USD   68 h/mo  delayed  ACDF     5 priorities  755000 award USD  A1 C2 D3 F3
+160000 USD   68 h/mo  timely   CDFGH    5 priorities  800000 award USD  C1 D3 F3 G2 H2
+160000 USD   68 h/mo  delayed  ADFGH    5 priorities  785000 award USD  A1 D3 F3 G2 H2
+ 75000 USD   84 h/mo  timely   BC       4 priorities  455000 award USD  B1 C2
+ 75000 USD   84 h/mo  delayed  BE       4 priorities  425000 award USD  B2 E3
+100000 USD   84 h/mo  timely   BCG      5 priorities  555000 award USD  B1 C2 G1
+100000 USD   84 h/mo  delayed  BEF      5 priorities  550000 award USD  B2 E3 F1
+130000 USD   84 h/mo  timely   BCEG     5 priorities  770000 award USD  B1 C2 E3 G1
+130000 USD   84 h/mo  delayed  ACDF     5 priorities  755000 award USD  A1 C2 D3 F1
+160000 USD   84 h/mo  timely   ACDFH    5 priorities  930000 award USD  A1 C2 D3 F1 H3
+160000 USD   84 h/mo  delayed  ACDFH    5 priorities  930000 award USD  A1 C2 D3 F1 H3
+ 75000 USD  100 h/mo  timely   BC       4 priorities  455000 award USD  B1 C2
+ 75000 USD  100 h/mo  delayed  BE       4 priorities  425000 award USD  B2 E3
+100000 USD  100 h/mo  timely   BCG      5 priorities  555000 award USD  B1 C2 G1
+100000 USD  100 h/mo  delayed  BEF      5 priorities  550000 award USD  B2 E3 F1
+130000 USD  100 h/mo  timely   BCEG     5 priorities  770000 award USD  B1 C2 E3 G1
+130000 USD  100 h/mo  delayed  ACDF     5 priorities  755000 award USD  A1 C2 D2 F1
+160000 USD  100 h/mo  timely   BCDEF    5 priorities  950000 award USD  B1 C2 D2 E3 F1
+160000 USD  100 h/mo  delayed  ACDFH    5 priorities  930000 award USD  A1 C2 D2 F1 H3

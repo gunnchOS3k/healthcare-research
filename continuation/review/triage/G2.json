@@ -1,0 +1,22 @@
+{
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A15774236%29&format=json&pageSize=20&resultType=core",
+ "utc": "2026-12-27T20:20:43.477417+00:00",
+ "records": {
+  "G20": {
+   "pmid": "15774236",
+   "title": "Cervical screening programmes: can automation help? Evidence from systematic reviews, an economic analysis and a simulation modelling exercise applied to the UK.",
+   "pmcid": null,
+   "doi": "10.3310/hta9130",
+   "characters": 1945,
+   "description_digest": "11531d37d526d7c4720f2ba7ed4e46d55d95ba9c29323523e446b461d07e5842",
+   "types": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  }
+ }
+}

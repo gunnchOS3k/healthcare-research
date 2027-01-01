@@ -1,0 +1,50 @@
+A01 near Combining emergency department arrivals and fixed treatment spaces already has precedent. Test incremental effects of shared turnover workers at equal visit counts.
+A02 adjacent Prediction accuracy for crowding concerns forecasts. Require allocation regret at a fixed wage bill and a held-out surge day.
+A03 distant A fast-track resource optimizer addresses low-acuity flow. Find an allocation benchmark with explicit teaching hours and binding district minima.
+A04 adjacent Turnover intention and burnout constructs cannot stand for payroll exits. Require observed departures, exposure windows and validated measures before adding burnout language.
+A05 adjacent A policy incentive and hospital margin association cannot calibrate the marginal overtime dollar. Obtain contract costs and actual payroll conversion.
+A06 near Hospital transformation determinants are already mapped. Compare the incremental prediction of a readiness score against those domains across sites.
+A07 distant Emergency-team nontechnical skills are too far from administrative budget decisions. An administrator cohort with a blinded transfer task would narrow this gap.
+B01 adjacent Point-of-care wearable guidance already covers workflow and quality checks. Test decision fidelity from a reduced trace on independently labeled tasks.
+B02 near Reusable transformations already tackle semantic inconsistency. Pin the version and compare plausible edits surviving two readers against an independent source record.
+B03 near Wearable missingness has a statistical literature. Separate absence mechanisms from plausible incorrect values remaining after reconciliation.
+B04 adjacent Staff-defined AI governance domains provide a terminology check. Compare actual escalation and second-reader workload with a domain-only governance checklist.
+B05 adjacent Demand heterogeneity in scheduling is established. Require a same-budget forecast comparison that changes who incurs the shortage.
+C01 adjacent A hybrid gesture tracker combines sensors. Recover a single inertial channel with measured reference angles before any device inference.
+C02 distant Quantification of clinical tremor cannot validate artificial frequency recovery. Prioritize an engineering reference with sample-clock perturbation and known inputs.
+C03 distant Therapist planning for stroke survivors establishes a use context only. Compare false completion flags at matched speed with an external motion reference.
+C04 adjacent EMG interface design differs in signal and action costs. Require user-controlled cancellation and idle false activation rates before any accessibility claim.
+C05 adjacent A broad ergonomics overview cannot supply repetition ground truth. Require speed-stratified manual counts and agreement between independent observers.
+D01 near Neighborhood broadband and telehealth engagement are related study topics. Keep the unit at tract selection and test decision sensitivity under marginal uncertainty.
+D02 near An Indiana transportation-needs study covers older adults. Validate schedule reach separately from reported unmet need and cover door-to-door exclusions.
+D03 near Mental health directory navigation has been assessed in another health system. Compare local listing accuracy with success at finding a usable route.
+D04 adjacent Design barriers for disabled users motivate an audit. Simulated clicks cannot substitute for supported task completion measured with participants.
+E01 distant A rehabilitation biosensing overview gives context only. Require a reduction in transmitted fields with demonstrated task accuracy and a separate privacy review.
+E02 near Packet loss and energy tradeoffs have precedent. Test whether equal loss fractions change the number of usable reports at a fixed deadline.
+E03 unavailable The rural telehealth record has no description in this retrieval. See the separate document-consolidation study and seek an offline edit-replay baseline.
+E04 near Broadband options for remote telemedicine already include cost and latency. Require an outage-specific price threshold under shared failure and scarce capacity.
+E05 near Electronic record downtime practices already cover contingency measures. Compare conflict review after restoration and time to close the last unresolved exception.
+F01 adjacent Inpatient wearable implementation identifies integration burdens. Measure the additional cost of delayed grouped review at fixed event volume.
+F02 near Ambient documentation evaluations already consider time and value. Separate correction costs from realized money and include recurrent licensing.
+F03 distant Inequities for immigrant users are relevant context but cannot identify a national service administrator. Match the same function and index date.
+F04 adjacent European flooding informs organizational resilience. It supplies no local energy budget or weather-to-closure function. Test load priorities independently.
+G01 adjacent Hospital shortage prioritization by acuity addresses a different decision. Compare simultaneous supplier delays at the same purchasing limit.
+G02 near Bed management simulations already test capacity policies. Separate release timing, route distance and crew effects on the same discharge stream.
+G03 near Nurse scheduling under a hospital budget has direct precedent. Isolate the value of protecting break coverage while holding arrivals constant.
+G04 near Prior work models financial stakes of payment arrangements. Test short-term inability to pay at identical final margin under delayed settlements.
+G05 near Operating-room management and downstream constraints are closely related. Compare carryover at fixed lists and count deferrals separately from cancellations.
+G06 adjacent Process mining in outpatient flow relies on interpretable event traces. Test whether rework and delay can be distinguished when timestamps collide.
+G07 adjacent Maternal supply inequality across provinces is descriptive context. Use separate eligible populations before comparing geographic access floors.
+G08 near A transition pathway covers collaboration across settings. Preserve received, acknowledged and completed as distinct events in a counterfactual staffing test.
+G09 near Nonprofit prioritization methods are already reviewed. Test how budget constraints and overlapping beneficiaries alter the selected portfolio at fixed geography.
+G10 near Surge assessment tools already have a synthesis. Benchmark the largest regional shortfall and unmet demand under common resource and timing assumptions.
+G11 adjacent Perioperative sustainability encompasses several inputs. Restrict the exercise to packaging mass until lifecycle factors and replacement frequencies are sourced.
+G12 distant Medication budgeting is a weak comparator for purchased equipment. Locate lifecycle procurement data with observable failures and gate enforcement.
+G13 near Clinical-trial staffing estimation has precedent. Test whether scheduling deadlines change portfolio selection given the same total effort estimate.
+G14 near Published burnout-cost work precludes novelty from valuing turnover alone. Separate replacement cash, lost capacity and actual attribution to measured burnout.
+G15 near Portal uptake disparities already motivate support. Reconcile eligibility and time at risk across organizations before attributing a change to outreach.
+G16 adjacent Resource navigation programs provide process context. A referral owner field cannot establish successful service connection. Verify closed-loop disposition.
+G17 distant Evaluation of pain education is discipline specific. For administration compare scorer reliability and a new decision after training.
+G18 distant Blood product inventory decision support is a narrow application. Compare cross-site field semantics, missing units and report delays on the same synthetic events.
+G19 near AI documentation in rehabilitation addresses burden. Separate the correction pathway and accessible use from the cash model in F02 or combine after review.
+G20 exclude Cervical screening automation has the wrong unit and outcome. Use replication studies and a blinded handoff to independent rebuilders.

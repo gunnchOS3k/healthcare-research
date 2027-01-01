@@ -1,0 +1,129 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:digital AND TITLE_ABS:health AND TITLE_ABS:accessibility AND TITLE_ABS:disability AND TITLE_ABS:implementation",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Adigital+AND+TITLE_ABS%3Ahealth+AND+TITLE_ABS%3Aaccessibility+AND+TITLE_ABS%3Adisability+AND+TITLE_ABS%3Aimplementation&format=json&pageSize=6&resultType=core",
+ "total": 26,
+ "records": [
+  {
+   "pmid": "42751138",
+   "doi": "10.3389/fdgth.2026.1923565",
+   "pmcid": "PMC13579619",
+   "title": "Centering disability in digital health: perspectives and actionable approaches to accessibility.",
+   "authorString": "Touchett H, Arredondo K, Day SC, Salgado B, Bay K, Lindsay J, Skelton F.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "brief-report",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in digital health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43105456",
+   "doi": "10.3389/fpsyg.2026.1925039",
+   "pmcid": "PMC13812747",
+   "title": "Mental health services for athletes with disabilities: a narrative review of biopsychosocial context, barriers to care, and integrated care pathways.",
+   "authorString": "Bing B, Chen Y, Ji K, Zhai S.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Frontiers in psychology",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43034974",
+   "doi": "10.1007/s40271-026-00853-y",
+   "pmcid": null,
+   "title": "How We Ask Matters: A Scoping Review of Visual and Auditory Technologies for Patient-Reported Measures.",
+   "authorString": "Nikolovski J, Potts H, Papamichos E, Nikolovski T, Jang K, White L, Treadgold C, Morton RL, Foster M, Dadich A.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "The patient",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "41722355",
+   "doi": "10.1016/j.ijmedinf.2026.106359",
+   "pmcid": null,
+   "title": "Digital twin applications in healthcare for people living with disability.",
+   "authorString": "Olawade DB, Almarzook S, Ogunbona MA, Makanjuola BD, Olawuyi OF, Wada OZ.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "International journal of medical informatics",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "42730608",
+   "doi": "10.1002/nur.70126",
+   "pmcid": null,
+   "title": "Efficacy and Implementation of Digital Health Interventions in Improving Cognitive, Psychological, and Quality of Life Among Stroke Survivors: A Systematic Review and Meta-Analysis.",
+   "authorString": "Li M, Gu Y, Liao J, Chen S, Si H, Zhou W, Yu J, Wang X, Chen H, Yang X, Wang C.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "license": null,
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "Research in nursing & health",
+   "abstract_indexed": true
+  },
+  {
+   "pmid": "43173738",
+   "doi": "10.3390/healthcare14234204",
+   "pmcid": "PMC13858957",
+   "title": "Beyond Symptom Remission: A Critical Narrative Review of Measurement Innovations, Cross-Cultural Validation, and Implementation Science in Mental Health and Functional Outcome Assessment.",
+   "authorString": "Alves Ferreira JM, Giannouli V, Tragantzopoulou P.",
+   "pubYear": "2026",
+   "pubTypeList": {
+    "pubType": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "Y",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:32.974060+00:00"
+}

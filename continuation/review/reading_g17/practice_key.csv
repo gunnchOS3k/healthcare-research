@@ -1,0 +1,6 @@
+gain,funded,deposit,baseline,day,remaining,second,label,fault
+3,0,0,12,5,9,0,pass,
+3,0,0,12,10,5,1,fail,second
+3,0,0,12,5,10,0,fail,remaining
+3,0,0,12,6,9,0,fail,day
+3,0,0,13,5,9,0,fail,baseline

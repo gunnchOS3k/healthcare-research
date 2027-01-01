@@ -1,0 +1,46 @@
+Fri Jan  1 17:26:56 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+../../movement/protocol.md: OK
+../../movement/WR-02/inputs/signals.csv: OK
+../../movement/WR-02/inputs/labels.csv: OK
+../../movement/results/WR-02.csv: OK
+../../movement/results/frequency.csv: OK
+../../labs/WR-02/comparison.csv: OK
+../movement_tasks/design.md: OK
+../movement_tasks/results/WR-02.csv: OK
+../movement_tasks/results/candidates.csv: OK
+sensitivity.md: OK
+extra_time.txt: OK
+results/controls.csv: OK
+results/window.csv: OK
+results/comparison.csv: OK
+results/traces.csv: OK
+results/releases.csv: OK
+README.md: OK
+learn.md: OK
+answers.md: OK
+sources.md: OK
+run_c02.py: OK
+test_reading_c02.py: OK
+inputs.sha256: OK
+frozen.txt: OK
+supplementary.sha256: OK
+results/comparison.csv: OK
+results/controls.csv: OK
+results/practice.csv: OK
+results/releases.csv: OK
+results/tied_schedules.csv: OK
+results/traces.csv: OK
+results/window.csv: OK
+test_alias_window (test_reading_c02.C02.test_alias_window) ... ok
+test_estimates_and_release (test_reading_c02.C02.test_estimates_and_release) ... ok
+test_other_first_place_options (test_reading_c02.C02.test_other_first_place_options) ... ok
+test_practice_and_controls (test_reading_c02.C02.test_practice_and_controls) ... ok
+test_rebuild (test_reading_c02.C02.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.593s
+
+OK

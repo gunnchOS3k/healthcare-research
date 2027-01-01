@@ -1,0 +1,10 @@
+test_all_count_allocations_and_ties (test_arrivals.Checks.test_all_count_allocations_and_ties) ... ok
+test_control_replay (test_arrivals.Checks.test_control_replay) ... ok
+test_daily_and_robust_choice (test_arrivals.Checks.test_daily_and_robust_choice) ... ok
+test_endpoints_and_failures (test_arrivals.Checks.test_endpoints_and_failures) ... ok
+test_every_queue_and_duty_limit (test_arrivals.Checks.test_every_queue_and_duty_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.723s
+
+OK

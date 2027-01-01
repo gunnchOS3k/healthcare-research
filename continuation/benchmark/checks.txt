@@ -1,0 +1,9 @@
+test_center (test_benchmark.Audit.test_center) ... ok
+test_controls (test_benchmark.Audit.test_controls) ... ok
+test_rebuild (test_benchmark.Audit.test_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.075s
+
+OK
+exit 0

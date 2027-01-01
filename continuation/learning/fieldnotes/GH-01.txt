@@ -1,0 +1,1 @@
+Use the system field to choose the scope rule. Track separate 0 or 1 mismatch flags for financing, organizer and scheduling. If the scope is unresolved, record no role mismatches and keep the unresolved flag separate. Exclude unresolved rows when discussing agreement.

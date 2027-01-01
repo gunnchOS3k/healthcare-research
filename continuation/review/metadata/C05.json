@@ -1,0 +1,28 @@
+{
+ "query": "SRC:MED AND TITLE_ABS:ergonomic AND TITLE_ABS:hand AND TITLE_ABS:movement AND TITLE_ABS:inertial AND TITLE_ABS:sensor",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+TITLE_ABS%3Aergonomic+AND+TITLE_ABS%3Ahand+AND+TITLE_ABS%3Amovement+AND+TITLE_ABS%3Ainertial+AND+TITLE_ABS%3Asensor&format=json&pageSize=6&resultType=core",
+ "total": 1,
+ "records": [
+  {
+   "pmid": "35235517",
+   "doi": "10.1109/tnsre.2022.3156269",
+   "pmcid": null,
+   "title": "A Residual Movement Classification Based User Interface for Control of Assistive Devices by Persons With Complete Tetraplegia.",
+   "authorString": "Fonseca L, Guiraud D, Hiairrassary A, Fattal C, Azevedo-Coste C.",
+   "pubYear": "2022",
+   "pubTypeList": {
+    "pubType": [
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ]
+   },
+   "license": "cc by",
+   "commentCorrectionList": null,
+   "hasEvaluations": "N",
+   "isOpenAccess": "N",
+   "journal": "IEEE transactions on neural systems and rehabilitation engineering : a publication of the IEEE Engineering in Medicine and Biology Society",
+   "abstract_indexed": true
+  }
+ ],
+ "utc": "2026-12-27T19:38:27.382682+00:00"
+}

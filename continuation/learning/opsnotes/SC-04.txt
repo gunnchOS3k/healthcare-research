@@ -1,0 +1,5 @@
+Reconstruction details
+
+The last quarter is months ten through twelve. Use the cheapest submitted price across all suppliers before applying delivery eligibility. Check that each supplier has one consistent unit price. Pool order counts within the period before dividing. For the alternative denominator subtract unknown deliveries from orders without changing on-time counts.
+
+Divide price points plus weighted delivery points by one plus the delivery weight. Report all scores, including ineligible bids, and count eligible suppliers. If recording a numeric winner use alphabetical position starting at one and zero for no award.

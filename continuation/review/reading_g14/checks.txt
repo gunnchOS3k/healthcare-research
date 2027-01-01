@@ -1,0 +1,22 @@
+Fri Jan  1 16:19:50 UTC 2027
+Python 3.14.7
+routes.md: OK
+lead.csv: OK
+design.md: OK
+../../../projects/HW-01/cohorts.csv: OK
+../../../projects/HW-01/results.csv: OK
+../../growth/HW-03/inputs/openings.csv: OK
+../retention_overlap/design.md: OK
+../retention_overlap/results/calendar.csv: OK
+../retention_overlap/results/G14.csv: OK
+test_exposure_all_timing_corners (test_audit.Evidence.test_exposure_all_timing_corners) ... ok
+test_mathisen_cohort_and_occupational_denominators (test_audit.Evidence.test_mathisen_cohort_and_occupational_denominators) ... ok
+test_printed_ratios (test_audit.Evidence.test_printed_ratios) ... ok
+test_regeneration (test_audit.Evidence.test_regeneration) ... ok
+test_six_week_cash_and_joint_feasibility (test_audit.Evidence.test_six_week_cash_and_joint_feasibility) ... ok
+test_thresholds_using_vacancy_counts (test_audit.Evidence.test_thresholds_using_vacancy_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.686s
+
+OK

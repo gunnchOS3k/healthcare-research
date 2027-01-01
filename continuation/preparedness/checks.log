@@ -1,0 +1,13 @@
+test_clean (test_preparedness.Audit.test_clean) ... ok
+test_dispatch (test_preparedness.Audit.test_dispatch) ... ok
+test_district (test_preparedness.Audit.test_district) ... ok
+test_hospitals (test_preparedness.Audit.test_hospitals) ... ok
+test_vehicle (test_preparedness.Audit.test_vehicle) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.343s
+
+OK
+CP-05 18 72
+OR-04 12 108
+OR-05 24 240

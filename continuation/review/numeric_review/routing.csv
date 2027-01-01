@@ -1,0 +1,24 @@
+document,lines,question
+A04,5 56,Check the boundary between HW-01 and G14 before reusing the example or discussing cost.
+A04,19 21,Verify cited sample and design directly. Keep overtime and shift length distinct and separate the survey item from a burnout measure.
+A04,25 27,Reconcile overtime band definitions and mixing weights with the intended population. The synthetic grid gives no population frequencies.
+A04,60,Check version compatibility separately from reconstruction in the current Python environment.
+B02,23 37 47 93 95,Confirm release and support for local constraints with the actual receiver specification. Distinguish references to R4 from a conformance test.
+B02,51,Check that both offsets identify the same instant including the calendar date.
+B02,57 91,Inspect the deliberately changed source values and refer to the intervention definition. Do not treat changes as observed error rates.
+B03,21,Check timing and device applicability in each cited report before transferring any comparison.
+B03,29 31,Review seed and sequence origin. A stable identifier and known clock are assumptions that need separate challenge.
+B03,37 38 39 40 46,Verify the edit order and inclusivity of timing cutoffs. The audit replay begins after edits.
+B03,62,Recheck the first-minute residual in clean.csv plus drift and gap edits. Minute-level alarm agreement does not isolate a cause.
+B05,19,Verify whether cited studies actually use comparable timing and evaluation targets.
+B05,27 29,Check the operational availability of each lag and tie rule. A constructed history cannot establish real reporting latency.
+C01,21,Check sensor attachment and device setup in cited studies before comparing feature robustness.
+C01,27 29 33 34 35,Verify lever geometry and generating functions independently of the sampled vector recheck.
+C01,39 45 49 57,Confirm frame convention and quantile definition. The loss masks reuse the same starting traces.
+F01,7 92,Verify version identification and independence from B03. Reconcile earlier AI assistance with actual records.
+F01,21 23,Check cited hardware and literature against the hypothetical packet schedule. No deployed device was observed.
+F01,33 38 39 40 41 43,Review cyclic placement and missing slot definitions. The supplied offsets are not independent sessions.
+F01,47 49 65,Validate setup and service costs and verify the suitability of the chosen delay limit before any use.
+QI01,5 64 68,Check handoff completeness and scope. The QI01 example cannot substitute for the broader G20 case.
+QI01,19 21,Read the cited quality-improvement sources and verify their setting and relevance to reporting.
+QI01,25 29 31,Distinguish the stipulated thresholds and analysis grid from measured outcomes. Review timing and independence of audit selection.

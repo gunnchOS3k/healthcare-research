@@ -1,0 +1,11 @@
+case,channel,owner,attachment,contact
+A01,portal,1,1,1
+A02,portal,0,1,1
+A03,portal,1,0,1
+A04,paper,1,1,0
+A05,paper,0,0,1
+A06,portal,1,0,0
+A07,paper,0,1,0
+A08,paper,0,0,0
+A09,portal,1,1,1
+A10,paper,1,1,0

@@ -1,0 +1,9 @@
+test_clean (test_paths.Cases.test_clean) ... ok
+test_combined (test_paths.Cases.test_combined) ... ok
+test_language (test_paths.Cases.test_language) ... ok
+test_recovery (test_paths.Cases.test_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+OK

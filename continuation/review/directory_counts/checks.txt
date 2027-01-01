@@ -1,0 +1,23 @@
+Fri Jan  1 18:31:07 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+sources.md: OK
+australia.csv: OK
+rates.csv: OK
+../reading_d03/ny_detail.csv: OK
+../reading_d03/ny_summary.csv: OK
+../reading_d03/results/lead.csv: OK
+../reading_d03/results/reconciliation.csv: OK
+test_city_contrast_and_scenario_description (test_counts.Counts.test_city_contrast_and_scenario_description) ... ok
+test_coverage_by_independent_set_union_recursion (test_counts.Counts.test_coverage_by_independent_set_union_recursion) ... ok
+test_denominators_and_ties (test_counts.Counts.test_denominators_and_ties) ... ok
+test_extremal_certificates_every_margin (test_counts.Counts.test_extremal_certificates_every_margin) ... ok
+test_free_split_counts_by_disjoint_categories (test_counts.Counts.test_free_split_counts_by_disjoint_categories) ... ok
+test_relaxed_outer_bounds_meet_feasible_certificates (test_counts.Counts.test_relaxed_outer_bounds_meet_feasible_certificates) ... ok
+test_reproducible (test_counts.Counts.test_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.017s
+
+OK

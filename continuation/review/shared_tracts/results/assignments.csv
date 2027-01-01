@@ -1,0 +1,9 @@
+input,project,role,path,member,sha256
+vehicle,PH-01,assignment,labs/PH-01/practice.zip,tracts.csv,6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215
+vehicle,CP-02,assignment,labs/CP-02/practice.zip,tracts.csv,6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215
+digital,PH-02,assignment,labs/PH-02/practice.zip,tracts.csv,4ec9a90526744afb07efa08e495203ae8575613dfebb1c59e8875c07b97a08e2
+digital,CP-01,assignment,labs/CP-01/practice.zip,tracts.csv,4ec9a90526744afb07efa08e495203ae8575613dfebb1c59e8875c07b97a08e2
+vehicle,CP-01,assignment,labs/CP-01/practice.zip,vehicles.csv,6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215
+digital,PH-01,practice,review/travel_access/results/practice.zip,households/device.csv,4ec9a90526744afb07efa08e495203ae8575613dfebb1c59e8875c07b97a08e2
+vehicle,PH-01,practice,review/travel_access/results/practice.zip,households/vehicle.csv,6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215
+cross,PH-01,practice,review/travel_access/results/practice.zip,households/cross.csv,114c09696363ba962ba9f1ca9eca6cf3e89ff78225598d294585ec1f4717ed02

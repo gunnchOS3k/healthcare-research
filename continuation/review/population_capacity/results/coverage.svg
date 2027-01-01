@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 760" width="1150" height="760" role="img">
+<title>How many priority zones receive one of the 36 slots?</title><desc>Illustrative grid. One-way travel limit 45 minutes. No added delay. Numbers show allocated slots / requests.</desc>
+<rect width="1150" height="760" fill="white"/>
+<g font-family="Arial,sans-serif">
+<text x="30.00" y="36.00" text-anchor="start" fill="#163950" font-size="24">How many priority zones receive one of the 36 slots?</text>
+<text x="30.00" y="64.00" text-anchor="start" fill="#163950" font-size="16">Illustrative grid. One-way travel limit 45 minutes. No added delay. Numbers show allocated slots / requests.</text>
+<text x="196.00" y="104.00" text-anchor="middle" fill="#163950" font-size="20">Central</text>
+<text x="196.00" y="145.00" text-anchor="middle" fill="#163950" font-size="16">Shortest first   ·   3 of 6 priority zones</text>
+<rect x="31" y="158" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="71.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">A</text>
+<text x="71.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">0 / 15</text>
+<text x="71.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">50 min</text>
+<rect x="116" y="158" width="81" height="64" rx="5" fill="#ffe7a8"/>
+<text x="156.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">B</text>
+<text x="156.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">0 / 22</text>
+<text x="156.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">43 min</text>
+<rect x="201" y="158" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="241.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">C</text>
+<text x="241.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">10 / 10</text>
+<text x="241.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">30 min</text>
+<rect x="286" y="158" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="326.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">D</text>
+<text x="326.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="326.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="31" y="226" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="71.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">E</text>
+<text x="71.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">24 / 24</text>
+<text x="71.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">36 min</text>
+<rect x="116" y="226" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="156.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">F</text>
+<text x="156.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="156.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="201" y="226" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="241.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">G</text>
+<text x="241.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="241.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">22 min</text>
+<rect x="286" y="226" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="326.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">H</text>
+<text x="326.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">2 / 17</text>
+<text x="326.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">39 min</text>
+<rect x="31" y="294" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="71.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">I</text>
+<text x="71.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">0 / 20</text>
+<text x="71.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">47 min</text>
+<rect x="116" y="294" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="156.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">J</text>
+<text x="156.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="156.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">30 min</text>
+<rect x="201" y="294" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="241.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">K</text>
+<text x="241.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="241.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">27 min</text>
+<rect x="286" y="294" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="326.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">L</text>
+<text x="326.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="326.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">32 min</text>
+<text x="196.00" y="410.00" text-anchor="middle" fill="#163950" font-size="16">Zone minimum   ·   4 of 6 priority zones</text>
+<rect x="31" y="423" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="71.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">A</text>
+<text x="71.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">0 / 15</text>
+<text x="71.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">50 min</text>
+<rect x="116" y="423" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="156.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">B</text>
+<text x="156.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">11 / 22</text>
+<text x="156.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">43 min</text>
+<rect x="201" y="423" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="241.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">C</text>
+<text x="241.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">5 / 10</text>
+<text x="241.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">30 min</text>
+<rect x="286" y="423" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="326.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">D</text>
+<text x="326.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="326.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="31" y="491" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="71.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">E</text>
+<text x="71.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">12 / 24</text>
+<text x="71.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">36 min</text>
+<rect x="116" y="491" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="156.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">F</text>
+<text x="156.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="156.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="201" y="491" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="241.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">G</text>
+<text x="241.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="241.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">22 min</text>
+<rect x="286" y="491" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="326.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">H</text>
+<text x="326.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">8 / 17</text>
+<text x="326.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">39 min</text>
+<rect x="31" y="559" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="71.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">I</text>
+<text x="71.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">0 / 20</text>
+<text x="71.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">47 min</text>
+<rect x="116" y="559" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="156.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">J</text>
+<text x="156.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="156.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">30 min</text>
+<rect x="201" y="559" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="241.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">K</text>
+<text x="241.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="241.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">27 min</text>
+<rect x="286" y="559" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="326.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">L</text>
+<text x="326.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="326.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">32 min</text>
+<text x="568.00" y="104.00" text-anchor="middle" fill="#163950" font-size="20">North</text>
+<text x="568.00" y="145.00" text-anchor="middle" fill="#163950" font-size="16">Shortest first   ·   3 of 6 priority zones</text>
+<rect x="403" y="158" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="443.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">A</text>
+<text x="443.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">4 / 15</text>
+<text x="443.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">25 min</text>
+<rect x="488" y="158" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="528.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">B</text>
+<text x="528.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">22 / 22</text>
+<text x="528.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">12 min</text>
+<rect x="573" y="158" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="613.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">C</text>
+<text x="613.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">10 / 10</text>
+<text x="613.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">15 min</text>
+<rect x="658" y="158" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="698.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">D</text>
+<text x="698.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="698.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="403" y="226" width="81" height="64" rx="5" fill="#ffe7a8"/>
+<text x="443.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">E</text>
+<text x="443.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">0 / 24</text>
+<text x="443.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">40 min</text>
+<rect x="488" y="226" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="528.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">F</text>
+<text x="528.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="528.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="573" y="226" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="613.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">G</text>
+<text x="613.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="613.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">22 min</text>
+<rect x="658" y="226" width="81" height="64" rx="5" fill="#ffe7a8"/>
+<text x="698.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">H</text>
+<text x="698.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">0 / 17</text>
+<text x="698.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">37 min</text>
+<rect x="403" y="294" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="443.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">I</text>
+<text x="443.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">0 / 20</text>
+<text x="443.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">52 min</text>
+<rect x="488" y="294" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="528.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">J</text>
+<text x="528.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="528.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">30 min</text>
+<rect x="573" y="294" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="613.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">K</text>
+<text x="613.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="613.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">27 min</text>
+<rect x="658" y="294" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="698.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">L</text>
+<text x="698.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="698.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">32 min</text>
+<text x="568.00" y="410.00" text-anchor="middle" fill="#163950" font-size="16">Zone minimum   ·   5 of 6 priority zones</text>
+<rect x="403" y="423" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="443.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">A</text>
+<text x="443.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">6 / 15</text>
+<text x="443.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">25 min</text>
+<rect x="488" y="423" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="528.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">B</text>
+<text x="528.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">9 / 22</text>
+<text x="528.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">12 min</text>
+<rect x="573" y="423" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="613.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">C</text>
+<text x="613.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">4 / 10</text>
+<text x="613.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">15 min</text>
+<rect x="658" y="423" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="698.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">D</text>
+<text x="698.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="698.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="403" y="491" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="443.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">E</text>
+<text x="443.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">10 / 24</text>
+<text x="443.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">40 min</text>
+<rect x="488" y="491" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="528.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">F</text>
+<text x="528.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="528.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="573" y="491" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="613.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">G</text>
+<text x="613.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="613.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">22 min</text>
+<rect x="658" y="491" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="698.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">H</text>
+<text x="698.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">7 / 17</text>
+<text x="698.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">37 min</text>
+<rect x="403" y="559" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="443.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">I</text>
+<text x="443.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">0 / 20</text>
+<text x="443.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">52 min</text>
+<rect x="488" y="559" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="528.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">J</text>
+<text x="528.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="528.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">30 min</text>
+<rect x="573" y="559" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="613.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">K</text>
+<text x="613.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="613.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">27 min</text>
+<rect x="658" y="559" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="698.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">L</text>
+<text x="698.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="698.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">32 min</text>
+<text x="940.00" y="104.00" text-anchor="middle" fill="#163950" font-size="20">West</text>
+<text x="940.00" y="145.00" text-anchor="middle" fill="#163950" font-size="16">Shortest first   ·   2 of 6 priority zones</text>
+<rect x="775" y="158" width="81" height="64" rx="5" fill="#ffe7a8"/>
+<text x="815.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">A</text>
+<text x="815.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">0 / 15</text>
+<text x="815.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">38 min</text>
+<rect x="860" y="158" width="81" height="64" rx="5" fill="#ffe7a8"/>
+<text x="900.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">B</text>
+<text x="900.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">0 / 22</text>
+<text x="900.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">35 min</text>
+<rect x="945" y="158" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="985.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">C</text>
+<text x="985.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">0 / 10</text>
+<text x="985.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">52 min</text>
+<rect x="1030" y="158" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="1070.00" y="176.00" text-anchor="middle" fill="#163950" font-size="15">D</text>
+<text x="1070.00" y="195.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="1070.00" y="213.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="775" y="226" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="815.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">E</text>
+<text x="815.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">24 / 24</text>
+<text x="815.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">12 min</text>
+<rect x="860" y="226" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="900.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">F</text>
+<text x="900.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="900.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="945" y="226" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="985.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">G</text>
+<text x="985.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="985.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">22 min</text>
+<rect x="1030" y="226" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="1070.00" y="244.00" text-anchor="middle" fill="#163950" font-size="15">H</text>
+<text x="1070.00" y="263.00" text-anchor="middle" fill="#163950" font-size="14">0 / 17</text>
+<text x="1070.00" y="281.00" text-anchor="middle" fill="#163950" font-size="13">53 min</text>
+<rect x="775" y="294" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="815.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">I</text>
+<text x="815.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">12 / 20</text>
+<text x="815.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">26 min</text>
+<rect x="860" y="294" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="900.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">J</text>
+<text x="900.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="900.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">30 min</text>
+<rect x="945" y="294" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="985.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">K</text>
+<text x="985.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="985.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">27 min</text>
+<rect x="1030" y="294" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="1070.00" y="312.00" text-anchor="middle" fill="#163950" font-size="15">L</text>
+<text x="1070.00" y="331.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="1070.00" y="349.00" text-anchor="middle" fill="#163950" font-size="13">32 min</text>
+<text x="940.00" y="410.00" text-anchor="middle" fill="#163950" font-size="16">Zone minimum   ·   4 of 6 priority zones</text>
+<rect x="775" y="423" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="815.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">A</text>
+<text x="815.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">7 / 15</text>
+<text x="815.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">38 min</text>
+<rect x="860" y="423" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="900.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">B</text>
+<text x="900.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">10 / 22</text>
+<text x="900.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">35 min</text>
+<rect x="945" y="423" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="985.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">C</text>
+<text x="985.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">0 / 10</text>
+<text x="985.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">52 min</text>
+<rect x="1030" y="423" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="1070.00" y="441.00" text-anchor="middle" fill="#163950" font-size="15">D</text>
+<text x="1070.00" y="460.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="1070.00" y="478.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="775" y="491" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="815.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">E</text>
+<text x="815.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">10 / 24</text>
+<text x="815.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">12 min</text>
+<rect x="860" y="491" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="900.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">F</text>
+<text x="900.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="900.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">20 min</text>
+<rect x="945" y="491" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="985.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">G</text>
+<text x="985.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="985.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">22 min</text>
+<rect x="1030" y="491" width="81" height="64" rx="5" fill="#f7cec2"/>
+<text x="1070.00" y="509.00" text-anchor="middle" fill="#163950" font-size="15">H</text>
+<text x="1070.00" y="528.00" text-anchor="middle" fill="#163950" font-size="14">0 / 17</text>
+<text x="1070.00" y="546.00" text-anchor="middle" fill="#163950" font-size="13">53 min</text>
+<rect x="775" y="559" width="81" height="64" rx="5" fill="#b2e4d8"/>
+<text x="815.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">I</text>
+<text x="815.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">9 / 20</text>
+<text x="815.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">26 min</text>
+<rect x="860" y="559" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="900.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">J</text>
+<text x="900.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="900.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">30 min</text>
+<rect x="945" y="559" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="985.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">K</text>
+<text x="985.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="985.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">27 min</text>
+<rect x="1030" y="559" width="81" height="64" rx="5" fill="#e9eef4"/>
+<text x="1070.00" y="577.00" text-anchor="middle" fill="#163950" font-size="15">L</text>
+<text x="1070.00" y="596.00" text-anchor="middle" fill="#163950" font-size="14">Alternate</text>
+<text x="1070.00" y="614.00" text-anchor="middle" fill="#163950" font-size="13">32 min</text>
+<rect x="175" y="665" width="25" height="18" fill="#e9eef4"/>
+<text x="210.00" y="680.00" text-anchor="start" fill="#163950" font-size="15">Alternate</text>
+<rect x="395" y="665" width="25" height="18" fill="#f7cec2"/>
+<text x="430.00" y="680.00" text-anchor="start" fill="#163950" font-size="15">Too far</text>
+<rect x="615" y="665" width="25" height="18" fill="#ffe7a8"/>
+<text x="650.00" y="680.00" text-anchor="start" fill="#163950" font-size="15">No slot</text>
+<rect x="835" y="665" width="25" height="18" fill="#b2e4d8"/>
+<text x="870.00" y="680.00" text-anchor="start" fill="#163950" font-size="15">Allocated</text>
+<text x="575.00" y="720.00" text-anchor="middle" fill="#163950" font-size="15">Green means at least one assignment. Gray shows the separate alternative and its travel time.</text>
+</g></svg>

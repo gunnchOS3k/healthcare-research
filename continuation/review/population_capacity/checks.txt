@@ -1,0 +1,13 @@
+test_blind_package (test_population_capacity.Tests.test_blind_package) ... ok
+test_boundaries (test_population_capacity.Tests.test_boundaries) ... ok
+test_desk_heap_replay (test_population_capacity.Tests.test_desk_heap_replay) ... ok
+test_figures (test_population_capacity.Tests.test_figures) ... ok
+test_inventory_cohorts (test_population_capacity.Tests.test_inventory_cohorts) ... ok
+test_original_and_reconstruction (test_population_capacity.Tests.test_original_and_reconstruction) ... ok
+test_progressive_filling (test_population_capacity.Tests.test_progressive_filling) ... ok
+test_small_route_enumeration (test_population_capacity.Tests.test_small_route_enumeration) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.636s
+
+OK

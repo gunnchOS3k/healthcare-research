@@ -1,0 +1,10 @@
+Sun Dec 27 19:46:53 UTC 2026
+0aa2d66a50f36bb11281ad55d5f0e7b91cac7ef5b53dcd1be19bf197963af4c8  protocol.md
+e366c007b7682076dc050968ce5e269235b9d79fd1d57b5abeadc3e46453a067  itinerary.csv
+89af741c3cf5a6d11034ea1eefb513d3ed4c9d22eaa2219f02094e41eba5c0a7  ../../../projects/HW-01/cohorts.csv
+b2c38a12103f25d4de7e73223ef68e9c4270750f1c83023c1444595a5aceb3a1  ../../../projects/HQ-05/audit.csv
+e40726a041855d646ce0ebde7a73a267c60c8981078f4bab086fd09d0c84f0b9  ../../../projects/HQ-05/weeks.csv
+71719fbadfa708dee55b886ea74bb80f8dc18e453d25d6b820c0f6e59793a6b6  ../../../projects/PH-01/households.csv
+6b4202a6c66ff0ffd29966069d200f4c13803041ec8a1f1dddfc471dff48c215  ../../../projects/CP-02/tracts.csv
+f6cbccc1f9734e19a3e96c91c68b88491350039b884434ea4d0f88a21b4ea9b2  ../../../projects/CP-02/partners.csv
+392ee00d68c2b0910938696654f7ba29c2b525c5795801c6d07d55e7e61b2fb1  ../../../projects/VC-01/months.csv

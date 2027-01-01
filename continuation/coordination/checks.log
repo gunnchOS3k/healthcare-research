@@ -1,0 +1,12 @@
+test_clean (test_coordination.Cases.test_clean) ... ok
+test_response (test_coordination.Cases.test_response) ... ok
+test_versions (test_coordination.Cases.test_versions) ... ok
+test_windows (test_coordination.Cases.test_windows) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK
+SP-03 5 50
+SP-05 18 144
+EX-04 12 72

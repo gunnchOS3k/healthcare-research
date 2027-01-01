@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1100 638" width="1100" height="638">
+<title>Did the forecast match the later record?</title><desc>Seven-day refits. Labels arrive after 31 days. Each point represents one occupied probability bin.</desc>
+<rect width="1100" height="638" fill="white"/>
+<g font-family="Arial,sans-serif">
+<text x="30.00" y="35.00" font-size="23" fill="#173450" text-anchor="start">Did the forecast match the later record?</text>
+<text x="30.00" y="64.00" font-size="16" fill="#173450" text-anchor="start">Seven-day refits. Labels arrive after 31 days. Each point represents one occupied probability bin.</text>
+<text x="144.00" y="105.00" font-size="16" fill="#173450" text-anchor="middle">Mature labels</text>
+<text x="144.00" y="127.00" font-size="14" fill="#077061" text-anchor="middle">Available</text>
+<path d="M65.00 178.00L65.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M65.00 178.00L223.00 178.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="65.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="56.00" y="340.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M144.00 178.00L144.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M65.00 257.00L223.00 257.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="144.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="56.00" y="261.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M223.00 178.00L223.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M65.00 336.00L223.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="223.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="56.00" y="182.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M65.00 336.00L223.00 178.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="80.32" cy="325.18" r="5" stroke="white" stroke-width="1" fill="#077061"><title>73 rows, forecast 0.0969, observed 0.0685</title></circle>
+<circle cx="81.86" cy="321.05" r="5" stroke="white" stroke-width="1" fill="#077061"><title>317 rows, forecast 0.1067, observed 0.0946</title></circle>
+<circle cx="118.77" cy="285.52" r="5" stroke="white" stroke-width="1" fill="#077061"><title>410 rows, forecast 0.3403, observed 0.3195</title></circle>
+<path d="M65.00 399.00L65.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M65.00 399.00L223.00 399.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="65.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="56.00" y="561.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M144.00 399.00L144.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M65.00 478.00L223.00 478.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="144.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="56.00" y="482.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M223.00 399.00L223.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M65.00 557.00L223.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="223.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="56.00" y="403.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M65.00 557.00L223.00 399.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="80.69" cy="526.42" r="5" stroke="white" stroke-width="1" fill="#077061"><title>31 rows, forecast 0.0993, observed 0.1935</title></circle>
+<circle cx="82.80" cy="530.76" r="5" stroke="white" stroke-width="1" fill="#077061"><title>295 rows, forecast 0.1127, observed 0.1661</title></circle>
+<circle cx="117.26" cy="494.05" r="5" stroke="white" stroke-width="1" fill="#077061"><title>374 rows, forecast 0.3307, observed 0.3984</title></circle>
+<text x="352.00" y="105.00" font-size="16" fill="#173450" text-anchor="middle">Drop pending</text>
+<text x="352.00" y="127.00" font-size="14" fill="#077061" text-anchor="middle">Available</text>
+<path d="M273.00 178.00L273.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M273.00 178.00L431.00 178.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="273.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="264.00" y="340.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M352.00 178.00L352.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M273.00 257.00L431.00 257.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="352.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="264.00" y="261.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M431.00 178.00L431.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M273.00 336.00L431.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="431.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="264.00" y="182.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M273.00 336.00L431.00 178.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="290.35" cy="321.82" r="5" stroke="white" stroke-width="1" fill="#077061"><title>390 rows, forecast 0.1098, observed 0.0897</title></circle>
+<circle cx="328.07" cy="285.52" r="5" stroke="white" stroke-width="1" fill="#077061"><title>410 rows, forecast 0.3486, observed 0.3195</title></circle>
+<path d="M273.00 399.00L273.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M273.00 399.00L431.00 399.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="273.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="264.00" y="561.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M352.00 399.00L352.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M273.00 478.00L431.00 478.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="352.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="264.00" y="482.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M431.00 399.00L431.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M273.00 557.00L431.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="431.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="264.00" y="403.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M273.00 557.00L431.00 399.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="287.72" cy="526.05" r="5" stroke="white" stroke-width="1" fill="#077061"><title>97 rows, forecast 0.0932, observed 0.1959</title></circle>
+<circle cx="292.33" cy="532.16" r="5" stroke="white" stroke-width="1" fill="#077061"><title>229 rows, forecast 0.1224, observed 0.1572</title></circle>
+<circle cx="325.28" cy="494.05" r="5" stroke="white" stroke-width="1" fill="#077061"><title>374 rows, forecast 0.3309, observed 0.3984</title></circle>
+<text x="560.00" y="105.00" font-size="16" fill="#173450" text-anchor="middle">Pending as zero</text>
+<text x="560.00" y="127.00" font-size="14" fill="#ba461b" text-anchor="middle">Invalid control</text>
+<path d="M481.00 178.00L481.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M481.00 178.00L639.00 178.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="481.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="472.00" y="340.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M560.00 178.00L560.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M481.00 257.00L639.00 257.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="560.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="472.00" y="261.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M639.00 178.00L639.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M481.00 336.00L639.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="639.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="472.00" y="182.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M481.00 336.00L639.00 178.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="492.78" cy="321.82" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>390 rows, forecast 0.0745, observed 0.0897</title></circle>
+<circle cx="517.22" cy="285.52" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>410 rows, forecast 0.2292, observed 0.3195</title></circle>
+<path d="M481.00 399.00L481.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M481.00 399.00L639.00 399.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="481.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="472.00" y="561.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M560.00 399.00L560.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M481.00 478.00L639.00 478.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="560.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="472.00" y="482.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M639.00 399.00L639.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M481.00 557.00L639.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="639.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="472.00" y="403.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M481.00 557.00L639.00 399.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="492.98" cy="530.34" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>326 rows, forecast 0.0758, observed 0.1687</title></circle>
+<circle cx="515.94" cy="494.05" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>374 rows, forecast 0.2211, observed 0.3984</title></circle>
+<text x="768.00" y="105.00" font-size="16" fill="#173450" text-anchor="middle">Read labels early</text>
+<text x="768.00" y="127.00" font-size="14" fill="#ba461b" text-anchor="middle">Invalid control</text>
+<path d="M689.00 178.00L689.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M689.00 178.00L847.00 178.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="689.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="680.00" y="340.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M768.00 178.00L768.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M689.00 257.00L847.00 257.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="768.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="680.00" y="261.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M847.00 178.00L847.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M689.00 336.00L847.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="847.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="680.00" y="182.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M689.00 336.00L847.00 178.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="704.29" cy="311.05" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>19 rows, forecast 0.0968, observed 0.1579</title></circle>
+<circle cx="705.94" cy="322.37" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>371 rows, forecast 0.1072, observed 0.0863</title></circle>
+<circle cx="743.11" cy="285.52" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>410 rows, forecast 0.3425, observed 0.3195</title></circle>
+<path d="M689.00 399.00L689.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M689.00 399.00L847.00 399.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="689.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="680.00" y="561.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M768.00 399.00L768.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M689.00 478.00L847.00 478.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="768.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="680.00" y="482.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M847.00 399.00L847.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M689.00 557.00L847.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="847.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="680.00" y="403.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M689.00 557.00L847.00 399.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="704.29" cy="501.24" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>17 rows, forecast 0.0968, observed 0.3529</title></circle>
+<circle cx="708.41" cy="531.94" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>309 rows, forecast 0.1229, observed 0.1586</title></circle>
+<circle cx="742.93" cy="494.05" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>374 rows, forecast 0.3413, observed 0.3984</title></circle>
+<text x="976.00" y="105.00" font-size="16" fill="#173450" text-anchor="middle">Use future flag</text>
+<text x="976.00" y="127.00" font-size="14" fill="#ba461b" text-anchor="middle">Invalid control</text>
+<path d="M897.00 178.00L897.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M897.00 178.00L1055.00 178.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="897.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="888.00" y="340.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M976.00 178.00L976.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M897.00 257.00L1055.00 257.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="976.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="888.00" y="261.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M1055.00 178.00L1055.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M897.00 336.00L1055.00 336.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="1055.00" y="354.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="888.00" y="182.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M897.00 336.00L1055.00 178.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="901.56" cy="332.43" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>575 rows, forecast 0.0288, observed 0.0226</title></circle>
+<circle cx="982.86" cy="265.78" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>72 rows, forecast 0.5434, observed 0.4444</title></circle>
+<circle cx="1025.09" cy="211.05" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>153 rows, forecast 0.8107, observed 0.7908</title></circle>
+<path d="M897.00 399.00L897.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M897.00 399.00L1055.00 399.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="897.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0</text>
+<text x="888.00" y="561.00" font-size="12" fill="#173450" text-anchor="end">0</text>
+<path d="M976.00 399.00L976.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M897.00 478.00L1055.00 478.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="976.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">0.5</text>
+<text x="888.00" y="482.00" font-size="12" fill="#173450" text-anchor="end">0.5</text>
+<path d="M1055.00 399.00L1055.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<path d="M897.00 557.00L1055.00 557.00" stroke="#d4dfe7" stroke-width="1"/>
+<text x="1055.00" y="575.00" font-size="12" fill="#173450" text-anchor="middle">1</text>
+<text x="888.00" y="403.00" font-size="12" fill="#173450" text-anchor="end">1</text>
+<path d="M897.00 557.00L1055.00 399.00" stroke="#61798e" stroke-width="1.5"/>
+<circle cx="901.87" cy="549.68" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>475 rows, forecast 0.0308, observed 0.0463</title></circle>
+<circle cx="971.72" cy="464.06" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>34 rows, forecast 0.4729, observed 0.5882</title></circle>
+<circle cx="980.63" cy="439.51" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>39 rows, forecast 0.5293, observed 0.7436</title></circle>
+<circle cx="1020.85" cy="408.12" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>52 rows, forecast 0.7839, observed 0.9423</title></circle>
+<circle cx="1025.28" cy="424.28" r="5" stroke="white" stroke-width="1" fill="#ba461b"><title>100 rows, forecast 0.8119, observed 0.8400</title></circle>
+<text x="32.00" y="158.00" font-size="15" fill="#173450" text-anchor="start">Days 151–230 • 800 departures</text>
+<text x="32.00" y="379.00" font-size="15" fill="#173450" text-anchor="start">Days 231–300 • 700 departures</text>
+<text x="550.00" y="613.00" font-size="16" fill="#173450" text-anchor="middle">Horizontal axis shows forecast share. Vertical axis shows observed share. The diagonal denotes equality.</text>
+</g></svg>

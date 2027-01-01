@@ -1,0 +1,13 @@
+test_control_rebuild (test_backup.Artifacts.test_control_rebuild) ... ok
+test_packet_plot_and_links (test_backup.Artifacts.test_packet_plot_and_links) ... ok
+test_all_ledger_totals_and_costs (test_backup.Messages.test_all_ledger_totals_and_costs) ... ok
+test_restoration_boundary (test_backup.Messages.test_restoration_boundary) ... ok
+test_duplicate_order_independent (test_backup.Schedule.test_duplicate_order_independent) ... ok
+test_independent_timeline (test_backup.Schedule.test_independent_timeline) ... ok
+test_byte_clock_and_decompositions (test_backup.Sync.test_byte_clock_and_decompositions) ... ok
+test_deadline_and_detail (test_backup.Sync.test_deadline_and_detail) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.152s
+
+OK

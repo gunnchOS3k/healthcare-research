@@ -1,0 +1,33 @@
+Fri Jan  1 17:16:03 UTC 2027
+Python 3.14.7
+design.md: OK
+routes.md: OK
+external.csv: OK
+../../oversight/design.md: OK
+../../oversight/AI-05/inputs/briefs.csv: OK
+../../oversight/AI-05/inputs/register.csv: OK
+../../oversight/AI-05/inputs/cards.csv: OK
+../../oversight/AI-04/inputs/briefs.csv: OK
+../../oversight/AI-04/inputs/register.csv: OK
+../../oversight/results/AI-05.csv: OK
+../../oversight/results/AI-05-trace.csv: OK
+../../labs/AI-05/comparison.csv: OK
+../oversight_limits/playbook.md: OK
+../oversight_limits/design.md: OK
+../oversight_limits/results/scored_tasks.csv: OK
+../oversight_limits/results/factual_log.csv: OK
+../oversight_limits/results/routing.csv: OK
+../oversight_limits/results/source_cost.csv: OK
+../oversight_limits/results/tabletop.csv: OK
+test_agreement_recreated_by_permuting_one_side (test_audit.Verify.test_agreement_recreated_by_permuting_one_side) ... ok
+test_all_tied_subsets (test_audit.Verify.test_all_tied_subsets) ... ok
+test_consequence_of_reserving_one_appeal (test_audit.Verify.test_consequence_of_reserving_one_appeal) ... ok
+test_every_arbitration (test_audit.Verify.test_every_arbitration) ... ok
+test_invalid_source_fails_closed (test_audit.Verify.test_invalid_source_fails_closed) ... ok
+test_rebuild (test_audit.Verify.test_rebuild) ... ok
+test_unaltered_targets_and_controls (test_audit.Verify.test_unaltered_targets_and_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.096s
+
+OK

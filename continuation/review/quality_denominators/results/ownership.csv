@@ -1,0 +1,721 @@
+A_return,cover,desk_open,confirm_min,lose_first,ticket,opened,unit,budget,due,owner,start,accepted,state,first_owner
+0,0,210,0,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,210,0,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,210,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,210,0,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,210,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,210,0,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,210,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,210,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,210,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,210,0,0,R10,230,A,10,240,next,230,240,on time,unassigned
+0,0,210,0,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,210,0,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,210,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,210,0,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,210,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,210,0,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,210,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,210,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,210,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,210,0,1,R10,230,A,10,240,next,240,250,late,unassigned
+0,0,210,5,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,210,5,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,210,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,210,5,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,210,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,210,5,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,210,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,210,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,210,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,210,5,0,R10,230,A,10,240,next,230,245,late,unassigned
+0,0,210,5,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,210,5,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,210,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,210,5,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,210,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,210,5,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,210,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,210,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,210,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,210,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+0,0,230,0,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,230,0,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,230,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,230,0,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,230,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,230,0,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,230,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,230,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,230,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,230,0,0,R10,230,A,10,240,next,230,240,on time,unassigned
+0,0,230,0,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,230,0,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,230,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,230,0,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,230,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,230,0,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,230,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,230,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,230,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,230,0,1,R10,230,A,10,240,next,240,250,late,unassigned
+0,0,230,5,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,230,5,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,230,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,230,5,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,230,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,230,5,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,230,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,230,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,230,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,230,5,0,R10,230,A,10,240,next,230,245,late,unassigned
+0,0,230,5,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,230,5,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,230,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,230,5,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,230,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,230,5,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,230,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,230,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,230,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,230,5,1,R10,230,A,10,240,next,245,260,late,unassigned
+0,0,240,0,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,240,0,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,240,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,240,0,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,240,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,240,0,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,240,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,240,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,240,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,240,0,0,R10,230,A,10,240,next,240,250,late,unassigned
+0,0,240,0,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,240,0,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,240,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,240,0,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,240,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,240,0,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,240,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,240,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,240,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,240,0,1,R10,230,A,10,240,next,250,260,late,unassigned
+0,0,240,5,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,240,5,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,240,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,240,5,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,240,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,240,5,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,240,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,240,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,240,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,240,5,0,R10,230,A,10,240,next,240,255,late,unassigned
+0,0,240,5,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,0,240,5,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,0,240,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,0,240,5,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,0,240,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,0,240,5,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,0,240,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,0,240,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,0,240,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,0,240,5,1,R10,230,A,10,240,next,255,270,late,unassigned
+0,1,210,0,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,210,0,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,210,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,210,0,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,210,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,210,0,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,210,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,210,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,210,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,210,0,0,R10,230,A,10,240,next,230,240,on time,unassigned
+0,1,210,0,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,210,0,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,210,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,210,0,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,210,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,210,0,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,210,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,210,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,210,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,210,0,1,R10,230,A,10,240,next,240,250,late,unassigned
+0,1,210,5,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,210,5,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,210,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,210,5,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,210,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,210,5,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,210,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,210,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,210,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,210,5,0,R10,230,A,10,240,next,230,245,late,unassigned
+0,1,210,5,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,210,5,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,210,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,210,5,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,210,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,210,5,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,210,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,210,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,210,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,210,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+0,1,230,0,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,230,0,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,230,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,230,0,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,230,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,230,0,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,230,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,230,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,230,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,230,0,0,R10,230,A,10,240,next,230,240,on time,unassigned
+0,1,230,0,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,230,0,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,230,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,230,0,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,230,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,230,0,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,230,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,230,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,230,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,230,0,1,R10,230,A,10,240,next,240,250,late,unassigned
+0,1,230,5,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,230,5,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,230,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,230,5,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,230,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,230,5,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,230,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,230,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,230,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,230,5,0,R10,230,A,10,240,next,230,245,late,unassigned
+0,1,230,5,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,230,5,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,230,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,230,5,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,230,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,230,5,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,230,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,230,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,230,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,230,5,1,R10,230,A,10,240,next,245,260,late,unassigned
+0,1,240,0,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,240,0,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,240,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,240,0,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,240,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,240,0,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,240,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,240,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,240,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,240,0,0,R10,230,A,10,240,next,240,250,late,unassigned
+0,1,240,0,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,240,0,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,240,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,240,0,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,240,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,240,0,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,240,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,240,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,240,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,240,0,1,R10,230,A,10,240,next,250,260,late,unassigned
+0,1,240,5,0,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,240,5,0,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,240,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,240,5,0,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,240,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,240,5,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,240,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,240,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,240,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,240,5,0,R10,230,A,10,240,next,240,255,late,unassigned
+0,1,240,5,1,R01,0,A,60,60,leadA,0,15,on time,leadA
+0,1,240,5,1,R02,10,A,80,90,leadA,15,30,on time,leadA
+0,1,240,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+0,1,240,5,1,R04,35,A,60,95,leadA,35,50,on time,leadA
+0,1,240,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+0,1,240,5,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+0,1,240,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+0,1,240,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+0,1,240,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+0,1,240,5,1,R10,230,A,10,240,next,255,270,late,unassigned
+90,0,210,0,0,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,210,0,0,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,210,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,210,0,0,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,210,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,210,0,0,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,210,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,210,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,210,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,210,0,0,R10,230,A,10,240,next,230,240,on time,unassigned
+90,0,210,0,1,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,210,0,1,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,210,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,210,0,1,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,210,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,210,0,1,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,210,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,210,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,210,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,210,0,1,R10,230,A,10,240,next,240,250,late,unassigned
+90,0,210,5,0,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,210,5,0,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,210,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,210,5,0,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,210,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,210,5,0,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,210,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,210,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,210,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,210,5,0,R10,230,A,10,240,next,230,245,late,unassigned
+90,0,210,5,1,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,210,5,1,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,210,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,210,5,1,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,210,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,210,5,1,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,210,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,210,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,210,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,210,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+90,0,230,0,0,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,230,0,0,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,230,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,230,0,0,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,230,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,230,0,0,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,230,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,230,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,230,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,230,0,0,R10,230,A,10,240,next,230,240,on time,unassigned
+90,0,230,0,1,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,230,0,1,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,230,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,230,0,1,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,230,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,230,0,1,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,230,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,230,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,230,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,230,0,1,R10,230,A,10,240,next,240,250,late,unassigned
+90,0,230,5,0,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,230,5,0,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,230,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,230,5,0,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,230,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,230,5,0,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,230,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,230,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,230,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,230,5,0,R10,230,A,10,240,next,230,245,late,unassigned
+90,0,230,5,1,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,230,5,1,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,230,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,230,5,1,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,230,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,230,5,1,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,230,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,230,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,230,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,230,5,1,R10,230,A,10,240,next,245,260,late,unassigned
+90,0,240,0,0,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,240,0,0,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,240,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,240,0,0,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,240,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,240,0,0,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,240,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,240,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,240,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,240,0,0,R10,230,A,10,240,next,240,250,late,unassigned
+90,0,240,0,1,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,240,0,1,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,240,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,240,0,1,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,240,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,240,0,1,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,240,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,240,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,240,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,240,0,1,R10,230,A,10,240,next,250,260,late,unassigned
+90,0,240,5,0,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,240,5,0,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,240,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,240,5,0,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,240,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,240,5,0,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,240,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,240,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,240,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,240,5,0,R10,230,A,10,240,next,240,255,late,unassigned
+90,0,240,5,1,R01,0,A,60,60,leadA,90,105,late,leadA
+90,0,240,5,1,R02,10,A,80,90,leadA,105,120,late,leadA
+90,0,240,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,0,240,5,1,R04,35,A,60,95,leadA,120,135,late,leadA
+90,0,240,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,0,240,5,1,R06,100,A,45,145,leadA,135,150,late,leadA
+90,0,240,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,0,240,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,0,240,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,0,240,5,1,R10,230,A,10,240,next,255,270,late,unassigned
+90,1,210,0,0,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,210,0,0,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,210,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,210,0,0,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,210,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,210,0,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,210,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,210,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,210,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,210,0,0,R10,230,A,10,240,next,230,240,on time,unassigned
+90,1,210,0,1,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,210,0,1,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,210,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,210,0,1,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,210,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,210,0,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,210,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,210,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,210,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,210,0,1,R10,230,A,10,240,next,240,250,late,unassigned
+90,1,210,5,0,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,210,5,0,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,210,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,210,5,0,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,210,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,210,5,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,210,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,210,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,210,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,210,5,0,R10,230,A,10,240,next,230,245,late,unassigned
+90,1,210,5,1,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,210,5,1,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,210,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,210,5,1,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,210,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,210,5,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,210,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,210,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,210,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,210,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+90,1,230,0,0,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,230,0,0,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,230,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,230,0,0,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,230,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,230,0,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,230,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,230,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,230,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,230,0,0,R10,230,A,10,240,next,230,240,on time,unassigned
+90,1,230,0,1,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,230,0,1,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,230,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,230,0,1,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,230,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,230,0,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,230,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,230,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,230,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,230,0,1,R10,230,A,10,240,next,240,250,late,unassigned
+90,1,230,5,0,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,230,5,0,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,230,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,230,5,0,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,230,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,230,5,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,230,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,230,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,230,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,230,5,0,R10,230,A,10,240,next,230,245,late,unassigned
+90,1,230,5,1,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,230,5,1,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,230,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,230,5,1,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,230,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,230,5,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,230,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,230,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,230,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,230,5,1,R10,230,A,10,240,next,245,260,late,unassigned
+90,1,240,0,0,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,240,0,0,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,240,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,240,0,0,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,240,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,240,0,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,240,0,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,240,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,240,0,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,240,0,0,R10,230,A,10,240,next,240,250,late,unassigned
+90,1,240,0,1,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,240,0,1,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,240,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,240,0,1,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,240,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,240,0,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,240,0,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,240,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,240,0,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,240,0,1,R10,230,A,10,240,next,250,260,late,unassigned
+90,1,240,5,0,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,240,5,0,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,240,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,240,5,0,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,240,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,240,5,0,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,240,5,0,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,240,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,240,5,0,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,240,5,0,R10,230,A,10,240,next,240,255,late,unassigned
+90,1,240,5,1,R01,0,A,60,60,cover,0,20,on time,cover
+90,1,240,5,1,R02,10,A,80,90,cover,20,40,on time,cover
+90,1,240,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+90,1,240,5,1,R04,35,A,60,95,cover,40,60,on time,cover
+90,1,240,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+90,1,240,5,1,R06,100,A,45,145,leadA,100,115,on time,leadA
+90,1,240,5,1,R07,150,A,30,180,leadA,150,165,on time,leadA
+90,1,240,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+90,1,240,5,1,R09,215,A,20,235,leadA,215,230,on time,leadA
+90,1,240,5,1,R10,230,A,10,240,next,255,270,late,unassigned
+240,0,210,0,0,R01,0,A,60,60,next,210,220,late,unassigned
+240,0,210,0,0,R02,10,A,80,90,next,220,230,late,unassigned
+240,0,210,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,210,0,0,R04,35,A,60,95,next,230,240,late,unassigned
+240,0,210,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,210,0,0,R06,100,A,45,145,next,240,250,late,unassigned
+240,0,210,0,0,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,210,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,210,0,0,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,210,0,0,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,210,0,1,R01,0,A,60,60,next,220,230,late,unassigned
+240,0,210,0,1,R02,10,A,80,90,next,230,240,late,unassigned
+240,0,210,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,210,0,1,R04,35,A,60,95,next,240,250,late,unassigned
+240,0,210,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,210,0,1,R06,100,A,45,145,unassigned,,,unassigned,unassigned
+240,0,210,0,1,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,210,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,210,0,1,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,210,0,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,210,5,0,R01,0,A,60,60,next,210,225,late,unassigned
+240,0,210,5,0,R02,10,A,80,90,next,225,240,late,unassigned
+240,0,210,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,210,5,0,R04,35,A,60,95,unassigned,,,unassigned,unassigned
+240,0,210,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,210,5,0,R06,100,A,45,145,unassigned,,,unassigned,unassigned
+240,0,210,5,0,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,210,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,210,5,0,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,210,5,0,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,210,5,1,R01,0,A,60,60,next,225,240,late,unassigned
+240,0,210,5,1,R02,10,A,80,90,unassigned,,,unassigned,unassigned
+240,0,210,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,210,5,1,R04,35,A,60,95,unassigned,,,unassigned,unassigned
+240,0,210,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,210,5,1,R06,100,A,45,145,unassigned,,,unassigned,unassigned
+240,0,210,5,1,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,210,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,210,5,1,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,210,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,230,0,0,R01,0,A,60,60,next,230,240,late,unassigned
+240,0,230,0,0,R02,10,A,80,90,next,240,250,late,unassigned
+240,0,230,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,230,0,0,R04,35,A,60,95,next,250,260,late,unassigned
+240,0,230,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,230,0,0,R06,100,A,45,145,next,260,270,late,unassigned
+240,0,230,0,0,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,230,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,230,0,0,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,230,0,0,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,230,0,1,R01,0,A,60,60,next,240,250,late,unassigned
+240,0,230,0,1,R02,10,A,80,90,next,250,260,late,unassigned
+240,0,230,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,230,0,1,R04,35,A,60,95,next,260,270,late,unassigned
+240,0,230,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,230,0,1,R06,100,A,45,145,unassigned,,,unassigned,unassigned
+240,0,230,0,1,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,230,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,230,0,1,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,230,0,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,230,5,0,R01,0,A,60,60,next,230,245,late,unassigned
+240,0,230,5,0,R02,10,A,80,90,next,245,260,late,unassigned
+240,0,230,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,230,5,0,R04,35,A,60,95,unassigned,,,unassigned,unassigned
+240,0,230,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,230,5,0,R06,100,A,45,145,unassigned,,,unassigned,unassigned
+240,0,230,5,0,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,230,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,230,5,0,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,230,5,0,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,230,5,1,R01,0,A,60,60,next,245,260,late,unassigned
+240,0,230,5,1,R02,10,A,80,90,unassigned,,,unassigned,unassigned
+240,0,230,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,230,5,1,R04,35,A,60,95,unassigned,,,unassigned,unassigned
+240,0,230,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,230,5,1,R06,100,A,45,145,unassigned,,,unassigned,unassigned
+240,0,230,5,1,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,230,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,230,5,1,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,230,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,240,0,0,R01,0,A,60,60,next,240,250,late,unassigned
+240,0,240,0,0,R02,10,A,80,90,next,250,260,late,unassigned
+240,0,240,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,240,0,0,R04,35,A,60,95,next,260,270,late,unassigned
+240,0,240,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,240,0,0,R06,100,A,45,145,next,270,280,late,unassigned
+240,0,240,0,0,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,240,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,240,0,0,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,240,0,0,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,240,0,1,R01,0,A,60,60,next,250,260,late,unassigned
+240,0,240,0,1,R02,10,A,80,90,next,260,270,late,unassigned
+240,0,240,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,240,0,1,R04,35,A,60,95,next,270,280,late,unassigned
+240,0,240,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,240,0,1,R06,100,A,45,145,unassigned,,,unassigned,unassigned
+240,0,240,0,1,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,240,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,240,0,1,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,240,0,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,240,5,0,R01,0,A,60,60,next,240,255,late,unassigned
+240,0,240,5,0,R02,10,A,80,90,next,255,270,late,unassigned
+240,0,240,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,240,5,0,R04,35,A,60,95,unassigned,,,unassigned,unassigned
+240,0,240,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,240,5,0,R06,100,A,45,145,unassigned,,,unassigned,unassigned
+240,0,240,5,0,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,240,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,240,5,0,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,240,5,0,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,0,240,5,1,R01,0,A,60,60,next,255,270,late,unassigned
+240,0,240,5,1,R02,10,A,80,90,unassigned,,,unassigned,unassigned
+240,0,240,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,0,240,5,1,R04,35,A,60,95,unassigned,,,unassigned,unassigned
+240,0,240,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,0,240,5,1,R06,100,A,45,145,unassigned,,,unassigned,unassigned
+240,0,240,5,1,R07,150,A,30,180,unassigned,,,unassigned,unassigned
+240,0,240,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,0,240,5,1,R09,215,A,20,235,unassigned,,,unassigned,unassigned
+240,0,240,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,1,210,0,0,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,210,0,0,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,210,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,210,0,0,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,210,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,210,0,0,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,210,0,0,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,210,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,210,0,0,R09,215,A,20,235,next,215,225,on time,unassigned
+240,1,210,0,0,R10,230,A,10,240,next,230,240,on time,unassigned
+240,1,210,0,1,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,210,0,1,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,210,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,210,0,1,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,210,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,210,0,1,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,210,0,1,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,210,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,210,0,1,R09,215,A,20,235,next,225,235,on time,unassigned
+240,1,210,0,1,R10,230,A,10,240,next,235,245,late,unassigned
+240,1,210,5,0,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,210,5,0,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,210,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,210,5,0,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,210,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,210,5,0,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,210,5,0,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,210,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,210,5,0,R09,215,A,20,235,next,215,230,on time,unassigned
+240,1,210,5,0,R10,230,A,10,240,next,230,245,late,unassigned
+240,1,210,5,1,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,210,5,1,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,210,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,210,5,1,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,210,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,210,5,1,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,210,5,1,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,210,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,210,5,1,R09,215,A,20,235,next,230,245,late,unassigned
+240,1,210,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,1,230,0,0,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,230,0,0,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,230,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,230,0,0,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,230,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,230,0,0,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,230,0,0,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,230,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,230,0,0,R09,215,A,20,235,next,230,240,late,unassigned
+240,1,230,0,0,R10,230,A,10,240,next,240,250,late,unassigned
+240,1,230,0,1,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,230,0,1,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,230,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,230,0,1,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,230,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,230,0,1,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,230,0,1,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,230,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,230,0,1,R09,215,A,20,235,next,240,250,late,unassigned
+240,1,230,0,1,R10,230,A,10,240,next,250,260,late,unassigned
+240,1,230,5,0,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,230,5,0,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,230,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,230,5,0,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,230,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,230,5,0,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,230,5,0,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,230,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,230,5,0,R09,215,A,20,235,next,230,245,late,unassigned
+240,1,230,5,0,R10,230,A,10,240,next,245,260,late,unassigned
+240,1,230,5,1,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,230,5,1,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,230,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,230,5,1,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,230,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,230,5,1,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,230,5,1,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,230,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,230,5,1,R09,215,A,20,235,next,245,260,late,unassigned
+240,1,230,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned
+240,1,240,0,0,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,240,0,0,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,240,0,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,240,0,0,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,240,0,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,240,0,0,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,240,0,0,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,240,0,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,240,0,0,R09,215,A,20,235,next,240,250,late,unassigned
+240,1,240,0,0,R10,230,A,10,240,next,250,260,late,unassigned
+240,1,240,0,1,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,240,0,1,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,240,0,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,240,0,1,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,240,0,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,240,0,1,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,240,0,1,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,240,0,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,240,0,1,R09,215,A,20,235,next,250,260,late,unassigned
+240,1,240,0,1,R10,230,A,10,240,next,260,270,late,unassigned
+240,1,240,5,0,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,240,5,0,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,240,5,0,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,240,5,0,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,240,5,0,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,240,5,0,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,240,5,0,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,240,5,0,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,240,5,0,R09,215,A,20,235,next,240,255,late,unassigned
+240,1,240,5,0,R10,230,A,10,240,next,255,270,late,unassigned
+240,1,240,5,1,R01,0,A,60,60,cover,0,20,on time,cover
+240,1,240,5,1,R02,10,A,80,90,cover,20,40,on time,cover
+240,1,240,5,1,R03,15,B,40,55,leadB,15,35,on time,leadB
+240,1,240,5,1,R04,35,A,60,95,cover,40,60,on time,cover
+240,1,240,5,1,R05,75,B,45,120,leadB,75,95,on time,leadB
+240,1,240,5,1,R06,100,A,45,145,cover,100,120,on time,cover
+240,1,240,5,1,R07,150,A,30,180,cover,150,170,on time,cover
+240,1,240,5,1,R08,170,B,60,230,leadB,170,190,on time,leadB
+240,1,240,5,1,R09,215,A,20,235,next,255,270,late,unassigned
+240,1,240,5,1,R10,230,A,10,240,unassigned,,,unassigned,unassigned

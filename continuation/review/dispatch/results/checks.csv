@@ -1,0 +1,5 @@
+edition,rule,decision_line,event_lines,work_lines,Q08_line,cases,first_misses,first_closures,closed_now,busy,unresolved_min,Q08_open_min,mature,mature_returns,return_min,return_max
+E480,ready,2,2-13,2-11,9,12,3,7,6,415,3715,280,3,3,3,7
+E480,opened,5,38-49,44-53,45,12,3,7,6,415,3550,345,3,2,3,6
+E960,ready,3,14-25,12-27,21,12,3,11,11,775,5225,365,10,4,4,5
+E960,opened,6,50-61,54-69,57,12,3,11,11,775,4955,370,10,4,4,5

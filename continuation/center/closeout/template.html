@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Finishing the work | Academic center practice</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#142e37;font:16px/1.46 system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:24px 30px 40px}
+header,nav,.pair{display:flex;align-items:center;gap:13px;justify-content:space-between;flex-wrap:wrap}header{border-top:5px solid #0f635c;padding-top:15px}
+header b,.kicker,.label{font-size:12px;font-weight:720;letter-spacing:1.2px;text-transform:uppercase}
+a{color:#085951;text-underline-offset:3px}h1,h2,p{margin:0}h1{font:normal clamp(32px,4.2vw,57px)/1.12 Georgia,serif;margin:18px 0 9px;letter-spacing:-.025em}h2{font:normal 26px/1.2 Georgia,serif}
+.lead{max-width:76ch;color:#365559}form{margin:22px 0 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 16px}
+button,select{font:inherit;color:inherit;background:white;border:1px solid #93a6a5;border-radius:5px;padding:9px;cursor:pointer}
+select{width:100%;font-size:16px;display:block;margin-top:4px}label{font-weight:580;font-size:14px}button{padding:5px 11px;font-size:14px}
+:focus-visible{outline:3px solid #bb5412;outline-offset:3px}
+#status{background:#143842;color:#fff;padding:20px;border-radius:9px}
+#status h2{color:#f8dfac;font-size:28px}#status p{margin-top:8px;font-size:15px}
+#cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:18px 0}
+article{background:white;border-radius:8px;border:1px solid #ccd1cd;padding:18px;font-variant-numeric:tabular-nums}
+article.best{box-shadow:inset 0 4px #0c705e}article .label{color:#836040}article.best .label{color:#075b50}
+.num{font:normal 37px/1.35 Georgia,serif}.bill{display:flex;height:9px;background:#e3e4df;border-radius:3px;overflow:hidden;margin:.2em 0 .75em}
+.past,.new{display:inline-block;height:100%;background:#647e86}.new{background:#b25324}.best .new{background:#107260}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:5px;border-bottom:1px solid #edf0ee;padding:6px 0;font-size:14px}dd{margin:0;font-weight:700;text-align:right}
+.note{color:#415b61;font-size:14px}.prompt{margin-top:20px;border-left:4px solid #bb5827;padding-left:16px}.prompt p{margin-top:6px}
+nav{margin-top:24px;border-top:1px solid #c6ccc7;justify-content:flex-start;gap:9px 22px;font-size:14px;padding-top:14px}
+@media(max-width:850px){main{padding:18px}form{grid-template-columns:repeat(2,minmax(0,1fr))}#cases{grid-template-columns:1fr}header b{font-size:11px}.num{font-size:34px}}
+@media(max-width:385px){form{grid-template-columns:1fr}}
+@media print{main{padding:0}header a,nav,button{display:none}form{grid-template-columns:repeat(4,1fr)}#cases{grid-template-columns:repeat(3,1fr)}article{padding:8px}#status,#status h2{color:#142e37}#status{padding:0}.num{font-size:25px}body{font-size:13px}}
+</style></head><body>
+<main><header><b>Academic center &nbsp; / &nbsp; Private simulation</b><a href="../../labs/index.html#Finish">Open study room</a></header>
+<h1>What will it cost to finish?</h1>
+<p class="lead">Two days of placement, room turnover, teaching and research are already on the books. Choose the remaining office hours and pay each scheduled shift in full. Every visit needs a posted record and one audit.</p>
+<form id="choices"></form>
+<section id="status" role="status" aria-live="polite"></section>
+<div class="pair" style="margin-top:22px"><h2>After hour 48</h2><button id="reset" type="button">Restore example</button></div>
+<section id="cases" aria-label="Shift comparisons"></section>
+<p class="note">Bars share a dollar scale. Blue-gray shows spending through hour 48. The colored portion adds the cost of completing the work. Required advance is the largest cash deficit before financing, starting with $1,800. Final cash counts all payments.</p>
+<div class="prompt"><h2>Defend a choice</h2><p>Before switching the payment lag, predict which amounts can change. If no option meets the deadline, name the unresolved commitment and an assumption to check before promising an earlier finish.</p></div>
+<nav><a href="learn.md">Practice</a><a href="README.md">Study note</a><a href="results/options.csv" download>Full comparison ↓</a><a href="results/daily.csv" download>Daily costs ↓</a><a href="results/events.csv" download>Activity log ↓</a></nav>
+</main>
+<script>
+const keys=/*KEYS*/,rows=/*DATA*/.map(r=>Object.fromEntries(keys.map((k,i)=>[k,String(r[i])]))),get=id=>document.getElementById(id);
+const names=['Early requests','Relief starts','Desk duty (min)','Outage (min)','Day 1 offset (min)','Day 2 offset (min)','Audit deadline','Payment timing'],controls=keys.slice(0,6).concat(['deadline','lag']);
+const dollars=x=>Number(x).toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0})
+function node(tag,parent,value='',cls=''){const t=document.createElement(tag);t.textContent=value;t.className=cls;parent.append(t);return t}
+const options=[['9','16'],['16','19'],['30','60'],['0','120'],[],[],['72','96','all'],['0','30']]
+function fill(i,list){
+ const el=get(controls[i]),before=el.value;el.replaceChildren()
+ for(let s of list){let label=i===1?s+':00':i===6?(s==='all'?'No deadline':s+' hours'):i===7?(s==='0'?'Same day':'30 days'):s
+ node('option',el,label).value=s}
+ if(list.includes(before))el.value=before
+}
+function sync(){
+ const duty=get('duty_min').value
+ for(let i of [4,5])fill(i,Array.from({length:duty==='60'?5:7},(_,j)=>String(15*j)))
+}
+controls.forEach((k,i)=>{
+ const l=node('label',get('choices'),names[i]);const s=node('select',l);s.id=k;fill(i,options[i]);s.onchange=()=>{if(i===2)sync();show()}
+})
+function show(){
+ const box=get('cases'),status=get('status');box.replaceChildren();status.replaceChildren()
+ const values=controls.map(k=>get(k).value),group=rows.filter(r=>keys.slice(0,6).every((k,i)=>r[k]===values[i]))
+ if(group.length!==3||values.some(v=>!v)){status.textContent='Choose all eight settings.';return}
+ const limit=values[6]==='all'?Infinity:60*Number(values[6]),fits=r=>Number(r.last_min)<=limit
+ const choice=group.filter(fits).sort((a,b)=>a.total_cost-b.total_cost||a.last_min-b.last_min||a.policy.localeCompare(b.policy))[0]
+ const labels={short:'4 hours',regular:'8 hours',extended:'10 hours'}
+ const base=group[0],n=Number(base.early)+4
+ node('h2',status,choice?labels[choice.policy]+' per day at '+dollars(choice.total_cost)+' total':'No shift meets this deadline')
+ node('p',status,'At hour 48, '+dollars(base.cost48)+' spent · '+base.unplaced48+' unplaced · '+base.unposted48+' unposted · '+base.audits48+' of '+base.audits_final+' audits complete.')
+ node('p',status,'Placement wait across '+n+' requests was '+Number(base.wait48).toLocaleString('en-US')+' minutes at cutoff and '+Number(base.wait_final).toLocaleString('en-US')+' minutes. The final total includes '+base.late_wait+' minutes for the four late arrivals.')
+ const largest=Math.max(...group.map(r=>Number(r.total_cost)))
+ for(let r of group){
+  const card=node('article',box,'',r===choice?'best':'');card.dataset.policy=r.policy
+  node('div',card,labels[r.policy]+' · '+(r===choice?'Lowest eligible cost':fits(r)?'Eligible':'Too late'),'label')
+  node('div',card,dollars(r.total_cost),'num')
+  const bar=node('div',card,'','bill');bar.setAttribute('aria-hidden','true')
+  for(let [c,key] of [['past','cost48'],['new','extra_cost']])node('span',bar,'',c).style.width=100*r[key]/largest+'%'
+  const list=node('dl',card)
+  for(let [name,x] of [['Added cost',dollars(r.extra_cost)],['Extra days',r.extra_days],['Last audit','Hour '+Number(r.last_min)/60],['Paid office hours',String(r.extra_office_min/60)],['Paid cleaning hours',String(r.extra_clean_min/60)],['Required advance',dollars(r['advance'+values[7]])],['Final cash',dollars(r.settled)]]){
+    let line=node('div',list);node('dt',line,name);node('dd',line,x)
+  }
+ }
+}
+function reset(){get('duty_min').value='60';sync();['16','16','60','0','60','60','96','30'].forEach((v,i)=>get(controls[i]).value=v);show()}
+get('reset').onclick=reset;reset()
+</script></body></html>

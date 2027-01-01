@@ -1,0 +1,51 @@
+Fri Jan  1 11:31:54 UTC 2027
+Python 3.14.7
+design.md: OK
+../../oversight/design.md: OK
+../../oversight/AI-04/inputs/briefs.csv: OK
+../../oversight/AI-04/inputs/register.csv: OK
+../../oversight/AI-05/inputs/briefs.csv: OK
+../../oversight/AI-05/inputs/cards.csv: OK
+../../oversight/AI-05/inputs/register.csv: OK
+../../oversight/HG-05/inputs/decisions.csv: OK
+../../oversight/HG-05/inputs/history.csv: OK
+../../oversight/HG-05/inputs/record.csv: OK
+../../oversight/results/AI-04-trace.csv: OK
+../../oversight/results/AI-04.csv: OK
+../../oversight/results/AI-05-trace.csv: OK
+../../oversight/results/AI-05.csv: OK
+../../oversight/results/HG-05-trace.csv: OK
+../../oversight/results/HG-05.csv: OK
+../../labs/AI-04/comparison.csv: OK
+../../labs/AI-05/comparison.csv: OK
+../../labs/HG-05/comparison.csv: OK
+../../inputs/handoff/control/projects_120.csv: OK
+controls 3 x 4
+brief_audit 18 x 10
+scored_tasks 12 x 17
+factual_log 10 x 7
+allocations 36 x 11
+routing 48 x 13
+tabletop 576 x 17
+source_cost 48 x 13
+ledger 14 x 7
+data_use 168 x 20
+recovery 90 x 9
+Distinct feasible exchange vectors checked 8989
+Card and cost scenarios checked 96
+History states and restoration comparisons checked (14, 90)
+test_byte_rebuild (test_oversight.Oversight.test_byte_rebuild) ... ok
+test_controls (test_oversight.Oversight.test_controls) ... ok
+test_exchanges (test_oversight.Oversight.test_exchanges) ... ok
+test_invalid (test_oversight.Oversight.test_invalid) ... ok
+test_ledger_and_recovery (test_oversight.Oversight.test_ledger_and_recovery) ... ok
+test_no_hidden_lookahead (test_oversight.Oversight.test_no_hidden_lookahead) ... ok
+test_no_rewriting (test_oversight.Oversight.test_no_rewriting) ... ok
+test_review_costs (test_oversight.Oversight.test_review_costs) ... ok
+test_teaching_files (test_oversight.Oversight.test_teaching_files) ... ok
+test_trace (test_oversight.Oversight.test_trace) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.133s
+
+OK

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Indiana · Reading the hospital readmission scorecard</title>
+<style>
+*{box-sizing:border-box}
+body{color:#123841;background:#f4f5f0;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:950px;margin:1.4rem auto;padding:2.1rem;background:white;border-top:8px solid #005e58}
+h1,h2,p{margin:0 0 .6rem}
+h1{font:500 clamp(1.95rem,4vw,3rem)/1.12 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:1.24rem;line-height:1.2;letter-spacing:-.015em}
+small,.note,footer{color:#405964;font-size:.92rem}
+.tag{font-size:.82rem;font-weight:720;color:#006454;letter-spacing:.08em;text-transform:uppercase}
+.callout{border-left:4px solid #b2650c;background:#fff0d2;padding:1rem;margin:1.1rem 0}
+.callout strong{color:#733d00}
+.status,.pair{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin:1rem 0}
+.status div{padding:.85rem;background:#f1f6f5;border:1px solid #cedddb;border-radius:12px}
+.status b{display:block;font-size:1.9rem;color:#005e58;line-height:1.15;margin-bottom:.35rem}
+.status span,.status small{display:block}
+.status span{font-weight:700}
+table{width:100%;text-align:right;border-collapse:collapse}
+th:first-child{text-align:left}
+th,td{padding:.65rem .6rem;border-bottom:1px solid #cbd7d5}
+thead th{background:#edf2f1;font-size:.9rem;vertical-align:bottom}
+.note{margin-top:.5rem}
+.pair{grid-template-columns:1fr 1fr;margin-top:1.45rem;gap:1.6rem}
+.pair article{border-top:2px solid #1b695d;padding-top:.75rem}
+footer{margin-top:1.2rem;border-top:1px solid #bad2ce;padding-top:.72rem}
+@media(max-width:740px){
+ main{margin:0;padding:1rem}
+ .pair{grid-template-columns:100%;gap:.5rem}
+ .status{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .status div{padding:.55rem}
+ th,td{font-size:.82rem;padding:.42rem .15rem}
+ thead th{font-size:.79rem}
+}
+@media(max-width:450px){
+ .status span,.status small{font-size:.88rem}
+ .status b{font-size:1.5rem}
+}
+@page{margin:.45in;size:letter}
+@media print{
+ body{font-size:10pt;background:white}
+ main{margin:0;padding:.18in 0;border-top:3px solid}
+ h1{font-size:24pt}h2{font-size:13pt}
+ small,.note,footer{font-size:9pt}
+ .status{grid-template-columns:repeat(4,1fr)}.pair{grid-template-columns:1fr 1fr}
+ .callout,.status,.pair,footer{margin:.13in 0}
+ .status b{font-size:18pt}
+ th,td,thead th{font-size:9pt;padding:.055in}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="tag">Indiana &nbsp; / &nbsp; HQ-01 &nbsp; / &nbsp; Private exercise</p>
+<h1>What can this scorecard support?</h1>
+<p>30-day unplanned readmission after heart failure hospitalization · July 2023 through June 2025</p>
+</header>
+<div class="callout"><strong>Use the scorecard to check coverage. Withhold performance rankings.</strong>
+National comparisons and both interval endpoints are unavailable for all 114 Indiana rows of this measure. CMS reports a problem with these comparison values and intervals. Check the July 2027 release before relying on restored values.</div>
+<h2>Where the 114 facilities enter the calculation</h2>
+<div class="status">
+<div><b>84</b><span>No footnote</span><small>Strict set</small></div>
+<div><b>6</b><span>Partial period</span><small>Code 29 · Separate</small></div>
+<div><b>17</b><span>Too few cases</span><small>Code 1 · Exclude</small></div>
+<div><b>7</b><span>Unavailable</span><small>Code 5 · Exclude</small></div>
+</div>
+<h2>Three local screens of the same measure</h2>
+<table aria-label="Exploratory facility screens, coverage and displayed medians">
+<thead><tr><th scope="col">Filter</th><th scope="col">Facilities</th><th scope="col">Coverage</th><th scope="col">Median</th></tr></thead>
+<tbody><tr><th scope="row">Strict</th><td>84</td><td>73.68%</td><td>21.00%</td></tr><tr><th scope="row">Include code 29</th><td>90</td><td>78.95%</td><td>20.95%</td></tr><tr><th scope="row">Strict, floor 300</th><td>37</td><td>32.46%</td><td>21.00%</td></tr></tbody></table>
+<p class="note">One reported percentage per included facility. The 300 floor is hypothetical. The separate hospital-wide measure has a different scope and time window. It contributes no rows here.</p>
+<div class="pair">
+<article><h2>Check the import</h2>
+<p>Two keys contain letters. A digits-only screen would leave 82 strict rows, or 71.93% of the original panel. Shrinking the base to 112 disguises the loss as 73.21% coverage.</p>
+<p>With partial periods included, the same import error changes the median from 20.95% to 21.00%.</p></article>
+<article><h2>Test the display assumption</h2>
+<p>Adding partial periods moves the displayed median by −0.05 percentage points. Let each facility vary by up to 0.04 points while keeping its value identical in both screens.</p>
+<p>The paired change spans <strong>−0.13 to −0.01 points</strong>. This hypothetical range describes display sensitivity only. No statistical interval or agency judgment follows.</p></article>
+</div>
+<footer><strong>Source · Centers for Medicare &amp; Medicaid Services</strong><br>
+Provider Data Catalog 632h-zaca, READM_30_HF. Released 12 November 2026. Source and reporting notice checked 1 January 2027. Calculations are local and unaffiliated with CMS. See the accompanying source log and physical file checks before reuse.</footer>
+</main>
+</body></html>

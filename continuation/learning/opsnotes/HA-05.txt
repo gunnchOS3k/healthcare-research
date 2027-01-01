@@ -1,0 +1,5 @@
+Reconstruction details
+
+Pool counts across the chosen weeks before calculating percentages. Raw performance combines numerators and denominators over both task classes. Standardized performance combines class percentages with the given simple-task weight and its complement. Never round before ranking. Reject a class with no documented outcomes or more timely plus unknown cases than total.
+
+For each task weighting or raw comparison, bound A minus B by treating all A unknowns as late and all B unknowns as timely, then reverse these assignments. Use percentage points. Track a change anywhere in the three-unit order separately from a change in A versus B order.

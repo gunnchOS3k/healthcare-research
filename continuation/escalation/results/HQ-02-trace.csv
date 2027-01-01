@@ -1,0 +1,151 @@
+setting,ticket,opened,unit,budget,due,owner,start,accepted,state
+"A returns 0, lead only",R01,0,A,60,60,leadA,0,15,on time
+"A returns 0, lead only",R02,10,A,80,90,leadA,15,30,on time
+"A returns 0, lead only",R03,15,B,40,55,leadB,15,35,on time
+"A returns 0, lead only",R04,35,A,60,95,leadA,35,50,on time
+"A returns 0, lead only",R05,75,B,45,120,leadB,75,95,on time
+"A returns 0, lead only",R06,100,A,45,145,leadA,100,115,on time
+"A returns 0, lead only",R07,150,A,30,180,leadA,150,165,on time
+"A returns 0, lead only",R08,170,B,60,230,leadB,170,190,on time
+"A returns 0, lead only",R09,215,A,20,235,leadA,215,230,on time
+"A returns 0, lead only",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 0, cover starts 0, lag 0",R01,0,A,60,60,leadA,0,15,on time
+"A returns 0, cover starts 0, lag 0",R02,10,A,80,90,leadA,15,30,on time
+"A returns 0, cover starts 0, lag 0",R03,15,B,40,55,leadB,15,35,on time
+"A returns 0, cover starts 0, lag 0",R04,35,A,60,95,leadA,35,50,on time
+"A returns 0, cover starts 0, lag 0",R05,75,B,45,120,leadB,75,95,on time
+"A returns 0, cover starts 0, lag 0",R06,100,A,45,145,leadA,100,115,on time
+"A returns 0, cover starts 0, lag 0",R07,150,A,30,180,leadA,150,165,on time
+"A returns 0, cover starts 0, lag 0",R08,170,B,60,230,leadB,170,190,on time
+"A returns 0, cover starts 0, lag 0",R09,215,A,20,235,leadA,215,230,on time
+"A returns 0, cover starts 0, lag 0",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 0, cover starts 0, lag 30",R01,0,A,60,60,leadA,0,15,on time
+"A returns 0, cover starts 0, lag 30",R02,10,A,80,90,leadA,15,30,on time
+"A returns 0, cover starts 0, lag 30",R03,15,B,40,55,leadB,15,35,on time
+"A returns 0, cover starts 0, lag 30",R04,35,A,60,95,leadA,35,50,on time
+"A returns 0, cover starts 0, lag 30",R05,75,B,45,120,leadB,75,95,on time
+"A returns 0, cover starts 0, lag 30",R06,100,A,45,145,leadA,100,115,on time
+"A returns 0, cover starts 0, lag 30",R07,150,A,30,180,leadA,150,165,on time
+"A returns 0, cover starts 0, lag 30",R08,170,B,60,230,leadB,170,190,on time
+"A returns 0, cover starts 0, lag 30",R09,215,A,20,235,leadA,215,230,on time
+"A returns 0, cover starts 0, lag 30",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 0, cover starts 60, lag 0",R01,0,A,60,60,leadA,0,15,on time
+"A returns 0, cover starts 60, lag 0",R02,10,A,80,90,leadA,15,30,on time
+"A returns 0, cover starts 60, lag 0",R03,15,B,40,55,leadB,15,35,on time
+"A returns 0, cover starts 60, lag 0",R04,35,A,60,95,leadA,35,50,on time
+"A returns 0, cover starts 60, lag 0",R05,75,B,45,120,leadB,75,95,on time
+"A returns 0, cover starts 60, lag 0",R06,100,A,45,145,leadA,100,115,on time
+"A returns 0, cover starts 60, lag 0",R07,150,A,30,180,leadA,150,165,on time
+"A returns 0, cover starts 60, lag 0",R08,170,B,60,230,leadB,170,190,on time
+"A returns 0, cover starts 60, lag 0",R09,215,A,20,235,leadA,215,230,on time
+"A returns 0, cover starts 60, lag 0",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 0, cover starts 60, lag 30",R01,0,A,60,60,leadA,0,15,on time
+"A returns 0, cover starts 60, lag 30",R02,10,A,80,90,leadA,15,30,on time
+"A returns 0, cover starts 60, lag 30",R03,15,B,40,55,leadB,15,35,on time
+"A returns 0, cover starts 60, lag 30",R04,35,A,60,95,leadA,35,50,on time
+"A returns 0, cover starts 60, lag 30",R05,75,B,45,120,leadB,75,95,on time
+"A returns 0, cover starts 60, lag 30",R06,100,A,45,145,leadA,100,115,on time
+"A returns 0, cover starts 60, lag 30",R07,150,A,30,180,leadA,150,165,on time
+"A returns 0, cover starts 60, lag 30",R08,170,B,60,230,leadB,170,190,on time
+"A returns 0, cover starts 60, lag 30",R09,215,A,20,235,leadA,215,230,on time
+"A returns 0, cover starts 60, lag 30",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 90, lead only",R01,0,A,60,60,leadA,90,105,late
+"A returns 90, lead only",R02,10,A,80,90,leadA,105,120,late
+"A returns 90, lead only",R03,15,B,40,55,leadB,15,35,on time
+"A returns 90, lead only",R04,35,A,60,95,leadA,120,135,late
+"A returns 90, lead only",R05,75,B,45,120,leadB,75,95,on time
+"A returns 90, lead only",R06,100,A,45,145,leadA,135,150,late
+"A returns 90, lead only",R07,150,A,30,180,leadA,150,165,on time
+"A returns 90, lead only",R08,170,B,60,230,leadB,170,190,on time
+"A returns 90, lead only",R09,215,A,20,235,leadA,215,230,on time
+"A returns 90, lead only",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 90, cover starts 0, lag 0",R01,0,A,60,60,cover,0,20,on time
+"A returns 90, cover starts 0, lag 0",R02,10,A,80,90,cover,20,40,on time
+"A returns 90, cover starts 0, lag 0",R03,15,B,40,55,leadB,15,35,on time
+"A returns 90, cover starts 0, lag 0",R04,35,A,60,95,cover,40,60,on time
+"A returns 90, cover starts 0, lag 0",R05,75,B,45,120,leadB,75,95,on time
+"A returns 90, cover starts 0, lag 0",R06,100,A,45,145,leadA,100,115,on time
+"A returns 90, cover starts 0, lag 0",R07,150,A,30,180,leadA,150,165,on time
+"A returns 90, cover starts 0, lag 0",R08,170,B,60,230,leadB,170,190,on time
+"A returns 90, cover starts 0, lag 0",R09,215,A,20,235,leadA,215,230,on time
+"A returns 90, cover starts 0, lag 0",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 90, cover starts 0, lag 30",R01,0,A,60,60,cover,30,50,on time
+"A returns 90, cover starts 0, lag 30",R02,10,A,80,90,cover,50,70,on time
+"A returns 90, cover starts 0, lag 30",R03,15,B,40,55,leadB,15,35,on time
+"A returns 90, cover starts 0, lag 30",R04,35,A,60,95,cover,70,90,on time
+"A returns 90, cover starts 0, lag 30",R05,75,B,45,120,leadB,75,95,on time
+"A returns 90, cover starts 0, lag 30",R06,100,A,45,145,leadA,100,115,on time
+"A returns 90, cover starts 0, lag 30",R07,150,A,30,180,leadA,150,165,on time
+"A returns 90, cover starts 0, lag 30",R08,170,B,60,230,leadB,170,190,on time
+"A returns 90, cover starts 0, lag 30",R09,215,A,20,235,leadA,215,230,on time
+"A returns 90, cover starts 0, lag 30",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 90, cover starts 60, lag 0",R01,0,A,60,60,cover,60,80,late
+"A returns 90, cover starts 60, lag 0",R02,10,A,80,90,cover,80,100,late
+"A returns 90, cover starts 60, lag 0",R03,15,B,40,55,leadB,15,35,on time
+"A returns 90, cover starts 60, lag 0",R04,35,A,60,95,leadA,90,105,late
+"A returns 90, cover starts 60, lag 0",R05,75,B,45,120,leadB,75,95,on time
+"A returns 90, cover starts 60, lag 0",R06,100,A,45,145,leadA,105,120,on time
+"A returns 90, cover starts 60, lag 0",R07,150,A,30,180,leadA,150,165,on time
+"A returns 90, cover starts 60, lag 0",R08,170,B,60,230,leadB,170,190,on time
+"A returns 90, cover starts 60, lag 0",R09,215,A,20,235,leadA,215,230,on time
+"A returns 90, cover starts 60, lag 0",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 90, cover starts 60, lag 30",R01,0,A,60,60,cover,60,80,late
+"A returns 90, cover starts 60, lag 30",R02,10,A,80,90,cover,80,100,late
+"A returns 90, cover starts 60, lag 30",R03,15,B,40,55,leadB,15,35,on time
+"A returns 90, cover starts 60, lag 30",R04,35,A,60,95,leadA,90,105,late
+"A returns 90, cover starts 60, lag 30",R05,75,B,45,120,leadB,75,95,on time
+"A returns 90, cover starts 60, lag 30",R06,100,A,45,145,leadA,105,120,on time
+"A returns 90, cover starts 60, lag 30",R07,150,A,30,180,leadA,150,165,on time
+"A returns 90, cover starts 60, lag 30",R08,170,B,60,230,leadB,170,190,on time
+"A returns 90, cover starts 60, lag 30",R09,215,A,20,235,leadA,215,230,on time
+"A returns 90, cover starts 60, lag 30",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 240, lead only",R01,0,A,60,60,unassigned,,,unassigned
+"A returns 240, lead only",R02,10,A,80,90,unassigned,,,unassigned
+"A returns 240, lead only",R03,15,B,40,55,leadB,15,35,on time
+"A returns 240, lead only",R04,35,A,60,95,unassigned,,,unassigned
+"A returns 240, lead only",R05,75,B,45,120,leadB,75,95,on time
+"A returns 240, lead only",R06,100,A,45,145,unassigned,,,unassigned
+"A returns 240, lead only",R07,150,A,30,180,unassigned,,,unassigned
+"A returns 240, lead only",R08,170,B,60,230,leadB,170,190,on time
+"A returns 240, lead only",R09,215,A,20,235,unassigned,,,unassigned
+"A returns 240, lead only",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 240, cover starts 0, lag 0",R01,0,A,60,60,cover,0,20,on time
+"A returns 240, cover starts 0, lag 0",R02,10,A,80,90,cover,20,40,on time
+"A returns 240, cover starts 0, lag 0",R03,15,B,40,55,leadB,15,35,on time
+"A returns 240, cover starts 0, lag 0",R04,35,A,60,95,cover,40,60,on time
+"A returns 240, cover starts 0, lag 0",R05,75,B,45,120,leadB,75,95,on time
+"A returns 240, cover starts 0, lag 0",R06,100,A,45,145,cover,100,120,on time
+"A returns 240, cover starts 0, lag 0",R07,150,A,30,180,cover,150,170,on time
+"A returns 240, cover starts 0, lag 0",R08,170,B,60,230,leadB,170,190,on time
+"A returns 240, cover starts 0, lag 0",R09,215,A,20,235,unassigned,,,unassigned
+"A returns 240, cover starts 0, lag 0",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 240, cover starts 0, lag 30",R01,0,A,60,60,cover,30,50,on time
+"A returns 240, cover starts 0, lag 30",R02,10,A,80,90,cover,50,70,on time
+"A returns 240, cover starts 0, lag 30",R03,15,B,40,55,leadB,15,35,on time
+"A returns 240, cover starts 0, lag 30",R04,35,A,60,95,cover,70,90,on time
+"A returns 240, cover starts 0, lag 30",R05,75,B,45,120,leadB,75,95,on time
+"A returns 240, cover starts 0, lag 30",R06,100,A,45,145,cover,130,150,late
+"A returns 240, cover starts 0, lag 30",R07,150,A,30,180,cover,180,200,late
+"A returns 240, cover starts 0, lag 30",R08,170,B,60,230,leadB,170,190,on time
+"A returns 240, cover starts 0, lag 30",R09,215,A,20,235,unassigned,,,unassigned
+"A returns 240, cover starts 0, lag 30",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 240, cover starts 60, lag 0",R01,0,A,60,60,cover,60,80,late
+"A returns 240, cover starts 60, lag 0",R02,10,A,80,90,cover,80,100,late
+"A returns 240, cover starts 60, lag 0",R03,15,B,40,55,leadB,15,35,on time
+"A returns 240, cover starts 60, lag 0",R04,35,A,60,95,cover,100,120,late
+"A returns 240, cover starts 60, lag 0",R05,75,B,45,120,leadB,75,95,on time
+"A returns 240, cover starts 60, lag 0",R06,100,A,45,145,cover,120,140,on time
+"A returns 240, cover starts 60, lag 0",R07,150,A,30,180,cover,150,170,on time
+"A returns 240, cover starts 60, lag 0",R08,170,B,60,230,leadB,170,190,on time
+"A returns 240, cover starts 60, lag 0",R09,215,A,20,235,unassigned,,,unassigned
+"A returns 240, cover starts 60, lag 0",R10,230,A,10,240,unassigned,,,unassigned
+"A returns 240, cover starts 60, lag 30",R01,0,A,60,60,cover,60,80,late
+"A returns 240, cover starts 60, lag 30",R02,10,A,80,90,cover,80,100,late
+"A returns 240, cover starts 60, lag 30",R03,15,B,40,55,leadB,15,35,on time
+"A returns 240, cover starts 60, lag 30",R04,35,A,60,95,cover,100,120,late
+"A returns 240, cover starts 60, lag 30",R05,75,B,45,120,leadB,75,95,on time
+"A returns 240, cover starts 60, lag 30",R06,100,A,45,145,cover,130,150,late
+"A returns 240, cover starts 60, lag 30",R07,150,A,30,180,cover,180,200,late
+"A returns 240, cover starts 60, lag 30",R08,170,B,60,230,leadB,170,190,on time
+"A returns 240, cover starts 60, lag 30",R09,215,A,20,235,unassigned,,,unassigned
+"A returns 240, cover starts 60, lag 30",R10,230,A,10,240,unassigned,,,unassigned

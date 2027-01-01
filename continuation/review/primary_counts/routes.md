@@ -1,0 +1,10 @@
+# E01 · Publication holds
+
+Private technical exercise, checked live 1 January 2027 UTC before source calculations. See [the prior route assessment](../reading_e01/routes.md) and [candidate scope](../dossiers/E01.md). No manuscript work.
+
+- [IEEE Internet of Things Journal instructions](https://ieee-iotj.org/guidelines-for-authors/), submission, researcher identifiers and overlapping submissions. Check substantial originality, consent, ORCID for each author, prior disclosure, rights and any earlier versions. No duplicate submission.
+- [IEEE Access checklist](https://ieeeaccess.ieee.org/authors/submission-guidelines/), items 2–4. Cite the tool within affected sections containing generated text and disclose text generation in acknowledgments. Settle eligible authors and order before submission. The submitting author's ORCID profile needs populated, public information.
+- [IEEE authorship requirements](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/ethical-requirements/), Definition of Authorship. Each actual person needs significant intellectual work, substantive writing or critical intellectual review, and approval of the final work including references. The corresponding author must secure assent. No AI author or inferred human contribution.
+- [IEEE publishing policy](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/), AI-generated content. Disclose any incorporated generated analysis, code, text or visual material. Identify the technology, affected sections and extent in acknowledgments. This work is beyond proofreading.
+
+OpenAI Codex assisted the source and arithmetic checks, coding and internal exercises. Retain exact session, usage and version history. Both routes require independent human source review, rights and fit checks, verification of calculations, roles, disclosures and decisions. No permission for external circulation or attribution follows.

@@ -1,0 +1,10 @@
+test_attrition (test_outcomes.Audit.test_attrition) ... ok
+test_bad (test_outcomes.Audit.test_bad) ... ok
+test_lattice (test_outcomes.Audit.test_lattice) ... ok
+test_recreate (test_outcomes.Audit.test_recreate) ... ok
+test_site (test_outcomes.Audit.test_site) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.015s
+
+OK

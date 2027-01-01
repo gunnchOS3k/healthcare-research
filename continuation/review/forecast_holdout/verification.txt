@@ -1,0 +1,33 @@
+Fri Jan  1 10:22:24 UTC 2027
+Python 3.14.7
+design.md: OK
+../../../projects/AI-01/demand.csv: OK
+../../../projects/AI-01/run.py: OK
+../../../projects/AI-01/results/predictions.csv: OK
+../../../projects/AI-01/results/summary.csv: OK
+../../extensions/tech/design.md: OK
+../../extensions/tech/results/AI-01.csv: OK
+../dossiers/B05.md: OK
+Matched forecast rows, original summaries, extension scores 1792 28 196
+Matched paths.csv 2688 rows
+Matched example.csv 420 rows
+Matched totals.csv 240 rows
+Matched group_scores.csv 1680 rows
+Matched pairs.csv 192 rows
+Matched seeds.csv 7680 rows
+Checked primary policy-days and matched path summaries 13440 160
+test_frozen_training_boundary_and_target_isolation (test_holdout.DataTests.test_frozen_training_boundary_and_target_isolation) ... ok
+test_reconciliation (test_holdout.DataTests.test_reconciliation) ... ok
+test_reject_calendar_defects (test_holdout.DataTests.test_reject_calendar_defects) ... ok
+test_revision_and_recency (test_holdout.DataTests.test_revision_and_recency) ... ok
+test_scenario_pairing (test_holdout.DataTests.test_scenario_pairing) ... ok
+test_all_tables (test_holdout.DecisionTests.test_all_tables) ... ok
+test_hand_check (test_holdout.DecisionTests.test_hand_check) ... ok
+test_oracle_by_exhaustion (test_holdout.DecisionTests.test_oracle_by_exhaustion) ... ok
+test_primary_dated_replay (test_holdout.DecisionTests.test_primary_dated_replay) ... ok
+test_ties_and_zero_weights (test_holdout.DecisionTests.test_ties_and_zero_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.340s
+
+OK

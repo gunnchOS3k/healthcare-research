@@ -1,0 +1,4 @@
+order,total_cost_component,time_component,gap_per_year,total_gap_usd,turnover_input_gap_usd
+cost_first,2943.728814,2200.573664,5144.302477,8684,29870
+time_first,2474.074074,2670.228403,5144.302477,8684,29870
+mean,2708.901444,2435.401033,5144.302477,8684,29870

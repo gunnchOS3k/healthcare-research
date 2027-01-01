@@ -1,0 +1,5 @@
+course,login,booking,export,permission
+Intro,1,1,0,0
+Reports,1,1,1,0
+Rights,1,1,0,1
+Both,1,1,1,1

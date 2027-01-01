@@ -1,0 +1,17 @@
+setting,open_gates,discussion_only,stale,rights_gap,access_gap
+updates 0 day 15 valid 30d,2,0,0,1,1
+updates 0 day 15 valid 60d,2,0,0,1,1
+updates 0 day 25 valid 30d,2,0,0,1,1
+updates 0 day 25 valid 60d,2,0,0,1,1
+updates 0 day 45 valid 30d,5,0,5,1,1
+updates 0 day 45 valid 60d,2,0,0,1,1
+updates 0 day 55 valid 30d,6,0,6,1,1
+updates 0 day 55 valid 60d,2,0,0,1,1
+updates 1 day 15 valid 30d,2,0,0,1,1
+updates 1 day 15 valid 60d,2,0,0,1,1
+updates 1 day 25 valid 30d,0,1,0,0,0
+updates 1 day 25 valid 60d,0,1,0,0,0
+updates 1 day 45 valid 30d,0,1,0,0,0
+updates 1 day 45 valid 60d,0,1,0,0,0
+updates 1 day 55 valid 30d,1,0,1,1,0
+updates 1 day 55 valid 60d,0,1,0,0,0

@@ -1,0 +1,3 @@
+A zero denominator leaves the local rate undefined. Regional benchmarks move while tract rates stay fixed. Membership stability gives no selection probability. Both shares exceed their central references in 65 places, falling to 60 with both references high and rising to 72 with both low. Ten IDs persist across all nine settings. Excluding n below 500 retains six.
+
+Score one each for validating the household universe, matching both margins within 0.001 points (0.331 and 0.502), matching IDs in results/core.csv and explaining local uncertainty. Defend why removing small areas could systematically miss a priority. If your margin is near zero, verify you used the original estimate and retained replicate variation.

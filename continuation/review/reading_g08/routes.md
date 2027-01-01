@@ -1,0 +1,15 @@
+# G08 · Route checks before technical work
+
+1 January 2027 UTC. [Candidate](../dossiers/G08.md) · [venue status](../venue_status.csv) · [registered question](../../inputs/handoff/control/papers_50.csv). Both routes remain on hold. No paper, revision, journal contact or human attestations.
+
+## Health Systems
+
+The [OR Society](https://www.theorsociety.com/DataScience/Publications/Journals/HS.aspx) describes the journal's systems remit. Its [instructions](https://www.tandfonline.com/action/authorSubmission?journalCode=thss20&page=instructions) and [title details](https://www.tandfonline.com/journals/thss20/about-this-journal) were inaccessible to this check. Humans must verify any narrower conditions and suitable article type.
+
+The publisher's [AI policy](https://taylorandfrancis.com/our-policies/ai-policy/) and [permitted uses](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/) prohibit handing off initial paper or section drafting, argument, an entire literature review or bibliography, or core author work. Keep technical assistance separate. Verify methods, software, sources and outputs independently. Preserve prompts, tool version, purpose, scope, terms, ethics, appropriate disclosure and methodological records. [Authorship rules](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/) include substantial work, intellectual writing or review, journal agreement, approvals across versions and major proof changes, and accountability.
+
+## Health Services Research
+
+[Journal author guidelines](https://onlinelibrary.wiley.com/page/journal/14756773/homepage/author-guidelines) §§2.4.1 and 3.1–3.2 place responsibility on human authors. Confirm the corresponding author's attestation on eligibility, funding, prior dissemination, conflicts, human oversight and AI disclosure including the cover letter. Follow [Wiley ethics and AI guidance](https://authors.wiley.com/ethics-guidelines/index.html) on documenting effects on reasoning, reporting substantive assistance in the work and on submission, rights, privacy and tool terms. The [ICMJE criteria](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) require intellectual contribution, writing or critical intellectual review, final approval and accountability together. Verify compatibility of this administrative model with journal scope before considering this route.
+
+Both routes exclude AI authors. Jordan A. McGee followed by Edmund Gunn, Jr. is a proposal subject to each person's qualifications and agreement. OpenAI Codex GPT-6 assisted technical reading, exploratory design, arithmetic, code, tests and records. Preserve actual history, confirm exact build and terms, and have human reviewers independently check the evidence, decide the question, interpretation and overlap, and resolve disclosure and permission requirements. No eligibility determination.

@@ -1,0 +1,13 @@
+brief,first,peer,specialist
+D01,hold,hold,pass
+D02,pass,pass,pass
+D03,pass,pass,hold
+D04,hold,hold,pass
+D05,pass,pass,pass
+D06,pass,hold,hold
+D07,pass,pass,hold
+D08,pass,pass,hold
+D09,pass,pass,hold
+D10,hold,pass,pass
+D11,pass,pass,pass
+D12,pass,hold,pass

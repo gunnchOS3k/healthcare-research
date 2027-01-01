@@ -1,0 +1,11 @@
+# One generation of backward and forward citations
+
+Private search extension • 1 January 2027 UTC. Take exactly the 50 distinct MED identifiers in the dated current lead register, retaining every disposition, including distant and excluded leads. Previous lead screens, earlier candidate studies and the trial of the two public API formats on the A02 lead are known. Capture references and citations of each individual article once per successful route. Use the [Europe PMC web service](https://europepmc.org/RestfulWebService), 1,000 records per direction maximum, no search ranking or date restriction. Record unsuccessful or incomplete routes. Do not attempt to retrieve missing full texts through alternate access. No unpublished data, names of proposed authors, prompts or project identifiers go in a request.
+
+## Scope before retrieval
+
+One record is one returned position, not a study, recommendation, population, or author. A matched article requires an explicit public source and identifier pair. Keep unresolved positions and absent titles visible. A zero count is the service response and cannot establish lack of related studies. Retain only bibliographic fields needed for navigation, identification and reconstruction. Compare matched MED records with the full historical title screen and all prior selected leads. A new index match may have been seen elsewhere. Do not use count or recency as a measure of quality. Retain source direction and prior selection limits. Some initial leads were negative comparators.
+
+## Secondary review
+
+For each candidate, separate the lead's own references from work that cites it. Identify shared records between candidates, duplicate appearances and indexed notices for further inspection. Deduplicate only exact source and ID. Do not merge unlinked titles by fuzzy text. Rank potential items for review only by explicitly recorded, candidate-specific title terms. Inspect leading items for population, decision, comparator, timing and outcome alignment. Retain clear reasons for exclusion or uncertainty. Check publication type, original full text, versions, notice records and applicability before any scholarly use. Avoid lifting conclusions from a title. No manuscript drafting, ranking of researchers or institutions, systematic completeness, novelty clearance or public action.

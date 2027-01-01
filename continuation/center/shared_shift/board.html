@@ -1,0 +1,79 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>One worker, two offices • Evening roster</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f6f4ef;color:#142e34;font:16px/1.48 system-ui,sans-serif}header,main,footer{width:min(1110px,94vw);margin:auto;padding:18px 10px}header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid #c5cfcc}a{color:#0b5857;text-underline-offset:4px}nav{display:flex;gap:16px;flex-wrap:wrap;font-size:.94rem}small,.small{font-size:.88rem}h1{margin:12px 0 8px;font:normal clamp(34px,4.6vw,58px)/1.03 Georgia,serif;letter-spacing:-.025em}h2{font:normal 26px/1.15 Georgia,serif;margin:0 0 12px}p{margin:.6em 0 1.1em;max-width:77ch}.brow{font-size:.75rem;letter-spacing:.11em;font-weight:750;color:#355e5c;text-transform:uppercase}
+.controls{display:flex;gap:14px;align-items:end;flex-wrap:wrap;background:#133d3d;padding:20px;color:white;border-radius:12px;margin:23px 0}label{font-size:.9rem;font-weight:600;flex:1 1 225px}input,select,button{min-height:44px;border:solid 1px #58706a;background:white;color:#173a3c;padding:9px 12px;font:inherit;border-radius:5px;max-width:100%;cursor:pointer}input,select{font-weight:400;display:block;margin-top:5px;width:100%;font-size:16px}button{font-size:1rem;font-weight:640}#export{background:#f9d092}button:disabled{opacity:.6;cursor:default}:focus-visible{outline:3px solid #dd6832;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1.12fr;gap:22px;align-items:start}article{padding:22px;background:white;border:1px solid #d5dbd6;border-radius:12px;min-width:0}.big{display:block;font-size:clamp(27px,3.5vw,44px);font-variant-numeric:tabular-nums;color:#075958;font-weight:700;line-height:1.25;letter-spacing:-.03em}
+#status{padding:15px;background:#f6ead9;border-left:4px solid #a34b1f;margin-bottom:19px}#status:empty{display:none}.track{height:14px;background:#ecf0ef;margin:6px 0 15px;border-radius:3px;overflow:hidden}.track b{display:block;height:100%;background:#167473}.label{display:flex;gap:8px;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.94rem}.label b{font-variant-numeric:tabular-nums}.label span{font-weight:550}hr{border:0;border-top:1px solid #cfdad7;margin:22px 0}
+table{width:100%;border-collapse:separate;border-spacing:3px 4px;text-align:center;font-size:.88rem;font-variant-numeric:tabular-nums}th,td{padding:6px 3px}thead{color:#536562}tbody th{color:#294748}td.w{background:#d4ebe5;color:#0c4d47}td.a{background:#fbe8cc;color:#593c23}td{border-radius:3px;background:#f3f5f3}abbr{text-decoration:none}footer{border-top:1px solid #ccd1d0;margin-top:12px}#interpret{border-left:3px solid #29756c;padding:3px 0 3px 12px}
+@media(max-width:840px){.grid{grid-template-columns:1fr}label{flex-basis:100%}article{padding:15px}}@media(max-width:470px){header,main,footer{padding:12px 2px}article{padding:12px 9px}.controls{padding:13px;gap:10px}table{font-size:clamp(11px,3.13vw,14px);border-spacing:2px 4px}th,td{padding:8px 1px}nav{gap:10px}button{font-size:15px}}@media print{header nav,button{display:none}.grid{grid-template-columns:1fr 1fr}article,.controls{padding:9px}body{font-size:12px}table{font-size:10px}*{print-color-adjust:exact}h1{font-size:32px}}
+</style>
+<header><b class=brow>Academic center &nbsp; / &nbsp; Staffing</b><nav><a download href="Practice.zip">Independent kit</a><a href="README.md">Evidence</a><a href="../../labs/index.html#RA-03">Study room</a></nav></header>
+<main><div class=brow>13 weeks &nbsp; · &nbsp; Fictional workloads</div>
+<h1>One worker, two offices</h1>
+<p>Assign 39 evenings to the ward or the research office. Both need the same person from 4 to 8 pm. Keep eight teaching hours each week and finish all 64 research requests. Each request still open at week’s end adds one week to the total delay.</p>
+<div class=controls>
+<label>Maximum ward shifts<select id=cap><option value="20">20 · Hold the current count</option><option value="39">39 · Allow reassignment</option></select></label>
+<label>Total delay allowed, 7–27 weeks<input id=limit type=number min=7 max=27 value=11 step=1 required></label>
+<button id=reset>Reset</button><button id=export>Save roster</button></div>
+<div id=status role=alert></div>
+<div class=grid id=grid><article>
+<div class=brow>Average placement wait</div><div aria-live=polite aria-atomic=true><span id=change class=big></span><p id=unc></p></div>
+<div id=chart></div><p id=tail class=small></p><hr>
+<h2>How much carries over?</h2><p id=balance></p><p id=interpret class=small></p>
+<hr><h2>Check the pay</h2><p>The worker costs $7,488 for the quarter. Giving both offices all 39 shifts requires another 156 paid hours. At $48 an hour that raises relief pay to $14,976.</p><p class=small>Try 7 weeks. Then compare the two shift limits at 10 weeks. Which requests move, and how certain is the change in wait?</p>
+</article>
+<article><h2>Evening assignments</h2><p class=small id=legend>Green cells mark ward shifts. Tan cells show an academic request ID or coverage duty. Done and Open count all research requests, including work by the regular team.</p>
+<table aria-describedby=legend><thead><tr><th>Week</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Done</th><th>Open</th></tr></thead><tbody id=rows></tbody></table>
+<p id=summary class=small></p>
+<hr><h2>Who waits longer?</h2>
+<p class=small id=cost></p>
+<details><summary>Compare all 13 weeks</summary>
+<table><thead><tr><th>Week</th><th>Change in mean wait (minutes)</th></tr></thead><tbody id=weekly></tbody></table>
+<p class=small>Positive changes mean longer waits than research first. This later analysis uses the same quarters as the summary.</p></details></article></div>
+</main>
+<footer class=small><p>Calendars were chosen on 64 simulated quarters. This comparison uses 128 fresh paired quarters with 468 new arrivals each. Intervals describe simulation noise under fixed assumptions. They cannot tell a hospital what will happen. The weekly academic pool assumes people with the right skills are available when needed.</p>
+<nav><a href="frontier/scores.csv">All test scores</a><a href="frontier/requests.csv">Request histories</a><a href="memo.md">Board brief</a><a href="learn.md">Practice guide</a></nav></footer>
+<script>
+const db=/*data*/,el=id=>document.getElementById(id)
+function fmt(v){return Number(v).toFixed(2)}
+function active(){return db.plans[el('cap').value+'-'+el('limit').valueAsNumber]}
+function render(){
+ const p=active(),valid=el('limit').checkValidity()&&['20','39'].includes(el('cap').value)
+ el('grid').hidden=!valid||!p;el('grid').style.display=valid&&p?'':'none';el('export').disabled=!valid||!p
+ el('rows').replaceChildren();el('weekly').replaceChildren();el('status').textContent=!valid?'Enter a whole number from 7 through 27 and choose a shift limit.':!p?'No schedule fits. Even assigning every evening to academics leaves eight accumulated weeks of delay. Raise the allowance to at least eight.':''
+ if(!p||!valid)return
+ el('change').textContent=fmt(-p.delta_mean)+' minutes less'
+ el('unc').textContent='Compared with clearing as much research work as possible each week. The approximate 95% interval runs from '+fmt(-p.delta_high)+' to '+fmt(-p.delta_low)+' minutes saved.'
+ el('chart').replaceChildren()
+ for(const [key,d,c] of [['Research first',db.clear,'#758486'],['Your setting',p,'#14716c'],['Lowest training wait',db.limit,'#bb7538']]){
+   const l=document.createElement('div'),t=document.createElement('div');l.className='label';t.className='track'
+   l.innerHTML='<span>'+key+'</span><b>'+fmt(d.wait_min)+' min</b>';t.setAttribute('aria-hidden','true');t.innerHTML='<b style="width:'+Number(d.wait_min)/1.30+'%;background:'+c+'"></b>';el('chart').append(l,t)
+ }
+ el('tail').textContent='Over one hour of waiting in '+fmt(p.over60_pct)+'% of arrivals, down from '+fmt(db.clear.over60_pct)+'%. Mean waiting fell in '+p.wins+' of 128 paired quarters and rose in '+p.losses+'.'
+ el('balance').textContent=p.delay+' weeks of total delay across 64 requests, compared with eight under research first and 27 under the lowest-wait training plan. '+(p.first==='1'?'This was the first allowance at this shift limit to reach half the gain in training.':'')
+ el('interpret').textContent='On new quarters, the estimated gain '+(+p.half_high<0?'exceeds':+p.half_low>0?'falls short of':'is too close to distinguish from')+' half the gain of the lowest-wait training plan. '+(p.screen==='unclear'?'The five-minute practice threshold is unresolved.':'The interval clears the five-minute practice threshold.')
+ for(const a of p.weeks){
+   let tr=el('rows').insertRow()
+   a.forEach((v,j)=>{let cell=document.createElement(j?'td':'th')
+    if(!j)cell.scope='row'
+    if(j>0&&j<4)cell.className=v==='ward'?'w':'a'
+    cell.textContent=v==='ward'?'Ward':v==='coverage'?'Cover':v;tr.append(cell)})
+ }
+ const affected=p.changes.map((x,j)=>x>0?j+1:0).filter(Boolean)
+ el('cost').textContent=(affected.length?'Higher average wait in '+affected.length+' of 13 weeks. The largest increase is '+fmt(Math.max(...p.changes))+' minutes in week '+(p.changes.indexOf(Math.max(...p.changes))+1)+'.':'No week has a higher average wait. Individual visits can still take longer.')
+ for(const [index,value] of p.changes.entries()){
+  const tr=el('weekly').insertRow(),week=document.createElement('th');week.scope='row';week.textContent=String(index+1);tr.append(week)
+  const cell=tr.insertCell();cell.textContent=(value>0?'+':'')+fmt(value);if(value!==0)cell.className=value>0?'a':'w'
+ }
+ el('summary').textContent=p.ward+' ward shifts and '+(39-p.ward)+' academic shifts. Cover protects required service hours. Every request closes by week 13. No request waits more than two weeks.'
+}
+el('reset').onclick=()=>{el('limit').value=11;el('cap').value='20';render()}
+el('export').onclick=()=>{
+ const p=active();if(!p||el('export').disabled)return
+ const link=document.createElement('a')
+ const rows=['week,mon,tue,wed,done,open',...p.weeks.map(row=>row.join(','))].join('\n')+'\n'
+ link.href=URL.createObjectURL(new Blob([rows],{type:'text/csv'}));link.download='roster-'+p.name+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
+el('limit').oninput=el('cap').onchange=render;render()
+</script></html>

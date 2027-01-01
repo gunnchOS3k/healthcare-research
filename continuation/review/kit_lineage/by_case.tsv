@@ -1,0 +1,121 @@
+id	module	primary	selected_rows	historical_inputs	assignment	kit_members	staged_members	source_paths	role
+HA-01	operations	HA-01/results.csv	12	different sample	one day	1	0	continuation/operations/HA-01/visits.csv	Rounded day-one sample outside stage. Stress grid generates arrivals.
+HF-01	finance	HF-01.csv	384	reference bytes	extension challenge	1	1	continuation/finance/HF-01/inputs.json	Same reference assumptions. New budget and uptake grid.
+HW-01	extensions/people	HW-01.csv	27	reference bytes	reference challenge	1	1	projects/HW-01/cohorts.csv	Reference input with extension rules.
+HQ-05	extensions/people	HQ-05.csv	9	reference bytes	reference challenge	2	2	projects/HQ-05/weeks.csv | projects/HQ-05/audit.csv	Reference input with extension rules.
+DH-01	extensions/tech	DH-01.csv	27	reference bytes	reference challenge	1	1	projects/DH-01/windows.csv	Rebuilt reference sessions check controls. Extension creates new schedules.
+PH-01	extensions/people	PH-01.csv	24	reference bytes	reference challenge	3	3	projects/PH-01/households.csv | projects/PH-01/sizes.csv | projects/PH-01/tracts.csv	Households feed a side table. Travel comparison needs separate itinerary.
+AI-01	extensions/tech	AI-01.csv	196	reference bytes	reference challenge	1	1	projects/AI-01/demand.csv	Original demand and regenerated baseline. New paths extend series.
+HW-02	extensions/ops	HW-02.csv	48	reference bytes	reference challenge	2	2	projects/HW-02/arrivals.csv | projects/HW-02/rosters.csv	Reference input with extension rules.
+SC-01	extensions/ops	SC-01.csv	18	reference bytes	reference challenge	1	1	projects/SC-01/inputs.json	Reference input with extension rules.
+HI-05	informatics	trials.csv	40	reference bytes	extension challenge	2	2	continuation/informatics/HI-05/inputs/session.json + projects/HI-05/session.json | continuation/informatics/HI-05/inputs/windows.csv + projects/HI-05/windows.csv	Same two inputs staged twice for reference writer and receiver checks.
+CP-02	extensions/people	CP-02.csv	12	reference bytes	reference challenge	2	2	projects/CP-02/tracts.csv | projects/CP-02/partners.csv	Reference input with extension rules.
+EX-01	extensions/ops	EX-01.csv	24	reference bytes	reference challenge	2	2	projects/EX-01/arrivals.csv | projects/EX-01/assumptions.json	Reference configuration retained. New generated arrivals drive stress grid.
+WR-01	extensions/tech	WR-01.csv	36	reference bytes	reference challenge	3	3	projects/WR-01/traces.csv | projects/WR-01/rotations.csv | projects/WR-01/masks.csv	Staged reference traces, rotations and masks. Stress signals generated anew.
+HI-03	extensions/tech	HI-03.csv	32	reference bytes	reference challenge	2	2	projects/HI-03/clean.csv | projects/HI-03/faults.csv	New edits use clean records. Historical fault list remains staged.
+PH-02	community	PH-02.csv	30	reference plus replicate data	extension challenge	2	2	continuation/community/tracts.csv | continuation/community/replicates.csv	Adds replicate file. Shared vehicle check unnecessary for primary ranking.
+OR-01	extensions/ops	OR-01.csv	24	reference bytes	reference challenge	1	1	projects/OR-01/cases.csv	Staged 200-day reference file. Extension generates separate 400-day stream.
+VC-01	extensions/people	VC-01.csv	162	reference bytes	reference challenge	1	1	projects/VC-01/months.csv	Reference input with extension rules.
+RA-02	extensions/ops	RA-02.csv	18	reference bytes	reference challenge	2	2	projects/RA-02/proposals.csv | projects/RA-02/limits.json	Reference input with extension rules.
+HA-03	operations	HA-03/results.csv	68	new project	applied challenge	2	2	continuation/operations/HA-03/requests.csv | continuation/operations/HA-04/discharges.csv	Shares discharges with HA-04. Includes both source files.
+HA-04	operations	HA-04/results.csv	9	new project	applied challenge	1	1	continuation/operations/HA-04/discharges.csv	Case payload present in the grouped stage.
+FS-02	operations	FS-02/results.csv	12	new project	applied challenge	1	1	continuation/operations/FS-02/releases.csv	Releases checked against discharge-derived times. Batch also uses HA-04.
+HF-02	finance	HF-02.csv	144	new project	applied challenge	1	1	continuation/finance/HF-02/terms.json	Case payload present in the grouped stage.
+HI-02	informatics	trials.csv	11	new project	applied challenge	2	2	continuation/informatics/HI-02/inputs/people.csv | continuation/informatics/HI-02/inputs/visits.csv	Shared trials file. Full external parser needs a separate runtime.
+CP-01	community	CP-01.csv	9	new project	applied challenge	2	2	continuation/community/tracts.csv | continuation/community/vehicles.csv	Shares tracts with PH-02. Vehicle fields affect the score here.
+HW-03	growth	HW-03.csv	64	new project	applied challenge	1	1	continuation/growth/HW-03/inputs/openings.csv	Case payload present in the grouped stage.
+HQ-04	transfers	HQ-04.csv	5	new project	applied challenge	3	3	continuation/transfers/HQ-04/inputs/events.csv | continuation/transfers/HQ-04/inputs/form.csv | continuation/transfers/HQ-04/inputs/register.csv	Form is a blank template. Register and events supply the model.
+HS-02	growth	HS-02.csv	16	new project	applied challenge	1	1	continuation/growth/HS-02/inputs/appointments.csv	Case payload present in the grouped stage.
+DH-02	transfers	DH-02.csv	60	new project	applied challenge	2	2	continuation/transfers/DH-02/inputs/bids.csv | continuation/transfers/DH-02/inputs/evidence.csv	Case payload present in the grouped stage.
+PH-03	community	PH-03.csv	12	new project	new coding	1	1	continuation/community/directory.csv	Page identities only. Historical coding withheld for new assessment.
+CP-04	community	CP-04.csv	6	new project	applied challenge	2	2	continuation/community/routing.csv | continuation/community/referrals.csv	Case payload present in the grouped stage.
+HA-02	accessflow	HA-02.csv	12	new project	applied challenge	1	1	continuation/accessflow/HA-02/inputs/days.csv	Case payload present in the grouped stage.
+HA-05	accessflow	HA-05.csv	72	new project	applied challenge	1	1	continuation/accessflow/HA-05/inputs/units.csv	Case payload present in the grouped stage.
+OR-02	queues	OR-02.csv	8	new project	applied challenge	1	1	continuation/queues/OR-02/inputs/requests.csv	Case payload present in the grouped stage.
+OR-03	queues	OR-03.csv	45	new project	applied challenge	1	1	continuation/queues/OR-03/inputs/requests.csv	Case payload present in the grouped stage.
+PE-02	queues	PE-02.csv	8	new project	applied challenge	1	1	continuation/queues/PE-02/inputs/requests.csv	Case payload present in the grouped stage.
+HI-04	informatics	audit.csv	16	new project	applied challenge	1	1	continuation/informatics/HI-04/inputs/forms.csv	Case payload present in the grouped stage.
+HQ-01	benchmark	HQ-01.csv	4	new project	applied challenge	1	1	continuation/benchmark/input.csv	Batch includes separate HA-01 audit. Its two outputs do not feed HQ-01.
+HQ-02	escalation	HQ-02.csv	15	new project	applied challenge	2	2	continuation/escalation/HQ-02/inputs/reports.csv | continuation/escalation/HQ-02/inputs/roster.csv	Case payload present in the grouped stage.
+HQ-03	outcomes	HQ-03.csv	150	new project	applied challenge	1	1	continuation/outcomes/HQ-03/inputs/cohort.csv	Case payload present in the grouped stage.
+PE-01	outcomes	PE-01.csv	156	new project	applied challenge	1	1	continuation/outcomes/PE-01/inputs/survey.csv	Case payload present in the grouped stage.
+PE-04	escalation	PE-04.csv	21	new project	applied challenge	1	1	continuation/escalation/PE-04/inputs/complaints.csv	Case payload present in the grouped stage.
+HS-05	escalation	HS-05.csv	14	new project	applied challenge	3	3	continuation/escalation/HS-05/inputs/backlogs.csv | continuation/escalation/HS-05/inputs/context.csv | continuation/escalation/HS-05/inputs/volumes.csv	Case payload present in the grouped stage.
+HF-03	revenue	HF-03.csv	8	new project	applied challenge	1	1	continuation/revenue/HF-03/inputs/denied.csv	Case payload present in the grouped stage.
+HF-04	revenue	HF-04.csv	12	new project	applied challenge	1	1	continuation/revenue/HF-04/inputs/bookings.csv	Case payload present in the grouped stage.
+VC-02	revenue	VC-02.csv	128	new project	applied challenge	1	1	continuation/revenue/VC-02/inputs/network.csv	Case payload present in the grouped stage.
+VC-03	contracts	VC-03.csv	24	new project	applied challenge	2	2	continuation/contracts/VC-03/inputs/repairs.csv | continuation/contracts/VC-03/inputs/requests.csv	Case payload present in the grouped stage.
+VC-04	contracts	VC-04.csv	24	new project	applied challenge	2	2	continuation/contracts/VC-04/inputs/losses.csv | continuation/contracts/VC-04/inputs/terms.csv	Case payload present in the grouped stage.
+VC-05	contracts	VC-05.csv	36	new project	applied challenge	2	2	continuation/contracts/VC-05/inputs/assumptions.csv | continuation/contracts/VC-05/inputs/profiles.csv	Case payload present in the grouped stage.
+HF-05	planning	HF-05.csv	48	new project	applied challenge	1	1	continuation/planning/HF-05/inputs/districts.csv	Case payload present in the grouped stage.
+HS-01	planning	HS-01.csv	27	new project	applied challenge	1	1	continuation/planning/HS-01/inputs/phases.csv	Case payload present in the grouped stage.
+HS-04	planning	HS-04.csv	16	new project	applied challenge	2	2	continuation/planning/HS-04/inputs/calendar.csv | continuation/planning/HS-04/inputs/partners.csv	Case payload present in the grouped stage.
+RA-01	researchoffice	RA-01.csv	24	new project	applied challenge	1	1	continuation/researchoffice/RA-01/inputs/startups.csv	Case payload present in the grouped stage.
+RA-03	researchoffice	RA-03.csv	12	new project	applied challenge	1	1	continuation/researchoffice/RA-03/inputs/quarter.csv	Case payload present in the grouped stage.
+RA-04	researchoffice	RA-04.csv	10	new project	applied challenge	1	1	continuation/researchoffice/RA-04/inputs/documents.csv	Case payload present in the grouped stage.
+HS-03	readiness	HS-03.csv	54	new project	applied challenge	1	1	continuation/readiness/HS-03/inputs/teams.csv	Case payload present in the grouped stage.
+HW-04	readiness	HW-04.csv	48	new project	applied challenge	1	1	continuation/readiness/HW-04/inputs/roster.csv	Case payload present in the grouped stage.
+DH-03	rollout	DH-03.csv	18	new project	applied challenge	1	1	continuation/rollout/DH-03/inputs/week.csv	Case payload present in the grouped stage.
+DH-04	readiness	DH-04.csv	72	new project	applied challenge	1	1	continuation/readiness/DH-04/inputs/network.csv	Case payload present in the grouped stage.
+DH-05	rollout	DH-05.csv	8	new project	applied challenge	2	2	continuation/rollout/DH-05/inputs/changes.csv | continuation/rollout/DH-05/inputs/features.csv	Case payload present in the grouped stage.
+RA-05	rollout	RA-05.csv	16	new project	applied challenge	2	2	continuation/rollout/RA-05/inputs/additions.csv | continuation/rollout/RA-05/inputs/dossier.csv	Case payload present in the grouped stage.
+HI-01	informatics	audit.csv	5	new project	applied challenge	2	2	continuation/informatics/HI-01/inputs/slots.csv | continuation/informatics/HI-01/inputs/visits.csv	Case payload present in the grouped stage.
+AI-02	forecast	AI-02.csv	8	new project	applied challenge	1	1	continuation/forecast/AI-02/inputs/events.csv	Case payload present in the grouped stage.
+AI-03	forecast	AI-03.csv	16	new project	applied challenge	1	1	continuation/forecast/AI-03/inputs/areas.csv	Case payload present in the grouped stage.
+AI-04	oversight	AI-04.csv	9	new project	applied challenge	2	2	continuation/oversight/AI-04/inputs/briefs.csv | continuation/oversight/AI-04/inputs/register.csv	Shared inventory comparison with AI-05 is checked in the group.
+AI-05	oversight	AI-05.csv	9	new project	applied challenge	3	3	continuation/oversight/AI-05/inputs/briefs.csv | continuation/oversight/AI-05/inputs/cards.csv | continuation/oversight/AI-05/inputs/register.csv	Shared inventory comparison with AI-04 is checked in the group.
+HG-05	oversight	HG-05.csv	8	new project	applied challenge	3	3	continuation/oversight/HG-05/inputs/decisions.csv | continuation/oversight/HG-05/inputs/history.csv | continuation/oversight/HG-05/inputs/record.csv	Case payload present in the grouped stage.
+PH-04	outreach	PH-04.csv	45	new project	applied challenge	1	1	continuation/outreach/PH-04/inputs/areas.csv	Case payload present in the grouped stage.
+PH-05	navigation	PH-05.csv	64	new project	applied challenge	1	1	continuation/navigation/PH-05/inputs/steps.csv	Case payload present in the grouped stage.
+PE-03	navigation	PE-03.csv	36	new project	applied challenge	1	1	continuation/navigation/PE-03/inputs/labels.csv	Case payload present in the grouped stage.
+PE-05	navigation	PE-05.csv	32	new project	applied challenge	1	1	continuation/navigation/PE-05/inputs/controls.csv	Case payload present in the grouped stage.
+CP-03	outreach	CP-03.csv	14	new project	applied challenge	1	1	continuation/outreach/CP-03/inputs/referrals.csv	Case payload present in the grouped stage.
+HE-05	outreach	HE-05.csv	72	new project	applied challenge	1	1	continuation/outreach/HE-05/inputs/tasks.csv	Case payload present in the grouped stage.
+SP-01	populations	SP-01.csv	12	new project	applied challenge	1	1	continuation/populations/SP-01/inputs/routes.csv	Case payload present in the grouped stage.
+SP-02	populations	SP-02.csv	4	new project	applied challenge	1	1	continuation/populations/SP-02/inputs/schedule.csv	Case payload present in the grouped stage.
+SP-03	coordination	SP-03.csv	5	new project	applied challenge	1	1	continuation/coordination/SP-03/inputs/tasks.csv	Case payload present in the grouped stage.
+SP-04	populations	SP-04.csv	12	new project	applied challenge	1	1	continuation/populations/SP-04/inputs/schedule.csv	Case payload present in the grouped stage.
+SP-05	coordination	SP-05.csv	18	new project	applied challenge	2	2	continuation/coordination/SP-05/inputs/families.csv | continuation/coordination/SP-05/inputs/windows.csv	Case payload present in the grouped stage.
+EX-04	coordination	EX-04.csv	12	new project	applied challenge	2	2	continuation/coordination/EX-04/inputs/files.csv | continuation/coordination/EX-04/inputs/rubric.csv	Case payload present in the grouped stage.
+WR-02	movement	WR-02.csv	12	new project	applied challenge	2	2	continuation/movement/WR-02/inputs/labels.csv | continuation/movement/WR-02/inputs/signals.csv	Case payload present in the grouped stage.
+WR-03	movement	WR-03.csv	12	new project	applied challenge	2	2	continuation/movement/WR-03/inputs/labels.csv | continuation/movement/WR-03/inputs/signals.csv	Case payload present in the grouped stage.
+WR-04	movement	WR-04.csv	12	new project	applied challenge	2	2	continuation/movement/WR-04/inputs/labels.csv | continuation/movement/WR-04/inputs/signals.csv	Case payload present in the grouped stage.
+WR-05	movement	WR-05.csv	12	new project	applied challenge	2	2	continuation/movement/WR-05/inputs/labels.csv | continuation/movement/WR-05/inputs/signals.csv	Case payload present in the grouped stage.
+HW-05	ergonomics	HW-05.csv	12	new project	applied challenge	1	1	continuation/ergonomics/HW-05/inputs/work.csv	Case payload present in the grouped stage.
+EX-03	ergonomics	EX-03.csv	36	new project	applied challenge	1	1	continuation/ergonomics/EX-03/inputs/entries.csv	Case payload present in the grouped stage.
+HG-01	permissions	HG-01.csv	24	new project	applied challenge	2	2	continuation/permissions/HG-01/inputs/matrix.csv | continuation/permissions/HG-01/inputs/tasks.csv	Case payload present in the grouped stage.
+HG-02	permissions	HG-02.csv	15	new project	applied challenge	1	1	continuation/permissions/HG-02/inputs/motion.csv	Case payload present in the grouped stage.
+HG-04	permissions	HG-04.csv	36	new project	applied challenge	2	2	continuation/permissions/HG-04/inputs/commitments.csv | continuation/permissions/HG-04/inputs/files.csv	Case payload present in the grouped stage.
+HP-02	choices	HP-02.csv	6	new project	applied challenge	1	1	continuation/choices/HP-02/inputs/copy.csv	Case payload present in the grouped stage.
+HP-03	choices	HP-03.csv	12	new project	applied challenge	1	1	continuation/choices/HP-03/inputs/notices.csv	Case payload present in the grouped stage.
+HP-05	choices	HP-05.csv	9	new project	applied challenge	2	2	continuation/choices/HP-05/inputs/history.csv | continuation/choices/HP-05/inputs/jobs.csv	Case payload present in the grouped stage.
+HC-01	transport	HC-01.csv	504	new project	applied challenge	1	1	continuation/transport/HC-01/inputs/report.csv	Case payload present in the grouped stage.
+HC-02	transport	HC-02.csv	36	new project	applied challenge	1	1	continuation/transport/HC-02/inputs/shifts.csv	Case payload present in the grouped stage.
+HC-03	transport	HC-03.csv	40	new project	applied challenge	1	1	continuation/transport/HC-03/inputs/changes.csv	Case payload present in the grouped stage.
+HC-04	continuity	HC-04.csv	324	new project	applied challenge	1	1	continuation/continuity/HC-04/inputs/demand.csv	Case payload present in the grouped stage.
+HC-05	continuity	HC-05.csv	48	new project	applied challenge	1	1	continuation/continuity/HC-05/inputs/reports.csv	Case payload present in the grouped stage.
+HG-03	continuity	HG-03.csv	16	new project	applied challenge	2	2	continuation/continuity/HG-03/inputs/paper.csv | continuation/continuity/HG-03/inputs/restored.csv	Case payload present in the grouped stage.
+GH-01	comparison	GH-01.csv	16	new project	applied challenge	1	1	continuation/comparison/GH-01/inputs/routes.csv	Case payload present in the grouped stage.
+GH-02	comparison	GH-02.csv	18	new project	applied challenge	1	1	continuation/comparison/GH-02/inputs/claims.csv	Case payload present in the grouped stage.
+GH-03	comparison	GH-03.csv	12	new project	applied challenge	1	1	continuation/comparison/GH-03/inputs/indicators.csv	Case payload present in the grouped stage.
+GH-04	comparison	GH-04.csv	24	new project	applied challenge	1	1	continuation/comparison/GH-04/inputs/itineraries.csv	Case payload present in the grouped stage.
+HP-01	comparison	HP-01.csv	24	new project	applied challenge	1	1	continuation/comparison/HP-01/inputs/reviews.csv	Case payload present in the grouped stage.
+HP-04	comparison	HP-04.csv	24	new project	applied challenge	1	1	continuation/comparison/HP-04/inputs/demand.csv	Case payload present in the grouped stage.
+SC-02	supplies	SC-02.csv	18	new project	applied challenge	1	1	continuation/supplies/SC-02/inputs/orders.csv	Case payload present in the grouped stage.
+SC-03	supplies	SC-03.csv	48	new project	applied challenge	3	3	continuation/supplies/SC-03/inputs/costs.csv | continuation/supplies/SC-03/inputs/fleet.csv | continuation/supplies/SC-03/inputs/terms.csv	Case payload present in the grouped stage.
+SC-04	supplies	SC-04.csv	36	new project	applied challenge	1	1	continuation/supplies/SC-04/inputs/bids.csv	Case payload present in the grouped stage.
+SC-05	supplies	SC-05.csv	12	new project	applied challenge	1	1	continuation/supplies/SC-05/inputs/packages.csv	Case payload present in the grouped stage.
+FS-01	facility	FS-01.csv	12	new project	applied challenge	2	2	continuation/facility/FS-01/inputs/edges.csv | continuation/facility/FS-01/inputs/trips.csv	Case payload present in the grouped stage.
+FS-05	facility	FS-05.csv	20	new project	applied challenge	1	1	continuation/facility/FS-05/inputs/weeks.csv	Case payload present in the grouped stage.
+EX-02	energy	EX-02.csv	12	new project	applied challenge	2	2	continuation/energy/EX-02/inputs/capacity.csv | continuation/energy/EX-02/inputs/services.csv	Case payload present in the grouped stage.
+EX-05	energy	EX-05.csv	12	new project	applied challenge	1	1	continuation/energy/EX-05/inputs/shocks.csv	Case payload present in the grouped stage.
+FS-03	energy	FS-03.csv	9	new project	applied challenge	1	1	continuation/energy/FS-03/inputs/order_groups.csv	Case payload present in the grouped stage.
+FS-04	energy	FS-04.csv	12	new project	applied challenge	1	1	continuation/energy/FS-04/inputs/lighting.csv	Case payload present in the grouped stage.
+CP-05	preparedness	CP-05.csv	18	new project	applied challenge	1	1	continuation/preparedness/CP-05/inputs/areas.csv	Case payload present in the grouped stage.
+OR-04	preparedness	OR-04.csv	12	new project	applied challenge	2	2	continuation/preparedness/OR-04/inputs/calls.csv | continuation/preparedness/OR-04/inputs/travel.csv	Case payload present in the grouped stage.
+OR-05	preparedness	OR-05.csv	24	new project	applied challenge	1	1	continuation/preparedness/OR-05/inputs/requests.csv	Case payload present in the grouped stage.
+GH-05	comparison	GH-05.csv	5	new project	applied challenge	1	1	continuation/comparison/GH-05/inputs/workforce.csv	Case payload present in the grouped stage.
+HE-01	training	HE-01.csv	24	new project	applied challenge	1	1	continuation/training/HE-01/inputs/tasks.csv	Case payload present in the grouped stage.
+HE-02	training	HE-02.csv	64	new project	applied challenge	1	1	continuation/training/HE-02/inputs/attendance.csv	Case payload present in the grouped stage.
+HE-03	training	HE-03.csv	256	new project	applied challenge	2	2	continuation/training/HE-03/inputs/practice.csv | continuation/training/HE-03/inputs/queue.csv	Case payload present in the grouped stage.
+HE-04	training	HE-04.csv	36	new project	new coding	2	2	continuation/training/HE-04/inputs/case.md | continuation/training/HE-04/inputs/responses.csv	Scripts and case only. Instructor features score historical classifications.

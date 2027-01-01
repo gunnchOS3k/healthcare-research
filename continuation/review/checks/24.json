@@ -1,0 +1,107 @@
+{
+ "utc": "2026-12-27T19:50:39.717129+00:00",
+ "lookup": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=31108511,32284849,32298170,34125071,34460182,35340826,35617593,35673158,35692853,36264782,36926284,37079871",
+ "records": {
+  "31108511": {
+   "title": "Leveraging Telehealth to Improve Health Care Access in Rural America: It Takes More Than Bandwidth.",
+   "types": [
+    "Editorial",
+    "Comment"
+   ],
+   "links": [
+    [
+     "CommentOn",
+     "31108509"
+    ]
+   ]
+  },
+  "32284849": {
+   "title": "Improving emergency department resource planning: a multiple case study.",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "32298170": {
+   "title": "Transportation Barriers to Health Care in the United States: Findings From the National Health Interview Survey, 1997-2017.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "34125071": {
+   "title": "Neighborhood Broadband and Use of Telehealth Among Older Adults: Cross-sectional Study of National Survey Data Linked With Census Data.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "34460182": {
+   "title": "Modeling financial outcomes and quantifying risk in episode-based payment models.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "links": []
+  },
+  "35340826": {
+   "title": "Surgical scheduling by Fuzzy model considering inpatient beds shortage under uncertain surgery durations.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "35617593": {
+   "title": "Evaluating the Costs of Nurse Burnout-Attributed Turnover: A Markov Modeling Approach.",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "links": []
+  },
+  "35673158": {
+   "title": "Impact of the Automation of Inpatient Bed Management to Reduce the Emergency Service Waiting Time.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "35692853": {
+   "title": "Rural Access and Usage of Patient Portals: A 2019 Health Information National Trends Survey Analysis.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "36264782": {
+   "title": "Envisioning the use of in-situ arm movement data in stroke rehabilitation: Stroke survivors' and occupational therapists' perspectives.",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "links": []
+  },
+  "36926284": {
+   "title": "A Two-Stage Optimization Approach for Healthcare Facility Location- Allocation Problems With Service Delivering Based on Genetic Algorithm.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": []
+  },
+  "37079871": {
+   "title": "Equity and Inclusion in Pediatric Gastroenterology Telehealth: A Study of Demographic, Socioeconomic, and Digital Disparities.",
+   "types": [
+    "Journal Article"
+   ],
+   "links": [
+    [
+     "CommentIn",
+     "37346014"
+    ]
+   ]
+  }
+ }
+}

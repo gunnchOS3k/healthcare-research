@@ -1,0 +1,80 @@
+{
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A41492532+OR+EXT_ID%3A42829400+OR+EXT_ID%3A36264782+OR+EXT_ID%3A43233514+OR+EXT_ID%3A42978333%29&format=json&pageSize=20&resultType=core",
+ "utc": "2026-12-27T20:20:35.229526+00:00",
+ "records": {
+  "C01": {
+   "pmid": "41492532",
+   "title": "A hybrid approach for real-time hand tracking using fiducial markers and inertial sensors.",
+   "pmcid": "PMC12765117",
+   "doi": "10.1016/j.mex.2025.103609",
+   "characters": 1707,
+   "description_digest": "869992d0a86205e27fa3a83c8d9e54a42bcda2838156927ee93f1bdf0aede39a",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "C02": {
+   "pmid": "42829400",
+   "title": "The association between upper limb motor performances and gait dynamics in essential tremor: an emerging relationship.",
+   "pmcid": "PMC13893848",
+   "doi": "10.1007/s00702-026-03302-0",
+   "characters": 1761,
+   "description_digest": "a0e1d863664404fb21a272f47a2f847d09e3732caffee5e6bf9fd14c09918a77",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "C03": {
+   "pmid": "36264782",
+   "title": "Envisioning the use of in-situ arm movement data in stroke rehabilitation: Stroke survivors' and occupational therapists' perspectives.",
+   "pmcid": "PMC9584451",
+   "doi": "10.1371/journal.pone.0274142",
+   "characters": 2169,
+   "description_digest": "5a8b00a0e108d64063ceb282a875cd1a4ddc63fc341302222140cbbebf4cf649",
+   "types": {
+    "pubType": [
+     "research-article",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ]
+   },
+   "notices": null
+  },
+  "C04": {
+   "pmid": "43233514",
+   "title": "Impact of Electrode Size and Location on Electromyography and Myoelectric Control at the Wrist.",
+   "pmcid": null,
+   "doi": "10.1088/1741-2552/aed2e0",
+   "characters": 1985,
+   "description_digest": "4b4c59cad40df1036c240a1a99daba405c8bb4270319adb5299195c13bac6ca9",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  },
+  "C05": {
+   "pmid": "42978333",
+   "title": "Artificial intelligence in occupational ergonomics: A bibliometric analysis.",
+   "pmcid": null,
+   "doi": "10.1177/10519815261493101",
+   "characters": 2058,
+   "description_digest": "e5851a70c4b6fa52a3296bbe1c30c98afa4f861883e120b840c891984c5b56e4",
+   "types": {
+    "pubType": [
+     "Journal Article"
+    ]
+   },
+   "notices": null
+  }
+ }
+}

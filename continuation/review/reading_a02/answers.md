@@ -1,0 +1,9 @@
+# Instructor check · opening information
+
+1. Earlier intake moves demand to the bay queue. An occupied bay can make extra intake less useful.
+2. A negative value favors the bay. At zero occupied, the training values at no rush and rush are approximately −0.119 and +1.456 minutes. Their arithmetic mean is positive.
+3. Fixed and rush-only always take the seventh bay. Occupancy alone takes a desk when zero bays are occupied. Both signals together use the desk only at six opening requests and zero occupied. See [the original decisions](locked.csv).
+4. Only one state switches under the two-signal choice. For each draw use (desk − bay) at that one state divided by six. The other five changes are zero. The [day file](paired.csv) contains the worked primary and stale comparisons.
+5. In the primary regime the paired change is −0.262876 minute with simulation standard error 0.021194. An approximate interval is −0.304417 to −0.221335 minute. The change over one hour goes the other way at +0.214 percentage point. All three alternate regimes have nonnegative sample changes. The very small high-mixture difference is uncertain.
+6. Writing the accurate endpoint as a and stale endpoint as b, the zero crossing is −a/(b−a) when the signs differ. Here the primary crossing is about 76.24%. With half stale, the change is −0.090484 minute. The other settings have no interior crossing. A different error mechanism could yield a different conclusion.
+7. The change is about 15.8 seconds. The same requests drive six state replays and their two arms. Pooling all rows would lose the dependence structure. The hindsight comparison cannot guide an opening choice. Ask a reviewer to change the state weights and see whether the proposed rule survives. Preserve a private record of assistance and disagreement. No automated pass implies human reconstruction.

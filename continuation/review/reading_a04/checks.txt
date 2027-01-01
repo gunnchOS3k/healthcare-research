@@ -1,0 +1,26 @@
+Fri Jan  1 16:58:16 UTC 2027
+Python 3.14.7
+design.md: OK
+public.csv: OK
+routes.md: OK
+../../../projects/HW-01/cohorts.csv: OK
+../../../projects/HW-01/results/cohorts_summary.csv: OK
+../../../projects/HW-01/results/common_mix.csv: OK
+../../../projects/HW-01/results/exit_grid.csv: OK
+../../../projects/HW-01/results/response_grid.csv: OK
+../../labs/HW-01/comparison.csv: OK
+../workforce/results/bounds.csv: OK
+../retention_overlap/results/A04.csv: OK
+../reading_g14/results/exposure.csv: OK
+test_byte_rebuild (test_audit.Check.test_byte_rebuild) ... ok
+test_failures_and_empty_strata (test_audit.Check.test_failures_and_empty_strata) ... ok
+test_item_bounds_via_joint_counts (test_audit.Check.test_item_bounds_via_joint_counts) ... ok
+test_observationally_indistinguishable_main (test_audit.Check.test_observationally_indistinguishable_main) ... ok
+test_public_aggregate_arithmetic (test_audit.Check.test_public_aggregate_arithmetic) ... ok
+test_ratio_envelope_without_target_rounding (test_audit.Check.test_ratio_envelope_without_target_rounding) ... ok
+test_standardization_shift_and_selection (test_audit.Check.test_standardization_shift_and_selection) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.194s
+
+OK

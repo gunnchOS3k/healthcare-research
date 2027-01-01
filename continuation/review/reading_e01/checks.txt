@@ -1,0 +1,34 @@
+Fri Jan  1 17:25:43 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+external.csv: OK
+../../permissions/HG-02/inputs/motion.csv: OK
+../../permissions/results/HG-02.csv: OK
+../../labs/HG-02/comparison.csv: OK
+../retention/results/HG-02.csv: OK
+../retention/results/transfers.csv: OK
+../../permissions/run.py: OK
+../retention/measure.py: OK
+../choice_review/design.md: OK
+extension.md: OK
+replay.py: OK
+results/choices.csv: OK
+results/controls.csv: OK
+results/counts.csv: OK
+results/intervals.csv: OK
+results/published.csv: OK
+results/sizes.csv: OK
+test_ambiguity_and_limits (test_replay.Check.test_ambiguity_and_limits) ... ok
+test_exact_rebuild (test_replay.Check.test_exact_rebuild) ... ok
+test_external_printed_rates (test_replay.Check.test_external_printed_rates) ... ok
+test_fixed (test_replay.Check.test_fixed) ... ok
+test_inputs_and_controls (test_replay.Check.test_inputs_and_controls) ... ok
+test_mixed (test_replay.Check.test_mixed) ... ok
+test_structural_bound (test_replay.Check.test_structural_bound) ... ok
+test_summary (test_replay.Check.test_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.326s
+
+OK

@@ -1,0 +1,46 @@
+Fri Jan  1 16:04:06 UTC 2027
+Python 3.14.7
+design.md: OK
+frozen.txt: OK
+routes.md: OK
+../../../projects/EX-01/assumptions.json: OK
+../../../projects/EX-01/arrivals.csv: OK
+../../../projects/EX-01/run.py: OK
+../../../projects/EX-01/results/ledger.csv: OK
+../../../projects/EX-01/results/daily.csv: OK
+../../../projects/EX-01/results/decisions.csv: OK
+../../../projects/EX-01/results/summary.csv: OK
+../metadata/A01.json: OK
+../primary/register.csv: OK
+controls 1
+original 6
+external 17
+decisions 164
+days 480
+links 3801
+single 388
+trace 112
+refinement.md: OK
+refinement_utc.txt: OK
+replay.py: OK
+inputs.sha256: OK
+results/controls.csv: OK
+results/days.csv: OK
+results/decisions.csv: OK
+results/external.csv: OK
+results/links.csv: OK
+results/original.csv: OK
+results/single.csv: OK
+results/trace.csv: OK
+32 post hoc paired checks, four matched endpoints.
+test_all_comparisons_with_separate_clock (test_linkage.Integration.test_all_comparisons_with_separate_clock) ... ok
+test_all_single_pair_overtakes (test_linkage.Integration.test_all_single_pair_overtakes) ... ok
+test_controls_and_identity (test_linkage.Integration.test_controls_and_identity) ... ok
+test_fresh_files (test_linkage.Integration.test_fresh_files) ... ok
+test_pairing_example_and_horizon (test_linkage.Integration.test_pairing_example_and_horizon) ... ok
+test_published_arithmetic (test_linkage.Integration.test_published_arithmetic) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.986s
+
+OK

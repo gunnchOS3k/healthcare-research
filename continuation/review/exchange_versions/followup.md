@@ -1,0 +1,5 @@
+# Focused follow-up after observing the initial decisions
+
+1 January 2027 UTC. How much additional adjudicated evidence is necessary when each visible log already includes buckets? Consider only six truthful binary facts attainable from an independent record. For each of the three amendments, did it take effect by tick 5 inclusive? For each pair, did the first amendment precede the other? A direct export identifier and exact times are unavailable here.
+
+Find the minimum number of further questions needed in the worst case for each log under bucket, bucket with order, bucket with cutoff flags and both. Choose each next question from the remaining feasible histories, without using the returned values. Among equal worst depths choose the first in the declared sequence (count, loss, speed cutoff questions then count–loss, count–speed and loss–speed precedence). Compare the smallest fixed subset of facts that resolves the same log without adaptation. Count weighted path lengths over the existing 504 histories for this tie rule. This does not optimize mean cost, infer response chances or establish what a human could obtain.

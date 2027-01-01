@@ -1,0 +1,10 @@
+setting,verified_pct,gain_pp,alerts,false_alerts,missed_errors,minutes_per_form,passes
+"Detect all, 2 min per alert",96.666667,2.5,17,8,0,13.283333,1
+"Detect all, 6 min per alert",96.666667,2.5,17,8,0,13.85,1
+"Detect all, 12 min per alert",96.666667,2.5,17,8,0,14.7,0
+"Miss every 2, 2 min per alert",93.333333,-0.833333,13,8,4,13.216667,0
+"Miss every 2, 6 min per alert",93.333333,-0.833333,13,8,4,13.65,0
+"Miss every 2, 12 min per alert",93.333333,-0.833333,13,8,4,14.3,0
+"Miss every 4, 2 min per alert",95.0,0.833333,15,8,2,13.25,1
+"Miss every 4, 6 min per alert",95.0,0.833333,15,8,2,13.75,1
+"Miss every 4, 12 min per alert",95.0,0.833333,15,8,2,14.5,0

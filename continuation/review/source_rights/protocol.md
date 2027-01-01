@@ -1,0 +1,10 @@
+# R34 • Private practice provenance screen
+
+1 January 2027 UTC • G3 evidence only. The project-level gate asks about origin, permitted use and ethics. No gate is passed by this exercise. Do not send data, inspect people, seek approvals or change distribution.
+
+After inspecting the catalogs, project routes and exceptions, fix the following checks before recalculation.
+
+1. Take the 120 handoff IDs in order. Join on project ID, then on exact member name within each assignment. Cross-check the original projects registry, original cases and source keys, private project and lesson records, module declarations, applied replay record, practice input catalog, actual ZIP members, direct source files and separate decision links. Require an exact source path even when filenames or bytes coincide. Hold on unknown routes, duplicate keys, missing or added members, substitutions, drift in source or linked output, or inconsistent metadata.
+2. Read every public or mixed case individually. Separate values in the kit from rules in the challenge, linked decision scenarios and further evidence elsewhere. Audit available public controls by geography, release, denominator, scope and missingness. Keep historical page codes out of the directory list. No joining at person level.
+3. Compare exact shared files across assignments without assuming copied direction. Test nonidentical derivations separately. Independently reconstruct the rounded opening-day visit stream, timing formulas and relationship of the historical first day to the executive fixture. Run only the fifteen inspected, pinned, offline synthetic generators in fresh temporary copies. Report mismatches without changing inputs.
+4. Produce a per-project decision table, file-to-origin map, shared-byte groups and aggregate checks. Test controlled failures on copies in memory. Do not save input rows, links to individuals, source excerpts, source pages or generated records. Existing studies and unrelated archives remain unchanged. A source statement or successful replay cannot demonstrate ownership, consent, absence of identifiers, real-world performance or determination by an ethics body.

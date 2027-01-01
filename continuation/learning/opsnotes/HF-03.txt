@@ -1,0 +1,5 @@
+Reconstruction details
+
+Start on calendar day one and admit each newly denied claim before that day’s filings. Apply the chosen sorting rule to all claims available that day. Success of one indicates approval. Filing capacity limits only filing. Decisions and payments need no further staff slot.
+
+At the denial day plus 60, first test whether filing has occurred, then whether a decision has occurred. If decided, classify failed claims separately. On approved claims test whether payment has arrived. Include events exactly on the cutoff. Unpaid dollars at age 60 include every category except paid. Compare age-based collections to receipts on or before calendar day 90 without counting missing payment dates as cash.

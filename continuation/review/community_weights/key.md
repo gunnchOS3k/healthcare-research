@@ -1,0 +1,9 @@
+# Answer key • CP-01 sensitivity
+
+1. Lake 109 scores 100 × 209 / 915 = 22.841530 points. Lake 118 scores 100 × 451 / 2,007 = 22.471350. The lead is approximately 0.370180 points.
+2. In fraction units, the lead starts at 2,266 / 612,135. Each unit transferred reduces it by (83 − 64)/305 + (224 − 96)/669 = 51,751 / 204,045. Divide the initial lead by this slope. The result is 2,266 / 155,253, about 0.0145955312 of the weight budget. This is 1.45955312 percentage points. Lake 109 keeps the tie because its full ID sorts earlier.
+3. With t = 0.015, Lake 118 leads by approximately 0.010258 points and replaces Lake 109. One comparison proves that a change is possible there. Proving no smaller move works requires considering every one of the 10 × 191 selected-versus-outside pairs and the best transfer direction for each. The [separate check](independent.py) verifies the nearest distance from the exact polygon as well.
+4. Porter 504.07 scores 100 × 334 / (3 × 1,229) = 9.058855. Replace the lowest-ranked selected tract, Lake 109. Summed score falls 13.782675 points, or 1.378267 per place. The other two counties remain represented.
+5. The two-domain choice gives weights 25%, 25% and 50%, keeping eight of ten, all ten of its selections in Lake County. The weights reflect a hypothetical definition of domains. Even the alternative based on observed regional totals requires a choice to prioritize prevalence.
+
+The geometric area describes where an algebraic scoring rule preserves the same selection. A probability would require a justified distribution of preference weights. The administrative source has no such information. A real priority-setting exercise would need an authorized, accessible process, an explicit sampling or representation plan, measurement of priorities and independent review of missing voices. No outreach or endorsement is implied.

@@ -1,0 +1,5 @@
+Reconstruction details
+
+All prices, weights and limits apply to one lot. Required quantities are already in lots. For each item use the demand after adding any extra lot. The largest light quantity is the smaller of that demand and the adjusted limit. Standard quantity is the balance. Multiply lot counts directly by the stated costs and grams.
+
+Count all distinct mixes at or below the budget. To break a remaining tie after waste and cost choose the smaller light quantity in the first alphabetic product where quantities differ. Compare the cost of the cheapest full-demand mix against the cap. Report only a positive shortfall as extra funding and leave selected quantities unavailable when infeasible.

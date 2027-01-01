@@ -1,0 +1,13 @@
+phase,channel,arm,screened,repeat,short_window,eligible,known,events,clear,unresolved,missing_pct
+Initial,Both,A,112,5,7,100,80,8,72,20,20.0
+Initial,Both,B,111,6,5,100,90,12,78,10,10.0
+Initial,phone,A,65,3,2,60,52,5,47,8,13.333333
+Initial,phone,B,50,4,1,45,39,6,33,6,13.333333
+Initial,web,A,47,2,5,40,28,3,25,12,30.0
+Initial,web,B,61,2,4,55,51,6,45,4,7.272727
+Reconciled,Both,A,112,5,7,100,93,15,78,7,7.0
+Reconciled,Both,B,111,6,5,100,98,13,85,2,2.0
+Reconciled,phone,A,65,3,2,60,57,7,50,3,5.0
+Reconciled,phone,B,50,4,1,45,44,7,37,1,2.222222
+Reconciled,web,A,47,2,5,40,36,8,28,4,10.0
+Reconciled,web,B,61,2,4,55,54,6,48,1,1.818182

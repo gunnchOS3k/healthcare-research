@@ -1,0 +1,10 @@
+test_independent_accounting (test_practice.Practice.test_independent_accounting) ... ok
+test_raw_inputs (test_practice.Practice.test_raw_inputs) ... ok
+test_rebuild (test_practice.Practice.test_rebuild) ... ok
+test_strict_blind_contents (test_practice.Practice.test_strict_blind_contents) ... ok
+test_ties_and_boundaries (test_practice.Practice.test_ties_and_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.544s
+
+OK

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 438" font-family="sans-serif" fill="#103644"><title>Mean minutes from departure to room readiness (Shifts / route in metres / service minutes)</title>
+<text x="14" y="28" font-size="18">Mean minutes from departure to room readiness</text><text x="14" y="52">Shifts / route in metres / service minutes</text>
+<text x="14" y="78">standard / 300 / 45</text>
+<rect x="443" y="65" width="73.44615384615385" height="13" fill="#007568"/>
+<text x="637" y="78">48.12</text>
+<text x="14" y="107">standard / 300 / 30</text>
+<rect x="443" y="94" width="47.69230769230769" height="13" fill="#007568"/>
+<text x="637" y="107">31.25</text>
+<text x="14" y="136">standard / 300 / 60</text>
+<rect x="443" y="123" width="104.92307692307692" height="13" fill="#007568"/>
+<text x="637" y="136">68.75</text>
+<text x="14" y="165">standard / 900 / 45</text>
+<rect x="443" y="152" width="75.73538461538462" height="13" fill="#007568"/>
+<text x="637" y="165">49.62</text>
+<text x="14" y="194">standard / 900 / 30</text>
+<rect x="443" y="181" width="49.98153846153846" height="13" fill="#007568"/>
+<text x="637" y="194">32.75</text>
+<text x="14" y="223">standard / 900 / 60</text>
+<rect x="443" y="210" width="107.21230769230769" height="13" fill="#007568"/>
+<text x="637" y="223">70.25</text>
+<text x="14" y="252">staggered / 300 / 45</text>
+<rect x="443" y="239" width="143.07692307692307" height="13" fill="#007568"/>
+<text x="637" y="252">93.75</text>
+<text x="14" y="281">staggered / 300 / 30</text>
+<rect x="443" y="268" width="104.92307692307692" height="13" fill="#007568"/>
+<text x="637" y="281">68.75</text>
+<text x="14" y="310">staggered / 300 / 60</text>
+<rect x="443" y="297" width="186.0" height="13" fill="#007568"/>
+<text x="637" y="310">121.88</text>
+<text x="14" y="339">staggered / 900 / 45</text>
+<rect x="443" y="326" width="136.20923076923077" height="13" fill="#007568"/>
+<text x="637" y="339">89.25</text>
+<text x="14" y="368">staggered / 900 / 30</text>
+<rect x="443" y="355" width="100.34461538461538" height="13" fill="#007568"/>
+<text x="637" y="368">65.75</text>
+<text x="14" y="397">staggered / 900 / 60</text>
+<rect x="443" y="384" width="179.1323076923077" height="13" fill="#007568"/>
+<text x="637" y="397">117.38</text>
+</svg>

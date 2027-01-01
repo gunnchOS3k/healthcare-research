@@ -1,0 +1,897 @@
+setting,series,week,backlog,volume,exception,metric,run,review,in_window
+count spike,S1,1,9,100,0,9,0,0,0
+count spike,S1,2,17,100,0,17,1,1,1
+count spike,S1,3,10,100,0,10,0,0,0
+count spike,S1,4,10,100,0,10,0,0,0
+count spike,S1,5,10,100,0,10,0,0,0
+count spike,S1,6,9,100,0,9,0,0,0
+count spike,S1,7,10,100,0,10,0,0,0
+count spike,S1,8,9,100,0,9,0,0,0
+count spike,S2,1,10,100,0,10,0,0,0
+count spike,S2,2,12,100,0,12,1,0,1
+count spike,S2,3,12,100,0,12,2,0,1
+count spike,S2,4,13,100,0,13,3,0,1
+count spike,S2,5,14,100,0,14,4,0,1
+count spike,S2,6,11,100,0,11,0,0,0
+count spike,S2,7,10,100,0,10,0,0,0
+count spike,S2,8,9,100,0,9,0,0,0
+count spike,S3,1,9,100,0,9,0,0,0
+count spike,S3,2,10,100,0,10,0,0,0
+count spike,S3,3,12,100,0,12,1,0,0
+count spike,S3,4,11,100,0,11,0,0,0
+count spike,S3,5,10,100,0,10,0,0,0
+count spike,S3,6,9,100,0,9,0,0,0
+count spike,S3,7,10,100,0,10,0,0,0
+count spike,S3,8,11,100,0,11,0,0,0
+count spike,S4,1,10,100,0,10,0,0,0
+count spike,S4,2,10,100,0,10,0,0,0
+count spike,S4,3,22,200,0,22,1,1,0
+count spike,S4,4,22,200,0,22,2,1,0
+count spike,S4,5,20,200,0,20,3,1,0
+count spike,S4,6,20,200,0,20,4,1,0
+count spike,S4,7,10,100,0,10,0,0,0
+count spike,S4,8,10,100,0,10,0,0,0
+count spike,S5,1,9,100,0,9,0,0,0
+count spike,S5,2,13,100,0,13,1,0,1
+count spike,S5,3,,100,1,,0,0,1
+count spike,S5,4,14,100,0,14,1,0,1
+count spike,S5,5,13,100,0,13,2,0,1
+count spike,S5,6,12,100,0,12,3,0,1
+count spike,S5,7,11,100,0,11,0,0,0
+count spike,S5,8,9,100,0,9,0,0,0
+count spike,S6,1,9,100,0,9,0,0,0
+count spike,S6,2,12,100,0,12,1,0,1
+count spike,S6,3,15,100,0,15,2,0,1
+count spike,S6,4,16,100,0,16,3,1,1
+count spike,S6,5,16,100,0,16,4,1,1
+count spike,S6,6,17,100,0,17,5,1,1
+count spike,S6,7,12,100,0,12,6,0,1
+count spike,S6,8,11,100,0,11,0,0,0
+count spike,S7,1,5,50,0,5,0,0,0
+count spike,S7,2,6,50,0,6,0,0,1
+count spike,S7,3,7,50,0,7,0,0,1
+count spike,S7,4,7,50,0,7,0,0,1
+count spike,S7,5,8,50,0,8,0,0,1
+count spike,S7,6,9,50,0,9,0,0,1
+count spike,S7,7,5,50,0,5,0,0,0
+count spike,S7,8,5,50,0,5,0,0,0
+count spike,S8,1,10,100,0,10,0,0,0
+count spike,S8,2,10,100,0,10,0,0,0
+count spike,S8,3,20,0,1,,0,0,0
+count spike,S8,4,10,100,0,10,0,0,0
+count spike,S8,5,11,100,0,11,0,0,0
+count spike,S8,6,10,100,0,10,0,0,0
+count spike,S8,7,10,100,0,10,0,0,0
+count spike,S8,8,11,100,0,11,0,0,0
+count persistent 3 weeks,S1,1,9,100,0,9,0,0,0
+count persistent 3 weeks,S1,2,17,100,0,17,1,0,1
+count persistent 3 weeks,S1,3,10,100,0,10,0,0,0
+count persistent 3 weeks,S1,4,10,100,0,10,0,0,0
+count persistent 3 weeks,S1,5,10,100,0,10,0,0,0
+count persistent 3 weeks,S1,6,9,100,0,9,0,0,0
+count persistent 3 weeks,S1,7,10,100,0,10,0,0,0
+count persistent 3 weeks,S1,8,9,100,0,9,0,0,0
+count persistent 3 weeks,S2,1,10,100,0,10,0,0,0
+count persistent 3 weeks,S2,2,12,100,0,12,1,0,1
+count persistent 3 weeks,S2,3,12,100,0,12,2,0,1
+count persistent 3 weeks,S2,4,13,100,0,13,3,1,1
+count persistent 3 weeks,S2,5,14,100,0,14,4,1,1
+count persistent 3 weeks,S2,6,11,100,0,11,0,0,0
+count persistent 3 weeks,S2,7,10,100,0,10,0,0,0
+count persistent 3 weeks,S2,8,9,100,0,9,0,0,0
+count persistent 3 weeks,S3,1,9,100,0,9,0,0,0
+count persistent 3 weeks,S3,2,10,100,0,10,0,0,0
+count persistent 3 weeks,S3,3,12,100,0,12,1,0,0
+count persistent 3 weeks,S3,4,11,100,0,11,0,0,0
+count persistent 3 weeks,S3,5,10,100,0,10,0,0,0
+count persistent 3 weeks,S3,6,9,100,0,9,0,0,0
+count persistent 3 weeks,S3,7,10,100,0,10,0,0,0
+count persistent 3 weeks,S3,8,11,100,0,11,0,0,0
+count persistent 3 weeks,S4,1,10,100,0,10,0,0,0
+count persistent 3 weeks,S4,2,10,100,0,10,0,0,0
+count persistent 3 weeks,S4,3,22,200,0,22,1,0,0
+count persistent 3 weeks,S4,4,22,200,0,22,2,0,0
+count persistent 3 weeks,S4,5,20,200,0,20,3,1,0
+count persistent 3 weeks,S4,6,20,200,0,20,4,1,0
+count persistent 3 weeks,S4,7,10,100,0,10,0,0,0
+count persistent 3 weeks,S4,8,10,100,0,10,0,0,0
+count persistent 3 weeks,S5,1,9,100,0,9,0,0,0
+count persistent 3 weeks,S5,2,13,100,0,13,1,0,1
+count persistent 3 weeks,S5,3,,100,1,,0,0,1
+count persistent 3 weeks,S5,4,14,100,0,14,1,0,1
+count persistent 3 weeks,S5,5,13,100,0,13,2,0,1
+count persistent 3 weeks,S5,6,12,100,0,12,3,1,1
+count persistent 3 weeks,S5,7,11,100,0,11,0,0,0
+count persistent 3 weeks,S5,8,9,100,0,9,0,0,0
+count persistent 3 weeks,S6,1,9,100,0,9,0,0,0
+count persistent 3 weeks,S6,2,12,100,0,12,1,0,1
+count persistent 3 weeks,S6,3,15,100,0,15,2,0,1
+count persistent 3 weeks,S6,4,16,100,0,16,3,1,1
+count persistent 3 weeks,S6,5,16,100,0,16,4,1,1
+count persistent 3 weeks,S6,6,17,100,0,17,5,1,1
+count persistent 3 weeks,S6,7,12,100,0,12,6,1,1
+count persistent 3 weeks,S6,8,11,100,0,11,0,0,0
+count persistent 3 weeks,S7,1,5,50,0,5,0,0,0
+count persistent 3 weeks,S7,2,6,50,0,6,0,0,1
+count persistent 3 weeks,S7,3,7,50,0,7,0,0,1
+count persistent 3 weeks,S7,4,7,50,0,7,0,0,1
+count persistent 3 weeks,S7,5,8,50,0,8,0,0,1
+count persistent 3 weeks,S7,6,9,50,0,9,0,0,1
+count persistent 3 weeks,S7,7,5,50,0,5,0,0,0
+count persistent 3 weeks,S7,8,5,50,0,5,0,0,0
+count persistent 3 weeks,S8,1,10,100,0,10,0,0,0
+count persistent 3 weeks,S8,2,10,100,0,10,0,0,0
+count persistent 3 weeks,S8,3,20,0,1,,0,0,0
+count persistent 3 weeks,S8,4,10,100,0,10,0,0,0
+count persistent 3 weeks,S8,5,11,100,0,11,0,0,0
+count persistent 3 weeks,S8,6,10,100,0,10,0,0,0
+count persistent 3 weeks,S8,7,10,100,0,10,0,0,0
+count persistent 3 weeks,S8,8,11,100,0,11,0,0,0
+count persistent 2 weeks,S1,1,9,100,0,9,0,0,0
+count persistent 2 weeks,S1,2,17,100,0,17,1,0,1
+count persistent 2 weeks,S1,3,10,100,0,10,0,0,0
+count persistent 2 weeks,S1,4,10,100,0,10,0,0,0
+count persistent 2 weeks,S1,5,10,100,0,10,0,0,0
+count persistent 2 weeks,S1,6,9,100,0,9,0,0,0
+count persistent 2 weeks,S1,7,10,100,0,10,0,0,0
+count persistent 2 weeks,S1,8,9,100,0,9,0,0,0
+count persistent 2 weeks,S2,1,10,100,0,10,0,0,0
+count persistent 2 weeks,S2,2,12,100,0,12,1,0,1
+count persistent 2 weeks,S2,3,12,100,0,12,2,1,1
+count persistent 2 weeks,S2,4,13,100,0,13,3,1,1
+count persistent 2 weeks,S2,5,14,100,0,14,4,1,1
+count persistent 2 weeks,S2,6,11,100,0,11,0,0,0
+count persistent 2 weeks,S2,7,10,100,0,10,0,0,0
+count persistent 2 weeks,S2,8,9,100,0,9,0,0,0
+count persistent 2 weeks,S3,1,9,100,0,9,0,0,0
+count persistent 2 weeks,S3,2,10,100,0,10,0,0,0
+count persistent 2 weeks,S3,3,12,100,0,12,1,0,0
+count persistent 2 weeks,S3,4,11,100,0,11,0,0,0
+count persistent 2 weeks,S3,5,10,100,0,10,0,0,0
+count persistent 2 weeks,S3,6,9,100,0,9,0,0,0
+count persistent 2 weeks,S3,7,10,100,0,10,0,0,0
+count persistent 2 weeks,S3,8,11,100,0,11,0,0,0
+count persistent 2 weeks,S4,1,10,100,0,10,0,0,0
+count persistent 2 weeks,S4,2,10,100,0,10,0,0,0
+count persistent 2 weeks,S4,3,22,200,0,22,1,0,0
+count persistent 2 weeks,S4,4,22,200,0,22,2,1,0
+count persistent 2 weeks,S4,5,20,200,0,20,3,1,0
+count persistent 2 weeks,S4,6,20,200,0,20,4,1,0
+count persistent 2 weeks,S4,7,10,100,0,10,0,0,0
+count persistent 2 weeks,S4,8,10,100,0,10,0,0,0
+count persistent 2 weeks,S5,1,9,100,0,9,0,0,0
+count persistent 2 weeks,S5,2,13,100,0,13,1,0,1
+count persistent 2 weeks,S5,3,,100,1,,0,0,1
+count persistent 2 weeks,S5,4,14,100,0,14,1,0,1
+count persistent 2 weeks,S5,5,13,100,0,13,2,1,1
+count persistent 2 weeks,S5,6,12,100,0,12,3,1,1
+count persistent 2 weeks,S5,7,11,100,0,11,0,0,0
+count persistent 2 weeks,S5,8,9,100,0,9,0,0,0
+count persistent 2 weeks,S6,1,9,100,0,9,0,0,0
+count persistent 2 weeks,S6,2,12,100,0,12,1,0,1
+count persistent 2 weeks,S6,3,15,100,0,15,2,1,1
+count persistent 2 weeks,S6,4,16,100,0,16,3,1,1
+count persistent 2 weeks,S6,5,16,100,0,16,4,1,1
+count persistent 2 weeks,S6,6,17,100,0,17,5,1,1
+count persistent 2 weeks,S6,7,12,100,0,12,6,1,1
+count persistent 2 weeks,S6,8,11,100,0,11,0,0,0
+count persistent 2 weeks,S7,1,5,50,0,5,0,0,0
+count persistent 2 weeks,S7,2,6,50,0,6,0,0,1
+count persistent 2 weeks,S7,3,7,50,0,7,0,0,1
+count persistent 2 weeks,S7,4,7,50,0,7,0,0,1
+count persistent 2 weeks,S7,5,8,50,0,8,0,0,1
+count persistent 2 weeks,S7,6,9,50,0,9,0,0,1
+count persistent 2 weeks,S7,7,5,50,0,5,0,0,0
+count persistent 2 weeks,S7,8,5,50,0,5,0,0,0
+count persistent 2 weeks,S8,1,10,100,0,10,0,0,0
+count persistent 2 weeks,S8,2,10,100,0,10,0,0,0
+count persistent 2 weeks,S8,3,20,0,1,,0,0,0
+count persistent 2 weeks,S8,4,10,100,0,10,0,0,0
+count persistent 2 weeks,S8,5,11,100,0,11,0,0,0
+count persistent 2 weeks,S8,6,10,100,0,10,0,0,0
+count persistent 2 weeks,S8,7,10,100,0,10,0,0,0
+count persistent 2 weeks,S8,8,11,100,0,11,0,0,0
+count persistent 4 weeks,S1,1,9,100,0,9,0,0,0
+count persistent 4 weeks,S1,2,17,100,0,17,1,0,1
+count persistent 4 weeks,S1,3,10,100,0,10,0,0,0
+count persistent 4 weeks,S1,4,10,100,0,10,0,0,0
+count persistent 4 weeks,S1,5,10,100,0,10,0,0,0
+count persistent 4 weeks,S1,6,9,100,0,9,0,0,0
+count persistent 4 weeks,S1,7,10,100,0,10,0,0,0
+count persistent 4 weeks,S1,8,9,100,0,9,0,0,0
+count persistent 4 weeks,S2,1,10,100,0,10,0,0,0
+count persistent 4 weeks,S2,2,12,100,0,12,1,0,1
+count persistent 4 weeks,S2,3,12,100,0,12,2,0,1
+count persistent 4 weeks,S2,4,13,100,0,13,3,0,1
+count persistent 4 weeks,S2,5,14,100,0,14,4,1,1
+count persistent 4 weeks,S2,6,11,100,0,11,0,0,0
+count persistent 4 weeks,S2,7,10,100,0,10,0,0,0
+count persistent 4 weeks,S2,8,9,100,0,9,0,0,0
+count persistent 4 weeks,S3,1,9,100,0,9,0,0,0
+count persistent 4 weeks,S3,2,10,100,0,10,0,0,0
+count persistent 4 weeks,S3,3,12,100,0,12,1,0,0
+count persistent 4 weeks,S3,4,11,100,0,11,0,0,0
+count persistent 4 weeks,S3,5,10,100,0,10,0,0,0
+count persistent 4 weeks,S3,6,9,100,0,9,0,0,0
+count persistent 4 weeks,S3,7,10,100,0,10,0,0,0
+count persistent 4 weeks,S3,8,11,100,0,11,0,0,0
+count persistent 4 weeks,S4,1,10,100,0,10,0,0,0
+count persistent 4 weeks,S4,2,10,100,0,10,0,0,0
+count persistent 4 weeks,S4,3,22,200,0,22,1,0,0
+count persistent 4 weeks,S4,4,22,200,0,22,2,0,0
+count persistent 4 weeks,S4,5,20,200,0,20,3,0,0
+count persistent 4 weeks,S4,6,20,200,0,20,4,1,0
+count persistent 4 weeks,S4,7,10,100,0,10,0,0,0
+count persistent 4 weeks,S4,8,10,100,0,10,0,0,0
+count persistent 4 weeks,S5,1,9,100,0,9,0,0,0
+count persistent 4 weeks,S5,2,13,100,0,13,1,0,1
+count persistent 4 weeks,S5,3,,100,1,,0,0,1
+count persistent 4 weeks,S5,4,14,100,0,14,1,0,1
+count persistent 4 weeks,S5,5,13,100,0,13,2,0,1
+count persistent 4 weeks,S5,6,12,100,0,12,3,0,1
+count persistent 4 weeks,S5,7,11,100,0,11,0,0,0
+count persistent 4 weeks,S5,8,9,100,0,9,0,0,0
+count persistent 4 weeks,S6,1,9,100,0,9,0,0,0
+count persistent 4 weeks,S6,2,12,100,0,12,1,0,1
+count persistent 4 weeks,S6,3,15,100,0,15,2,0,1
+count persistent 4 weeks,S6,4,16,100,0,16,3,0,1
+count persistent 4 weeks,S6,5,16,100,0,16,4,1,1
+count persistent 4 weeks,S6,6,17,100,0,17,5,1,1
+count persistent 4 weeks,S6,7,12,100,0,12,6,1,1
+count persistent 4 weeks,S6,8,11,100,0,11,0,0,0
+count persistent 4 weeks,S7,1,5,50,0,5,0,0,0
+count persistent 4 weeks,S7,2,6,50,0,6,0,0,1
+count persistent 4 weeks,S7,3,7,50,0,7,0,0,1
+count persistent 4 weeks,S7,4,7,50,0,7,0,0,1
+count persistent 4 weeks,S7,5,8,50,0,8,0,0,1
+count persistent 4 weeks,S7,6,9,50,0,9,0,0,1
+count persistent 4 weeks,S7,7,5,50,0,5,0,0,0
+count persistent 4 weeks,S7,8,5,50,0,5,0,0,0
+count persistent 4 weeks,S8,1,10,100,0,10,0,0,0
+count persistent 4 weeks,S8,2,10,100,0,10,0,0,0
+count persistent 4 weeks,S8,3,20,0,1,,0,0,0
+count persistent 4 weeks,S8,4,10,100,0,10,0,0,0
+count persistent 4 weeks,S8,5,11,100,0,11,0,0,0
+count persistent 4 weeks,S8,6,10,100,0,10,0,0,0
+count persistent 4 weeks,S8,7,10,100,0,10,0,0,0
+count persistent 4 weeks,S8,8,11,100,0,11,0,0,0
+count either 3 weeks,S1,1,9,100,0,9,0,0,0
+count either 3 weeks,S1,2,17,100,0,17,1,1,1
+count either 3 weeks,S1,3,10,100,0,10,0,0,0
+count either 3 weeks,S1,4,10,100,0,10,0,0,0
+count either 3 weeks,S1,5,10,100,0,10,0,0,0
+count either 3 weeks,S1,6,9,100,0,9,0,0,0
+count either 3 weeks,S1,7,10,100,0,10,0,0,0
+count either 3 weeks,S1,8,9,100,0,9,0,0,0
+count either 3 weeks,S2,1,10,100,0,10,0,0,0
+count either 3 weeks,S2,2,12,100,0,12,1,0,1
+count either 3 weeks,S2,3,12,100,0,12,2,0,1
+count either 3 weeks,S2,4,13,100,0,13,3,1,1
+count either 3 weeks,S2,5,14,100,0,14,4,1,1
+count either 3 weeks,S2,6,11,100,0,11,0,0,0
+count either 3 weeks,S2,7,10,100,0,10,0,0,0
+count either 3 weeks,S2,8,9,100,0,9,0,0,0
+count either 3 weeks,S3,1,9,100,0,9,0,0,0
+count either 3 weeks,S3,2,10,100,0,10,0,0,0
+count either 3 weeks,S3,3,12,100,0,12,1,0,0
+count either 3 weeks,S3,4,11,100,0,11,0,0,0
+count either 3 weeks,S3,5,10,100,0,10,0,0,0
+count either 3 weeks,S3,6,9,100,0,9,0,0,0
+count either 3 weeks,S3,7,10,100,0,10,0,0,0
+count either 3 weeks,S3,8,11,100,0,11,0,0,0
+count either 3 weeks,S4,1,10,100,0,10,0,0,0
+count either 3 weeks,S4,2,10,100,0,10,0,0,0
+count either 3 weeks,S4,3,22,200,0,22,1,1,0
+count either 3 weeks,S4,4,22,200,0,22,2,1,0
+count either 3 weeks,S4,5,20,200,0,20,3,1,0
+count either 3 weeks,S4,6,20,200,0,20,4,1,0
+count either 3 weeks,S4,7,10,100,0,10,0,0,0
+count either 3 weeks,S4,8,10,100,0,10,0,0,0
+count either 3 weeks,S5,1,9,100,0,9,0,0,0
+count either 3 weeks,S5,2,13,100,0,13,1,0,1
+count either 3 weeks,S5,3,,100,1,,0,0,1
+count either 3 weeks,S5,4,14,100,0,14,1,0,1
+count either 3 weeks,S5,5,13,100,0,13,2,0,1
+count either 3 weeks,S5,6,12,100,0,12,3,1,1
+count either 3 weeks,S5,7,11,100,0,11,0,0,0
+count either 3 weeks,S5,8,9,100,0,9,0,0,0
+count either 3 weeks,S6,1,9,100,0,9,0,0,0
+count either 3 weeks,S6,2,12,100,0,12,1,0,1
+count either 3 weeks,S6,3,15,100,0,15,2,0,1
+count either 3 weeks,S6,4,16,100,0,16,3,1,1
+count either 3 weeks,S6,5,16,100,0,16,4,1,1
+count either 3 weeks,S6,6,17,100,0,17,5,1,1
+count either 3 weeks,S6,7,12,100,0,12,6,1,1
+count either 3 weeks,S6,8,11,100,0,11,0,0,0
+count either 3 weeks,S7,1,5,50,0,5,0,0,0
+count either 3 weeks,S7,2,6,50,0,6,0,0,1
+count either 3 weeks,S7,3,7,50,0,7,0,0,1
+count either 3 weeks,S7,4,7,50,0,7,0,0,1
+count either 3 weeks,S7,5,8,50,0,8,0,0,1
+count either 3 weeks,S7,6,9,50,0,9,0,0,1
+count either 3 weeks,S7,7,5,50,0,5,0,0,0
+count either 3 weeks,S7,8,5,50,0,5,0,0,0
+count either 3 weeks,S8,1,10,100,0,10,0,0,0
+count either 3 weeks,S8,2,10,100,0,10,0,0,0
+count either 3 weeks,S8,3,20,0,1,,0,0,0
+count either 3 weeks,S8,4,10,100,0,10,0,0,0
+count either 3 weeks,S8,5,11,100,0,11,0,0,0
+count either 3 weeks,S8,6,10,100,0,10,0,0,0
+count either 3 weeks,S8,7,10,100,0,10,0,0,0
+count either 3 weeks,S8,8,11,100,0,11,0,0,0
+count either 2 weeks,S1,1,9,100,0,9,0,0,0
+count either 2 weeks,S1,2,17,100,0,17,1,1,1
+count either 2 weeks,S1,3,10,100,0,10,0,0,0
+count either 2 weeks,S1,4,10,100,0,10,0,0,0
+count either 2 weeks,S1,5,10,100,0,10,0,0,0
+count either 2 weeks,S1,6,9,100,0,9,0,0,0
+count either 2 weeks,S1,7,10,100,0,10,0,0,0
+count either 2 weeks,S1,8,9,100,0,9,0,0,0
+count either 2 weeks,S2,1,10,100,0,10,0,0,0
+count either 2 weeks,S2,2,12,100,0,12,1,0,1
+count either 2 weeks,S2,3,12,100,0,12,2,1,1
+count either 2 weeks,S2,4,13,100,0,13,3,1,1
+count either 2 weeks,S2,5,14,100,0,14,4,1,1
+count either 2 weeks,S2,6,11,100,0,11,0,0,0
+count either 2 weeks,S2,7,10,100,0,10,0,0,0
+count either 2 weeks,S2,8,9,100,0,9,0,0,0
+count either 2 weeks,S3,1,9,100,0,9,0,0,0
+count either 2 weeks,S3,2,10,100,0,10,0,0,0
+count either 2 weeks,S3,3,12,100,0,12,1,0,0
+count either 2 weeks,S3,4,11,100,0,11,0,0,0
+count either 2 weeks,S3,5,10,100,0,10,0,0,0
+count either 2 weeks,S3,6,9,100,0,9,0,0,0
+count either 2 weeks,S3,7,10,100,0,10,0,0,0
+count either 2 weeks,S3,8,11,100,0,11,0,0,0
+count either 2 weeks,S4,1,10,100,0,10,0,0,0
+count either 2 weeks,S4,2,10,100,0,10,0,0,0
+count either 2 weeks,S4,3,22,200,0,22,1,1,0
+count either 2 weeks,S4,4,22,200,0,22,2,1,0
+count either 2 weeks,S4,5,20,200,0,20,3,1,0
+count either 2 weeks,S4,6,20,200,0,20,4,1,0
+count either 2 weeks,S4,7,10,100,0,10,0,0,0
+count either 2 weeks,S4,8,10,100,0,10,0,0,0
+count either 2 weeks,S5,1,9,100,0,9,0,0,0
+count either 2 weeks,S5,2,13,100,0,13,1,0,1
+count either 2 weeks,S5,3,,100,1,,0,0,1
+count either 2 weeks,S5,4,14,100,0,14,1,0,1
+count either 2 weeks,S5,5,13,100,0,13,2,1,1
+count either 2 weeks,S5,6,12,100,0,12,3,1,1
+count either 2 weeks,S5,7,11,100,0,11,0,0,0
+count either 2 weeks,S5,8,9,100,0,9,0,0,0
+count either 2 weeks,S6,1,9,100,0,9,0,0,0
+count either 2 weeks,S6,2,12,100,0,12,1,0,1
+count either 2 weeks,S6,3,15,100,0,15,2,1,1
+count either 2 weeks,S6,4,16,100,0,16,3,1,1
+count either 2 weeks,S6,5,16,100,0,16,4,1,1
+count either 2 weeks,S6,6,17,100,0,17,5,1,1
+count either 2 weeks,S6,7,12,100,0,12,6,1,1
+count either 2 weeks,S6,8,11,100,0,11,0,0,0
+count either 2 weeks,S7,1,5,50,0,5,0,0,0
+count either 2 weeks,S7,2,6,50,0,6,0,0,1
+count either 2 weeks,S7,3,7,50,0,7,0,0,1
+count either 2 weeks,S7,4,7,50,0,7,0,0,1
+count either 2 weeks,S7,5,8,50,0,8,0,0,1
+count either 2 weeks,S7,6,9,50,0,9,0,0,1
+count either 2 weeks,S7,7,5,50,0,5,0,0,0
+count either 2 weeks,S7,8,5,50,0,5,0,0,0
+count either 2 weeks,S8,1,10,100,0,10,0,0,0
+count either 2 weeks,S8,2,10,100,0,10,0,0,0
+count either 2 weeks,S8,3,20,0,1,,0,0,0
+count either 2 weeks,S8,4,10,100,0,10,0,0,0
+count either 2 weeks,S8,5,11,100,0,11,0,0,0
+count either 2 weeks,S8,6,10,100,0,10,0,0,0
+count either 2 weeks,S8,7,10,100,0,10,0,0,0
+count either 2 weeks,S8,8,11,100,0,11,0,0,0
+count either 4 weeks,S1,1,9,100,0,9,0,0,0
+count either 4 weeks,S1,2,17,100,0,17,1,1,1
+count either 4 weeks,S1,3,10,100,0,10,0,0,0
+count either 4 weeks,S1,4,10,100,0,10,0,0,0
+count either 4 weeks,S1,5,10,100,0,10,0,0,0
+count either 4 weeks,S1,6,9,100,0,9,0,0,0
+count either 4 weeks,S1,7,10,100,0,10,0,0,0
+count either 4 weeks,S1,8,9,100,0,9,0,0,0
+count either 4 weeks,S2,1,10,100,0,10,0,0,0
+count either 4 weeks,S2,2,12,100,0,12,1,0,1
+count either 4 weeks,S2,3,12,100,0,12,2,0,1
+count either 4 weeks,S2,4,13,100,0,13,3,0,1
+count either 4 weeks,S2,5,14,100,0,14,4,1,1
+count either 4 weeks,S2,6,11,100,0,11,0,0,0
+count either 4 weeks,S2,7,10,100,0,10,0,0,0
+count either 4 weeks,S2,8,9,100,0,9,0,0,0
+count either 4 weeks,S3,1,9,100,0,9,0,0,0
+count either 4 weeks,S3,2,10,100,0,10,0,0,0
+count either 4 weeks,S3,3,12,100,0,12,1,0,0
+count either 4 weeks,S3,4,11,100,0,11,0,0,0
+count either 4 weeks,S3,5,10,100,0,10,0,0,0
+count either 4 weeks,S3,6,9,100,0,9,0,0,0
+count either 4 weeks,S3,7,10,100,0,10,0,0,0
+count either 4 weeks,S3,8,11,100,0,11,0,0,0
+count either 4 weeks,S4,1,10,100,0,10,0,0,0
+count either 4 weeks,S4,2,10,100,0,10,0,0,0
+count either 4 weeks,S4,3,22,200,0,22,1,1,0
+count either 4 weeks,S4,4,22,200,0,22,2,1,0
+count either 4 weeks,S4,5,20,200,0,20,3,1,0
+count either 4 weeks,S4,6,20,200,0,20,4,1,0
+count either 4 weeks,S4,7,10,100,0,10,0,0,0
+count either 4 weeks,S4,8,10,100,0,10,0,0,0
+count either 4 weeks,S5,1,9,100,0,9,0,0,0
+count either 4 weeks,S5,2,13,100,0,13,1,0,1
+count either 4 weeks,S5,3,,100,1,,0,0,1
+count either 4 weeks,S5,4,14,100,0,14,1,0,1
+count either 4 weeks,S5,5,13,100,0,13,2,0,1
+count either 4 weeks,S5,6,12,100,0,12,3,0,1
+count either 4 weeks,S5,7,11,100,0,11,0,0,0
+count either 4 weeks,S5,8,9,100,0,9,0,0,0
+count either 4 weeks,S6,1,9,100,0,9,0,0,0
+count either 4 weeks,S6,2,12,100,0,12,1,0,1
+count either 4 weeks,S6,3,15,100,0,15,2,0,1
+count either 4 weeks,S6,4,16,100,0,16,3,1,1
+count either 4 weeks,S6,5,16,100,0,16,4,1,1
+count either 4 weeks,S6,6,17,100,0,17,5,1,1
+count either 4 weeks,S6,7,12,100,0,12,6,1,1
+count either 4 weeks,S6,8,11,100,0,11,0,0,0
+count either 4 weeks,S7,1,5,50,0,5,0,0,0
+count either 4 weeks,S7,2,6,50,0,6,0,0,1
+count either 4 weeks,S7,3,7,50,0,7,0,0,1
+count either 4 weeks,S7,4,7,50,0,7,0,0,1
+count either 4 weeks,S7,5,8,50,0,8,0,0,1
+count either 4 weeks,S7,6,9,50,0,9,0,0,1
+count either 4 weeks,S7,7,5,50,0,5,0,0,0
+count either 4 weeks,S7,8,5,50,0,5,0,0,0
+count either 4 weeks,S8,1,10,100,0,10,0,0,0
+count either 4 weeks,S8,2,10,100,0,10,0,0,0
+count either 4 weeks,S8,3,20,0,1,,0,0,0
+count either 4 weeks,S8,4,10,100,0,10,0,0,0
+count either 4 weeks,S8,5,11,100,0,11,0,0,0
+count either 4 weeks,S8,6,10,100,0,10,0,0,0
+count either 4 weeks,S8,7,10,100,0,10,0,0,0
+count either 4 weeks,S8,8,11,100,0,11,0,0,0
+rate spike,S1,1,9,100,0,9,0,0,0
+rate spike,S1,2,17,100,0,17,1,1,1
+rate spike,S1,3,10,100,0,10,0,0,0
+rate spike,S1,4,10,100,0,10,0,0,0
+rate spike,S1,5,10,100,0,10,0,0,0
+rate spike,S1,6,9,100,0,9,0,0,0
+rate spike,S1,7,10,100,0,10,0,0,0
+rate spike,S1,8,9,100,0,9,0,0,0
+rate spike,S2,1,10,100,0,10,0,0,0
+rate spike,S2,2,12,100,0,12,1,0,1
+rate spike,S2,3,12,100,0,12,2,0,1
+rate spike,S2,4,13,100,0,13,3,0,1
+rate spike,S2,5,14,100,0,14,4,0,1
+rate spike,S2,6,11,100,0,11,0,0,0
+rate spike,S2,7,10,100,0,10,0,0,0
+rate spike,S2,8,9,100,0,9,0,0,0
+rate spike,S3,1,9,100,0,9,0,0,0
+rate spike,S3,2,10,100,0,10,0,0,0
+rate spike,S3,3,12,100,0,12,1,0,0
+rate spike,S3,4,11,100,0,11,0,0,0
+rate spike,S3,5,10,100,0,10,0,0,0
+rate spike,S3,6,9,100,0,9,0,0,0
+rate spike,S3,7,10,100,0,10,0,0,0
+rate spike,S3,8,11,100,0,11,0,0,0
+rate spike,S4,1,10,100,0,10,0,0,0
+rate spike,S4,2,10,100,0,10,0,0,0
+rate spike,S4,3,22,200,0,11,0,0,0
+rate spike,S4,4,22,200,0,11,0,0,0
+rate spike,S4,5,20,200,0,10,0,0,0
+rate spike,S4,6,20,200,0,10,0,0,0
+rate spike,S4,7,10,100,0,10,0,0,0
+rate spike,S4,8,10,100,0,10,0,0,0
+rate spike,S5,1,9,100,0,9,0,0,0
+rate spike,S5,2,13,100,0,13,1,0,1
+rate spike,S5,3,,100,1,,0,0,1
+rate spike,S5,4,14,100,0,14,1,0,1
+rate spike,S5,5,13,100,0,13,2,0,1
+rate spike,S5,6,12,100,0,12,3,0,1
+rate spike,S5,7,11,100,0,11,0,0,0
+rate spike,S5,8,9,100,0,9,0,0,0
+rate spike,S6,1,9,100,0,9,0,0,0
+rate spike,S6,2,12,100,0,12,1,0,1
+rate spike,S6,3,15,100,0,15,2,0,1
+rate spike,S6,4,16,100,0,16,3,1,1
+rate spike,S6,5,16,100,0,16,4,1,1
+rate spike,S6,6,17,100,0,17,5,1,1
+rate spike,S6,7,12,100,0,12,6,0,1
+rate spike,S6,8,11,100,0,11,0,0,0
+rate spike,S7,1,5,50,0,10,0,0,0
+rate spike,S7,2,6,50,0,12,1,0,1
+rate spike,S7,3,7,50,0,14,2,0,1
+rate spike,S7,4,7,50,0,14,3,0,1
+rate spike,S7,5,8,50,0,16,4,1,1
+rate spike,S7,6,9,50,0,18,5,1,1
+rate spike,S7,7,5,50,0,10,0,0,0
+rate spike,S7,8,5,50,0,10,0,0,0
+rate spike,S8,1,10,100,0,10,0,0,0
+rate spike,S8,2,10,100,0,10,0,0,0
+rate spike,S8,3,20,0,1,,0,0,0
+rate spike,S8,4,10,100,0,10,0,0,0
+rate spike,S8,5,11,100,0,11,0,0,0
+rate spike,S8,6,10,100,0,10,0,0,0
+rate spike,S8,7,10,100,0,10,0,0,0
+rate spike,S8,8,11,100,0,11,0,0,0
+rate persistent 3 weeks,S1,1,9,100,0,9,0,0,0
+rate persistent 3 weeks,S1,2,17,100,0,17,1,0,1
+rate persistent 3 weeks,S1,3,10,100,0,10,0,0,0
+rate persistent 3 weeks,S1,4,10,100,0,10,0,0,0
+rate persistent 3 weeks,S1,5,10,100,0,10,0,0,0
+rate persistent 3 weeks,S1,6,9,100,0,9,0,0,0
+rate persistent 3 weeks,S1,7,10,100,0,10,0,0,0
+rate persistent 3 weeks,S1,8,9,100,0,9,0,0,0
+rate persistent 3 weeks,S2,1,10,100,0,10,0,0,0
+rate persistent 3 weeks,S2,2,12,100,0,12,1,0,1
+rate persistent 3 weeks,S2,3,12,100,0,12,2,0,1
+rate persistent 3 weeks,S2,4,13,100,0,13,3,1,1
+rate persistent 3 weeks,S2,5,14,100,0,14,4,1,1
+rate persistent 3 weeks,S2,6,11,100,0,11,0,0,0
+rate persistent 3 weeks,S2,7,10,100,0,10,0,0,0
+rate persistent 3 weeks,S2,8,9,100,0,9,0,0,0
+rate persistent 3 weeks,S3,1,9,100,0,9,0,0,0
+rate persistent 3 weeks,S3,2,10,100,0,10,0,0,0
+rate persistent 3 weeks,S3,3,12,100,0,12,1,0,0
+rate persistent 3 weeks,S3,4,11,100,0,11,0,0,0
+rate persistent 3 weeks,S3,5,10,100,0,10,0,0,0
+rate persistent 3 weeks,S3,6,9,100,0,9,0,0,0
+rate persistent 3 weeks,S3,7,10,100,0,10,0,0,0
+rate persistent 3 weeks,S3,8,11,100,0,11,0,0,0
+rate persistent 3 weeks,S4,1,10,100,0,10,0,0,0
+rate persistent 3 weeks,S4,2,10,100,0,10,0,0,0
+rate persistent 3 weeks,S4,3,22,200,0,11,0,0,0
+rate persistent 3 weeks,S4,4,22,200,0,11,0,0,0
+rate persistent 3 weeks,S4,5,20,200,0,10,0,0,0
+rate persistent 3 weeks,S4,6,20,200,0,10,0,0,0
+rate persistent 3 weeks,S4,7,10,100,0,10,0,0,0
+rate persistent 3 weeks,S4,8,10,100,0,10,0,0,0
+rate persistent 3 weeks,S5,1,9,100,0,9,0,0,0
+rate persistent 3 weeks,S5,2,13,100,0,13,1,0,1
+rate persistent 3 weeks,S5,3,,100,1,,0,0,1
+rate persistent 3 weeks,S5,4,14,100,0,14,1,0,1
+rate persistent 3 weeks,S5,5,13,100,0,13,2,0,1
+rate persistent 3 weeks,S5,6,12,100,0,12,3,1,1
+rate persistent 3 weeks,S5,7,11,100,0,11,0,0,0
+rate persistent 3 weeks,S5,8,9,100,0,9,0,0,0
+rate persistent 3 weeks,S6,1,9,100,0,9,0,0,0
+rate persistent 3 weeks,S6,2,12,100,0,12,1,0,1
+rate persistent 3 weeks,S6,3,15,100,0,15,2,0,1
+rate persistent 3 weeks,S6,4,16,100,0,16,3,1,1
+rate persistent 3 weeks,S6,5,16,100,0,16,4,1,1
+rate persistent 3 weeks,S6,6,17,100,0,17,5,1,1
+rate persistent 3 weeks,S6,7,12,100,0,12,6,1,1
+rate persistent 3 weeks,S6,8,11,100,0,11,0,0,0
+rate persistent 3 weeks,S7,1,5,50,0,10,0,0,0
+rate persistent 3 weeks,S7,2,6,50,0,12,1,0,1
+rate persistent 3 weeks,S7,3,7,50,0,14,2,0,1
+rate persistent 3 weeks,S7,4,7,50,0,14,3,1,1
+rate persistent 3 weeks,S7,5,8,50,0,16,4,1,1
+rate persistent 3 weeks,S7,6,9,50,0,18,5,1,1
+rate persistent 3 weeks,S7,7,5,50,0,10,0,0,0
+rate persistent 3 weeks,S7,8,5,50,0,10,0,0,0
+rate persistent 3 weeks,S8,1,10,100,0,10,0,0,0
+rate persistent 3 weeks,S8,2,10,100,0,10,0,0,0
+rate persistent 3 weeks,S8,3,20,0,1,,0,0,0
+rate persistent 3 weeks,S8,4,10,100,0,10,0,0,0
+rate persistent 3 weeks,S8,5,11,100,0,11,0,0,0
+rate persistent 3 weeks,S8,6,10,100,0,10,0,0,0
+rate persistent 3 weeks,S8,7,10,100,0,10,0,0,0
+rate persistent 3 weeks,S8,8,11,100,0,11,0,0,0
+rate persistent 2 weeks,S1,1,9,100,0,9,0,0,0
+rate persistent 2 weeks,S1,2,17,100,0,17,1,0,1
+rate persistent 2 weeks,S1,3,10,100,0,10,0,0,0
+rate persistent 2 weeks,S1,4,10,100,0,10,0,0,0
+rate persistent 2 weeks,S1,5,10,100,0,10,0,0,0
+rate persistent 2 weeks,S1,6,9,100,0,9,0,0,0
+rate persistent 2 weeks,S1,7,10,100,0,10,0,0,0
+rate persistent 2 weeks,S1,8,9,100,0,9,0,0,0
+rate persistent 2 weeks,S2,1,10,100,0,10,0,0,0
+rate persistent 2 weeks,S2,2,12,100,0,12,1,0,1
+rate persistent 2 weeks,S2,3,12,100,0,12,2,1,1
+rate persistent 2 weeks,S2,4,13,100,0,13,3,1,1
+rate persistent 2 weeks,S2,5,14,100,0,14,4,1,1
+rate persistent 2 weeks,S2,6,11,100,0,11,0,0,0
+rate persistent 2 weeks,S2,7,10,100,0,10,0,0,0
+rate persistent 2 weeks,S2,8,9,100,0,9,0,0,0
+rate persistent 2 weeks,S3,1,9,100,0,9,0,0,0
+rate persistent 2 weeks,S3,2,10,100,0,10,0,0,0
+rate persistent 2 weeks,S3,3,12,100,0,12,1,0,0
+rate persistent 2 weeks,S3,4,11,100,0,11,0,0,0
+rate persistent 2 weeks,S3,5,10,100,0,10,0,0,0
+rate persistent 2 weeks,S3,6,9,100,0,9,0,0,0
+rate persistent 2 weeks,S3,7,10,100,0,10,0,0,0
+rate persistent 2 weeks,S3,8,11,100,0,11,0,0,0
+rate persistent 2 weeks,S4,1,10,100,0,10,0,0,0
+rate persistent 2 weeks,S4,2,10,100,0,10,0,0,0
+rate persistent 2 weeks,S4,3,22,200,0,11,0,0,0
+rate persistent 2 weeks,S4,4,22,200,0,11,0,0,0
+rate persistent 2 weeks,S4,5,20,200,0,10,0,0,0
+rate persistent 2 weeks,S4,6,20,200,0,10,0,0,0
+rate persistent 2 weeks,S4,7,10,100,0,10,0,0,0
+rate persistent 2 weeks,S4,8,10,100,0,10,0,0,0
+rate persistent 2 weeks,S5,1,9,100,0,9,0,0,0
+rate persistent 2 weeks,S5,2,13,100,0,13,1,0,1
+rate persistent 2 weeks,S5,3,,100,1,,0,0,1
+rate persistent 2 weeks,S5,4,14,100,0,14,1,0,1
+rate persistent 2 weeks,S5,5,13,100,0,13,2,1,1
+rate persistent 2 weeks,S5,6,12,100,0,12,3,1,1
+rate persistent 2 weeks,S5,7,11,100,0,11,0,0,0
+rate persistent 2 weeks,S5,8,9,100,0,9,0,0,0
+rate persistent 2 weeks,S6,1,9,100,0,9,0,0,0
+rate persistent 2 weeks,S6,2,12,100,0,12,1,0,1
+rate persistent 2 weeks,S6,3,15,100,0,15,2,1,1
+rate persistent 2 weeks,S6,4,16,100,0,16,3,1,1
+rate persistent 2 weeks,S6,5,16,100,0,16,4,1,1
+rate persistent 2 weeks,S6,6,17,100,0,17,5,1,1
+rate persistent 2 weeks,S6,7,12,100,0,12,6,1,1
+rate persistent 2 weeks,S6,8,11,100,0,11,0,0,0
+rate persistent 2 weeks,S7,1,5,50,0,10,0,0,0
+rate persistent 2 weeks,S7,2,6,50,0,12,1,0,1
+rate persistent 2 weeks,S7,3,7,50,0,14,2,1,1
+rate persistent 2 weeks,S7,4,7,50,0,14,3,1,1
+rate persistent 2 weeks,S7,5,8,50,0,16,4,1,1
+rate persistent 2 weeks,S7,6,9,50,0,18,5,1,1
+rate persistent 2 weeks,S7,7,5,50,0,10,0,0,0
+rate persistent 2 weeks,S7,8,5,50,0,10,0,0,0
+rate persistent 2 weeks,S8,1,10,100,0,10,0,0,0
+rate persistent 2 weeks,S8,2,10,100,0,10,0,0,0
+rate persistent 2 weeks,S8,3,20,0,1,,0,0,0
+rate persistent 2 weeks,S8,4,10,100,0,10,0,0,0
+rate persistent 2 weeks,S8,5,11,100,0,11,0,0,0
+rate persistent 2 weeks,S8,6,10,100,0,10,0,0,0
+rate persistent 2 weeks,S8,7,10,100,0,10,0,0,0
+rate persistent 2 weeks,S8,8,11,100,0,11,0,0,0
+rate persistent 4 weeks,S1,1,9,100,0,9,0,0,0
+rate persistent 4 weeks,S1,2,17,100,0,17,1,0,1
+rate persistent 4 weeks,S1,3,10,100,0,10,0,0,0
+rate persistent 4 weeks,S1,4,10,100,0,10,0,0,0
+rate persistent 4 weeks,S1,5,10,100,0,10,0,0,0
+rate persistent 4 weeks,S1,6,9,100,0,9,0,0,0
+rate persistent 4 weeks,S1,7,10,100,0,10,0,0,0
+rate persistent 4 weeks,S1,8,9,100,0,9,0,0,0
+rate persistent 4 weeks,S2,1,10,100,0,10,0,0,0
+rate persistent 4 weeks,S2,2,12,100,0,12,1,0,1
+rate persistent 4 weeks,S2,3,12,100,0,12,2,0,1
+rate persistent 4 weeks,S2,4,13,100,0,13,3,0,1
+rate persistent 4 weeks,S2,5,14,100,0,14,4,1,1
+rate persistent 4 weeks,S2,6,11,100,0,11,0,0,0
+rate persistent 4 weeks,S2,7,10,100,0,10,0,0,0
+rate persistent 4 weeks,S2,8,9,100,0,9,0,0,0
+rate persistent 4 weeks,S3,1,9,100,0,9,0,0,0
+rate persistent 4 weeks,S3,2,10,100,0,10,0,0,0
+rate persistent 4 weeks,S3,3,12,100,0,12,1,0,0
+rate persistent 4 weeks,S3,4,11,100,0,11,0,0,0
+rate persistent 4 weeks,S3,5,10,100,0,10,0,0,0
+rate persistent 4 weeks,S3,6,9,100,0,9,0,0,0
+rate persistent 4 weeks,S3,7,10,100,0,10,0,0,0
+rate persistent 4 weeks,S3,8,11,100,0,11,0,0,0
+rate persistent 4 weeks,S4,1,10,100,0,10,0,0,0
+rate persistent 4 weeks,S4,2,10,100,0,10,0,0,0
+rate persistent 4 weeks,S4,3,22,200,0,11,0,0,0
+rate persistent 4 weeks,S4,4,22,200,0,11,0,0,0
+rate persistent 4 weeks,S4,5,20,200,0,10,0,0,0
+rate persistent 4 weeks,S4,6,20,200,0,10,0,0,0
+rate persistent 4 weeks,S4,7,10,100,0,10,0,0,0
+rate persistent 4 weeks,S4,8,10,100,0,10,0,0,0
+rate persistent 4 weeks,S5,1,9,100,0,9,0,0,0
+rate persistent 4 weeks,S5,2,13,100,0,13,1,0,1
+rate persistent 4 weeks,S5,3,,100,1,,0,0,1
+rate persistent 4 weeks,S5,4,14,100,0,14,1,0,1
+rate persistent 4 weeks,S5,5,13,100,0,13,2,0,1
+rate persistent 4 weeks,S5,6,12,100,0,12,3,0,1
+rate persistent 4 weeks,S5,7,11,100,0,11,0,0,0
+rate persistent 4 weeks,S5,8,9,100,0,9,0,0,0
+rate persistent 4 weeks,S6,1,9,100,0,9,0,0,0
+rate persistent 4 weeks,S6,2,12,100,0,12,1,0,1
+rate persistent 4 weeks,S6,3,15,100,0,15,2,0,1
+rate persistent 4 weeks,S6,4,16,100,0,16,3,0,1
+rate persistent 4 weeks,S6,5,16,100,0,16,4,1,1
+rate persistent 4 weeks,S6,6,17,100,0,17,5,1,1
+rate persistent 4 weeks,S6,7,12,100,0,12,6,1,1
+rate persistent 4 weeks,S6,8,11,100,0,11,0,0,0
+rate persistent 4 weeks,S7,1,5,50,0,10,0,0,0
+rate persistent 4 weeks,S7,2,6,50,0,12,1,0,1
+rate persistent 4 weeks,S7,3,7,50,0,14,2,0,1
+rate persistent 4 weeks,S7,4,7,50,0,14,3,0,1
+rate persistent 4 weeks,S7,5,8,50,0,16,4,1,1
+rate persistent 4 weeks,S7,6,9,50,0,18,5,1,1
+rate persistent 4 weeks,S7,7,5,50,0,10,0,0,0
+rate persistent 4 weeks,S7,8,5,50,0,10,0,0,0
+rate persistent 4 weeks,S8,1,10,100,0,10,0,0,0
+rate persistent 4 weeks,S8,2,10,100,0,10,0,0,0
+rate persistent 4 weeks,S8,3,20,0,1,,0,0,0
+rate persistent 4 weeks,S8,4,10,100,0,10,0,0,0
+rate persistent 4 weeks,S8,5,11,100,0,11,0,0,0
+rate persistent 4 weeks,S8,6,10,100,0,10,0,0,0
+rate persistent 4 weeks,S8,7,10,100,0,10,0,0,0
+rate persistent 4 weeks,S8,8,11,100,0,11,0,0,0
+rate either 3 weeks,S1,1,9,100,0,9,0,0,0
+rate either 3 weeks,S1,2,17,100,0,17,1,1,1
+rate either 3 weeks,S1,3,10,100,0,10,0,0,0
+rate either 3 weeks,S1,4,10,100,0,10,0,0,0
+rate either 3 weeks,S1,5,10,100,0,10,0,0,0
+rate either 3 weeks,S1,6,9,100,0,9,0,0,0
+rate either 3 weeks,S1,7,10,100,0,10,0,0,0
+rate either 3 weeks,S1,8,9,100,0,9,0,0,0
+rate either 3 weeks,S2,1,10,100,0,10,0,0,0
+rate either 3 weeks,S2,2,12,100,0,12,1,0,1
+rate either 3 weeks,S2,3,12,100,0,12,2,0,1
+rate either 3 weeks,S2,4,13,100,0,13,3,1,1
+rate either 3 weeks,S2,5,14,100,0,14,4,1,1
+rate either 3 weeks,S2,6,11,100,0,11,0,0,0
+rate either 3 weeks,S2,7,10,100,0,10,0,0,0
+rate either 3 weeks,S2,8,9,100,0,9,0,0,0
+rate either 3 weeks,S3,1,9,100,0,9,0,0,0
+rate either 3 weeks,S3,2,10,100,0,10,0,0,0
+rate either 3 weeks,S3,3,12,100,0,12,1,0,0
+rate either 3 weeks,S3,4,11,100,0,11,0,0,0
+rate either 3 weeks,S3,5,10,100,0,10,0,0,0
+rate either 3 weeks,S3,6,9,100,0,9,0,0,0
+rate either 3 weeks,S3,7,10,100,0,10,0,0,0
+rate either 3 weeks,S3,8,11,100,0,11,0,0,0
+rate either 3 weeks,S4,1,10,100,0,10,0,0,0
+rate either 3 weeks,S4,2,10,100,0,10,0,0,0
+rate either 3 weeks,S4,3,22,200,0,11,0,0,0
+rate either 3 weeks,S4,4,22,200,0,11,0,0,0
+rate either 3 weeks,S4,5,20,200,0,10,0,0,0
+rate either 3 weeks,S4,6,20,200,0,10,0,0,0
+rate either 3 weeks,S4,7,10,100,0,10,0,0,0
+rate either 3 weeks,S4,8,10,100,0,10,0,0,0
+rate either 3 weeks,S5,1,9,100,0,9,0,0,0
+rate either 3 weeks,S5,2,13,100,0,13,1,0,1
+rate either 3 weeks,S5,3,,100,1,,0,0,1
+rate either 3 weeks,S5,4,14,100,0,14,1,0,1
+rate either 3 weeks,S5,5,13,100,0,13,2,0,1
+rate either 3 weeks,S5,6,12,100,0,12,3,1,1
+rate either 3 weeks,S5,7,11,100,0,11,0,0,0
+rate either 3 weeks,S5,8,9,100,0,9,0,0,0
+rate either 3 weeks,S6,1,9,100,0,9,0,0,0
+rate either 3 weeks,S6,2,12,100,0,12,1,0,1
+rate either 3 weeks,S6,3,15,100,0,15,2,0,1
+rate either 3 weeks,S6,4,16,100,0,16,3,1,1
+rate either 3 weeks,S6,5,16,100,0,16,4,1,1
+rate either 3 weeks,S6,6,17,100,0,17,5,1,1
+rate either 3 weeks,S6,7,12,100,0,12,6,1,1
+rate either 3 weeks,S6,8,11,100,0,11,0,0,0
+rate either 3 weeks,S7,1,5,50,0,10,0,0,0
+rate either 3 weeks,S7,2,6,50,0,12,1,0,1
+rate either 3 weeks,S7,3,7,50,0,14,2,0,1
+rate either 3 weeks,S7,4,7,50,0,14,3,1,1
+rate either 3 weeks,S7,5,8,50,0,16,4,1,1
+rate either 3 weeks,S7,6,9,50,0,18,5,1,1
+rate either 3 weeks,S7,7,5,50,0,10,0,0,0
+rate either 3 weeks,S7,8,5,50,0,10,0,0,0
+rate either 3 weeks,S8,1,10,100,0,10,0,0,0
+rate either 3 weeks,S8,2,10,100,0,10,0,0,0
+rate either 3 weeks,S8,3,20,0,1,,0,0,0
+rate either 3 weeks,S8,4,10,100,0,10,0,0,0
+rate either 3 weeks,S8,5,11,100,0,11,0,0,0
+rate either 3 weeks,S8,6,10,100,0,10,0,0,0
+rate either 3 weeks,S8,7,10,100,0,10,0,0,0
+rate either 3 weeks,S8,8,11,100,0,11,0,0,0
+rate either 2 weeks,S1,1,9,100,0,9,0,0,0
+rate either 2 weeks,S1,2,17,100,0,17,1,1,1
+rate either 2 weeks,S1,3,10,100,0,10,0,0,0
+rate either 2 weeks,S1,4,10,100,0,10,0,0,0
+rate either 2 weeks,S1,5,10,100,0,10,0,0,0
+rate either 2 weeks,S1,6,9,100,0,9,0,0,0
+rate either 2 weeks,S1,7,10,100,0,10,0,0,0
+rate either 2 weeks,S1,8,9,100,0,9,0,0,0
+rate either 2 weeks,S2,1,10,100,0,10,0,0,0
+rate either 2 weeks,S2,2,12,100,0,12,1,0,1
+rate either 2 weeks,S2,3,12,100,0,12,2,1,1
+rate either 2 weeks,S2,4,13,100,0,13,3,1,1
+rate either 2 weeks,S2,5,14,100,0,14,4,1,1
+rate either 2 weeks,S2,6,11,100,0,11,0,0,0
+rate either 2 weeks,S2,7,10,100,0,10,0,0,0
+rate either 2 weeks,S2,8,9,100,0,9,0,0,0
+rate either 2 weeks,S3,1,9,100,0,9,0,0,0
+rate either 2 weeks,S3,2,10,100,0,10,0,0,0
+rate either 2 weeks,S3,3,12,100,0,12,1,0,0
+rate either 2 weeks,S3,4,11,100,0,11,0,0,0
+rate either 2 weeks,S3,5,10,100,0,10,0,0,0
+rate either 2 weeks,S3,6,9,100,0,9,0,0,0
+rate either 2 weeks,S3,7,10,100,0,10,0,0,0
+rate either 2 weeks,S3,8,11,100,0,11,0,0,0
+rate either 2 weeks,S4,1,10,100,0,10,0,0,0
+rate either 2 weeks,S4,2,10,100,0,10,0,0,0
+rate either 2 weeks,S4,3,22,200,0,11,0,0,0
+rate either 2 weeks,S4,4,22,200,0,11,0,0,0
+rate either 2 weeks,S4,5,20,200,0,10,0,0,0
+rate either 2 weeks,S4,6,20,200,0,10,0,0,0
+rate either 2 weeks,S4,7,10,100,0,10,0,0,0
+rate either 2 weeks,S4,8,10,100,0,10,0,0,0
+rate either 2 weeks,S5,1,9,100,0,9,0,0,0
+rate either 2 weeks,S5,2,13,100,0,13,1,0,1
+rate either 2 weeks,S5,3,,100,1,,0,0,1
+rate either 2 weeks,S5,4,14,100,0,14,1,0,1
+rate either 2 weeks,S5,5,13,100,0,13,2,1,1
+rate either 2 weeks,S5,6,12,100,0,12,3,1,1
+rate either 2 weeks,S5,7,11,100,0,11,0,0,0
+rate either 2 weeks,S5,8,9,100,0,9,0,0,0
+rate either 2 weeks,S6,1,9,100,0,9,0,0,0
+rate either 2 weeks,S6,2,12,100,0,12,1,0,1
+rate either 2 weeks,S6,3,15,100,0,15,2,1,1
+rate either 2 weeks,S6,4,16,100,0,16,3,1,1
+rate either 2 weeks,S6,5,16,100,0,16,4,1,1
+rate either 2 weeks,S6,6,17,100,0,17,5,1,1
+rate either 2 weeks,S6,7,12,100,0,12,6,1,1
+rate either 2 weeks,S6,8,11,100,0,11,0,0,0
+rate either 2 weeks,S7,1,5,50,0,10,0,0,0
+rate either 2 weeks,S7,2,6,50,0,12,1,0,1
+rate either 2 weeks,S7,3,7,50,0,14,2,1,1
+rate either 2 weeks,S7,4,7,50,0,14,3,1,1
+rate either 2 weeks,S7,5,8,50,0,16,4,1,1
+rate either 2 weeks,S7,6,9,50,0,18,5,1,1
+rate either 2 weeks,S7,7,5,50,0,10,0,0,0
+rate either 2 weeks,S7,8,5,50,0,10,0,0,0
+rate either 2 weeks,S8,1,10,100,0,10,0,0,0
+rate either 2 weeks,S8,2,10,100,0,10,0,0,0
+rate either 2 weeks,S8,3,20,0,1,,0,0,0
+rate either 2 weeks,S8,4,10,100,0,10,0,0,0
+rate either 2 weeks,S8,5,11,100,0,11,0,0,0
+rate either 2 weeks,S8,6,10,100,0,10,0,0,0
+rate either 2 weeks,S8,7,10,100,0,10,0,0,0
+rate either 2 weeks,S8,8,11,100,0,11,0,0,0
+rate either 4 weeks,S1,1,9,100,0,9,0,0,0
+rate either 4 weeks,S1,2,17,100,0,17,1,1,1
+rate either 4 weeks,S1,3,10,100,0,10,0,0,0
+rate either 4 weeks,S1,4,10,100,0,10,0,0,0
+rate either 4 weeks,S1,5,10,100,0,10,0,0,0
+rate either 4 weeks,S1,6,9,100,0,9,0,0,0
+rate either 4 weeks,S1,7,10,100,0,10,0,0,0
+rate either 4 weeks,S1,8,9,100,0,9,0,0,0
+rate either 4 weeks,S2,1,10,100,0,10,0,0,0
+rate either 4 weeks,S2,2,12,100,0,12,1,0,1
+rate either 4 weeks,S2,3,12,100,0,12,2,0,1
+rate either 4 weeks,S2,4,13,100,0,13,3,0,1
+rate either 4 weeks,S2,5,14,100,0,14,4,1,1
+rate either 4 weeks,S2,6,11,100,0,11,0,0,0
+rate either 4 weeks,S2,7,10,100,0,10,0,0,0
+rate either 4 weeks,S2,8,9,100,0,9,0,0,0
+rate either 4 weeks,S3,1,9,100,0,9,0,0,0
+rate either 4 weeks,S3,2,10,100,0,10,0,0,0
+rate either 4 weeks,S3,3,12,100,0,12,1,0,0
+rate either 4 weeks,S3,4,11,100,0,11,0,0,0
+rate either 4 weeks,S3,5,10,100,0,10,0,0,0
+rate either 4 weeks,S3,6,9,100,0,9,0,0,0
+rate either 4 weeks,S3,7,10,100,0,10,0,0,0
+rate either 4 weeks,S3,8,11,100,0,11,0,0,0
+rate either 4 weeks,S4,1,10,100,0,10,0,0,0
+rate either 4 weeks,S4,2,10,100,0,10,0,0,0
+rate either 4 weeks,S4,3,22,200,0,11,0,0,0
+rate either 4 weeks,S4,4,22,200,0,11,0,0,0
+rate either 4 weeks,S4,5,20,200,0,10,0,0,0
+rate either 4 weeks,S4,6,20,200,0,10,0,0,0
+rate either 4 weeks,S4,7,10,100,0,10,0,0,0
+rate either 4 weeks,S4,8,10,100,0,10,0,0,0
+rate either 4 weeks,S5,1,9,100,0,9,0,0,0
+rate either 4 weeks,S5,2,13,100,0,13,1,0,1
+rate either 4 weeks,S5,3,,100,1,,0,0,1
+rate either 4 weeks,S5,4,14,100,0,14,1,0,1
+rate either 4 weeks,S5,5,13,100,0,13,2,0,1
+rate either 4 weeks,S5,6,12,100,0,12,3,0,1
+rate either 4 weeks,S5,7,11,100,0,11,0,0,0
+rate either 4 weeks,S5,8,9,100,0,9,0,0,0
+rate either 4 weeks,S6,1,9,100,0,9,0,0,0
+rate either 4 weeks,S6,2,12,100,0,12,1,0,1
+rate either 4 weeks,S6,3,15,100,0,15,2,0,1
+rate either 4 weeks,S6,4,16,100,0,16,3,1,1
+rate either 4 weeks,S6,5,16,100,0,16,4,1,1
+rate either 4 weeks,S6,6,17,100,0,17,5,1,1
+rate either 4 weeks,S6,7,12,100,0,12,6,1,1
+rate either 4 weeks,S6,8,11,100,0,11,0,0,0
+rate either 4 weeks,S7,1,5,50,0,10,0,0,0
+rate either 4 weeks,S7,2,6,50,0,12,1,0,1
+rate either 4 weeks,S7,3,7,50,0,14,2,0,1
+rate either 4 weeks,S7,4,7,50,0,14,3,0,1
+rate either 4 weeks,S7,5,8,50,0,16,4,1,1
+rate either 4 weeks,S7,6,9,50,0,18,5,1,1
+rate either 4 weeks,S7,7,5,50,0,10,0,0,0
+rate either 4 weeks,S7,8,5,50,0,10,0,0,0
+rate either 4 weeks,S8,1,10,100,0,10,0,0,0
+rate either 4 weeks,S8,2,10,100,0,10,0,0,0
+rate either 4 weeks,S8,3,20,0,1,,0,0,0
+rate either 4 weeks,S8,4,10,100,0,10,0,0,0
+rate either 4 weeks,S8,5,11,100,0,11,0,0,0
+rate either 4 weeks,S8,6,10,100,0,10,0,0,0
+rate either 4 weeks,S8,7,10,100,0,10,0,0,0
+rate either 4 weeks,S8,8,11,100,0,11,0,0,0

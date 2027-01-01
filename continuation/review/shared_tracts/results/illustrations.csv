@@ -1,0 +1,11 @@
+project,lab,scope,line,control,setting,outcome,value,path
+PH-01,Transit,timetable,22,max_drift,0,distinct_starts,1,review/transport_bound/tables/settings.csv
+PH-01,Transit,timetable,82,max_drift,5,distinct_starts,0,review/transport_bound/tables/settings.csv
+CP-02,Catchments,NW + fictional sites,11,plan,B+C,distinct,4664,review/benefit_overlap/tables/primary.csv
+CP-02,Catchments,NW + fictional sites,8,plan,A+C,distinct,4707,review/benefit_overlap/tables/primary.csv
+PH-02,Tracts,Marion,544,rule,X_count,max_regret,792,review/access/robust/tables/decisions.csv
+PH-02,Tracts,Marion,545,rule,minimax,max_regret,724,review/access/robust/tables/decisions.csv
+CP-01,Weights,NW,8,rule,equal,households,4474,review/community_weights/results/comparison.csv
+CP-01,Weights,NW,9,rule,regional,households,4838,review/community_weights/results/comparison.csv
+PH-01,ReturnTrip,timetable,16,choice,fixed,wait_for_two,160,review/travel_access/results/travel.csv
+PH-01,ReturnTrip,timetable,17,choice,flexible,wait_for_two,105,review/travel_access/results/travel.csv

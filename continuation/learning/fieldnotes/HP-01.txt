@@ -1,0 +1,1 @@
+Treat each review flag as binary. A missed hold means the single check would release the message but the full checklist would hold it. If the single check already calls for a hold, additional missing reviews increase the gap count without creating a missed hold. Apply the promotion requirement only to offers.

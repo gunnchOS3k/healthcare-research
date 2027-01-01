@@ -1,0 +1,39 @@
+id	module	date	clarification	limit
+HA-03	operations	2026-12-27	Restored missing second shift pattern, transport adjustment, reservation event ordering, cost horizon and aggregate waits.	Instruction review against implementation only. Independent learner reconstruction pending.
+HA-04	operations	2026-12-27	Distinguished percent duration removed from time retained and specified saved-time denominator.	Instruction review against implementation only. Independent learner reconstruction pending.
+FS-02	operations	2026-12-27	Clarified overnight shift rollover, departure columns and total service time.	Instruction review against implementation only. Independent learner reconstruction pending.
+HA-02	accessflow	2026-12-27	Resolved class reversal as alternative ranking only and clarified desk order, baseline and hours.	Instruction review against implementation only. Independent learner reconstruction pending.
+HA-05	accessflow	2026-12-27	Specified raw pooling, opposite missingness limits, invalid classes and separate rank indicators.	Instruction review against implementation only. Independent learner reconstruction pending.
+OR-02	queues	2026-12-27	Added paired bounds, unchanged-pattern contrast, tail averaging and queue reset.	Instruction review against implementation only. Independent learner reconstruction pending.
+OR-03	queues	2026-12-27	Defined matched limits, unreachable count, denominators and lead selection.	Instruction review against implementation only. Independent learner reconstruction pending.
+PE-02	queues	2026-12-27	Separated elapsed from queue time and clarified reentry, percentile groups and contrast signs.	Instruction review against implementation only. Independent learner reconstruction pending.
+HQ-02	escalation	2026-12-27	Specified roster feasibility, late versus unresolved cases and occupied time.	Instruction review against implementation only. Independent learner reconstruction pending.
+HS-05	escalation	2026-12-27	Disambiguated repeated persistence, rates, event windows and exception counting.	Instruction review against implementation only. Independent learner reconstruction pending.
+PE-04	escalation	2026-12-27	Specified local-only scenario deduplication, service overhead, original unit and comparison cases.	Instruction review against implementation only. Independent learner reconstruction pending.
+HF-05	planning	2026-12-27	Specified setup costs versus time, full attainable frontier and infeasible reporting.	Instruction review against implementation only. Independent learner reconstruction pending.
+HS-01	planning	2026-12-27	Clarified reserves as thresholds only, legacy recurring costs and annual reporting.	Instruction review against implementation only. Independent learner reconstruction pending.
+HS-04	planning	2026-12-27	Defined priority recalculation, deduplication, partner overlaps and costs.	Instruction review against implementation only. Independent learner reconstruction pending.
+HF-03	revenue	2026-12-27	Clarified available queue, decision hierarchy and age versus calendar cash.	Instruction review against implementation only. Independent learner reconstruction pending.
+HF-04	revenue	2026-12-27	Separated mutually exclusive campaigns, annual gains, setup scaling and cost ratios.	Instruction review against implementation only. Independent learner reconstruction pending.
+VC-02	revenue	2026-12-27	Defined award gates, signed unpaid cash, cost cover, integer allocation and trough timing.	Instruction review against implementation only. Independent learner reconstruction pending.
+VC-03	contracts	2026-12-27	Distinguished verification rounds from field checks and matched prevention comparisons.	Instruction review against implementation only. Independent learner reconstruction pending.
+VC-04	contracts	2026-12-27	Separated tranche from marginal percentage and specified unweighted order statistic.	Instruction review against implementation only. Independent learner reconstruction pending.
+VC-05	contracts	2026-12-27	Defined inactive-year discounting, visit units and capacity tests.	Instruction review against implementation only. Independent learner reconstruction pending.
+RA-01	researchoffice	2026-12-27	Restored exact overlap decomposition, start-day inclusion, outage handling and acceleration baseline.	Instruction review against implementation only. Independent learner reconstruction pending.
+RA-03	researchoffice	2026-12-27	Clarified weekly unused blocks, carryover age, shortage handling and relief pricing.	Instruction review against implementation only. Independent learner reconstruction pending.
+RA-04	researchoffice	2026-12-27	Identified rights as use scope and specified contemporaneous false-route test.	Instruction review against implementation only. Independent learner reconstruction pending.
+HS-02	growth	2026-12-27	Defined candidate filtering, month assignment, displacement and net additional visits.	Instruction review against implementation only. Independent learner reconstruction pending.
+HW-03	growth	2026-12-27	Specified unchanged horizon, voluntary exclusion and savings bounds for avoided openings.	Instruction review against implementation only. Independent learner reconstruction pending.
+FS-01	facility	2026-12-27	Clarified one-way volume weighting, network exclusions and disconnected paths.	Instruction review against implementation only. Independent learner reconstruction pending.
+FS-05	facility	2026-12-27	Defined inspection timing, failure draw, outage valuation and paired-year unit.	Instruction review against implementation only. Independent learner reconstruction pending.
+SC-02	supplies	2026-12-27	Clarified delivery collisions, pipeline, matched shortage differences and surcharge scope.	Instruction review against implementation only. Independent learner reconstruction pending.
+SC-03	supplies	2026-12-27	Specified capital timing, retirement charges, terminal resale and gross feasibility.	Instruction review against implementation only. Independent learner reconstruction pending.
+SC-04	supplies	2026-12-27	Clarified reference bid population, exclusions, weight normalization and winner label.	Instruction review against implementation only. Independent learner reconstruction pending.
+SC-05	supplies	2026-12-27	Resolved per-lot units, substitute ceilings, infeasible funding and lexicographic ties.	Instruction review against implementation only. Independent learner reconstruction pending.
+EX-02	energy	2026-12-27	Specified feasible subset enumeration, state compression and lexicographic timing.	Instruction review against implementation only. Independent learner reconstruction pending.
+EX-05	energy	2026-12-27	Distinguished per-hour issuance from cumulative gap and specified shock and carryover rules.	Instruction review against implementation only. Independent learner reconstruction pending.
+FS-03	energy	2026-12-27	Specified final demand snapshot, exact cancellation boundaries and late replacement accounting.	Instruction review against implementation only. Independent learner reconstruction pending.
+FS-04	energy	2026-12-27	Specified mask interpretation, unchanged capital and cents versus dollars.	Instruction review against implementation only. Independent learner reconstruction pending.
+CP-05	preparedness	2026-12-27	Separated fixed from variable charges and fractions from count-based objectives.	Instruction review against implementation only. Independent learner reconstruction pending.
+OR-04	preparedness	2026-12-27	Clarified freed-at-event rule, departure priority, numeric sorting and percentile conventions.	Instruction review against implementation only. Independent learner reconstruction pending.
+OR-05	preparedness	2026-12-27	Specified reservation order, counterfactual transport commitments, and opposite contrast signs.	Instruction review against implementation only. Independent learner reconstruction pending.

@@ -1,0 +1,44 @@
+Fri Jan  1 17:37:36 UTC 2027
+Python 3.14.7
+routes.md: OK
+design.md: OK
+cues.csv: OK
+authority.csv: OK
+public_counts.csv: OK
+../../comparison/GH-01/inputs/routes.csv: OK
+../../comparison/results/GH-01.csv: OK
+../../labs/GH-01/comparison.csv: OK
+../crosswalk/scope.csv: OK
+../crosswalk/results/GH-01.csv: OK
+../crosswalk/results/support.csv: OK
+../fee_alignment/inputs/editions.csv: OK
+../fee_alignment/inputs/displays.csv: OK
+../fee_alignment/results/F03.csv: OK
+../fee_alignment/results/week.csv: OK
+../fee_alignment/results/events.csv: OK
+../fee_alignment/results/displays.csv: OK
+README.md: OK
+learn.md: OK
+answers.md: OK
+sources.md: OK
+run_f03.py: OK
+test_reading_f03.py: OK
+inputs.sha256: OK
+frozen.txt: OK
+results/budgets.csv: OK
+results/comparison.csv: OK
+results/controls.csv: OK
+results/denominators.csv: OK
+results/omissions.csv: OK
+results/profiles.csv: OK
+results/recency.csv: OK
+test_all_short_cards (test_reading_f03.F03.test_all_short_cards) ... ok
+test_counts_and_bound (test_reading_f03.F03.test_counts_and_bound) ... ok
+test_one_missing (test_reading_f03.F03.test_one_missing) ... ok
+test_rebuild (test_reading_f03.F03.test_rebuild) ... ok
+test_recency_and_unsuitable_denominators (test_reading_f03.F03.test_recency_and_unsuitable_denominators) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.067s
+
+OK

@@ -1,0 +1,7 @@
+id,role,months,event,start,confirmed_exit,unknown
+x,RN,12,job,100,8,5
+y,RN,12,job,120,12,4
+z,RN,12,registration,100,4,3
+q,Mixed,12,job,200,10,0
+r,RN,6,job,100,6,1
+s,RN,12,job,80,20,7

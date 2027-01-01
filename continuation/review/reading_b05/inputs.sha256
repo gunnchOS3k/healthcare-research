@@ -1,0 +1,9 @@
+e5d2ec377fdd9df3098551fbc7fd9c71de75bc152f01616510a8b7ed89e81e39  design.md
+6e36e7d244c4e2eb9869205ae6bc53b0ad0f67b5a4f27ecb50ece0a4b9205e7b  ../../../projects/AI-01/demand.csv
+50275b90b92deae1ce8049d1f035c4c69501493a7d7c292236c4112825a636b5  ../../../projects/AI-01/results/predictions.csv
+18073d717d3727b2490a55c11df4454cecfb793b61179033c651566a8520de17  ../forecast_holdout/design.md
+f38aeaf324049b375e7530f57929b6f00db999f065fc7e376c637e118d65931b  ../forecast_holdout/model.py
+09bdd0bb8342cdac28c657e4398778800c9f63ce138e58d55c68d52cfb393ddd  ../forecast_holdout/tables/paths.csv
+057412079ecf490731c192077f27fd879ce7d2ab6b82c86987930ebef3689fcd  ../forecast_holdout/tables/group_scores.csv
+9f747a04ccfaebce60007d2f8c098558e52b88f0ea099457743e8c3404f2175a  ../forecast_holdout/tables/seeds.csv
+dc790ee6de77f8ca008132293cae62ba768287fac3796392d002504772aa6584  ../forecast_holdout/tables/totals.csv

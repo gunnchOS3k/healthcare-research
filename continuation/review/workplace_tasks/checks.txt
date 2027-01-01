@@ -1,0 +1,15 @@
+test_cancelling_errors (test_tasks.Motion.test_cancelling_errors) ... ok
+test_labels_and_counts (test_tasks.Motion.test_labels_and_counts) ... ok
+test_blind_zip_and_links (test_tasks.Package.test_blind_zip_and_links) ... ok
+test_control_and_byte_rebuild (test_tasks.Package.test_control_and_byte_rebuild) ... ok
+test_examples (test_tasks.Recovery.test_examples) ... ok
+test_interactions (test_tasks.Recovery.test_interactions) ... ok
+test_time_and_fee_boundaries (test_tasks.Recovery.test_time_and_fee_boundaries) ... ok
+test_all_optima_and_balanced_counts (test_tasks.Schedules.test_all_optima_and_balanced_counts) ... ok
+test_streaks_and_queues (test_tasks.Schedules.test_streaks_and_queues) ... ok
+test_transfer_labels (test_tasks.Schedules.test_transfer_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.589s
+
+OK

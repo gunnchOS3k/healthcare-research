@@ -1,0 +1,6 @@
+page,intake,language,group,reason
+R,?,0,?,Hours appear under general hours and child specialties in staff listings rather than program admission rules
+S,1,0,?,Walk-in slots in Access Center instructions and adult and child categories in navigation only
+U,0,0,1,Service overview specifies adults and adolescents with a minimum age
+N,0,0,1,FAQ services section gives age groups and scope limits while scheduling describes a callback
+P,0,0,1,About page gives age groups and a description of the continuum

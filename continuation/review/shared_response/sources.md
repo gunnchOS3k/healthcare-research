@@ -1,0 +1,7 @@
+# Sources and limits of transfer
+
+1 January 2027 UTC. The two original inputs are separate exercises. [HQ-02 exception rules](../quality_denominators/workflow.md) concern acceptance. [PE-04 recovery design](../voice_response/design.md) concerns additional service after an initial missed response. [Reopening](../resolution/README.md) is a different exercise. There is no link between the people or events. The joint decision changes only availability of a staff role on an invented clock.
+
+[Agency for Healthcare Research and Quality, TeamSTEPPS check-back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), introductory explanation, distinguishes transmitting a message from checking what was received. A logged confirmation here is only an administrative marker. Actual understanding, work completion and safety assessment cannot be inferred. [AHRQ PSNet, reporting patient safety events](https://psnet.ahrq.gov/primer/reporting-patient-safety-events) describes limits of voluntary reports. A count among ten already submitted synthetic tickets cannot estimate an event rate.
+
+The worker, transferable skill, paid availability and change times are assumptions. Before considering any real setting, verify authorized roles, independent escalation, response requirements, actual coverage, relief, continuity, safety review and the effect on the original work. Do not use this exercise for service instructions. AI-assisted teaching calculations only. No participant involvement, personal contribution, publication proposal or release.
